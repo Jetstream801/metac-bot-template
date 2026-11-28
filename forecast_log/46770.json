@@ -1,0 +1,314 @@
+{
+ "accessed_at": "2026-11-28T15:00:41.253220+00:00",
+ "close_time": "2026-11-28T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.186187,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.060852,
+   "in": 7508,
+   "out": 1541,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000728,
+   "in": 3758,
+   "out": 704,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.010372,
+   "in": 2786,
+   "out": 480,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.026346,
+   "in": 7508,
+   "out": 1133,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003791,
+   "in": 22128,
+   "out": 3155,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025399,
+   "in": 37243,
+   "out": 3349,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024439,
+   "in": 28368,
+   "out": 3205,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.033036,
+   "in": 3754,
+   "out": 901,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001224,
+   "in": 2720,
+   "out": 1904,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-28T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-28T15:01:52.762449+00:00",
+ "num_forecasters": 1,
+ "open_time": "2026-11-28T15:00:00+00:00",
+ "post_id": 46770,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Chuck Schumer",
+    "probability": 0.848
+   },
+   {
+    "option_name": "Chris Van Hollen",
+    "probability": 0.11200000000000002
+   },
+   {
+    "option_name": "Other",
+    "probability": 0.04
+   }
+  ]
+ },
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47027,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Chuck Schumer",
+      "probability": 0.87
+     },
+     {
+      "option_name": "Chris Van Hollen",
+      "probability": 0.09
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.04
+     }
+    ]
+   },
+   "question_id": 47027,
+   "reasoning": "(a) The vote is scheduled for December 1, 2026, which is about 3 days after today (Nov 28). The result should be known soon after, since press reports will likely leak the tally.\n\n(b) If nothing changes, Schumer holds the position. He has led the caucus since 2017, public whip counts favor him, and prediction markets give him over 90%.\n\n(c) Scenarios that produce an unexpected outcome:\n- **Van Hollen wins:** the secret ballot lets senators who stayed publicly noncommittal defect. Roughly 34 senators have not declared, and many incoming senators have said they won't back Schumer. Schumer's allied claim of 40+ votes could be inflated.\n- **Other:** neither candidate reaches 28 votes, and a third candidate emerges or the vote is delayed past January 3. Schumer could also step aside before the vote, which could lead to a compromise candidate. This looks unlikely, since both men are running and Schumer says he has the votes.\n\nWeighing these, public counts are low for both sides (about 15\u201318 for Schumer versus 5\u20139 for Van Hollen), but incumbents usually do well in secret caucus ballots. Schumer's claim of locked-up votes and the market odds add to that. I put the chance that Schumer is elected at around 87%. Van Hollen gets about 9%. I leave about 4% for Other, covering Schumer withdrawing, a deadlock, or a delay.\n\nOption_A: 0.87\nOption_B: 0.09\nOption_C: 0.04\n\nFinal probabilities:\nChuck Schumer: 0.87\nChris Van Hollen: 0.09\nOther: 0.04",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Chuck Schumer",
+      "probability": 0.87
+     },
+     {
+      "option_name": "Chris Van Hollen",
+      "probability": 0.1
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.03
+     }
+    ]
+   },
+   "question_id": 47027,
+   "reasoning": "(a) The vote is scheduled for December 1, 2026, which is 3 days from today (Nov 28). The result should be known shortly after, since press reports will likely give the count the same day.\n\n(b) The status quo is Schumer remaining leader. He has led the caucus since 2017, was reelected without opposition each time, and leads every public whip count. Prediction markets reportedly put him above 90%.\n\n(c) Unexpected outcomes could happen in two ways:\n- **Van Hollen wins:** Secret-ballot defections go far beyond the public counts. The roughly 34 senators who haven't declared break heavily against Schumer, including the newly elected senators who say they won't back him. Schumer's claim of locked-up votes would then have been overstated.\n- **Other:** The vote is postponed past January 3, which is very unlikely. Alternatively, neither candidate reaches a majority and a third candidate emerges, or Schumer withdraws before the vote and someone else is chosen. Schumer withdrawing and Van Hollen then winning would resolve as Van Hollen. A compromise candidate would resolve as Other.\n\nPublic tallies show about 15\u201318 for Schumer and about 6\u201315 for Van Hollen, with many undecided. Schumer needs 28 votes. Incumbent leaders usually hold on in secret ballots, and the Schumer camp claims more than 40 votes. Challengers' claims of a \"path\" are usually exaggerated. The prediction-market figure may overstate his odds somewhat, given the poor Democratic-voter polling and the number of senators who have signaled they want change. I put Schumer around 87%, Van Hollen around 10%, and Other around 3%.\n\nOption_A: 0.87\nOption_B: 0.10\nOption_C: 0.03",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Chuck Schumer",
+      "probability": 0.89
+     },
+     {
+      "option_name": "Chris Van Hollen",
+      "probability": 0.09
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47027,
+   "reasoning": "(a) About 3 days remain until the vote on December 1, 2026. The result should be known that day, or shortly after if the vote is delayed.\n\n(b) If nothing changes, Schumer stays leader. He is the incumbent, he has publicly claimed the votes, and prediction markets give him more than 90%.\n\n(c) An unexpected outcome would need a quiet defection by secret ballot. Many senators are undecided, and several incoming ones have said they won't back Schumer. If most of those 30+ undeclared senators vote against Schumer, Van Hollen could reach 28 votes.\n\n\"Other\" could happen if neither candidate reaches a majority and the vote is deadlocked or postponed past January 3. A third candidate could also emerge as a compromise. Both seem unlikely, because Schumer's allies expect over 40 votes and the public tallies show Schumer well ahead.\n\nPublic counts show Schumer at roughly 16\u201318 declared and Van Hollen at 6\u20139. Even with the undeclared senators, Schumer needs only about 10 more votes. Secret ballots do add uncertainty, and the rank-and-file mood is anti-Schumer. But senators tend to protect incumbents who have just won them the majority, and challengers who count publicly often fall short.\n\nI put Schumer at about 90%, Van Hollen at about 8%, and Other at about 2%.\n\nOption_A: 0.89\nOption_B: 0.09\nOption_C: 0.02",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Chuck Schumer",
+      "probability": 0.8200000000000001
+     },
+     {
+      "option_name": "Chris Van Hollen",
+      "probability": 0.12
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.06
+     }
+    ]
+   },
+   "question_id": 47027,
+   "reasoning": "**(a) Time until the outcome is known:** About 3 days. The closed-ballot caucus vote is scheduled for December 1, 2026, and the result should be reported the same day. The only risk to that timing is a postponement or a deadlock.\n\n**(b) Status quo outcome:** Chuck Schumer. He is the incumbent leader and has never faced a contested vote. He leads every public whip count (roughly 15\u201318 public backers against 5\u20136 for Van Hollen). His allies say he has 40 or more votes, and prediction markets give him over 90%.\n\n**(c) Unexpected-outcome scenario:** The uncommitted senators and the freshmen who say they won't back Schumer (Hamilton, Jackson, Pappas, Stratton and others) vote against him on the secret ballot. Combined with Van Hollen's claimed \"north of 15,\" that could push Van Hollen to the roughly 28-vote threshold. Alternatively, Schumer's private count shows him short before December 1. He steps aside, and a consensus alternative such as Schatz or Klobuchar is elected, which resolves to Other. A deadlocked ballot that delays the result could also produce Other.\n\n**Rationale:**\n- **Base rates favor Schumer.** Sitting Senate party leaders almost never lose caucus votes. McConnell beat Scott 37\u201310 in 2022 despite visible discontent.\n- **The ballot is secret, which likely helps the incumbent.** Senators who don't want to be publicly tied to Schumer's poor approval ratings can still vote for him quietly.\n- **Insider and market signals agree.** Markets above 90% and Schumer's claim that he has locked up the votes both point the same way.\n- **There are real reasons for doubt.**\n  - Van Hollen's claimed support is notable.\n  - More than 30 senators have not declared publicly.\n  - Several freshmen have openly refused to back Schumer.\n  - Democratic voters prefer Van Hollen by about two to one.\n- **\"Other\" deserves some weight.** A late withdrawal by Schumer in favor of a compromise candidate is a classic way a challenge like this can end.\n\nOption_A: 0.82\nOption_B: 0.12\nOption_C: 0.06",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Chuck Schumer",
+      "probability": 0.85
+     },
+     {
+      "option_name": "Chris Van Hollen",
+      "probability": 0.12
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.03
+     }
+    ]
+   },
+   "question_id": 47027,
+   "reasoning": "**(a) Time left:** The secret-ballot caucus vote is scheduled for December 1, 2026, three days from now. The result should be known that day or shortly after through press reports. The resolution window runs to January 3, 2027.\n\n**(b) Status quo outcome:** Chuck Schumer stays leader. He is the incumbent and leads every public whip count (about 15\u201318 public backers versus 5\u20136 for Van Hollen). He says he has the votes, and his allies claim more than 40. Prediction markets give him over 90%.\n\n**(c) Unexpected outcome scenario:** The secret ballot lets quiet discontent surface. The roughly 30 undeclared senators include the incoming freshmen who said they won't support Schumer (Hamilton, Jackson, Pappas, Stratton). If most of them and the \"want change\" bloc break for Van Hollen, he reaches 28 votes. Alternatively, \"Other\" could result if:\n- Schumer sees weak numbers late and steps aside for a consensus figure such as Schatz or Klobuchar, or\n- the vote is delayed or deadlocked past January 3.\n\n**Rationale:**\n- Sitting Senate party leaders almost never lose caucus votes. McConnell beat a challenge 37\u201310 in 2022, and the incumbent also won the analogous House Democratic contests.\n- Secret ballots tend to help incumbents, because senators can quietly back the leader without being tied publicly to his poor approval ratings.\n- Van Hollen's claim of \"north of 15\" supporters is still well short of 28.\n- Still, this is the first contested race in more than 30 years, rank-and-file Democratic voters strongly prefer change, and much of the caucus is uncommitted. That leaves real upset risk.\n- The odds of a withdrawal, a third candidate or no vote before January 3 are small but not zero.\n\nOption_A: 0.85\nOption_B: 0.12\nOption_C: 0.03",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Chuck Schumer",
+      "probability": 0.83
+     },
+     {
+      "option_name": "Chris Van Hollen",
+      "probability": 0.13
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.04
+     }
+    ]
+   },
+   "question_id": 47027,
+   "reasoning": "**(a) Time left:** The secret-ballot caucus vote is scheduled for December 1, 2026, three days from now. The result will likely be reported the same day. Any delay would still have to resolve before January 3, 2027.\n\n**(b) Status quo:** Schumer stays leader. He has led the caucus since 2017 and leads every public whip count (about 15\u201318 senators publicly for him versus 5\u20139 for Van Hollen). He also says he has the votes, his allies claim more than 40, and prediction markets give him over 90%.\n\n**(c) Unexpected scenario:** The secret ballot cuts both ways. Many of the roughly 34 uncommitted senators, plus incoming freshmen who have said they won't back Schumer (Hamilton, Jackson, Pappas, Stratton), could quietly vote for change. Rank-and-file Democrats prefer Van Hollen 40% to 19%. If Van Hollen's claim of \"north of 15\" supporters is real and the anti-Schumer freshmen join him, he could reach about 28. A further possibility is \"Other\": Schumer sees the count slipping and steps aside before the vote. A consensus alternative such as Schatz, Klobuchar or Murphy then emerges, or the vote is postponed and contested past January 3.\n\n**Rationale:**\n- **Favoring Schumer:**\n  - Incumbent party leaders rarely lose caucus votes. McConnell beat Rick Scott 37\u201310 in 2022.\n  - Schumer just led the party back into the majority.\n  - Markets are confident.\n  - A secret ballot also lets reluctant supporters quietly back the incumbent.\n- **Uncertainty:**\n  - Visible discontent is unusually high, and the public tallies cover fewer than half the caucus.\n  - Secret ballots have produced surprises before.\n  - A pre-vote withdrawal under pressure is a real, if small, path to \"Other.\"\n\nI shade below the market's 90%+ to allow for these scenarios.\n\nOption_A: 0.83\nOption_B: 0.13\nOption_C: 0.04",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: 2026 Senate Democratic Caucus leader election (for the 120th Congress)**\n\n**Current state (as of Nov 28, 2026)**\n- Sen. Chris Van Hollen (D-MD) is challenging incumbent leader Chuck Schumer (D-NY). Van Hollen announced on a Thursday, Nov. 12, that he would challenge Schumer, in what CNN described as an uphill battle. Schumer has led Senate Democrats since 2017 and helped the party recapture the Senate in the midterms.\n- A winner needs 28 votes, per a rule that Schumer or Van Hollen will need at least 28 votes if every eligible Democrat votes. Sources disagree on the caucus size: Wikipedia lists 55 members, while other outlets count 56 (the 29-vote threshold appears in some tallies, depending on whether a senator-elect such as Mary Peltola is seated).\n- Public whip counts (all unofficial, and they differ by source and date):\n  - Drop Site: 16 senators committed to or leaning toward Schumer and nine toward Van Hollen.\n  - Democratic whip tracker: 16 declared for Schumer, 6 named Van Hollen.\n  - 99Chambers (as of Nov. 20): 18 have said they support Schumer, 19 are tossups, undecided or noncommittal, 7 have made no public statement, 6 want change without backing a challenger, and 6 back Van Hollen.\n  - Van Hollen claims support from roughly 15 senators. He said on November 22 that he has support from \"north of 15\" senators.\n- Schumer's side: Schumer has told colleagues he has locked up the votes he needs. Schumer's allies expect him to get more than 40 votes. Those figures are allied claims, not verified counts.\n- Market and polling signals: Prediction markets give Schumer more than a 90 percent chance of keeping his job (as reported around Nov. 27). An Economist/YouGov poll found 40% of Democratic voters prefer Van Hollen to take over as leader, versus 19% who support Schumer. Rank-and-file preference does not vote, so it is a weak signal for the caucus ballot.\n- Unresolved defectors: Several incoming Democrats, including Adam Hamilton of Kansas, Troy Jackson of Maine, Chris Pappas of New Hampshire and Juliana Stratton of Illinois, have said they won't support Schumer but haven't committed to Van Hollen. Fetterman has reportedly said he could leave the party if Van Hollen won, due to Van Hollen's Israel positions (Fox News interview, via The Hill).\n\n**Scheduled events before close**\n- The closed-ballot leadership vote is set for December 1, 2026. The Hill reported that Schumer's allies had discussed moving the date earlier, but I found no confirmation that it moved. The latest report I found (Nov. 27) still lists Dec. 1.\n- A proposed rule change to add a freshman representative to leadership is also pending. Both Van Hollen and Schumer support adding a freshman position to the leadership group.\n- The December 11 government funding deadline falls after the vote. Van Hollen wants to use it to push for a stop to the war in Iran.\n\n**Base rates**\n- Contested races are rare. This is the first contested election for Senate Democratic leader in more than three decades. Schumer won unopposed or by acclamation in each caucus election from 2016 through 2024 (per the 99Chambers table, which lists the 115th through 119th Congresses).\n- I found no reliable data on how often sitting party leaders lose challenges in the Senate. The record above is too small for a meaningful base rate, so I cannot give one.\n\n**How it resolves if nothing changes**\n- If the Dec. 1 vote proceeds as scheduled and Schumer gets 28 or more votes, he is elected and the question resolves to Schumer. Public whip counts and prediction markets currently favor him, but about 30+ senators have not declared, and the public tallies (roughly 15\u201318 for Schumer, 5\u20136 for Van Hollen) leave large uncommitted blocs.\n- If Van Hollen reaches the threshold, he resolves the question.\n- If neither reaches the threshold on the ballot, or no vote happens before Jan. 3, 2027, the question resolves to Other. I did not find the caucus's rules for a deadlocked or multi-round ballot, nor any reports of a third candidate, so I cannot say how that scenario would play out.\n\n**Gaps I could not fill**\n- The official caucus rules on runoffs, ties, and any further ballots.\n- A confirmed, reliable count of senators' secret-ballot intentions. All whip counts are unofficial and disagree by a few votes.\n- Whether the date has moved from Dec. 1 (no change reported as of the latest sources).\n\n---\n## Second research pass (base rate, primary source, the case against)\n**1. Base rate**\n- Senate floor leaders rarely lose. One source counts 27 wins versus just 4 losses including 17 of 18 contests since 1954. Those losses were at the ballot box, not in caucus votes. Only four party leaders have been defeated at the ballot box \u2013 three Democrats and one Republican. Democratic Majority Leaders Scott Lucas of Illinois and Ernest McFarland of Arizona were defeated in back-to-back election cycles in 1950 and 1952. Daschle's 2004 loss was also an election defeat, so it is not a close analogue.\n- Caucus-internal contests are the relevant comparison. Among Senate Republicans, pre-term limits, Republicans averaged 2 contested leadership elections every Congress. Post-term limits, Republicans averaged less than one. The closest recent case is McConnell's 2022 win, 37 Republicans voted for McConnell, while 10 supported Scott and one voted \"present.\"\n- I found no count of sitting Senate Democratic leaders losing caucus votes. The rundown's point about the thin record holds.\n\n**2. Primary source (democrats.senate.gov)**\nI did not check the caucus site or its latest statement. The rundown's claims come from news and whip lists. Secret-ballot results are not published officially, so the resolution will likely rely on press reports.\n\n**3. Strongest evidence against the Schumer outcome**\n- Van Hollen's backers have been quiet in public. Only four Democratic senators and senators-elect have said publicly they will support Van Hollen.\n- Public counts are low for both sides. The Hill's list shows Schumer has the support of 15 senators, while five senators have backed Van Hollen, according to The Hill's whip list. Thirty-four Democratic senators have not publicly taken a position.\n- Schumer's public support is weak in the caucus. New Republic reports only 31 percent say Schumer should continue to lead. That is a poll of constituents, not a vote, so it is a weak signal.\n- Van Hollen's claimed count is above that of the public list. He says he is above 15, and MS NOW reports that more than a dozen senators have expressed reservations about Schumer.\n\n**Evidence against Van Hollen:** Schumer leads all public tallies, and a secret ballot may help incumbents who prefer not to be publicly identified as defectors (Schumer supporters who don't want to be publicly associated with his sagging approval ratings could quietly vote to keep him in charge.).\n\n**Already decided?** No. The vote has not occurred, and the latest sources I found still list Dec. 1. Public tallies cover fewer than half the caucus.\n\n**Could not find:** the caucus's official runoff or deadlock rules; any primary-source statement from the caucus; confirmation of the Dec. 1 date; and independent verification of the market odds in the rundown.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-28T15:01:17.921085+00:00",
+ "scheduled_resolution_time": "2026-12-03T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46770"
+}
