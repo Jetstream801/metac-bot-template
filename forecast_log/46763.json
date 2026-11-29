@@ -1,0 +1,1697 @@
+{
+ "accessed_at": "2026-11-29T18:08:07.963485+00:00",
+ "close_time": "2026-11-29T21:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.290778,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.08834,
+   "in": 6430,
+   "out": 3131,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001045,
+   "in": 3835,
+   "out": 1324,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024714,
+   "in": 2417,
+   "out": 1988,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.05618,
+   "in": 6430,
+   "out": 4332,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037666,
+   "in": 59198,
+   "out": 3492,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037577,
+   "in": 57830,
+   "out": 3589,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.04396,
+   "in": 3215,
+   "out": 1555,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001296,
+   "in": 2098,
+   "out": 2173,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-29T21:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-29T18:09:23.396963+00:00",
+ "num_forecasters": 154,
+ "open_time": "2026-11-29T18:00:00+00:00",
+ "post_id": 46763,
+ "prediction": {
+  "cdf_size": 40,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.11408642452,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.17752377409999998,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.23902124530000002,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.29808483805999997,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.35616043084,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.41133094476,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.4635783191000001,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.5138905538399999,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.56030254474,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.60281929556,
+    "value": 9.5
+   },
+   {
+    "percentile": 0.64143580252,
+    "value": 10.5
+   },
+   {
+    "percentile": 0.6781171698799999,
+    "value": 11.5
+   },
+   {
+    "percentile": 0.7103062188400001,
+    "value": 12.5
+   },
+   {
+    "percentile": 0.73986546064,
+    "value": 13.5
+   },
+   {
+    "percentile": 0.76630646416,
+    "value": 14.5
+   },
+   {
+    "percentile": 0.7907923717800001,
+    "value": 15.5
+   },
+   {
+    "percentile": 0.8125470691000001,
+    "value": 16.5
+   },
+   {
+    "percentile": 0.83293491052,
+    "value": 17.5
+   },
+   {
+    "percentile": 0.8501963417199999,
+    "value": 18.5
+   },
+   {
+    "percentile": 0.8668777048799999,
+    "value": 19.5
+   },
+   {
+    "percentile": 0.88277684012,
+    "value": 20.5
+   },
+   {
+    "percentile": 0.89574260512,
+    "value": 21.5
+   },
+   {
+    "percentile": 0.9081237422200001,
+    "value": 22.5
+   },
+   {
+    "percentile": 0.91874595872,
+    "value": 23.5
+   },
+   {
+    "percentile": 0.9287835472999999,
+    "value": 24.500000000000004
+   },
+   {
+    "percentile": 0.93745364618,
+    "value": 25.5
+   },
+   {
+    "percentile": 0.9455391171,
+    "value": 26.5
+   },
+   {
+    "percentile": 0.9526441262799998,
+    "value": 27.5
+   },
+   {
+    "percentile": 0.9593741439600001,
+    "value": 28.5
+   },
+   {
+    "percentile": 0.9651236999,
+    "value": 29.5
+   },
+   {
+    "percentile": 0.9704974954799999,
+    "value": 30.499999999999996
+   },
+   {
+    "percentile": 0.97528226022,
+    "value": 31.5
+   },
+   {
+    "percentile": 0.97967341492,
+    "value": 32.5
+   },
+   {
+    "percentile": 0.9836715487000001,
+    "value": 33.5
+   },
+   {
+    "percentile": 0.987094359,
+    "value": 34.5
+   },
+   {
+    "percentile": 0.9903207692,
+    "value": 35.5
+   },
+   {
+    "percentile": 0.9935471794999999,
+    "value": 36.5
+   },
+   {
+    "percentile": 0.9967735896999999,
+    "value": 37.5
+   },
+   {
+    "percentile": 1.0,
+    "value": 38.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": false,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 38.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.113202,
+  0.176261,
+  0.2374,
+  0.29613,
+  0.353881,
+  0.408756,
+  0.460737,
+  0.510803,
+  0.557007,
+  0.599355,
+  0.637842,
+  0.674413,
+  0.706536,
+  0.736057,
+  0.76249,
+  0.786987,
+  0.808781,
+  0.829221,
+  0.846566,
+  0.863337,
+  0.879334,
+  0.892426,
+  0.90494,
+  0.915712,
+  0.925906,
+  0.934746,
+  0.943007,
+  0.950297,
+  0.957216,
+  0.963165,
+  0.968741,
+  0.973735,
+  0.978338,
+  0.982553,
+  0.986198,
+  0.989648,
+  0.993099,
+  0.996549,
+  1.0
+ ],
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47020,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.475456,
+    0.545013,
+    0.596749,
+    0.636606,
+    0.671512,
+    0.701468,
+    0.731425,
+    0.756431,
+    0.781438,
+    0.801494,
+    0.821551,
+    0.836657,
+    0.851763,
+    0.8639,
+    0.876036,
+    0.886193,
+    0.896349,
+    0.904525,
+    0.912702,
+    0.919888,
+    0.927075,
+    0.933271,
+    0.939467,
+    0.944674,
+    0.94988,
+    0.955087,
+    0.959303,
+    0.963519,
+    0.967736,
+    0.970962,
+    0.974189,
+    0.977415,
+    0.980642,
+    0.983868,
+    0.987094,
+    0.990321,
+    0.993547,
+    0.996774,
+    1.0
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 40,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.47999999999999976,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5499999999999997,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.6019999999999996,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.6419999999999997,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.6769999999999997,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.7069999999999997,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.7369999999999998,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.7619999999999998,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.7869999999999998,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.8069999999999998,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.8269999999999998,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.8419999999999999,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.8569999999999999,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.8689999999999999,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.8809999999999999,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.8909999999999999,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.9009999999999999,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.9089999999999999,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.9169999999999999,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.9239999999999999,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.9309999999999999,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.9369999999999999,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.943,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.948,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.953,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.958,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.962,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.966,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.97,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.973,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.976,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.979,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.982,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.985,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.988,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.991,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.994,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.997,
+      "value": 37.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 38.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 38.5,
+    "zero_point": null
+   },
+   "question_id": 47020,
+   "reasoning": "**(a) Time left:** About 33 days remain until the platform is first accessed on or after January 1, 2027. The platform updates weekly, so there are roughly five more updates before then.\n\n**(b) Outcome if nothing changed:** The latest bulletin (November 23) says acute drought is over, although the accumulated rain deficit is still large. That points to few or no regions in the top two classes. The research assistant could not find a current count, so this is an inference.\n\n**(c) Outcome if the current trend continued:** Little rain is forecast for the next week. But winter has low evaporation and the warning system focuses on acute drought, so the dry classes would probably stay low or at zero. A persistent deficit could keep a handful of regions flagged, for example in groundwater-sensitive or low-flow areas.\n\n**(d) Experts and markets:** There are no markets. The only signal is the federal bulletin, which describes the acute situation as over, and the NAQUA note that groundwater deficits may persist into the new year.\n\n**(e) Low-outcome scenario:** Normal winter precipitation and snow arrive in December and the platform shows no regions in levels 4 or 5. The label mapping may also mean the \"Very dry\"/\"Extremely dry\" classes are rarely used in winter. The result would be 0.\n\n**(f) High-outcome scenario:** December stays very dry and cold. Low streamflow and groundwater deficits are flagged across many regions, and the platform keeps a broad set of regions at the high level. The count could reach 20 or more.\n\nThe assistant's notes leave the platform's unit of \"region\" and the label mapping unconfirmed, so I keep a wide tail.\n\nOutcome 0: 48%\nOutcome 1: 7%\nOutcome 2: 5.2%\nOutcome 3: 4%\nOutcome 4: 3.5%\nOutcome 5: 3%\nOutcome 6: 3%\nOutcome 7: 2.5%\nOutcome 8: 2.5%\nOutcome 9: 2%\nOutcome 10: 2%\nOutcome 11: 1.5%\nOutcome 12: 1.5%\nOutcome 13: 1.2%\nOutcome 14: 1.2%\nOutcome 15: 1%\nOutcome 16: 1%\nOutcome 17: 0.8%\nOutcome 18: 0.8%\nOutcome 19: 0.7%\nOutcome 20: 0.7%\nOutcome 21: 0.6%\nOutcome 22: 0.6%\nOutcome 23: 0.5%\nOutcome 24: 0.5%\nOutcome 25: 0.5%\nOutcome 26: 0.4%\nOutcome 27: 0.4%\nOutcome 28: 0.4%\nOutcome 29: 0.3%\nOutcome 30: 0.3%\nOutcome 31: 0.3%\nOutcome 32: 0.3%\nOutcome 33: 0.3%\nOutcome 34: 0.3%\nOutcome 35: 0.3%\nOutcome 36: 0.3%\nOutcome 37: 0.3%\nOutcome 38: 0.3%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.155447,
+    0.242998,
+    0.320849,
+    0.389001,
+    0.457153,
+    0.515606,
+    0.569209,
+    0.617963,
+    0.661866,
+    0.70092,
+    0.735125,
+    0.764479,
+    0.790924,
+    0.814459,
+    0.835084,
+    0.853769,
+    0.870515,
+    0.88532,
+    0.898186,
+    0.910081,
+    0.921007,
+    0.929993,
+    0.938009,
+    0.945055,
+    0.951131,
+    0.956237,
+    0.960373,
+    0.964509,
+    0.967736,
+    0.970962,
+    0.974189,
+    0.977415,
+    0.980642,
+    0.983868,
+    0.987094,
+    0.990321,
+    0.993547,
+    0.996774,
+    1.0
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 40,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.15675785207700105,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.24493414387031412,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.32331306990881464,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.3918946301925026,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.46047619047619054,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.5192603850050659,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.573145896656535,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.6221327254305978,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.6662208713272544,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.7054103343465047,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.7397011144883486,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.7690932117527863,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.7955460992907802,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.8190597771023304,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.8396342451874368,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.8582492401215807,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.8749047619047621,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.8896008105369809,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.9023373860182372,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.9140942249240123,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.9248713272543061,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.9336889564336374,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.9415268490374874,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.9483850050658562,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.9542634245187438,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.95916210739615,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.9630810536980751,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.9670000000000001,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.9700000000000001,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.9730000000000001,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.9760000000000001,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.9790000000000001,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.9820000000000001,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.9880000000000001,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.9910000000000001,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.9940000000000001,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 37.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 38.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 38.5,
+    "zero_point": null
+   },
+   "question_id": 47020,
+   "reasoning": "**(a) Time left:** About 33 days. The question resolves on the platform's display on or after January 1, 2027, which leaves roughly four or five weekly updates.\n\n**(b) If nothing changed:** The late-November index still shows some regions at level 4, \"very dry\". Examples are the Eastern Central Plateau, Oberes Emmental and Alpstein. Most others appear to have eased after the October and November rain, and the bulletin says acute drought is over. A frozen snapshot would probably show roughly 3\u201310 of 38 regions as very or extremely dry.\n\n**(c) If the current trend continued:** The trend is easing, because October and November rain has reduced the acute indicators. Against that, the accumulated deficit is still very large and little precipitation is forecast for the next week. Continued easing points to 0\u20135 regions by January 1.\n\n**(d) Experts and markets:** There is no market. The bulletin says acute drought is over but the deficit is partly large. NAQUA expects the groundwater deficit not to be made up by year-end. One seasonal outlook hints at a wet winter, possibly linked to El Ni\u00f1o. Overall this leans toward a low count, with persistent long-term deficits keeping some regions in the top classes.\n\n**(e) Low-outcome scenario:** A wet, mild December with frontal systems brings rain at low and mid elevations. Soil moisture and runoff recover, and the index shows 0 regions very or extremely dry.\n\n**(f) High-outcome scenario:** December is dominated by a persistent anticyclone, with fog on the plateau and almost no precipitation, as in December 2015. Low river flows and the long-term deficit push the index back up, to perhaps 15\u201325 regions very or extremely dry. Precipitation falling as snow at altitude, which does not recharge runoff, could add to this.\n\n**Uncertainty and resolution risk:** The regional tally itself was never confirmed from the platform. The resolver might also count the weekly hazard warnings, which use only levels 1, 2 and 4, rather than the index classes. Both widen the distribution.\n\nOutcome 0: 16%\nOutcome 1: 9%\nOutcome 2: 8%\nOutcome 3: 7%\nOutcome 4: 7%\nOutcome 5: 6%\nOutcome 6: 5.5%\nOutcome 7: 5%\nOutcome 8: 4.5%\nOutcome 9: 4%\nOutcome 10: 3.5%\nOutcome 11: 3%\nOutcome 12: 2.7%\nOutcome 13: 2.4%\nOutcome 14: 2.1%\nOutcome 15: 1.9%\nOutcome 16: 1.7%\nOutcome 17: 1.5%\nOutcome 18: 1.3%\nOutcome 19: 1.2%\nOutcome 20: 1.1%\nOutcome 21: 0.9%\nOutcome 22: 0.8%\nOutcome 23: 0.7%\nOutcome 24: 0.6%\nOutcome 25: 0.5%\nOutcome 26: 0.4%\nOutcome 27: 0.4%\nOutcome 28: 0.3%\nOutcome 29: 0.3%\nOutcome 30: 0.3%\nOutcome 31: 0.2%\nOutcome 32: 0.2%\nOutcome 33: 0.2%\nOutcome 34: 0.1%\nOutcome 35: 0.1%\nOutcome 36: 0.1%\nOutcome 37: 0.1%\nOutcome 38: 0.1%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.089176,
+    0.148713,
+    0.208249,
+    0.265316,
+    0.317442,
+    0.369568,
+    0.416755,
+    0.463941,
+    0.506188,
+    0.548434,
+    0.585741,
+    0.623047,
+    0.655413,
+    0.68531,
+    0.715206,
+    0.740163,
+    0.765119,
+    0.787111,
+    0.807128,
+    0.827144,
+    0.845185,
+    0.861249,
+    0.876325,
+    0.890414,
+    0.903514,
+    0.915627,
+    0.926751,
+    0.936887,
+    0.947024,
+    0.956172,
+    0.964333,
+    0.971505,
+    0.97769,
+    0.982886,
+    0.987094,
+    0.990321,
+    0.993547,
+    0.996774,
+    1.0
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 40,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.08981818181818181,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.1496969696969697,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.20957575757575758,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.26695959595959595,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.31935353535353533,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.3717474747474747,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.4191515151515151,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.4665555555555555,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.508969696969697,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.5513838383838384,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.5888080808080809,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.6262323232323234,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.6586666666666668,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.6886060606060608,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.7185454545454547,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.7434949494949497,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.7684444444444446,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.7904000000000001,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.8103595959595961,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.830319191919192,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.8482828282828284,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.8642505050505052,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.8792202020202021,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.8931919191919193,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.9061656565656567,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.9181414141414143,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.929119191919192,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.93909898989899,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.949078787878788,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.9580606060606062,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.9660444444444446,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.9730303030303031,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.9790181818181819,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.9840080808080809,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.9880000000000001,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.9910000000000001,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.9940000000000001,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 37.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 38.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 38.5,
+    "zero_point": null
+   },
+   "question_id": 47020,
+   "reasoning": "**(a) Time left:** About 33 days remain. The count is set when Metaculus first accesses the platform on or after 2027-01-01, and the platform updates weekly.\n\n**(b) Outcome if nothing changed:** The last known state is late November. The bulletin says acute drought is over but deficits remain large. Some of the 38 regions are still at level 4 \"very dry\" (Eastern Central Plateau, Oberes Emmental, Alpstein). A mid-November map showed drought warnings across nearly all regions except western Switzerland and Ticino. Taken together, the count then is probably somewhere around 5 to 15, but I could not confirm it.\n\n**(c) Outcome if the current trend continued:** Autumn rain and the \"acute drought over\" headline point to a falling count. Winter precipitation would reduce it further. Continued drying through December would keep it elevated, though a return to the summer peak (33 of 38) is very unlikely.\n\n**(d) Expectations of experts and markets:** I found no market or expert forecast for the count. An early-November outlook suggested a wet winter, possibly linked to El Ni\u00f1o, which favors a lower count. The federal groundwater assessment says the 2026 deficit is unlikely to be fully made up by year-end, which favors some persistence.\n\n**(e) Low scenario:** December brings substantial rain and snow, and the weekly assessments downgrade nearly every region. Alternatively, the platform shows only hazard levels 1, 2 and 4, and the resolver counts differently. Either way the count would be 0 to 2.\n\n**(f) High scenario:** December is dry and anticyclonic, and the large accumulated deficit keeps most regions classed very or extremely dry. A method change could also relabel more regions. The count would then be 25 or more.\n\nOutcome 0: 9%\nOutcome 1: 6%\nOutcome 2: 6%\nOutcome 3: 5.75%\nOutcome 4: 5.25%\nOutcome 5: 5.25%\nOutcome 6: 4.75%\nOutcome 7: 4.75%\nOutcome 8: 4.25%\nOutcome 9: 4.25%\nOutcome 10: 3.75%\nOutcome 11: 3.75%\nOutcome 12: 3.25%\nOutcome 13: 3%\nOutcome 14: 3%\nOutcome 15: 2.5%\nOutcome 16: 2.5%\nOutcome 17: 2.2%\nOutcome 18: 2%\nOutcome 19: 2%\nOutcome 20: 1.8%\nOutcome 21: 1.6%\nOutcome 22: 1.5%\nOutcome 23: 1.4%\nOutcome 24: 1.3%\nOutcome 25: 1.2%\nOutcome 26: 1.1%\nOutcome 27: 1%\nOutcome 28: 1%\nOutcome 29: 0.9%\nOutcome 30: 0.8%\nOutcome 31: 0.7%\nOutcome 32: 0.6%\nOutcome 33: 0.5%\nOutcome 34: 0.4%\nOutcome 35: 0.3%\nOutcome 36: 0.3%\nOutcome 37: 0.2%\nOutcome 38: 0.2%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.072562,
+    0.125582,
+    0.178602,
+    0.231622,
+    0.284642,
+    0.337662,
+    0.390682,
+    0.443702,
+    0.491837,
+    0.539971,
+    0.58322,
+    0.626469,
+    0.664833,
+    0.699288,
+    0.728857,
+    0.758427,
+    0.783111,
+    0.807795,
+    0.827594,
+    0.847392,
+    0.867191,
+    0.882104,
+    0.897016,
+    0.908998,
+    0.92098,
+    0.931007,
+    0.941035,
+    0.949108,
+    0.957181,
+    0.9633,
+    0.969419,
+    0.974561,
+    0.979703,
+    0.983868,
+    0.987094,
+    0.990321,
+    0.993547,
+    0.996774,
+    1.0
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 40,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.07303607214428857,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.12633266533066131,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.17962925851703407,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.23292585170340682,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.28622244488977955,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.3395190380761523,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.39281563126252506,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.4461122244488978,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.4944739478957916,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.5428356713426854,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.5862625250501002,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.6296893787575151,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.6681813627254509,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.7027254509018036,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.7323346693386773,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.761943887775551,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.7866182364729458,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.8112925851703406,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.8310320641282565,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.8507715430861723,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.8705110220440881,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.885315631262525,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.9001202404809618,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.9119639278557113,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.9238076152304608,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.9336773547094187,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.9435470941883766,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.9514428857715429,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.9593386773547092,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.9652605210420839,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.9711823647294586,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.9761172344689376,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.9810521042084166,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.9849999999999998,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.9879999999999998,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.9909999999999998,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.9939999999999998,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.9969999999999998,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.9999999999999998,
+      "value": 38.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 38.5,
+    "zero_point": null
+   },
+   "question_id": 47020,
+   "reasoning": "**(a) Time left:** About 33 days remain. The count is read on or after January 1, 2027, and the platform updates weekly, so there are roughly 4 to 5 more updates before then.\n\n**(b) Outcome if nothing changed:** The last data point I have (late November) shows acute drought as over, but with a large accumulated deficit. A few regions are still at level 4 \"very dry\" (Eastern Central Plateau, Oberes Emmental, Alpstein). The platform's own tally was not found, so the baseline is probably somewhere in the range of 5 to 15 regions.\n\n**(c) Outcome if the current trend continued:** Rain in October and November has eased conditions, and cantons are lowering their hazard levels. Winter precipitation and snow, plus low evaporation, usually reduce drought indices further. The count would likely drift down to roughly 0 to 10.\n\n**(d) Expert and market expectations:** There are no markets. The seasonal outlook hints at a wet winter, possibly linked to El Ni\u00f1o, but that is only a forecast. The groundwater assessment says the 2026 deficit is unlikely to be fully made up by year-end, which supports some persistence.\n\n**(e) Low scenario:** December brings plenty of rain and snow. The platform reverts to levels 1 and 2 across Switzerland, or the resolver counts only the weekly hazard warnings (levels 1, 2 and 4). Either way the count is 0 to 2.\n\n**(f) High scenario:** December is very dry under persistent high pressure, and groundwater and low-flow deficits keep most regions in the top two classes. The count stays at 25 to 35, similar to the late-summer peak of 33 of 38.\n\nOutcome 0: 7.4%\nOutcome 1: 5.4%\nOutcome 2: 5.4%\nOutcome 3: 5.4%\nOutcome 4: 5.4%\nOutcome 5: 5.4%\nOutcome 6: 5.4%\nOutcome 7: 5.4%\nOutcome 8: 4.9%\nOutcome 9: 4.9%\nOutcome 10: 4.4%\nOutcome 11: 4.4%\nOutcome 12: 3.9%\nOutcome 13: 3.5%\nOutcome 14: 3%\nOutcome 15: 3%\nOutcome 16: 2.5%\nOutcome 17: 2.5%\nOutcome 18: 2%\nOutcome 19: 2%\nOutcome 20: 2%\nOutcome 21: 1.5%\nOutcome 22: 1.5%\nOutcome 23: 1.2%\nOutcome 24: 1.2%\nOutcome 25: 1%\nOutcome 26: 1%\nOutcome 27: 0.8%\nOutcome 28: 0.8%\nOutcome 29: 0.6%\nOutcome 30: 0.6%\nOutcome 31: 0.5%\nOutcome 32: 0.5%\nOutcome 33: 0.4%\nOutcome 34: 0.3%\nOutcome 35: 0.3%\nOutcome 36: 0.3%\nOutcome 37: 0.2%\nOutcome 38: 0.2%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.117862,
+    0.167121,
+    0.21638,
+    0.265639,
+    0.314898,
+    0.364157,
+    0.413416,
+    0.462675,
+    0.511934,
+    0.551392,
+    0.590851,
+    0.630309,
+    0.664867,
+    0.699425,
+    0.729083,
+    0.758741,
+    0.783499,
+    0.808257,
+    0.828114,
+    0.847971,
+    0.867829,
+    0.882786,
+    0.897743,
+    0.90976,
+    0.921777,
+    0.931834,
+    0.941891,
+    0.949988,
+    0.958085,
+    0.964221,
+    0.970358,
+    0.975515,
+    0.979691,
+    0.983868,
+    0.987094,
+    0.990321,
+    0.993547,
+    0.996774,
+    1.0
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 40,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.11879396984924623,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.16829145728643216,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.2177889447236181,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.267286432160804,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.3167839195979899,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.3662814070351758,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.4157788944723617,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.4652763819095476,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.5147738693467335,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.5543718592964823,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.593969849246231,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.6335678391959797,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.6682160804020099,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.70286432160804,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.7325628140703516,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.7622613065326632,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.7870100502512561,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.8117587939698491,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.8315577889447234,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.8513567839195978,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.8711557788944722,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.886005025125628,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.9008542713567838,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.9127336683417083,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.9246130653266329,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.9345125628140701,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.9444120603015074,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.9523316582914572,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.960251256281407,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.9661909547738693,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.9721306532663316,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.9770804020100502,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.9810402010050251,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.985,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.988,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.991,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.994,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.997,
+      "value": 37.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 38.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 38.5,
+    "zero_point": null
+   },
+   "question_id": 47020,
+   "reasoning": "(a) **Time left:** About 5 weeks. The question resolves on the platform's display when Metaculus first accesses it on or after January 1, 2027.\n\n(b) **If nothing changed:** In late November several regions still showed level 4, \"Very dry\" (Eastern Central Plateau, Oberes Emmental, Alpstein). On 15 November most of Switzerland outside western Switzerland and Ticino was still under some drought warning. Acute drought was declared over, though. My best guess for the current count of regions at level 4 or 5 is roughly 5 to 15 of the 38.\n\n(c) **If the current trend continued:** The trend is easing. October and November rain lowered cantonal hazard levels, and winter recharge usually brings soil moisture and runoff back toward normal. Two things work against fast recovery:\n- The long-timescale deficits (year-to-date precipitation, groundwater) are very large. NAQUA says they are unlikely to be made up by year-end.\n- The forecast showed no significant precipitation for the following week.\n\nOn balance, I expect a moderate number of regions to remain in the top two classes, concentrated in the north-eastern Plateau and the pre-Alps. My median is about 6 to 8.\n\n(d) **Experts and markets:** No market exists. Experts (FOEN, MeteoSwiss, NAQUA) say the acute drought is over but the deficit persists in places. One early-November seasonal outlook hinted at a possibly wet winter linked to El Ni\u00f1o.\n\n(e) **Unexpected low scenario:** A wet, mild December with repeated Atlantic fronts restores soil moisture and streamflow, so every region drops to \"dry\" or lower and the count is 0. A low count could also happen if the resolver reads the hazard-warning map (levels 1, 2 and 4) and treats it differently from the index classes.\n\n(f) **Unexpected high scenario:** A persistent December high-pressure block brings almost no precipitation, and the little that falls is snow at altitude. Multi-month indices then deteriorate again and 25 or more regions return to \"Very dry\" or \"Extremely dry.\"\n\nThe distribution below puts the most weight on the low single digits to low teens, with a meaningful chance of zero and a long tail toward 30 and above.\n\nOutcome 0: 12%\nOutcome 1: 5%\nOutcome 2: 5%\nOutcome 3: 5%\nOutcome 4: 5%\nOutcome 5: 5%\nOutcome 6: 5%\nOutcome 7: 5%\nOutcome 8: 5%\nOutcome 9: 4%\nOutcome 10: 4%\nOutcome 11: 4%\nOutcome 12: 3.5%\nOutcome 13: 3.5%\nOutcome 14: 3%\nOutcome 15: 3%\nOutcome 16: 2.5%\nOutcome 17: 2.5%\nOutcome 18: 2%\nOutcome 19: 2%\nOutcome 20: 2%\nOutcome 21: 1.5%\nOutcome 22: 1.5%\nOutcome 23: 1.2%\nOutcome 24: 1.2%\nOutcome 25: 1%\nOutcome 26: 1%\nOutcome 27: 0.8%\nOutcome 28: 0.8%\nOutcome 29: 0.6%\nOutcome 30: 0.6%\nOutcome 31: 0.5%\nOutcome 32: 0.4%\nOutcome 33: 0.4%\nOutcome 34: 0.3%\nOutcome 35: 0.3%\nOutcome 36: 0.2%\nOutcome 37: 0.2%\nOutcome 38: 0.3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.135384,
+    0.203205,
+    0.271025,
+    0.338846,
+    0.406666,
+    0.469661,
+    0.527829,
+    0.581172,
+    0.629688,
+    0.673378,
+    0.712243,
+    0.746281,
+    0.775494,
+    0.800845,
+    0.823301,
+    0.842862,
+    0.860492,
+    0.876191,
+    0.889961,
+    0.901799,
+    0.912673,
+    0.922581,
+    0.931525,
+    0.939503,
+    0.946515,
+    0.952563,
+    0.957645,
+    0.962728,
+    0.966845,
+    0.970962,
+    0.974189,
+    0.977415,
+    0.980642,
+    0.983868,
+    0.987094,
+    0.990321,
+    0.993547,
+    0.996774,
+    1.0
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 40,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.1364929859719439,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.20473947895791583,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.2729859719438878,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.34123246492985976,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.4094789579158317,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.47285070140280566,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.5313476953907816,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.5849699398797595,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.6337174348697395,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.6775901803607215,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.7165881763527054,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.7507114228456914,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.7799599198396794,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.805308617234469,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.8277324649298597,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.8472314629258517,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.8647805611222446,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.8803797595190381,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.8940290581162326,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.9057284569138278,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.9164529058116233,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.9262024048096194,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.9349769539078158,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.9427765531062126,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.9496012024048097,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.9554509018036074,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.9603256513026054,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.9652004008016034,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.9691002004008018,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.9730000000000002,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.9760000000000002,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.9790000000000002,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.9820000000000002,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.9850000000000002,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.9880000000000002,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.9910000000000002,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.9940000000000002,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.9970000000000002,
+      "value": 37.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 38.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 38.5,
+    "zero_point": null
+   },
+   "question_id": 47020,
+   "reasoning": "(a) **Time left:** The outcome is known about 33 days from now, when the platform is first accessed on or after January 1, 2027. That leaves roughly 4\u20135 weekly updates.\n\n(b) **If nothing changed:** In late November several regions were still at index level 4, \"very dry\". Examples include the Eastern Central Plateau, Oberes Emmental and Alpstein. A mid-November map showed most of Switzerland under drought warning except western Switzerland and Ticino. The bulletin, however, says acute drought is over. A plausible current count of very or extremely dry regions is about 4\u201312 of 38.\n\n(c) **If the current trend continued:** October and November rains have been easing conditions, and evaporation is low in winter. December precipitation usually lets soil moisture and streamflow indices recover. Snow also tends to mask drought signals. The trend points to a lower count, probably 0\u20138. The large accumulated deficit and the dry forecast for the next week argue against reaching zero quickly.\n\n(d) **Expectations of experts and markets:**\n- There is no market on this.\n- NAQUA expects the precipitation deficit will not be fully made up by year end, which points to persistent dryness in groundwater-sensitive regions.\n- Seasonal outlooks lean toward a wet winter, possibly linked to El Ni\u00f1o.\n- The cantons, such as St. Gallen, are lowering their hazard levels.\n\n(e) **Low-outcome scenario:** A wet, stormy December with heavy precipitation north of the Alps reclassifies every region to \"dry\" or better, giving 0. Alternatively, the resolver could read the hazard-warning layer (levels 1, 2 and 4) differently, or a platform redesign could show no regions in those classes.\n\n(f) **High-outcome scenario:** A persistent anticyclone brings a bone-dry December, which is common under winter high pressure. Combined with the record annual deficit, the index could slip back to very or extremely dry across the Plateau and the Alps, giving 15\u201330 regions.\n\nMy distribution has about 14% on zero, a median around 5, and a long right tail out to the low 30s to reflect the uncertainty about which layer the resolver reads.\n\nOutcome 0: 14%\nOutcome 1: 7%\nOutcome 2: 7%\nOutcome 3: 7%\nOutcome 4: 7%\nOutcome 5: 6.5%\nOutcome 6: 6%\nOutcome 7: 5.5%\nOutcome 8: 5%\nOutcome 9: 4.5%\nOutcome 10: 4%\nOutcome 11: 3.5%\nOutcome 12: 3%\nOutcome 13: 2.6%\nOutcome 14: 2.3%\nOutcome 15: 2%\nOutcome 16: 1.8%\nOutcome 17: 1.6%\nOutcome 18: 1.4%\nOutcome 19: 1.2%\nOutcome 20: 1.1%\nOutcome 21: 1%\nOutcome 22: 0.9%\nOutcome 23: 0.8%\nOutcome 24: 0.7%\nOutcome 25: 0.6%\nOutcome 26: 0.5%\nOutcome 27: 0.5%\nOutcome 28: 0.4%\nOutcome 29: 0.4%\nOutcome 30: 0.3%\nOutcome 31: 0.3%\nOutcome 32: 0.3%\nOutcome 33: 0.2%\nOutcome 34: 0.2%\nOutcome 35: 0.2%\nOutcome 36: 0.1%\nOutcome 37: 0.1%\nOutcome 38: 0.1%",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: Swiss drought platform, \"Very dry\" / \"Extremely dry\" region count for January 1, 2027**\n\n**Current state (latest I could find)**\n- The platform's drought page shows a situation dated until 11/22/2026 and was updated on 11/23/2026. Its bulletin headline says acute drought is over but the rain deficit remains partly large. The text also says the accumulated precipitation deficit since the start of the year is still very large, and that no significant precipitation is expected in the next week.\n- I could not find the current number of regions classified as Very dry or Extremely dry. The page text I retrieved shows only the legend (levels 4 and 5) and no tally. The unit of \"region\" is also unconfirmed.\n- A separate, older dataset is not the platform and is stale. The Alpine Drought Observatory (SPEI-3, cantons, as of 2026-05-29) lists 26 Swiss cantons. By my count from that list, 19 are Extremely dry and 7 are Very dry. Use it only as context.\n- Earlier 2026 readings were more severe. In July, the platform showed the majority of Switzerland under extremely dry conditions. On June 25 the government raised the drought alert for a large part of the country to the maximum level.\n- Groundwater: a preliminary NAQUA assessment reported on November 26, 2026 that the rainfall deficit recorded in 2026 is considerable in certain regions and is unlikely to be fully made up by the end of the year.\n\n**Classification ambiguity**\n- The platform legend shows level 4 as \"Very dry\" and level 5 as \"Extremely dry.\" A federal geodata note says levels 1 (no or minor risk), 2 (moderate risk) and 4 (high risk) are issued, and that levels 3 and 5 are not used for drought. Another outlet described level 4 as the highest-level drought warning (level 4/extremely dry). These descriptions conflict, so the mapping from warning level to the \"Very dry\"/\"Extremely dry\" labels is unclear.\n- The map is updated on a weekly cycle. The hazard level results from a weekly expert assessment of the current situation and the forecast produced by MeteoSwiss and FOEN.\n\n**Scheduled before the question closes**\n- I found no specific scheduled date for a classification change. Weekly updates are expected, and the last one I found was November 23.\n- The federal government adopted a heat and drought strategy on October 29, 2026. It says the platform will be further developed. I found no detail on whether this changes the classification method or its timing before January 1.\n\n**Base rates and history**\n- The platform has existed only since 2025, so there is no multi-year record of year-end classifications. Since 2025, the risk of drought has been included in the natural hazard warning system.\n- 2026 looks unusual. Between June and September, more than a third of monitoring stations recorded historically low levels, compared with less than a tenth during the heatwaves of 2018 and 2022.\n- I found no data on how often the platform shows widespread dry classifications in winter or on January 1.\n\n**Resolution if nothing changes**\n- The question resolves on the count shown when Metaculus first accesses the platform on or after January 1, 2027. There is no fixed value to read off now. The count depends on the weekly assessments through December and on the mapping question above.\n- If the current pattern persists, with a large accumulated deficit and little rain forecast, the count would stay above zero. I could not confirm the current number, so the baseline is unknown.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Correction first:** the unit is 38 regions, not cantons. The platform says the drought warnings are issued for 38 regions of Switzerland, so the 26-canton Alpine Drought Observatory list is the wrong unit.\n\n**1. Base rate**\n- The platform has run only since May 2025, when the federal government began warning of drought using a four-level index. That gives one prior winter and no year-end history.\n- Summer 2026 was extreme: the April\u2013September half-year was the driest since measurements began in 1864.\n- A Blick article (date not shown; roughly early August by its age) reported 20 regions extremely dry, 13 very dry, two dry and three slightly dry, which is 33 of 38 in the top two classes.\n- I found no winter counts for any year.\n\n**2. Primary source (not reached directly)**\nI could not retrieve the platform's own regional tally. Third-party pages that cite it show the index in late November. One gives the Eastern Central Plateau level 4 of 5: very dry for the week of 2\u20138 November. Two others give Oberes Emmental and Alpstein the same level for the week of 26 November (level 4 of 5: very dry). A 15 November map showed almost the entire rest of Switzerland under a drought warning, apart from western Switzerland and Ticino.\n\n**3. Strongest evidence against the first rundown's direction**\n- Rain has eased the situation. For St. Gallen canton, acute drought has weakened after the October and November rain, and the canton is lowering its hazard levels. This is cantonal, not the federal platform, but it points the same way.\n- The seasonal outlook may help. One early-November outlook suggested the winter may be wet, possibly because of a strong El Ni\u00f1o. This is a forecast, not evidence.\n- Classification risk: the platform says it is not currently possible to categorise more precisely than into hazard levels 1, 2 and 4. If the resolver counts hazard warnings rather than the index classes, the count could fall sharply. The question's wording points to the index classes.\n\n**Decided already?** No. The count is set on the day Metaculus first accesses the page in 2027. The index is calculated daily from measured data, while the hazard warning is a weekly expert call.\n\n**Could not find:** the platform's own current region count; any winter base rate; any scheduled method change before 1 January; and whether the October heat and drought strategy changes the classification.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-11-29T18:08:44.860311+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "How many Swiss regions will be classified as \"Very Dry\" or \"Extremely Dry\" according to the Swiss drought platform on January 1, 2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46763"
+}
