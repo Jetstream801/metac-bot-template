@@ -1,0 +1,209 @@
+{
+ "accessed_at": "2026-11-29T00:06:47.664567+00:00",
+ "close_time": "2026-11-29T03:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.182548,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.06526,
+   "in": 5890,
+   "out": 2085,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001099,
+   "in": 3494,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.009554,
+   "in": 1942,
+   "out": 567,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02438,
+   "in": 5890,
+   "out": 1260,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.002469,
+   "in": 19812,
+   "out": 973,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024783,
+   "in": 33532,
+   "out": 2859,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023896,
+   "in": 24869,
+   "out": 2818,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03014,
+   "in": 2945,
+   "out": 918,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000967,
+   "in": 2518,
+   "out": 1430,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-29T03:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-29T00:07:53.415508+00:00",
+ "num_forecasters": 139,
+ "open_time": "2026-11-29T00:00:00+00:00",
+ "post_id": 46760,
+ "prediction": 0.7202917699180628,
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47017,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.74,
+   "question_id": 47017,
+   "reasoning": "(a) About 32 days remain until January 1, 2027. Confirmation of the filing may come later, for example at a January earnings release or in an announcement of FDA acceptance.\n\n(b) The status quo is that no BLA has been submitted or announced as of Nov 29. Left unchanged, the question resolves No. The status quo here is weak, though, because management has repeatedly guided to a submission by year-end 2026.\n\n(c) No scenario: the companies slip into early 2027. Possible causes are CMC or manufacturing data packaging, FDA pre-submission discussions taking longer, or a rolling submission whose final portion lands in January. Another path to No is that the submission happens in late December but is not confirmed in a way the resolver accepts.\n\n(d) Yes scenario: Moderna and Merck complete the BLA in December, after the Breakthrough designation and the August topline and October ESMO data. They then announce it in a press release, or in a January earnings call or FDA acceptance notice that confirms a December submission.\n\nReasoning: Guidance was reiterated as recently as Nov 18, with the language \"fully filed by the end of this year.\" That is only about six weeks before year-end, so the company has good visibility into its own timeline. Companies that reiterate guidance this close to the deadline usually meet it, perhaps 75\u201385% of the time. Moderna also has a strong incentive to file on time, because it wants 2027 approval and revenue. The main risks are a slip of a few weeks and disclosure ambiguity. The question says \"before 2027,\" and the resolver may look at later confirmation of the submission date. A late-December filing might not be announced until the Q4 earnings release in February, but the resolver would probably still see it, since the question was likely written with the year-end guidance in mind. I discount slightly for slippage and disclosure risk.\n\nProbability: 74%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.77,
+   "question_id": 47017,
+   "reasoning": "(a) About 32 days remain until the window closes on Jan 1, 2027. Confirmation of a late-December submission might not come until January, so the resolution could be known somewhat later.\n\n(b) The status quo is that nothing has been filed or announced as of Nov 29. Management guidance is a BLA submission by end of 2026. If nothing changes, the question resolves No, because no submission has happened yet. If the companies simply follow through on their plan, it resolves Yes.\n\n(c) No scenario: The companies slip a few weeks. Examples are FDA pre-BLA meeting feedback, CMC or manufacturing data packaging, or the rolling-submission final module landing in January or February 2027. Alternatively, the submission occurs in late December but is only confirmed vaguely, or the resolver cannot verify the date. Moderna has a history of regulatory friction, including the refuse-to-file letter on the flu vaccine, which may make it cautious about filing completeness.\n\n(d) Yes scenario: The companies reiterated the year-end 2026 target as recently as Nov 18, only about six weeks before the deadline. The product has Breakthrough designation, and the data are strong (RFS HR 0.58). Both companies have commercial incentives, and Moderna especially needs the revenue. They submit in December, and a press release or the Q4 earnings report in February confirms a submission date before Jan 1.\n\nWeighing these: guidance reiterated this late is usually met, since companies tend to know their timeline by then. Some risk remains of slippage, and of the submission being announced as \"completed\" only in early 2027 with an ambiguous date. Most such confirmations state the month, which would be enough. I estimate about 75\u201380%.\n\nProbability: 77%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.75,
+   "question_id": 47017,
+   "reasoning": "(a) About one month remains (Nov 29, 2026 to Jan 1, 2027). The resolver may also need some time afterward to confirm the filing.\n\n(b) The status quo is that nothing has been filed or announced. That would mean No, since the question requires a completed submission before Jan 1, 2027. The companies have consistently guided to filing by year-end 2026, so the status quo trend points toward a filing.\n\n(c) No scenario: The companies slip into Q1 2027 because of manufacturing or CMC data packaging, or because they want to align with FDA. Alternatively, the filing is completed in late December but is not confirmed publicly until later, and the resolver rules it unconfirmed or the confirmation reveals a January date. Rolling submission completion could also slip a few weeks past year-end.\n\n(d) Yes scenario: The companies complete the BLA in December, as guided. They announce it, or confirm it in a January release or at the JPM conference (Jan 2027), saying it was submitted in December 2026. The Breakthrough designation and the strong Phase 3 data (RFS HR 0.58) support a smooth filing.\n\nReasoning: Guidance was reiterated on Nov 18, only about six weeks before the deadline. At that point management said they hoped to have it \"fully filed by the end of this year.\" That wording is fairly confident, and companies rarely reiterate a deadline this close if they expect to miss it. The data have been available since August, which gave about four months to prepare. Risks are the usual slippage, the \"hope\" language, and the possibility that confirmation comes late. The BLA's mid-2027 approval target requires a filing in 2026. Merck is also a partner with strong regulatory capacity. Moderna has an incentive to meet the date for investor credibility, though it has slipped before. The announcement risk is moderate: a filing in late December might only be confirmed in January, but a question resolver would likely accept a later confirmation that the filing happened in 2026.\n\nI estimate about 75%.\n\nProbability: 75%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.7,
+   "question_id": 47017,
+   "reasoning": "(a) **Time left:** The window closes January 1, 2027, about 33 days from now. Confirmation of a late-December filing could come later, for example at the J.P. Morgan conference in early January or in Q4 earnings, and the resolver may count that disclosure.\n\n(b) **Status quo:** No submission has been announced. Both companies have consistently guided to a BLA by year-end 2026, most recently on about November 18 at Jefferies, where management said \"fully filed by the end of this year.\" If that plan simply continues, the outcome is Yes.\n\n(c) **No scenario:** Something delays the final module into Q1 2027. The likeliest cause is the chemistry, manufacturing and controls (CMC) package for this individualized mRNA product, such as validating the Marlborough facility, or more back-and-forth with the FDA before submission. Alternatively, the submission happens but is never clearly confirmed as completed before January 1.\n\n(d) **Yes scenario:** The companies complete a rolling submission in December, likely using the Breakthrough designation. Merck or Moderna then announces it in late December or in early January, for example in Moderna's J.P. Morgan update.\n\n**Rationale:**\n- **For Yes:**\n  - The Phase 3 data are clean and were presented at ESMO (RFS hazard ratio 0.58).\n  - The guidance has been reiterated repeatedly and recently, only about six weeks before the deadline. Companies rarely restate a year-end target that late if they expect to miss it.\n  - Merck is an experienced, disciplined filer.\n- **For No:**\n  - Biotech filing timelines often slip.\n  - Moderna has had recent regulatory stumbles, including a Refusal-to-File letter on another product.\n  - Personalized neoantigen CMC is novel and complex.\n- **Disclosure risk:** There is some risk the filing goes unconfirmed, but both companies usually announce major submissions. Moderna in particular tends to list them at J.P. Morgan in January.\n\nOverall, I put the chance of meeting the guidance and having it confirmed at roughly 70%.\n\nProbability: 70%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.66,
+   "question_id": 47017,
+   "reasoning": "(a) **Time left:** The filing window closes in about 32 days, on December 31, 2026. Confirmation may come later, for example at JPM in mid-January 2027 or in Q4 earnings. Either source could still establish that the final portion went in before January 1.\n\n(b) **Status quo:** No submission has been announced so far. However, the status quo trajectory is explicit, repeated guidance for a full BLA filing by year-end 2026. If nothing changes in that plan, the outcome is Yes. If you read the status quo as \"nothing filed yet,\" the outcome is No.\n\n(c) **No scenario:** The complex personalized-manufacturing (CMC) module or Marlborough facility data take longer to assemble. The final rolling-submission portion slips into Q1 2027, and Moderna announces at JPM that the filing will be \"completed in early 2027.\" Alternatively, the filing completes in late December, but no confirmation clearly dates it before January 1.\n\n(d) **Yes scenario:** Merck and Moderna complete the rolling BLA under Breakthrough designation in mid-to-late December 2026. A press release, or Moderna's JPM update in January, confirms that the submission was completed in 2026.\n\n**Rationale:**\n- **Guidance strength:**\n  - The companies reiterated the target at Jefferies on November 18, only six weeks before the deadline, with wording to get the BLA \"fully filed by the end of this year.\"\n  - Late-stage reiterations that close to a deadline are usually reliable, because companies know their internal readiness.\n  - Both companies are strongly motivated to file on time. Moderna needs a non-COVID product win, and an early filing preserves a 2027 approval.\n- **Risks:**\n  - Moderna has a history of timeline slips and a prior Refusal-to-File letter.\n  - Individualized neoantigen therapy carries unusual CMC complexity.\n  - Disclosure is ambiguous: the question needs confirmation that the final portion was submitted.\n- **Estimate:** I put about a 70\u201375% chance on the filing actually being completed in 2026. I then discount modestly because confirmation might be delayed or vague.\n\nProbability: 66%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.72,
+   "question_id": 47017,
+   "reasoning": "**(a) Time left:** About one month. The submission window closes December 31, 2026. Confirmation may not arrive until early-to-mid January 2027, for example at the J.P. Morgan Healthcare Conference or in Q4/full-year results. Companies often disclose filings that way rather than on the day of submission.\n\n**(b) Status quo:** As of November 29, no submission has been announced. Taken literally, the status quo is No. But the companies' stated trajectory is Yes: they have repeatedly guided to a BLA filing by year-end 2026, most recently at Jefferies on about November 18 (\"fully filed by the end of this year\").\n\n**(c) No scenario:** The filing slips into early 2027. Likely causes are final CMC or manufacturing modules for the individualized product taking longer, or FDA pre-submission discussions moving the timeline. A second path is that the companies file in late December but disclose it only vaguely or late, so the resolver can't confirm a pre-2027 submission.\n\n**(d) Yes scenario:** Under Breakthrough designation, the companies complete a rolling BLA in December. Moderna or Merck then confirms it, either by press release or at JPM in January, stating the BLA was submitted in 2026.\n\n**Rationale:**\n- **Recent, specific guidance:** Guidance reiterated about six weeks before the deadline, with the phrase \"fully filed,\" is a strong signal. Companies rarely restate a year-end target that close to the date unless they are reasonably confident of meeting it.\n- **Strong data:** The Phase 3 data are clean (RFS hazard ratio 0.58, DMFS hazard ratio 0.62) and were already presented at ESMO. Breakthrough designation permits rolling submission, so much of the application is probably already in.\n- **Execution risk:** The main risks are manufacturing and CMC for a personalized neoantigen product. Moderna also has a history of timelines slipping and regulatory friction, including a prior refuse-to-file letter.\n- **Disclosure risk:** I put this at a modest 5\u201310%. Merck tends to announce FDA acceptance rather than submission, but Moderna usually gives pipeline updates at JPM, which would likely confirm the filing date.\n\nWeighing these, I estimate roughly an 80% chance the submission happens in 2026, discounted somewhat for confirmation and resolution risk.\n\nProbability: 72%",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: Moderna/Merck intismeran autogene BLA submission before 2027**\n\n**Current state (as of 2026-11-29)**\n- **Efficacy data:** The Phase 3 INTerpath-001 trial met its endpoints. In patients with completely resected stage IIB\u2013IV cutaneous melanoma, intismeran autogene combined with pembrolizumab produced statistically significant improvements in recurrence-free survival and in distant metastasis-free survival compared with pembrolizumab alone. The topline was announced August 19, 2026, per the development timeline on Drugs.com. Full data were presented at ESMO on October 24, 2026, with an ITT RFS hazard ratio of 0.58 and a DMFS hazard ratio of 0.62 (presented at ESMO on 24 Oct 2026).\n- **Filing status:** I found no announced submission. As of October 21, the companies have said they will engage regulators on filings, but no submission has been announced. A November 6 exhibit reportedly says the companies are working toward regulatory submissions and preparing for a potential commercial launch, subject to approval. I could not access the 10-Q or the companies' own press releases to confirm this directly.\n- **Stated target:** Guidance has been consistent. At the 2026 Analyst Day, Moderna is working with Merck to submit a regulatory filing with the FDA for intismeran autogene by year-end 2026. On the Q3 call, management said the companies were working toward a biologics license application submission in 2026, with potential approval in 2027. At the Jefferies conference on November 18, management reiterated the targeting a US biologics license application for its personalized cancer therapy intismeran by the end of 2026.\n- **Regulatory designation:** The product carries FDA Designation: Breakthrough Therapy - Melanoma, per the Ozmosi database. I did not verify this against an FDA source.\n- **Manufacturing:** One source notes that the Marlborough facility is slated to become the global supply base in 2027, subject to regulatory clearance.\n\n**Scheduled items before the question closes (Jan 1, 2027)**\n- No specific filing date has been disclosed. The only dated milestone is the year-end 2026 target.\n- Moderna's 2026 annual results are typically released in early year, after the window closes. I did not find a confirmed date for this.\n- Other milestones are outside the melanoma filing: a renal cell carcinoma interim analysis is possible within the next 12 months, and bladder cancer final results are expected in 2027.\n\n**Base rates and risks**\n- I did not run a search on how often companies hit year-end filing guidance. From general knowledge, biotech filing timelines often slip, and I have no company-specific count to quantify this.\n- Moderna has a recent regulatory setback. The 10-K describes a prior Refusal-to-File letter that led to an amended BLA for a different indication/pathway. The filing is not named as intismeran, and I could not confirm which product it concerns. Separately, the Q2 release refers to FDA on refiling the submission for its flu plus COVID combination vaccine.\n- Filing-timing risk: one analyst note argues that a submission toward the end of December 2026 could potentially push the regulatory decision into early 2028. This matters for approval timing, not for whether a submission counts. The question only asks about submission.\n- Resolution-verification risk: the question requires confirmation of submission. Companies often do not announce a BLA submission the day it occurs. If a filing happens in late December, confirmation might not come until a January earnings release or later. That could leave the resolution unclear or delayed, depending on how the resolver treats disclosure timing.\n\n**How it resolves if nothing changes**\n- Current guidance is a submission by end-2026. If the companies meet it and the submission is confirmed, the question resolves **Yes**.\n- If no submission occurs before January 1, 2027, or the submission is not confirmed by the resolver's deadline, it resolves **No**.\n- As of today, nothing has been filed or announced as filed. Both companies say they are working toward a 2026 filing, so the outcome depends on whether that holds through the final month.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Nothing I found shows the question is already decided. No submission or FDA acceptance has been reported, and the guidance still points to year-end 2026.\n\n**1. Base rate (weak)**\n- I found no count of how often companies meet year-end BLA guidance, so I cannot give a hit rate.\n- BioRadar tracks timing statements from 561 companies, with 5,146 statements in the last year. Its snapshot lists 20 pushed-back and 3 discontinued items. [10-1, 10-2] That is a list of misses, not a rate for filing guidance.\n- One comparable slip: DBV Technologies moved a BLA from first-half 2026 to Q3 2026. [10-2]\n- A general industry benchmark puts submission success at about 90%. [14-3] That measures whether a submission happens, not whether it lands on schedule.\n\n**2. Primary source (partly first-hand)**\n- Moderna's Jefferies transcript (about November 18) says the company hopes to get the BLA \"fully filed by the end of this year.\" [4-11] The same transcript also contains a \"year-end 2024\" line, which looks like a transcription error. [4-1]\n- Recent coverage (about 15\u201319 days old) repeats the year-end 2026 target. [1-3, 3-1]\n- The Form 10-Q and the November 6 Exhibit 99.1 name no BLA number. The November exhibit says the companies are working toward submissions. [6-4, 6-5] This comes from a third-party aggregator, not the SEC filing itself.\n- Medical Daily reports that the FDA review had not publicly begun as of its October coverage. [8-12]\n- I could not access the 10-Q, the 8-K, or a company press release directly.\n\n**3. Strongest evidence against a 2026 submission**\n- Timing: Moderna's own timelines have moved. The Jefferies comments pair the filing with potential approval in the second half of 2027. [4-1, 4-2] An analyst also notes a late-2027 decision is possible only if the filing comes early. [1-10]\n- Regulatory history: the 10-K describes a prior Refusal-to-File letter. The amended BLA was accepted with a PDUFA date of August 5, 2026. [5-1, 5-4] The product is not named in the excerpt I saw.\n- Refusal-to-file risk: CMC deficiencies account for about 40% of BLA refuse-to-file decisions. [16-1] This affects acceptance, not whether a submission is made, so it bears only weakly on this question.\n- Resolution timing: confirmation is needed by the resolver's deadline. A filing in late December could be disclosed only with a later earnings release. I found no source on how companies usually disclose such filings.\n\n**Could not find:** a year-end filing-guidance hit rate; the 10-Q and 8-K text; the company press releases; the FDA-side status of the Breakthrough designation; and the product behind the prior Refusal-to-File letter.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-29T00:07:18.835435+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46760"
+}
