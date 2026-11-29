@@ -372,13 +372,14 @@ class FallTemplateBot2026(ForecastBot):
 
                 The forecast: {str(forecast_log.to_jsonable(prediction) if not hasattr(prediction, "declared_percentiles") else [(round(p.percentile, 3), p.value) for p in prediction.declared_percentiles][:: max(1, len(prediction.declared_percentiles) // 12)])[:1500]}
 
-                One forecaster's reasoning:
+                One forecaster's reasoning (the forecast above combines {max(len(reasons), 1)} forecasters, so it
+                need not equal this one's final number: a different number is NOT a problem and is never a UNITS flag):
                 {(reasons[0] if reasons else "")[:3500]}
 
                 Reply with one line for each real problem, in exactly this form, or the single word OK:
                 FLAG ALREADY_RESOLVED: the research shows the outcome is already decided and the forecast does not reflect it
                 FLAG DATE: a date or deadline was misread (wrong window, wrong year, time left miscounted)
-                FLAG UNITS: the forecast is in the wrong units or scale
+                FLAG UNITS: the forecast is in the wrong units or scale (a percentage given as a fraction of 1 is the same number, not a problem)
                 FLAG BOUNDS: probability sits on values the criteria or the bounds make impossible
                 FLAG CRITERIA: the reasoning answers a different question from the one the criteria ask
                 FLAG IMPOSSIBLE_OPTION: an option that can no longer happen has substantial probability
