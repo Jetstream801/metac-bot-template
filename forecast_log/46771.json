@@ -1,0 +1,209 @@
+{
+ "accessed_at": "2026-11-29T15:06:00.947118+00:00",
+ "close_time": "2026-11-29T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.191222,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.062564,
+   "in": 6796,
+   "out": 1769,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000744,
+   "in": 3172,
+   "out": 854,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.010224,
+   "in": 2637,
+   "out": 495,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.023352,
+   "in": 6796,
+   "out": 976,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.002291,
+   "in": 18976,
+   "out": 787,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038265,
+   "in": 69247,
+   "out": 2681,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02479,
+   "in": 27998,
+   "out": 3980,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.028172,
+   "in": 3398,
+   "out": 729,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00082,
+   "in": 2181,
+   "out": 1204,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-29T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-29T15:07:09.454757+00:00",
+ "num_forecasters": 126,
+ "open_time": "2026-11-29T15:00:00+00:00",
+ "post_id": 46771,
+ "prediction": 0.06650627105276906,
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47028,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.07,
+   "question_id": 47028,
+   "reasoning": "(a) About 32 days remain, from 29 Nov to 31 Dec 2026.\n\n(b) The status quo is No. The VVD stays in the Jetten cabinet after the 16\u201317 November reset, and no formal exit is announced.\n\n(c) No scenario: the three parties keep governing with the promised structured agreements with parliament. The Eerste Kamer either handles the tax plan quietly, or the vote falls after 2026 or goes through without a trigger. The VVD complains and posts critical statements but stays in, because its ministers would lose their posts and a D66\u2013CDA rump could carry on without it.\n\n(d) Yes scenario: the Eerste Kamer vote or a new dispute over the wealth tax or budget agreements revives the conflict. Internal VVD pressure, including the poll showing about 60% of VVD voters want out, pushes Ye\u015filg\u00f6z to announce that all VVD ministers and state secretaries will leave. This would likely be a renewed crisis in December, when the budget and tax plan are being finalized.\n\nThe crisis was only resolved about two weeks ago, and the VVD chose to stay despite a very acute trigger. Trust is damaged, so another flare-up is possible. But the party has just shown it prefers to stay, and a month is short. The Eerste Kamer vote on the tax plan is likely in December, which is a risk point, though the VVD has already accepted that the plan goes there. I put the probability at about 7%.\n\nProbability: 7%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.06,
+   "question_id": 47028,
+   "reasoning": "(a) About 32 days remain, from 29 Nov to 31 Dec 2026, when the question closes.\n\n(b) The status quo is No. The cabinet stays in place under the 16\u201317 November reset, and the VVD makes no formal announcement that it is leaving.\n\n(c) No scenario: the VVD grumbles and votes against the tax plan in the Eerste Kamer (or the Senate vote slips into 2027). It stays in the cabinet because its ministers would lose their posts, D66 and CDA could carry on without it, and Ye\u015filg\u00f6z has just said national interest outweighs the easier option of leaving. Structured agreements with parliament ease the tension through the holiday recess.\n\n(d) Yes scenario: the Eerste Kamer vote or a further clash over the budget or tax plan breaks trust again. Pressure builds from VVD voters, 60% of whom want the party out according to one poll, and from poor polling numbers. Ye\u015filg\u00f6z then announces the VVD is leaving the cabinet and all VVD ministers and state secretaries resign.\n\nThe crisis has just been defused, which makes another one within a month less likely. A party that has just backed down after threatening to leave has less leverage and credibility for a second threat soon. The Senate timing is uncertain, and a Senate vote before the end of December on a 2027 tax plan is plausible. The VVD would then have another flashpoint, but the party has shown it prefers to stay. I put the chance of an exit at roughly 6%.\n\nProbability: 6%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.06,
+   "question_id": 47028,
+   "reasoning": "(a) About 32 days remain, from 29 November 2026 to 1 January 2027.\n\n(b) The status quo is No. The cabinet continues as a D66\u2013VVD\u2013CDA minority government after the 16\u201317 November reset, and the VVD has not announced a withdrawal.\n\n(c) No scenario: the tax plan goes to the Eerste Kamer and either passes or is delayed. The VVD grumbles but stays in, citing national interest, and the structured agreements with parliament keep the coalition together through the holiday recess. This is the most likely path, since the VVD just chose to stay after a crisis and said so publicly on 22 November.\n\n(d) Yes scenario: the Eerste Kamer vote or a new dispute reopens the rift, for example over the wealth tax, budget agreements, or a further breach of trust. Pressure from VVD voters, 60% of whom reportedly want an exit, builds. Ye\u015filg\u00f6z then announces that all VVD ministers and state secretaries will leave.\n\nReasoning: the crisis was resolved only two weeks ago, and a party that has just stepped back from the brink rarely walks out within weeks without a new trigger. The Senate vote on the tax plan is a possible trigger, but its timing is unclear and may fall after the window. The Christmas recess also lowers the chance of dramatic events. The cabinet is fragile, though, and the VVD has shown willingness to threaten an exit, so the risk is not negligible. I estimate about 6%.\n\nProbability: 6%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.08,
+   "question_id": 47028,
+   "reasoning": "(a) **Time left:** About 32 days, until 31 December 2026. The outcome becomes known the moment the VVD makes any formal announcement, or by default at year-end.\n\n(b) **Status quo:** No. On 16\u201317 November the three parties agreed to continue the minority cabinet. As of 22 November, Ye\u015filg\u00f6z was framing continuation as being in the national interest. No formal exit has been announced.\n\n(c) **No scenario:** The Eerste Kamer handles the 2027 tax plan in mid-December, as it usually does. The bill passes with the D66/CDA/left-centre majority, or is amended. The VVD protests loudly but stays in the cabinet through the holidays. Talks on \"structured agreements\" with parliament drag into 2027.\n\n(d) **Yes scenario:** One of several things provokes a formal break before Christmas:\n- the Senate vote,\n- a fresh D66/CDA deal with the opposition that sidelines the VVD again,\n- a damaging poll,\n- internal party revolt (one reported poll says about 60% of VVD voters want out).\n\nYe\u015filg\u00f6z then announces that the VVD ministers and state secretaries will leave.\n\n**Rationale:** The VVD just spent a week on the brink and chose to stay. It has publicly justified that choice on national-interest grounds. Leaving now would hand D66 and CDA a rump cabinet and strip the VVD of influence. Its leading figures, including Ye\u015filg\u00f6z, Heinen and Karremans, would also lose their posts. A reversal within weeks would look erratic.\n\nStill, trust is clearly damaged. The tax plan's passage through the Senate falls inside the window and is a real flashpoint. Dutch cabinets have recently collapsed through partner withdrawals, so this is not negligible. Given the short window and the fresh recommitment, the probability is low but meaningful.\n\nProbability: 8%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.06,
+   "question_id": 47028,
+   "reasoning": "(a) **Time left:** About 32 days, until December 31, 2026. The question closes at the end of the year.\n\n(b) **Status quo:** No withdrawal. On November 16 the VVD agreed to continue the D66\u2013VVD\u2013CDA minority cabinet. Its most recent stance (November 22) is that the national interest outweighs leaving, though it wants a change of course.\n\n(c) **No scenario:** The Eerste Kamer handles the 2027 tax plan in December, as it usually does before the Christmas recess. The VVD votes against the plan or grumbles, but stays in the cabinet. The new \"structured agreements\" with parliament keep relations going into the new year. Ye\u015filg\u00f6z keeps threatening without making a formal exit.\n\n(d) **Yes scenario:** A new trigger pushes the VVD out, for example:\n- the Senate vote,\n- new left-centre deals between D66/CDA and PRO/Volt on budget amendments, or\n- pressure from the VVD base (around 60% of VVD voters reportedly want out).\n\nYe\u015filg\u00f6z then announces that the VVD is withdrawing its ministers and state secretaries before December 31.\n\n**Rationale:**\n- **Recent behaviour points to staying.** The VVD went right to the edge two weeks ago and chose to stay, even after voting against its own cabinet's bill. That suggests it has already absorbed the main grievance, the wealth-tax amendment.\n- **Leaving is costly for the VVD.** Its leaders would lose their posts and its influence. D66 and CDA could carry on as a rump cabinet, which weakens any VVD threat.\n- **The window is short.** Only about a month remains, and the Christmas recess makes a formal exit less likely.\n- **Some tail risk remains.** The Senate vote is a fresh flashpoint, and trust is clearly damaged. Dutch cabinets have shown they can collapse abruptly, as with the Schoof cabinet in 2025.\n\nWeighing the strong status quo against that tail risk, I put the chance of a formal VVD withdrawal announcement before January 1 at roughly 6%.\n\nProbability: 6%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.07,
+   "question_id": 47028,
+   "reasoning": "(a) **Time left:** About 33 days, until 1 January 2027. The resolving window closes then.\n\n(b) **Status quo:** No. On 16\u201317 November the VVD agreed to continue the D66\u2013VVD\u2013CDA minority cabinet. As of 22 November its stated line is \"national interest over stepping out.\" No formal withdrawal has been announced.\n\n(c) **No scenario:** The Eerste Kamer handles the 2027 tax plan in mid-December, as it usually does before 1 January. The VVD votes against the plan or abstains, but its ministers stay on. The party presents its opposition as a substantive disagreement rather than a cabinet breaker, and talks on \"structured agreements\" with parliament drag into 2027. The cabinet limps along through the Christmas recess.\n\n(d) **Yes scenario:** The Senate passes the tax plan with the wealth-tax amendment, or D66 and CDA strike another deal with PRO and Volt that excludes the VVD. Grassroots pressure then pushes Ye\u015filg\u00f6z over the edge: about 60% of VVD voters reportedly want out, though that figure comes from a single poll reported secondhand. The VVD formally announces that all its ministers and state secretaries are leaving before 1 January.\n\n**Rationale:**\n- **The worst trigger has already been absorbed.** The VVD's sharpest moment was the lower-house vote on the amendment and the \"failed experiment\" remarks. After that it chose to stay.\n- **Staying is the stated position.** Ye\u015filg\u00f6z has publicly defined staying as acting in the national interest. Reversing within weeks would cost her credibility.\n- **Personal stakes favour staying.** Key VVD ministers, including Ye\u015filg\u00f6z, hold no Tweede Kamer seats and would lose their posts.\n- **Leaving gains little.** D66 and CDA could carry on as a rump cabinet, so the VVD would give up all its influence.\n- **The Senate vote is the main risk.** It is a foreseeable flashpoint, but the VVD's choice not to quit over the amendment in the lower house suggests it has already priced this in.\n- **Little time and the holidays both work against an exit.** The window is short and includes the Christmas period.\n- **Residual risk is real but modest.** This cabinet is fragile, Dutch coalitions do break, voters are pushing the VVD to leave, and an unexpected new clash is possible.\n\nProbability: 7%",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: Will the VVD announce withdrawal from the Dutch government before 1 January 2027?**\n\n**Current state (as of 29 Nov 2026)**\n- The cabinet is Jetten I, a D66\u2013VVD\u2013CDA minority government. Its coalition agreement was presented on 30 January 2026, and the 28 members were sworn in on 23 February 2026 (per the Wikipedia cabinet-formation summary). Dilan Ye\u015filg\u00f6z (VVD) is one of two deputy prime ministers.\n- The trigger was the 2027 tax plan. The plan passed the Tweede Kamer with only 76 seats, without VVD support. The VVD voted against its own cabinet's bill, and the party said it would vote against the whole bill if the amendment passed. The amendment was a deal between D66 and CDA with PRO and Volt on a wealth-tax increase, which the VVD opposed.\n- Crisis talks followed. On 13 November, Ye\u015filg\u00f6z called the cabinet a \"failed experiment\", and sources told the Telegraaf that she told Jetten and Van den Brink the VVD would not continue in the coalition in its current form. Despite this, after about seven hours of talks, it became clear the VVD would not leave the cabinet.\n- Talks continued over the weekend. On Monday 16 November, the three parties decided to continue their minority cabinet. They agreed to continue without adding a fourth coalition partner, despite Ye\u015filg\u00f6z's earlier call to expand the minority government. Jetten also said the coalition wants more structured agreements with parliament on budgets, taxation and financial decision-making.\n- The latest VVD position I found is from 22 November. Ye\u015filg\u00f6z said it would have been easier for the VVD to step out, but national interest weighed more. She also said D66 and CDA had damaged mutual trust. Reporting describes the VVD as wanting a substantive course correction rather than a cabinet break.\n- Internal pressure: one opinion piece citing an EenVandaag poll says 60 percent of VVD voters want the party to leave the Jetten cabinet. That is a single poll cited secondhand, so treat it with caution.\n\n**Scheduled before the question closes**\n- The tax plan still has to pass the Eerste Kamer (Senate). Jetten said the tax plan goes to the Eerste Kamer regardless, even though the VVD opposes it. I could not confirm the Senate date.\n- Structured budget agreements with parliament were promised but I found no dates for them.\n- I found no scheduled VVD congress, party vote, or formal cabinet decision in the window.\n\n**Base rates**\n- I did not find a source for base rates of coalition exits in the Netherlands. From general knowledge, the Dutch cabinet has collapsed several times in recent years through party withdrawals, such as the PVV's exit from the Schoof cabinet in 2025 and the NSC's and PVV's exits from the 2023\u201324 cabinet. Those are reference points, not a calculated rate.\n- Near-misses are common in this cabinet. The VVD has already threatened to leave, and the crisis was averted through talks rather than through a formal announcement.\n\n**Resolution if nothing changes**\n- The question resolves **No** unless the VVD formally announces it intends to withdraw from the government (all VVD ministers and state secretaries) before 1 January 2027. Threats, ultimatums, or a partial resignation would not count.\n- Status quo is continuation: the cabinet is in place with a reset agreed on 16\u201317 November, and no announced exit as of my latest source (22 November).\n\n**Gaps**\n- I found no news from 23\u201329 November, so I cannot confirm whether the VVD's position has changed since 22 November.\n- I could not find the Eerste Kamer vote date or any scheduled date for the structured budget talks.\n- I could not find a sourced base rate for Dutch coalition exits.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (partial):** I could not find a count of Dutch coalition exits. The Wikipedia cabinet list shows Balkenende I to IV, Rutte I to IV and Schoof, which is nine cabinets from 2002 to 2026, but it does not say how many ended through a party withdrawal. The first rundown's examples (PVV leaving Schoof in 2025, and the 2023\u201324 exits) are unverified by my searches.\n\n**Primary source:** I found no official VVD statement from 23\u201329 November. The latest first-hand VVD position is Ye\u015filg\u00f6z's interview of 22 November, reported by WNL. She said it would have been easier for the VVD to step out, but the national interest weighed more. The VVD's position is set out in press interviews, not a formal party decision.\n\n**Strongest evidence against an exit:**\n- Personal stakes: Ye\u015filg\u00f6z and the VVD ministers Eelco Heinen and Vincent Karremans have no seat in the Tweede Kamer and would lose their ministerial posts if the cabinet fell.\n- Cabinet survival without the VVD: commentary notes that D66 and CDA could continue as a smaller rump cabinet, while the VVD would lose all its influence.\n- Pattern: on 16 November the VVD voted against the bill but stayed in the cabinet, after Ye\u015filg\u00f6z had called the cabinet a failed experiment four days earlier.\n\n**Evidence for an exit (for balance):** A poll cited by Dagelijkse Standaard says 60 percent of VVD voters want the party to leave the Jetten cabinet if D66 and CDA keep their pact with PRO and Volt. A second article gives 59 percent for the same poll (see index 9-12), so the exact figure is unclear. Both are secondary reports of one poll.\n\n**Already decided?** Nothing I found shows that the question is decided. The 16 November agreement to continue is the status quo, but it is not a formal exit decision either way.\n\n**Could not find:**\n- Any news from 23\u201329 November, including whether the VVD changed its position.\n- The Eerste Kamer vote date on the tax plan.\n- Dates for structured budget talks with parliament.\n- A sourced base rate for Dutch coalition exits.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-11-29T15:06:40.291148+00:00",
+ "scheduled_resolution_time": "2027-01-01T17:00:00+00:00",
+ "status": "forecast",
+ "title": "Will VVD withdraw from the Dutch government before January 1, 2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46771"
+}
