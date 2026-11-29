@@ -1,0 +1,398 @@
+{
+ "accessed_at": "2026-11-29T06:13:57.628187+00:00",
+ "close_time": "2026-11-29T09:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.237068,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.075824,
+   "in": 5776,
+   "out": 2636,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001138,
+   "in": 3878,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.016604,
+   "in": 2002,
+   "out": 1260,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.035702,
+   "in": 5776,
+   "out": 2415,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.005558,
+   "in": 24066,
+   "out": 6304,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.039545,
+   "in": 69377,
+   "out": 5214,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024922,
+   "in": 27326,
+   "out": 4379,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037012,
+   "in": 2888,
+   "out": 1273,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000763,
+   "in": 2320,
+   "out": 1061,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-29T09:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-29T06:15:30.092071+00:00",
+ "num_forecasters": 271,
+ "open_time": "2026-11-29T06:00:00+00:00",
+ "post_id": 46762,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Lucas Pinheiro Braathen",
+    "probability": 0.24999999999999994
+   },
+   {
+    "option_name": "Marco Odermatt",
+    "probability": 0.5840000000000001
+   },
+   {
+    "option_name": "Lo\u00efc Meillard",
+    "probability": 0.04199999999999999
+   },
+   {
+    "option_name": "River Radamus",
+    "probability": 0.010999999999999998
+   },
+   {
+    "option_name": "Raphael Haaser",
+    "probability": 0.014999999999999996
+   },
+   {
+    "option_name": "Other",
+    "probability": 0.09799999999999996
+   }
+  ]
+ },
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47019,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Lucas Pinheiro Braathen",
+      "probability": 0.33
+     },
+     {
+      "option_name": "Marco Odermatt",
+      "probability": 0.44999999999999996
+     },
+     {
+      "option_name": "Lo\u00efc Meillard",
+      "probability": 0.05
+     },
+     {
+      "option_name": "River Radamus",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Raphael Haaser",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.15
+     }
+    ]
+   },
+   "question_id": 47019,
+   "reasoning": "(a) The question resolves on December 31, 2026, so about 32 days remain. The 2026-27 season has 43 men's events, and a good number of them fall in December.\n\n(b) If nothing changed, the status quo is unclear because the research is contradictory. The first rundown says Braathen leads with 200 points. It is full of errors, though: it mentions an \"Olympics report\" and a Levi men's slalom that is not on the usual calendar, and it says the Gurgl slalom was won by Haugan, which looks like a mix-up. The second pass says Braathen won the S\u00f6lden opener and Odermatt was third, one hundredth behind. That would be a GS in S\u00f6lden, and it fits the usual schedule. Winning gives 100 points and third gives 60. Braathen did also have a strong 2025-26 season, with 1,058 points.\n\nThe season started in S\u00f6lden in late October. Since then there has been a slalom in Gurgl or Levi, and Copper Mountain on Nov 28-29. Braathen's 200 points could come from a S\u00f6lden win (100) plus a Levi win (100), which is plausible. Odermatt likely scored heavily in the speed races, and Copper Mountain's super-G and GS suit him. By Dec 31 the calendar usually includes Beaver Creek (speed and GS), Val d'Is\u00e8re, Val Gardena or Gr\u00f6den, Alta Badia, and Bormio. That is a speed-heavy stretch that favors Odermatt, an all-rounder. Braathen scores in GS and slalom only, so he can lead early but typically falls behind once the speed events pile up.\n\nOdermatt is the favorite for the overall title, but the question is about the Dec 31 leader. If Braathen has a 100-point or larger lead, Odermatt will likely overtake him by the end of December, though not certainly. Lo\u00efc Meillard is a plausible leader as a consistent GS and slalom scorer. Other candidates include Haugan, Kristoffersen, No\u00ebl, von Allmen, Odermatt's speed teammates, and Marco Schwarz, all of which fall under Other. Radamus and Haaser are unlikely.\n\n(c) An unexpected outcome would be Braathen winning more slaloms and GS races in December, with Odermatt faltering through injury or illness. Another would be a speed specialist such as von Allmen or Kriechmayr leading after the speed races, which resolves as Other.\n\nOdermatt is around 45%, Braathen 33%, Meillard 5%, Other 15%, and the other two options 1% each.\n\nOption_A: 0.33\nOption_B: 0.45\nOption_C: 0.05\nOption_D: 0.01\nOption_E: 0.01\nOption_F: 0.15",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Lucas Pinheiro Braathen",
+      "probability": 0.29
+     },
+     {
+      "option_name": "Marco Odermatt",
+      "probability": 0.47
+     },
+     {
+      "option_name": "Lo\u00efc Meillard",
+      "probability": 0.05
+     },
+     {
+      "option_name": "River Radamus",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Raphael Haaser",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.17
+     }
+    ]
+   },
+   "question_id": 47019,
+   "reasoning": "**(a) Time left:** About 32 days remain, until the standings of 31 December 2026. In that time the men's circuit will run the Beaver Creek speed races, Val Gardena/Gr\u00f6den, Val d'Is\u00e8re, Alta Badia, Madonna di Campiglio and Bormio. That is roughly 10\u201312 more events.\n\n**(b) Status quo:** Lucas Pinheiro Braathen leads with 200 points after three events, according to the research assistant. That lead rests on a very small sample, and the assistant's account has some internal inconsistencies, so I give it only moderate weight.\n\n**(c) Unexpected outcome:** Odermatt has won the last five overall titles. He is usually very strong in the December speed races (Super-G, downhill) and the giant slaloms. A lead built on slaloms and one giant slalom is the sort that typically gets overtaken by then. Braathen, a slalom/GS specialist, would struggle to keep scoring in the downhill and Super-G events. Another route is a surprise from outside the listed names, such as Franjo von Allmen, Haugan, No\u00ebl, Kristoffersen or Rassat. These would resolve as Other. A big upset would come from Odermatt being injured, but injuries are rare.\n\n**Reasoning:** The status quo favors Braathen, but the leader at the end of November has not been a reliable predictor of the leader at year end. Odermatt's all-round points haul in December makes him the single most likely leader on 31 December. The fact that Odermatt's current total is unknown adds uncertainty. I keep a moderate probability on Braathen and a meaningful amount on Other.\n\nLucas Pinheiro Braathen: 0.29\nMarco Odermatt: 0.47\nLo\u00efc Meillard: 0.05\nRiver Radamus: 0.01\nRaphael Haaser: 0.01\nOther: 0.17",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Lucas Pinheiro Braathen",
+      "probability": 0.28
+     },
+     {
+      "option_name": "Marco Odermatt",
+      "probability": 0.41999999999999993
+     },
+     {
+      "option_name": "Lo\u00efc Meillard",
+      "probability": 0.06
+     },
+     {
+      "option_name": "River Radamus",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Raphael Haaser",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.18
+     }
+    ]
+   },
+   "question_id": 47019,
+   "reasoning": "**(a) Time left:** about 32 days. The question resolves on 31 December 2026, and the 2026-27 season runs to late March 2027.\n\n**(b) Status quo:** The first research pass has Braathen leading on 200 points after three events. The second pass casts doubt on that. The Gurgl result it cites came from an \"Olympics report\", which can't describe a November 2026 race, and Wikipedia credits the 2025-26 Gurgl slalom to Rassat, so the Haugan claim looks like a mix-up. I can't confirm Braathen's lead, and I don't know Odermatt's 2026-27 points. The two sources do agree that Braathen is a strong early contender. The option list also suggests Meillard, Radamus and Haaser were near the top early, probably from the opening giant slalom.\n\n**(c) Unexpected outcome:** A slalom or giant-slalom specialist builds a lead in the early technical races and keeps it through December. Braathen, Meillard or No\u00ebl could do this. Odermatt could also have a quiet start, or an injury or illness could remove him from contention. Alternatively, a speed specialist such as von Allmen or Kriechmayr could win several of the December downhills and super-Gs (Beaver Creek, Val Gardena, Bormio) and take the lead. That would resolve as Other.\n\n**Reasoning:** Odermatt has won five straight overall titles. December is heavy with speed events, where he scores in both speed and technical disciplines, and Braathen does not race speed. That makes Odermatt the most likely leader on 31 December. The early lead has changed hands often in recent seasons, though. The first report puts Braathen ahead now, and the status quo deserves weight. I therefore split most of the probability between Odermatt and Braathen. Meillard, Radamus and Haaser get small shares, and Other keeps a substantial share because of the many possible challengers.\n\nLucas Pinheiro Braathen: 0.28\nMarco Odermatt: 0.42\nLo\u00efc Meillard: 0.06\nRiver Radamus: 0.03\nRaphael Haaser: 0.03\nOther: 0.18",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Lucas Pinheiro Braathen",
+      "probability": 0.3
+     },
+     {
+      "option_name": "Marco Odermatt",
+      "probability": 0.5800000000000001
+     },
+     {
+      "option_name": "Lo\u00efc Meillard",
+      "probability": 0.04
+     },
+     {
+      "option_name": "River Radamus",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Raphael Haaser",
+      "probability": 0.015
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.06
+     }
+    ]
+   },
+   "question_id": 47019,
+   "reasoning": "(a) **Time left:** About 32 days, until the final standings on 31 December 2026. In that window the men's calendar is busy: Copper Mountain super-G and giant slalom (28\u201329 Nov), Beaver Creek speed and tech races, Val d'Is\u00e8re, Val Gardena and Alta Badia, and likely Madonna di Campiglio or Bormio. That is probably about 12\u201315 more men's races before the cutoff.\n\n(b) **Status quo:** Lucas Pinheiro Braathen leads with about 200 points. The sources disagree on how he got them. One says Levi, another says a S\u00f6lden win. Either way he is ahead of Odermatt, who finished third at S\u00f6lden (about 60 points) and skips slalom.\n\n(c) **Unexpected outcome:** Odermatt has an off December, through injury or speed races being cancelled by weather. Meanwhile a slalom and giant slalom specialist keeps scoring heavily in the tech races. That could be Haugan, Meillard or Kristoffersen, but more likely Braathen himself. Raphael Haaser or another all-rounder could also lead if both favourites falter.\n\n**Rationale:**\n- **Odermatt's December record:** He has won five straight overall titles. In most of those seasons he led or nearly led by Christmas, because December is packed with downhill, super-G and giant slalom, his three events.\n- **Odermatt's expected haul:** Even after a weaker start, he typically scores 500\u2013800 points over this stretch.\n- **Braathen's case:** He is in excellent form. He won the 2026 Olympic giant slalom gold, has recent World Cup wins, and finished second overall last season. December offers him several giant slaloms and slaloms. To stay ahead, he would need to keep winning or podiuming nearly every tech race while Odermatt also collects speed points.\n- **History of early leaders:** In recent seasons, early-season leaders have usually been overtaken by Odermatt before the new year.\n- **Status quo weighting:** The status quo deserves real weight, given Braathen's lead and form, but the structure of the calendar favours Odermatt.\n- **Other names:** Meillard is a tech all-rounder and an outside chance. Radamus is very unlikely. Haaser is a small chance as an all-rounder.\n\nOption_A: 0.30\nOption_B: 0.58\nOption_C: 0.04\nOption_D: 0.005\nOption_E: 0.015\nOption_F: 0.06",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Lucas Pinheiro Braathen",
+      "probability": 0.18
+     },
+     {
+      "option_name": "Marco Odermatt",
+      "probability": 0.73
+     },
+     {
+      "option_name": "Lo\u00efc Meillard",
+      "probability": 0.03
+     },
+     {
+      "option_name": "River Radamus",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Raphael Haaser",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.045
+     }
+    ]
+   },
+   "question_id": 47019,
+   "reasoning": "(a) **Time left:** About 32 days. The question resolves on the FIS standings after the last race on 31 December 2026. The main remaining events are probably Copper Mountain (28\u201329 Nov, results not yet confirmed), Beaver Creek speed races and GS, Val d'Is\u00e8re, Val Gardena, Alta Badia, a December slalom and Bormio around 28\u201329 December. That is likely 12\u201316 more men's races before the question closes.\n\n(b) **Status quo:** Lucas Pinheiro Braathen leads with 200 points. That total is consistent with wins at S\u00f6lden and Levi and no score at Gurgl. If nothing changed, he would resolve the question.\n\n(c) **Unexpected scenario:** Braathen keeps winning or podiuming in December GS and slalom while Odermatt is injured or underperforms in speed. Braathen then holds the lead through the Bormio races. Alternatively, an all-rounder strings together results while both stars falter, and \"Other\" leads. Candidates for that are Meillard (GS/SL plus some super-G) or a speed specialist such as Haaser or a Norwegian.\n\n**Rationale:**\n- December is heavily weighted toward GS and speed events, which are Odermatt's strengths. He enters nearly every race.\n- Braathen races only tech events, so he has roughly half as many chances to score.\n- Odermatt already appears to have about 60 points from his S\u00f6lden podium. With Copper Mountain and Beaver Creek, he typically overtakes early tech leaders by mid-December. He did this in both 2024-25 and 2025-26, when early leaders like Rassat faded.\n- A realistic projection by 31 December has Odermatt at roughly 800\u20131,000 points and Braathen at roughly 550\u2013750.\n- Braathen still has real upside, being in excellent form with two wins in three races. The main risk to Odermatt is injury or a speed slump.\n\nOption_A: 0.18\nOption_B: 0.73\nOption_C: 0.03\nOption_D: 0.005\nOption_E: 0.01\nOption_F: 0.045",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Lucas Pinheiro Braathen",
+      "probability": 0.16
+     },
+     {
+      "option_name": "Marco Odermatt",
+      "probability": 0.74
+     },
+     {
+      "option_name": "Lo\u00efc Meillard",
+      "probability": 0.03
+     },
+     {
+      "option_name": "River Radamus",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Raphael Haaser",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.055
+     }
+    ]
+   },
+   "question_id": 47019,
+   "reasoning": "(a) **Time left:** About 32 days. The question resolves on the standings as of 31 December 2026. Roughly 12\u201315 men's races remain before then: Copper Mountain super-G and GS, Beaver Creek speed races and GS, Val d'Is\u00e8re, Val Gardena, Alta Badia, the Madonna/Alta Badia slalom, and Bormio.\n\n(b) **Status quo:** Lucas Pinheiro Braathen leads with 200 points. The most plausible reading of the evidence is that he won S\u00f6lden and Levi and scored nothing at Gurgl. Marco Odermatt probably has about 60 points from third at S\u00f6lden.\n\n(c) **Unexpected scenario:** Odermatt gets injured or has a poor December. Braathen keeps winning and placing in the GS and slalom races at Beaver Creek, Val d'Is\u00e8re and Alta Badia, and holds the lead into the new year. Alternatively, a consistent all-rounder overtakes both: Lo\u00efc Meillard, or a speed specialist who dominates Val Gardena and Bormio.\n\n**Rationale:**\n- **December favours Odermatt.** Most December races are speed events or GS, which suit him. In each of his five title seasons he has led the overall standings by Christmas.\n- **Projected points to 31 December:**\n  - Odermatt: GS starts at about 70 points each and roughly 7\u20138 speed starts at about 60 each, plus his current points. That gives roughly 800\u2013900 by 31 December.\n  - Braathen: he only races GS and slalom, about 7 tech races. Even at a strong average of around 50 points per race, he reaches roughly 550\u2013600.\n- **Uncertainty:**\n  - The early-season data I have is noisy and partly unverified.\n  - Odermatt's health is a risk, though he is reported to be chasing a sixth straight title.\n  - Braathen is a genuine multi-event threat in GS and slalom.\n\n**Final probabilities:**\nOption_A: 0.16\nOption_B: 0.74\nOption_C: 0.03\nOption_D: 0.005\nOption_E: 0.01\nOption_F: 0.055",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: Men's FIS Alpine World Cup overall leader, 2026-27**\n\n**Current state (as of 29 Nov 2026)**\n- **Leader: Lucas Pinheiro Braathen (BRA), 200 points.** The FIS standings page, after Men's Slalom Gurgl (AUT) 22-11-2026 (3/43), lists him first overall with 200 points. The ski-db database independently gives the same figure: \"Men's World Cup leader 2026/27: Lucas Braathen Pinheiro, 200 points\".\n- **How he got there:** The opening slalom of the season in Levi in November produced the first World Cup victory ever for Brazil, by Braathen. He finished on the podium at Gurgl on 22 November only in the sense of being absent: the Olympics report headlines that Haugan claimed his seventh career World Cup slalom victory, with compatriot Eirik Hystad Solberg taking silver and Switzerland's Tanguy Nef completing the podium, and Braathen did not make the podium.\n- **Other contenders I found:**\n  - Timon Haugan (NOR) won Gurgl. He was 18th in Levi the week before. In the slalom standings he is first with 113 points, from 13 in Levi and 100 in Gurgl (Wikipedia 2027 slalom page).\n  - Cl\u00e9ment No\u00ebl (FRA) is second in the slalom standings with 104 points.\n  - Eirik Hystad Solberg (NOR) took second at Gurgl.\n- **Marco Odermatt (SUI):** He is the reigning champion. Season champion for the fifth straight time refers to 2025-26, and he finished that season on 1,626 points against Braathen's 1,058 (ski-db / skiracing). **I could not find his 2026-27 point total or whether he has raced this season**, so I cannot say where he currently ranks overall.\n- **Gap:** I could not confirm results from Copper Mountain on 28 and 29 November (a super-G and a giant slalom listed on the calendar). These could change the standings before the question closes.\n\n**Scheduled before 31 Dec 2026**\n- The season has 43 men's events in total (FIS page). Only three had been completed as of 22 November.\n- The Wikipedia calendar lists the 28 and 29 November Copper Mountain races, and the Beaver Creek speed races are listed for early December. The ski-db calendar snippet is ambiguous about exact dates, so I would treat early-December Beaver Creek dates as unconfirmed.\n- I did not retrieve a full list of December men's races. The Wikipedia pages I found cover the women's calendar for mid-December, not the men's.\n- Events after the question closes: Schladming slalom on 27 January 2027 and Saalbach downhill on 27 February 2027. The season final runs to 25 March 2027.\n\n**Base rates**\n- Odermatt has won the overall title five years running. Marcel Hirscher holds the record with eight.\n- Early leaders do not always hold on. In 2025-26, Paco Rassat came from 14th place on his second run to earn his first World Cup victory at Gurgl and took the overall lead, but Odermatt won the title.\n- In 2024-25, the overall lead after Gurgl was shared between Henrik Kristoffersen and Cl\u00e9ment No\u00ebl, and Odermatt again won the title (FIS/Wikipedia data).\n- So the leader at the end of November has not been a reliable predictor of the final champion in recent seasons.\n\n**If nothing changes**\n- The question resolves to whoever leads on 31 December 2026. On the current standings that is Lucas Pinheiro Braathen. Anyone other than the people the question lists would resolve as Other, and the list itself was not included in the question text I received.\n- The unresolved items that matter most are the 28 and 29 November results, the December men's calendar, and Odermatt's 2026-27 points.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** The first rundown's account of how Braathen got his 200 points conflicts with a source I found, so the leader is not settled. I did not reach the FIS page first-hand.\n\n**1. Base rate (partial).** I could not count how often the late-November or Christmas leader went on to win the title. What I found:\n- In 2025-26, Paco Rassat came from 14th place on his second run to earn his first World Cup victory at Gurgl, which gave him the overall lead. Odermatt won the title anyway.\n- In 2024-25, Odermatt returned him to the top of the leaderboard before Christmas, after the early lead had moved between others.\n- Odermatt is season champion for the fifth straight time for 2025-26.\n\nThese examples suggest early leaders often lose the title, but three seasons is not a base rate.\n\n**2. Primary source.** I did not retrieve the FIS standings page. I could not verify its current value or date, so the 200-point figure and the Gurgl result are unconfirmed by the primary source.\n\n**3. Evidence against the rundown's leader.**\n- A preview page published within the last day says Braathen secured a resounding victory in S\u00f6lden in the first race of the 2026-2027 winter season. That contradicts the rundown's claim that his lead came from Levi. The same page says Marco Odermatt completed the podium, finishing just one hundredth of a second behind his Swiss teammate. The wording is ambiguous, so I would treat Odermatt's 2026-27 points as unknown but possibly non-zero.\n- Copper Mountain 2026 is scheduled: Super-G on Sat 28.11 at 7:45 PM, GS on Sun 29.11 with first and second runs. I found no results for either race. The Copper Mountain results I found (Odermatt's super-G win) are from Thursday (27 November) 2025, so they should not be read as 2026 results.\n\n**Concerns with the first rundown.** Its Gurgl claim cites an \"Olympics report,\" which cannot describe a November 2026 race. Wikipedia lists the 2025-26 season's Gurgl slalom as Rassat's win, which makes the Haugan claim look like a mix-up. I could not verify the Gurgl result, Haugan's 113 points, or Braathen's 200 points.\n\n**Not decided.** The question has 43 events and no evidence it is decided. Nothing I found settles the leader.\n\n**Could not find:** FIS page values and dates; Odermatt's 2026-27 points or start record; Copper Mountain 2026 results; the December men's calendar; and a season-by-season count of Christmas leaders who won the title.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-11-29T06:14:47.427968+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Who will be ranked first in the Men's FIS Alpine Ski World Cup standings at the end of 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46762"
+}
