@@ -1,0 +1,2662 @@
+{
+ "accessed_at": "2026-11-29T03:09:56.167073+00:00",
+ "close_time": "2026-11-29T06:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.196018,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.068756,
+   "in": 5664,
+   "out": 2305,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001078,
+   "in": 3284,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.0115,
+   "in": 1965,
+   "out": 757,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.028748,
+   "in": 5664,
+   "out": 1742,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003954,
+   "in": 27496,
+   "out": 2411,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024919,
+   "in": 34426,
+   "out": 2952,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023625,
+   "in": 21667,
+   "out": 2917,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.032608,
+   "in": 2832,
+   "out": 1064,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00083,
+   "in": 2195,
+   "out": 1222,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-29T06:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-29T03:11:07.215230+00:00",
+ "num_forecasters": 201,
+ "open_time": "2026-11-29T03:00:00+00:00",
+ "post_id": 46761,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": -65.0
+   },
+   {
+    "percentile": 0.05164344128,
+    "value": -64.9
+   },
+   {
+    "percentile": 0.05288688254,
+    "value": -64.8
+   },
+   {
+    "percentile": 0.054130323800000005,
+    "value": -64.7
+   },
+   {
+    "percentile": 0.055373765080000005,
+    "value": -64.6
+   },
+   {
+    "percentile": 0.056617206360000005,
+    "value": -64.5
+   },
+   {
+    "percentile": 0.057860647620000004,
+    "value": -64.4
+   },
+   {
+    "percentile": 0.05910408888,
+    "value": -64.3
+   },
+   {
+    "percentile": 0.060347530159999996,
+    "value": -64.2
+   },
+   {
+    "percentile": 0.061590971419999994,
+    "value": -64.1
+   },
+   {
+    "percentile": 0.06283441270000001,
+    "value": -64.0
+   },
+   {
+    "percentile": 0.06407785398,
+    "value": -63.9
+   },
+   {
+    "percentile": 0.06532129524,
+    "value": -63.8
+   },
+   {
+    "percentile": 0.06656473649999999,
+    "value": -63.7
+   },
+   {
+    "percentile": 0.06780817778,
+    "value": -63.6
+   },
+   {
+    "percentile": 0.06905161906,
+    "value": -63.5
+   },
+   {
+    "percentile": 0.07029506029999999,
+    "value": -63.4
+   },
+   {
+    "percentile": 0.07153850158,
+    "value": -63.3
+   },
+   {
+    "percentile": 0.07278194285999999,
+    "value": -63.2
+   },
+   {
+    "percentile": 0.07402538414000001,
+    "value": -63.1
+   },
+   {
+    "percentile": 0.0752688254,
+    "value": -63.0
+   },
+   {
+    "percentile": 0.07651226666,
+    "value": -62.9
+   },
+   {
+    "percentile": 0.07775570794,
+    "value": -62.8
+   },
+   {
+    "percentile": 0.0789991492,
+    "value": -62.7
+   },
+   {
+    "percentile": 0.08024259048,
+    "value": -62.6
+   },
+   {
+    "percentile": 0.08148603174,
+    "value": -62.5
+   },
+   {
+    "percentile": 0.08272947302,
+    "value": -62.4
+   },
+   {
+    "percentile": 0.08397291428,
+    "value": -62.3
+   },
+   {
+    "percentile": 0.08521635556000001,
+    "value": -62.2
+   },
+   {
+    "percentile": 0.08645979684,
+    "value": -62.1
+   },
+   {
+    "percentile": 0.08770323808,
+    "value": -62.0
+   },
+   {
+    "percentile": 0.08894667936,
+    "value": -61.9
+   },
+   {
+    "percentile": 0.09019012064,
+    "value": -61.8
+   },
+   {
+    "percentile": 0.09143356192,
+    "value": -61.7
+   },
+   {
+    "percentile": 0.09267700316000001,
+    "value": -61.6
+   },
+   {
+    "percentile": 0.09392044444,
+    "value": -61.5
+   },
+   {
+    "percentile": 0.09577978181999999,
+    "value": -61.4
+   },
+   {
+    "percentile": 0.0976391192,
+    "value": -61.3
+   },
+   {
+    "percentile": 0.09949845657999999,
+    "value": -61.2
+   },
+   {
+    "percentile": 0.10135779394,
+    "value": -61.1
+   },
+   {
+    "percentile": 0.10321713132000002,
+    "value": -61.0
+   },
+   {
+    "percentile": 0.10616326867999999,
+    "value": -60.9
+   },
+   {
+    "percentile": 0.10910940606,
+    "value": -60.8
+   },
+   {
+    "percentile": 0.11205554341999999,
+    "value": -60.7
+   },
+   {
+    "percentile": 0.11500168079999999,
+    "value": -60.6
+   },
+   {
+    "percentile": 0.11794781818,
+    "value": -60.5
+   },
+   {
+    "percentile": 0.1214648,
+    "value": -60.4
+   },
+   {
+    "percentile": 0.12498178182,
+    "value": -60.3
+   },
+   {
+    "percentile": 0.12849876363999999,
+    "value": -60.2
+   },
+   {
+    "percentile": 0.13201574546,
+    "value": -60.1
+   },
+   {
+    "percentile": 0.13553272728,
+    "value": -60.0
+   },
+   {
+    "percentile": 0.1396425091,
+    "value": -59.9
+   },
+   {
+    "percentile": 0.14375229090000002,
+    "value": -59.8
+   },
+   {
+    "percentile": 0.14786207272000002,
+    "value": -59.7
+   },
+   {
+    "percentile": 0.15197185454,
+    "value": -59.6
+   },
+   {
+    "percentile": 0.15608163636,
+    "value": -59.5
+   },
+   {
+    "percentile": 0.16019141818,
+    "value": -59.4
+   },
+   {
+    "percentile": 0.1643012,
+    "value": -59.3
+   },
+   {
+    "percentile": 0.16892422858,
+    "value": -59.2
+   },
+   {
+    "percentile": 0.17354725714,
+    "value": -59.1
+   },
+   {
+    "percentile": 0.17817028572,
+    "value": -59.0
+   },
+   {
+    "percentile": 0.18279331428,
+    "value": -58.9
+   },
+   {
+    "percentile": 0.18741634286000003,
+    "value": -58.8
+   },
+   {
+    "percentile": 0.19203937142,
+    "value": -58.7
+   },
+   {
+    "percentile": 0.1966624,
+    "value": -58.6
+   },
+   {
+    "percentile": 0.20128542858,
+    "value": -58.5
+   },
+   {
+    "percentile": 0.20677413334,
+    "value": -58.4
+   },
+   {
+    "percentile": 0.21226283810000002,
+    "value": -58.3
+   },
+   {
+    "percentile": 0.21775154286,
+    "value": -58.2
+   },
+   {
+    "percentile": 0.22324024762,
+    "value": -58.1
+   },
+   {
+    "percentile": 0.22872895236000002,
+    "value": -58.0
+   },
+   {
+    "percentile": 0.23474459048000001,
+    "value": -57.9
+   },
+   {
+    "percentile": 0.24076022858000004,
+    "value": -57.8
+   },
+   {
+    "percentile": 0.24677586666,
+    "value": -57.7
+   },
+   {
+    "percentile": 0.25279150477999995,
+    "value": -57.6
+   },
+   {
+    "percentile": 0.25880714286,
+    "value": -57.5
+   },
+   {
+    "percentile": 0.2651615238,
+    "value": -57.4
+   },
+   {
+    "percentile": 0.27151590476,
+    "value": -57.3
+   },
+   {
+    "percentile": 0.27787028572,
+    "value": -57.2
+   },
+   {
+    "percentile": 0.28422466666,
+    "value": -57.1
+   },
+   {
+    "percentile": 0.29057904762,
+    "value": -57.0
+   },
+   {
+    "percentile": 0.29693342858,
+    "value": -56.9
+   },
+   {
+    "percentile": 0.30328780952,
+    "value": -56.8
+   },
+   {
+    "percentile": 0.30964219047999997,
+    "value": -56.7
+   },
+   {
+    "percentile": 0.31599657142,
+    "value": -56.6
+   },
+   {
+    "percentile": 0.32235095238,
+    "value": -56.5
+   },
+   {
+    "percentile": 0.32926990476,
+    "value": -56.4
+   },
+   {
+    "percentile": 0.33618885714,
+    "value": -56.3
+   },
+   {
+    "percentile": 0.34310780952,
+    "value": -56.2
+   },
+   {
+    "percentile": 0.35002676192,
+    "value": -56.1
+   },
+   {
+    "percentile": 0.35694571428,
+    "value": -56.0
+   },
+   {
+    "percentile": 0.36386466665999995,
+    "value": -55.9
+   },
+   {
+    "percentile": 0.37078361906,
+    "value": -55.8
+   },
+   {
+    "percentile": 0.37770257141999997,
+    "value": -55.7
+   },
+   {
+    "percentile": 0.3846215238,
+    "value": -55.6
+   },
+   {
+    "percentile": 0.3915404762,
+    "value": -55.5
+   },
+   {
+    "percentile": 0.39872289524000004,
+    "value": -55.4
+   },
+   {
+    "percentile": 0.40590531428,
+    "value": -55.3
+   },
+   {
+    "percentile": 0.41308773334,
+    "value": -55.2
+   },
+   {
+    "percentile": 0.42027015238,
+    "value": -55.1
+   },
+   {
+    "percentile": 0.4274525714199999,
+    "value": -55.0
+   },
+   {
+    "percentile": 0.43535011428,
+    "value": -54.9
+   },
+   {
+    "percentile": 0.44324765714,
+    "value": -54.8
+   },
+   {
+    "percentile": 0.4511452,
+    "value": -54.7
+   },
+   {
+    "percentile": 0.45904274286,
+    "value": -54.6
+   },
+   {
+    "percentile": 0.46694028572000007,
+    "value": -54.5
+   },
+   {
+    "percentile": 0.47432553227999996,
+    "value": -54.4
+   },
+   {
+    "percentile": 0.48171077881999996,
+    "value": -54.3
+   },
+   {
+    "percentile": 0.4890960254,
+    "value": -54.2
+   },
+   {
+    "percentile": 0.49648127196,
+    "value": -54.1
+   },
+   {
+    "percentile": 0.50386651852,
+    "value": -54.0
+   },
+   {
+    "percentile": 0.5117034222200001,
+    "value": -53.9
+   },
+   {
+    "percentile": 0.51954032592,
+    "value": -53.8
+   },
+   {
+    "percentile": 0.5273772296200001,
+    "value": -53.7
+   },
+   {
+    "percentile": 0.53521413334,
+    "value": -53.6
+   },
+   {
+    "percentile": 0.54305103704,
+    "value": -53.5
+   },
+   {
+    "percentile": 0.55088794074,
+    "value": -53.4
+   },
+   {
+    "percentile": 0.55872484444,
+    "value": -53.3
+   },
+   {
+    "percentile": 0.56656174814,
+    "value": -53.2
+   },
+   {
+    "percentile": 0.5743986518599999,
+    "value": -53.1
+   },
+   {
+    "percentile": 0.58223555556,
+    "value": -53.0
+   },
+   {
+    "percentile": 0.5898089926,
+    "value": -52.9
+   },
+   {
+    "percentile": 0.59738242962,
+    "value": -52.8
+   },
+   {
+    "percentile": 0.60495586666,
+    "value": -52.7
+   },
+   {
+    "percentile": 0.6125293037199999,
+    "value": -52.6
+   },
+   {
+    "percentile": 0.6201027407399999,
+    "value": -52.5
+   },
+   {
+    "percentile": 0.62714924446,
+    "value": -52.4
+   },
+   {
+    "percentile": 0.63419574814,
+    "value": -52.3
+   },
+   {
+    "percentile": 0.6412422518399999,
+    "value": -52.2
+   },
+   {
+    "percentile": 0.64828875556,
+    "value": -52.1
+   },
+   {
+    "percentile": 0.65533525926,
+    "value": -52.0
+   },
+   {
+    "percentile": 0.66238176296,
+    "value": -51.9
+   },
+   {
+    "percentile": 0.66942826668,
+    "value": -51.8
+   },
+   {
+    "percentile": 0.67580146666,
+    "value": -51.7
+   },
+   {
+    "percentile": 0.68217466666,
+    "value": -51.6
+   },
+   {
+    "percentile": 0.68854786668,
+    "value": -51.5
+   },
+   {
+    "percentile": 0.6946576,
+    "value": -51.4
+   },
+   {
+    "percentile": 0.70076733332,
+    "value": -51.3
+   },
+   {
+    "percentile": 0.7068770666799999,
+    "value": -51.2
+   },
+   {
+    "percentile": 0.7129868,
+    "value": -51.1
+   },
+   {
+    "percentile": 0.71909653332,
+    "value": -51.0
+   },
+   {
+    "percentile": 0.7252062666800001,
+    "value": -50.9
+   },
+   {
+    "percentile": 0.731316,
+    "value": -50.8
+   },
+   {
+    "percentile": 0.73742573332,
+    "value": -50.7
+   },
+   {
+    "percentile": 0.74353546668,
+    "value": -50.6
+   },
+   {
+    "percentile": 0.7496452,
+    "value": -50.5
+   },
+   {
+    "percentile": 0.75575493332,
+    "value": -50.4
+   },
+   {
+    "percentile": 0.76186466668,
+    "value": -50.3
+   },
+   {
+    "percentile": 0.7679744,
+    "value": -50.2
+   },
+   {
+    "percentile": 0.7740841333199999,
+    "value": -50.1
+   },
+   {
+    "percentile": 0.7801938666800001,
+    "value": -50.0
+   },
+   {
+    "percentile": 0.78577666666,
+    "value": -49.9
+   },
+   {
+    "percentile": 0.79135946666,
+    "value": -49.8
+   },
+   {
+    "percentile": 0.79694226668,
+    "value": -49.7
+   },
+   {
+    "percentile": 0.80252506666,
+    "value": -49.6
+   },
+   {
+    "percentile": 0.80810786666,
+    "value": -49.5
+   },
+   {
+    "percentile": 0.8125050666599998,
+    "value": -49.4
+   },
+   {
+    "percentile": 0.81690226668,
+    "value": -49.3
+   },
+   {
+    "percentile": 0.8207388340999999,
+    "value": -49.2
+   },
+   {
+    "percentile": 0.82457540154,
+    "value": -49.1
+   },
+   {
+    "percentile": 0.828411969,
+    "value": -49.0
+   },
+   {
+    "percentile": 0.8322485364200001,
+    "value": -48.9
+   },
+   {
+    "percentile": 0.83608510386,
+    "value": -48.8
+   },
+   {
+    "percentile": 0.83992167134,
+    "value": -48.7
+   },
+   {
+    "percentile": 0.8437582387600001,
+    "value": -48.6
+   },
+   {
+    "percentile": 0.8475948061999998,
+    "value": -48.5
+   },
+   {
+    "percentile": 0.8509044403200001,
+    "value": -48.400000000000006
+   },
+   {
+    "percentile": 0.85421407442,
+    "value": -48.3
+   },
+   {
+    "percentile": 0.8575237085199999,
+    "value": -48.2
+   },
+   {
+    "percentile": 0.86083334264,
+    "value": -48.1
+   },
+   {
+    "percentile": 0.8641429767400002,
+    "value": -48.0
+   },
+   {
+    "percentile": 0.86745261084,
+    "value": -47.9
+   },
+   {
+    "percentile": 0.8707622449600001,
+    "value": -47.8
+   },
+   {
+    "percentile": 0.87407187906,
+    "value": -47.7
+   },
+   {
+    "percentile": 0.8773815131799999,
+    "value": -47.6
+   },
+   {
+    "percentile": 0.8806911473,
+    "value": -47.5
+   },
+   {
+    "percentile": 0.8836055814000001,
+    "value": -47.4
+   },
+   {
+    "percentile": 0.8865200155,
+    "value": -47.3
+   },
+   {
+    "percentile": 0.8894344496200001,
+    "value": -47.2
+   },
+   {
+    "percentile": 0.8923488837200001,
+    "value": -47.1
+   },
+   {
+    "percentile": 0.8952633178200001,
+    "value": -47.0
+   },
+   {
+    "percentile": 0.8978813519400001,
+    "value": -46.9
+   },
+   {
+    "percentile": 0.9004993860400001,
+    "value": -46.8
+   },
+   {
+    "percentile": 0.9031174201400001,
+    "value": -46.7
+   },
+   {
+    "percentile": 0.9057354542799999,
+    "value": -46.599999999999994
+   },
+   {
+    "percentile": 0.9083534883799999,
+    "value": -46.5
+   },
+   {
+    "percentile": 0.91097152248,
+    "value": -46.4
+   },
+   {
+    "percentile": 0.9135895566000001,
+    "value": -46.3
+   },
+   {
+    "percentile": 0.9162075907,
+    "value": -46.2
+   },
+   {
+    "percentile": 0.9188256247999999,
+    "value": -46.1
+   },
+   {
+    "percentile": 0.92144365892,
+    "value": -46.0
+   },
+   {
+    "percentile": 0.9242592930200001,
+    "value": -45.900000000000006
+   },
+   {
+    "percentile": 0.92707492712,
+    "value": -45.8
+   },
+   {
+    "percentile": 0.92989056124,
+    "value": -45.7
+   },
+   {
+    "percentile": 0.9327061953400001,
+    "value": -45.6
+   },
+   {
+    "percentile": 0.9355218294600001,
+    "value": -45.5
+   },
+   {
+    "percentile": 0.9383374635800001,
+    "value": -45.4
+   },
+   {
+    "percentile": 0.94115309768,
+    "value": -45.3
+   },
+   {
+    "percentile": 0.9439687317800001,
+    "value": -45.2
+   },
+   {
+    "percentile": 0.9467843659000001,
+    "value": -45.1
+   },
+   {
+    "percentile": 0.9496,
+    "value": -45.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -65.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": -45.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.052074,
+  0.053352,
+  0.054631,
+  0.055909,
+  0.057188,
+  0.058466,
+  0.059745,
+  0.061023,
+  0.062302,
+  0.06358,
+  0.064859,
+  0.066137,
+  0.067416,
+  0.068694,
+  0.069973,
+  0.071252,
+  0.07253,
+  0.073809,
+  0.075087,
+  0.076366,
+  0.077644,
+  0.078923,
+  0.080201,
+  0.08148,
+  0.082758,
+  0.084037,
+  0.085315,
+  0.086594,
+  0.087872,
+  0.089151,
+  0.090429,
+  0.091708,
+  0.092986,
+  0.094265,
+  0.095543,
+  0.09743,
+  0.099317,
+  0.101204,
+  0.103092,
+  0.104979,
+  0.107939,
+  0.1109,
+  0.113861,
+  0.116822,
+  0.119782,
+  0.123307,
+  0.126832,
+  0.130357,
+  0.133882,
+  0.137406,
+  0.141517,
+  0.145627,
+  0.149738,
+  0.153848,
+  0.157959,
+  0.162069,
+  0.16618,
+  0.170797,
+  0.175415,
+  0.180032,
+  0.18465,
+  0.189267,
+  0.193885,
+  0.198502,
+  0.20312,
+  0.208593,
+  0.214066,
+  0.219539,
+  0.225011,
+  0.230484,
+  0.236478,
+  0.242471,
+  0.248465,
+  0.254458,
+  0.260451,
+  0.26678,
+  0.273108,
+  0.279436,
+  0.285764,
+  0.292092,
+  0.29842,
+  0.304748,
+  0.311076,
+  0.317405,
+  0.323733,
+  0.330619,
+  0.337505,
+  0.344391,
+  0.351276,
+  0.358162,
+  0.365048,
+  0.371934,
+  0.37882,
+  0.385706,
+  0.392592,
+  0.399738,
+  0.406884,
+  0.414031,
+  0.421177,
+  0.428323,
+  0.436176,
+  0.444029,
+  0.451881,
+  0.459734,
+  0.467587,
+  0.474934,
+  0.48228,
+  0.489627,
+  0.496973,
+  0.50432,
+  0.512113,
+  0.519906,
+  0.527699,
+  0.535492,
+  0.543284,
+  0.551077,
+  0.55887,
+  0.566663,
+  0.574456,
+  0.582249,
+  0.589781,
+  0.597314,
+  0.604846,
+  0.612379,
+  0.619912,
+  0.626923,
+  0.633935,
+  0.640947,
+  0.647959,
+  0.654971,
+  0.661983,
+  0.668995,
+  0.675342,
+  0.681689,
+  0.688035,
+  0.694122,
+  0.700208,
+  0.706295,
+  0.712381,
+  0.718467,
+  0.724554,
+  0.73064,
+  0.736727,
+  0.742813,
+  0.748899,
+  0.754986,
+  0.761072,
+  0.767159,
+  0.773245,
+  0.779332,
+  0.784897,
+  0.790463,
+  0.796029,
+  0.801595,
+  0.807161,
+  0.811555,
+  0.815949,
+  0.81979,
+  0.82363,
+  0.827471,
+  0.831312,
+  0.835152,
+  0.838993,
+  0.842833,
+  0.846674,
+  0.849994,
+  0.853314,
+  0.856633,
+  0.859953,
+  0.863273,
+  0.866593,
+  0.869913,
+  0.873233,
+  0.876553,
+  0.879873,
+  0.882802,
+  0.885732,
+  0.888661,
+  0.891591,
+  0.89452,
+  0.897157,
+  0.899793,
+  0.90243,
+  0.905067,
+  0.907703,
+  0.91034,
+  0.912976,
+  0.915613,
+  0.91825,
+  0.920886,
+  0.923718,
+  0.92655,
+  0.929382,
+  0.932214,
+  0.935046,
+  0.937877,
+  0.940709,
+  0.943541,
+  0.946373,
+  0.949205
+ ],
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47018,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.051548,
+    0.052696,
+    0.053843,
+    0.054991,
+    0.056139,
+    0.057287,
+    0.058434,
+    0.059582,
+    0.06073,
+    0.061878,
+    0.063026,
+    0.064173,
+    0.065321,
+    0.066469,
+    0.067617,
+    0.068764,
+    0.069912,
+    0.07106,
+    0.072208,
+    0.073356,
+    0.074503,
+    0.075651,
+    0.076799,
+    0.077947,
+    0.079094,
+    0.080242,
+    0.08139,
+    0.082538,
+    0.083686,
+    0.084833,
+    0.085981,
+    0.087129,
+    0.088277,
+    0.089424,
+    0.090572,
+    0.09172,
+    0.092868,
+    0.094016,
+    0.095163,
+    0.096311,
+    0.097459,
+    0.098607,
+    0.099754,
+    0.100902,
+    0.10205,
+    0.106052,
+    0.110054,
+    0.114056,
+    0.118058,
+    0.12206,
+    0.126062,
+    0.130064,
+    0.134066,
+    0.138068,
+    0.14207,
+    0.146072,
+    0.150074,
+    0.154076,
+    0.158078,
+    0.16208,
+    0.166082,
+    0.170084,
+    0.174086,
+    0.178088,
+    0.18209,
+    0.186092,
+    0.190094,
+    0.194096,
+    0.198098,
+    0.2021,
+    0.207796,
+    0.213491,
+    0.219187,
+    0.224883,
+    0.230579,
+    0.236274,
+    0.24197,
+    0.247666,
+    0.253361,
+    0.259057,
+    0.264753,
+    0.270449,
+    0.276144,
+    0.28184,
+    0.287536,
+    0.293231,
+    0.298927,
+    0.304623,
+    0.310319,
+    0.316014,
+    0.32171,
+    0.327406,
+    0.333101,
+    0.338797,
+    0.344493,
+    0.350189,
+    0.355884,
+    0.36158,
+    0.367276,
+    0.372971,
+    0.378667,
+    0.384363,
+    0.390059,
+    0.395754,
+    0.40145,
+    0.408087,
+    0.414723,
+    0.42136,
+    0.427997,
+    0.434633,
+    0.44127,
+    0.447907,
+    0.454543,
+    0.46118,
+    0.467817,
+    0.474453,
+    0.48109,
+    0.487727,
+    0.494363,
+    0.501,
+    0.507637,
+    0.514273,
+    0.52091,
+    0.527547,
+    0.534183,
+    0.54082,
+    0.547457,
+    0.554093,
+    0.56073,
+    0.567367,
+    0.574003,
+    0.58064,
+    0.587277,
+    0.593913,
+    0.60055,
+    0.606246,
+    0.611941,
+    0.617637,
+    0.623333,
+    0.629029,
+    0.634724,
+    0.64042,
+    0.646116,
+    0.651811,
+    0.657507,
+    0.663203,
+    0.668899,
+    0.674594,
+    0.68029,
+    0.685986,
+    0.691681,
+    0.697377,
+    0.703073,
+    0.708769,
+    0.714464,
+    0.72016,
+    0.725856,
+    0.731551,
+    0.737247,
+    0.742943,
+    0.748639,
+    0.754334,
+    0.76003,
+    0.765726,
+    0.771421,
+    0.777117,
+    0.782813,
+    0.788509,
+    0.794204,
+    0.7999,
+    0.803902,
+    0.807904,
+    0.811906,
+    0.815908,
+    0.81991,
+    0.823912,
+    0.827914,
+    0.831916,
+    0.835918,
+    0.83992,
+    0.843922,
+    0.847924,
+    0.851926,
+    0.855928,
+    0.85993,
+    0.863932,
+    0.867934,
+    0.871936,
+    0.875938,
+    0.87994,
+    0.883942,
+    0.887944,
+    0.891946,
+    0.895948,
+    0.89995,
+    0.90988,
+    0.91981,
+    0.92974,
+    0.93967,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -60.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -58.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -54.5
+     },
+     {
+      "percentile": 0.6,
+      "value": -51.5
+     },
+     {
+      "percentile": 0.8,
+      "value": -48.0
+     },
+     {
+      "percentile": 0.9,
+      "value": -45.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -65.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": -45.0,
+    "zero_point": null
+   },
+   "question_id": 47018,
+   "reasoning": "Summit, Greenland: lowest December 2026 temperature at the NOAA 2 m sensor\n\n(a) Time left: December 2026 runs for about 32 more days, and the archive data should be available in early January 2027. That is roughly 5 weeks until the outcome is known.\n\n(b) Outcome if nothing changed: the latest reading was about -23 \u00b0C in late November. That is mild for Summit and not informative for the December minimum. Climatology puts the December minimum at roughly -50 to -58 \u00b0C.\n\nMy recollection of past December minima at Summit (NOAA, 2 m, roughly):\n- Dec 2023: about -59 \u00b0C\n- Dec 2022: about -50 \u00b0C or lower\n- Other years: typically -45 to -58 \u00b0C\n\nMonthly minima in December are often around -50 to -55 \u00b0C. Clear, calm conditions with a strong surface inversion produce the extreme lows, and the NOAA sensor can read lower than other sources. The sensor is at about 2 m on a tower, though the question could use a different level, and the data may be hourly or minute-level. Minute data can give slightly lower minima than hourly averages.\n\n(c) Trend continuing: the late-November readings near -23 \u00b0C suggest a cloudy, mild pattern. December is likely to bring at least one clear, calm spell that drops temperatures to around -50 \u00b0C or lower. A mild December could have a minimum of only about -42 to -45 \u00b0C.\n\n(d) Experts and markets: no market exists. The question creator's range is -65 to -45 \u00b0C. A super El Ni\u00f1o winter may favor a weaker polar vortex and Greenland blocking, which usually means warmer conditions at Summit under southerly flow. The effect on Summit's minimum is uncertain.\n\n(e) Low scenario: a prolonged clear, calm anticyclonic period around the solstice produces a minimum of about -62 to -65 \u00b0C.\n\n(f) High scenario: persistent cloudy, maritime-influenced flow from blocking keeps the minimum above -45 \u00b0C, for example about -40 \u00b0C.\n\nMedian estimate is about -52 \u00b0C.\n\n\"\nPercentile 10: -60.5\nPercentile 20: -58\nPercentile 40: -54.5\nPercentile 60: -51.5\nPercentile 80: -48\nPercentile 90: -45.5\n\"",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051548,
+    0.052696,
+    0.053843,
+    0.054991,
+    0.056139,
+    0.057287,
+    0.058434,
+    0.059582,
+    0.06073,
+    0.061878,
+    0.063026,
+    0.064173,
+    0.065321,
+    0.066469,
+    0.067617,
+    0.068764,
+    0.069912,
+    0.07106,
+    0.072208,
+    0.073356,
+    0.074503,
+    0.075651,
+    0.076799,
+    0.077947,
+    0.079094,
+    0.080242,
+    0.08139,
+    0.082538,
+    0.083686,
+    0.084833,
+    0.085981,
+    0.087129,
+    0.088277,
+    0.089424,
+    0.090572,
+    0.09172,
+    0.092868,
+    0.094016,
+    0.095163,
+    0.096311,
+    0.097459,
+    0.098607,
+    0.099754,
+    0.100902,
+    0.10205,
+    0.106052,
+    0.110054,
+    0.114056,
+    0.118058,
+    0.12206,
+    0.126062,
+    0.130064,
+    0.134066,
+    0.138068,
+    0.14207,
+    0.146072,
+    0.150074,
+    0.154076,
+    0.158078,
+    0.16208,
+    0.166082,
+    0.170084,
+    0.174086,
+    0.178088,
+    0.18209,
+    0.186092,
+    0.190094,
+    0.194096,
+    0.198098,
+    0.2021,
+    0.208737,
+    0.215373,
+    0.22201,
+    0.228647,
+    0.235283,
+    0.24192,
+    0.248557,
+    0.255193,
+    0.26183,
+    0.268467,
+    0.275103,
+    0.28174,
+    0.288377,
+    0.295013,
+    0.30165,
+    0.308287,
+    0.314923,
+    0.32156,
+    0.328197,
+    0.334833,
+    0.34147,
+    0.348107,
+    0.354743,
+    0.36138,
+    0.368017,
+    0.374653,
+    0.38129,
+    0.387927,
+    0.394563,
+    0.4012,
+    0.409154,
+    0.417108,
+    0.425062,
+    0.433016,
+    0.44097,
+    0.448924,
+    0.456878,
+    0.464832,
+    0.472786,
+    0.48074,
+    0.488694,
+    0.496648,
+    0.504602,
+    0.512556,
+    0.52051,
+    0.528464,
+    0.536418,
+    0.544372,
+    0.552326,
+    0.56028,
+    0.568234,
+    0.576188,
+    0.584142,
+    0.592096,
+    0.60005,
+    0.606687,
+    0.613323,
+    0.61996,
+    0.626597,
+    0.633233,
+    0.63987,
+    0.646507,
+    0.653143,
+    0.65978,
+    0.666417,
+    0.673053,
+    0.67969,
+    0.686327,
+    0.692963,
+    0.6996,
+    0.706237,
+    0.712873,
+    0.71951,
+    0.726147,
+    0.732783,
+    0.73942,
+    0.746057,
+    0.752693,
+    0.75933,
+    0.765967,
+    0.772603,
+    0.77924,
+    0.785877,
+    0.792513,
+    0.79915,
+    0.802493,
+    0.805837,
+    0.80918,
+    0.812523,
+    0.815867,
+    0.81921,
+    0.822553,
+    0.825897,
+    0.82924,
+    0.832583,
+    0.835927,
+    0.83927,
+    0.842613,
+    0.845957,
+    0.8493,
+    0.852643,
+    0.855987,
+    0.85933,
+    0.862673,
+    0.866017,
+    0.86936,
+    0.872703,
+    0.876047,
+    0.87939,
+    0.882733,
+    0.886077,
+    0.88942,
+    0.892763,
+    0.896107,
+    0.89945,
+    0.902793,
+    0.906137,
+    0.90948,
+    0.912823,
+    0.916167,
+    0.91951,
+    0.922853,
+    0.926197,
+    0.92954,
+    0.932883,
+    0.936227,
+    0.93957,
+    0.942913,
+    0.946257,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -60.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -58.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -55.0
+     },
+     {
+      "percentile": 0.6,
+      "value": -52.5
+     },
+     {
+      "percentile": 0.8,
+      "value": -49.5
+     },
+     {
+      "percentile": 0.9,
+      "value": -46.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -65.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": -45.0,
+    "zero_point": null
+   },
+   "question_id": 47018,
+   "reasoning": "(a) The outcome is known once December 2026 ends on 31 December, and the NOAA archive may not be updated until early January 2027. That is about 1 month of observations still to come.\n\n(b) If nothing changed, the latest reading (-23 \u00b0C on 21 Nov) is far above winter extremes. Climatology suggests a December monthly minimum of roughly -50 to -57 \u00b0C. The sources I was given put typical winter minimums near -45 \u00b0C and recent cold extremes near -60 \u00b0C.\n\n(c) If the current trend continued, the late-November mild-to-moderate readings (-21 to -24 \u00b0C) would persist into early December. A clear, calm, cold spell later in the month would then set the minimum, probably in the low -50s \u00b0C.\n\n(d) No expert or market forecasts exist for this variable. The question creator's bounds put the likely range between -65 and -45 \u00b0C, and the research notes suggest a center near -53 \u00b0C. A strong El Ni\u00f1o has no clear link to Summit's extremes.\n\n(e) Low scenario: a persistent, strong high-pressure ridge over the Greenland ice sheet brings clear skies, a strong surface inversion and calm winds for several days. The minimum then falls to about -60 to -63 \u00b0C, near the cited December record.\n\n(f) High scenario: a mild, cloudy, stormy December with repeated warm-air intrusions from the Atlantic keeps the minimum around -42 to -46 \u00b0C. Sensor gaps or data-quality problems could also leave the recorded minimum unusually warm.\n\nPercentile 10: -60.5\nPercentile 20: -58.0\nPercentile 40: -55.0\nPercentile 60: -52.5\nPercentile 80: -49.5\nPercentile 90: -46.5",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051438,
+    0.052476,
+    0.053514,
+    0.054552,
+    0.05559,
+    0.056628,
+    0.057666,
+    0.058704,
+    0.059742,
+    0.06078,
+    0.061818,
+    0.062856,
+    0.063894,
+    0.064932,
+    0.06597,
+    0.067008,
+    0.068046,
+    0.069084,
+    0.070122,
+    0.07116,
+    0.072198,
+    0.073236,
+    0.074274,
+    0.075312,
+    0.07635,
+    0.077388,
+    0.078426,
+    0.079464,
+    0.080502,
+    0.08154,
+    0.082578,
+    0.083616,
+    0.084654,
+    0.085692,
+    0.08673,
+    0.087768,
+    0.088806,
+    0.089844,
+    0.090882,
+    0.09192,
+    0.092958,
+    0.093996,
+    0.095034,
+    0.096072,
+    0.09711,
+    0.098148,
+    0.099186,
+    0.100224,
+    0.101262,
+    0.1023,
+    0.106302,
+    0.110304,
+    0.114306,
+    0.118308,
+    0.12231,
+    0.126312,
+    0.130314,
+    0.134316,
+    0.138318,
+    0.14232,
+    0.146322,
+    0.150324,
+    0.154326,
+    0.158328,
+    0.16233,
+    0.166332,
+    0.170334,
+    0.174336,
+    0.178338,
+    0.18234,
+    0.186342,
+    0.190344,
+    0.194346,
+    0.198348,
+    0.20235,
+    0.208046,
+    0.213741,
+    0.219437,
+    0.225133,
+    0.230829,
+    0.236524,
+    0.24222,
+    0.247916,
+    0.253611,
+    0.259307,
+    0.265003,
+    0.270699,
+    0.276394,
+    0.28209,
+    0.287786,
+    0.293481,
+    0.299177,
+    0.304873,
+    0.310569,
+    0.316264,
+    0.32196,
+    0.327656,
+    0.333351,
+    0.339047,
+    0.344743,
+    0.350439,
+    0.356134,
+    0.36183,
+    0.367526,
+    0.373221,
+    0.378917,
+    0.384613,
+    0.390309,
+    0.396004,
+    0.4017,
+    0.409654,
+    0.417608,
+    0.425562,
+    0.433516,
+    0.44147,
+    0.449424,
+    0.457378,
+    0.465332,
+    0.473286,
+    0.48124,
+    0.489194,
+    0.497148,
+    0.505102,
+    0.513056,
+    0.52101,
+    0.528964,
+    0.536918,
+    0.544872,
+    0.552826,
+    0.56078,
+    0.568734,
+    0.576688,
+    0.584642,
+    0.592596,
+    0.60055,
+    0.607187,
+    0.613823,
+    0.62046,
+    0.627097,
+    0.633733,
+    0.64037,
+    0.647007,
+    0.653643,
+    0.66028,
+    0.666917,
+    0.673553,
+    0.68019,
+    0.686827,
+    0.693463,
+    0.7001,
+    0.706737,
+    0.713373,
+    0.72001,
+    0.726647,
+    0.733283,
+    0.73992,
+    0.746557,
+    0.753193,
+    0.75983,
+    0.766467,
+    0.773103,
+    0.77974,
+    0.786377,
+    0.793013,
+    0.79965,
+    0.803652,
+    0.807654,
+    0.811656,
+    0.815658,
+    0.81966,
+    0.823662,
+    0.827664,
+    0.831666,
+    0.835668,
+    0.83967,
+    0.843672,
+    0.847674,
+    0.851676,
+    0.855678,
+    0.85968,
+    0.863682,
+    0.867684,
+    0.871686,
+    0.875688,
+    0.87969,
+    0.883692,
+    0.887694,
+    0.891696,
+    0.895698,
+    0.8997,
+    0.90469,
+    0.90968,
+    0.91467,
+    0.91966,
+    0.92465,
+    0.92964,
+    0.93463,
+    0.93962,
+    0.94461,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -60.0
+     },
+     {
+      "percentile": 0.2,
+      "value": -57.5
+     },
+     {
+      "percentile": 0.4,
+      "value": -54.0
+     },
+     {
+      "percentile": 0.6,
+      "value": -51.5
+     },
+     {
+      "percentile": 0.8,
+      "value": -48.5
+     },
+     {
+      "percentile": 0.9,
+      "value": -46.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -65.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": -45.0,
+    "zero_point": null
+   },
+   "question_id": 47018,
+   "reasoning": "(a) The outcome is known when December 2026 ends, and the NOAA archive may not post it until early January 2027. That is about one month of observations plus a short publication lag.\n\n(b) If nothing changed, the latest NOAA reading was -23.15 \u00b0C on 21 Nov, which is mild for the season. Climatology points to a December minimum of roughly -50 to -55 \u00b0C.\n\n(c) If the current trend continued, a mild late November would suggest a somewhat warmer-than-typical start to December. The monthly minimum is set by a single cold, clear, calm spell, so it can sit well below typical daily lows.\n\n(d) I found no expert or market forecast for December 2026. The question creator's bounds are roughly -65 to -45 \u00b0C. Secondary sources give typical winter minima near -45 \u00b0C, December 2023 at about -59.8 \u00b0C, and a possible December record near -63 \u00b0C.\n\n(e) Low scenario: a strong, prolonged clear-sky, light-wind radiative cooling event under a stable ridge, with a minimum near -60 to -63 \u00b0C.\n\n(f) High scenario: a mild, cloudy, stormy December with frequent maritime air intrusions, so the minimum never goes below about -42 to -45 \u00b0C.\n\nBecause I could not find the NOAA December minimum history, I am centring on about -52 \u00b0C and keeping the interval wide.\n\n\"\nPercentile 10: -60.0\nPercentile 20: -57.5\nPercentile 40: -54.0\nPercentile 60: -51.5\nPercentile 80: -48.5\nPercentile 90: -46.0\n\"",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051685,
+    0.05297,
+    0.054255,
+    0.05554,
+    0.056825,
+    0.05811,
+    0.059395,
+    0.06068,
+    0.061965,
+    0.06325,
+    0.064535,
+    0.06582,
+    0.067105,
+    0.06839,
+    0.069675,
+    0.07096,
+    0.072245,
+    0.07353,
+    0.074815,
+    0.0761,
+    0.077385,
+    0.07867,
+    0.079955,
+    0.08124,
+    0.082525,
+    0.08381,
+    0.085095,
+    0.08638,
+    0.087665,
+    0.08895,
+    0.090235,
+    0.09152,
+    0.092805,
+    0.09409,
+    0.095375,
+    0.09666,
+    0.097945,
+    0.09923,
+    0.100515,
+    0.1018,
+    0.105802,
+    0.109804,
+    0.113806,
+    0.117808,
+    0.12181,
+    0.125812,
+    0.129814,
+    0.133816,
+    0.137818,
+    0.14182,
+    0.145822,
+    0.149824,
+    0.153826,
+    0.157828,
+    0.16183,
+    0.165832,
+    0.169834,
+    0.173836,
+    0.177838,
+    0.18184,
+    0.185842,
+    0.189844,
+    0.193846,
+    0.197848,
+    0.20185,
+    0.207546,
+    0.213241,
+    0.218937,
+    0.224633,
+    0.230329,
+    0.236024,
+    0.24172,
+    0.247416,
+    0.253111,
+    0.258807,
+    0.264503,
+    0.270199,
+    0.275894,
+    0.28159,
+    0.287286,
+    0.292981,
+    0.298677,
+    0.304373,
+    0.310069,
+    0.315764,
+    0.32146,
+    0.327156,
+    0.332851,
+    0.338547,
+    0.344243,
+    0.349939,
+    0.355634,
+    0.36133,
+    0.367026,
+    0.372721,
+    0.378417,
+    0.384113,
+    0.389809,
+    0.395504,
+    0.4012,
+    0.409154,
+    0.417108,
+    0.425062,
+    0.433016,
+    0.44097,
+    0.448924,
+    0.456878,
+    0.464832,
+    0.472786,
+    0.48074,
+    0.488694,
+    0.496648,
+    0.504602,
+    0.512556,
+    0.52051,
+    0.528464,
+    0.536418,
+    0.544372,
+    0.552326,
+    0.56028,
+    0.568234,
+    0.576188,
+    0.584142,
+    0.592096,
+    0.60005,
+    0.606687,
+    0.613323,
+    0.61996,
+    0.626597,
+    0.633233,
+    0.63987,
+    0.646507,
+    0.653143,
+    0.65978,
+    0.666417,
+    0.673053,
+    0.67969,
+    0.686327,
+    0.692963,
+    0.6996,
+    0.706237,
+    0.712873,
+    0.71951,
+    0.726147,
+    0.732783,
+    0.73942,
+    0.746057,
+    0.752693,
+    0.75933,
+    0.765967,
+    0.772603,
+    0.77924,
+    0.785877,
+    0.792513,
+    0.79915,
+    0.803152,
+    0.807154,
+    0.811156,
+    0.815158,
+    0.81916,
+    0.823162,
+    0.827164,
+    0.831166,
+    0.835168,
+    0.83917,
+    0.843172,
+    0.847174,
+    0.851176,
+    0.855178,
+    0.85918,
+    0.863182,
+    0.867184,
+    0.871186,
+    0.875188,
+    0.87919,
+    0.883192,
+    0.887194,
+    0.891196,
+    0.895198,
+    0.8992,
+    0.90172,
+    0.90424,
+    0.90676,
+    0.90928,
+    0.9118,
+    0.91432,
+    0.91684,
+    0.91936,
+    0.92188,
+    0.9244,
+    0.92692,
+    0.92944,
+    0.93196,
+    0.93448,
+    0.937,
+    0.93952,
+    0.94204,
+    0.94456,
+    0.94708,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -61.0
+     },
+     {
+      "percentile": 0.2,
+      "value": -58.5
+     },
+     {
+      "percentile": 0.4,
+      "value": -55.0
+     },
+     {
+      "percentile": 0.6,
+      "value": -52.5
+     },
+     {
+      "percentile": 0.8,
+      "value": -49.5
+     },
+     {
+      "percentile": 0.9,
+      "value": -47.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -65.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": -45.0,
+    "zero_point": null
+   },
+   "question_id": 47018,
+   "reasoning": "**(a) Time until the outcome is known:** December 2026 has not started yet (today is 29 Nov 2026). The month ends on 31 Dec, and NOAA usually posts the archive a few days to a few weeks after that. Resolution is likely in early to mid January 2027.\n\n**(b) Outcome if nothing changed:** No December 2026 forecast exists, so the best guide is climatology. My own recollection of the instrumental record (not from the research) is:\n- A December minimum at Summit is usually somewhere between about -48 and -58 \u00b0C.\n- Readings in the -60s \u00b0C occur in some winters, though more often in January to March.\n- The research notes a December reading of -59.8 \u00b0C in 2023 and a cited December record of -63.0 \u00b0C.\n\nOn that basis I put the median near -53 \u00b0C.\n\n**(c) Outcome if the current trend continued:** The only data point is late November at around -23 \u00b0C, which is fairly mild. A strong El Ni\u00f1o has only a weak and uncertain effect on central Greenland. It may slightly favour more blocking and warm-air intrusions, which would mean a somewhat warmer minimum. This nudges the distribution a little warmer, but not much.\n\n**(d) Expectations of experts and markets:**\n- The question creator expects a value between -65 and -45 \u00b0C.\n- The second research pass suggests typical winter minimums near -45 \u00b0C. That is probably too warm for a monthly extreme, because a month's lowest value usually falls well below the average daily minimum.\n- My central estimate is about -53 \u00b0C.\n\n**(e) Unexpected low scenario:** A long clear, calm stretch with a strong surface inversion over the ice-sheet summit, under a stable high-pressure system. Temperatures could reach -60 to -65 \u00b0C, approaching the cited December record of -63 \u00b0C.\n\n**(f) Unexpected high scenario:** Persistent blocking pulls in repeated warm, moist air with cloud cover all month, preventing strong radiative cooling. The minimum might then only reach about -42 to -46 \u00b0C. A sensor outage that misses the cold spells could also bias the recorded minimum warmer.\n\nPercentile 10: -61\nPercentile 20: -58.5\nPercentile 40: -55\nPercentile 60: -52.5\nPercentile 80: -49.5\nPercentile 90: -47",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051861,
+    0.053323,
+    0.054784,
+    0.056246,
+    0.057707,
+    0.059169,
+    0.06063,
+    0.062091,
+    0.063553,
+    0.065014,
+    0.066476,
+    0.067937,
+    0.069399,
+    0.07086,
+    0.072321,
+    0.073783,
+    0.075244,
+    0.076706,
+    0.078167,
+    0.079629,
+    0.08109,
+    0.082551,
+    0.084013,
+    0.085474,
+    0.086936,
+    0.088397,
+    0.089859,
+    0.09132,
+    0.092781,
+    0.094243,
+    0.095704,
+    0.097166,
+    0.098627,
+    0.100089,
+    0.10155,
+    0.106091,
+    0.110632,
+    0.115173,
+    0.119714,
+    0.124255,
+    0.128795,
+    0.133336,
+    0.137877,
+    0.142418,
+    0.146959,
+    0.1515,
+    0.156041,
+    0.160582,
+    0.165123,
+    0.169664,
+    0.174205,
+    0.178745,
+    0.183286,
+    0.187827,
+    0.192368,
+    0.196909,
+    0.20145,
+    0.208557,
+    0.215664,
+    0.222771,
+    0.229879,
+    0.236986,
+    0.244093,
+    0.2512,
+    0.258307,
+    0.265414,
+    0.272521,
+    0.279629,
+    0.286736,
+    0.293843,
+    0.30095,
+    0.308057,
+    0.315164,
+    0.322271,
+    0.329379,
+    0.336486,
+    0.343593,
+    0.3507,
+    0.357807,
+    0.364914,
+    0.372021,
+    0.379129,
+    0.386236,
+    0.393343,
+    0.40045,
+    0.41038,
+    0.42031,
+    0.43024,
+    0.44017,
+    0.4501,
+    0.46003,
+    0.46996,
+    0.47989,
+    0.48982,
+    0.49975,
+    0.50968,
+    0.51961,
+    0.52954,
+    0.53947,
+    0.5494,
+    0.55933,
+    0.56926,
+    0.57919,
+    0.58912,
+    0.59905,
+    0.606419,
+    0.613787,
+    0.621156,
+    0.628524,
+    0.635893,
+    0.643261,
+    0.65063,
+    0.657998,
+    0.665367,
+    0.672735,
+    0.680104,
+    0.687472,
+    0.694841,
+    0.702209,
+    0.709578,
+    0.716946,
+    0.724315,
+    0.731683,
+    0.739052,
+    0.74642,
+    0.753789,
+    0.761157,
+    0.768526,
+    0.775894,
+    0.783263,
+    0.790631,
+    0.798,
+    0.802002,
+    0.806004,
+    0.810006,
+    0.814008,
+    0.81801,
+    0.822012,
+    0.826014,
+    0.830016,
+    0.834018,
+    0.83802,
+    0.842022,
+    0.846024,
+    0.850026,
+    0.854028,
+    0.85803,
+    0.862032,
+    0.866034,
+    0.870036,
+    0.874038,
+    0.87804,
+    0.882042,
+    0.886044,
+    0.890046,
+    0.894048,
+    0.89805,
+    0.899249,
+    0.900448,
+    0.901647,
+    0.902845,
+    0.904044,
+    0.905243,
+    0.906442,
+    0.907641,
+    0.90884,
+    0.910038,
+    0.911237,
+    0.912436,
+    0.913635,
+    0.914834,
+    0.916033,
+    0.917231,
+    0.91843,
+    0.919629,
+    0.920828,
+    0.922027,
+    0.923226,
+    0.924424,
+    0.925623,
+    0.926822,
+    0.928021,
+    0.92922,
+    0.930419,
+    0.931617,
+    0.932816,
+    0.934015,
+    0.935214,
+    0.936413,
+    0.937612,
+    0.93881,
+    0.940009,
+    0.941208,
+    0.942407,
+    0.943606,
+    0.944805,
+    0.946003,
+    0.947202,
+    0.948401,
+    0.9496
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -61.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -59.3
+     },
+     {
+      "percentile": 0.4,
+      "value": -56.5
+     },
+     {
+      "percentile": 0.6,
+      "value": -54.5
+     },
+     {
+      "percentile": 0.8,
+      "value": -51.8
+     },
+     {
+      "percentile": 0.9,
+      "value": -49.3
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -65.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": -45.0,
+    "zero_point": null
+   },
+   "question_id": 47018,
+   "reasoning": "**(a) Time until the outcome is known.** December runs 1\u201331 Dec 2026. The NOAA archive usually reflects the month within days to a few weeks after it ends, so resolution should be possible in early-to-mid January 2027, about 5\u20137 weeks from now.\n\n**(b) Outcome if nothing changed.** There is no December data yet, so this defaults to climatology.\n- Summit's December mean is roughly \u221238 to \u221242 \u00b0C.\n- A single cold, calm, clear-sky night with a strong surface inversion typically drives the 2 m sensor 12\u201318 \u00b0C below the monthly mean.\n- That puts a typical December minimum in the mid \u221250s \u00b0C.\n\n**(c) Outcome if the current trend continued.** Late November readings near \u221223 \u00b0C are mild, but early-season warmth says little about the single coldest hour of December. A strong El Ni\u00f1o has only a weak and uncertain link to the central Greenland ice sheet. If anything, the frequent blocking and moisture intrusions of recent years lean slightly warm. The 2 m sensor sits in the coldest part of the inversion, which favours colder extremes than the 10 m or tower sensors would show.\n\n**(d) Expectations of experts and markets.**\n- There is no market and no December forecast yet.\n- The question creator's bounds are \u221265 to \u221245 \u00b0C.\n- Recent reported extremes are \u221259.8 \u00b0C in Dec 2023, and the cited December record for Summit is \u221263.0 \u00b0C.\n- The Klinck \u221269.6 \u00b0C reading is from a different station.\n- My central estimate is about \u221255.5 \u00b0C.\n\n**(e) Unexpected low scenario.** A persistent high-pressure ridge with clear skies and light winds over the ice sheet for several days around the solstice produces extreme radiative cooling. That would push the minimum to about \u221260 to \u221264 \u00b0C, possibly a new December record.\n\n**(f) Unexpected high scenario.** Repeated Atlantic cyclones and moisture intrusions keep the month cloudy and windy, so no strong inversion forms. The minimum would then only reach about \u221245 to \u221248 \u00b0C. A sensor gap during the coldest spell would have a similar warm-side effect.\n\nPercentile 10: -61.5\nPercentile 20: -59.3\nPercentile 40: -56.5\nPercentile 60: -54.5\nPercentile 80: -51.8\nPercentile 90: -49.3",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051685,
+    0.05297,
+    0.054255,
+    0.05554,
+    0.056825,
+    0.05811,
+    0.059395,
+    0.06068,
+    0.061965,
+    0.06325,
+    0.064535,
+    0.06582,
+    0.067105,
+    0.06839,
+    0.069675,
+    0.07096,
+    0.072245,
+    0.07353,
+    0.074815,
+    0.0761,
+    0.077385,
+    0.07867,
+    0.079955,
+    0.08124,
+    0.082525,
+    0.08381,
+    0.085095,
+    0.08638,
+    0.087665,
+    0.08895,
+    0.090235,
+    0.09152,
+    0.092805,
+    0.09409,
+    0.095375,
+    0.09666,
+    0.097945,
+    0.09923,
+    0.100515,
+    0.1018,
+    0.105802,
+    0.109804,
+    0.113806,
+    0.117808,
+    0.12181,
+    0.125812,
+    0.129814,
+    0.133816,
+    0.137818,
+    0.14182,
+    0.145822,
+    0.149824,
+    0.153826,
+    0.157828,
+    0.16183,
+    0.165832,
+    0.169834,
+    0.173836,
+    0.177838,
+    0.18184,
+    0.185842,
+    0.189844,
+    0.193846,
+    0.197848,
+    0.20185,
+    0.208487,
+    0.215123,
+    0.22176,
+    0.228397,
+    0.235033,
+    0.24167,
+    0.248307,
+    0.254943,
+    0.26158,
+    0.268217,
+    0.274853,
+    0.28149,
+    0.288127,
+    0.294763,
+    0.3014,
+    0.308037,
+    0.314673,
+    0.32131,
+    0.327947,
+    0.334583,
+    0.34122,
+    0.347857,
+    0.354493,
+    0.36113,
+    0.367767,
+    0.374403,
+    0.38104,
+    0.387677,
+    0.394313,
+    0.40095,
+    0.408904,
+    0.416858,
+    0.424812,
+    0.432766,
+    0.44072,
+    0.448674,
+    0.456628,
+    0.464582,
+    0.472536,
+    0.48049,
+    0.488444,
+    0.496398,
+    0.504352,
+    0.512306,
+    0.52026,
+    0.528214,
+    0.536168,
+    0.544122,
+    0.552076,
+    0.56003,
+    0.567984,
+    0.575938,
+    0.583892,
+    0.591846,
+    0.5998,
+    0.606437,
+    0.613073,
+    0.61971,
+    0.626347,
+    0.632983,
+    0.63962,
+    0.646257,
+    0.652893,
+    0.65953,
+    0.666167,
+    0.672803,
+    0.67944,
+    0.686077,
+    0.692713,
+    0.69935,
+    0.705987,
+    0.712623,
+    0.71926,
+    0.725897,
+    0.732533,
+    0.73917,
+    0.745807,
+    0.752443,
+    0.75908,
+    0.765717,
+    0.772353,
+    0.77899,
+    0.785627,
+    0.792263,
+    0.7989,
+    0.802902,
+    0.806904,
+    0.810906,
+    0.814908,
+    0.81891,
+    0.822912,
+    0.826914,
+    0.830916,
+    0.834918,
+    0.83892,
+    0.842922,
+    0.846924,
+    0.850926,
+    0.854928,
+    0.85893,
+    0.862932,
+    0.866934,
+    0.870936,
+    0.874938,
+    0.87894,
+    0.882942,
+    0.886944,
+    0.890946,
+    0.894948,
+    0.89895,
+    0.900976,
+    0.903002,
+    0.905028,
+    0.907054,
+    0.90908,
+    0.911106,
+    0.913132,
+    0.915158,
+    0.917184,
+    0.91921,
+    0.921236,
+    0.923262,
+    0.925288,
+    0.927314,
+    0.92934,
+    0.931366,
+    0.933392,
+    0.935418,
+    0.937444,
+    0.93947,
+    0.941496,
+    0.943522,
+    0.945548,
+    0.947574,
+    0.9496
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -61.0
+     },
+     {
+      "percentile": 0.2,
+      "value": -58.5
+     },
+     {
+      "percentile": 0.4,
+      "value": -55.5
+     },
+     {
+      "percentile": 0.6,
+      "value": -53.0
+     },
+     {
+      "percentile": 0.8,
+      "value": -50.0
+     },
+     {
+      "percentile": 0.9,
+      "value": -47.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -65.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": -45.0,
+    "zero_point": null
+   },
+   "question_id": 47018,
+   "reasoning": "(a) **Time until resolution:** December 2026 starts in 2 days and ends in about 32. The NOAA archive will likely post the full month in early or mid January 2027, so resolution is about 5\u20137 weeks away.\n\n(b) **Outcome if nothing changed:** The latest reading, about -23 \u00b0C on 21 Nov, says almost nothing about a December monthly minimum, so climatology is the main guide. I am working from recall and from the assistant's secondary sources, not from a NOAA record by year.\n- Summit's December mean is roughly -36 to -40 \u00b0C.\n- The mean daily minimum is around -44 to -46 \u00b0C.\n- A monthly absolute minimum typically falls 10\u201320 \u00b0C below the monthly mean, during a clear, calm spell with a strong surface inversion.\n- That puts a typical December minimum around -52 to -56 \u00b0C.\n- The cited December record is -63 \u00b0C. Dec 2023 reached -59.8 \u00b0C.\n\n(c) **Outcome if the current trend continued:** Late November has been fairly mild (around -21 to -24 \u00b0C forecasts). Arctic warming trends lean slightly warmer. A strong El Ni\u00f1o has little and uncertain influence on Greenland winter temperatures. My central estimate shifts only slightly warmer, to about -53 \u00b0C.\n\n(d) **Expert and market expectations:** There are no specific forecasts for December. The question creator expects a value between -65 and -45 \u00b0C, which matches climatology.\n\n(e) **Unexpected low scenario:** A persistent blocking high sits over the ice sheet and brings a week or more of clear, calm, dry weather. A deep inversion forms and the 2 m sensor drops below -60 \u00b0C, possibly near the record at about -63 to -65 \u00b0C.\n\n(f) **Unexpected high scenario:** Repeated North Atlantic cyclones and atmospheric rivers push warm, moist air and cloud onto the ice sheet all month, which prevents strong radiative cooling. The minimum then stays only around -45 to -47 \u00b0C. A data gap during the coldest spell could have the same warming effect on the recorded minimum.\n\nPercentile 10: -61\nPercentile 20: -58.5\nPercentile 40: -55.5\nPercentile 60: -53\nPercentile 80: -50\nPercentile 90: -47.5",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Summit, Greenland: lowest 2 m temperature, December 2026 (rundown for the forecaster)**\n\n**Current state (as of 29 Nov 2026)**\n- The NOAA Summit meteorology page showed a latest reading of -23.15 \u00b0C at 04:35 UTC on 21 Nov 2026. That is the only NOAA figure I found, and it is about eight days old. I could not retrieve the current reading. -23.15 \u00b0C Latest Conditions 2026-11-21 04:35:00 UTC\n- Third-party forecasts for late November are mixed. An AccuWeather snapshot from 21 Nov gave a current reading of -11 \u00b0F (about -24 \u00b0C) and forecast lows of about -21 to -24 \u00b0C for 26\u201327 Nov. Hi: -5\u00b0 Tonight: Cloudy and breezy with a flurry early, then an hour or two of snow, accumulating a coating to an inch Lo: -10\u00b0 A Met Office page shows forecast lows near -36 to -44 \u00b0C (feels-like values), but its date labels are unclear. I would not rely on either for December.\n- No December 2026 forecast is available yet. Summit's climate normals are the main guide.\n\n**Climatology and base rates**\n- Summit Camp's typical winter is very cold. One climate summary gives an average temperature of about -39 \u00b0C from December to February. The same source says the coldest days of the year, which can occur from December to March, drop to around -58/-60 \u00b0C. These are secondary sources, so treat them as approximate.\n- Recent December extremes at Summit Camp include -59.8 \u00b0C on 26 Dec 2023. That figure comes from a secondary report citing a climatologist, and it was described as the coldest Northern Hemisphere reading of that winter to that point. Summit Camp (Greenland) reached an impressive -59.8\u00b0C, thus surpassing Siberia with the lowest temperature recorded so far in the Northern Hemisphere this winter. The same report says Summit Camp recorded the first -50 \u00b0C in its climate history in 2022.\n- The all-time low that is often cited for this area is -69.6 \u00b0C, recorded on 22 Dec 1991 at the Klinck station. The WMO verified it in 2020. Klinck was a different automatic station at 3,105 m, not the current Summit facility at about 3,216 m. The World Meteorological Organization has recognized a temperature of -69.6\u00b0C at an automatic weather station in Greenland on 22 December 1991 as the lowest ever recorded in the Northern Hemisphere. Some references attribute this value to Summit Station itself, so check the source's wording.\n\n**Scheduled events before the question closes**\n- I found no scheduled event that would change the station's operation. Summit's data flow and instrument maintenance schedules were not in the results.\n\n**How it resolves if nothing changes**\n- The question resolves to the minimum of the NOAA 2 m temperature values for December 2026 in the NOAA archive. It is a monthly minimum, so one cold hour sets the result. The archive is updated after the month ends, so the resolution value may not be available until January 2027.\n- Based on recent history, a December minimum in roughly the -50 \u00b0C to -60 \u00b0C range would be typical. A new all-time low below -69.6 \u00b0C would be exceptional.\n\n**Gaps I could not fill**\n- The NOAA-specific December minimum history for the 2 m sensor, which is the actual resolution series. Climate tables from secondary sources are not the same record.\n- Whether the NOAA sensor had any data gaps or calibration changes in 2026.\n- Current NOAA data for late November 2026 and any official December forecast.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Summit, Greenland: December 2026 minimum, second-pass check**\n\n**1. Base rate.** I could not build a count of NOAA December minimums by year, so I cannot give the frequency of years reaching a given threshold. What I found:\n- Summit's typical winter minimum is about \u221245 \u00b0C, and values above \u221220 \u00b0C are rare. Winter minimum temperatures are typically about \u221245 \u00b0C (\u221249 \u00b0F) and only rarely exceed \u221220 \u00b0C (\u22124 \u00b0F).\n- A December record of \u221263.0 \u00b0C at Summit Camp is cited in a blog post that attributes it to Wikipedia's Summit Camp page. All-time December record \u221263,0\u00b0C, all-time January record \u221261,2\u00b0C and all-time February record \u221263,2\u00b0C. I could not confirm this against the Wikipedia page itself.\n- The 2023 figure of \u221259.8 \u00b0C comes from the first rundown's secondary source and is not in the NOAA archive.\n\n**2. Primary source.** The NOAA page shows the same latest reading the first rundown reported. 2026-11-21 04:35:00 UTC; Temperature \u221223.15 \u00b0C. That is eight days old and the latest value I could find. I did not find any NOAA December 2026 data, and the archive is not yet updated for the month.\n\n**3. Strongest evidence against the first rundown's central range (\u221250 to \u221260 \u00b0C).**\n- The first rundown's \"typical\" range is colder than its own climate sources support. Typical winter minimums are near \u221245 \u00b0C, and a December minimum that falls within \u221250 to \u221260 \u00b0C would need an unusually cold month. The rundown's range looks too cold as a central estimate.\n- The first rundown also cites a 2023 Summit reading of \u221259.8 \u00b0C as the Northern Hemisphere low of that winter. That suggests readings near \u221260 \u00b0C are rare, not routine.\n- Against a warmer resolution, the monthly minimum is a single extreme. Any single cold hour sets it, so the value can sit well below typical daily minimums.\n\n**Already decided?** No. The December 2026 value is unobserved, and the NOAA archive for the month will not exist until after it ends.\n\n**What I could not find:**\n- NOAA-archive December minimums by year, which is the actual resolution series.\n- Any NOAA data for late November or early December 2026 beyond the 21 Nov reading.\n- Any December 2026 forecast.\n- Whether the sensor had gaps or calibration changes in 2026.\n- A reliable source for the December record. The \u221263.0 \u00b0C and \u221269.6 \u00b0C (Klinck, not Summit) figures conflict across sources.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-29T03:10:28.810973+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What will be the lowest temperature at Summit, Greenland during December 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46761"
+}
