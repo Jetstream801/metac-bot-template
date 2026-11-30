@@ -1,0 +1,2153 @@
+{
+ "accessed_at": "2026-11-30T17:59:25.013962+00:00",
+ "close_time": "2026-11-30T20:48:26+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.143215,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001099,
+   "in": 3706,
+   "out": 1456,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012464,
+   "in": 3127,
+   "out": 621,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.028724,
+   "in": 8212,
+   "out": 1230,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.00273,
+   "in": 17976,
+   "out": 1864,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024738,
+   "in": 32814,
+   "out": 2913,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.039206,
+   "in": 55636,
+   "out": 7285,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.033444,
+   "in": 4106,
+   "out": 851,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00081,
+   "in": 2237,
+   "out": 1173,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T20:48:26+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T18:01:28.141955+00:00",
+ "num_forecasters": 122,
+ "open_time": "2026-11-30T17:48:26+00:00",
+ "post_id": 46832,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 5.0
+   },
+   {
+    "percentile": 0.05259850793333334,
+    "value": 5.004
+   },
+   {
+    "percentile": 0.054797015866666667,
+    "value": 5.008
+   },
+   {
+    "percentile": 0.0569955238,
+    "value": 5.012
+   },
+   {
+    "percentile": 0.05919403176666666,
+    "value": 5.016
+   },
+   {
+    "percentile": 0.06139253966666667,
+    "value": 5.02
+   },
+   {
+    "percentile": 0.06359104763333333,
+    "value": 5.024
+   },
+   {
+    "percentile": 0.06578955556666667,
+    "value": 5.028
+   },
+   {
+    "percentile": 0.06798806346666667,
+    "value": 5.032
+   },
+   {
+    "percentile": 0.07018657143333333,
+    "value": 5.036
+   },
+   {
+    "percentile": 0.07238507936666666,
+    "value": 5.04
+   },
+   {
+    "percentile": 0.07458358729999999,
+    "value": 5.044
+   },
+   {
+    "percentile": 0.07678209523333333,
+    "value": 5.048
+   },
+   {
+    "percentile": 0.0789806032,
+    "value": 5.052
+   },
+   {
+    "percentile": 0.0811791111,
+    "value": 5.056
+   },
+   {
+    "percentile": 0.08337761903333334,
+    "value": 5.06
+   },
+   {
+    "percentile": 0.085576127,
+    "value": 5.064
+   },
+   {
+    "percentile": 0.0877746349,
+    "value": 5.068
+   },
+   {
+    "percentile": 0.09023451853333335,
+    "value": 5.072
+   },
+   {
+    "percentile": 0.09295577780000001,
+    "value": 5.076
+   },
+   {
+    "percentile": 0.09567703703333334,
+    "value": 5.08
+   },
+   {
+    "percentile": 0.09839829630000001,
+    "value": 5.084
+   },
+   {
+    "percentile": 0.10111955556666667,
+    "value": 5.088
+   },
+   {
+    "percentile": 0.1038408148,
+    "value": 5.092
+   },
+   {
+    "percentile": 0.10656207406666666,
+    "value": 5.096
+   },
+   {
+    "percentile": 0.10928333333333333,
+    "value": 5.1
+   },
+   {
+    "percentile": 0.11299259256666667,
+    "value": 5.104
+   },
+   {
+    "percentile": 0.11670185186666666,
+    "value": 5.108
+   },
+   {
+    "percentile": 0.12041111113333332,
+    "value": 5.112
+   },
+   {
+    "percentile": 0.12412037036666668,
+    "value": 5.116
+   },
+   {
+    "percentile": 0.12782962963333333,
+    "value": 5.12
+   },
+   {
+    "percentile": 0.13263666666666665,
+    "value": 5.124
+   },
+   {
+    "percentile": 0.1374437037,
+    "value": 5.128
+   },
+   {
+    "percentile": 0.14225074073333335,
+    "value": 5.132
+   },
+   {
+    "percentile": 0.14705777776666668,
+    "value": 5.136
+   },
+   {
+    "percentile": 0.1518648148,
+    "value": 5.14
+   },
+   {
+    "percentile": 0.15667185186666666,
+    "value": 5.144
+   },
+   {
+    "percentile": 0.16147888889999998,
+    "value": 5.148
+   },
+   {
+    "percentile": 0.16628592593333333,
+    "value": 5.152
+   },
+   {
+    "percentile": 0.17109296296666665,
+    "value": 5.156
+   },
+   {
+    "percentile": 0.17590000000000003,
+    "value": 5.16
+   },
+   {
+    "percentile": 0.1814388889,
+    "value": 5.164
+   },
+   {
+    "percentile": 0.18697777776666666,
+    "value": 5.168
+   },
+   {
+    "percentile": 0.19251666666666667,
+    "value": 5.172
+   },
+   {
+    "percentile": 0.19805555556666668,
+    "value": 5.176
+   },
+   {
+    "percentile": 0.20359444443333333,
+    "value": 5.18
+   },
+   {
+    "percentile": 0.2101213333333333,
+    "value": 5.184
+   },
+   {
+    "percentile": 0.21664822223333335,
+    "value": 5.188
+   },
+   {
+    "percentile": 0.2231751111,
+    "value": 5.192
+   },
+   {
+    "percentile": 0.229702,
+    "value": 5.196
+   },
+   {
+    "percentile": 0.23622888890000002,
+    "value": 5.2
+   },
+   {
+    "percentile": 0.24403651849999997,
+    "value": 5.204
+   },
+   {
+    "percentile": 0.25184414813333333,
+    "value": 5.208
+   },
+   {
+    "percentile": 0.2596517778,
+    "value": 5.212
+   },
+   {
+    "percentile": 0.2674594074,
+    "value": 5.216
+   },
+   {
+    "percentile": 0.2752670370333333,
+    "value": 5.22
+   },
+   {
+    "percentile": 0.28307466666666664,
+    "value": 5.224
+   },
+   {
+    "percentile": 0.2908822963,
+    "value": 5.228
+   },
+   {
+    "percentile": 0.2986899259333333,
+    "value": 5.232
+   },
+   {
+    "percentile": 0.3064975555666667,
+    "value": 5.236
+   },
+   {
+    "percentile": 0.31430518516666667,
+    "value": 5.24
+   },
+   {
+    "percentile": 0.3221128148,
+    "value": 5.244
+   },
+   {
+    "percentile": 0.32992044446666663,
+    "value": 5.248
+   },
+   {
+    "percentile": 0.33772807406666666,
+    "value": 5.252
+   },
+   {
+    "percentile": 0.3455357037,
+    "value": 5.256
+   },
+   {
+    "percentile": 0.35334333333333334,
+    "value": 5.26
+   },
+   {
+    "percentile": 0.3611509629666667,
+    "value": 5.264
+   },
+   {
+    "percentile": 0.3689585926,
+    "value": 5.268
+   },
+   {
+    "percentile": 0.3767662222333334,
+    "value": 5.272
+   },
+   {
+    "percentile": 0.3845738518333333,
+    "value": 5.276
+   },
+   {
+    "percentile": 0.3923814814666666,
+    "value": 5.28
+   },
+   {
+    "percentile": 0.4024160317666667,
+    "value": 5.284
+   },
+   {
+    "percentile": 0.41245058199999995,
+    "value": 5.288
+   },
+   {
+    "percentile": 0.4232169841333333,
+    "value": 5.292
+   },
+   {
+    "percentile": 0.43471523809999996,
+    "value": 5.296
+   },
+   {
+    "percentile": 0.4462134920666667,
+    "value": 5.3
+   },
+   {
+    "percentile": 0.45771174603333337,
+    "value": 5.304
+   },
+   {
+    "percentile": 0.46921000000000007,
+    "value": 5.308
+   },
+   {
+    "percentile": 0.4807082539666667,
+    "value": 5.312
+   },
+   {
+    "percentile": 0.49220650793333337,
+    "value": 5.316
+   },
+   {
+    "percentile": 0.5037047619,
+    "value": 5.32
+   },
+   {
+    "percentile": 0.5152030158666667,
+    "value": 5.324
+   },
+   {
+    "percentile": 0.5267012698666668,
+    "value": 5.328
+   },
+   {
+    "percentile": 0.5381995237999999,
+    "value": 5.332
+   },
+   {
+    "percentile": 0.5496977777666667,
+    "value": 5.336
+   },
+   {
+    "percentile": 0.5611960317666665,
+    "value": 5.34
+   },
+   {
+    "percentile": 0.5726942857,
+    "value": 5.344
+   },
+   {
+    "percentile": 0.5841925396666666,
+    "value": 5.348
+   },
+   {
+    "percentile": 0.5943943703666666,
+    "value": 5.352
+   },
+   {
+    "percentile": 0.6032997777666665,
+    "value": 5.356
+   },
+   {
+    "percentile": 0.6122051852,
+    "value": 5.36
+   },
+   {
+    "percentile": 0.6202124107666667,
+    "value": 5.364
+   },
+   {
+    "percentile": 0.6282196363666667,
+    "value": 5.368
+   },
+   {
+    "percentile": 0.6362268619333333,
+    "value": 5.372
+   },
+   {
+    "percentile": 0.6442340875333333,
+    "value": 5.3759999999999994
+   },
+   {
+    "percentile": 0.6522413131333332,
+    "value": 5.38
+   },
+   {
+    "percentile": 0.6602485387333333,
+    "value": 5.384
+   },
+   {
+    "percentile": 0.6682557643,
+    "value": 5.388
+   },
+   {
+    "percentile": 0.6762629899,
+    "value": 5.3919999999999995
+   },
+   {
+    "percentile": 0.6842702155000001,
+    "value": 5.396
+   },
+   {
+    "percentile": 0.6922774411,
+    "value": 5.4
+   },
+   {
+    "percentile": 0.7002846666666667,
+    "value": 5.404
+   },
+   {
+    "percentile": 0.7082918922333333,
+    "value": 5.4079999999999995
+   },
+   {
+    "percentile": 0.7162991178333334,
+    "value": 5.412
+   },
+   {
+    "percentile": 0.7243063434333333,
+    "value": 5.416
+   },
+   {
+    "percentile": 0.7323135690333333,
+    "value": 5.42
+   },
+   {
+    "percentile": 0.7403207946,
+    "value": 5.4239999999999995
+   },
+   {
+    "percentile": 0.7483280201999999,
+    "value": 5.428
+   },
+   {
+    "percentile": 0.7563352458,
+    "value": 5.432
+   },
+   {
+    "percentile": 0.7643424714,
+    "value": 5.436
+   },
+   {
+    "percentile": 0.7723496969666668,
+    "value": 5.4399999999999995
+   },
+   {
+    "percentile": 0.7793114199333333,
+    "value": 5.444
+   },
+   {
+    "percentile": 0.7862731428666666,
+    "value": 5.448
+   },
+   {
+    "percentile": 0.7927408658,
+    "value": 5.452
+   },
+   {
+    "percentile": 0.7987145887333332,
+    "value": 5.4559999999999995
+   },
+   {
+    "percentile": 0.8046883116666667,
+    "value": 5.46
+   },
+   {
+    "percentile": 0.8106620346333333,
+    "value": 5.4639999999999995
+   },
+   {
+    "percentile": 0.8166357575666666,
+    "value": 5.468
+   },
+   {
+    "percentile": 0.8221437566333334,
+    "value": 5.4719999999999995
+   },
+   {
+    "percentile": 0.8271860317666667,
+    "value": 5.476
+   },
+   {
+    "percentile": 0.8322283068999999,
+    "value": 5.4799999999999995
+   },
+   {
+    "percentile": 0.8372705819999999,
+    "value": 5.484
+   },
+   {
+    "percentile": 0.8423128571333334,
+    "value": 5.4879999999999995
+   },
+   {
+    "percentile": 0.8473551322666667,
+    "value": 5.492
+   },
+   {
+    "percentile": 0.8523974073999999,
+    "value": 5.4959999999999996
+   },
+   {
+    "percentile": 0.8574396825333334,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.8624819576666667,
+    "value": 5.504
+   },
+   {
+    "percentile": 0.8675242328333334,
+    "value": 5.508
+   },
+   {
+    "percentile": 0.8717391188,
+    "value": 5.512
+   },
+   {
+    "percentile": 0.8751266156,
+    "value": 5.516
+   },
+   {
+    "percentile": 0.8785141124,
+    "value": 5.52
+   },
+   {
+    "percentile": 0.8819016091999999,
+    "value": 5.524
+   },
+   {
+    "percentile": 0.885289106,
+    "value": 5.528
+   },
+   {
+    "percentile": 0.8879752447666666,
+    "value": 5.532
+   },
+   {
+    "percentile": 0.8899600255333334,
+    "value": 5.536
+   },
+   {
+    "percentile": 0.8919448062666667,
+    "value": 5.54
+   },
+   {
+    "percentile": 0.8939295870666667,
+    "value": 5.544
+   },
+   {
+    "percentile": 0.8959143678,
+    "value": 5.548
+   },
+   {
+    "percentile": 0.8978991486,
+    "value": 5.552
+   },
+   {
+    "percentile": 0.8998839293333333,
+    "value": 5.556
+   },
+   {
+    "percentile": 0.9018687100999999,
+    "value": 5.56
+   },
+   {
+    "percentile": 0.9026642315666668,
+    "value": 5.564
+   },
+   {
+    "percentile": 0.9034597531,
+    "value": 5.568
+   },
+   {
+    "percentile": 0.9042552745666667,
+    "value": 5.572
+   },
+   {
+    "percentile": 0.9050507960666666,
+    "value": 5.576
+   },
+   {
+    "percentile": 0.9058463175666667,
+    "value": 5.58
+   },
+   {
+    "percentile": 0.9066418390666667,
+    "value": 5.584
+   },
+   {
+    "percentile": 0.9074373605999999,
+    "value": 5.588
+   },
+   {
+    "percentile": 0.9082328821000001,
+    "value": 5.592
+   },
+   {
+    "percentile": 0.9090284036000001,
+    "value": 5.596
+   },
+   {
+    "percentile": 0.9098239250666666,
+    "value": 5.6
+   },
+   {
+    "percentile": 0.9106194466,
+    "value": 5.604
+   },
+   {
+    "percentile": 0.9114149680666667,
+    "value": 5.608
+   },
+   {
+    "percentile": 0.9122104895666666,
+    "value": 5.612
+   },
+   {
+    "percentile": 0.9130060110666666,
+    "value": 5.616
+   },
+   {
+    "percentile": 0.9138015325666666,
+    "value": 5.62
+   },
+   {
+    "percentile": 0.9145970540333334,
+    "value": 5.624
+   },
+   {
+    "percentile": 0.9153925756,
+    "value": 5.628
+   },
+   {
+    "percentile": 0.9161880970666667,
+    "value": 5.632
+   },
+   {
+    "percentile": 0.9169836185666668,
+    "value": 5.636
+   },
+   {
+    "percentile": 0.9177791400666666,
+    "value": 5.64
+   },
+   {
+    "percentile": 0.9185746615666667,
+    "value": 5.644
+   },
+   {
+    "percentile": 0.9193701830333333,
+    "value": 5.648
+   },
+   {
+    "percentile": 0.9201657045666667,
+    "value": 5.652
+   },
+   {
+    "percentile": 0.9209612260333334,
+    "value": 5.656
+   },
+   {
+    "percentile": 0.9217567475333333,
+    "value": 5.66
+   },
+   {
+    "percentile": 0.9225522690333333,
+    "value": 5.664
+   },
+   {
+    "percentile": 0.9233477905666666,
+    "value": 5.668
+   },
+   {
+    "percentile": 0.9241433120333333,
+    "value": 5.672
+   },
+   {
+    "percentile": 0.9249388335666667,
+    "value": 5.676
+   },
+   {
+    "percentile": 0.9257343550333333,
+    "value": 5.68
+   },
+   {
+    "percentile": 0.9265298765333334,
+    "value": 5.684
+   },
+   {
+    "percentile": 0.9273253980333332,
+    "value": 5.688
+   },
+   {
+    "percentile": 0.9281209195333333,
+    "value": 5.692
+   },
+   {
+    "percentile": 0.9289164410333334,
+    "value": 5.696
+   },
+   {
+    "percentile": 0.9297119625333332,
+    "value": 5.7
+   },
+   {
+    "percentile": 0.9305074840666667,
+    "value": 5.704
+   },
+   {
+    "percentile": 0.9313030055333332,
+    "value": 5.708
+   },
+   {
+    "percentile": 0.9320985270666666,
+    "value": 5.712
+   },
+   {
+    "percentile": 0.9328940485333334,
+    "value": 5.716
+   },
+   {
+    "percentile": 0.9336895700333333,
+    "value": 5.72
+   },
+   {
+    "percentile": 0.9344850915333334,
+    "value": 5.724
+   },
+   {
+    "percentile": 0.9352806130333334,
+    "value": 5.728
+   },
+   {
+    "percentile": 0.9360761345,
+    "value": 5.732
+   },
+   {
+    "percentile": 0.9368716560333333,
+    "value": 5.736
+   },
+   {
+    "percentile": 0.9376671775,
+    "value": 5.74
+   },
+   {
+    "percentile": 0.9384626990333333,
+    "value": 5.744
+   },
+   {
+    "percentile": 0.9392582205333334,
+    "value": 5.748
+   },
+   {
+    "percentile": 0.9400537420333333,
+    "value": 5.752
+   },
+   {
+    "percentile": 0.9408492635,
+    "value": 5.756
+   },
+   {
+    "percentile": 0.9416447850333333,
+    "value": 5.76
+   },
+   {
+    "percentile": 0.9424403065,
+    "value": 5.763999999999999
+   },
+   {
+    "percentile": 0.943235828,
+    "value": 5.768
+   },
+   {
+    "percentile": 0.9440313495,
+    "value": 5.772
+   },
+   {
+    "percentile": 0.9448268710000001,
+    "value": 5.776
+   },
+   {
+    "percentile": 0.9456223924666668,
+    "value": 5.779999999999999
+   },
+   {
+    "percentile": 0.9464179140333333,
+    "value": 5.784
+   },
+   {
+    "percentile": 0.9472134355,
+    "value": 5.788
+   },
+   {
+    "percentile": 0.948008957,
+    "value": 5.792
+   },
+   {
+    "percentile": 0.9488044784999999,
+    "value": 5.795999999999999
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": 5.8
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 5.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 5.8,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.053017,
+  0.055239,
+  0.057462,
+  0.059684,
+  0.061906,
+  0.064128,
+  0.06635,
+  0.068572,
+  0.070794,
+  0.073016,
+  0.075239,
+  0.077461,
+  0.079683,
+  0.081905,
+  0.084127,
+  0.086349,
+  0.088571,
+  0.091052,
+  0.09379,
+  0.096529,
+  0.099268,
+  0.102006,
+  0.104745,
+  0.107483,
+  0.110222,
+  0.113937,
+  0.117651,
+  0.121366,
+  0.125081,
+  0.128796,
+  0.133595,
+  0.138394,
+  0.143194,
+  0.147993,
+  0.152792,
+  0.157592,
+  0.162391,
+  0.16719,
+  0.17199,
+  0.176789,
+  0.182312,
+  0.187834,
+  0.193356,
+  0.198879,
+  0.204401,
+  0.2109,
+  0.217398,
+  0.223897,
+  0.230396,
+  0.236894,
+  0.244658,
+  0.252422,
+  0.260186,
+  0.26795,
+  0.275714,
+  0.283478,
+  0.291242,
+  0.299006,
+  0.30677,
+  0.314534,
+  0.322297,
+  0.330061,
+  0.337825,
+  0.345589,
+  0.353353,
+  0.361117,
+  0.368881,
+  0.376645,
+  0.384409,
+  0.392173,
+  0.402137,
+  0.412101,
+  0.422788,
+  0.434199,
+  0.445609,
+  0.457019,
+  0.468429,
+  0.47984,
+  0.49125,
+  0.50266,
+  0.514071,
+  0.525481,
+  0.536891,
+  0.548301,
+  0.559712,
+  0.571122,
+  0.582532,
+  0.592662,
+  0.60151,
+  0.610359,
+  0.61832,
+  0.626281,
+  0.634242,
+  0.642203,
+  0.650164,
+  0.658126,
+  0.666087,
+  0.674048,
+  0.682009,
+  0.68997,
+  0.697931,
+  0.705892,
+  0.713854,
+  0.721815,
+  0.729776,
+  0.737737,
+  0.745698,
+  0.753659,
+  0.76162,
+  0.769582,
+  0.77651,
+  0.783438,
+  0.789878,
+  0.79583,
+  0.801782,
+  0.807734,
+  0.813686,
+  0.819178,
+  0.82421,
+  0.829242,
+  0.834273,
+  0.839305,
+  0.844337,
+  0.849369,
+  0.8544,
+  0.859432,
+  0.864464,
+  0.868678,
+  0.872075,
+  0.875472,
+  0.878869,
+  0.882266,
+  0.88497,
+  0.886981,
+  0.888991,
+  0.891002,
+  0.893013,
+  0.895024,
+  0.897035,
+  0.899046,
+  0.899882,
+  0.900718,
+  0.901554,
+  0.90239,
+  0.903226,
+  0.904062,
+  0.904898,
+  0.905734,
+  0.90657,
+  0.907406,
+  0.908242,
+  0.909078,
+  0.909914,
+  0.91075,
+  0.911586,
+  0.912422,
+  0.913258,
+  0.914094,
+  0.91493,
+  0.915766,
+  0.916602,
+  0.917438,
+  0.918274,
+  0.91911,
+  0.919946,
+  0.920782,
+  0.921618,
+  0.922454,
+  0.92329,
+  0.924126,
+  0.924962,
+  0.925797,
+  0.926633,
+  0.927469,
+  0.928305,
+  0.929141,
+  0.929977,
+  0.930813,
+  0.931649,
+  0.932485,
+  0.933321,
+  0.934157,
+  0.934993,
+  0.935829,
+  0.936665,
+  0.937501,
+  0.938337,
+  0.939173,
+  0.940009,
+  0.940845,
+  0.941681,
+  0.942517,
+  0.943353,
+  0.944189,
+  0.945025,
+  0.945861,
+  0.946697,
+  0.947533,
+  0.948369,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47090,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.052097,
+    0.053793,
+    0.05549,
+    0.057187,
+    0.058883,
+    0.06058,
+    0.062277,
+    0.063973,
+    0.06567,
+    0.067367,
+    0.069063,
+    0.07076,
+    0.072457,
+    0.074153,
+    0.07585,
+    0.077547,
+    0.079243,
+    0.08094,
+    0.082637,
+    0.084333,
+    0.08603,
+    0.087727,
+    0.089423,
+    0.09112,
+    0.092817,
+    0.094513,
+    0.09621,
+    0.097907,
+    0.099603,
+    0.1013,
+    0.10629,
+    0.11128,
+    0.11627,
+    0.12126,
+    0.12625,
+    0.13124,
+    0.13623,
+    0.14122,
+    0.14621,
+    0.1512,
+    0.15619,
+    0.16118,
+    0.16617,
+    0.17116,
+    0.17615,
+    0.18114,
+    0.18613,
+    0.19112,
+    0.19611,
+    0.2011,
+    0.209932,
+    0.218764,
+    0.227597,
+    0.236429,
+    0.245261,
+    0.254093,
+    0.262926,
+    0.271758,
+    0.28059,
+    0.289422,
+    0.298254,
+    0.307087,
+    0.315919,
+    0.324751,
+    0.333583,
+    0.342416,
+    0.351248,
+    0.36008,
+    0.368912,
+    0.377744,
+    0.386577,
+    0.395409,
+    0.406437,
+    0.41966,
+    0.432883,
+    0.446107,
+    0.45933,
+    0.472553,
+    0.485777,
+    0.499,
+    0.512223,
+    0.525447,
+    0.53867,
+    0.551893,
+    0.565117,
+    0.57834,
+    0.591563,
+    0.602591,
+    0.611423,
+    0.620256,
+    0.629088,
+    0.63792,
+    0.646752,
+    0.655584,
+    0.664417,
+    0.673249,
+    0.682081,
+    0.690913,
+    0.699746,
+    0.708578,
+    0.71741,
+    0.726242,
+    0.735074,
+    0.743907,
+    0.752739,
+    0.761571,
+    0.770403,
+    0.779236,
+    0.788068,
+    0.7969,
+    0.802596,
+    0.808291,
+    0.813987,
+    0.819683,
+    0.825379,
+    0.831074,
+    0.83677,
+    0.842466,
+    0.848161,
+    0.853857,
+    0.859553,
+    0.865249,
+    0.870944,
+    0.87664,
+    0.882336,
+    0.888031,
+    0.893727,
+    0.896941,
+    0.897672,
+    0.898403,
+    0.899135,
+    0.899866,
+    0.900598,
+    0.901329,
+    0.90206,
+    0.902792,
+    0.903523,
+    0.904254,
+    0.904986,
+    0.905717,
+    0.906449,
+    0.90718,
+    0.907911,
+    0.908643,
+    0.909374,
+    0.910106,
+    0.910837,
+    0.911568,
+    0.9123,
+    0.913031,
+    0.913762,
+    0.914494,
+    0.915225,
+    0.915957,
+    0.916688,
+    0.917419,
+    0.918151,
+    0.918882,
+    0.919613,
+    0.920345,
+    0.921076,
+    0.921808,
+    0.922539,
+    0.92327,
+    0.924002,
+    0.924733,
+    0.925464,
+    0.926196,
+    0.926927,
+    0.927659,
+    0.92839,
+    0.929121,
+    0.929853,
+    0.930584,
+    0.931316,
+    0.932047,
+    0.932778,
+    0.93351,
+    0.934241,
+    0.934972,
+    0.935704,
+    0.936435,
+    0.937167,
+    0.937898,
+    0.938629,
+    0.939361,
+    0.940092,
+    0.940823,
+    0.941555,
+    0.942286,
+    0.943018,
+    0.943749,
+    0.94448,
+    0.945212,
+    0.945943,
+    0.946674,
+    0.947406,
+    0.948137,
+    0.948869,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 5.12
+     },
+     {
+      "percentile": 0.2,
+      "value": 5.2
+     },
+     {
+      "percentile": 0.4,
+      "value": 5.29
+     },
+     {
+      "percentile": 0.6,
+      "value": 5.35
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.44
+     },
+     {
+      "percentile": 0.9,
+      "value": 5.51
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.8,
+    "zero_point": null
+   },
+   "question_id": 47090,
+   "reasoning": "(a) Time left: about 10 days, from Nov 30 to Dec 10, 2026.\n\n(b) If nothing changed: the 30-year was around 5.30\u20135.33% on Nov 27\u201330. An auction typically tails the when-issued yield by 0\u20132bp, so the high yield would be about 5.32\u20135.34%.\n\n(c) If the current trend continued: secondary yields have eased since the Nov 12 auction, from about 5.44% to about 5.31%, so the trend points slightly lower, to roughly 5.25\u20135.30%. The short end is rising on hike pricing, which flattens the curve. That could pull long yields down a little or push them up if inflation worries grow.\n\n(d) Expectations of experts and markets: the market forecast is the when-issued yield, currently about 5.31%. A 25bp Fed hike is nearly priced in, so the decision itself should move yields little. The surprises are in the jobs report, the SEP, and CPI on the morning of the auction. The standard deviation of 30-year yield changes over 8 trading days is about 15\u201318bp. Adding a small tail of 1bp gives a median of about 5.33%.\n\n(e) Low scenario: weak jobs data and soft CPI, with a hawkish hike that is read as a policy-credibility win and flattens the curve. The 30-year would fall to about 5.05\u20135.10%, and the auction would clear near 5.10%.\n\n(f) High scenario: hot CPI on Dec 10 and a hawkish SEP showing more hikes, plus heavy term-premium pressure and weak demand. The 30-year would return to 5.55\u20135.65%, matching the October soft print.\n\nI set the interval wide to allow for unknown unknowns.\n\nPercentile 10: 5.12\nPercentile 20: 5.20\nPercentile 40: 5.29\nPercentile 60: 5.35\nPercentile 80: 5.44\nPercentile 90: 5.51",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052426,
+    0.054452,
+    0.056478,
+    0.058504,
+    0.06053,
+    0.062556,
+    0.064582,
+    0.066608,
+    0.068634,
+    0.07066,
+    0.072686,
+    0.074712,
+    0.076738,
+    0.078764,
+    0.08079,
+    0.082816,
+    0.084842,
+    0.086868,
+    0.088894,
+    0.09092,
+    0.092946,
+    0.094972,
+    0.096998,
+    0.099024,
+    0.10105,
+    0.10604,
+    0.11103,
+    0.11602,
+    0.12101,
+    0.126,
+    0.13099,
+    0.13598,
+    0.14097,
+    0.14596,
+    0.15095,
+    0.15594,
+    0.16093,
+    0.16592,
+    0.17091,
+    0.1759,
+    0.18089,
+    0.18588,
+    0.19087,
+    0.19586,
+    0.20085,
+    0.208804,
+    0.216758,
+    0.224712,
+    0.232666,
+    0.24062,
+    0.248574,
+    0.256528,
+    0.264482,
+    0.272436,
+    0.28039,
+    0.288344,
+    0.296298,
+    0.304252,
+    0.312206,
+    0.32016,
+    0.328114,
+    0.336068,
+    0.344022,
+    0.351976,
+    0.35993,
+    0.367884,
+    0.375838,
+    0.383792,
+    0.391746,
+    0.3997,
+    0.411041,
+    0.422383,
+    0.433724,
+    0.445066,
+    0.456407,
+    0.467749,
+    0.47909,
+    0.490431,
+    0.501773,
+    0.513114,
+    0.524456,
+    0.535797,
+    0.547139,
+    0.55848,
+    0.569821,
+    0.581163,
+    0.592504,
+    0.602152,
+    0.610106,
+    0.61806,
+    0.626014,
+    0.633968,
+    0.641922,
+    0.649876,
+    0.65783,
+    0.665784,
+    0.673738,
+    0.681692,
+    0.689646,
+    0.6976,
+    0.705554,
+    0.713508,
+    0.721462,
+    0.729416,
+    0.73737,
+    0.745324,
+    0.753278,
+    0.761232,
+    0.769186,
+    0.77714,
+    0.785094,
+    0.793048,
+    0.79952,
+    0.80451,
+    0.8095,
+    0.81449,
+    0.81948,
+    0.82447,
+    0.82946,
+    0.83445,
+    0.83944,
+    0.84443,
+    0.84942,
+    0.85441,
+    0.8594,
+    0.86439,
+    0.86938,
+    0.87437,
+    0.87936,
+    0.88435,
+    0.88934,
+    0.89433,
+    0.897216,
+    0.897998,
+    0.89878,
+    0.899561,
+    0.900343,
+    0.901125,
+    0.901907,
+    0.902689,
+    0.903471,
+    0.904253,
+    0.905034,
+    0.905816,
+    0.906598,
+    0.90738,
+    0.908162,
+    0.908944,
+    0.909726,
+    0.910507,
+    0.911289,
+    0.912071,
+    0.912853,
+    0.913635,
+    0.914417,
+    0.915199,
+    0.91598,
+    0.916762,
+    0.917544,
+    0.918326,
+    0.919108,
+    0.91989,
+    0.920671,
+    0.921453,
+    0.922235,
+    0.923017,
+    0.923799,
+    0.924581,
+    0.925363,
+    0.926144,
+    0.926926,
+    0.927708,
+    0.92849,
+    0.929272,
+    0.930054,
+    0.930836,
+    0.931617,
+    0.932399,
+    0.933181,
+    0.933963,
+    0.934745,
+    0.935527,
+    0.936309,
+    0.93709,
+    0.937872,
+    0.938654,
+    0.939436,
+    0.940218,
+    0.941,
+    0.941781,
+    0.942563,
+    0.943345,
+    0.944127,
+    0.944909,
+    0.945691,
+    0.946473,
+    0.947254,
+    0.948036,
+    0.948818,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 5.1
+     },
+     {
+      "percentile": 0.2,
+      "value": 5.18
+     },
+     {
+      "percentile": 0.4,
+      "value": 5.28
+     },
+     {
+      "percentile": 0.6,
+      "value": 5.35
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.45
+     },
+     {
+      "percentile": 0.9,
+      "value": 5.53
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.8,
+    "zero_point": null
+   },
+   "question_id": 47090,
+   "reasoning": "(a) About 10 days remain (Nov 30 to Dec 10, 2026).\n\n(b) If nothing changed, the 30-year yield stays near 5.30\u20135.31% and the auction clears about 0.5\u20131bp above it, giving roughly 5.31\u20135.32%.\n\n(c) The trend is mixed. Auction yields rose through the year but fell from October to November, and the secondary yield has eased since the Nov 12 auction. Continuing that easing would put the high yield around 5.25\u20135.30%.\n\n(d) Markets price about a 96% chance of a hike on Dec 9, so it is largely priced in. The main risks are the Dec 4 jobs report, the SEP, and the CPI release at 08:30 ET on Dec 10, which lands before the 13:00 ET auction close. Two weeks of daily 30-year yield volatility is about 4\u20135bp per day, so over 8 trading days the standard deviation is roughly 12\u201315bp. Add a small tail of 0\u20132bp. My median is about 5.32%.\n\n(e) Low scenario: weak payrolls and a soft CPI, or a Fed that sounds dovish about the hiking cycle, trigger a rally and a flight to quality. Pension demand then pulls the 30-year to around 5.0\u20135.1%.\n\n(f) High scenario: hot CPI and a hawkish SEP with more hikes projected, together with a large auction size and weak demand, push the 30-year to 5.6\u20135.7%, with a tail on top.\n\nI use a slightly wide distribution, centered on 5.32% and skewed a bit upward.\n\nPercentile 10: 5.10\nPercentile 20: 5.18\nPercentile 40: 5.28\nPercentile 60: 5.35\nPercentile 80: 5.45\nPercentile 90: 5.53",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052426,
+    0.054452,
+    0.056478,
+    0.058504,
+    0.06053,
+    0.062556,
+    0.064582,
+    0.066608,
+    0.068634,
+    0.07066,
+    0.072686,
+    0.074712,
+    0.076738,
+    0.078764,
+    0.08079,
+    0.082816,
+    0.084842,
+    0.086868,
+    0.088894,
+    0.09092,
+    0.092946,
+    0.094972,
+    0.096998,
+    0.099024,
+    0.10105,
+    0.105052,
+    0.109054,
+    0.113056,
+    0.117058,
+    0.12106,
+    0.125062,
+    0.129064,
+    0.133066,
+    0.137068,
+    0.14107,
+    0.145072,
+    0.149074,
+    0.153076,
+    0.157078,
+    0.16108,
+    0.165082,
+    0.169084,
+    0.173086,
+    0.177088,
+    0.18109,
+    0.185092,
+    0.189094,
+    0.193096,
+    0.197098,
+    0.2011,
+    0.209932,
+    0.218764,
+    0.227597,
+    0.236429,
+    0.245261,
+    0.254093,
+    0.262926,
+    0.271758,
+    0.28059,
+    0.289422,
+    0.298254,
+    0.307087,
+    0.315919,
+    0.324751,
+    0.333583,
+    0.342416,
+    0.351248,
+    0.36008,
+    0.368912,
+    0.377744,
+    0.386577,
+    0.395409,
+    0.40593,
+    0.41814,
+    0.43035,
+    0.44256,
+    0.45477,
+    0.46698,
+    0.47919,
+    0.4914,
+    0.50361,
+    0.51582,
+    0.52803,
+    0.54024,
+    0.55245,
+    0.56466,
+    0.57687,
+    0.58908,
+    0.60033,
+    0.6087,
+    0.61707,
+    0.62544,
+    0.63381,
+    0.64218,
+    0.65055,
+    0.65892,
+    0.66729,
+    0.67566,
+    0.68403,
+    0.6924,
+    0.70077,
+    0.70914,
+    0.71751,
+    0.72588,
+    0.73425,
+    0.74262,
+    0.75099,
+    0.75936,
+    0.76773,
+    0.7761,
+    0.78447,
+    0.79284,
+    0.799246,
+    0.803687,
+    0.808128,
+    0.812569,
+    0.81701,
+    0.821451,
+    0.825892,
+    0.830333,
+    0.834774,
+    0.839216,
+    0.843657,
+    0.848098,
+    0.852539,
+    0.85698,
+    0.861421,
+    0.865862,
+    0.870303,
+    0.874744,
+    0.879186,
+    0.883627,
+    0.888068,
+    0.892509,
+    0.89695,
+    0.89776,
+    0.89857,
+    0.89938,
+    0.90019,
+    0.901,
+    0.90181,
+    0.90262,
+    0.90343,
+    0.90424,
+    0.90505,
+    0.90586,
+    0.90667,
+    0.90748,
+    0.90829,
+    0.9091,
+    0.90991,
+    0.91072,
+    0.91153,
+    0.91234,
+    0.91315,
+    0.91396,
+    0.91477,
+    0.91558,
+    0.91639,
+    0.9172,
+    0.91801,
+    0.91882,
+    0.91963,
+    0.92044,
+    0.92125,
+    0.92206,
+    0.92287,
+    0.92368,
+    0.92449,
+    0.9253,
+    0.92611,
+    0.92692,
+    0.92773,
+    0.92854,
+    0.92935,
+    0.93016,
+    0.93097,
+    0.93178,
+    0.93259,
+    0.9334,
+    0.93421,
+    0.93502,
+    0.93583,
+    0.93664,
+    0.93745,
+    0.93826,
+    0.93907,
+    0.93988,
+    0.94069,
+    0.9415,
+    0.94231,
+    0.94312,
+    0.94393,
+    0.94474,
+    0.94555,
+    0.94636,
+    0.94717,
+    0.94798,
+    0.94879,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 5.1
+     },
+     {
+      "percentile": 0.2,
+      "value": 5.2
+     },
+     {
+      "percentile": 0.4,
+      "value": 5.29
+     },
+     {
+      "percentile": 0.6,
+      "value": 5.355
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.45
+     },
+     {
+      "percentile": 0.9,
+      "value": 5.54
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.8,
+    "zero_point": null
+   },
+   "question_id": 47090,
+   "reasoning": "(a) About 10 days remain until the result is known (Dec 10, 2026, about 1pm ET).\n\n(b) If nothing changed, the 30-year secondary yield is about 5.30\u20135.33%. A reopening typically clears 0\u20132bp above the when-issued yield, so the high yield would be about 5.32\u20135.34%.\n\n(c) The trend since the October peak of 5.618% has been down, and the 30-year is now around 5.30%. The research assistant's figures are inconsistent. FRED showed 5.24 on Nov 25, while the Treasury par curve showed 5.33 on Nov 27 after a 9bp rise. Taking the Treasury data as given, the 30-year is near 5.31%. Continuing the trend would put the auction around 5.25%.\n\n(d) Markets price roughly a 96% chance of a Fed hike on Dec 9. Hikes are already priced in, but the SEP and the CPI release on the morning of the auction add volatility. Daily 30-year volatility is about 5\u20137bp, so over 8 trading days the standard deviation is about 15\u201320bp. The when-issued yield on the auction day is centered near 5.31%, so I put the median around 5.33% with a standard deviation of about 18bp. I allow slightly fatter tails.\n\n(e) Low scenario: CPI comes in soft, the Fed signals a one-off hike, and a flight to quality or a growth scare pulls the 30-year down to about 5.05%.\n\n(f) High scenario: CPI is hot, the Fed signals more hikes, and term premium rises with heavy supply. The yield goes back toward 5.60\u20135.70%.\n\nPercentiles below.\n\nPercentile 10: 5.10\nPercentile 20: 5.20\nPercentile 40: 5.29\nPercentile 60: 5.355\nPercentile 80: 5.45\nPercentile 90: 5.54",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053273,
+    0.056146,
+    0.059019,
+    0.061891,
+    0.064764,
+    0.067637,
+    0.07051,
+    0.073383,
+    0.076256,
+    0.079129,
+    0.082001,
+    0.084874,
+    0.087747,
+    0.09062,
+    0.093493,
+    0.096366,
+    0.099239,
+    0.102896,
+    0.107337,
+    0.111778,
+    0.116219,
+    0.12066,
+    0.125101,
+    0.129542,
+    0.133983,
+    0.138424,
+    0.142866,
+    0.147307,
+    0.151748,
+    0.156189,
+    0.16063,
+    0.165071,
+    0.169512,
+    0.173953,
+    0.178394,
+    0.182836,
+    0.187277,
+    0.191718,
+    0.196159,
+    0.2006,
+    0.207237,
+    0.213873,
+    0.22051,
+    0.227147,
+    0.233783,
+    0.24042,
+    0.247057,
+    0.253693,
+    0.26033,
+    0.266967,
+    0.273603,
+    0.28024,
+    0.286877,
+    0.293513,
+    0.30015,
+    0.306787,
+    0.313423,
+    0.32006,
+    0.326697,
+    0.333333,
+    0.33997,
+    0.346607,
+    0.353243,
+    0.35988,
+    0.366517,
+    0.373153,
+    0.37979,
+    0.386427,
+    0.393063,
+    0.3997,
+    0.40963,
+    0.41956,
+    0.42949,
+    0.43942,
+    0.44935,
+    0.45928,
+    0.46921,
+    0.47914,
+    0.48907,
+    0.499,
+    0.50893,
+    0.51886,
+    0.52879,
+    0.53872,
+    0.54865,
+    0.55858,
+    0.56851,
+    0.57844,
+    0.58837,
+    0.5983,
+    0.605535,
+    0.612771,
+    0.620006,
+    0.627242,
+    0.634477,
+    0.641713,
+    0.648948,
+    0.656184,
+    0.663419,
+    0.670655,
+    0.67789,
+    0.685125,
+    0.692361,
+    0.699596,
+    0.706832,
+    0.714067,
+    0.721303,
+    0.728538,
+    0.735774,
+    0.743009,
+    0.750245,
+    0.75748,
+    0.764715,
+    0.771951,
+    0.779186,
+    0.786422,
+    0.793657,
+    0.799496,
+    0.803937,
+    0.808378,
+    0.812819,
+    0.81726,
+    0.821701,
+    0.826142,
+    0.830583,
+    0.835024,
+    0.839466,
+    0.843907,
+    0.848348,
+    0.852789,
+    0.85723,
+    0.861671,
+    0.866112,
+    0.870553,
+    0.874994,
+    0.879436,
+    0.883877,
+    0.888318,
+    0.892759,
+    0.8972,
+    0.898073,
+    0.898947,
+    0.89982,
+    0.900693,
+    0.901567,
+    0.90244,
+    0.903313,
+    0.904187,
+    0.90506,
+    0.905933,
+    0.906807,
+    0.90768,
+    0.908553,
+    0.909427,
+    0.9103,
+    0.911173,
+    0.912047,
+    0.91292,
+    0.913793,
+    0.914667,
+    0.91554,
+    0.916413,
+    0.917287,
+    0.91816,
+    0.919033,
+    0.919907,
+    0.92078,
+    0.921653,
+    0.922527,
+    0.9234,
+    0.924273,
+    0.925147,
+    0.92602,
+    0.926893,
+    0.927767,
+    0.92864,
+    0.929513,
+    0.930387,
+    0.93126,
+    0.932133,
+    0.933007,
+    0.93388,
+    0.934753,
+    0.935627,
+    0.9365,
+    0.937373,
+    0.938247,
+    0.93912,
+    0.939993,
+    0.940867,
+    0.94174,
+    0.942613,
+    0.943487,
+    0.94436,
+    0.945233,
+    0.946107,
+    0.94698,
+    0.947853,
+    0.948727,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 5.07
+     },
+     {
+      "percentile": 0.2,
+      "value": 5.16
+     },
+     {
+      "percentile": 0.4,
+      "value": 5.28
+     },
+     {
+      "percentile": 0.6,
+      "value": 5.36
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.47
+     },
+     {
+      "percentile": 0.9,
+      "value": 5.56
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.8,
+    "zero_point": null
+   },
+   "question_id": 47090,
+   "reasoning": "(a) **Time left:** The auction is on Thursday, December 10, 2026, and results post around 13:00 ET. That is about 10 days, or 8 trading days, from November 30.\n\n(b) **If nothing changed:** The secondary 30-year is about 5.31% (it was 5.33% on November 27). Recent auctions have tailed slightly, so the high yield would be roughly 5.31\u20135.33%.\n\n(c) **If the current trend continued:** Long-end yields have drifted down about 11\u201313bp since the November auction. Continuing that drift would put the print near 5.20\u20135.25%. The opposing trend is rising short-end yields as hikes get priced in, combined with softening demand (lower bid-to-cover, small tails). That would argue for 5.35\u20135.40%. On balance the trends roughly offset.\n\n(d) **Expectations of experts and markets:** The forward is essentially the current yield, around 5.31%, plus a typical tail of 0\u20132bp. A December hike is almost fully priced (about 96%), so the decision itself is not a surprise. The Summary of Economic Projections, the dot plot, and the November CPI released the morning of the auction are the key risks. Daily volatility in the 30-year is about 6\u20137bp, which implies a standard deviation of roughly 18\u201320bp over 8 trading days, with somewhat fat tails.\n\n(e) **Low-outcome scenario:** A weak November jobs report and soft CPI on auction morning would help. So would a Fed that hikes but signals it is done, and strong pension or foreign demand producing a stop-through. Together these could push the yield to 5.00\u20135.10%.\n\n(f) **High-outcome scenario:** A hot CPI print combined with hawkish dots implying more hikes would push yields up. Add fiscal or term-premium worries and a sloppy auction with a 3\u20134bp tail, and the print could reach 5.55\u20135.65%, retesting October's 5.618%.\n\nPercentile 10: 5.07\nPercentile 20: 5.16\nPercentile 40: 5.28\nPercentile 60: 5.36\nPercentile 80: 5.47\nPercentile 90: 5.56",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: 30-year reopening auction, December 10, 2026**\n\n**Current state (as of Nov 30, 2026)**\n- The last 30-year auction was the November 12 new issue, which set a high yield of 5.441%. The Treasury sold $25B in 30-year bonds at that high yield, trailing pre-auction expectations as demand softened. Bid-to-cover was 2.36, down from 2.54 at the prior sale. The high yield was lower than the 5.618% at the previous 30-year sale.\n- The December 10 reopening is the same security. The new 30-year bond carries a 5.375% coupon and matures Nov. 15, 2036 (the source has a typo; the question specifies 2056, which matches the CNBC and TreasuryDirect-style CUSIP data I saw).\n- Secondary-market yields have fallen since the auction. Wolf Street reported the 30-year at 5.47% after a 21 basis point weekly rise in mid-November. By November 25, FRED's H.15 series showed 5.24. On November 30, CNBC reported the 30-year down more than 1 basis point at 5.305%. Another note cites 5.33% (-1.8bp) for the week. These are not identical, but all sit roughly 10\u201320bp below the November auction's level.\n\n**Scheduled before close**\n- Date: FXStreet lists the next release for Dec 10 at 18:00 UTC. A US500 listing gives an announcement date of Dec 3, an auction date of Dec 10, and an issue date of Dec 15. I did not confirm these against Treasury's own calendar.\n- Auction size: not found. It is normally announced a few days before the auction (a market note says sizes for next week's 3-, 10- and 30-year auctions come out Thursday, Dec 3). I could not find the announced amount.\n- Macro events: the November jobs report is due Friday, Dec 4 (per CNBC). The Fed decision is on Dec 9, the day before the auction. One market note puts the probability of a December rate hike at about 99%. That figure comes from a single blog post and I could not verify it independently.\n\n**Recent history (30-year high yields, 2026, from Investing.com's calendar)**\n- Jan 4.825%, Feb 4.750%, Mar 4.871%, Apr 4.876%, May 5.050%, Jul 5.058%, Aug 5.216%, Sep 5.308%, Oct 5.618%, Nov 5.441%.\n- The series rose steadily through the year, with the October print the highest. Since then it has eased, and late-November secondary yields are below the November auction.\n- Other sources describe the August high as the highest 30-year auction yield since 2001.\n- I did not find a reliable historical base rate for how far a reopening's high yield typically moves from the prior auction or from the secondary yield. Treat the month-to-month changes above as the only empirical reference I have.\n\n**Resolution if nothing changes**\n- The auction would be held on Dec 10, inside the Dec 12 window, so the question would not be annulled.\n- The high yield would be published on TreasuryDirect's Auction Results page the same day, around 1pm ET (18:00 UTC). It would be reported as a number with three decimals, for example 5.441.\n- The relevant figure is the high yield only. It is not the 5.375% coupon, the median, or the secondary yield on the day.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Nothing I found shows the question is decided. The auction hasn't happened, and Treasury's own schedule confirms the dates.\n\n**1. Base rate**\n- Treasury's tentative schedule lists a Dec 3 announcement, Dec 10 auction and Dec 15 settlement, which confirms the date the first rundown could not verify (30-Year BOND | R | Thursday, December 03, 2026 | Thursday, December 10, 2026 | Tuesday, December 15, 2026).\n- Across the 2026 30-year auctions, I count 10 consecutive steps. The high yield rose in 7 and fell in 3 (Feb, Jun, Nov). Absolute moves had a median of about 11bp, ranging from 0.5bp (Apr) to 31bp (Oct, +31 bp vs prior auction). The Nov auction fell about 18bp from October.\n- Earlier reopenings are more volatile. Jul 2024 was 4.405%, Oct 2024 4.389%, Dec 2024 4.535%, and Jan 2025 4.913%, per SquawkDeck's results table. That run includes a roughly 38bp jump.\n- The first rundown's list omits the June 11 reopening, which was set at 5.02%.\n\n**2. Primary source**\n- I could not access the TreasuryDirect results page, so there is no official value for the Nov 12 auction beyond secondary reports.\n- Latest secondary data: CNBC's Nov 30 morning report had the 30-year down 1 basis point at 5.3088%. A Nov 27 close was 5.33%. The FRED snippet I saw is dated Aug 18, so I did not use it.\n\n**3. Strongest evidence against the first rundown's implied direction (a lower yield)**\n- Short-end yields are rising. One note reports the 3-month yield rose by 16.4 bp over a month, reflecting policy rate hikes being priced in. The Fed decides Dec 9, the day before the auction (Federal Reserve's rate decision on Dec. 9).\n- Auctions have tended to clear above the market. The June stop was 1.2 basis points above the prevailing yield in the secondary market. The Nov stop was 0.4 basis point above when-issued.\n- Demand is softening. Bid-to-cover fell to 2.36x from 2.54x, and the Nov auction tailed.\n- The secondary decline (about 11\u201313bp below 5.441) is the main support for a lower print. The short-end move and the tail pattern cut against it.\n- The \"99% December hike\" figure is an unverified blog claim. I did not use it.\n\n**Could not find:** the TreasuryDirect page; the Dec 10 auction size (due Dec 3); a verified December hike probability; and any systematic study of reopening stop-outs versus the prior auction or secondary yields. My base rate rests on about 15 data points.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T18:00:55.867519+00:00",
+ "scheduled_resolution_time": "2026-12-10T22:00:00+00:00",
+ "status": "forecast",
+ "title": "What will the high yield be at the U.S. Treasury's 30-year bond reopening auction on December 10, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46832"
+}
