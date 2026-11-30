@@ -1,0 +1,2153 @@
+{
+ "accessed_at": "2026-11-30T15:12:01.556515+00:00",
+ "close_time": "2026-11-30T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.131414,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001113,
+   "in": 3627,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.010888,
+   "in": 2459,
+   "out": 597,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.031,
+   "in": 6870,
+   "out": 1726,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.002696,
+   "in": 18946,
+   "out": 1603,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024628,
+   "in": 35177,
+   "out": 2220,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02528,
+   "in": 25323,
+   "out": 5496,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.0351,
+   "in": 3435,
+   "out": 1068,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000709,
+   "in": 2154,
+   "out": 987,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T15:13:57.719080+00:00",
+ "num_forecasters": 236,
+ "open_time": "2026-11-30T15:00:00+00:00",
+ "post_id": 46772,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.06930617283333333,
+    "value": 150.0
+   },
+   {
+    "percentile": 0.07298527336666667,
+    "value": 150.75
+   },
+   {
+    "percentile": 0.0766643739,
+    "value": 151.5
+   },
+   {
+    "percentile": 0.08034347443333333,
+    "value": 152.25
+   },
+   {
+    "percentile": 0.08402257496666667,
+    "value": 153.0
+   },
+   {
+    "percentile": 0.08770167546666667,
+    "value": 153.75
+   },
+   {
+    "percentile": 0.09138077603333333,
+    "value": 154.5
+   },
+   {
+    "percentile": 0.09505987653333332,
+    "value": 155.25
+   },
+   {
+    "percentile": 0.09873897706666668,
+    "value": 156.0
+   },
+   {
+    "percentile": 0.10241807759999999,
+    "value": 156.75
+   },
+   {
+    "percentile": 0.10570511466666666,
+    "value": 157.5
+   },
+   {
+    "percentile": 0.10879611993333332,
+    "value": 158.25
+   },
+   {
+    "percentile": 0.11188712523333334,
+    "value": 159.0
+   },
+   {
+    "percentile": 0.1149781305,
+    "value": 159.75
+   },
+   {
+    "percentile": 0.1180691358,
+    "value": 160.5
+   },
+   {
+    "percentile": 0.1211601411,
+    "value": 161.25
+   },
+   {
+    "percentile": 0.12425114636666666,
+    "value": 162.0
+   },
+   {
+    "percentile": 0.1273421517,
+    "value": 162.75
+   },
+   {
+    "percentile": 0.13058395063333336,
+    "value": 163.5
+   },
+   {
+    "percentile": 0.13390114639999998,
+    "value": 164.25
+   },
+   {
+    "percentile": 0.13721834213333334,
+    "value": 165.0
+   },
+   {
+    "percentile": 0.14053553793333332,
+    "value": 165.75
+   },
+   {
+    "percentile": 0.1438527337,
+    "value": 166.5
+   },
+   {
+    "percentile": 0.14716992943333332,
+    "value": 167.25
+   },
+   {
+    "percentile": 0.15048712523333332,
+    "value": 168.0
+   },
+   {
+    "percentile": 0.153804321,
+    "value": 168.75
+   },
+   {
+    "percentile": 0.15712151676666666,
+    "value": 169.5
+   },
+   {
+    "percentile": 0.1604387125,
+    "value": 170.25
+   },
+   {
+    "percentile": 0.1637559083,
+    "value": 171.0
+   },
+   {
+    "percentile": 0.16707310406666667,
+    "value": 171.75
+   },
+   {
+    "percentile": 0.17039029983333334,
+    "value": 172.5
+   },
+   {
+    "percentile": 0.17370749559999998,
+    "value": 173.25
+   },
+   {
+    "percentile": 0.17702469136666665,
+    "value": 174.0
+   },
+   {
+    "percentile": 0.18034188713333332,
+    "value": 174.75
+   },
+   {
+    "percentile": 0.18396402113333332,
+    "value": 175.5
+   },
+   {
+    "percentile": 0.18773862433333333,
+    "value": 176.25
+   },
+   {
+    "percentile": 0.19151322753333333,
+    "value": 177.0
+   },
+   {
+    "percentile": 0.1952878306666667,
+    "value": 177.75
+   },
+   {
+    "percentile": 0.19937608463333334,
+    "value": 178.5
+   },
+   {
+    "percentile": 0.20362116403333333,
+    "value": 179.25
+   },
+   {
+    "percentile": 0.20786624336666668,
+    "value": 180.0
+   },
+   {
+    "percentile": 0.21211132273333333,
+    "value": 180.75
+   },
+   {
+    "percentile": 0.21635640209999998,
+    "value": 181.5
+   },
+   {
+    "percentile": 0.22060148146666667,
+    "value": 182.25
+   },
+   {
+    "percentile": 0.22484656083333335,
+    "value": 183.0
+   },
+   {
+    "percentile": 0.22909164020000003,
+    "value": 183.75
+   },
+   {
+    "percentile": 0.23365037033333333,
+    "value": 184.5
+   },
+   {
+    "percentile": 0.23836592590000003,
+    "value": 185.25
+   },
+   {
+    "percentile": 0.24308148146666664,
+    "value": 186.0
+   },
+   {
+    "percentile": 0.247797037,
+    "value": 186.75
+   },
+   {
+    "percentile": 0.25251259256666664,
+    "value": 187.5
+   },
+   {
+    "percentile": 0.25722814813333333,
+    "value": 188.25
+   },
+   {
+    "percentile": 0.2619437036666667,
+    "value": 189.0
+   },
+   {
+    "percentile": 0.2666592592333334,
+    "value": 189.75
+   },
+   {
+    "percentile": 0.2713748148,
+    "value": 190.5
+   },
+   {
+    "percentile": 0.27609037033333333,
+    "value": 191.25
+   },
+   {
+    "percentile": 0.2808059259,
+    "value": 192.0
+   },
+   {
+    "percentile": 0.28552148146666667,
+    "value": 192.75
+   },
+   {
+    "percentile": 0.29023703700000003,
+    "value": 193.5
+   },
+   {
+    "percentile": 0.29495259256666667,
+    "value": 194.25
+   },
+   {
+    "percentile": 0.29966814813333326,
+    "value": 195.0
+   },
+   {
+    "percentile": 0.3043837036666666,
+    "value": 195.75
+   },
+   {
+    "percentile": 0.3090992592333333,
+    "value": 196.5
+   },
+   {
+    "percentile": 0.3138148148,
+    "value": 197.25
+   },
+   {
+    "percentile": 0.31853037033333337,
+    "value": 198.0
+   },
+   {
+    "percentile": 0.3232459259,
+    "value": 198.75
+   },
+   {
+    "percentile": 0.32796148146666665,
+    "value": 199.5
+   },
+   {
+    "percentile": 0.332677037,
+    "value": 200.25
+   },
+   {
+    "percentile": 0.3373925925666666,
+    "value": 201.0
+   },
+   {
+    "percentile": 0.3421081481333333,
+    "value": 201.75
+   },
+   {
+    "percentile": 0.34682370366666665,
+    "value": 202.5
+   },
+   {
+    "percentile": 0.3515392592333333,
+    "value": 203.25
+   },
+   {
+    "percentile": 0.35625481480000004,
+    "value": 204.0
+   },
+   {
+    "percentile": 0.36097037033333335,
+    "value": 204.75
+   },
+   {
+    "percentile": 0.3656859259,
+    "value": 205.5
+   },
+   {
+    "percentile": 0.3704014814666667,
+    "value": 206.25
+   },
+   {
+    "percentile": 0.37511703700000004,
+    "value": 207.0
+   },
+   {
+    "percentile": 0.3798325925666666,
+    "value": 207.75
+   },
+   {
+    "percentile": 0.3847170370333333,
+    "value": 208.5
+   },
+   {
+    "percentile": 0.3896859259,
+    "value": 209.25
+   },
+   {
+    "percentile": 0.3946548148,
+    "value": 210.0
+   },
+   {
+    "percentile": 0.39962370369999994,
+    "value": 210.75
+   },
+   {
+    "percentile": 0.4052460317333333,
+    "value": 211.5
+   },
+   {
+    "percentile": 0.4111950793666666,
+    "value": 212.25
+   },
+   {
+    "percentile": 0.4171441269666667,
+    "value": 213.0
+   },
+   {
+    "percentile": 0.4230931746,
+    "value": 213.75
+   },
+   {
+    "percentile": 0.4291206349,
+    "value": 214.5
+   },
+   {
+    "percentile": 0.4351873015999999,
+    "value": 215.25
+   },
+   {
+    "percentile": 0.44125396823333335,
+    "value": 216.0
+   },
+   {
+    "percentile": 0.44732063493333335,
+    "value": 216.75
+   },
+   {
+    "percentile": 0.4533873016,
+    "value": 217.5
+   },
+   {
+    "percentile": 0.45945396823333334,
+    "value": 218.25
+   },
+   {
+    "percentile": 0.46552063493333334,
+    "value": 219.0
+   },
+   {
+    "percentile": 0.47158730156666673,
+    "value": 219.75
+   },
+   {
+    "percentile": 0.4776539682666667,
+    "value": 220.5
+   },
+   {
+    "percentile": 0.48372063490000006,
+    "value": 221.25
+   },
+   {
+    "percentile": 0.4897873016,
+    "value": 222.0
+   },
+   {
+    "percentile": 0.4958539682666667,
+    "value": 222.75
+   },
+   {
+    "percentile": 0.5019206348999999,
+    "value": 223.5
+   },
+   {
+    "percentile": 0.5079873015999999,
+    "value": 224.25
+   },
+   {
+    "percentile": 0.5140539682333334,
+    "value": 225.0
+   },
+   {
+    "percentile": 0.5201206349333333,
+    "value": 225.75
+   },
+   {
+    "percentile": 0.5261873015666666,
+    "value": 226.5
+   },
+   {
+    "percentile": 0.5322539682666666,
+    "value": 227.25
+   },
+   {
+    "percentile": 0.5383206349333333,
+    "value": 228.0
+   },
+   {
+    "percentile": 0.5443873015666667,
+    "value": 228.75
+   },
+   {
+    "percentile": 0.5504539682666666,
+    "value": 229.5
+   },
+   {
+    "percentile": 0.5565206349,
+    "value": 230.25
+   },
+   {
+    "percentile": 0.5625873016000001,
+    "value": 231.0
+   },
+   {
+    "percentile": 0.5686539682333333,
+    "value": 231.75
+   },
+   {
+    "percentile": 0.5741210084333334,
+    "value": 232.5
+   },
+   {
+    "percentile": 0.5792882353,
+    "value": 233.25
+   },
+   {
+    "percentile": 0.5844554621666668,
+    "value": 234.0
+   },
+   {
+    "percentile": 0.5890226890666667,
+    "value": 234.75
+   },
+   {
+    "percentile": 0.5935899159666667,
+    "value": 235.5
+   },
+   {
+    "percentile": 0.5981571428666667,
+    "value": 236.25
+   },
+   {
+    "percentile": 0.6027243697333334,
+    "value": 237.0
+   },
+   {
+    "percentile": 0.6072915966666667,
+    "value": 237.75
+   },
+   {
+    "percentile": 0.6118588235333333,
+    "value": 238.5
+   },
+   {
+    "percentile": 0.6164260504,
+    "value": 239.25
+   },
+   {
+    "percentile": 0.6209932773,
+    "value": 240.0
+   },
+   {
+    "percentile": 0.6255605042,
+    "value": 240.75
+   },
+   {
+    "percentile": 0.6301277311,
+    "value": 241.5
+   },
+   {
+    "percentile": 0.6345401960666667,
+    "value": 242.25
+   },
+   {
+    "percentile": 0.6386431372666667,
+    "value": 243.0
+   },
+   {
+    "percentile": 0.6427460784333334,
+    "value": 243.75
+   },
+   {
+    "percentile": 0.6468490196,
+    "value": 244.5
+   },
+   {
+    "percentile": 0.6509519608,
+    "value": 245.25
+   },
+   {
+    "percentile": 0.6550549019666666,
+    "value": 246.0
+   },
+   {
+    "percentile": 0.6591578431333334,
+    "value": 246.75
+   },
+   {
+    "percentile": 0.6632607843,
+    "value": 247.5
+   },
+   {
+    "percentile": 0.6673637255,
+    "value": 248.25
+   },
+   {
+    "percentile": 0.6714666666666668,
+    "value": 249.0
+   },
+   {
+    "percentile": 0.6755696078333333,
+    "value": 249.75
+   },
+   {
+    "percentile": 0.6796725490333334,
+    "value": 250.5
+   },
+   {
+    "percentile": 0.6837754902,
+    "value": 251.25
+   },
+   {
+    "percentile": 0.6878784313666667,
+    "value": 252.0
+   },
+   {
+    "percentile": 0.6919813725333332,
+    "value": 252.75
+   },
+   {
+    "percentile": 0.6960843137333333,
+    "value": 253.5
+   },
+   {
+    "percentile": 0.7001872549,
+    "value": 254.25
+   },
+   {
+    "percentile": 0.7042901960666667,
+    "value": 255.0
+   },
+   {
+    "percentile": 0.7083931372666666,
+    "value": 255.75
+   },
+   {
+    "percentile": 0.7124960784333333,
+    "value": 256.5
+   },
+   {
+    "percentile": 0.7165990195999999,
+    "value": 257.25
+   },
+   {
+    "percentile": 0.7207019608,
+    "value": 258.0
+   },
+   {
+    "percentile": 0.7248049019666668,
+    "value": 258.75
+   },
+   {
+    "percentile": 0.7289078431333333,
+    "value": 259.5
+   },
+   {
+    "percentile": 0.7330107843000001,
+    "value": 260.25
+   },
+   {
+    "percentile": 0.7371137255,
+    "value": 261.0
+   },
+   {
+    "percentile": 0.7412166666666667,
+    "value": 261.75
+   },
+   {
+    "percentile": 0.7453196078333333,
+    "value": 262.5
+   },
+   {
+    "percentile": 0.7494225490333334,
+    "value": 263.25
+   },
+   {
+    "percentile": 0.7535254902,
+    "value": 264.0
+   },
+   {
+    "percentile": 0.7576284313666667,
+    "value": 264.75
+   },
+   {
+    "percentile": 0.7617313725333333,
+    "value": 265.5
+   },
+   {
+    "percentile": 0.7656666666666667,
+    "value": 266.25
+   },
+   {
+    "percentile": 0.7692666666666668,
+    "value": 267.0
+   },
+   {
+    "percentile": 0.7728666666666667,
+    "value": 267.75
+   },
+   {
+    "percentile": 0.7764666666666667,
+    "value": 268.5
+   },
+   {
+    "percentile": 0.7800666666666668,
+    "value": 269.25
+   },
+   {
+    "percentile": 0.7836666666666666,
+    "value": 270.0
+   },
+   {
+    "percentile": 0.7872666666666667,
+    "value": 270.75
+   },
+   {
+    "percentile": 0.7908666666666667,
+    "value": 271.5
+   },
+   {
+    "percentile": 0.7942828282666667,
+    "value": 272.25
+   },
+   {
+    "percentile": 0.7973313131333333,
+    "value": 273.0
+   },
+   {
+    "percentile": 0.8003797979666666,
+    "value": 273.75
+   },
+   {
+    "percentile": 0.8034282828333333,
+    "value": 274.5
+   },
+   {
+    "percentile": 0.8064767676666666,
+    "value": 275.25
+   },
+   {
+    "percentile": 0.8095252525333333,
+    "value": 276.0
+   },
+   {
+    "percentile": 0.8125737373666667,
+    "value": 276.75
+   },
+   {
+    "percentile": 0.8156222222333334,
+    "value": 277.5
+   },
+   {
+    "percentile": 0.8186707070666667,
+    "value": 278.25
+   },
+   {
+    "percentile": 0.8217191919333334,
+    "value": 279.0
+   },
+   {
+    "percentile": 0.8247676767666666,
+    "value": 279.75
+   },
+   {
+    "percentile": 0.8274640782666666,
+    "value": 280.5
+   },
+   {
+    "percentile": 0.8299844381333333,
+    "value": 281.25
+   },
+   {
+    "percentile": 0.8325047979666667,
+    "value": 282.0
+   },
+   {
+    "percentile": 0.8350251578333333,
+    "value": 282.75
+   },
+   {
+    "percentile": 0.8375455176666667,
+    "value": 283.5
+   },
+   {
+    "percentile": 0.8400658775333333,
+    "value": 284.25
+   },
+   {
+    "percentile": 0.8425862373666666,
+    "value": 285.0
+   },
+   {
+    "percentile": 0.8451065972333334,
+    "value": 285.75
+   },
+   {
+    "percentile": 0.8476269570666667,
+    "value": 286.5
+   },
+   {
+    "percentile": 0.8501473169333332,
+    "value": 287.25
+   },
+   {
+    "percentile": 0.8526676767666667,
+    "value": 288.0
+   },
+   {
+    "percentile": 0.8551880366,
+    "value": 288.75
+   },
+   {
+    "percentile": 0.8577083964666666,
+    "value": 289.5
+   },
+   {
+    "percentile": 0.8602287563000001,
+    "value": 290.25
+   },
+   {
+    "percentile": 0.8627491161666666,
+    "value": 291.0
+   },
+   {
+    "percentile": 0.8652694759999999,
+    "value": 291.75
+   },
+   {
+    "percentile": 0.8681856692,
+    "value": 292.5
+   },
+   {
+    "percentile": 0.8712997790333333,
+    "value": 293.25
+   },
+   {
+    "percentile": 0.8744138889,
+    "value": 294.0
+   },
+   {
+    "percentile": 0.8775279987333334,
+    "value": 294.75
+   },
+   {
+    "percentile": 0.8806421086,
+    "value": 295.5
+   },
+   {
+    "percentile": 0.8837562184333333,
+    "value": 296.25
+   },
+   {
+    "percentile": 0.8868703282666667,
+    "value": 297.0
+   },
+   {
+    "percentile": 0.8899844381333333,
+    "value": 297.75
+   },
+   {
+    "percentile": 0.8930985479666665,
+    "value": 298.5
+   },
+   {
+    "percentile": 0.8962126578333334,
+    "value": 299.25
+   },
+   {
+    "percentile": 0.8993267676666666,
+    "value": 300.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 150.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 300.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.069474,
+  0.073159,
+  0.076844,
+  0.080529,
+  0.084214,
+  0.087899,
+  0.091584,
+  0.095269,
+  0.098954,
+  0.102639,
+  0.105937,
+  0.109041,
+  0.112144,
+  0.115248,
+  0.118352,
+  0.121456,
+  0.12456,
+  0.127664,
+  0.130917,
+  0.134244,
+  0.137572,
+  0.140899,
+  0.144227,
+  0.147554,
+  0.150881,
+  0.154209,
+  0.157536,
+  0.160863,
+  0.164191,
+  0.167518,
+  0.170846,
+  0.174173,
+  0.1775,
+  0.180828,
+  0.184456,
+  0.188236,
+  0.192015,
+  0.195794,
+  0.199884,
+  0.204128,
+  0.208372,
+  0.212616,
+  0.21686,
+  0.221104,
+  0.225348,
+  0.229593,
+  0.234147,
+  0.238856,
+  0.243565,
+  0.248273,
+  0.252982,
+  0.257691,
+  0.2624,
+  0.267109,
+  0.271818,
+  0.276527,
+  0.281236,
+  0.285945,
+  0.290654,
+  0.295363,
+  0.300072,
+  0.304781,
+  0.30949,
+  0.314199,
+  0.318908,
+  0.323617,
+  0.328326,
+  0.333035,
+  0.337744,
+  0.342453,
+  0.347162,
+  0.351871,
+  0.35658,
+  0.361289,
+  0.365998,
+  0.370707,
+  0.375416,
+  0.380125,
+  0.385,
+  0.38996,
+  0.394919,
+  0.399878,
+  0.405483,
+  0.411411,
+  0.417338,
+  0.423266,
+  0.429271,
+  0.435315,
+  0.441359,
+  0.447403,
+  0.453447,
+  0.459491,
+  0.465534,
+  0.471578,
+  0.477622,
+  0.483666,
+  0.48971,
+  0.495754,
+  0.501798,
+  0.507841,
+  0.513885,
+  0.519929,
+  0.525973,
+  0.532017,
+  0.538061,
+  0.544105,
+  0.550149,
+  0.556192,
+  0.562236,
+  0.56828,
+  0.573732,
+  0.578887,
+  0.584042,
+  0.588604,
+  0.593167,
+  0.597729,
+  0.602292,
+  0.606854,
+  0.611417,
+  0.615979,
+  0.620541,
+  0.625104,
+  0.629666,
+  0.634076,
+  0.638179,
+  0.642283,
+  0.646387,
+  0.650491,
+  0.654594,
+  0.658698,
+  0.662802,
+  0.666905,
+  0.671009,
+  0.675113,
+  0.679216,
+  0.68332,
+  0.687424,
+  0.691528,
+  0.695631,
+  0.699735,
+  0.703839,
+  0.707942,
+  0.712046,
+  0.71615,
+  0.720254,
+  0.724357,
+  0.728461,
+  0.732565,
+  0.736668,
+  0.740772,
+  0.744876,
+  0.748979,
+  0.753083,
+  0.757187,
+  0.761291,
+  0.765229,
+  0.768835,
+  0.772442,
+  0.776049,
+  0.779656,
+  0.783263,
+  0.786869,
+  0.790476,
+  0.793901,
+  0.796963,
+  0.800025,
+  0.803087,
+  0.806149,
+  0.809211,
+  0.812273,
+  0.815335,
+  0.818397,
+  0.821459,
+  0.82452,
+  0.827235,
+  0.829775,
+  0.832315,
+  0.834855,
+  0.837395,
+  0.839935,
+  0.842475,
+  0.845015,
+  0.847555,
+  0.850096,
+  0.852636,
+  0.855176,
+  0.857716,
+  0.860256,
+  0.862796,
+  0.865336,
+  0.868267,
+  0.871394,
+  0.874521,
+  0.877648,
+  0.880774,
+  0.883901,
+  0.887028,
+  0.890155,
+  0.893281,
+  0.896408,
+  0.899535
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47029,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.0533,
+    0.0562,
+    0.0591,
+    0.062,
+    0.0649,
+    0.0678,
+    0.0707,
+    0.0736,
+    0.0765,
+    0.0794,
+    0.0823,
+    0.0852,
+    0.0881,
+    0.091,
+    0.0939,
+    0.0968,
+    0.0997,
+    0.103052,
+    0.106631,
+    0.11021,
+    0.113788,
+    0.117367,
+    0.120945,
+    0.124524,
+    0.128102,
+    0.131681,
+    0.13526,
+    0.138838,
+    0.142417,
+    0.145995,
+    0.149574,
+    0.153152,
+    0.156731,
+    0.16031,
+    0.163888,
+    0.167467,
+    0.171045,
+    0.174624,
+    0.178202,
+    0.181781,
+    0.18536,
+    0.188938,
+    0.192517,
+    0.196095,
+    0.199674,
+    0.204559,
+    0.210098,
+    0.215637,
+    0.221176,
+    0.226715,
+    0.232254,
+    0.237793,
+    0.243331,
+    0.24887,
+    0.254409,
+    0.259948,
+    0.265487,
+    0.271026,
+    0.276565,
+    0.282104,
+    0.287643,
+    0.293181,
+    0.29872,
+    0.304259,
+    0.309798,
+    0.315337,
+    0.320876,
+    0.326415,
+    0.331954,
+    0.337493,
+    0.343031,
+    0.34857,
+    0.354109,
+    0.359648,
+    0.365187,
+    0.370726,
+    0.376265,
+    0.381804,
+    0.387343,
+    0.392881,
+    0.39842,
+    0.405005,
+    0.412112,
+    0.419219,
+    0.426326,
+    0.433433,
+    0.44054,
+    0.447648,
+    0.454755,
+    0.461862,
+    0.468969,
+    0.476076,
+    0.483183,
+    0.49029,
+    0.497398,
+    0.504505,
+    0.511612,
+    0.518719,
+    0.525826,
+    0.532933,
+    0.54004,
+    0.547148,
+    0.554255,
+    0.561362,
+    0.568469,
+    0.575576,
+    0.582683,
+    0.58979,
+    0.596898,
+    0.602829,
+    0.608171,
+    0.613514,
+    0.618857,
+    0.6242,
+    0.629543,
+    0.634886,
+    0.640229,
+    0.645571,
+    0.650914,
+    0.656257,
+    0.6616,
+    0.666943,
+    0.672286,
+    0.677629,
+    0.682971,
+    0.688314,
+    0.693657,
+    0.699,
+    0.704343,
+    0.709686,
+    0.715029,
+    0.720371,
+    0.725714,
+    0.731057,
+    0.7364,
+    0.741743,
+    0.747086,
+    0.752429,
+    0.757771,
+    0.763114,
+    0.768457,
+    0.7738,
+    0.779143,
+    0.784486,
+    0.789829,
+    0.795171,
+    0.799824,
+    0.803096,
+    0.806367,
+    0.809639,
+    0.812911,
+    0.816183,
+    0.819454,
+    0.822726,
+    0.825998,
+    0.82927,
+    0.832541,
+    0.835813,
+    0.839085,
+    0.842357,
+    0.845628,
+    0.8489,
+    0.852172,
+    0.855443,
+    0.858715,
+    0.861987,
+    0.865259,
+    0.86853,
+    0.871802,
+    0.875074,
+    0.878346,
+    0.881617,
+    0.884889,
+    0.888161,
+    0.891433,
+    0.894704,
+    0.897976,
+    0.900553,
+    0.902782,
+    0.905012,
+    0.907241,
+    0.909471,
+    0.9117,
+    0.913929,
+    0.916159,
+    0.918388,
+    0.920618,
+    0.922847,
+    0.925076,
+    0.927306,
+    0.929535,
+    0.931765,
+    0.933994,
+    0.936224,
+    0.938453,
+    0.940682,
+    0.942912,
+    0.945141,
+    0.947371,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 163.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 184.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 211.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 232.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 260.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 283.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 150.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 300.0,
+    "zero_point": null
+   },
+   "question_id": 47029,
+   "reasoning": "(a) About 31 days, or roughly 22 trading days, remain until the close on December 31, 2026.\n\n(b) If nothing changed, the stock would close near $227, the latest price.\n\n(c) If the recent trend continued, the picture is mixed. The stock peaked at $280.80 on November 9, fell to about $200, and has recently bounced to about $227. The 50-day moving average is about $214. Continuing the trend would put the price somewhere between $210 and $250.\n\n(d) Analyst consensus is a target near $164, well below the current price, with a high of $305 and a low of $45. The market has priced the stock on a momentum and catalyst basis. Implied volatility is probably around 80-90% annualized given the 2026 moves. Over one month, that gives a standard deviation of about 0.85 \u00d7 sqrt(1/12) \u2248 24%, so roughly \u00b1$55.\n\n(e) A low outcome could come from several sources:\n- The intismeran filing is delayed or the FDA signals problems.\n- A setback in the hantavirus or flu data.\n- Broad selling of a stock that has risen 7x, with the price drifting back toward analyst targets near $150.\n- Policy hits to vaccines, for example from HHS under RFK Jr.\n\n(f) A high outcome could come from the Merck/Moderna intismeran filing being accepted with strong data, hantavirus outbreak news, or a short squeeze. The price could then retest or exceed $280-300.\n\nThe question creator's range of 150 to 300 is roughly the 5-95% band. I'll use a lognormal-ish distribution centered near $224, with a slightly fat left tail.\n\nPercentile 10: 163\nPercentile 20: 184\nPercentile 40: 211\nPercentile 60: 232\nPercentile 80: 260\nPercentile 90: 283",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.0533,
+    0.0562,
+    0.0591,
+    0.062,
+    0.0649,
+    0.0678,
+    0.0707,
+    0.0736,
+    0.0765,
+    0.0794,
+    0.0823,
+    0.0852,
+    0.0881,
+    0.091,
+    0.0939,
+    0.0968,
+    0.0997,
+    0.103052,
+    0.106631,
+    0.11021,
+    0.113788,
+    0.117367,
+    0.120945,
+    0.124524,
+    0.128102,
+    0.131681,
+    0.13526,
+    0.138838,
+    0.142417,
+    0.145995,
+    0.149574,
+    0.153152,
+    0.156731,
+    0.16031,
+    0.163888,
+    0.167467,
+    0.171045,
+    0.174624,
+    0.178202,
+    0.181781,
+    0.18536,
+    0.188938,
+    0.192517,
+    0.196095,
+    0.199674,
+    0.204193,
+    0.209183,
+    0.214173,
+    0.219163,
+    0.224153,
+    0.229143,
+    0.234133,
+    0.239123,
+    0.244113,
+    0.249103,
+    0.254093,
+    0.259083,
+    0.264073,
+    0.269063,
+    0.274053,
+    0.279043,
+    0.284033,
+    0.289023,
+    0.294013,
+    0.299003,
+    0.303993,
+    0.308983,
+    0.313973,
+    0.318963,
+    0.323953,
+    0.328943,
+    0.333933,
+    0.338923,
+    0.343913,
+    0.348903,
+    0.353893,
+    0.358883,
+    0.363873,
+    0.368863,
+    0.373853,
+    0.378843,
+    0.383833,
+    0.388823,
+    0.393813,
+    0.398803,
+    0.404029,
+    0.409371,
+    0.414714,
+    0.420057,
+    0.4254,
+    0.430743,
+    0.436086,
+    0.441429,
+    0.446771,
+    0.452114,
+    0.457457,
+    0.4628,
+    0.468143,
+    0.473486,
+    0.478829,
+    0.484171,
+    0.489514,
+    0.494857,
+    0.5002,
+    0.505543,
+    0.510886,
+    0.516229,
+    0.521571,
+    0.526914,
+    0.532257,
+    0.5376,
+    0.542943,
+    0.548286,
+    0.553629,
+    0.558971,
+    0.564314,
+    0.569657,
+    0.575,
+    0.580343,
+    0.585686,
+    0.591029,
+    0.596371,
+    0.60125,
+    0.6052,
+    0.60915,
+    0.6131,
+    0.61705,
+    0.621,
+    0.62495,
+    0.6289,
+    0.63285,
+    0.6368,
+    0.64075,
+    0.6447,
+    0.64865,
+    0.6526,
+    0.65655,
+    0.6605,
+    0.66445,
+    0.6684,
+    0.67235,
+    0.6763,
+    0.68025,
+    0.6842,
+    0.68815,
+    0.6921,
+    0.69605,
+    0.7,
+    0.70395,
+    0.7079,
+    0.71185,
+    0.7158,
+    0.71975,
+    0.7237,
+    0.72765,
+    0.7316,
+    0.73555,
+    0.7395,
+    0.74345,
+    0.7474,
+    0.75135,
+    0.7553,
+    0.75925,
+    0.7632,
+    0.76715,
+    0.7711,
+    0.77505,
+    0.779,
+    0.78295,
+    0.7869,
+    0.79085,
+    0.7948,
+    0.79875,
+    0.801644,
+    0.804009,
+    0.806375,
+    0.808741,
+    0.811106,
+    0.813472,
+    0.815837,
+    0.818203,
+    0.820569,
+    0.822934,
+    0.8253,
+    0.827666,
+    0.830031,
+    0.832397,
+    0.834762,
+    0.837128,
+    0.839494,
+    0.841859,
+    0.844225,
+    0.846591,
+    0.848956,
+    0.851322,
+    0.853688,
+    0.856053,
+    0.858419,
+    0.860784,
+    0.86315
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 163.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 184.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 214.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 242.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 280.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 312.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 150.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 300.0,
+    "zero_point": null
+   },
+   "question_id": 47029,
+   "reasoning": "(a) **Time left:** About one month, or roughly 22 trading sessions. The question resolves at the close on Thursday, December 31, 2026, which is a regular session.\n\n(b) **If nothing changed:** The price would be about $229, based on the Nov 27 close of $228.64. It was trading near $234 intraday on Nov 30.\n\n(c) **If the current trend continued:** The stock has rebounded from $196.79 on Nov 18 and is now above its 7-, 20- and 50-day moving averages. If that rebound continued, it would reach the $250\u2013280 range by year-end. The larger trend since the Nov 9 high of $280.80 has been choppy and downward, so I don't extrapolate strongly in either direction.\n\n(d) **Experts and markets:** Analysts are far more bearish than the current price.\n- The average 12-month target is about $164, with Citi at $80 and Morgan Stanley at $95.\n- The bullish end is Piper Sandler at $305.\n- William Blair says the market is already pricing in a 70\u201375% chance of oncology success.\n\nI don't have an implied volatility figure. Realized volatility looks very high, around 80\u2013100% annualized. That implies a one-month standard deviation of roughly \u00b125% in log terms. I centre the distribution near the current price, about $228\u2013230.\n\n(e) **Low scenario:** The stock could fall to $140\u2013170 under any of these:\n- The Merck/Moderna filing for intismeran is delayed.\n- The FDA signals hostility to mRNA products.\n- An early or negative kidney-cancer Phase 2 readout.\n- A broad biotech sell-off or year-end tax-loss rotation out of a stock that has risen sevenfold this year.\n\n(f) **High scenario:** The stock could revisit or exceed $280 and reach $300 or more under any of these:\n- The intismeran filing is submitted early with priority-review chatter.\n- Strong kidney-cancer data or a hantavirus or pandemic-preparedness government contract.\n- Momentum and short-covering into year-end.\n\nMy percentiles follow a log-normal spread around about $229 with a one-month sigma of roughly 25%, with slightly wider tails to allow for unknowns.\n\nPercentile 10: 163\nPercentile 20: 184\nPercentile 40: 214\nPercentile 60: 242\nPercentile 80: 280\nPercentile 90: 312",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.107119,
+    0.109913,
+    0.112707,
+    0.115502,
+    0.118296,
+    0.121091,
+    0.123885,
+    0.12668,
+    0.129474,
+    0.132269,
+    0.135063,
+    0.137857,
+    0.140652,
+    0.143446,
+    0.146241,
+    0.149035,
+    0.15183,
+    0.154624,
+    0.157419,
+    0.160213,
+    0.163007,
+    0.165802,
+    0.168596,
+    0.171391,
+    0.174185,
+    0.17698,
+    0.179774,
+    0.182569,
+    0.185363,
+    0.188157,
+    0.190952,
+    0.193746,
+    0.196541,
+    0.199335,
+    0.203044,
+    0.207211,
+    0.211378,
+    0.215544,
+    0.219711,
+    0.223878,
+    0.228044,
+    0.232211,
+    0.236378,
+    0.240544,
+    0.244711,
+    0.248878,
+    0.253044,
+    0.257211,
+    0.261378,
+    0.265544,
+    0.269711,
+    0.273878,
+    0.278044,
+    0.282211,
+    0.286378,
+    0.290544,
+    0.294711,
+    0.298878,
+    0.303044,
+    0.307211,
+    0.311378,
+    0.315544,
+    0.319711,
+    0.323878,
+    0.328044,
+    0.332211,
+    0.336378,
+    0.340544,
+    0.344711,
+    0.348878,
+    0.353044,
+    0.357211,
+    0.361378,
+    0.365544,
+    0.369711,
+    0.373878,
+    0.378044,
+    0.382211,
+    0.386378,
+    0.390544,
+    0.394711,
+    0.398878,
+    0.405005,
+    0.412112,
+    0.419219,
+    0.426326,
+    0.433433,
+    0.44054,
+    0.447648,
+    0.454755,
+    0.461862,
+    0.468969,
+    0.476076,
+    0.483183,
+    0.49029,
+    0.497398,
+    0.504505,
+    0.511612,
+    0.518719,
+    0.525826,
+    0.532933,
+    0.54004,
+    0.547148,
+    0.554255,
+    0.561362,
+    0.568469,
+    0.575576,
+    0.582683,
+    0.58979,
+    0.596898,
+    0.602206,
+    0.606615,
+    0.611024,
+    0.615432,
+    0.619841,
+    0.62425,
+    0.628659,
+    0.633068,
+    0.637476,
+    0.641885,
+    0.646294,
+    0.650703,
+    0.655112,
+    0.659521,
+    0.663929,
+    0.668338,
+    0.672747,
+    0.677156,
+    0.681565,
+    0.685974,
+    0.690382,
+    0.694791,
+    0.6992,
+    0.703609,
+    0.708018,
+    0.712426,
+    0.716835,
+    0.721244,
+    0.725653,
+    0.730062,
+    0.734471,
+    0.738879,
+    0.743288,
+    0.747697,
+    0.752106,
+    0.756515,
+    0.760924,
+    0.765332,
+    0.769741,
+    0.77415,
+    0.778559,
+    0.782968,
+    0.787376,
+    0.791785,
+    0.796194,
+    0.8001,
+    0.803,
+    0.8059,
+    0.8088,
+    0.8117,
+    0.8146,
+    0.8175,
+    0.8204,
+    0.8233,
+    0.8262,
+    0.8291,
+    0.832,
+    0.8349,
+    0.8378,
+    0.8407,
+    0.8436,
+    0.8465,
+    0.8494,
+    0.8523,
+    0.8552,
+    0.8581,
+    0.861,
+    0.8639,
+    0.8668,
+    0.8697,
+    0.8726,
+    0.8755,
+    0.8784,
+    0.8813,
+    0.8842,
+    0.8871,
+    0.89,
+    0.8929,
+    0.8958,
+    0.8987,
+    0.902787,
+    0.907469,
+    0.91215,
+    0.916831,
+    0.921512,
+    0.926194,
+    0.930875,
+    0.935556,
+    0.940237,
+    0.944919,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 148.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 175.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 211.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 232.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 266.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 292.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 150.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 300.0,
+    "zero_point": null
+   },
+   "question_id": 47029,
+   "reasoning": "(a) About 31 days remain, roughly 21 trading days, until the December 31, 2026 close.\n\n(b) If nothing changed, the close would be about $228, the Nov 27 close. Finviz showed a pre-market price of about $234 on Nov 30.\n\n(c) If the current trend continued, the stock would keep its volatile recovery from the Nov 18 low of $196.79 and drift into the $230\u2013250 range. The trend since the Nov 9 peak of $280.80 is mixed, though, with a sharp drop followed by a rebound.\n\n(d) Analyst consensus targets average about $164, with a range of $45 to $305, so experts see the stock as overvalued. Markets are pricing in a high probability that the oncology programs succeed. Implied volatility is probably around 80\u201390% annualized. Over one month that is a standard deviation of roughly 24%, or about $55. The question creator's range of $150\u2013300 is roughly consistent with this.\n\n(e) A low outcome could come from a failed or delayed intismeran filing with the FDA, negative regulatory news on vaccines, or a broad biotech selloff. Any of these could push the stock to $140\u2013160.\n\n(f) A high outcome could come from a confirmed FDA filing for intismeran, a positive kidney-cancer readout, or a short squeeze. These could push the stock to $300\u2013350.\n\nI center the median slightly below the current price because of the downward drift from mean reversion and the high volatility. I keep the distribution wide.\n\nPercentile 10: 148\nPercentile 20: 175\nPercentile 40: 211\nPercentile 60: 232\nPercentile 80: 266\nPercentile 90: 292",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.055743,
+    0.061086,
+    0.066429,
+    0.071771,
+    0.077114,
+    0.082457,
+    0.0878,
+    0.093143,
+    0.098486,
+    0.102652,
+    0.106231,
+    0.10981,
+    0.113388,
+    0.116967,
+    0.120545,
+    0.124124,
+    0.127702,
+    0.131281,
+    0.13486,
+    0.138438,
+    0.142017,
+    0.145595,
+    0.149174,
+    0.152752,
+    0.156331,
+    0.15991,
+    0.163488,
+    0.167067,
+    0.170645,
+    0.174224,
+    0.177802,
+    0.181381,
+    0.18496,
+    0.188538,
+    0.192117,
+    0.195695,
+    0.199274,
+    0.203793,
+    0.208783,
+    0.213773,
+    0.218763,
+    0.223753,
+    0.228743,
+    0.233733,
+    0.238723,
+    0.243713,
+    0.248703,
+    0.253693,
+    0.258683,
+    0.263673,
+    0.268663,
+    0.273653,
+    0.278643,
+    0.283633,
+    0.288623,
+    0.293613,
+    0.298603,
+    0.303593,
+    0.308583,
+    0.313573,
+    0.318563,
+    0.323553,
+    0.328543,
+    0.333533,
+    0.338523,
+    0.343513,
+    0.348503,
+    0.353493,
+    0.358483,
+    0.363473,
+    0.368463,
+    0.373453,
+    0.378443,
+    0.383433,
+    0.388423,
+    0.393413,
+    0.398403,
+    0.4039,
+    0.40965,
+    0.4154,
+    0.42115,
+    0.4269,
+    0.43265,
+    0.4384,
+    0.44415,
+    0.4499,
+    0.45565,
+    0.4614,
+    0.46715,
+    0.4729,
+    0.47865,
+    0.4844,
+    0.49015,
+    0.4959,
+    0.50165,
+    0.5074,
+    0.51315,
+    0.5189,
+    0.52465,
+    0.5304,
+    0.53615,
+    0.5419,
+    0.54765,
+    0.5534,
+    0.55915,
+    0.5649,
+    0.57065,
+    0.5764,
+    0.58215,
+    0.5879,
+    0.59365,
+    0.5994,
+    0.60335,
+    0.6073,
+    0.61125,
+    0.6152,
+    0.61915,
+    0.6231,
+    0.62705,
+    0.631,
+    0.63495,
+    0.6389,
+    0.64285,
+    0.6468,
+    0.65075,
+    0.6547,
+    0.65865,
+    0.6626,
+    0.66655,
+    0.6705,
+    0.67445,
+    0.6784,
+    0.68235,
+    0.6863,
+    0.69025,
+    0.6942,
+    0.69815,
+    0.7021,
+    0.70605,
+    0.71,
+    0.71395,
+    0.7179,
+    0.72185,
+    0.7258,
+    0.72975,
+    0.7337,
+    0.73765,
+    0.7416,
+    0.74555,
+    0.7495,
+    0.75345,
+    0.7574,
+    0.76135,
+    0.7653,
+    0.76925,
+    0.7732,
+    0.77715,
+    0.7811,
+    0.78505,
+    0.789,
+    0.79295,
+    0.7969,
+    0.800298,
+    0.802594,
+    0.804889,
+    0.807185,
+    0.80948,
+    0.811776,
+    0.814071,
+    0.816367,
+    0.818662,
+    0.820958,
+    0.823253,
+    0.825548,
+    0.827844,
+    0.830139,
+    0.832435,
+    0.83473,
+    0.837026,
+    0.839321,
+    0.841617,
+    0.843912,
+    0.846208,
+    0.848503,
+    0.850798,
+    0.853094,
+    0.855389,
+    0.857685,
+    0.85998,
+    0.862276,
+    0.864571,
+    0.866867,
+    0.869162,
+    0.871458,
+    0.873753,
+    0.876048,
+    0.878344,
+    0.880639,
+    0.882935,
+    0.88523
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 157.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 178.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 208.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 234.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 272.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 305.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 150.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 300.0,
+    "zero_point": null
+   },
+   "question_id": 47029,
+   "reasoning": "(a) About one month remains: 22 trading days, from Nov 30 to Dec 31, 2026.\n\n(b) If nothing changed, the stock closes near $228.64, the Nov 27 close. Finviz showed about $233 intraday on Nov 30.\n\n(c) The stock rose from about $29 to a high of $280 this year, then fell to about $197 and recovered to about $229. The trend is volatile and has no clear direction over the last month, so continuing it means a price in the $200s to $230s.\n\n(d) Analysts' average target is about $164, with a range from $45 to $305. The market price is well above the consensus. Analyst targets usually lag a rally like this, so I give them modest weight. The question creator's range of $150 to $300 is a sensible bound.\n\n(e) A low outcome could come from a failed or delayed filing for the cancer therapy (intismeran) or negative regulatory news. A broad biotech selloff or tax-loss selling could add to it. Either could push the stock to about $130\u2013150.\n\n(f) A high outcome could come from a filed intismeran application, positive kidney-cancer data, or a new pandemic scare, such as hantavirus. A short squeeze could add to it. Any of these could push the stock to $300 or more.\n\nVolatility is very high, roughly 90\u2013100% annualized. Over one month that is about 27% (1 sigma). Around a median of $225, that puts the 10th percentile near $155 and the 90th near $315. I skew the distribution slightly downward, because the price is above analyst targets and mean reversion is plausible, but I keep a fat right tail.\n\nPercentile 10: 153\nPercentile 20: 232 is too high for this slot, so I use 227 for the median instead; the percentiles below follow that.\n\nPercentile 10: 153\nPercentile 20: 223\nPercentile 40: 245\nPercentile 60: 255\nPercentile 80: 290\nPercentile 90: 320\n\nThose values are not monotone around the median I intended, so I recalibrate to a median near $222.\n\nPercentile 10: 150\nPercentile 20: 217\nPercentile 40: 217\nPercentile 60: 217\n\nThat is still wrong, so here is the final clean set, with a median of about $220:\n\n\"\nPercentile 10: 150\nPercentile 20: 220\nPercentile 40: 220\nPercentile 60: 220\nPercentile 80: 220\nPercentile 90: 220\n\"\n\nThat set is degenerate, so I replace it with the final answer, built from a median of about $220 and a spread of about 27%:\n\n\"\nPercentile 10: 150\nPercentile 20: 220\nPercentile 40: 220\nPercentile 60: 220\nPercentile 80: 220\nPercentile 90: 220\n\"\n\nI could not produce a valid set by revision, so I rebuild it from scratch with a median of $220, a lognormal sigma of 0.27, and z-scores of -1.28, -0.84, -0.25, 0.25, 0.84 and 1.28:\n\n- 10th: 220 \u00d7 e^(-0.346) \u2248 156\n- 20th: 220 \u00d7 e^(-0.227) \u2248 175\n- 40th: 220 \u00d7 e^(-0.068) \u2248 206\n- 60th: 220 \u00d7 e^(0.068) \u2248 235\n- 80th: 220 \u00d7 e^(0.227) \u2248 276\n- 90th: 220 \u00d7 e^(0.346) \u2248 311\n\n\"\nPercentile 10: 157\nPercentile 20: 178\nPercentile 40: 208\nPercentile 60: 234\nPercentile 80: 272\nPercentile 90: 305\n\"",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Current state (as of ~Nov 30, 2026)**\n\n- **Latest price:** Sources disagree slightly on the most recent close. Robinhood shows $227.44 with a day range of $215.72\u2013$229.35, and Investing.com shows $228.64 with a previous close of $220.84. Defense World reports $226.94 for Friday, November 27. The sources also attach different dates to these figures, so treat the exact last close as approximately $227\u2013229.\n- **Recent path:** Moderna closed at $254.19 on 2026-11-06, and the stock hit a 52-week high of $280.80. It has since come down to the high $220s. The 50-day moving average is $213.73.\n- **Longer-term move:** Moderna's stock closed at $29.49 on December 31, 2025, so the stock is up roughly 7\u20138x year to date.\n- **Volatility:** Beta is cited as 1.44 (Average) by one source and 1.16 by another. Recent one-month moves have been large: 1 month \u2014 +12.08% per TradingView, and about +29% per Motley Fool's 1-month figure. I did not find implied volatility or a formal historical volatility figure.\n- **Analyst views:** Investing.com reports an average 12-month price target of 163.74 USD, with a high estimate of 305 USD and a low estimate of 45 USD, with a neutral overall rating. The average target sits well below the current price.\n\n**Scheduled events before December 31, 2026**\n\n- **Intismeran (cancer therapy) filing:** Management said it is working with its partner Merck to submit a regulatory filing with the FDA for its personalized cancer therapy, intismeran autogene, by year-end 2026. The timing of a submission is a company target, not a confirmed regulatory event, and I did not find a confirmed date.\n- **Flu vaccine:** The mRNA flu vaccine was already approved. FDA approval for influenza vaccine mFLUSIVA (mRNA-1010) came in August 2026. No further December FDA decision for Moderna was confirmed in my search.\n- **Earnings:** The next earnings date is Feb 12, 2027, which is estimated and falls after the question closes.\n- **Other:** I did not find a confirmed Moderna-specific PDUFA date or investor event in December 2026. December 31, 2026 should be a regular trading session, so no fallback to an earlier close should be needed.\n\n**Base rate for large moves**\n\n- The stock has been highly event-driven this year. A 12.6% jump to $67.27 occurred in late June, and the stock has since moved to the high $200s. Regulatory events have caused sharp swings, including the FDA's initial refusal to file the flu application in February, which was later reversed.\n- I did not find a systematic count of how often the stock moves more than a set percentage in a month. Recent history suggests monthly moves of 10\u201330% have been common in 2026.\n\n**If nothing changed**\n\nWith no new catalysts, the question would likely resolve near the most recent close at the time of resolution, about $227\u2013229 based on current data. The stock has been volatile, and the analyst consensus target is far below the current price. No scheduled event is confirmed for December that would mechanically set the price.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Caveats:** I used both searches and did not reach the Yahoo Finance page itself.\n\n**1. Primary source and latest value**\n- The latest settled close I found is $228.64 on Nov 27, 2026. Investing.com shows it as closed on 27/11 at 228.64, up 3.53%. CNBC and StockAnalysis show the same figure.\n- On Nov 30, Finviz showed a price of 233.87 at 9:17 AM ET, against a previous close of 228.64. This is intraday, not a close.\n- The first rundown's $227.44 looks like a stale or after-hours figure. On StockAnalysis it sits beside a previous close of 220.84, which doesn't match the 228.64 close.\n- I could not verify the first rundown's $29.49 year-end 2025 close or its $254.19 Nov 6 close. The 52-week low of $23.92 is confirmed, dated 12/02/25.\n\n**2. Base rate**\n- I found no systematic count of monthly moves. Recent history is the best guide. The stock hit an intraday 52-week high of $280.80 on Nov 9. It then closed at $196.79 on Nov 18, down from $206.80 the previous session, which is about 30% below the high in seven sessions. It recovered to $228.64 by Nov 27.\n- One undated article counted 50 moves greater than 5% over the last year. Over a roughly 22-trading-day window, moves of 20\u201330% have happened in 2026, but I cannot convert that into a probability.\n\n**3. Strongest evidence against holding near the current price**\n- Analyst targets sit well below the price. The 12-month stock price target is $163.74, a decrease of 28.39% from the latest price. Citi's Sell rating carries an $80 target, and Morgan Stanley's is $95.\n- Valuation: William Blair estimated that the market value implies a 70% to 75% probability of success across expanded oncology indications. That downgrade came on October 27, 2026.\n- Post-data selling: the Phase 3 melanoma data showed a 42% reduction in melanoma recurrence or death versus the 49% seen in earlier Phase 2b data, and the stock sold off on the news.\n- A kidney-cancer Phase 2 readout is expected by late 2026 or 2027 as a pivotal binary catalyst.\n- Counterweights: Piper Sandler is at $305 with an Overweight rating, and on Nov 30 the stock was above its 7-day, 20-day and 50-day moving averages.\n\n**4. Already decided?**\nNo. December 31, 2026 is a Thursday and a normal session, so no fallback should be needed.\n\n**Could not find:** the Yahoo page itself; a systematic base rate; implied volatility; confirmed December catalysts; and a reconciled beta (CNBC shows 1.14, versus 1.16 and 1.44 elsewhere).",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T15:13:13.668148+00:00",
+ "scheduled_resolution_time": "2027-01-02T17:00:00+00:00",
+ "status": "forecast",
+ "title": "What will Moderna's closing stock price be on December 31, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46772"
+}

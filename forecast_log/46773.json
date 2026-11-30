@@ -1,0 +1,209 @@
+{
+ "accessed_at": "2026-11-30T15:12:01.556122+00:00",
+ "close_time": "2026-11-30T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.207484,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.067744,
+   "in": 5466,
+   "out": 2294,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001074,
+   "in": 3243,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015452,
+   "in": 1911,
+   "out": 1163,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.035042,
+   "in": 5466,
+   "out": 2411,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.002482,
+   "in": 19890,
+   "out": 988,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012741,
+   "in": 14799,
+   "out": 2522,
+   "searches": 1,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037271,
+   "in": 54476,
+   "out": 3646,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.034852,
+   "in": 2733,
+   "out": 1196,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000826,
+   "in": 2046,
+   "out": 1243,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T15:13:11.969767+00:00",
+ "num_forecasters": 251,
+ "open_time": "2026-11-30T15:00:00+00:00",
+ "post_id": 46773,
+ "prediction": 0.4199122756399048,
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47030,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.4,
+   "question_id": 47030,
+   "reasoning": "**(a) Time left:** The film opens December 18, 2026, and the opening weekend ends December 20. Box Office Mojo actuals should appear by about December 21\u201322, so the outcome is known in roughly 3 weeks.\n\n**(b) Status quo:** The record is $360.09M, set by Spider-Man: Brand New Day. If nothing changes, the record stands and the answer is No. Records this extreme are rarely broken, and the only hard tracking figure, NRG's \"at least $270M\", is well below the threshold.\n\n**(c) No scenario:** Doomsday opens in the $280\u2013350M range, which would be a huge debut that still falls short. Contributing factors:\n- Dune: Part Three takes some premium-format screens and audience share.\n- Presales, at roughly $100M three weeks out, are no ahead of Endgame's and Brand New Day's pace.\n- Mixed reviews or weak word of mouth cap Friday-night demand.\n- A December weekend has less walk-up traffic than a summer weekend.\n\n**(d) Yes scenario:** Tracking proves too low, as it did for Endgame (about $250\u2013268M tracked, $357M actual) and Brand New Day ($180M estimated, $360M actual). Higher trackers (Box Office Pro, Sacnilk) already show $370\u2013400M. Presales and fan demand are very strong, and many schools are out for the holidays. Premium-format and IMAX pricing helps, and the Friday gross, including previews, is huge. That would put the weekend above $360.1M.\n\n**Assessment:** Tracking is mixed: NRG sits at $270M+, other trackers at $370\u2013400M. Early tracking has historically underestimated the biggest Marvel films, and an Endgame-style multiplier on NRG's $270M gives roughly $350M+. The bar is still a new all-time record, with a December date and competition against it. I put the chance of exceeding it slightly below even.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.42,
+   "question_id": 47030,
+   "reasoning": "**(a) Time left:** The film opens Friday, December 18, 2026. The opening weekend ends December 20, and Box Office Mojo will likely have actuals by December 21\u201322. That is about 3 weeks away.\n\n**(b) Status quo:** The record stands at $360.09M (Spider-Man: Brand New Day), so the status quo is No. Any film must beat a record that was set only four months ago and is already about $3M above Endgame's.\n\n**(c) No scenario:** Doomsday opens big but lands in the $300\u2013355M range. NRG's $270M+ tracking is a hard floor from a reliable tracker. A December frame also tends to be less frontloaded than a summer weekend. Dune: Part Three takes some premium-format screens and audience share. Fan demand is also partly absorbed by presales, which at $100M three weeks out trail the roughly $150M that Endgame and Brand New Day had before opening. A $330M opening would still be historic but would resolve No.\n\n**(d) Yes scenario:** Tracking runs low again, as it did for Endgame and Brand New Day. NRG's first reading was $200\u2013260M for Endgame, which opened at $357M, and $180M for Brand New Day, which opened at $360M. An NRG figure of $270M would need only about a 1.33x multiplier to clear the record. Higher trackers (Box Office Pro and Sacnilk at $370\u2013400M) already sit above the threshold. Holiday-period school breaks, premium-format pricing and the hype around RDJ's return could push the opening to $380M or more.\n\n**Weighing it:** Tracking is wide, from $260M to $410M. The record needs a roughly 1.33x multiple on NRG's number, which is within the range of past Marvel overperformance. But the threshold is high, the sample of comparable cases is tiny, and the presales are weaker than at the prior records. The competing release and the December timing add further downside. I put this slightly below even odds.\n\nProbability: 42%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47030,
+   "reasoning": "(a) **Time left:** About 3 weeks. The film opens Friday, December 18, 2026. Weekend estimates arrive December 20, and actuals reach Box Office Mojo around December 21\u201322.\n\n(b) **Status quo:** The record stays with Spider-Man: Brand New Day at $360.09M. Doomsday has to beat that figure, so the default outcome is No unless it posts a historic opening.\n\n(c) **No scenario:** Doomsday opens to something like $280\u2013350M. That would be enormous but short of the record. Likely causes:\n- Dune: Part Three takes most of the IMAX and premium-format screens.\n- December weekend grosses are spread out by holiday schedules.\n- Presales, already past $100M, finish around Endgame and Brand New Day levels (about $150M) but don't exceed them.\n- NRG's \u2265$270M floor ends up closer to the truth than the $370\u2013400M trackers.\n\n(d) **Yes scenario:** Doomsday opens above $360.1M, perhaps $370\u2013410M. Likely causes:\n- The pattern of tracking running well low on mega-Marvel films repeats. Endgame tracked at $250\u2013268M and opened at $357M; Brand New Day tracked at $180M and opened at $360M.\n- Schools are out and pent-up Avengers demand is high.\n- Boxoffice Pro and Sacnilk's $370\u2013400M projections prove accurate.\n\n**Rationale:**\n- **Against:** The threshold is essentially the all-time record, and records are hard to break, especially one set only months earlier. NRG's tracking, the most established tracker, sits about 25% below the threshold. The Dune collision is a real constraint on premium screens. December openings have historically been smaller than spring and summer ones; The Force Awakens holds the December benchmark at $247M.\n- **For:** Tracking has badly underestimated the biggest Marvel releases. Several trackers now project above the threshold, and presales are very strong at three weeks out.\n- **Overall:** The evidence is roughly balanced, with a modest lean toward No given the status quo and the structural headwinds.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.42,
+   "question_id": 47030,
+   "reasoning": "**(a) Time left:** The film opens December 18, 2026, and the opening weekend ends December 20. Box Office Mojo actuals should be available by about December 21\u201322, so roughly 3 weeks remain.\n\n**(b) Status quo outcome:** The current record is Spider-Man: Brand New Day at $360.09M, so if nothing changes the record stands and the answer is No. Beating it would take the biggest opening ever, which is a high bar.\n\n**(c) No scenario:** Tracking finishes in the $280\u2013350M range, as NRG's $270M+ and the lower trackers suggest. Competition from Dune: Part Three takes some share, and the film is front-loaded but falls just short. It could open in the $320\u2013355M range, which would be a huge number but still below the record. Weaker word of mouth or less fan urgency than Endgame, which was the culmination of a 22-film saga, would also leave it short.\n\n**(d) Yes scenario:** The film follows the pattern of Marvel tracking running low. Presales already past $100M three weeks out, plus the higher trackers at $370\u2013400M, point to a $380M+ opening. Premium-format demand, the start of the holiday break and inflated ticket prices push the weekend past $360.1M.\n\n**Weighing the evidence:**\n- Tracking is split. NRG's $270M is its highest ever first forecast, but other trackers sit at or above the threshold.\n- Early tracking for the biggest films tends to underestimate the final opening.\n- The research assistant's sourcing is inconsistent. It could not confirm the Spider-Man figure from a primary source, and it relied on a mix of outlets.\n- The threshold is a record, so the base rate for any single film breaking it is low. However, this film is the most anticipated release in years, and the December Friday opening is favorable.\n\nI put the chance slightly below even.\n\nProbability: 42%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.46,
+   "question_id": 47030,
+   "reasoning": "(a) **Time left:** Doomsday opens Friday, December 18, 2026. Box Office Mojo estimates for the weekend arrive around December 20\u201321, and actuals follow by December 21\u201322. The answer is known in about three weeks.\n\n(b) **Status quo:** The record stands at $360.09M (Spider-Man: Brand New Day). If nothing happens, it is not broken, so the default is No. But a film tracking in this exact range is opening, so the status quo carries less weight than usual.\n\n(c) **No scenario:** The NRG-style floor proves closer to reality. Dune: Part Three takes most of the IMAX and premium-format screens, which caps the film's highest-priced showtimes. Many schools are still in session on December 18, and front-loaded fan demand is already captured in presales. The film opens to roughly $290\u2013350M. That would be huge, but short of $360.1M.\n\n(d) **Yes scenario:** Recent Marvel tentpoles have beaten tracking, including Endgame and, reportedly, Brand New Day by a wide margin. Presales that were already past $100M three weeks out could keep building toward $180M or more, and the Box Office Pro and Sacnilk tracking of $370\u2013400M proves right. The film opens to $365\u2013420M.\n\n**Rationale:** The threshold sits almost exactly at the middle of the tracking range. The conservative NRG number is $270M or more, while the newer trackers say $370\u2013410M. The pattern of tracking running low for event Marvel films argues for the higher end, and The Force Awakens shows that a mid-December opening can work. Against that, sharing premium screens with Dune is a real handicap, since IMAX revenue matters a lot at the top end. Presales so far only match prior record-setters rather than clearly exceeding them, and the bar is a record that was just set. Overall I think this is close to a coin flip, leaning slightly toward No given the IMAX split and the status quo.\n\nProbability: 46%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.44,
+   "question_id": 47030,
+   "reasoning": "(a) **Time left:** The film opens December 18, 2026. Weekend estimates arrive about December 20\u201321, and Box Office Mojo's actuals follow within a few days. So the answer is known in about 3 weeks.\n\n(b) **Status quo:** No film has beaten $360.09M. If nothing changes, the record stands and this resolves No. Doomsday has to actively break it.\n\n(c) **No scenario:** NRG's tracking proves closer to reality and Doomsday opens around $280\u2013340M. That would still be a huge number. Several factors could hold it below the record:\n- Dune: Part Three opens the same day and takes many IMAX and premium-format screens, cutting into the highest-priced seats.\n- A pre-Christmas mid-December frame, with shopping, travel and weather, compresses the opening.\n- Some superhero fatigue limits the result.\n- Front-loaded demand gets spread across the holiday corridor rather than concentrated in the first weekend.\n\n(d) **Yes scenario:** Tracking again runs low, as it did for Endgame and Brand New Day. Presales climb from over $100M to over $150M by release. Event-level demand (Endgame's sequel, a massive cast, RDJ's return) pushes Thursday previews past $80M and the weekend to $365\u2013400M, matching the higher trackers (Boxoffice Pro, Sacnilk, Box Office Theory).\n\n**Rationale:**\n- **Tracking adjustment:** NRG's first tracking at $270M+ is its highest ever. Historically, first tracking for the biggest Marvel films has underestimated the final opening by roughly 1.35x (Endgame) to 2x (Brand New Day). Applying even the low end gives about $365M, right at the threshold.\n- **Other trackers:** They mostly cluster from $340M to $400M, which brackets the threshold.\n- **Presales:** At three weeks out, presales are on a pace comparable to the prior record-holders, but they do not clearly exceed them.\n- **Structural headwinds:**\n  - The Dune collision for premium screens is a real capacity constraint.\n  - December openings tend to be less front-loaded than spring or summer ones. The Force Awakens is the outlier, and even it opened at $248M.\n  - The threshold is a record just set by a very strong film.\n- **Weighting:** Leaning toward the status quo, I place the outcome slightly below a coin flip.\n\nProbability: 44%",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Bottom line:** The resolution threshold ($360,091,572) appears to equal the current all-time domestic opening record, held by *Spider-Man: Brand New Day*. Doomsday has to beat that figure, not just Endgame's $357.1M.\n\n**Current state (as of Nov 30, 2026)**\n- **Release:** Doomsday opens December 18, 2026, the same day as Denis Villeneuve's *Dune: Part Three* (\"Dunesday\"). Disney moved the film from its original May 1, 2026 date to December 18, creating a rare collision with Dune: Part Three.\n- **Record context:** One source says Spider-Man: Brand New Day was estimated to open at $180 million but ultimately earned $360.1 million on debut, setting a new domestic opening record. A Wikipedia records table lists the highest domestic opening at $357M for Endgame, with Spider-Man: Brand New Day \u2013 $360 million in the comparison column. Some recent articles still cite Endgame's $357.1M as the benchmark, so the sources are inconsistent on which figure is the record. I could not confirm the exact Spider-Man release date or its precise actual figure from a primary source.\n- **Tracking (latest figures):**\n  - NRG's first tracking, three weeks before release, projects at least a $270 million domestic opening weekend, the highest initial forecast the firm has ever recorded.\n  - Other trackers are higher: Box Office Pro and Sacnilk show $370 million \u2013 $400 million (per the Optimist), and Comic Book Co reports that tracking jumped to $400 million in the week of Nov 28.\n  - Box Office Theory has a domestic debut of $340 million to $369 million-plus, while Global Box Office projects $260 million to $300 million.\n  - Presales: U.S. presales already past $100 million.\n  - Competition: Dune: Part Three, which NRG has tracking at around $75 million, shares the opening weekend.\n\n**Scheduled before close:** Nothing else is pending beyond the December 18 release and the weekend of Dec 18\u201320. Tracking updates are expected as release approaches, and one outlet notes that Doomsday could potentially climb toward $300 million as the release date approaches. Later tracking updates may shift the forecast; I did not find any scheduled updates with dates.\n\n**Base rates:** Early tracking for the biggest Marvel films has tended to run low (early tracking tends to run low for the biggest Marvel movies). Spider-Man: Brand New Day reportedly beat its estimate by about double (the $180M estimate versus $360.1M actual), which supports that pattern, though that single example is weak evidence. I did not find a systematic dataset comparing NRG or other tracking to final openings for Marvel films.\n\n**Resolution if nothing changes:** Doomsday resolves Yes only if its actual domestic opening weekend, as reported by Box Office Mojo, exceeds $360,091,572. Since the threshold appears to match Spider-Man: Brand New Day's record, the question effectively asks whether Doomsday breaks that record. The question is annulled if the film is not released before January 1, 2027, or if Box Office Mojo stops reporting the data. Release is currently scheduled for December 18, so annulment is unlikely unless the date changes.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** The threshold equals Spider-Man: Brand New Day's actual domestic opening. Doomsday needs to beat that record, which is still open. Nothing I found shows the outcome is already decided.\n\n**1. Base rate**\n- The all-time domestic opening record has changed hands repeatedly. Endgame's $357M record had previously belonged to Infinity War at $257M, and Brand New Day then took it. From my own knowledge, not these sources, Infinity War displaced The Force Awakens in 2018, so the record changed four times from 2015 to 2026.\n- Tracking has run low for Marvel's biggest films, but the sample is small. Endgame's pre-release estimates were \"$200 million and $260 million\" in early April 2019, then \"$250 million and $268 million\" days before opening. It opened to more than $357 million. Brand New Day's NRG first tracking was $180 million, and it opened at $360M. Those are two cases, not a dataset.\n\n**2. Primary source**\n- I did not confirm the exact $360,091,572 figure on Box Office Mojo. Box Office Mojo's opening-days chart, data as of Nov 29, lists Brand New Day's Friday at $169,843,039. Press reports of the weekend say $360 million, and Sony had projected $195 million before the weekend.\n- I did not check Doomsday's Box Office Mojo page, which will only populate after release.\n\n**3. Strongest evidence against a Yes**\n- The only hard tracking number is NRG's at least $270 million, which is about 25% below $360M. Boxoffice Pro's revision to $370M\u2013$400M came one day after its own roughly $270 million floor, so the higher numbers are newer and less tested.\n- Presales match rather than exceed the prior records: Endgame and Brand New Day each had about $150 million in presales before opening, while Doomsday's were already past $100M at three weeks out.\n- Doomsday shares its date with Dune: Part Three, which NRG has tracking at around $75 million. The record weekend was a July-August release, and a December frame with holiday travel and winter weather is a different test.\n- Estimates conflict. Box Office Theory's range is reported as $340 million to $410 million, and the top tracking figure is $410 million.\n\n**Could not find:** a systematic dataset of NRG tracking versus final openings; Doomsday's Box Office Mojo page; any scheduled tracking update dates.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 1,
+ "research_second": true,
+ "research_time": "2026-11-30T15:12:33.098372+00:00",
+ "scheduled_resolution_time": "2026-12-21T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46773"
+}
