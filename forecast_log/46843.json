@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-11-30T19:46:39.187825+00:00",
+ "close_time": "2026-11-30T22:34:10+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.151022,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001009,
+   "in": 3701,
+   "out": 1277,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013712,
+   "in": 3211,
+   "out": 729,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.030998,
+   "in": 8074,
+   "out": 1485,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001816,
+   "in": 13618,
+   "out": 909,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024877,
+   "in": 35084,
+   "out": 2738,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037128,
+   "in": 52822,
+   "out": 3691,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.040688,
+   "in": 4037,
+   "out": 1227,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000794,
+   "in": 2260,
+   "out": 1137,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T22:34:10+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T19:48:21.617940+00:00",
+ "num_forecasters": 164,
+ "open_time": "2026-11-30T19:34:10+00:00",
+ "post_id": 46843,
+ "prediction": 0.35,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47101,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.3,
+   "question_id": 47101,
+   "reasoning": "(a) The question resolves on 10 December 2026 (Bishkek time), so about 10 days remain from 30 November.\n\n(b) The status quo is No. As of 30 November no candidate has been registered, and the CEC calendar puts registration completion at 22\u201323 December.\n\n(c) No scenario: the CEC waits until signature sheets (due 8 December) and the remaining documents (due 12\u201313 December) are in. It then registers everyone in a batch around 15\u201322 December. This matches 2020, when 18 candidates were registered in one session two days before the deadline. A variant is that candidates' remaining documents trickle in after 10 December, so no decision falls before the cutoff.\n\n(d) Yes scenario: the CEC is already processing candidates individually, and Japykeyev's signatures were verified on 27 November. Japarov, Masaliev, Sooronkulova and Japykeyev closed their collection early. If they submit the biographical questionnaire and other documents in the first week of December, the CEC could adopt a registration decision within days, before 10 December. The 10-day rule means a decision can come early. Japarov's incumbency and the CEC's friendliness toward him make an early, symbolic registration plausible.\n\nThe key uncertainty is whether the early candidates file the questionnaire before the 12\u201313 December deadline. The deadline structure suggests most will file near it. The CEC's calendar also suggests the registration decisions are meant to come after the working group's 10-day verification period, which ends around 18 December for sheets submitted 8 December. But for candidates who delivered early, the clock started earlier. Japykeyev's certificate was issued on 27 November, so his remaining documents could be filed soon after. The CEC's apparent eagerness (verifying early) raises the chance of an early registration. In 2020 the batch approach prevailed, but the timeline was different, with a very short window.\n\nHaving issued the verification certificate, the CEC may only be waiting for the questionnaire, which candidates can submit at any time. A candidate keen to start campaigning would file early, but campaigning cannot start until 23 December regardless, so there is little incentive to hurry. Bureaucratic habit favors batching. I put the chance at around 30%.\n\nProbability: 30%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.45,
+   "question_id": 47101,
+   "reasoning": "(a) About 10 days remain until the cutoff of 11 December 2026 (Bishkek time), counting from today, 30 November.\n\n(b) The status quo is No. No candidate has been registered as of 30 November, and the CEC's calendar targets registration on 22\u201323 December.\n\n(c) No scenario: the CEC follows its calendar. Remaining documents, mainly the biographical questionnaire, are due 12\u201313 December. The CEC takes up registration decisions in a batch around 15\u201323 December, after it has verified all signature sheets that arrive by 8 December. No decision is dated before 11 December, so the question resolves No.\n\n(d) Yes scenario: the CEC processes candidates one by one. Japarov, Masaliev, Sooronkulova and Japykeyev closed their signature collection early. Japykeyev's signatures were verified on 27 November. If they submit the rest of the package by about 1\u20135 December, the CEC could register one of them within days. The 10-day legal limit is a maximum, and Japarov's signatures were verified earlier. The CEC would then adopt a registration decision dated 5\u201310 December.\n\nWeighing these: the CEC has shown it works candidate by candidate, and its verification of Japykeyev's signatures on 27 November, with no registration decision yet, suggests the remaining documents were not yet in. Early submission by the four candidates is plausible, since they have reason to move fast and the deposit and language certificate were done earlier. The questionnaire is nominally due 12\u201313 December, but nothing stops candidates from submitting early. Candidates may also wait to submit everything together, and the CEC may prefer a single session for registration. In 2020\u201321 Kyrgyz presidential registration, as I recall, the CEC registered candidates on a rolling basis in December 2020 and early December 2020 for the January 2021 election, and some candidates were registered fairly early. That precedent is uncertain.\n\nThe question was likely written to be uncertain. Verification was completed early for Japykeyev, and a decision within 10 days of his documents arriving would fall by about 10 December at the latest if they were submitted around 30 November. That slightly favors Yes, but the status quo and the calendar favor No.\n\nProbability: 45%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.35,
+   "question_id": 47101,
+   "reasoning": "(a) Time left: about 10 days, until the end of 10 December 2026 (Bishkek time).\n\n(b) Status quo: no candidate has been registered as of 30 November, so the question resolves No.\n\n(c) No scenario: the CEC waits until all signature sheets are in (8 December) and the remaining documents are due (12\u201313 December). It then registers candidates in a batch near the 22\u201323 December deadline, as it did in 2020, when it registered 18 candidates on 12 December, about two days before the deadline. All registration decisions would then be dated after 10 December.\n\n(d) Yes scenario: the CEC keeps processing candidates one at a time. Japarov, Masaliev, Sooronkulova and Japykeyev closed collection early, and Japykeyev's signatures were verified on 27 November. If their biographical questionnaires and other documents are filed early, the CEC could adopt a registration decision within the 10-day window, dated before 11 December.\n\nConsiderations:\n- The law gives the CEC 10 days from receipt of a complete package, so early registration is legally possible.\n- The CEC is already acting individually: it verified Japykeyev's signatures well before the deadline, which is a signal of an early, rolling process.\n- The remaining documents, mainly the questionnaire, are formally due 12\u201313 December. Candidates could submit them earlier, and the incumbent has an incentive to move fast.\n- Many applicants have the questionnaire ready. If Japykeyev submitted his full package around 27\u201330 November, the 10-day clock would force a decision by about 7\u201310 December.\n- It is unclear whether the package counts as complete before the collection period formally ends on 7 December. The CEC may prefer to decide on everyone together after 8 December, and candidates may be told the questionnaire can't be filed until signature checks are done.\n- Registration within the window requires a complete package to be filed by roughly 30 November to 10 December and a decision made quickly. The 2020 pattern, a batch about two days before the deadline, points toward a later date.\n- Registration in 2020 was done in a different context, a snap election with a compressed schedule.\n\nOverall I put the chance at about 35%. The rolling verification and the 10-day clock make Yes plausible, but the status quo and the batch precedent favor No.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47101,
+   "reasoning": "**(a) Time left:** About 10 days. The cutoff is the end of 10 December 2026, Bishkek time. Any qualifying decision would be dated and quickly reported.\n\n**(b) Status quo:** No candidate is registered. As of 30 November the decisions log shows only decisions on authorized representatives, observers and organisational matters. If nothing changes, the question resolves No.\n\n**(c) No scenario:** The CEC follows its 2020 practice. It waits until all signature sheets (8 December) and documents (12\u201313 December) are in, then registers the candidates in one or a few sessions around 15\u201322 December. Even the early finishers (Japarov, Japykeyev, Masaliev, Sooronkulova) don't hand in their questionnaires until near the deadline, or the CEC uses the full 10 days after receiving them.\n\n**(d) Yes scenario:** Japykeyev's signatures were verified on 27 November. Japarov, who maxed out at 60,000 and closed collection early, also gets his verification certificate. One of them files the questionnaire and other documents in late November or early December. The CEC, required to decide within 10 days, adopts a registration decision around 5\u201310 December.\n\n**Rationale**\n\nPoints against Yes:\n- The status quo is no registration, and the only close precedent (December 2020) is a single batch registration two days before the deadline.\n- The cutoff falls before the 12\u201313 December document deadline, so a Yes needs early filing plus a reasonably quick CEC decision.\n\nPoints for Yes:\n- The CEC is clearly working candidate by candidate this cycle. It issued Japykeyev's verification certificate more than a week before the sheet deadline.\n- The 10-day decision rule means early filers would likely have decisions before 11 December.\n- The incumbent has an incentive to be registered first, and in some past cycles registrations were staggered rather than batched.\n\nThe timing is tight: a Japykeyev filing around 1 December would bring the decision right up to the cutoff. Overall this is slightly below even odds.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will Kyrgyzstan's CEC register at least one presidential candidate before 11 December 2026?**\n\n**Current state (as of 30 Nov 2026)**\n- Eleven people have applied for the 27 January 2027 presidential election. Eleven people, including President Sadyr Japarov, have applied to run, per the Times of Central Asia.\n- Signature collection is the bottleneck. Each candidate needs at least 30,000 signatures, and no more than 60,000 may be submitted. Japarov has reached the 60,000 maximum. \u0418\u0441\u0445\u0430\u043a \u041c\u0430\u0441\u0430\u043b\u0438\u0435\u0432 \u2014 38 109 (\u0441\u0431\u043e\u0440 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d), so Masaliev's collection is also reported as complete. Zhapykeev's signatures were checked on 27 November: 27 \u043d\u043e\u044f\u0431\u0440\u044f \u0440\u0430\u0431\u043e\u0447\u0430\u044f \u0433\u0440\u0443\u043f\u043f\u0430 \u0426\u0435\u043d\u0442\u0440\u0438\u0437\u0431\u0438\u0440\u043a\u043e\u043c\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u0438\u043b\u0430 \u043f\u043e\u0434\u043f\u0438\u0441\u0438, \u0441\u043e\u0431\u0440\u0430\u043d\u043d\u044b\u0435 \u0432 \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0443 \u0421\u044b\u0439\u043c\u044b\u043a\u0430 \u0416\u0430\u043f\u044b\u043a\u0435\u0435\u0432\u0430. \u0412\u0441\u0435 31 140 \u043f\u043e\u0434\u043f\u0438\u0441\u0435\u0439 \u043f\u0440\u0438\u0437\u043d\u0430\u043d\u044b \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u043c\u0438.\n- Other candidates are still collecting. Per the 29 November count, Kasenov was at 44,802 and Kalmamatov at 34,530, both still collecting. Ten or eleven people in total have passed the threshold or are close to it, and the numbers are still rising.\n- Beyond signatures, candidates must also pay an electoral deposit of 1 million soms (approximately $11,400) and demonstrate proficiency in Kyrgyz.\n- I found no report of any CEC decision registering a presidential candidate as of the latest sources. I did not find a CEC decisions-log entry, so I cannot confirm the status directly from the shailoo.gov.kg record.\n\n**Scheduled dates before the cutoff (10 Dec, Bishkek time)**\n- December 8 \u2014 deadline for submitting signature sheets\n- December 13 \u2014 deadline for submitting registration documents\n- December 23 \u2014 candidate registration must be completed; campaigning begins\n- The question's cutoff of 11 December falls before the document deadline (13 Dec) and before the legal registration deadline (23 Dec). Any registration decision in the window would have to come early, before most candidates have finished submitting. Sources say the CEC will verify the candidates' documents and signatures and then decide on registration, but they give no interim date for individual decisions.\n\n**Base rates and precedent**\n- Kazakhstan's 2022 CEC is one reference point (a different country and system). A candidate officially registered on 17 October after submitting documents on 5 October, about twelve days later.\n- I did not find data on how quickly the Kyrgyz CEC acted in 2020\u201321 or on how far ahead of the deadline it usually issues individual registration decisions. I did not search for this, so this is a gap.\n- The Kyrgyz timetable is compressed: the CEC must register candidates in a short window once signature sheets are in, so decisions may cluster near the 23 December deadline.\n\n**Resolution if nothing changes**\n- The question resolves Yes only if the CEC adopts an individual \"on registration of candidate for President\" decision dated on or before 10 December. Decisions on authorized representatives, observers, or refusals do not count.\n- If the CEC follows the timetable and waits until documents are complete (after 8 and 13 December), no registration decision would be dated before the cutoff, and the question would resolve No.\n- The main path to Yes is an early decision for Japarov, who finished signature collection first (his signatures were submitted around 10\u201311 November), or for Zhapykeev, whose signatures were already verified on 27 November. Whether either decision lands before 11 December depends on whether the CEC completes the rest of their paperwork (language certificate, deposit, citizenship and criminal-record checks) and issues the decision in time. I found no source saying a decision date.\n\n**Minor source discrepancy:** one Wikipedia passage gives 24 January 2027 as the election date, but the infobox and most other sources say 27 January. The 27 January date is the one the question uses.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** I found no CEC registration decision for any presidential candidate as of 30 Nov 2026, so the question does not look decided already.\n\n**1. Base rate**\n- The only precedent I found is the December 2020 snap election. On 12 December 2020, the CEC registered 18 candidates for President at one session.\n- The 2020 signature and deposit deadline was 3 December at 23:59 per 24.kg, though Wikipedia gives 4 December. Registration then ran until 14 December inclusive.\n- So the 2020 CEC acted in one batch, about two days before its registration deadline, not as individual early decisions. Its verification also covered all sheets at once: the working group checked all the sheets.\n- Sources conflict on Japarov's 2020 date. One says 14 December 2020, while the batch reports put registration on 12 December.\n- I found no data for 2017 or other cycles, so this is a sample of one.\n\n**2. Primary source**\n- I could not access the shailoo.gov.kg decisions log, so I have no first-hand status for it.\n- The latest CEC-site item I found is an authorized-representative registration: the CEC registered an authorized representative of candidate Masaliev on 20 November 2026. That does not count.\n- Timetable: signature collection runs until 8 December 2026, document intake runs until 13 December, and registration must finish by 23 December.\n- One source gives 7 December as the signature deadline, which conflicts with the 8 December date.\n- I could not verify the first rundown's claims about Japarov's 60,000 signatures or Zhapykeev's 27 November check.\n\n**3. Strongest evidence against Yes**\n- The 2020 batch pattern: the CEC decided at one session near the registration deadline, after signature checks were complete.\n- The inputs are not final before the cutoff. Signature collection closes 8 December and documents are accepted until 13 December. Candidates must pass the CEC's checks, and only then will the commission decide on registration.\n- A registration filing needs proof of the deposit: without a deposit receipt, the CEC does not accept a candidate's documents.\n- Only Japarov and possibly Zhapykeev are plausibly early. Neither has a published decision date.\n\n**Could not find:** the shailoo decisions log; 2017 and other precedents; any per-candidate decision date; whether Japarov has filed his deposit and language certificate; and a primary source for the 27 November Zhapykeev verification.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T19:47:48.120858+00:00",
+ "scheduled_resolution_time": "2026-12-10T20:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Kyrgyzstan's CEC have officially registered at least one presidential candidate before 11 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46843"
+}

@@ -1,0 +1,1358 @@
+{
+ "accessed_at": "2026-11-30T19:46:39.187460+00:00",
+ "close_time": "2026-11-30T22:35:32+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.197562,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.06804,
+   "in": 8010,
+   "out": 1800,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001042,
+   "in": 3680,
+   "out": 1347,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01142,
+   "in": 3125,
+   "out": 517,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02675,
+   "in": 8010,
+   "out": 1073,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003784,
+   "in": 27048,
+   "out": 2160,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025001,
+   "in": 37632,
+   "out": 2476,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024737,
+   "in": 28109,
+   "out": 3852,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03554,
+   "in": 4005,
+   "out": 976,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001248,
+   "in": 2217,
+   "out": 2052,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T22:35:32+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T19:47:50.083171+00:00",
+ "num_forecasters": 138,
+ "open_time": "2026-11-30T19:35:32+00:00",
+ "post_id": 46844,
+ "prediction": {
+  "cdf_size": 82,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 11.495
+   },
+   {
+    "percentile": 0.05464452632,
+    "value": 11.504999999999999
+   },
+   {
+    "percentile": 0.05888905264000001,
+    "value": 11.514999999999999
+   },
+   {
+    "percentile": 0.06313357895999999,
+    "value": 11.524999999999999
+   },
+   {
+    "percentile": 0.06737810522,
+    "value": 11.535
+   },
+   {
+    "percentile": 0.07162263154,
+    "value": 11.545
+   },
+   {
+    "percentile": 0.07586715786,
+    "value": 11.555
+   },
+   {
+    "percentile": 0.08011168418,
+    "value": 11.565
+   },
+   {
+    "percentile": 0.0843562105,
+    "value": 11.575
+   },
+   {
+    "percentile": 0.08915989901999999,
+    "value": 11.584999999999999
+   },
+   {
+    "percentile": 0.09452274969999999,
+    "value": 11.594999999999999
+   },
+   {
+    "percentile": 0.09988560042,
+    "value": 11.604999999999999
+   },
+   {
+    "percentile": 0.10524845116,
+    "value": 11.615
+   },
+   {
+    "percentile": 0.11061130191999999,
+    "value": 11.625
+   },
+   {
+    "percentile": 0.11597415266000002,
+    "value": 11.635
+   },
+   {
+    "percentile": 0.12133700338,
+    "value": 11.645
+   },
+   {
+    "percentile": 0.12669985406,
+    "value": 11.655
+   },
+   {
+    "percentile": 0.134128523,
+    "value": 11.665
+   },
+   {
+    "percentile": 0.14362301008,
+    "value": 11.674999999999999
+   },
+   {
+    "percentile": 0.15311749717999998,
+    "value": 11.685
+   },
+   {
+    "percentile": 0.16294880246000001,
+    "value": 11.695
+   },
+   {
+    "percentile": 0.1735285926,
+    "value": 11.705
+   },
+   {
+    "percentile": 0.18452004939999997,
+    "value": 11.715
+   },
+   {
+    "percentile": 0.1955115062,
+    "value": 11.725
+   },
+   {
+    "percentile": 0.206502963,
+    "value": 11.735
+   },
+   {
+    "percentile": 0.2174944198,
+    "value": 11.745
+   },
+   {
+    "percentile": 0.22848587650000002,
+    "value": 11.755
+   },
+   {
+    "percentile": 0.24145333333999996,
+    "value": 11.765
+   },
+   {
+    "percentile": 0.25639679010000005,
+    "value": 11.775
+   },
+   {
+    "percentile": 0.27134024692,
+    "value": 11.785
+   },
+   {
+    "percentile": 0.28628370368,
+    "value": 11.795
+   },
+   {
+    "percentile": 0.3012271605,
+    "value": 11.805
+   },
+   {
+    "percentile": 0.31617061732,
+    "value": 11.815
+   },
+   {
+    "percentile": 0.33111407408,
+    "value": 11.825
+   },
+   {
+    "percentile": 0.3460575309,
+    "value": 11.835
+   },
+   {
+    "percentile": 0.36100098766000005,
+    "value": 11.845
+   },
+   {
+    "percentile": 0.37668544443999996,
+    "value": 11.855
+   },
+   {
+    "percentile": 0.39385190119999997,
+    "value": 11.865
+   },
+   {
+    "percentile": 0.41175935801999997,
+    "value": 11.875
+   },
+   {
+    "percentile": 0.43186237036,
+    "value": 11.885
+   },
+   {
+    "percentile": 0.45416093826,
+    "value": 11.895
+   },
+   {
+    "percentile": 0.47645950618,
+    "value": 11.905000000000001
+   },
+   {
+    "percentile": 0.49875807408000006,
+    "value": 11.915000000000001
+   },
+   {
+    "percentile": 0.5210566419999999,
+    "value": 11.925
+   },
+   {
+    "percentile": 0.5433552099,
+    "value": 11.935
+   },
+   {
+    "percentile": 0.5656537778199999,
+    "value": 11.945
+   },
+   {
+    "percentile": 0.58762301232,
+    "value": 11.955
+   },
+   {
+    "percentile": 0.6075863075200001,
+    "value": 11.965
+   },
+   {
+    "percentile": 0.6254738047199999,
+    "value": 11.975000000000001
+   },
+   {
+    "percentile": 0.64296210998,
+    "value": 11.985000000000001
+   },
+   {
+    "percentile": 0.6604504152599999,
+    "value": 11.995000000000001
+   },
+   {
+    "percentile": 0.67793872054,
+    "value": 12.005
+   },
+   {
+    "percentile": 0.6954270258199999,
+    "value": 12.015
+   },
+   {
+    "percentile": 0.7129153310799999,
+    "value": 12.025
+   },
+   {
+    "percentile": 0.7304036363599999,
+    "value": 12.035
+   },
+   {
+    "percentile": 0.7478919416200001,
+    "value": 12.045000000000002
+   },
+   {
+    "percentile": 0.7653802469,
+    "value": 12.055000000000001
+   },
+   {
+    "percentile": 0.7828685522000001,
+    "value": 12.065000000000001
+   },
+   {
+    "percentile": 0.7977636453200001,
+    "value": 12.075000000000001
+   },
+   {
+    "percentile": 0.80834401122,
+    "value": 12.085
+   },
+   {
+    "percentile": 0.81720286196,
+    "value": 12.095
+   },
+   {
+    "percentile": 0.82606171268,
+    "value": 12.105
+   },
+   {
+    "percentile": 0.8349205634200001,
+    "value": 12.115
+   },
+   {
+    "percentile": 0.8437794141600001,
+    "value": 12.125000000000002
+   },
+   {
+    "percentile": 0.85263826488,
+    "value": 12.135000000000002
+   },
+   {
+    "percentile": 0.8614971156,
+    "value": 12.145000000000001
+   },
+   {
+    "percentile": 0.8703559663,
+    "value": 12.155000000000001
+   },
+   {
+    "percentile": 0.87921481706,
+    "value": 12.165000000000001
+   },
+   {
+    "percentile": 0.8874515937200002,
+    "value": 12.175
+   },
+   {
+    "percentile": 0.89456331446,
+    "value": 12.185
+   },
+   {
+    "percentile": 0.90070343682,
+    "value": 12.195
+   },
+   {
+    "percentile": 0.90573256164,
+    "value": 12.205000000000002
+   },
+   {
+    "percentile": 0.91011930544,
+    "value": 12.215000000000002
+   },
+   {
+    "percentile": 0.9145060492799999,
+    "value": 12.225000000000001
+   },
+   {
+    "percentile": 0.91889279314,
+    "value": 12.235000000000001
+   },
+   {
+    "percentile": 0.92327953696,
+    "value": 12.245000000000001
+   },
+   {
+    "percentile": 0.9276662807999999,
+    "value": 12.255
+   },
+   {
+    "percentile": 0.9320530246199998,
+    "value": 12.265
+   },
+   {
+    "percentile": 0.93643976848,
+    "value": 12.275000000000002
+   },
+   {
+    "percentile": 0.9408265123199999,
+    "value": 12.285000000000002
+   },
+   {
+    "percentile": 0.9452132561600001,
+    "value": 12.295000000000002
+   },
+   {
+    "percentile": 0.9496,
+    "value": 12.305000000000001
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 11.495,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 12.305000000000001,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.055112,
+  0.059429,
+  0.063746,
+  0.068063,
+  0.07238,
+  0.076697,
+  0.081015,
+  0.085332,
+  0.090201,
+  0.095623,
+  0.101045,
+  0.106467,
+  0.111889,
+  0.117311,
+  0.122733,
+  0.128155,
+  0.135618,
+  0.145122,
+  0.154626,
+  0.164463,
+  0.175039,
+  0.186022,
+  0.197005,
+  0.207988,
+  0.218971,
+  0.229954,
+  0.242889,
+  0.257777,
+  0.272664,
+  0.287552,
+  0.30244,
+  0.317327,
+  0.332215,
+  0.347102,
+  0.36199,
+  0.37761,
+  0.394694,
+  0.41251,
+  0.432495,
+  0.454649,
+  0.476804,
+  0.498958,
+  0.521113,
+  0.543267,
+  0.565421,
+  0.587251,
+  0.607098,
+  0.624894,
+  0.642296,
+  0.659698,
+  0.6771,
+  0.694502,
+  0.711904,
+  0.729305,
+  0.746707,
+  0.764109,
+  0.781511,
+  0.796351,
+  0.806928,
+  0.815804,
+  0.82468,
+  0.833556,
+  0.842432,
+  0.851308,
+  0.860184,
+  0.86906,
+  0.877936,
+  0.886197,
+  0.893347,
+  0.899537,
+  0.904629,
+  0.909087,
+  0.913544,
+  0.918002,
+  0.922459,
+  0.926917,
+  0.931375,
+  0.935832,
+  0.94029,
+  0.944747,
+  0.949205
+ ],
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [
+   {
+    "kind": "DATE",
+    "why": "The forecaster says about 11 days remain until the Dec 10 cut-off, but from Nov 30 it is 10 days to Dec 10 and 11 days to Dec 11."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47102,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.059505,
+    0.068611,
+    0.077716,
+    0.086821,
+    0.095926,
+    0.104069,
+    0.11125,
+    0.118431,
+    0.125611,
+    0.132792,
+    0.139972,
+    0.147153,
+    0.154334,
+    0.161514,
+    0.168695,
+    0.175875,
+    0.183056,
+    0.190237,
+    0.197417,
+    0.207244,
+    0.219718,
+    0.232191,
+    0.244665,
+    0.257138,
+    0.269611,
+    0.282085,
+    0.294558,
+    0.307032,
+    0.319505,
+    0.331979,
+    0.344452,
+    0.356926,
+    0.369399,
+    0.381873,
+    0.394346,
+    0.411622,
+    0.433701,
+    0.45578,
+    0.477859,
+    0.499938,
+    0.522017,
+    0.544096,
+    0.566175,
+    0.588254,
+    0.607589,
+    0.624179,
+    0.640769,
+    0.657359,
+    0.673949,
+    0.69054,
+    0.70713,
+    0.72372,
+    0.74031,
+    0.7569,
+    0.77349,
+    0.79008,
+    0.801966,
+    0.809146,
+    0.816327,
+    0.823507,
+    0.830688,
+    0.837869,
+    0.845049,
+    0.85223,
+    0.85941,
+    0.866591,
+    0.873772,
+    0.880952,
+    0.888133,
+    0.895313,
+    0.901318,
+    0.906146,
+    0.910974,
+    0.915802,
+    0.920631,
+    0.925459,
+    0.930287,
+    0.935115,
+    0.939944,
+    0.944772,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 11.55
+     },
+     {
+      "percentile": 0.2,
+      "value": 11.69
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.85
+     },
+     {
+      "percentile": 0.6,
+      "value": 11.94
+     },
+     {
+      "percentile": 0.8,
+      "value": 12.06
+     },
+     {
+      "percentile": 0.9,
+      "value": 12.2
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 11.495,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.305000000000001,
+    "zero_point": null
+   },
+   "question_id": 47102,
+   "reasoning": "(a) Time left: about 11 days, to the December 10 cut-off, with the quote in force on December 11.\n\n(b) If nothing changed, the TCO stays at 11.90.\n\n(c) If the current trend continued, the rate drifts up slowly. It rose from 11.67 on Nov 13\u201316 to 11.90 by Nov 28, and the parallel market sits near 12.03\u201312.06. That points to roughly 11.95\u201312.05.\n\n(d) Expert views: an economist expects 11.80\u201312.50 by year-end, another about 12 with risk toward 12.5, and a third warns of 16\u201317 under stress. Markets show a gap of only about 1%, so the official rate is close to the parallel one.\n\n(e) Low scenario: the BCB tightens liquidity or gets external financing (IMF or other multilateral support), or dollar inflows ease demand. The TCO falls back to around 11.5\u201311.6, as in mid-August and mid-November.\n\n(f) High scenario: the state of exception ends, blockades return, and political turmoil or reserve concerns spike. The TCO jumps toward 12.3\u201312.6 or higher.\n\nThe TCO has moved within 11.5\u201312.15 for four months, with mean reversion. Daily noise is large, and 11 days gives a standard deviation of about 0.2, with a slight upward skew and fat tails.\n\nPercentile 10: 11.55\nPercentile 20: 11.69\nPercentile 40: 11.85\nPercentile 60: 11.94\nPercentile 80: 12.06\nPercentile 90: 12.20",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.056335,
+    0.06227,
+    0.068206,
+    0.074141,
+    0.080076,
+    0.086011,
+    0.091947,
+    0.097882,
+    0.105028,
+    0.113385,
+    0.121741,
+    0.130098,
+    0.138455,
+    0.146812,
+    0.155169,
+    0.163525,
+    0.171882,
+    0.180239,
+    0.188596,
+    0.196952,
+    0.207368,
+    0.219841,
+    0.232315,
+    0.244788,
+    0.257261,
+    0.269735,
+    0.282208,
+    0.294682,
+    0.307155,
+    0.319629,
+    0.332102,
+    0.344576,
+    0.357049,
+    0.369523,
+    0.381996,
+    0.394469,
+    0.410648,
+    0.430531,
+    0.450415,
+    0.470298,
+    0.490182,
+    0.510065,
+    0.529949,
+    0.549832,
+    0.569716,
+    0.589599,
+    0.607836,
+    0.624426,
+    0.641016,
+    0.657606,
+    0.674196,
+    0.690786,
+    0.707377,
+    0.723967,
+    0.740557,
+    0.757147,
+    0.773737,
+    0.790327,
+    0.802801,
+    0.811157,
+    0.819514,
+    0.827871,
+    0.836228,
+    0.844585,
+    0.852941,
+    0.861298,
+    0.869655,
+    0.878012,
+    0.886369,
+    0.894725,
+    0.901318,
+    0.906146,
+    0.910974,
+    0.915802,
+    0.920631,
+    0.925459,
+    0.930287,
+    0.935115,
+    0.939944,
+    0.944772,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 11.58
+     },
+     {
+      "percentile": 0.2,
+      "value": 11.7
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.86
+     },
+     {
+      "percentile": 0.6,
+      "value": 11.96
+     },
+     {
+      "percentile": 0.8,
+      "value": 12.08
+     },
+     {
+      "percentile": 0.9,
+      "value": 12.2
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 11.495,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.305000000000001,
+    "zero_point": null
+   },
+   "question_id": 47102,
+   "reasoning": "(a) About 11 days remain until the Dec 10 cut-off, which sets the Dec 11 value.\n\n(b) If nothing changed, the rate stays at 11.90.\n\n(c) If the current trend continued, the rate drifts up toward the parallel market at about 12.05, and could reach 12.0\u201312.2 by Dec 11. The longer post-flotation trend is up, but the rate has oscillated between 11.5 and 12.1 since August.\n\n(d) Economists expect roughly 11.80\u201312.50 by year-end, with about 12 as the central view. Some warn of a move to 16\u201317 if there is no fiscal adjustment, but that looks unlikely within 11 days. The parallel market is at about 12.03, which is a mild upward pull.\n\n(e) A low outcome would come from BCB intervention or a dollar inflow, such as IMF or external financing news, that pushes the rate back to about 11.5\u201311.6. The rate hit 11.50 in August and 11.67 in mid-November, so this is plausible.\n\n(f) A high outcome would come from renewed blockades, political turmoil around the state-of-exception expiry, or a reserve scare. That could push the rate to 12.4 or higher, as it did in July when it reached 12.15.\n\nDaily moves of 0.05\u20130.1 over about 8 business days imply a standard deviation of roughly 0.2\u20130.25. I centre the distribution slightly above 11.90, at about 11.93, with a modest right skew.\n\nPercentile 10: 11.58\nPercentile 20: 11.70\nPercentile 40: 11.86\nPercentile 60: 11.96\nPercentile 80: 12.08\nPercentile 90: 12.20",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.056335,
+    0.06227,
+    0.068206,
+    0.074141,
+    0.080076,
+    0.086011,
+    0.091947,
+    0.097882,
+    0.105402,
+    0.114507,
+    0.123613,
+    0.132718,
+    0.141823,
+    0.150928,
+    0.160034,
+    0.169139,
+    0.178244,
+    0.187349,
+    0.196455,
+    0.207244,
+    0.219718,
+    0.232191,
+    0.244665,
+    0.257138,
+    0.269611,
+    0.282085,
+    0.294558,
+    0.307032,
+    0.319505,
+    0.331979,
+    0.344452,
+    0.356926,
+    0.369399,
+    0.381873,
+    0.394346,
+    0.410524,
+    0.430408,
+    0.450291,
+    0.470175,
+    0.490058,
+    0.509942,
+    0.529825,
+    0.549709,
+    0.569592,
+    0.589476,
+    0.607712,
+    0.624302,
+    0.640893,
+    0.657483,
+    0.674073,
+    0.690663,
+    0.707253,
+    0.723843,
+    0.740433,
+    0.757023,
+    0.773614,
+    0.790204,
+    0.80236,
+    0.810084,
+    0.817807,
+    0.825531,
+    0.833254,
+    0.840978,
+    0.848701,
+    0.856425,
+    0.864148,
+    0.871872,
+    0.879595,
+    0.887319,
+    0.895042,
+    0.901318,
+    0.906146,
+    0.910974,
+    0.915802,
+    0.920631,
+    0.925459,
+    0.930287,
+    0.935115,
+    0.939944,
+    0.944772,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 11.58
+     },
+     {
+      "percentile": 0.2,
+      "value": 11.69
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.85
+     },
+     {
+      "percentile": 0.6,
+      "value": 11.95
+     },
+     {
+      "percentile": 0.8,
+      "value": 12.07
+     },
+     {
+      "percentile": 0.9,
+      "value": 12.2
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 11.495,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.305000000000001,
+    "zero_point": null
+   },
+   "question_id": 47102,
+   "reasoning": "(a) The outcome is known on December 11, 2026, 11 days after today (November 30). The relevant quote is the one with the December 10 cut-off.\n\n(b) If nothing changed, the rate stays at 11.90.\n\n(c) The trend since mid-November is up, from 11.67 to 11.90, and the parallel market sits near 12.03\u201312.06. If that continued, the rate would reach about 12.0\u201312.1. Over the longer span since August, though, the rate has oscillated in a 11.5\u201312.1 range.\n\n(d) Experts expect about 12 at year-end, with a range of 11.8\u201312.5 and a tail toward 16\u201317 if there is no fiscal adjustment. The parallel market implies about 12.05. The question creator's bounds are 11.5 to 12.3.\n\n(e) A low outcome would come from the BCB intervening, from IMF or external financing news, or from political calm that eases dollar demand. The rate could then fall back to about 11.5\u201311.6.\n\n(f) A high outcome would come from renewed blockades after the state of exception expires, political turmoil, or reserve stress. The rate could then jump to 12.4 or more.\n\nThe center of my forecast is about 11.92. The rate has been mean-reverting in a band, and the 11-day standard deviation is roughly 0.2. I am adding a slightly fatter upper tail.\n\nPercentile 10: 11.58\nPercentile 20: 11.69\nPercentile 40: 11.85\nPercentile 60: 11.95\nPercentile 80: 12.07\nPercentile 90: 12.20",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053517,
+    0.056635,
+    0.059752,
+    0.06287,
+    0.065987,
+    0.069104,
+    0.072222,
+    0.075339,
+    0.078457,
+    0.081574,
+    0.084691,
+    0.087809,
+    0.090926,
+    0.094044,
+    0.097161,
+    0.100278,
+    0.106839,
+    0.116842,
+    0.126846,
+    0.136849,
+    0.146853,
+    0.156856,
+    0.16686,
+    0.176863,
+    0.186866,
+    0.19687,
+    0.210167,
+    0.226757,
+    0.243347,
+    0.259937,
+    0.276527,
+    0.293117,
+    0.309707,
+    0.326298,
+    0.342888,
+    0.359478,
+    0.376068,
+    0.392658,
+    0.411993,
+    0.434072,
+    0.456151,
+    0.47823,
+    0.500309,
+    0.522388,
+    0.544467,
+    0.566546,
+    0.588625,
+    0.608708,
+    0.626795,
+    0.644882,
+    0.662969,
+    0.681056,
+    0.699143,
+    0.71723,
+    0.735317,
+    0.753404,
+    0.771492,
+    0.789579,
+    0.803175,
+    0.81228,
+    0.821385,
+    0.830491,
+    0.839596,
+    0.848701,
+    0.857807,
+    0.866912,
+    0.876017,
+    0.885122,
+    0.894228,
+    0.90099,
+    0.905409,
+    0.909828,
+    0.914247,
+    0.918666,
+    0.923085,
+    0.927504,
+    0.931924,
+    0.936343,
+    0.940762,
+    0.945181,
+    0.9496
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 11.66
+     },
+     {
+      "percentile": 0.2,
+      "value": 11.76
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.88
+     },
+     {
+      "percentile": 0.6,
+      "value": 11.97
+     },
+     {
+      "percentile": 0.8,
+      "value": 12.08
+     },
+     {
+      "percentile": 0.9,
+      "value": 12.19
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 11.495,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.305000000000001,
+    "zero_point": null
+   },
+   "question_id": 47102,
+   "reasoning": "**(a) Time left:** Eleven days. The value that counts is the TCO with the Thursday, December 10 cut-off, about eight business days from now.\n\n**(b) If nothing changed:** Bs 11.90, the quote currently in force.\n\n**(c) If the current trend continued:** The rate rose from 11.67 on November 16 to 11.90 by November 30, about 0.016 a day. Monthly inflation is around 2% and the parallel market sits near 12.03, both pulling the rate up. Continuing that trend gives roughly 12.00\u201312.05. However, two-week trends have already reversed once in November, so the trend should only partly inform the forecast.\n\n**(d) Experts and markets:**\n- Parallel market: about 12.00\u201312.06, a gap of roughly 1% over the official rate.\n- One economist expects a year-end rate of 11.80\u201312.50.\n- Another expects about Bs 12, with risk toward 12.5.\n- A tail view, conditional on no fiscal adjustment or external financing, puts the rate at 16\u201317. That is very unlikely within eleven days.\n- Overall, these views point to a central value around 11.9\u201312.0.\n\n**(e) Low scenario:** The BCB intervenes or tightens further, or external financing or IMF news arrives. December inflows (year-end dollar sales to pay the aguinaldo Christmas bonus and taxes) add boliviano demand. Together these push the TCO back toward the November low of about 11.6\u201311.7, or below.\n\n**(f) High scenario:** Political escalation, such as more audio leaks or a threat of blockades around the December 17 expiry of the state of exception, combines with fuel-price pass-through and year-end dollar demand. The TCO then jumps to 12.2\u201312.4 or higher.\n\n**Distribution:** I centre the forecast slightly above the current rate, around 11.93, with a spread of about \u00b10.2 to reflect realized two-week moves and fat tails.\n\nPercentile 10: 11.66\nPercentile 20: 11.76\nPercentile 40: 11.88\nPercentile 60: 11.97\nPercentile 80: 12.08\nPercentile 90: 12.19",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053517,
+    0.056635,
+    0.059752,
+    0.06287,
+    0.065987,
+    0.069104,
+    0.072222,
+    0.075339,
+    0.078457,
+    0.081574,
+    0.084691,
+    0.087809,
+    0.090926,
+    0.094044,
+    0.097161,
+    0.100278,
+    0.106839,
+    0.116842,
+    0.126846,
+    0.136849,
+    0.146853,
+    0.156856,
+    0.16686,
+    0.176863,
+    0.186866,
+    0.19687,
+    0.210167,
+    0.226757,
+    0.243347,
+    0.259937,
+    0.276527,
+    0.293117,
+    0.309707,
+    0.326298,
+    0.342888,
+    0.359478,
+    0.376068,
+    0.392658,
+    0.413365,
+    0.438188,
+    0.463012,
+    0.487835,
+    0.512659,
+    0.537482,
+    0.562306,
+    0.587129,
+    0.608584,
+    0.626671,
+    0.644758,
+    0.662846,
+    0.680933,
+    0.69902,
+    0.717107,
+    0.735194,
+    0.753281,
+    0.771368,
+    0.789455,
+    0.803051,
+    0.812157,
+    0.821262,
+    0.830367,
+    0.839473,
+    0.848578,
+    0.857683,
+    0.866788,
+    0.875894,
+    0.884999,
+    0.894104,
+    0.900695,
+    0.90477,
+    0.908845,
+    0.912921,
+    0.916996,
+    0.921072,
+    0.925147,
+    0.929223,
+    0.933298,
+    0.937374,
+    0.941449,
+    0.945525,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 11.66
+     },
+     {
+      "percentile": 0.2,
+      "value": 11.76
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.88
+     },
+     {
+      "percentile": 0.6,
+      "value": 11.96
+     },
+     {
+      "percentile": 0.8,
+      "value": 12.07
+     },
+     {
+      "percentile": 0.9,
+      "value": 12.18
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 11.495,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.305000000000001,
+    "zero_point": null
+   },
+   "question_id": 47102,
+   "reasoning": "**(a) Time left:** The deciding quote is the December 10 cut-off, which is valid for Friday, December 11. That is about 8 business days from today (November 30). The result will be known around December 10\u201311.\n\n**(b) If nothing changed:** 11.90, the quote in force for November 28\u201330.\n\n**(c) If the current trend continued:** The rate has climbed from 11.67 (November 13\u201316) to 11.90. Extending that roughly 0.02 per day pace would put it near 12.0\u201312.1. Two other pulls point the same way:\n- The parallel rate (about 12.03\u201312.06) sits slightly above the official rate.\n- Monthly inflation of about 2% adds upward pressure.\n\n**(d) Experts and markets:**\n- Analysts' year-end views cluster at 11.80\u201312.50, with a central estimate around Bs 12.\n- One outlier warns of 16\u201317 if there is no fiscal adjustment or external financing.\n- The parallel P2P market is about 12.03\u201312.06, implying only mild upward pressure.\n\n**(e) Low scenario:** The BCB intervenes, or IMF or other external financing arrives. December aguinaldo (year-end bonus) payments plus the tight 14% repo rate raise demand for bolivianos and boliviano conversions. The rate falls back toward the 11.5\u201311.6 range last seen in August and mid-November.\n\n**(f) High scenario:** Political escalation hits before the state of exception expires on December 17, such as new Cerimedo audios or blockades. Combined with fuel-subsidy pass-through, inflation of about 2% per month and very low reserves, this triggers dollar hoarding. The TCO breaks above the 12.15 ceiling of its post-August range toward 12.3\u201312.5.\n\n**Distribution:** Daily moves of about 0.05 over 8 sessions, partly mean-reverting within the 11.5\u201312.15 band, suggest a standard deviation of roughly 0.15\u20130.2. I centre slightly above the current level, around 11.93, because of the upward drift.\n\nPercentile 10: 11.66\nPercentile 20: 11.76\nPercentile 40: 11.88\nPercentile 60: 11.96\nPercentile 80: 12.07\nPercentile 90: 12.18",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053517,
+    0.056635,
+    0.059752,
+    0.06287,
+    0.065987,
+    0.069104,
+    0.072222,
+    0.075339,
+    0.078457,
+    0.081574,
+    0.084691,
+    0.087809,
+    0.090926,
+    0.094044,
+    0.097161,
+    0.100278,
+    0.106839,
+    0.116842,
+    0.126846,
+    0.136849,
+    0.146853,
+    0.156856,
+    0.16686,
+    0.176863,
+    0.186866,
+    0.19687,
+    0.210167,
+    0.226757,
+    0.243347,
+    0.259937,
+    0.276527,
+    0.293117,
+    0.309707,
+    0.326298,
+    0.342888,
+    0.359478,
+    0.376068,
+    0.392658,
+    0.413365,
+    0.438188,
+    0.463012,
+    0.487835,
+    0.512659,
+    0.537482,
+    0.562306,
+    0.587129,
+    0.608584,
+    0.626671,
+    0.644758,
+    0.662846,
+    0.680933,
+    0.69902,
+    0.717107,
+    0.735194,
+    0.753281,
+    0.771368,
+    0.789455,
+    0.8035,
+    0.813504,
+    0.823507,
+    0.833511,
+    0.843514,
+    0.853518,
+    0.863521,
+    0.873525,
+    0.883528,
+    0.893532,
+    0.900425,
+    0.904207,
+    0.90799,
+    0.911773,
+    0.915556,
+    0.919338,
+    0.923121,
+    0.926904,
+    0.930686,
+    0.934469,
+    0.938252,
+    0.942035,
+    0.945817,
+    0.9496
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 11.66
+     },
+     {
+      "percentile": 0.2,
+      "value": 11.76
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.88
+     },
+     {
+      "percentile": 0.6,
+      "value": 11.96
+     },
+     {
+      "percentile": 0.8,
+      "value": 12.07
+     },
+     {
+      "percentile": 0.9,
+      "value": 12.17
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 11.495,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.305000000000001,
+    "zero_point": null
+   },
+   "question_id": 47102,
+   "reasoning": "**(a) Time left:** About 11 calendar days. The deciding quote is the one with the December 10 cut-off, about 8 business days from now.\n\n**(b) If nothing changed:** 11.90 Bs/USD, the quote currently in force.\n\n**(c) If the current trend continued:** The rate rose from 11.67 (Nov 13\u201316) to 11.90 (Nov 28\u201330), about 0.02 per business day. Extending that over 8 more business days gives roughly 12.05\u201312.10, which is close to the parallel rate.\n\n**(d) Expert and market expectations:**\n- The parallel P2P rate is about 12.03\u201312.06, so the official rate is pulled slightly upward.\n- Economists' year-end views run from 11.80 to 12.50, with one central estimate of about 12.\n- Monthly inflation of about 2% points to ongoing depreciation pressure.\n- Since August, though, the rate has stayed in an 11.5\u201312.1 band and has repeatedly reversed direction.\n\n**(e) Low-outcome scenario:** The BCB sells dollars or tightens liquidity further (the repo rate is already 14%). Or there is news of IMF or external financing, or seasonal year-end dollar sales (bonuses and aguinaldo conversions). Any of these could push the TCO back to 11.6\u201311.7, as happened in mid-November.\n\n**(f) High-outcome scenario:** Political escalation, such as the state of exception lapsing on December 17 with blockade threats, new audio leaks, or fuel-reform protests, triggers dollar hoarding. The official rate could then break above the 12.1 band toward 12.3\u201312.5.\n\nMy median is about 11.93: slightly above the current quote because of inflation pressure and the parallel-market gap, but held down by the recent mean reversion within the band. I have widened the tails to allow for surprises.\n\nPercentile 10: 11.66\nPercentile 20: 11.76\nPercentile 40: 11.88\nPercentile 60: 11.96\nPercentile 80: 12.07\nPercentile 90: 12.17",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: Bolivia's official exchange rate (BCB TCO) for December 11, 2026**\n\n**Current state**\n- The BCB's own page shows a TCO of Bs 11.90/US$ with validity from Saturday, November 28, 2026 to Monday, November 30, 2026, and a cut-off date of Friday, November 27 (4-2). Red Uno reports the same 11.90 for the weekend and Monday (2-2, 5-1).\n- The prior quote was 11.85 for November 27 (2-2, 4-2). The BCB daily table shows 12.09 on November 1\u20133, a low of 11.67 on November 13\u201316, then a climb to 11.90 by November 28 (4-2).\n- Regime: The BCB withdrew the fixed Bs 6.96 rate on June 26, 2026 and replaced it with the TCO, which floats and is published each business day. A monitor site dates the official floating series from June 29, 2026 (15-4, 15-7). The first TCO under the new regime was Bs 9.73 on June 27 (18-6, 18-7). So the rate has risen about 22% since then (17-7).\n- Parallel market: about Bs 12.03\u201312.06 for selling in late November (6-7, 8-14, 5-5). The gap to the TCO was roughly Bs 0.13\u20130.18.\n- Data gaps: some sites are stale. paralelo.bo still showed 11.83 with a November 24 cut-off (17-9), and paralelobolivia.com showed 11.81 for November 8 (18-1). I used the BCB table and the BCB page for figures.\n\n**Scheduled events before December 11**\n- I found no BCB calendar of announcements or policy decisions for December 2026, and I did not verify Bolivian holidays for December 10\u201311. The rule is that the TCO in force on December 11 comes from the December 10 cut-off, so no holiday issue is expected, but I did not confirm this.\n- A state of exception is set to expire December 17 (1-9). That is after the question closes, but analysts flag it as a risk that could bring back road blockades.\n\n**Base rates and volatility**\n- Daily moves are usually a few hundredths of a boliviano, sometimes 0.05\u20130.09 (e.g., 11.89 to 11.81 in early November; 11.83 to 11.86 to 11.85 to 11.90 in late November) (4-2, 18-8).\n- Over two-week spans in November, the rate fell about 0.42 (12.09 to 11.67, Nov 1\u201316) and then rose about 0.23 (11.67 to 11.90, Nov 16\u201330). The direction has reversed at least once in a two-week window, but the post-flotation trend is upward.\n- Analyst views: one economist expects a year-end rate of 11.80\u201312.50 (10-1). Another expects about Bs 12, with risk toward 12.5 (10-8). A third warns that without fiscal adjustment or external financing, pressure could push the rate toward Bs 16\u201317 (10-9). These are opinions, not official forecasts.\n\n**Resolution if nothing changes**\n- If the TCO stays at 11.90 through the December 10 cut-off, the question resolves at 11.90. This is the most recent published value.\n- If the BCB keeps publishing daily and no holiday intervenes, the value will be the December 10 cut-off quote. I could not confirm the exact December 10 figure, since it has not been published yet.\n- I could not confirm the BCB annual historical table for 2026 (the URL you mentioned). I used the BCB's public TCO page and news reports that cite it.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (BCB page):** The BCB page shows TCO Bs 11.90, valid Saturday, Nov 28 through Monday, Nov 30, with a Nov 27 cut-off. Red Uno and other outlets report the same figure, valor que se mantiene sin variaciones desde el s\u00e1bado 28 de noviembre. The Dec 11 value depends on the Dec 10 cut-off, which is not yet published. I could not access the 2026 annual historical table.\n\n**1. Base rate.** The floating regime has run only about five months, since June 29. The BCB table covering Nov 1\u201327 shows 16 of 26 day-to-day transitions changing the rate, and the largest single move was 0.11 (12.00 to 11.89, Nov 5\u20136). Over that span the rate fell from 12.09 to a low of 11.67 (Nov 13\u201316), then rose to 11.85 by Nov 27 (TIPO DE CAMBIO OFICIAL - DIARIO). A two-week window has already reversed direction once. I found no longer history under the floating regime.\n\n**2. Evidence against the rising-trend outcome:**\n- The BCB has said it will intervene cuando considere necesario to avoid overreaction. It also says it does not aim for a specific level (sin buscar inducir a un nivel espec\u00edfico del tipo de cambio). That reference is from July 2026, and I did not confirm whether the regulation has been used.\n- The official rate has been drifting toward the parallel market, which is about Bs 12.03 for selling. Parallel quotes are not official, and the gap is small, but the upward pull is modest.\n- Daily moves are small in most sessions, and the last two cut-offs moved down or only slightly up.\n\n**Already decided?** No. Nothing in the sources fixes the Dec 10 value. Dec 11 is a Friday, so the Dec 10 (Thursday) cut-off governs it. I did not verify Bolivian holidays on Dec 10\u201311.\n\n**Source conflicts:** An Infobae close-of-day item shows 11.85 for Nov 30, but it is a market quote, not the BCB TCO. The same article still cites 6.96 as the official rate, which is stale. Some monitor sites also lag, so I used the BCB page.\n\n**Could not find:**\n- The December 2026 BCB calendar or any scheduled policy announcements.\n- Confirmation of the Dec 10 cut-off.\n- The 2026 annual historical table.\n- Whether the BCB's intervention rules have been applied since July.\n- Any multi-year TCO history comparable to a year-long window.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T19:47:13.539975+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:00:00+00:00",
+ "status": "forecast",
+ "title": "What will Bolivia's official exchange rate (BCB TCO, Bs/USD) be on December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46844"
+}
