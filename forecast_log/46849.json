@@ -1,0 +1,2662 @@
+{
+ "accessed_at": "2026-11-30T22:50:16.362505+00:00",
+ "close_time": "2026-12-01T01:43:59+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.201851,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.069192,
+   "in": 8838,
+   "out": 1692,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001116,
+   "in": 3658,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013142,
+   "in": 3571,
+   "out": 600,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.030316,
+   "in": 8838,
+   "out": 1264,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003887,
+   "in": 26972,
+   "out": 2377,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024993,
+   "in": 35408,
+   "out": 2905,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024519,
+   "in": 26301,
+   "out": 3778,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.033876,
+   "in": 4419,
+   "out": 810,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00081,
+   "in": 2332,
+   "out": 1154,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T01:43:59+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T22:51:25.868633+00:00",
+ "num_forecasters": 165,
+ "open_time": "2026-11-30T22:43:59+00:00",
+ "post_id": 46849,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 90.0
+   },
+   {
+    "percentile": 0.0515255402,
+    "value": 90.5
+   },
+   {
+    "percentile": 0.05265108034,
+    "value": 91.0
+   },
+   {
+    "percentile": 0.05377662054,
+    "value": 91.5
+   },
+   {
+    "percentile": 0.05490216076,
+    "value": 92.0
+   },
+   {
+    "percentile": 0.05602770092,
+    "value": 92.5
+   },
+   {
+    "percentile": 0.057153241099999995,
+    "value": 93.0
+   },
+   {
+    "percentile": 0.05827878129999999,
+    "value": 93.5
+   },
+   {
+    "percentile": 0.05940432146,
+    "value": 94.0
+   },
+   {
+    "percentile": 0.06052986168,
+    "value": 94.5
+   },
+   {
+    "percentile": 0.06165540184,
+    "value": 95.0
+   },
+   {
+    "percentile": 0.06278094202000001,
+    "value": 95.5
+   },
+   {
+    "percentile": 0.06390648221999999,
+    "value": 96.0
+   },
+   {
+    "percentile": 0.06503202240000001,
+    "value": 96.5
+   },
+   {
+    "percentile": 0.06615756256,
+    "value": 97.0
+   },
+   {
+    "percentile": 0.06728310277999999,
+    "value": 97.5
+   },
+   {
+    "percentile": 0.06840864298,
+    "value": 98.0
+   },
+   {
+    "percentile": 0.06953418310000001,
+    "value": 98.5
+   },
+   {
+    "percentile": 0.07065972332,
+    "value": 99.0
+   },
+   {
+    "percentile": 0.07178526352,
+    "value": 99.5
+   },
+   {
+    "percentile": 0.0729108037,
+    "value": 100.0
+   },
+   {
+    "percentile": 0.07403634385999999,
+    "value": 100.5
+   },
+   {
+    "percentile": 0.07516188407999999,
+    "value": 101.0
+   },
+   {
+    "percentile": 0.07628742424,
+    "value": 101.5
+   },
+   {
+    "percentile": 0.0774129644,
+    "value": 102.0
+   },
+   {
+    "percentile": 0.07853850462,
+    "value": 102.5
+   },
+   {
+    "percentile": 0.07966404478,
+    "value": 103.0
+   },
+   {
+    "percentile": 0.08078958500000001,
+    "value": 103.5
+   },
+   {
+    "percentile": 0.08191512516,
+    "value": 104.0
+   },
+   {
+    "percentile": 0.08304066534000001,
+    "value": 104.5
+   },
+   {
+    "percentile": 0.08416620554000001,
+    "value": 105.0
+   },
+   {
+    "percentile": 0.08529174574,
+    "value": 105.5
+   },
+   {
+    "percentile": 0.08641728588,
+    "value": 106.0
+   },
+   {
+    "percentile": 0.08754282608,
+    "value": 106.5
+   },
+   {
+    "percentile": 0.0886683663,
+    "value": 107.0
+   },
+   {
+    "percentile": 0.08979390642,
+    "value": 107.5
+   },
+   {
+    "percentile": 0.09091944664000001,
+    "value": 108.0
+   },
+   {
+    "percentile": 0.09204498684,
+    "value": 108.5
+   },
+   {
+    "percentile": 0.09317052701999999,
+    "value": 109.0
+   },
+   {
+    "percentile": 0.09429606718,
+    "value": 109.5
+   },
+   {
+    "percentile": 0.09542160738000001,
+    "value": 110.0
+   },
+   {
+    "percentile": 0.09654714756,
+    "value": 110.5
+   },
+   {
+    "percentile": 0.09767268775999999,
+    "value": 111.0
+   },
+   {
+    "percentile": 0.09879822794,
+    "value": 111.5
+   },
+   {
+    "percentile": 0.0999237681,
+    "value": 112.0
+   },
+   {
+    "percentile": 0.10293299518000001,
+    "value": 112.5
+   },
+   {
+    "percentile": 0.10594222224000001,
+    "value": 113.0
+   },
+   {
+    "percentile": 0.10997166666,
+    "value": 113.5
+   },
+   {
+    "percentile": 0.11400111112,
+    "value": 114.0
+   },
+   {
+    "percentile": 0.12008888888,
+    "value": 114.5
+   },
+   {
+    "percentile": 0.12617666666,
+    "value": 115.0
+   },
+   {
+    "percentile": 0.13226444444000002,
+    "value": 115.5
+   },
+   {
+    "percentile": 0.13835222222,
+    "value": 116.0
+   },
+   {
+    "percentile": 0.14443999999999999,
+    "value": 116.5
+   },
+   {
+    "percentile": 0.15052777778,
+    "value": 117.0
+   },
+   {
+    "percentile": 0.15661555555999998,
+    "value": 117.5
+   },
+   {
+    "percentile": 0.16270333334,
+    "value": 118.0
+   },
+   {
+    "percentile": 0.16879111112,
+    "value": 118.5
+   },
+   {
+    "percentile": 0.17487888888,
+    "value": 119.0
+   },
+   {
+    "percentile": 0.18096666666,
+    "value": 119.5
+   },
+   {
+    "percentile": 0.18705444444000002,
+    "value": 120.0
+   },
+   {
+    "percentile": 0.19388322222000004,
+    "value": 120.5
+   },
+   {
+    "percentile": 0.200712,
+    "value": 121.0
+   },
+   {
+    "percentile": 0.20948355556,
+    "value": 121.5
+   },
+   {
+    "percentile": 0.21825511112,
+    "value": 122.0
+   },
+   {
+    "percentile": 0.22907692810000002,
+    "value": 122.5
+   },
+   {
+    "percentile": 0.2398987451,
+    "value": 123.0
+   },
+   {
+    "percentile": 0.25072056208,
+    "value": 123.5
+   },
+   {
+    "percentile": 0.26154237908,
+    "value": 124.0
+   },
+   {
+    "percentile": 0.27236419608,
+    "value": 124.5
+   },
+   {
+    "percentile": 0.28318601308,
+    "value": 125.0
+   },
+   {
+    "percentile": 0.29400783006,
+    "value": 125.5
+   },
+   {
+    "percentile": 0.30482964706000004,
+    "value": 126.0
+   },
+   {
+    "percentile": 0.31565146406,
+    "value": 126.5
+   },
+   {
+    "percentile": 0.32647328104,
+    "value": 127.0
+   },
+   {
+    "percentile": 0.33729509803999996,
+    "value": 127.5
+   },
+   {
+    "percentile": 0.34811691502,
+    "value": 128.0
+   },
+   {
+    "percentile": 0.35893873203999993,
+    "value": 128.5
+   },
+   {
+    "percentile": 0.36976054901999994,
+    "value": 129.0
+   },
+   {
+    "percentile": 0.38058236602000006,
+    "value": 129.5
+   },
+   {
+    "percentile": 0.39140418299999996,
+    "value": 130.0
+   },
+   {
+    "percentile": 0.40370015872,
+    "value": 130.5
+   },
+   {
+    "percentile": 0.41767142856,
+    "value": 131.0
+   },
+   {
+    "percentile": 0.43274047618000006,
+    "value": 131.5
+   },
+   {
+    "percentile": 0.44780952382,
+    "value": 132.0
+   },
+   {
+    "percentile": 0.46287857144,
+    "value": 132.5
+   },
+   {
+    "percentile": 0.47794761906000005,
+    "value": 133.0
+   },
+   {
+    "percentile": 0.49301666666,
+    "value": 133.5
+   },
+   {
+    "percentile": 0.5080857142799999,
+    "value": 134.0
+   },
+   {
+    "percentile": 0.5231547619000001,
+    "value": 134.5
+   },
+   {
+    "percentile": 0.5382238095,
+    "value": 135.0
+   },
+   {
+    "percentile": 0.55329285716,
+    "value": 135.5
+   },
+   {
+    "percentile": 0.56836190478,
+    "value": 136.0
+   },
+   {
+    "percentile": 0.58343095238,
+    "value": 136.5
+   },
+   {
+    "percentile": 0.5985,
+    "value": 137.0
+   },
+   {
+    "percentile": 0.6084699191999999,
+    "value": 137.5
+   },
+   {
+    "percentile": 0.6184398383999999,
+    "value": 138.0
+   },
+   {
+    "percentile": 0.6284097575600001,
+    "value": 138.5
+   },
+   {
+    "percentile": 0.63837967676,
+    "value": 139.0
+   },
+   {
+    "percentile": 0.6483495959599999,
+    "value": 139.5
+   },
+   {
+    "percentile": 0.65831951516,
+    "value": 140.0
+   },
+   {
+    "percentile": 0.66828943434,
+    "value": 140.5
+   },
+   {
+    "percentile": 0.67825935354,
+    "value": 141.0
+   },
+   {
+    "percentile": 0.6882292727200001,
+    "value": 141.5
+   },
+   {
+    "percentile": 0.6981991919199999,
+    "value": 142.0
+   },
+   {
+    "percentile": 0.7081691111199999,
+    "value": 142.5
+   },
+   {
+    "percentile": 0.7181390302999999,
+    "value": 143.0
+   },
+   {
+    "percentile": 0.7281089495,
+    "value": 143.5
+   },
+   {
+    "percentile": 0.73807886868,
+    "value": 144.0
+   },
+   {
+    "percentile": 0.74804878788,
+    "value": 144.5
+   },
+   {
+    "percentile": 0.75801870706,
+    "value": 145.0
+   },
+   {
+    "percentile": 0.76798862626,
+    "value": 145.5
+   },
+   {
+    "percentile": 0.77795854546,
+    "value": 146.0
+   },
+   {
+    "percentile": 0.7869679091,
+    "value": 146.5
+   },
+   {
+    "percentile": 0.79597727272,
+    "value": 147.0
+   },
+   {
+    "percentile": 0.80237941414,
+    "value": 147.5
+   },
+   {
+    "percentile": 0.8087815555600001,
+    "value": 148.0
+   },
+   {
+    "percentile": 0.81448511112,
+    "value": 148.5
+   },
+   {
+    "percentile": 0.82018866668,
+    "value": 149.0
+   },
+   {
+    "percentile": 0.82589222222,
+    "value": 149.5
+   },
+   {
+    "percentile": 0.8315957777800002,
+    "value": 150.0
+   },
+   {
+    "percentile": 0.8372993333200001,
+    "value": 150.5
+   },
+   {
+    "percentile": 0.8430028888800001,
+    "value": 151.0
+   },
+   {
+    "percentile": 0.8487064444400001,
+    "value": 151.5
+   },
+   {
+    "percentile": 0.85441,
+    "value": 152.0
+   },
+   {
+    "percentile": 0.8601135555599999,
+    "value": 152.5
+   },
+   {
+    "percentile": 0.8658171111200001,
+    "value": 153.0
+   },
+   {
+    "percentile": 0.8715206666800001,
+    "value": 153.5
+   },
+   {
+    "percentile": 0.87722422222,
+    "value": 154.0
+   },
+   {
+    "percentile": 0.8818300000000001,
+    "value": 154.5
+   },
+   {
+    "percentile": 0.88643577776,
+    "value": 155.0
+   },
+   {
+    "percentile": 0.8899476984,
+    "value": 155.5
+   },
+   {
+    "percentile": 0.89345961904,
+    "value": 156.0
+   },
+   {
+    "percentile": 0.8960190560400001,
+    "value": 156.5
+   },
+   {
+    "percentile": 0.8985784930000001,
+    "value": 157.0
+   },
+   {
+    "percentile": 0.8993515461199999,
+    "value": 157.5
+   },
+   {
+    "percentile": 0.9001245992800001,
+    "value": 158.0
+   },
+   {
+    "percentile": 0.9008976523800001,
+    "value": 158.5
+   },
+   {
+    "percentile": 0.90167070554,
+    "value": 159.0
+   },
+   {
+    "percentile": 0.9024437586599999,
+    "value": 159.5
+   },
+   {
+    "percentile": 0.9032168118200001,
+    "value": 160.0
+   },
+   {
+    "percentile": 0.90398986492,
+    "value": 160.5
+   },
+   {
+    "percentile": 0.9047629181,
+    "value": 161.0
+   },
+   {
+    "percentile": 0.9055359712200002,
+    "value": 161.5
+   },
+   {
+    "percentile": 0.9063090243799999,
+    "value": 162.0
+   },
+   {
+    "percentile": 0.9070820774799999,
+    "value": 162.5
+   },
+   {
+    "percentile": 0.9078551306400001,
+    "value": 163.0
+   },
+   {
+    "percentile": 0.90862818376,
+    "value": 163.5
+   },
+   {
+    "percentile": 0.9094012369,
+    "value": 164.0
+   },
+   {
+    "percentile": 0.9101742900199999,
+    "value": 164.5
+   },
+   {
+    "percentile": 0.9109473431799999,
+    "value": 165.0
+   },
+   {
+    "percentile": 0.91172039632,
+    "value": 165.5
+   },
+   {
+    "percentile": 0.91249344948,
+    "value": 166.0
+   },
+   {
+    "percentile": 0.9132665026,
+    "value": 166.5
+   },
+   {
+    "percentile": 0.91403955574,
+    "value": 167.0
+   },
+   {
+    "percentile": 0.9148126088399999,
+    "value": 167.5
+   },
+   {
+    "percentile": 0.915585662,
+    "value": 168.0
+   },
+   {
+    "percentile": 0.91635871512,
+    "value": 168.5
+   },
+   {
+    "percentile": 0.91713176828,
+    "value": 169.0
+   },
+   {
+    "percentile": 0.9179048214,
+    "value": 169.5
+   },
+   {
+    "percentile": 0.9186778745799999,
+    "value": 170.0
+   },
+   {
+    "percentile": 0.9194509277,
+    "value": 170.5
+   },
+   {
+    "percentile": 0.92022398082,
+    "value": 171.0
+   },
+   {
+    "percentile": 0.92099703394,
+    "value": 171.5
+   },
+   {
+    "percentile": 0.9217700871,
+    "value": 172.0
+   },
+   {
+    "percentile": 0.92254314022,
+    "value": 172.5
+   },
+   {
+    "percentile": 0.92331619338,
+    "value": 173.0
+   },
+   {
+    "percentile": 0.9240892465,
+    "value": 173.5
+   },
+   {
+    "percentile": 0.92486229962,
+    "value": 174.0
+   },
+   {
+    "percentile": 0.92563535278,
+    "value": 174.5
+   },
+   {
+    "percentile": 0.9264084059,
+    "value": 175.0
+   },
+   {
+    "percentile": 0.92718145904,
+    "value": 175.5
+   },
+   {
+    "percentile": 0.92795451216,
+    "value": 176.0
+   },
+   {
+    "percentile": 0.92872756532,
+    "value": 176.5
+   },
+   {
+    "percentile": 0.92950061844,
+    "value": 177.0
+   },
+   {
+    "percentile": 0.9302736716,
+    "value": 177.5
+   },
+   {
+    "percentile": 0.9310467247,
+    "value": 178.0
+   },
+   {
+    "percentile": 0.93181977786,
+    "value": 178.5
+   },
+   {
+    "percentile": 0.932592831,
+    "value": 179.0
+   },
+   {
+    "percentile": 0.93336588414,
+    "value": 179.5
+   },
+   {
+    "percentile": 0.93413893726,
+    "value": 180.0
+   },
+   {
+    "percentile": 0.9349119904200001,
+    "value": 180.5
+   },
+   {
+    "percentile": 0.93568504354,
+    "value": 181.0
+   },
+   {
+    "percentile": 0.93645809668,
+    "value": 181.5
+   },
+   {
+    "percentile": 0.9372311498,
+    "value": 182.0
+   },
+   {
+    "percentile": 0.9380042029599999,
+    "value": 182.5
+   },
+   {
+    "percentile": 0.9387772560799998,
+    "value": 183.0
+   },
+   {
+    "percentile": 0.93955030926,
+    "value": 183.5
+   },
+   {
+    "percentile": 0.94032336236,
+    "value": 184.0
+   },
+   {
+    "percentile": 0.94109641552,
+    "value": 184.5
+   },
+   {
+    "percentile": 0.94186946862,
+    "value": 185.0
+   },
+   {
+    "percentile": 0.9426425217800001,
+    "value": 185.5
+   },
+   {
+    "percentile": 0.9434155749,
+    "value": 186.0
+   },
+   {
+    "percentile": 0.9441886280599998,
+    "value": 186.5
+   },
+   {
+    "percentile": 0.9449616811799999,
+    "value": 187.0
+   },
+   {
+    "percentile": 0.94573473434,
+    "value": 187.5
+   },
+   {
+    "percentile": 0.9465077874600001,
+    "value": 188.0
+   },
+   {
+    "percentile": 0.9472808406000001,
+    "value": 188.5
+   },
+   {
+    "percentile": 0.94805389372,
+    "value": 189.0
+   },
+   {
+    "percentile": 0.94882694688,
+    "value": 189.5
+   },
+   {
+    "percentile": 0.9496,
+    "value": 190.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 90.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 190.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.051957,
+  0.053119,
+  0.054281,
+  0.055443,
+  0.056605,
+  0.057767,
+  0.058929,
+  0.060091,
+  0.061254,
+  0.062416,
+  0.063578,
+  0.06474,
+  0.065902,
+  0.067064,
+  0.068226,
+  0.069388,
+  0.07055,
+  0.071712,
+  0.072874,
+  0.074036,
+  0.075198,
+  0.07636,
+  0.077522,
+  0.078684,
+  0.079846,
+  0.081008,
+  0.08217,
+  0.083332,
+  0.084494,
+  0.085656,
+  0.086818,
+  0.08798,
+  0.089142,
+  0.090304,
+  0.091466,
+  0.092628,
+  0.09379,
+  0.094952,
+  0.096115,
+  0.097277,
+  0.098439,
+  0.099601,
+  0.100763,
+  0.101925,
+  0.104948,
+  0.107971,
+  0.112002,
+  0.116033,
+  0.122098,
+  0.128163,
+  0.134227,
+  0.140292,
+  0.146357,
+  0.152421,
+  0.158486,
+  0.164551,
+  0.170616,
+  0.17668,
+  0.182745,
+  0.18881,
+  0.195607,
+  0.202403,
+  0.21112,
+  0.219836,
+  0.230578,
+  0.24132,
+  0.252062,
+  0.262804,
+  0.273546,
+  0.284288,
+  0.29503,
+  0.305772,
+  0.316514,
+  0.327256,
+  0.337998,
+  0.34874,
+  0.359481,
+  0.370223,
+  0.380965,
+  0.391707,
+  0.403906,
+  0.417759,
+  0.432698,
+  0.447636,
+  0.462574,
+  0.477512,
+  0.49245,
+  0.507389,
+  0.522327,
+  0.537265,
+  0.552203,
+  0.567142,
+  0.58208,
+  0.597018,
+  0.606918,
+  0.616819,
+  0.626719,
+  0.636619,
+  0.646519,
+  0.65642,
+  0.66632,
+  0.67622,
+  0.686121,
+  0.696021,
+  0.705921,
+  0.715821,
+  0.725722,
+  0.735622,
+  0.745522,
+  0.755422,
+  0.765323,
+  0.775223,
+  0.784174,
+  0.793126,
+  0.799501,
+  0.805876,
+  0.811561,
+  0.817246,
+  0.822932,
+  0.828617,
+  0.834302,
+  0.839987,
+  0.845672,
+  0.851357,
+  0.857042,
+  0.862727,
+  0.868412,
+  0.874098,
+  0.878698,
+  0.883299,
+  0.886818,
+  0.890338,
+  0.892917,
+  0.895496,
+  0.896309,
+  0.897123,
+  0.897937,
+  0.898751,
+  0.899564,
+  0.900378,
+  0.901192,
+  0.902006,
+  0.90282,
+  0.903633,
+  0.904447,
+  0.905261,
+  0.906075,
+  0.906888,
+  0.907702,
+  0.908516,
+  0.90933,
+  0.910144,
+  0.910957,
+  0.911771,
+  0.912585,
+  0.913399,
+  0.914212,
+  0.915026,
+  0.91584,
+  0.916654,
+  0.917468,
+  0.918281,
+  0.919095,
+  0.919909,
+  0.920723,
+  0.921536,
+  0.92235,
+  0.923164,
+  0.923978,
+  0.924792,
+  0.925605,
+  0.926419,
+  0.927233,
+  0.928047,
+  0.92886,
+  0.929674,
+  0.930488,
+  0.931302,
+  0.932115,
+  0.932929,
+  0.933743,
+  0.934557,
+  0.935371,
+  0.936184,
+  0.936998,
+  0.937812,
+  0.938626,
+  0.939439,
+  0.940253,
+  0.941067,
+  0.941881,
+  0.942695,
+  0.943508,
+  0.944322,
+  0.945136,
+  0.94595,
+  0.946763,
+  0.947577,
+  0.948391,
+  0.949205
+ ],
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47107,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.051479,
+    0.052558,
+    0.053637,
+    0.054717,
+    0.055796,
+    0.056875,
+    0.057954,
+    0.059033,
+    0.060112,
+    0.061192,
+    0.062271,
+    0.06335,
+    0.064429,
+    0.065508,
+    0.066587,
+    0.067667,
+    0.068746,
+    0.069825,
+    0.070904,
+    0.071983,
+    0.073063,
+    0.074142,
+    0.075221,
+    0.0763,
+    0.077379,
+    0.078458,
+    0.079537,
+    0.080617,
+    0.081696,
+    0.082775,
+    0.083854,
+    0.084933,
+    0.086013,
+    0.087092,
+    0.088171,
+    0.08925,
+    0.090329,
+    0.091408,
+    0.092488,
+    0.093567,
+    0.094646,
+    0.095725,
+    0.096804,
+    0.097883,
+    0.098962,
+    0.100042,
+    0.101121,
+    0.1022,
+    0.109307,
+    0.116414,
+    0.123521,
+    0.130629,
+    0.137736,
+    0.144843,
+    0.15195,
+    0.159057,
+    0.166164,
+    0.173271,
+    0.180379,
+    0.187486,
+    0.194593,
+    0.2017,
+    0.21215,
+    0.2226,
+    0.23305,
+    0.2435,
+    0.25395,
+    0.2644,
+    0.27485,
+    0.2853,
+    0.29575,
+    0.3062,
+    0.31665,
+    0.3271,
+    0.33755,
+    0.348,
+    0.35845,
+    0.3689,
+    0.37935,
+    0.3898,
+    0.40025,
+    0.414414,
+    0.428579,
+    0.442743,
+    0.456907,
+    0.471071,
+    0.485236,
+    0.4994,
+    0.513564,
+    0.527729,
+    0.541893,
+    0.556057,
+    0.570221,
+    0.584386,
+    0.59855,
+    0.60801,
+    0.617469,
+    0.626929,
+    0.636388,
+    0.645848,
+    0.655307,
+    0.664767,
+    0.674226,
+    0.683686,
+    0.693145,
+    0.702605,
+    0.712064,
+    0.721524,
+    0.730983,
+    0.740443,
+    0.749902,
+    0.759362,
+    0.768821,
+    0.778281,
+    0.78774,
+    0.7972,
+    0.803425,
+    0.80965,
+    0.815875,
+    0.8221,
+    0.828325,
+    0.83455,
+    0.840775,
+    0.847,
+    0.853225,
+    0.85945,
+    0.865675,
+    0.8719,
+    0.878125,
+    0.88435,
+    0.890575,
+    0.8968,
+    0.897576,
+    0.898353,
+    0.899129,
+    0.899906,
+    0.900682,
+    0.901459,
+    0.902235,
+    0.903012,
+    0.903788,
+    0.904565,
+    0.905341,
+    0.906118,
+    0.906894,
+    0.907671,
+    0.908447,
+    0.909224,
+    0.91,
+    0.910776,
+    0.911553,
+    0.912329,
+    0.913106,
+    0.913882,
+    0.914659,
+    0.915435,
+    0.916212,
+    0.916988,
+    0.917765,
+    0.918541,
+    0.919318,
+    0.920094,
+    0.920871,
+    0.921647,
+    0.922424,
+    0.9232,
+    0.923976,
+    0.924753,
+    0.925529,
+    0.926306,
+    0.927082,
+    0.927859,
+    0.928635,
+    0.929412,
+    0.930188,
+    0.930965,
+    0.931741,
+    0.932518,
+    0.933294,
+    0.934071,
+    0.934847,
+    0.935624,
+    0.9364,
+    0.937176,
+    0.937953,
+    0.938729,
+    0.939506,
+    0.940282,
+    0.941059,
+    0.941835,
+    0.942612,
+    0.943388,
+    0.944165,
+    0.944941,
+    0.945718,
+    0.946494,
+    0.947271,
+    0.948047,
+    0.948824,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 114.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 121.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 130.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 137.5
+     },
+     {
+      "percentile": 0.8,
+      "value": 148.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 156.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 90.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 190.0,
+    "zero_point": null
+   },
+   "question_id": 47107,
+   "reasoning": "(a) Time left: 11 days, which is 9 trading days (Dec 1 to Dec 11).\n\n(b) If nothing changed, the close would be about $135.77, the November 30 close given in the question background. The research assistant's figures are slightly different, but the question's $135.77 is more reliable.\n\n(c) If the trend continued, the stock has rebounded from about $113 to $135, so momentum is mildly positive. Over the past month it is down about 8%, and the longer-term trend is down from the $225 high. I treat the trend as roughly flat.\n\n(d) Experts and markets: 30-day implied volatility is in the high 50s percent annualized. Over 9 trading days that is about 58% \u00d7 sqrt(9/252) \u2248 11%, so one standard deviation is roughly $15. The lock-up release on Dec 8 is a known event, so it should be largely priced in. Even so, prior unlocks coincided with drops, so I tilt the median slightly below the current price, to about $134. Merger speculation adds risk in both directions.\n\n(e) Low scenario: heavy selling of the 798M unlocked shares, combined with a tech selloff or a merger deal on unfavorable terms for SpaceX. The stock could fall to the $100-110 range, near the 52-week low of $104.83.\n\n(f) High scenario: a confirmed all-stock Tesla combination at a premium, or a strong tech rally with a short squeeze after the unlock passes without much selling. The stock could reach $165-180.\n\nPercentiles use a lognormal-ish spread with sigma around 11-12%, slightly fat-tailed, and a median near $134.\n\nPercentile 10: 114\nPercentile 20: 121\nPercentile 40: 130.5\nPercentile 60: 137.5\nPercentile 80: 148\nPercentile 90: 156",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051479,
+    0.052558,
+    0.053637,
+    0.054717,
+    0.055796,
+    0.056875,
+    0.057954,
+    0.059033,
+    0.060112,
+    0.061192,
+    0.062271,
+    0.06335,
+    0.064429,
+    0.065508,
+    0.066587,
+    0.067667,
+    0.068746,
+    0.069825,
+    0.070904,
+    0.071983,
+    0.073063,
+    0.074142,
+    0.075221,
+    0.0763,
+    0.077379,
+    0.078458,
+    0.079537,
+    0.080617,
+    0.081696,
+    0.082775,
+    0.083854,
+    0.084933,
+    0.086013,
+    0.087092,
+    0.088171,
+    0.08925,
+    0.090329,
+    0.091408,
+    0.092488,
+    0.093567,
+    0.094646,
+    0.095725,
+    0.096804,
+    0.097883,
+    0.098962,
+    0.100042,
+    0.101121,
+    0.1022,
+    0.108425,
+    0.11465,
+    0.120875,
+    0.1271,
+    0.133325,
+    0.13955,
+    0.145775,
+    0.152,
+    0.158225,
+    0.16445,
+    0.170675,
+    0.1769,
+    0.183125,
+    0.18935,
+    0.195575,
+    0.2018,
+    0.212828,
+    0.223856,
+    0.234883,
+    0.245911,
+    0.256939,
+    0.267967,
+    0.278994,
+    0.290022,
+    0.30105,
+    0.312078,
+    0.323106,
+    0.334133,
+    0.345161,
+    0.356189,
+    0.367217,
+    0.378244,
+    0.389272,
+    0.4003,
+    0.416817,
+    0.433333,
+    0.44985,
+    0.466367,
+    0.482883,
+    0.4994,
+    0.515917,
+    0.532433,
+    0.54895,
+    0.565467,
+    0.581983,
+    0.5985,
+    0.607532,
+    0.616564,
+    0.625595,
+    0.634627,
+    0.643659,
+    0.652691,
+    0.661723,
+    0.670755,
+    0.679786,
+    0.688818,
+    0.69785,
+    0.706882,
+    0.715914,
+    0.724945,
+    0.733977,
+    0.743009,
+    0.752041,
+    0.761073,
+    0.770105,
+    0.779136,
+    0.788168,
+    0.7972,
+    0.802739,
+    0.808278,
+    0.813817,
+    0.819356,
+    0.824894,
+    0.830433,
+    0.835972,
+    0.841511,
+    0.84705,
+    0.852589,
+    0.858128,
+    0.863667,
+    0.869206,
+    0.874744,
+    0.880283,
+    0.885822,
+    0.891361,
+    0.8969,
+    0.897698,
+    0.898497,
+    0.899295,
+    0.900094,
+    0.900892,
+    0.901691,
+    0.902489,
+    0.903288,
+    0.904086,
+    0.904885,
+    0.905683,
+    0.906482,
+    0.90728,
+    0.908079,
+    0.908877,
+    0.909676,
+    0.910474,
+    0.911273,
+    0.912071,
+    0.91287,
+    0.913668,
+    0.914467,
+    0.915265,
+    0.916064,
+    0.916862,
+    0.917661,
+    0.918459,
+    0.919258,
+    0.920056,
+    0.920855,
+    0.921653,
+    0.922452,
+    0.92325,
+    0.924048,
+    0.924847,
+    0.925645,
+    0.926444,
+    0.927242,
+    0.928041,
+    0.928839,
+    0.929638,
+    0.930436,
+    0.931235,
+    0.932033,
+    0.932832,
+    0.93363,
+    0.934429,
+    0.935227,
+    0.936026,
+    0.936824,
+    0.937623,
+    0.938421,
+    0.93922,
+    0.940018,
+    0.940817,
+    0.941615,
+    0.942414,
+    0.943212,
+    0.944011,
+    0.944809,
+    0.945608,
+    0.946406,
+    0.947205,
+    0.948003,
+    0.948802,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 114.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 122.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 131.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 137.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 148.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 157.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 90.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 190.0,
+    "zero_point": null
+   },
+   "question_id": 47107,
+   "reasoning": "(a) The outcome is known on December 11, 2026, which is 11 days from now and 9 trading days after November 30.\n\n(b) If nothing changed, the close would be about $135.77, which is the November 30 close in the question background. The research assistant's third-party figure of $137.92 conflicts with that, so I take roughly $136.\n\n(c) The recent trend is a rebound from a low near $113 back to the $135 IPO price, but the one-month trend is down. Continuing the rebound would give $140 to $145. Continuing the longer decline would give $125 to $130.\n\n(d) Markets: 30-day implied volatility is in the high 50s percent annualized. A one-standard-deviation move over 9 trading days is about 11%, or roughly \u00b1$15. Analysts' consensus target is about $250, but this is weak evidence. Lockup studies suggest an average drift of about -1.5% to -2% around expiry. The expiry is known in advance, and about 5.9% of shares are involved. I therefore use a median of about $134.\n\n(e) Low scenario: heavy selling by locked-up holders on December 9 to 11, combined with a tech selloff or a bad merger-structure announcement. Tesla shareholders could also balk at the terms of an all-stock deal. This could take the price to about $105 to $110.\n\n(f) High scenario: a confirmed Tesla all-stock merger at a premium, strong momentum buying, or a short squeeze after the lockup passes with little selling. This could take the price to $165 to $175.\n\nI use slightly fat tails and a slightly left-skewed median, with a log-normal-like spread.\n\nPercentile 10: 114\nPercentile 20: 122\nPercentile 40: 131\nPercentile 60: 137\nPercentile 80: 148\nPercentile 90: 157",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051479,
+    0.052558,
+    0.053637,
+    0.054717,
+    0.055796,
+    0.056875,
+    0.057954,
+    0.059033,
+    0.060112,
+    0.061192,
+    0.062271,
+    0.06335,
+    0.064429,
+    0.065508,
+    0.066587,
+    0.067667,
+    0.068746,
+    0.069825,
+    0.070904,
+    0.071983,
+    0.073063,
+    0.074142,
+    0.075221,
+    0.0763,
+    0.077379,
+    0.078458,
+    0.079537,
+    0.080617,
+    0.081696,
+    0.082775,
+    0.083854,
+    0.084933,
+    0.086013,
+    0.087092,
+    0.088171,
+    0.08925,
+    0.090329,
+    0.091408,
+    0.092488,
+    0.093567,
+    0.094646,
+    0.095725,
+    0.096804,
+    0.097883,
+    0.098962,
+    0.100042,
+    0.101121,
+    0.1022,
+    0.108425,
+    0.11465,
+    0.120875,
+    0.1271,
+    0.133325,
+    0.13955,
+    0.145775,
+    0.152,
+    0.158225,
+    0.16445,
+    0.170675,
+    0.1769,
+    0.183125,
+    0.18935,
+    0.195575,
+    0.2018,
+    0.213474,
+    0.225147,
+    0.236821,
+    0.248494,
+    0.260168,
+    0.271841,
+    0.283515,
+    0.295188,
+    0.306862,
+    0.318535,
+    0.330209,
+    0.341882,
+    0.353556,
+    0.365229,
+    0.376903,
+    0.388576,
+    0.40025,
+    0.4155,
+    0.43075,
+    0.446,
+    0.46125,
+    0.4765,
+    0.49175,
+    0.507,
+    0.52225,
+    0.5375,
+    0.55275,
+    0.568,
+    0.58325,
+    0.5985,
+    0.60843,
+    0.61836,
+    0.62829,
+    0.63822,
+    0.64815,
+    0.65808,
+    0.66801,
+    0.67794,
+    0.68787,
+    0.6978,
+    0.70773,
+    0.71766,
+    0.72759,
+    0.73752,
+    0.74745,
+    0.75738,
+    0.76731,
+    0.77724,
+    0.78717,
+    0.7971,
+    0.803325,
+    0.80955,
+    0.815775,
+    0.822,
+    0.828225,
+    0.83445,
+    0.840675,
+    0.8469,
+    0.853125,
+    0.85935,
+    0.865575,
+    0.8718,
+    0.878025,
+    0.88425,
+    0.890475,
+    0.8967,
+    0.897456,
+    0.898211,
+    0.898967,
+    0.899723,
+    0.900479,
+    0.901234,
+    0.90199,
+    0.902746,
+    0.903501,
+    0.904257,
+    0.905013,
+    0.905769,
+    0.906524,
+    0.90728,
+    0.908036,
+    0.908791,
+    0.909547,
+    0.910303,
+    0.911059,
+    0.911814,
+    0.91257,
+    0.913326,
+    0.914081,
+    0.914837,
+    0.915593,
+    0.916349,
+    0.917104,
+    0.91786,
+    0.918616,
+    0.919371,
+    0.920127,
+    0.920883,
+    0.921639,
+    0.922394,
+    0.92315,
+    0.923906,
+    0.924661,
+    0.925417,
+    0.926173,
+    0.926929,
+    0.927684,
+    0.92844,
+    0.929196,
+    0.929951,
+    0.930707,
+    0.931463,
+    0.932219,
+    0.932974,
+    0.93373,
+    0.934486,
+    0.935241,
+    0.935997,
+    0.936753,
+    0.937509,
+    0.938264,
+    0.93902,
+    0.939776,
+    0.940531,
+    0.941287,
+    0.942043,
+    0.942799,
+    0.943554,
+    0.94431,
+    0.945066,
+    0.945821,
+    0.946577,
+    0.947333,
+    0.948089,
+    0.948844,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 114.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 122.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 130.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 137.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 147.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 155.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 90.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 190.0,
+    "zero_point": null
+   },
+   "question_id": 47107,
+   "reasoning": "(a) The outcome is known on December 11, 2026, 11 days from today (November 30). That is 9 trading days.\n\n(b) If nothing changed, the close would be about $135.77 (the November 30 close in the question background). The research assistant's Finviz figure of $137.92 is a conflicting number. I use roughly $136.\n\n(c) The recent trend is a rebound from $113 to $136. The stock is range-bound around the IPO price, and the longer trend since the high of $225 is down. Continuing the rebound would put it around $140-145. Continuing the longer decline would put it around $125-130.\n\n(d) Markets and experts: 30-day implied volatility is in the high 50s percent. Over 9 trading days that is about 11% (1 SD), or roughly $15. Analyst consensus is Buy with a target near $250, which is weak evidence. Lock-up studies suggest an average reaction of about -1.5% to -2%. Past unlocks for this stock produced larger declines (about -9% in October). A 798M-share tranche is about 5.9% of shares outstanding, so it is smaller than the October release. Much of the effect may already be priced in. I put the median at about $134, with a small negative drift for the lock-up. Tails should be fat because of merger news (a Tesla all-stock deal could move the price sharply either way) and the volatile tape.\n\n(e) Low scenario: the lock-up shares are sold heavily, the tech market sells off, and merger talks collapse or are announced on poor terms. The stock falls back below the November low of $113 and closes near $100-105.\n\n(f) High scenario: a Tesla merger announced at a premium, a tech rally, or short covering after the unlock passes with less selling than feared. The stock moves to $165-175.\n\nPercentiles use a log-normal-ish distribution with SD of about 11-12%, widened slightly for fat tails.\n\nPercentile 10: 114\nPercentile 20: 122\nPercentile 40: 130.5\nPercentile 60: 137\nPercentile 80: 147\nPercentile 90: 155",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051573,
+    0.052745,
+    0.053918,
+    0.055091,
+    0.056264,
+    0.057436,
+    0.058609,
+    0.059782,
+    0.060955,
+    0.062127,
+    0.0633,
+    0.064473,
+    0.065645,
+    0.066818,
+    0.067991,
+    0.069164,
+    0.070336,
+    0.071509,
+    0.072682,
+    0.073855,
+    0.075027,
+    0.0762,
+    0.077373,
+    0.078545,
+    0.079718,
+    0.080891,
+    0.082064,
+    0.083236,
+    0.084409,
+    0.085582,
+    0.086755,
+    0.087927,
+    0.0891,
+    0.090273,
+    0.091445,
+    0.092618,
+    0.093791,
+    0.094964,
+    0.096136,
+    0.097309,
+    0.098482,
+    0.099655,
+    0.100827,
+    0.102,
+    0.107539,
+    0.113078,
+    0.118617,
+    0.124156,
+    0.129694,
+    0.135233,
+    0.140772,
+    0.146311,
+    0.15185,
+    0.157389,
+    0.162928,
+    0.168467,
+    0.174006,
+    0.179544,
+    0.185083,
+    0.190622,
+    0.196161,
+    0.2017,
+    0.21215,
+    0.2226,
+    0.23305,
+    0.2435,
+    0.25395,
+    0.2644,
+    0.27485,
+    0.2853,
+    0.29575,
+    0.3062,
+    0.31665,
+    0.3271,
+    0.33755,
+    0.348,
+    0.35845,
+    0.3689,
+    0.37935,
+    0.3898,
+    0.40025,
+    0.4155,
+    0.43075,
+    0.446,
+    0.46125,
+    0.4765,
+    0.49175,
+    0.507,
+    0.52225,
+    0.5375,
+    0.55275,
+    0.568,
+    0.58325,
+    0.5985,
+    0.60843,
+    0.61836,
+    0.62829,
+    0.63822,
+    0.64815,
+    0.65808,
+    0.66801,
+    0.67794,
+    0.68787,
+    0.6978,
+    0.70773,
+    0.71766,
+    0.72759,
+    0.73752,
+    0.74745,
+    0.75738,
+    0.76731,
+    0.77724,
+    0.78717,
+    0.7971,
+    0.80209,
+    0.80708,
+    0.81207,
+    0.81706,
+    0.82205,
+    0.82704,
+    0.83203,
+    0.83702,
+    0.84201,
+    0.847,
+    0.85199,
+    0.85698,
+    0.86197,
+    0.86696,
+    0.87195,
+    0.87694,
+    0.88193,
+    0.88692,
+    0.89191,
+    0.8969,
+    0.897698,
+    0.898497,
+    0.899295,
+    0.900094,
+    0.900892,
+    0.901691,
+    0.902489,
+    0.903288,
+    0.904086,
+    0.904885,
+    0.905683,
+    0.906482,
+    0.90728,
+    0.908079,
+    0.908877,
+    0.909676,
+    0.910474,
+    0.911273,
+    0.912071,
+    0.91287,
+    0.913668,
+    0.914467,
+    0.915265,
+    0.916064,
+    0.916862,
+    0.917661,
+    0.918459,
+    0.919258,
+    0.920056,
+    0.920855,
+    0.921653,
+    0.922452,
+    0.92325,
+    0.924048,
+    0.924847,
+    0.925645,
+    0.926444,
+    0.927242,
+    0.928041,
+    0.928839,
+    0.929638,
+    0.930436,
+    0.931235,
+    0.932033,
+    0.932832,
+    0.93363,
+    0.934429,
+    0.935227,
+    0.936026,
+    0.936824,
+    0.937623,
+    0.938421,
+    0.93922,
+    0.940018,
+    0.940817,
+    0.941615,
+    0.942414,
+    0.943212,
+    0.944011,
+    0.944809,
+    0.945608,
+    0.946406,
+    0.947205,
+    0.948003,
+    0.948802,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 112.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 121.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 130.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 137.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 147.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 157.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 90.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 190.0,
+    "zero_point": null
+   },
+   "question_id": 47107,
+   "reasoning": "**(a) Time left:** 9 trading days. The outcome will be known at the close on Friday, December 11, 2026.\n\n**(b) If nothing changed:** about $136. The question background gives a $135.77 close for November 30, and Finviz shows $137.92.\n\n**(c) If the current trend continued:** the stock has rebounded from about $113 to about $136 in a few sessions. Extrapolating that rebound points to the $140s. The one-month trend is negative (-4% to -8%), though, so momentum is mixed.\n\n**(d) Expert and market expectations:**\n- Options imply roughly \u00b111% for one standard deviation over the horizon, about \u00b1$15.\n- Academic lockup studies show an average abnormal return of about -1.5% over three days after expiration. December 11 is day +3 after the unlock.\n- SPCX's own prior unlocks coincided with sharp drops. On October 22 it fell about 9%, though there was other news.\n- Mitigating factors:\n  - The stock is already 40% below its high, and studies find smaller unlock effects without a prior run-up.\n  - ARK has been buying.\n  - The analyst consensus target is about $250, which is weak evidence.\n- Net, I expect a small negative drift, with a median around $134.\n\n**(e) Low scenario:** heavy selling by venture capital and early employees after the December 9 unlock, combined with a broader tech selloff or the merger talks being denied, sends the stock back to the $105\u2013115 lows.\n\n**(f) High scenario:** a formal announcement of a SpaceX\u2013Tesla all-stock merger, or strong Starmind/Starlink news, absorbs the unlock supply and drives a squeeze to $155\u2013170.\n\nThe distribution below centers slightly below the current price and uses the \u00b111% one-standard-deviation band, widened for fat tails.\n\nPercentile 10: 112\nPercentile 20: 121\nPercentile 40: 130.5\nPercentile 60: 137\nPercentile 80: 147\nPercentile 90: 157",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051573,
+    0.052745,
+    0.053918,
+    0.055091,
+    0.056264,
+    0.057436,
+    0.058609,
+    0.059782,
+    0.060955,
+    0.062127,
+    0.0633,
+    0.064473,
+    0.065645,
+    0.066818,
+    0.067991,
+    0.069164,
+    0.070336,
+    0.071509,
+    0.072682,
+    0.073855,
+    0.075027,
+    0.0762,
+    0.077373,
+    0.078545,
+    0.079718,
+    0.080891,
+    0.082064,
+    0.083236,
+    0.084409,
+    0.085582,
+    0.086755,
+    0.087927,
+    0.0891,
+    0.090273,
+    0.091445,
+    0.092618,
+    0.093791,
+    0.094964,
+    0.096136,
+    0.097309,
+    0.098482,
+    0.099655,
+    0.100827,
+    0.102,
+    0.108225,
+    0.11445,
+    0.120675,
+    0.1269,
+    0.133125,
+    0.13935,
+    0.145575,
+    0.1518,
+    0.158025,
+    0.16425,
+    0.170475,
+    0.1767,
+    0.182925,
+    0.18915,
+    0.195375,
+    0.2016,
+    0.21153,
+    0.22146,
+    0.23139,
+    0.24132,
+    0.25125,
+    0.26118,
+    0.27111,
+    0.28104,
+    0.29097,
+    0.3009,
+    0.31083,
+    0.32076,
+    0.33069,
+    0.34062,
+    0.35055,
+    0.36048,
+    0.37041,
+    0.38034,
+    0.39027,
+    0.4002,
+    0.414364,
+    0.428529,
+    0.442693,
+    0.456857,
+    0.471021,
+    0.485186,
+    0.49935,
+    0.513514,
+    0.527679,
+    0.541843,
+    0.556007,
+    0.570171,
+    0.584336,
+    0.5985,
+    0.60843,
+    0.61836,
+    0.62829,
+    0.63822,
+    0.64815,
+    0.65808,
+    0.66801,
+    0.67794,
+    0.68787,
+    0.6978,
+    0.70773,
+    0.71766,
+    0.72759,
+    0.73752,
+    0.74745,
+    0.75738,
+    0.76731,
+    0.77724,
+    0.78717,
+    0.7971,
+    0.802639,
+    0.808178,
+    0.813717,
+    0.819256,
+    0.824794,
+    0.830333,
+    0.835872,
+    0.841411,
+    0.84695,
+    0.852489,
+    0.858028,
+    0.863567,
+    0.869106,
+    0.874644,
+    0.880183,
+    0.885722,
+    0.891261,
+    0.8968,
+    0.897576,
+    0.898353,
+    0.899129,
+    0.899906,
+    0.900682,
+    0.901459,
+    0.902235,
+    0.903012,
+    0.903788,
+    0.904565,
+    0.905341,
+    0.906118,
+    0.906894,
+    0.907671,
+    0.908447,
+    0.909224,
+    0.91,
+    0.910776,
+    0.911553,
+    0.912329,
+    0.913106,
+    0.913882,
+    0.914659,
+    0.915435,
+    0.916212,
+    0.916988,
+    0.917765,
+    0.918541,
+    0.919318,
+    0.920094,
+    0.920871,
+    0.921647,
+    0.922424,
+    0.9232,
+    0.923976,
+    0.924753,
+    0.925529,
+    0.926306,
+    0.927082,
+    0.927859,
+    0.928635,
+    0.929412,
+    0.930188,
+    0.930965,
+    0.931741,
+    0.932518,
+    0.933294,
+    0.934071,
+    0.934847,
+    0.935624,
+    0.9364,
+    0.937176,
+    0.937953,
+    0.938729,
+    0.939506,
+    0.940282,
+    0.941059,
+    0.941835,
+    0.942612,
+    0.943388,
+    0.944165,
+    0.944941,
+    0.945718,
+    0.946494,
+    0.947271,
+    0.948047,
+    0.948824,
+    0.9496
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 112.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 120.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 130.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 137.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 147.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 156.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 90.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 190.0,
+    "zero_point": null
+   },
+   "question_id": 47107,
+   "reasoning": "**(a) Time left:** About 9 trading days. The outcome is known at the close on Friday, December 11, 2026.\n\n**(b) If nothing changed:** About $136. The question background gives $135.77 for the November 30 close, and Finviz shows $137.92. That puts the stock essentially at its $135 IPO price.\n\n**(c) If the current trend continued:** The stock has rebounded from about $113 on November 25 to about $136. Extending that roughly +20% in a week would point to the high $140s or $150s. Over a month the trend is down 4\u20138%, though, so momentum is ambiguous.\n\n**(d) Expectations of experts and markets:**\n- **Implied volatility** in the high 50s means a one-standard-deviation move of about \u00b111% to December 11, or roughly $121\u2013$151.\n- **Lock-up studies** show average abnormal returns of about -1.5% to -2% over the three days after expiration. December 11 is the third session after the December 8 unlock.\n- **Prior SPCX unlocks** were worse: the October 22 release coincided with a ~9% one-day drop.\n- **Offsetting factors:**\n  - The stock is about 40% below its high, and the largest losses in the studies follow pre-expiration run-ups, which are absent here.\n  - ARK has been buying.\n  - Analyst targets are around $250.\n  - The Tesla merger speculation provides some support.\n- **Net:** I expect a slight negative drift and a median of about $133.\n\n**(e) Low scenario:** Insiders and early holders sell heavily into the December 9 unlock of up to 798 million shares, combined with a tech selloff or a denial of the Tesla merger. The stock breaks below the November low and closes around $105\u2013$115.\n\n**(f) High scenario:** A formal SpaceX\u2013Tesla all-stock merger announcement or a major Starmind/AI contract lands, and the unlock sees little selling, possibly helped by Musk's share-donation news. A short squeeze takes the stock to $155\u2013$170.\n\nPercentile 10: 112\nPercentile 20: 120\nPercentile 40: 130\nPercentile 60: 137\nPercentile 80: 147\nPercentile 90: 156",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051524,
+    0.052648,
+    0.053772,
+    0.054896,
+    0.05602,
+    0.057143,
+    0.058267,
+    0.059391,
+    0.060515,
+    0.061639,
+    0.062763,
+    0.063887,
+    0.065011,
+    0.066135,
+    0.067259,
+    0.068383,
+    0.069507,
+    0.07063,
+    0.071754,
+    0.072878,
+    0.074002,
+    0.075126,
+    0.07625,
+    0.077374,
+    0.078498,
+    0.079622,
+    0.080746,
+    0.08187,
+    0.082993,
+    0.084117,
+    0.085241,
+    0.086365,
+    0.087489,
+    0.088613,
+    0.089737,
+    0.090861,
+    0.091985,
+    0.093109,
+    0.094233,
+    0.095357,
+    0.09648,
+    0.097604,
+    0.098728,
+    0.099852,
+    0.100976,
+    0.1021,
+    0.108325,
+    0.11455,
+    0.120775,
+    0.127,
+    0.133225,
+    0.13945,
+    0.145675,
+    0.1519,
+    0.158125,
+    0.16435,
+    0.170575,
+    0.1768,
+    0.183025,
+    0.18925,
+    0.195475,
+    0.2017,
+    0.212728,
+    0.223756,
+    0.234783,
+    0.245811,
+    0.256839,
+    0.267867,
+    0.278894,
+    0.289922,
+    0.30095,
+    0.311978,
+    0.323006,
+    0.334033,
+    0.345061,
+    0.356089,
+    0.367117,
+    0.378144,
+    0.389172,
+    0.4002,
+    0.414364,
+    0.428529,
+    0.442693,
+    0.456857,
+    0.471021,
+    0.485186,
+    0.49935,
+    0.513514,
+    0.527679,
+    0.541843,
+    0.556007,
+    0.570171,
+    0.584336,
+    0.5985,
+    0.609528,
+    0.620556,
+    0.631583,
+    0.642611,
+    0.653639,
+    0.664667,
+    0.675694,
+    0.686722,
+    0.69775,
+    0.708778,
+    0.719806,
+    0.730833,
+    0.741861,
+    0.752889,
+    0.763917,
+    0.774944,
+    0.785972,
+    0.797,
+    0.803225,
+    0.80945,
+    0.815675,
+    0.8219,
+    0.828125,
+    0.83435,
+    0.840575,
+    0.8468,
+    0.853025,
+    0.85925,
+    0.865475,
+    0.8717,
+    0.877925,
+    0.88415,
+    0.890375,
+    0.8966,
+    0.897336,
+    0.898072,
+    0.898808,
+    0.899544,
+    0.900281,
+    0.901017,
+    0.901753,
+    0.902489,
+    0.903225,
+    0.903961,
+    0.904697,
+    0.905433,
+    0.906169,
+    0.906906,
+    0.907642,
+    0.908378,
+    0.909114,
+    0.90985,
+    0.910586,
+    0.911322,
+    0.912058,
+    0.912794,
+    0.913531,
+    0.914267,
+    0.915003,
+    0.915739,
+    0.916475,
+    0.917211,
+    0.917947,
+    0.918683,
+    0.919419,
+    0.920156,
+    0.920892,
+    0.921628,
+    0.922364,
+    0.9231,
+    0.923836,
+    0.924572,
+    0.925308,
+    0.926044,
+    0.926781,
+    0.927517,
+    0.928253,
+    0.928989,
+    0.929725,
+    0.930461,
+    0.931197,
+    0.931933,
+    0.932669,
+    0.933406,
+    0.934142,
+    0.934878,
+    0.935614,
+    0.93635,
+    0.937086,
+    0.937822,
+    0.938558,
+    0.939294,
+    0.940031,
+    0.940767,
+    0.941503,
+    0.942239,
+    0.942975,
+    0.943711,
+    0.944447,
+    0.945183,
+    0.945919,
+    0.946656,
+    0.947392,
+    0.948128,
+    0.948864,
+    0.9496
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 113.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 121.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 130.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 137.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 146.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 154.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 90.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 190.0,
+    "zero_point": null
+   },
+   "question_id": 47107,
+   "reasoning": "(a) **Time left:** The outcome will be known at the December 11, 2026 close. That is 9 trading sessions after November 30, and 3 sessions after the December 8 lock-up release becomes tradeable on December 9.\n\n(b) **If nothing changed:** The question background gives a November 30 close of $135.77. A third-party source (Finviz) shows $137.92. With no change, the answer would be about $136\u2013138.\n\n(c) **If the current trend continued:** The stock has rebounded from about $113 (November 25 intraday low) to about $136. Carrying that momentum forward would point to the low-to-mid $140s. However, the 1-month trend is still negative (about -4% to -8%), so the overall trend signal is mixed.\n\n(d) **Expectations of experts and markets:**\n- **Options:** Implied volatility in the high 50s means a one-standard-deviation move over 9 trading days of about \u00b111%, or roughly \u00b1$15.\n- **Lock-up studies:** Academic work finds an average abnormal return of about -1.5% to -2% around the expiration date.\n- **SPCX history:** The October unlock coincided with a roughly 9% one-day drop, which suggests some downside skew.\n- **Analysts:** The consensus is Buy with a target near $250, but that is not relevant over 9 days.\n- **Net:** I put the median slightly below the current price, around $133\u2013134.\n\n(e) **Low scenario:** Heavy selling by early holders after December 9 (about 5.9% of shares outstanding) combines with a tech selloff, or the Tesla merger talks are denied. The stock retests $105\u2013115.\n\n(f) **High scenario:** An official announcement of a SpaceX\u2013Tesla all-stock combination on favorable terms, or major Starmind or Starlink news, squeezes the stock toward $155\u2013170 despite the unlock.\n\nPercentile 10: 113\nPercentile 20: 121\nPercentile 40: 130\nPercentile 60: 137\nPercentile 80: 146\nPercentile 90: 154",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: SpaceX (SPCX) closing price on December 11, 2026**\n\n**Current state (as of November 30, 2026)**\n- Latest close I could confirm is $133.59 on November 27, up $6.15 (+4.83%) from the prior session per TipRanks. Sources disagree on this close: MarketBeat lists a November 27 close of $132.32. Treat the exact figure as uncertain by about $1.\n- On Monday, November 30, the stock was trading at $136.72 at 2:20 p.m. New York time, up 2.34% from the previous close of $133.59. I did not find a November 30 close.\n- Recent path: November 23 closed at $133.35 (+4.51%), November 24 at $125.81 (-5.65%), November 25 at $127.44 (+1.30%), per MarketBeat.\n- Range: the 52-week range is $104.83 to $225.64. The stock is well below its high, and the past month showed a decline of about 8%.\n- Context: the IPO priced at $135 on June 11, and trading began on June 12. Market cap is roughly $1.81T.\n- Corporate news: Investing.com reported that Tesla's market cap was about $1.52T on Nov 23, and that the market has already priced in some Tesla\u2013SpaceX merger odds. A separate report says the stock rose as investors weighed a possible Tesla merger. I found no official announcement of a merger, so treat it as unconfirmed.\n- Tokenized SPCX products (e.g., CoinGecko) trade separately and do not count for this question.\n\n**Scheduled events before December 11**\n- **December 8, 2026 (Tuesday): main 180-day lockup ends.** Up to 797.6 million remaining shares become eligible for sale, according to the IPO prospectus. This is three days before the target date. Sources differ on the total unlock volume. One says the remaining 96% of shares are subject to lockup agreements until December 2026.\n- Earlier staged unlocks have already occurred. Per TradingKey, an initial unlocking of 911.5 million shares happened on August 6. Another schedule lists a September 9 tranche of up to 319.0M shares, and an October 9 tranche of up to 328.4M shares. I could not confirm every date across sources.\n- Musk's shares are separate: his roughly 6.4 billion shares stay locked until June 12, 2027.\n- Earnings: the next report is estimated for Feb 25, 2027, after the target date. I did not confirm a date within the window.\n- Index: SpaceX joined the Nasdaq-100 before the open on July 7, 2026, so no index-inclusion event is pending that I could find.\n- December 11, 2026 is a Friday and should be a regular trading session.\n\n**Base rates and volatility**\n- I found no formal volatility statistics or implied-volatility figures. My estimate is based only on the handful of daily moves above, which show several sessions of roughly \u00b14\u20136%. That is a small sample.\n- Average 3-month volume is about 105.61M shares, while average 3-month volume is 97.85M shares per Investing.com. Sources disagree on this figure.\n- Lockup and index effects: the stock has already gone through one large unlock (August) and inclusion (July). I did not find post-unlock price studies for SPCX, so I cannot say how the price reacted to earlier unlocks beyond the broader trend.\n\n**Resolution if nothing changed**\n- If the price stayed flat from the latest level I could confirm, the December 11 close would sit in the mid-$130s, near the $136.72 intraday level on November 30. The $133.59 close on November 27 is the last confirmed official close.\n- The resolution source is Yahoo Finance's \"Close\" column. I could not access that page directly. Sources differ on some historical closes, so check Yahoo's figures for the exact baseline before forecasting.\n\n**Gaps I could not fill**\n- The November 30 close.\n- Official confirmation of the Tesla merger talks.\n- Exact lockup volumes and dates for December.\n- Historical volatility or implied volatility for SPCX.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Already decided?** No. December 11 has not occurred, and I found nothing that fixes the outcome.\n\n**Primary source and latest value**\n- I could not open the Yahoo page. Finviz lists a last close of $137.92 on November 30 at 3:59 p.m. ET, up 3.24% from a $133.59 previous close. That fills the first rundown's November 30 gap, but it is a third-party figure, so check it against Yahoo.\n- Investing.com confirms the $133.59 close for November 27 and a 51.36M-share volume that day.\n- Robinhood showed $136.19 intraday and LiteFinance showed $135.77 at 17:39 on November 30. Neither is an official close.\n- The MarketBeat $132.32 figure for November 27 remains unreconciled.\n\n**Base rate for lockup expirations**\n- I found no counts for mega-cap or Nasdaq-100 unlocks, so this is an analogy from small and mid-cap IPO studies.\n- Brav and Gompers reported an average price reaction of about -2% at lockup expiration.\n- Field and Hanka studied 1,948 US lockups and found a three-day cumulative abnormal return of -1.5% and a 40% rise in volume.\n- A sample of 2,529 firms from 1988 to 1997 showed a day-0 abnormal return of -0.74% and a five-day figure of -1.61%.\n- December 11 is day +3 after the December 8 unlock, which matches the three-day window in these studies.\n\n**Strongest evidence against a downside move**\n- Brav and Gompers argue that if lockup terms are known in advance, the expected reaction should be near zero, so the average drop is a puzzle rather than a fixed rule.\n- A Nordic study found the average effect is too small to exploit after transaction costs.\n- Losses are larger after pre-expiration price run-ups. SPCX is about 41% below its post-IPO high, and Finviz shows a one-month change of about -4%, so that condition looks absent.\n- Cathie Wood's ARK bought shares on November 25 and 27.\n- Finviz shows a consensus Buy rating and a $250.38 target price, though this is weak evidence.\n\n**What I could not find**\n- Yahoo's own December-relevant data.\n- Lockup-specific price studies for SPCX.\n- Confirmation of the December 8 unlock volume.\n- Official confirmation of Tesla merger talks.\n- Any volatility or implied-volatility figure with a stated definition.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T22:50:52.662766+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:00:00+00:00",
+ "status": "forecast",
+ "title": "What will SpaceX's (SPCX) closing price be on December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46849"
+}
