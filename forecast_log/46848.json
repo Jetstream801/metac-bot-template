@@ -1,0 +1,2662 @@
+{
+ "accessed_at": "2026-11-30T21:49:06.054983+00:00",
+ "close_time": "2026-12-01T00:42:18+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.279433,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.088772,
+   "in": 9368,
+   "out": 2565,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001159,
+   "in": 4086,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.019034,
+   "in": 3652,
+   "out": 1173,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.047176,
+   "in": 9368,
+   "out": 2844,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.004026,
+   "in": 27236,
+   "out": 2602,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02548,
+   "in": 35788,
+   "out": 3803,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038301,
+   "in": 60038,
+   "out": 4595,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.054616,
+   "in": 4684,
+   "out": 1794,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000869,
+   "in": 2521,
+   "out": 1233,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T00:42:18+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T21:50:29.469153+00:00",
+ "num_forecasters": 102,
+ "open_time": "2026-11-30T21:42:18+00:00",
+ "post_id": 46848,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 0.0
+   },
+   {
+    "percentile": 0.05123046116,
+    "value": 1.0
+   },
+   {
+    "percentile": 0.05206092234,
+    "value": 2.0
+   },
+   {
+    "percentile": 0.0528913835,
+    "value": 3.0
+   },
+   {
+    "percentile": 0.05372184468,
+    "value": 4.0
+   },
+   {
+    "percentile": 0.054552305839999995,
+    "value": 5.0
+   },
+   {
+    "percentile": 0.055382767,
+    "value": 6.0
+   },
+   {
+    "percentile": 0.056213228180000005,
+    "value": 7.000000000000001
+   },
+   {
+    "percentile": 0.05704368934,
+    "value": 8.0
+   },
+   {
+    "percentile": 0.0578741505,
+    "value": 9.0
+   },
+   {
+    "percentile": 0.05870461168,
+    "value": 10.0
+   },
+   {
+    "percentile": 0.05953507284,
+    "value": 11.0
+   },
+   {
+    "percentile": 0.06036553402,
+    "value": 12.0
+   },
+   {
+    "percentile": 0.06119599516,
+    "value": 13.0
+   },
+   {
+    "percentile": 0.062026456339999994,
+    "value": 14.000000000000002
+   },
+   {
+    "percentile": 0.06285691752,
+    "value": 15.0
+   },
+   {
+    "percentile": 0.06368737867999999,
+    "value": 16.0
+   },
+   {
+    "percentile": 0.06451783984000001,
+    "value": 17.0
+   },
+   {
+    "percentile": 0.06534830102,
+    "value": 18.0
+   },
+   {
+    "percentile": 0.06617876218,
+    "value": 19.0
+   },
+   {
+    "percentile": 0.06700922336000001,
+    "value": 20.0
+   },
+   {
+    "percentile": 0.06783968452,
+    "value": 21.0
+   },
+   {
+    "percentile": 0.06867014566,
+    "value": 22.0
+   },
+   {
+    "percentile": 0.06950060686000001,
+    "value": 23.0
+   },
+   {
+    "percentile": 0.07033106802,
+    "value": 24.0
+   },
+   {
+    "percentile": 0.07116152918,
+    "value": 25.0
+   },
+   {
+    "percentile": 0.07199199036,
+    "value": 26.0
+   },
+   {
+    "percentile": 0.07282245152,
+    "value": 27.0
+   },
+   {
+    "percentile": 0.07365291269999999,
+    "value": 28.000000000000004
+   },
+   {
+    "percentile": 0.07448337386000001,
+    "value": 28.999999999999996
+   },
+   {
+    "percentile": 0.07531383500000001,
+    "value": 30.0
+   },
+   {
+    "percentile": 0.07614429618,
+    "value": 31.0
+   },
+   {
+    "percentile": 0.07697475736,
+    "value": 32.0
+   },
+   {
+    "percentile": 0.07780521854,
+    "value": 33.0
+   },
+   {
+    "percentile": 0.07863567969999999,
+    "value": 34.0
+   },
+   {
+    "percentile": 0.07946614085999999,
+    "value": 35.0
+   },
+   {
+    "percentile": 0.08029660204,
+    "value": 36.0
+   },
+   {
+    "percentile": 0.0811270632,
+    "value": 37.0
+   },
+   {
+    "percentile": 0.08195752436,
+    "value": 38.0
+   },
+   {
+    "percentile": 0.08278798552,
+    "value": 39.0
+   },
+   {
+    "percentile": 0.08361844668,
+    "value": 40.0
+   },
+   {
+    "percentile": 0.08444890788000001,
+    "value": 41.0
+   },
+   {
+    "percentile": 0.08527936904,
+    "value": 42.0
+   },
+   {
+    "percentile": 0.0861098302,
+    "value": 43.0
+   },
+   {
+    "percentile": 0.08694029138,
+    "value": 44.0
+   },
+   {
+    "percentile": 0.08777075254,
+    "value": 45.0
+   },
+   {
+    "percentile": 0.0886012137,
+    "value": 46.0
+   },
+   {
+    "percentile": 0.08943167485999999,
+    "value": 47.0
+   },
+   {
+    "percentile": 0.09026213602000001,
+    "value": 48.0
+   },
+   {
+    "percentile": 0.09109259719999999,
+    "value": 49.0
+   },
+   {
+    "percentile": 0.09192305837999999,
+    "value": 50.0
+   },
+   {
+    "percentile": 0.09396734811999999,
+    "value": 51.0
+   },
+   {
+    "percentile": 0.09601163786,
+    "value": 52.0
+   },
+   {
+    "percentile": 0.0980559276,
+    "value": 53.0
+   },
+   {
+    "percentile": 0.10010021731999999,
+    "value": 54.0
+   },
+   {
+    "percentile": 0.10214450708,
+    "value": 55.00000000000001
+   },
+   {
+    "percentile": 0.10418879678,
+    "value": 56.00000000000001
+   },
+   {
+    "percentile": 0.10623308654000001,
+    "value": 56.99999999999999
+   },
+   {
+    "percentile": 0.10827737628,
+    "value": 57.99999999999999
+   },
+   {
+    "percentile": 0.11179798785999999,
+    "value": 59.0
+   },
+   {
+    "percentile": 0.11531859946,
+    "value": 60.0
+   },
+   {
+    "percentile": 0.11883921101999999,
+    "value": 61.0
+   },
+   {
+    "percentile": 0.1223598226,
+    "value": 62.0
+   },
+   {
+    "percentile": 0.12588043418,
+    "value": 63.0
+   },
+   {
+    "percentile": 0.12940104574000003,
+    "value": 64.0
+   },
+   {
+    "percentile": 0.13433308587999998,
+    "value": 65.0
+   },
+   {
+    "percentile": 0.13926512604,
+    "value": 66.0
+   },
+   {
+    "percentile": 0.14419716618000003,
+    "value": 67.0
+   },
+   {
+    "percentile": 0.14912920636,
+    "value": 68.0
+   },
+   {
+    "percentile": 0.15556261906,
+    "value": 69.0
+   },
+   {
+    "percentile": 0.16199603176,
+    "value": 70.0
+   },
+   {
+    "percentile": 0.16941744444,
+    "value": 71.0
+   },
+   {
+    "percentile": 0.17683885714,
+    "value": 72.0
+   },
+   {
+    "percentile": 0.18576971428000003,
+    "value": 73.0
+   },
+   {
+    "percentile": 0.19470057142,
+    "value": 74.0
+   },
+   {
+    "percentile": 0.20363142858,
+    "value": 75.0
+   },
+   {
+    "percentile": 0.21256228571999997,
+    "value": 76.0
+   },
+   {
+    "percentile": 0.22300980952,
+    "value": 77.0
+   },
+   {
+    "percentile": 0.23345733334000002,
+    "value": 78.0
+   },
+   {
+    "percentile": 0.24503399999999997,
+    "value": 79.0
+   },
+   {
+    "percentile": 0.25661066666,
+    "value": 80.0
+   },
+   {
+    "percentile": 0.26983400002,
+    "value": 81.0
+   },
+   {
+    "percentile": 0.28305733332,
+    "value": 82.0
+   },
+   {
+    "percentile": 0.29628066666,
+    "value": 83.0
+   },
+   {
+    "percentile": 0.30950400002,
+    "value": 84.0
+   },
+   {
+    "percentile": 0.324374,
+    "value": 85.0
+   },
+   {
+    "percentile": 0.34020206059999997,
+    "value": 86.0
+   },
+   {
+    "percentile": 0.35603012122,
+    "value": 87.0
+   },
+   {
+    "percentile": 0.37185818181999997,
+    "value": 88.0
+   },
+   {
+    "percentile": 0.38867424244,
+    "value": 89.0
+   },
+   {
+    "percentile": 0.40549030302,
+    "value": 90.0
+   },
+   {
+    "percentile": 0.42230636364,
+    "value": 91.0
+   },
+   {
+    "percentile": 0.43912242424,
+    "value": 92.0
+   },
+   {
+    "percentile": 0.45829086578,
+    "value": 93.0
+   },
+   {
+    "percentile": 0.47745930738000003,
+    "value": 94.0
+   },
+   {
+    "percentile": 0.49662774892000006,
+    "value": 95.0
+   },
+   {
+    "percentile": 0.51579619046,
+    "value": 96.0
+   },
+   {
+    "percentile": 0.53584142856,
+    "value": 97.0
+   },
+   {
+    "percentile": 0.55588666668,
+    "value": 98.0
+   },
+   {
+    "percentile": 0.57593190474,
+    "value": 99.0
+   },
+   {
+    "percentile": 0.59428342858,
+    "value": 100.0
+   },
+   {
+    "percentile": 0.61296428572,
+    "value": 101.0
+   },
+   {
+    "percentile": 0.63164514286,
+    "value": 102.0
+   },
+   {
+    "percentile": 0.650326,
+    "value": 103.0
+   },
+   {
+    "percentile": 0.6690068571400001,
+    "value": 104.0
+   },
+   {
+    "percentile": 0.68634044156,
+    "value": 105.0
+   },
+   {
+    "percentile": 0.7036740259600001,
+    "value": 106.0
+   },
+   {
+    "percentile": 0.7210076103999999,
+    "value": 107.0
+   },
+   {
+    "percentile": 0.73834119482,
+    "value": 108.0
+   },
+   {
+    "percentile": 0.7543275064999999,
+    "value": 109.00000000000001
+   },
+   {
+    "percentile": 0.76833781818,
+    "value": 110.00000000000001
+   },
+   {
+    "percentile": 0.77930571716,
+    "value": 111.00000000000001
+   },
+   {
+    "percentile": 0.79027361618,
+    "value": 112.00000000000001
+   },
+   {
+    "percentile": 0.8012415151600001,
+    "value": 112.99999999999999
+   },
+   {
+    "percentile": 0.81220941414,
+    "value": 113.99999999999999
+   },
+   {
+    "percentile": 0.8231773131200001,
+    "value": 114.99999999999999
+   },
+   {
+    "percentile": 0.8323488484799999,
+    "value": 115.99999999999999
+   },
+   {
+    "percentile": 0.84152038384,
+    "value": 117.0
+   },
+   {
+    "percentile": 0.85069191918,
+    "value": 118.0
+   },
+   {
+    "percentile": 0.8598634545399999,
+    "value": 119.0
+   },
+   {
+    "percentile": 0.86578379348,
+    "value": 120.0
+   },
+   {
+    "percentile": 0.87170413246,
+    "value": 121.0
+   },
+   {
+    "percentile": 0.8776244713800001,
+    "value": 122.0
+   },
+   {
+    "percentile": 0.8820248103400001,
+    "value": 123.0
+   },
+   {
+    "percentile": 0.8864251492600002,
+    "value": 124.0
+   },
+   {
+    "percentile": 0.89082548822,
+    "value": 125.0
+   },
+   {
+    "percentile": 0.89522582714,
+    "value": 126.0
+   },
+   {
+    "percentile": 0.8979633159799999,
+    "value": 127.0
+   },
+   {
+    "percentile": 0.9007008047999999,
+    "value": 128.0
+   },
+   {
+    "percentile": 0.9013799602799999,
+    "value": 129.0
+   },
+   {
+    "percentile": 0.9020591158,
+    "value": 130.0
+   },
+   {
+    "percentile": 0.90273827126,
+    "value": 131.0
+   },
+   {
+    "percentile": 0.9034174267600001,
+    "value": 132.0
+   },
+   {
+    "percentile": 0.90409658226,
+    "value": 133.0
+   },
+   {
+    "percentile": 0.90477573772,
+    "value": 134.0
+   },
+   {
+    "percentile": 0.90545489322,
+    "value": 135.0
+   },
+   {
+    "percentile": 0.9061340487199999,
+    "value": 136.0
+   },
+   {
+    "percentile": 0.9068132041999999,
+    "value": 137.0
+   },
+   {
+    "percentile": 0.90749235968,
+    "value": 138.0
+   },
+   {
+    "percentile": 0.9081715152000001,
+    "value": 139.0
+   },
+   {
+    "percentile": 0.90885067066,
+    "value": 140.0
+   },
+   {
+    "percentile": 0.90952982616,
+    "value": 141.0
+   },
+   {
+    "percentile": 0.91020898166,
+    "value": 142.0
+   },
+   {
+    "percentile": 0.9108881371199999,
+    "value": 143.0
+   },
+   {
+    "percentile": 0.91156729262,
+    "value": 144.0
+   },
+   {
+    "percentile": 0.9122464481200001,
+    "value": 145.0
+   },
+   {
+    "percentile": 0.9129256036200001,
+    "value": 146.0
+   },
+   {
+    "percentile": 0.91360475908,
+    "value": 147.0
+   },
+   {
+    "percentile": 0.9142839146,
+    "value": 148.0
+   },
+   {
+    "percentile": 0.91496307008,
+    "value": 149.0
+   },
+   {
+    "percentile": 0.9156422255400001,
+    "value": 150.0
+   },
+   {
+    "percentile": 0.91632138106,
+    "value": 151.0
+   },
+   {
+    "percentile": 0.91700053654,
+    "value": 152.0
+   },
+   {
+    "percentile": 0.9176796920199999,
+    "value": 153.0
+   },
+   {
+    "percentile": 0.9183588475200001,
+    "value": 154.0
+   },
+   {
+    "percentile": 0.91903800302,
+    "value": 155.0
+   },
+   {
+    "percentile": 0.9197171584799999,
+    "value": 156.0
+   },
+   {
+    "percentile": 0.9203963139800001,
+    "value": 157.0
+   },
+   {
+    "percentile": 0.9210754694800001,
+    "value": 158.0
+   },
+   {
+    "percentile": 0.9217546249399999,
+    "value": 159.0
+   },
+   {
+    "percentile": 0.9224337804600001,
+    "value": 160.0
+   },
+   {
+    "percentile": 0.9231129359400001,
+    "value": 161.0
+   },
+   {
+    "percentile": 0.9237920914200002,
+    "value": 162.0
+   },
+   {
+    "percentile": 0.9244712469199999,
+    "value": 163.0
+   },
+   {
+    "percentile": 0.9251504024000001,
+    "value": 164.0
+   },
+   {
+    "percentile": 0.9258295578799999,
+    "value": 165.0
+   },
+   {
+    "percentile": 0.92650871338,
+    "value": 166.0
+   },
+   {
+    "percentile": 0.9271878688800002,
+    "value": 167.0
+   },
+   {
+    "percentile": 0.92786702434,
+    "value": 168.0
+   },
+   {
+    "percentile": 0.92854617986,
+    "value": 169.0
+   },
+   {
+    "percentile": 0.92922533534,
+    "value": 170.0
+   },
+   {
+    "percentile": 0.9299044907999999,
+    "value": 171.0
+   },
+   {
+    "percentile": 0.93058364632,
+    "value": 172.0
+   },
+   {
+    "percentile": 0.9312628018,
+    "value": 173.0
+   },
+   {
+    "percentile": 0.93194195728,
+    "value": 174.0
+   },
+   {
+    "percentile": 0.93262111278,
+    "value": 175.0
+   },
+   {
+    "percentile": 0.93330026828,
+    "value": 176.0
+   },
+   {
+    "percentile": 0.93397942374,
+    "value": 177.0
+   },
+   {
+    "percentile": 0.9346585792400001,
+    "value": 178.0
+   },
+   {
+    "percentile": 0.9353377347399998,
+    "value": 179.0
+   },
+   {
+    "percentile": 0.9360168902,
+    "value": 180.0
+   },
+   {
+    "percentile": 0.93669604572,
+    "value": 181.0
+   },
+   {
+    "percentile": 0.9373752012000001,
+    "value": 182.0
+   },
+   {
+    "percentile": 0.9380543567,
+    "value": 183.0
+   },
+   {
+    "percentile": 0.93873351218,
+    "value": 184.0
+   },
+   {
+    "percentile": 0.9394126676799999,
+    "value": 185.0
+   },
+   {
+    "percentile": 0.9400918231600001,
+    "value": 186.0
+   },
+   {
+    "percentile": 0.94077097864,
+    "value": 187.0
+   },
+   {
+    "percentile": 0.9414501341399999,
+    "value": 188.0
+   },
+   {
+    "percentile": 0.9421292896199999,
+    "value": 189.0
+   },
+   {
+    "percentile": 0.9428084451200001,
+    "value": 190.0
+   },
+   {
+    "percentile": 0.9434876005999999,
+    "value": 191.0
+   },
+   {
+    "percentile": 0.9441667561000001,
+    "value": 192.0
+   },
+   {
+    "percentile": 0.9448459115800001,
+    "value": 193.0
+   },
+   {
+    "percentile": 0.94552506706,
+    "value": 194.0
+   },
+   {
+    "percentile": 0.9462042225600001,
+    "value": 195.0
+   },
+   {
+    "percentile": 0.9468833780400001,
+    "value": 196.0
+   },
+   {
+    "percentile": 0.94756253354,
+    "value": 197.0
+   },
+   {
+    "percentile": 0.94824168902,
+    "value": 198.0
+   },
+   {
+    "percentile": 0.9489208445199999,
+    "value": 199.0
+   },
+   {
+    "percentile": 0.9496,
+    "value": 200.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 0.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 200.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.051666,
+  0.052536,
+  0.053407,
+  0.054277,
+  0.055148,
+  0.056018,
+  0.056889,
+  0.057759,
+  0.05863,
+  0.0595,
+  0.060371,
+  0.061241,
+  0.062112,
+  0.062982,
+  0.063853,
+  0.064723,
+  0.065594,
+  0.066464,
+  0.067335,
+  0.068205,
+  0.069076,
+  0.069946,
+  0.070817,
+  0.071687,
+  0.072558,
+  0.073428,
+  0.074299,
+  0.075169,
+  0.07604,
+  0.07691,
+  0.077781,
+  0.078651,
+  0.079522,
+  0.080392,
+  0.081263,
+  0.082133,
+  0.083004,
+  0.083874,
+  0.084745,
+  0.085615,
+  0.086486,
+  0.087356,
+  0.088227,
+  0.089097,
+  0.089968,
+  0.090838,
+  0.091708,
+  0.092579,
+  0.093449,
+  0.09432,
+  0.09639,
+  0.098459,
+  0.100529,
+  0.102599,
+  0.104669,
+  0.106739,
+  0.108808,
+  0.110878,
+  0.114406,
+  0.117935,
+  0.121463,
+  0.124992,
+  0.12852,
+  0.132048,
+  0.136971,
+  0.141894,
+  0.146817,
+  0.15174,
+  0.158146,
+  0.164552,
+  0.171934,
+  0.179317,
+  0.18819,
+  0.197064,
+  0.205938,
+  0.214812,
+  0.225184,
+  0.235556,
+  0.247044,
+  0.258531,
+  0.271646,
+  0.284761,
+  0.297875,
+  0.31099,
+  0.325732,
+  0.34142,
+  0.357108,
+  0.372796,
+  0.38946,
+  0.406124,
+  0.422789,
+  0.439453,
+  0.458441,
+  0.47743,
+  0.496418,
+  0.515407,
+  0.535261,
+  0.555116,
+  0.574971,
+  0.593152,
+  0.611659,
+  0.630165,
+  0.648672,
+  0.667179,
+  0.684354,
+  0.70153,
+  0.718706,
+  0.735881,
+  0.751726,
+  0.765618,
+  0.776504,
+  0.78739,
+  0.798277,
+  0.809163,
+  0.820049,
+  0.829161,
+  0.838272,
+  0.847384,
+  0.856495,
+  0.862394,
+  0.868294,
+  0.874193,
+  0.878591,
+  0.882988,
+  0.887386,
+  0.891783,
+  0.894538,
+  0.897292,
+  0.898013,
+  0.898734,
+  0.899455,
+  0.900176,
+  0.900897,
+  0.901618,
+  0.902339,
+  0.90306,
+  0.903781,
+  0.904502,
+  0.905223,
+  0.905944,
+  0.906665,
+  0.907386,
+  0.908107,
+  0.908828,
+  0.909549,
+  0.91027,
+  0.910992,
+  0.911713,
+  0.912434,
+  0.913155,
+  0.913876,
+  0.914597,
+  0.915318,
+  0.916039,
+  0.91676,
+  0.917481,
+  0.918202,
+  0.918923,
+  0.919644,
+  0.920365,
+  0.921086,
+  0.921807,
+  0.922528,
+  0.923249,
+  0.92397,
+  0.924691,
+  0.925412,
+  0.926133,
+  0.926854,
+  0.927575,
+  0.928296,
+  0.929017,
+  0.929738,
+  0.930459,
+  0.93118,
+  0.931901,
+  0.932622,
+  0.933343,
+  0.934064,
+  0.934785,
+  0.935506,
+  0.936227,
+  0.936948,
+  0.937669,
+  0.93839,
+  0.939111,
+  0.939832,
+  0.940553,
+  0.941274,
+  0.941995,
+  0.942716,
+  0.943437,
+  0.944158,
+  0.944879,
+  0.9456,
+  0.946321,
+  0.947042,
+  0.947763,
+  0.948484,
+  0.949205
+ ],
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47106,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.051247,
+    0.052094,
+    0.05294,
+    0.053787,
+    0.054634,
+    0.055481,
+    0.056327,
+    0.057174,
+    0.058021,
+    0.058868,
+    0.059715,
+    0.060561,
+    0.061408,
+    0.062255,
+    0.063102,
+    0.063948,
+    0.064795,
+    0.065642,
+    0.066489,
+    0.067335,
+    0.068182,
+    0.069029,
+    0.069876,
+    0.070723,
+    0.071569,
+    0.072416,
+    0.073263,
+    0.07411,
+    0.074956,
+    0.075803,
+    0.07665,
+    0.077497,
+    0.078344,
+    0.07919,
+    0.080037,
+    0.080884,
+    0.081731,
+    0.082577,
+    0.083424,
+    0.084271,
+    0.085118,
+    0.085965,
+    0.086811,
+    0.087658,
+    0.088505,
+    0.089352,
+    0.090198,
+    0.091045,
+    0.091892,
+    0.092739,
+    0.093585,
+    0.094432,
+    0.095279,
+    0.096126,
+    0.096973,
+    0.097819,
+    0.098666,
+    0.099513,
+    0.10036,
+    0.101206,
+    0.102053,
+    0.1029,
+    0.11055,
+    0.1182,
+    0.12585,
+    0.1335,
+    0.14115,
+    0.1488,
+    0.15645,
+    0.1641,
+    0.17175,
+    0.1794,
+    0.18705,
+    0.1947,
+    0.20235,
+    0.218867,
+    0.235383,
+    0.2519,
+    0.268417,
+    0.284933,
+    0.30145,
+    0.317967,
+    0.334483,
+    0.351,
+    0.367517,
+    0.384033,
+    0.40055,
+    0.4253,
+    0.45005,
+    0.4748,
+    0.49955,
+    0.5243,
+    0.54905,
+    0.5738,
+    0.59855,
+    0.61836,
+    0.63817,
+    0.65798,
+    0.67779,
+    0.6976,
+    0.71741,
+    0.73722,
+    0.75703,
+    0.77684,
+    0.79665,
+    0.80905,
+    0.82145,
+    0.83385,
+    0.84625,
+    0.85865,
+    0.87105,
+    0.88345,
+    0.89585,
+    0.896468,
+    0.897086,
+    0.897703,
+    0.898321,
+    0.898939,
+    0.899557,
+    0.900175,
+    0.900793,
+    0.90141,
+    0.902028,
+    0.902646,
+    0.903264,
+    0.903882,
+    0.904499,
+    0.905117,
+    0.905735,
+    0.906353,
+    0.906971,
+    0.907589,
+    0.908206,
+    0.908824,
+    0.909442,
+    0.91006,
+    0.910678,
+    0.911295,
+    0.911913,
+    0.912531,
+    0.913149,
+    0.913767,
+    0.914384,
+    0.915002,
+    0.91562,
+    0.916238,
+    0.916856,
+    0.917474,
+    0.918091,
+    0.918709,
+    0.919327,
+    0.919945,
+    0.920563,
+    0.92118,
+    0.921798,
+    0.922416,
+    0.923034,
+    0.923652,
+    0.92427,
+    0.924887,
+    0.925505,
+    0.926123,
+    0.926741,
+    0.927359,
+    0.927976,
+    0.928594,
+    0.929212,
+    0.92983,
+    0.930448,
+    0.931066,
+    0.931683,
+    0.932301,
+    0.932919,
+    0.933537,
+    0.934155,
+    0.934772,
+    0.93539,
+    0.936008,
+    0.936626,
+    0.937244,
+    0.937861,
+    0.938479,
+    0.939097,
+    0.939715,
+    0.940333,
+    0.940951,
+    0.941568,
+    0.942186,
+    0.942804,
+    0.943422,
+    0.94404,
+    0.944657,
+    0.945275,
+    0.945893,
+    0.946511,
+    0.947129,
+    0.947747,
+    0.948364,
+    0.948982,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 62.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 75.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 87.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 95.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 105.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 113.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 200.0,
+    "zero_point": null
+   },
+   "question_id": 47106,
+   "reasoning": "(a) The release is due on 11 December 2026, about 11 days from now (2026-11-30).\n\n(b) If nothing changed, the November 1\u201320 daily rate of $4.84bn across 8.5 working days gives about $41bn, or roughly +100% against the $20.58bn base.\n\n(c) If the trend continued, growth would drift down slightly. The second ten days of November ran about +93%, below the +112% of the first ten days.\n- Chips ran about $2.4bn a day in November 1\u201320. Over 8.5 days that is about $20bn, against a $5.27bn base.\n- Non-chip exports were up about 36% in November 1\u201320. Applied to a base of about $15.3bn, that gives about $20bn.\n- The total is about $39\u201341bn, or roughly +90% to +100%.\n\n(d) Reuters' poll expected full November growth of about +97%. Economists broadly expect the chip boom to persist. The December base is firmer than November's, because chips were already up 45.9% in December 1\u201310, 2025, which pulls growth down a little. Ten-day figures are also noisy.\n\n(e) A low outcome could come from a memory-price correction, a pull-forward of shipments into November, or lumpy shipment timing, such as delayed chip shipments or a drop in petroleum exports. Any of these could bring growth to +50\u201360%.\n\n(f) A high outcome could come from further contract-price spikes, a surge in AI server and data-centre orders, or strong shipments to the US and China. Any of these could push growth above +110\u2013120%.\n\nPercentile 10: 62\nPercentile 20: 75\nPercentile 40: 87\nPercentile 60: 95\nPercentile 80: 105\nPercentile 90: 113",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051176,
+    0.051953,
+    0.052729,
+    0.053506,
+    0.054282,
+    0.055059,
+    0.055835,
+    0.056612,
+    0.057388,
+    0.058165,
+    0.058941,
+    0.059718,
+    0.060494,
+    0.061271,
+    0.062047,
+    0.062824,
+    0.0636,
+    0.064376,
+    0.065153,
+    0.065929,
+    0.066706,
+    0.067482,
+    0.068259,
+    0.069035,
+    0.069812,
+    0.070588,
+    0.071365,
+    0.072141,
+    0.072918,
+    0.073694,
+    0.074471,
+    0.075247,
+    0.076024,
+    0.0768,
+    0.077576,
+    0.078353,
+    0.079129,
+    0.079906,
+    0.080682,
+    0.081459,
+    0.082235,
+    0.083012,
+    0.083788,
+    0.084565,
+    0.085341,
+    0.086118,
+    0.086894,
+    0.087671,
+    0.088447,
+    0.089224,
+    0.09,
+    0.090776,
+    0.091553,
+    0.092329,
+    0.093106,
+    0.093882,
+    0.094659,
+    0.095435,
+    0.096212,
+    0.096988,
+    0.097765,
+    0.098541,
+    0.099318,
+    0.100094,
+    0.100871,
+    0.101647,
+    0.102424,
+    0.1032,
+    0.111483,
+    0.119767,
+    0.12805,
+    0.136333,
+    0.144617,
+    0.1529,
+    0.161183,
+    0.169467,
+    0.17775,
+    0.186033,
+    0.194317,
+    0.2026,
+    0.219117,
+    0.235633,
+    0.25215,
+    0.268667,
+    0.285183,
+    0.3017,
+    0.318217,
+    0.334733,
+    0.35125,
+    0.367767,
+    0.384283,
+    0.4008,
+    0.429079,
+    0.457357,
+    0.485636,
+    0.513914,
+    0.542193,
+    0.570471,
+    0.59875,
+    0.61856,
+    0.63837,
+    0.65818,
+    0.67799,
+    0.6978,
+    0.71761,
+    0.73742,
+    0.75723,
+    0.77704,
+    0.79685,
+    0.80678,
+    0.81671,
+    0.82664,
+    0.83657,
+    0.8465,
+    0.85643,
+    0.86636,
+    0.87629,
+    0.88622,
+    0.89615,
+    0.89681,
+    0.89747,
+    0.89813,
+    0.89879,
+    0.899449,
+    0.900109,
+    0.900769,
+    0.901429,
+    0.902089,
+    0.902749,
+    0.903409,
+    0.904069,
+    0.904728,
+    0.905388,
+    0.906048,
+    0.906708,
+    0.907368,
+    0.908028,
+    0.908688,
+    0.909348,
+    0.910007,
+    0.910667,
+    0.911327,
+    0.911987,
+    0.912647,
+    0.913307,
+    0.913967,
+    0.914627,
+    0.915286,
+    0.915946,
+    0.916606,
+    0.917266,
+    0.917926,
+    0.918586,
+    0.919246,
+    0.919906,
+    0.920565,
+    0.921225,
+    0.921885,
+    0.922545,
+    0.923205,
+    0.923865,
+    0.924525,
+    0.925185,
+    0.925844,
+    0.926504,
+    0.927164,
+    0.927824,
+    0.928484,
+    0.929144,
+    0.929804,
+    0.930464,
+    0.931123,
+    0.931783,
+    0.932443,
+    0.933103,
+    0.933763,
+    0.934423,
+    0.935083,
+    0.935743,
+    0.936402,
+    0.937062,
+    0.937722,
+    0.938382,
+    0.939042,
+    0.939702,
+    0.940362,
+    0.941022,
+    0.941681,
+    0.942341,
+    0.943001,
+    0.943661,
+    0.944321,
+    0.944981,
+    0.945641,
+    0.946301,
+    0.94696,
+    0.94762,
+    0.94828,
+    0.94894,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 68.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 80.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 92.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 99.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 109.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 119.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 200.0,
+    "zero_point": null
+   },
+   "question_id": 47106,
+   "reasoning": "(a) The Dec 1\u201310, 2026 figure is due on 11 December 2026, about 11 days after the question opens on 30 November.\n\n(b) If nothing changed, the Nov 1\u201320 daily rate of $4.84bn over 8.5 working days gives roughly $41bn. Against the $20.58bn base, that is about +100%.\n\n(c) If the trend continued, I split the estimate into chips and everything else.\n- **Chips:** About $5.27bn in the base period, growing about 280\u2013290%, gives roughly $20bn.\n- **Non-chip:** About $15.3bn in the base period, growing about 35%, gives roughly $20.8bn.\n- **Total:** About $41bn, or roughly +95\u2013100%.\n\nGrowth slowed within November, from +111.9% in Nov 1\u201310 to roughly +94% in Nov 11\u201320. The December 2025 base was only +17.3%, so it is not especially elevated. Working days are neutral at 8.5 in both years.\n\n(d) Experts expected November growth of about +97%, which would be the fastest in over 50 years. The Bank of Korea has raised its 2027 growth forecast, and no consensus exists yet for the Dec 1\u201310 reading.\n\n(e) Low scenario: a memory-chip price correction, shipment timing shifts, or pull-forward into November cuts chip growth to about 150%. Total growth would then fall to about 60\u201370%.\n\n(f) High scenario: contract prices keep rising and AI-server shipments are front-loaded into early December. Chip growth would then exceed 400%, pushing total growth to about 125\u2013140%.\n\nTen-day figures are noisy, so I keep the interval wide.\n\nPercentile 10: 68\nPercentile 20: 80\nPercentile 40: 92\nPercentile 60: 99\nPercentile 80: 109\nPercentile 90: 119",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051438,
+    0.052476,
+    0.053514,
+    0.054552,
+    0.05559,
+    0.056628,
+    0.057666,
+    0.058704,
+    0.059742,
+    0.06078,
+    0.061818,
+    0.062856,
+    0.063894,
+    0.064932,
+    0.06597,
+    0.067008,
+    0.068046,
+    0.069084,
+    0.070122,
+    0.07116,
+    0.072198,
+    0.073236,
+    0.074274,
+    0.075312,
+    0.07635,
+    0.077388,
+    0.078426,
+    0.079464,
+    0.080502,
+    0.08154,
+    0.082578,
+    0.083616,
+    0.084654,
+    0.085692,
+    0.08673,
+    0.087768,
+    0.088806,
+    0.089844,
+    0.090882,
+    0.09192,
+    0.092958,
+    0.093996,
+    0.095034,
+    0.096072,
+    0.09711,
+    0.098148,
+    0.099186,
+    0.100224,
+    0.101262,
+    0.1023,
+    0.109407,
+    0.116514,
+    0.123621,
+    0.130729,
+    0.137836,
+    0.144943,
+    0.15205,
+    0.159157,
+    0.166264,
+    0.173371,
+    0.180479,
+    0.187586,
+    0.194693,
+    0.2018,
+    0.215964,
+    0.230129,
+    0.244293,
+    0.258457,
+    0.272621,
+    0.286786,
+    0.30095,
+    0.315114,
+    0.329279,
+    0.343443,
+    0.357607,
+    0.371771,
+    0.385936,
+    0.4001,
+    0.41991,
+    0.43972,
+    0.45953,
+    0.47934,
+    0.49915,
+    0.51896,
+    0.53877,
+    0.55858,
+    0.57839,
+    0.5982,
+    0.614717,
+    0.631233,
+    0.64775,
+    0.664267,
+    0.680783,
+    0.6973,
+    0.713817,
+    0.730333,
+    0.74685,
+    0.763367,
+    0.779883,
+    0.7964,
+    0.80633,
+    0.81626,
+    0.82619,
+    0.83612,
+    0.84605,
+    0.85598,
+    0.86591,
+    0.87584,
+    0.88577,
+    0.8957,
+    0.896299,
+    0.896898,
+    0.897497,
+    0.898096,
+    0.898694,
+    0.899293,
+    0.899892,
+    0.900491,
+    0.90109,
+    0.901689,
+    0.902288,
+    0.902887,
+    0.903486,
+    0.904084,
+    0.904683,
+    0.905282,
+    0.905881,
+    0.90648,
+    0.907079,
+    0.907678,
+    0.908277,
+    0.908876,
+    0.909474,
+    0.910073,
+    0.910672,
+    0.911271,
+    0.91187,
+    0.912469,
+    0.913068,
+    0.913667,
+    0.914266,
+    0.914864,
+    0.915463,
+    0.916062,
+    0.916661,
+    0.91726,
+    0.917859,
+    0.918458,
+    0.919057,
+    0.919656,
+    0.920254,
+    0.920853,
+    0.921452,
+    0.922051,
+    0.92265,
+    0.923249,
+    0.923848,
+    0.924447,
+    0.925046,
+    0.925644,
+    0.926243,
+    0.926842,
+    0.927441,
+    0.92804,
+    0.928639,
+    0.929238,
+    0.929837,
+    0.930436,
+    0.931034,
+    0.931633,
+    0.932232,
+    0.932831,
+    0.93343,
+    0.934029,
+    0.934628,
+    0.935227,
+    0.935826,
+    0.936424,
+    0.937023,
+    0.937622,
+    0.938221,
+    0.93882,
+    0.939419,
+    0.940018,
+    0.940617,
+    0.941216,
+    0.941814,
+    0.942413,
+    0.943012,
+    0.943611,
+    0.94421,
+    0.944809,
+    0.945408,
+    0.946007,
+    0.946606,
+    0.947204,
+    0.947803,
+    0.948402,
+    0.949001,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 50.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 64.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 78.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 88.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 100.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 110.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 200.0,
+    "zero_point": null
+   },
+   "question_id": 47106,
+   "reasoning": "(a) The outcome becomes known on 11 December 2026, about 11 days from now.\n\n(b) If nothing changed, the November 1\u201320 daily rate of $4.84bn over 8.5 working days gives about $41bn, or roughly +100% against the $20.58bn base.\n\n(c) If the trend continued, the picture is slightly lower. Growth slowed from +111.9% in November 1\u201310 to roughly +93% in November 11\u201320, and early-month 10-day windows usually run below the full-month daily average. In 2025, early December ran at about $2.42bn/day against about $2.7bn/day for the full month. Applying a similar ratio to a 2026 full-month rate of about $4.9bn/day gives roughly $37bn, or about +80%.\n\nA chip-based cross-check points the same way. If chips run near $16bn against the $5.27bn base, and non-chip exports grow 30\u201340%, total growth lands at about +75\u201390%.\n\n(d) The only market expectation I have is the Reuters poll for full November, a median of about +97%, with a report of the fastest growth in over 50 years. Nothing exists for December 1\u201310. The Bank of Korea has been raising its growth forecasts, which fits continued strength.\n\n(e) A low outcome would come from a memory-chip price correction, a pull-forward of shipments into November, or a timing lull in chip shipments. The 2025 base was also a record 10-day period. Any of these could pull growth toward +40\u201350%.\n\n(f) A high outcome would come from further chip contract-price jumps, a surge in AI-server and computer-peripheral shipments, or strong year-end front-loading. Any of these could push growth above +110\u2013120%.\n\nTen-day figures are noisy and the regime is new, so I am keeping the intervals wide.\n\nPercentile 10: 50\nPercentile 20: 64\nPercentile 40: 78\nPercentile 60: 88\nPercentile 80: 100\nPercentile 90: 110",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051136,
+    0.051872,
+    0.052608,
+    0.053344,
+    0.054081,
+    0.054817,
+    0.055553,
+    0.056289,
+    0.057025,
+    0.057761,
+    0.058497,
+    0.059233,
+    0.059969,
+    0.060706,
+    0.061442,
+    0.062178,
+    0.062914,
+    0.06365,
+    0.064386,
+    0.065122,
+    0.065858,
+    0.066594,
+    0.067331,
+    0.068067,
+    0.068803,
+    0.069539,
+    0.070275,
+    0.071011,
+    0.071747,
+    0.072483,
+    0.073219,
+    0.073956,
+    0.074692,
+    0.075428,
+    0.076164,
+    0.0769,
+    0.077636,
+    0.078372,
+    0.079108,
+    0.079844,
+    0.080581,
+    0.081317,
+    0.082053,
+    0.082789,
+    0.083525,
+    0.084261,
+    0.084997,
+    0.085733,
+    0.086469,
+    0.087206,
+    0.087942,
+    0.088678,
+    0.089414,
+    0.09015,
+    0.090886,
+    0.091622,
+    0.092358,
+    0.093094,
+    0.093831,
+    0.094567,
+    0.095303,
+    0.096039,
+    0.096775,
+    0.097511,
+    0.098247,
+    0.098983,
+    0.099719,
+    0.100456,
+    0.101192,
+    0.101928,
+    0.102664,
+    0.1034,
+    0.111683,
+    0.119967,
+    0.12825,
+    0.136533,
+    0.144817,
+    0.1531,
+    0.161383,
+    0.169667,
+    0.17795,
+    0.186233,
+    0.194517,
+    0.2028,
+    0.219317,
+    0.235833,
+    0.25235,
+    0.268867,
+    0.285383,
+    0.3019,
+    0.318417,
+    0.334933,
+    0.35145,
+    0.367967,
+    0.384483,
+    0.401,
+    0.42575,
+    0.4505,
+    0.47525,
+    0.5,
+    0.52475,
+    0.5495,
+    0.57425,
+    0.599,
+    0.617014,
+    0.635027,
+    0.653041,
+    0.671055,
+    0.689068,
+    0.707082,
+    0.725095,
+    0.743109,
+    0.761123,
+    0.779136,
+    0.79715,
+    0.806182,
+    0.815214,
+    0.824245,
+    0.833277,
+    0.842309,
+    0.851341,
+    0.860373,
+    0.869405,
+    0.878436,
+    0.887468,
+    0.8965,
+    0.897218,
+    0.897935,
+    0.898653,
+    0.89937,
+    0.900088,
+    0.900805,
+    0.901523,
+    0.902241,
+    0.902958,
+    0.903676,
+    0.904393,
+    0.905111,
+    0.905828,
+    0.906546,
+    0.907264,
+    0.907981,
+    0.908699,
+    0.909416,
+    0.910134,
+    0.910851,
+    0.911569,
+    0.912286,
+    0.913004,
+    0.913722,
+    0.914439,
+    0.915157,
+    0.915874,
+    0.916592,
+    0.917309,
+    0.918027,
+    0.918745,
+    0.919462,
+    0.92018,
+    0.920897,
+    0.921615,
+    0.922332,
+    0.92305,
+    0.923768,
+    0.924485,
+    0.925203,
+    0.92592,
+    0.926638,
+    0.927355,
+    0.928073,
+    0.928791,
+    0.929508,
+    0.930226,
+    0.930943,
+    0.931661,
+    0.932378,
+    0.933096,
+    0.933814,
+    0.934531,
+    0.935249,
+    0.935966,
+    0.936684,
+    0.937401,
+    0.938119,
+    0.938836,
+    0.939554,
+    0.940272,
+    0.940989,
+    0.941707,
+    0.942424,
+    0.943142,
+    0.943859,
+    0.944577,
+    0.945295,
+    0.946012,
+    0.94673,
+    0.947447,
+    0.948165,
+    0.948882,
+    0.9496
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 72.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 84.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 96.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 104.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 115.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 126.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 200.0,
+    "zero_point": null
+   },
+   "question_id": 47106,
+   "reasoning": "(a) **Time left:** The Dec 1\u201310, 2026 KCS release is due 11 December 2026, about 11 days from now. The full-November release lands on 1 December first.\n\n(b) **If nothing changed:** Hold the November 1\u201320 daily export rate of $4.84bn across 8.5 working days. That gives about $41bn, roughly +100% year-over-year against the $20.58bn base.\n- Working days are neutral: 8.5 in both years. Dec 1, 2026 is a Tuesday, giving eight weekdays plus one half-weight Saturday.\n- The Dec 2025 base daily rate ($2.42bn) was close to the Nov 1\u201320, 2025 daily rate ($2.48bn). So the base is not unusually harder than November's.\n\n(c) **If the current trend continued:** Chip prices keep rising and semiconductors' share of exports keeps growing, with normal December strength. Daily exports of $5.0\u20135.3bn imply $42.5\u201345bn, or +107% to +119%. Momentum did ease within November, though: about +112% for Nov 1\u201310 versus about +94% for Nov 11\u201320. That points to roughly +95\u2013105%.\n\n(d) **Expert expectations:** The Reuters poll expects November growth of about 97%, the fastest in over 50 years. Recent ten-day readings have all been around +100\u2013112%: Oct 1\u201310 +102.0%, Oct 1\u201320 +105.4%, Nov 1\u201310 +111.9%, Nov 1\u201320 +101.5%. Sentiment is upbeat; the Bank of Korea raised its 2027 growth forecast to 4.1% from 2.9%.\n\n(e) **Low scenario:** A sharp memory contract-price correction, chip shipments pulled forward into November, or lumpy shipment timing hits semiconductors. Growth could fall to +50\u201370%.\n\n(f) **High scenario:** Year-end AI server and data-centre shipments surge and chip prices keep climbing, with strong petroleum and computer-peripheral exports. Daily exports above $5.5bn would push growth to +125\u2013140%.\n\nPercentile 10: 72\nPercentile 20: 84\nPercentile 40: 96\nPercentile 60: 104\nPercentile 80: 115\nPercentile 90: 126",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.0511,
+    0.0518,
+    0.0525,
+    0.0532,
+    0.0539,
+    0.0546,
+    0.0553,
+    0.056,
+    0.0567,
+    0.0574,
+    0.0581,
+    0.0588,
+    0.0595,
+    0.0602,
+    0.0609,
+    0.0616,
+    0.0623,
+    0.063,
+    0.0637,
+    0.0644,
+    0.0651,
+    0.0658,
+    0.0665,
+    0.0672,
+    0.0679,
+    0.0686,
+    0.0693,
+    0.07,
+    0.0707,
+    0.0714,
+    0.0721,
+    0.0728,
+    0.0735,
+    0.0742,
+    0.0749,
+    0.0756,
+    0.0763,
+    0.077,
+    0.0777,
+    0.0784,
+    0.0791,
+    0.0798,
+    0.0805,
+    0.0812,
+    0.0819,
+    0.0826,
+    0.0833,
+    0.084,
+    0.0847,
+    0.0854,
+    0.0861,
+    0.0868,
+    0.0875,
+    0.0882,
+    0.0889,
+    0.0896,
+    0.0903,
+    0.091,
+    0.0917,
+    0.0924,
+    0.0931,
+    0.0938,
+    0.0945,
+    0.0952,
+    0.0959,
+    0.0966,
+    0.0973,
+    0.098,
+    0.0987,
+    0.0994,
+    0.1001,
+    0.1008,
+    0.1015,
+    0.1022,
+    0.1029,
+    0.1036,
+    0.111883,
+    0.120167,
+    0.12845,
+    0.136733,
+    0.145017,
+    0.1533,
+    0.161583,
+    0.169867,
+    0.17815,
+    0.186433,
+    0.194717,
+    0.203,
+    0.219517,
+    0.236033,
+    0.25255,
+    0.269067,
+    0.285583,
+    0.3021,
+    0.318617,
+    0.335133,
+    0.35165,
+    0.368167,
+    0.384683,
+    0.4012,
+    0.42595,
+    0.4507,
+    0.47545,
+    0.5002,
+    0.52495,
+    0.5497,
+    0.57445,
+    0.5992,
+    0.617214,
+    0.635227,
+    0.653241,
+    0.671255,
+    0.689268,
+    0.707282,
+    0.725295,
+    0.743309,
+    0.761323,
+    0.779336,
+    0.79735,
+    0.808378,
+    0.819406,
+    0.830433,
+    0.841461,
+    0.852489,
+    0.863517,
+    0.874544,
+    0.885572,
+    0.8966,
+    0.897336,
+    0.898072,
+    0.898808,
+    0.899544,
+    0.900281,
+    0.901017,
+    0.901753,
+    0.902489,
+    0.903225,
+    0.903961,
+    0.904697,
+    0.905433,
+    0.906169,
+    0.906906,
+    0.907642,
+    0.908378,
+    0.909114,
+    0.90985,
+    0.910586,
+    0.911322,
+    0.912058,
+    0.912794,
+    0.913531,
+    0.914267,
+    0.915003,
+    0.915739,
+    0.916475,
+    0.917211,
+    0.917947,
+    0.918683,
+    0.919419,
+    0.920156,
+    0.920892,
+    0.921628,
+    0.922364,
+    0.9231,
+    0.923836,
+    0.924572,
+    0.925308,
+    0.926044,
+    0.926781,
+    0.927517,
+    0.928253,
+    0.928989,
+    0.929725,
+    0.930461,
+    0.931197,
+    0.931933,
+    0.932669,
+    0.933406,
+    0.934142,
+    0.934878,
+    0.935614,
+    0.93635,
+    0.937086,
+    0.937822,
+    0.938558,
+    0.939294,
+    0.940031,
+    0.940767,
+    0.941503,
+    0.942239,
+    0.942975,
+    0.943711,
+    0.944447,
+    0.945183,
+    0.945919,
+    0.946656,
+    0.947392,
+    0.948128,
+    0.948864,
+    0.9496
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 76.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 88.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 100.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 108.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 119.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 128.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 200.0,
+    "zero_point": null
+   },
+   "question_id": 47106,
+   "reasoning": "(a) **Time left:** The KCS release is due 11 December 2026 at about 09:00 KST, roughly 11 days from now. The full-November release on 1 December will arrive first.\n\n(b) **If nothing changed:** Hold the November 1\u201320 average of $4.84bn per working day across 8.5 working days. That gives about $41bn, roughly +100% against the $20.58bn base.\n\n(c) **If the current trend continued:** Within November, the daily pace rose.\n- Nov 1\u201310 had about 7.5 working days by my calendar count, so roughly $4.46bn per day.\n- Nov 11\u201320 brought $43.9bn over about 8.5 days, roughly $5.17bn per day.\n\nAt $5.0\u20135.2bn per day, December 1\u201310 would reach $42.5\u201344bn, or about +107% to +115%. Usual December seasonal strength adds a little upside. Early-month periods sometimes run lighter, which offsets some of it.\n\n(d) **Experts and markets:** Reuters' poll median for November is +96.8% year-over-year. The 2026 early-month 10-day readings have run between about +100% and +112%. The December 2025 base is modest (+17.3%), so it does not create a high-base drag.\n\n(e) **Low scenario:** Memory contract prices correct, or shipments that were pulled forward into November leave December lumpy. A few large chip or ship deliveries slip into the second 10 days. Growth falls to about +60\u201375%.\n\n(f) **High scenario:** Chip prices and AI server demand keep accelerating, and year-end deliveries bunch into early December. Daily exports reach $5.5bn or more, which gives over +125%.\n\nPutting these together, I centre the forecast near +105%, with a wide spread for 10-day noise and possible chip-price swings.\n\nPercentile 10: 76\nPercentile 20: 88\nPercentile 40: 100\nPercentile 60: 108\nPercentile 80: 119\nPercentile 90: 128",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051302,
+    0.052203,
+    0.053105,
+    0.054007,
+    0.054909,
+    0.05581,
+    0.056712,
+    0.057614,
+    0.058516,
+    0.059417,
+    0.060319,
+    0.061221,
+    0.062122,
+    0.063024,
+    0.063926,
+    0.064828,
+    0.065729,
+    0.066631,
+    0.067533,
+    0.068434,
+    0.069336,
+    0.070238,
+    0.07114,
+    0.072041,
+    0.072943,
+    0.073845,
+    0.074747,
+    0.075648,
+    0.07655,
+    0.077452,
+    0.078353,
+    0.079255,
+    0.080157,
+    0.081059,
+    0.08196,
+    0.082862,
+    0.083764,
+    0.084666,
+    0.085567,
+    0.086469,
+    0.087371,
+    0.088272,
+    0.089174,
+    0.090076,
+    0.090978,
+    0.091879,
+    0.092781,
+    0.093683,
+    0.094584,
+    0.095486,
+    0.096388,
+    0.09729,
+    0.098191,
+    0.099093,
+    0.099995,
+    0.100897,
+    0.101798,
+    0.1027,
+    0.110983,
+    0.119267,
+    0.12755,
+    0.135833,
+    0.144117,
+    0.1524,
+    0.160683,
+    0.168967,
+    0.17725,
+    0.185533,
+    0.193817,
+    0.2021,
+    0.215323,
+    0.228547,
+    0.24177,
+    0.254993,
+    0.268217,
+    0.28144,
+    0.294663,
+    0.307887,
+    0.32111,
+    0.334333,
+    0.347557,
+    0.36078,
+    0.374003,
+    0.387227,
+    0.40045,
+    0.418464,
+    0.436477,
+    0.454491,
+    0.472505,
+    0.490518,
+    0.508532,
+    0.526545,
+    0.544559,
+    0.562573,
+    0.580586,
+    0.5986,
+    0.612764,
+    0.626929,
+    0.641093,
+    0.655257,
+    0.669421,
+    0.683586,
+    0.69775,
+    0.711914,
+    0.726079,
+    0.740243,
+    0.754407,
+    0.768571,
+    0.782736,
+    0.7969,
+    0.805183,
+    0.813467,
+    0.82175,
+    0.830033,
+    0.838317,
+    0.8466,
+    0.854883,
+    0.863167,
+    0.87145,
+    0.879733,
+    0.888017,
+    0.8963,
+    0.896983,
+    0.897667,
+    0.89835,
+    0.899033,
+    0.899717,
+    0.9004,
+    0.901083,
+    0.901767,
+    0.90245,
+    0.903133,
+    0.903817,
+    0.9045,
+    0.905183,
+    0.905867,
+    0.90655,
+    0.907233,
+    0.907917,
+    0.9086,
+    0.909283,
+    0.909967,
+    0.91065,
+    0.911333,
+    0.912017,
+    0.9127,
+    0.913383,
+    0.914067,
+    0.91475,
+    0.915433,
+    0.916117,
+    0.9168,
+    0.917483,
+    0.918167,
+    0.91885,
+    0.919533,
+    0.920217,
+    0.9209,
+    0.921583,
+    0.922267,
+    0.92295,
+    0.923633,
+    0.924317,
+    0.925,
+    0.925683,
+    0.926367,
+    0.92705,
+    0.927733,
+    0.928417,
+    0.9291,
+    0.929783,
+    0.930467,
+    0.93115,
+    0.931833,
+    0.932517,
+    0.9332,
+    0.933883,
+    0.934567,
+    0.93525,
+    0.935933,
+    0.936617,
+    0.9373,
+    0.937983,
+    0.938667,
+    0.93935,
+    0.940033,
+    0.940717,
+    0.9414,
+    0.942083,
+    0.942767,
+    0.94345,
+    0.944133,
+    0.944817,
+    0.9455,
+    0.946183,
+    0.946867,
+    0.94755,
+    0.948233,
+    0.948917,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 58.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 70.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 85.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 96.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 110.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 122.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 200.0,
+    "zero_point": null
+   },
+   "question_id": 47106,
+   "reasoning": "(a) **Time left:** The KCS December 1\u201310 release is due on 11 December 2026, about 11 days away. The full-November release on 1 December will arrive before then.\n\n(b) **If nothing changed:** Holding the November 1\u201320 daily rate of $4.84bn over 8.5 working days gives about $41bn. Against the $20.58bn base, that is roughly +100%.\n\n(c) **If the current trend continued:** I worked out daily rates for each November block.\n- November 11\u201320, 2026 ran at about $5.17bn per working day, up from about $4.46bn in November 1\u201310. That suggests acceleration.\n- The December 2025 base is high, though. It ran at $2.42bn a day, a record 10-day period, while November 1\u201310, 2025 ran at only about $2.1bn a day.\n- Applying 2025 early-December seasonal ratios to the two November 2026 blocks gives a range of about +83% to +112%.\n- A component approach gives a similar range. Chips would be about $17\u201319bn against $5.27bn, roughly +230\u2013260%. Non-chip exports would grow about 25\u201335% against about $15.3bn. Together that gives about $38\u201341bn, or +84% to +98%.\n\n(d) **Experts and markets:** The Reuters poll expects about +97% for November. Recent 10- and 20-day readings for October and November 2026 were all around +100\u2013112%, but the December base is tougher.\n\n(e) **Low-outcome scenario:** Memory contract prices correct sharply, or customers pulled shipments forward into November. Lumpy timing of chip or ship shipments could also hit this short window. Any of these could pull growth down to +40\u201360%.\n\n(f) **High-outcome scenario:** Memory prices keep spiking and year-end AI server shipments surge. Large ship or petroleum deliveries landing in the window would add to that. Daily exports above $5.5bn would mean growth of +125% or more.\n\nCombining these, I centre the forecast at about +92%, with wide tails for the noise in 10-day data.\n\nPercentile 10: 58\nPercentile 20: 70\nPercentile 40: 85\nPercentile 60: 96\nPercentile 80: 110\nPercentile 90: 122",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: South Korea's Dec 1\u201310, 2026 export growth (KCS release, due Dec 11)**\n\n**Current state (as of Nov 30, 2026)**\n- **Recent pace is extremely high.** Exports for November 1-20 rose 101.5% year-on-year to $77.4 billion, according to preliminary data from the Korea Customs Service. The period had 16.0 working days, half a day more than the 15.5 days a year earlier. Average daily exports rose 95.2% to $4.84 billion.\n- **Chips drive the growth.** Semiconductor exports hit a record $38.5 billion, up 294.4% from a year earlier.\n- **Earlier months:** October exports rose 93.9% year-over-year. Early November was even stronger: exports reached $33.5 billion in the first 10 days of November, more than doubling from a year earlier. By my arithmetic from the reported figures ($33.5B vs. $15.7B), that is about +113%. Growth then slowed in the second ten-day block, to roughly +93% (my calculation from the 1\u201320 and 1\u201310 figures).\n- **Full November is still unreleased.** A Reuters poll of eight economists projects a median of 96.8% growth for November, up from 93.9% in October. I found no published actual for November as of my search.\n\n**Scheduled before the question closes**\n- November full-month trade data: scheduled for Tuesday, December 1, at 9 a.m. (KST, per the Piq Markets article).\n- The Dec 1\u201310 release is expected Dec 11 around 09:00 KST, per the question text. I did not independently confirm this date.\n\n**Base effects (the comparison period)**\n- **Dec 1\u201310, 2025:** Outbound shipments reached $20.58 billion in the Dec. 1-10 period, compared with $17.54 billion tallied a year earlier. That was reported as +17.3%, the figure cited in the question.\n- **Working days:** The 2025 period came to 8.5 days, compared with 7.5 days a year earlier. My own calendar count suggests the 2026 Dec 1\u201310 window also has about 8.5 working days (eight weekdays plus one Saturday at half weight), so working-day effects should be roughly neutral. This is my calculation, not a sourced figure, and I could not confirm KCS's 2026 count.\n- **Full December 2025 context:** Outbound shipments rose 13.4% yoy to USD 69.58 billion in December 2025, which was a relatively modest year-on-year gain compared with the 2026 run rate. The Dec 1\u201320, 2025 period was up 6.8 percent year-on-year.\n\n**How often this has happened (base rate)**\n- Strong growth has persisted for a long time. November would be the 18th consecutive month of trade growth. One economist said that \"Exports have continued to accelerate throughout the second half of the year.\"\n- Ten-day readings are noisy. Their growth rates depend heavily on shipment timing and working-day counts. Recent ten-day readings have ranged from roughly +100% (early November) to about +93% (the second block of November, my calculation).\n- A caveat from the sources: growth rates near 100% partly reflect what happened in the same month a year earlier, so future months will be measured against a much higher base. That point applies to November more than December, since the December 2025 base was less elevated.\n\n**If nothing changes**\n- The question resolves to the raw year-on-year growth of total exports for Dec 1\u201310, 2026, versus the 2025 period (about $20.58B, though the comparison base in the 2026 release may be revised). If the current pace of roughly +90\u2013100% daily-average growth holds and working days stay neutral, the headline figure would land in the high double digits to around 100%. This is an extrapolation from recent data, not a forecast.\n\n**What I could not find**\n- No published December 2026 data or ten-day estimate.\n- No official 2026 working-day count for Dec 1\u201310.\n- No confirmation of the November 2026 actual, which is due Dec 1.\n- No direct check of the KCS release page itself.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (2026 readings I could verify)**\n- Four consecutive 2026 readings for early-month periods all show growth above 100%: Oct 1\u201310 at +102.0% (\uc218\ucd9c\uc740 261\uc5b5 \ub2ec\ub7ec\ub85c \uc804\ub144\ub3d9\uae30\ub300\ube44 102.0% \uc99d\uac00), Oct 1\u201320 at +105.4% (\uc218\ucd9c 616\uc5b5 \ub2ec\ub7ec), Nov 1\u201310 at +111.9% (335\uc5b5 \ub2ec\ub7ec\ub85c \uc804\ub144 \ub3d9\uae30\ubcf4\ub2e4 111.9% \ub298\uc5b4), and Nov 1\u201320 at +101.5% (774\uc5b5 \ub2ec\ub7ec\ub85c \uc804\ub144 \ub3d9\uae30 \ub300\ube44 101.5%).\n- The regime is recent. Jan 1\u201320, 2026 growth was \uc804\ub144 \ub3d9\uae30 \ub300\ube44 14.9% \uc99d\uac00.\n- I found no September or other 2026 ten-day readings, so I cannot count how many periods this year exceeded 100%.\n- The Dec 1\u201310, 2025 base (+17.3%, per the question) is not especially elevated. Full December 2025 growth was \uc804\ub144 \ub3d9\uae30 \ub300\ube44 13.4% \uc99d\uac00\ud55c 695\uc5b5 8\ucc9c\ub9cc \ub2ec\ub7ec.\n\n**Primary source**\n- The KCS board snapshot lists the Nov 1\u201320 release posted 2026.11.23, with a title matching the question's template. Its listing does not yet show a Nov 1\u201330 release. 2026\ub144 11\uc6d4 1\uc77c ~ 11\uc6d4 20\uc77c \uc218\ucd9c\uc785 \ud604\ud669 [\uc7a0\uc815\uce58]2026.11.23\n- The Nov 1\u201320 release noted 16.0 working days in 2026 versus 15.5 in 2025. \uc870\uc5c5\uc77c\uc218\ub294 2025\ub144 \uac19\uc740 \uae30\uac04 15.5\uc77c, 2026\ub144 16.0\uc77c\uc774\uc5c8\uace0\n- The KCS board itself is not the page I checked directly, so treat the snapshot as indirect. I did not verify the Dec 1\u201310, 2026 release.\n\n**Strongest evidence against the high-100s outcome**\n- Growth is price-driven. Seoul Economic Daily's analysis says About half of South Korea's export growth this year will come from higher prices rather than larger volumes.\n- Bloomberg Economics estimates that A 10 percent drop in semiconductor prices could reduce South Korea's total export value by 4.3 percent. This is a level effect, not a growth-rate estimate.\n- Momentum weakened within November. My calculation from the 1\u201310 and 1\u201320 figures gives roughly +94% for Nov 11\u201320, against +111.9% for Nov 1\u201310.\n- KCS itself warned that ten-day figures \ub294 \ub2e8\uae30\uc131 \ud1b5\uacc4\uc5ec\uc11c \uc870\uc5c5\uc77c\uc218 \ubcc0\ud654 \ub4f1\uc5d0 \uc601\ud5a5\uc744 \ubc1b\uc744 \uc218 \uc788\ub2e4\uace0 are sensitive to working-day changes.\n\n**Already decided?**\n- No. The Dec 1\u201310 figure is not fixed. The full-November release (due Dec 1) falls outside the Dec 1\u201310 window.\n\n**Could not find**\n- The Dec 2026 working-day count for Dec 1\u201310.\n- The November full-month actual.\n- Any Sept 2026 or earlier 2026 ten-day readings beyond Jan 1\u201320.\n- The Dec 1\u201310, 2025 release itself, which I verified only through the question text.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T21:49:48.684171+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:00:00+00:00",
+ "status": "forecast",
+ "title": "What will South Korea's year-over-year export growth be for December 1\u201310, 2026, as reported by the Korea Customs Service?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46848"
+}
