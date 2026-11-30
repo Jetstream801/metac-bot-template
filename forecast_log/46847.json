@@ -1,0 +1,1133 @@
+{
+ "accessed_at": "2026-11-30T21:33:15.407529+00:00",
+ "close_time": "2026-12-01T00:31:50+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.217165,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.078432,
+   "in": 7988,
+   "out": 2324,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001126,
+   "in": 3757,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012882,
+   "in": 3086,
+   "out": 671,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.028946,
+   "in": 7988,
+   "out": 1297,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.004191,
+   "in": 27730,
+   "out": 2833,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025359,
+   "in": 37792,
+   "out": 3159,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024446,
+   "in": 28155,
+   "out": 3260,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.040976,
+   "in": 3994,
+   "out": 1250,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000807,
+   "in": 2231,
+   "out": 1167,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T00:31:50+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T21:34:26.070020+00:00",
+ "num_forecasters": 4,
+ "open_time": "2026-11-30T21:31:50+00:00",
+ "post_id": 46847,
+ "prediction": {
+  "cdf_size": 62,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": -0.10500000000000001
+   },
+   {
+    "percentile": 0.05286745712,
+    "value": -0.09500000000000001
+   },
+   {
+    "percentile": 0.055334914199999995,
+    "value": -0.085
+   },
+   {
+    "percentile": 0.0578023713,
+    "value": -0.07500000000000001
+   },
+   {
+    "percentile": 0.06026982836,
+    "value": -0.065
+   },
+   {
+    "percentile": 0.06273728547999999,
+    "value": -0.055000000000000014
+   },
+   {
+    "percentile": 0.06520474258,
+    "value": -0.04500000000000001
+   },
+   {
+    "percentile": 0.06767219968,
+    "value": -0.035
+   },
+   {
+    "percentile": 0.07013965679999999,
+    "value": -0.02500000000000001
+   },
+   {
+    "percentile": 0.07260711386,
+    "value": -0.015000000000000013
+   },
+   {
+    "percentile": 0.07507457098,
+    "value": -0.005000000000000018
+   },
+   {
+    "percentile": 0.07754202805999999,
+    "value": 0.0049999999999999906
+   },
+   {
+    "percentile": 0.08000948516,
+    "value": 0.014999999999999986
+   },
+   {
+    "percentile": 0.08247694225999999,
+    "value": 0.024999999999999967
+   },
+   {
+    "percentile": 0.08494439934,
+    "value": 0.035
+   },
+   {
+    "percentile": 0.08741185643999999,
+    "value": 0.044999999999999984
+   },
+   {
+    "percentile": 0.08987931353999999,
+    "value": 0.05499999999999999
+   },
+   {
+    "percentile": 0.09234677064,
+    "value": 0.06499999999999997
+   },
+   {
+    "percentile": 0.09481422772,
+    "value": 0.07499999999999998
+   },
+   {
+    "percentile": 0.09842608638000001,
+    "value": 0.08499999999999999
+   },
+   {
+    "percentile": 0.10434044177999999,
+    "value": 0.09499999999999997
+   },
+   {
+    "percentile": 0.11141289244,
+    "value": 0.10499999999999998
+   },
+   {
+    "percentile": 0.11848534314,
+    "value": 0.11499999999999999
+   },
+   {
+    "percentile": 0.12698490487999997,
+    "value": 0.12499999999999997
+   },
+   {
+    "percentile": 0.13834803168,
+    "value": 0.13499999999999998
+   },
+   {
+    "percentile": 0.15259264638,
+    "value": 0.145
+   },
+   {
+    "percentile": 0.16906642206,
+    "value": 0.15499999999999994
+   },
+   {
+    "percentile": 0.18738289615999998,
+    "value": 0.16499999999999995
+   },
+   {
+    "percentile": 0.20675794169999998,
+    "value": 0.17500000000000002
+   },
+   {
+    "percentile": 0.22695632059999998,
+    "value": 0.18499999999999997
+   },
+   {
+    "percentile": 0.24880136613999998,
+    "value": 0.19499999999999998
+   },
+   {
+    "percentile": 0.27264593546000004,
+    "value": 0.205
+   },
+   {
+    "percentile": 0.29766669528,
+    "value": 0.215
+   },
+   {
+    "percentile": 0.32268745511999997,
+    "value": 0.225
+   },
+   {
+    "percentile": 0.34770821494,
+    "value": 0.23499999999999996
+   },
+   {
+    "percentile": 0.37465008586000004,
+    "value": 0.24499999999999997
+   },
+   {
+    "percentile": 0.40351306787999996,
+    "value": 0.255
+   },
+   {
+    "percentile": 0.43385804998,
+    "value": 0.265
+   },
+   {
+    "percentile": 0.46829617488,
+    "value": 0.275
+   },
+   {
+    "percentile": 0.5053454426,
+    "value": 0.28500000000000003
+   },
+   {
+    "percentile": 0.5423947103600001,
+    "value": 0.29499999999999993
+   },
+   {
+    "percentile": 0.5781501686399999,
+    "value": 0.30499999999999994
+   },
+   {
+    "percentile": 0.61148267446,
+    "value": 0.31499999999999995
+   },
+   {
+    "percentile": 0.64142775174,
+    "value": 0.32499999999999996
+   },
+   {
+    "percentile": 0.66911454334,
+    "value": 0.33499999999999996
+   },
+   {
+    "percentile": 0.6968013349200001,
+    "value": 0.345
+   },
+   {
+    "percentile": 0.72448812646,
+    "value": 0.355
+   },
+   {
+    "percentile": 0.75217491804,
+    "value": 0.365
+   },
+   {
+    "percentile": 0.7786855191200001,
+    "value": 0.375
+   },
+   {
+    "percentile": 0.80178516784,
+    "value": 0.385
+   },
+   {
+    "percentile": 0.8202976736800001,
+    "value": 0.395
+   },
+   {
+    "percentile": 0.83645779858,
+    "value": 0.405
+   },
+   {
+    "percentile": 0.8526179235000001,
+    "value": 0.4149999999999999
+   },
+   {
+    "percentile": 0.8687780484,
+    "value": 0.42499999999999993
+   },
+   {
+    "percentile": 0.88395017328,
+    "value": 0.43499999999999994
+   },
+   {
+    "percentile": 0.89724763152,
+    "value": 0.44500000000000006
+   },
+   {
+    "percentile": 0.90764820668,
+    "value": 0.45500000000000007
+   },
+   {
+    "percentile": 0.91603856534,
+    "value": 0.4650000000000001
+   },
+   {
+    "percentile": 0.9244289240000001,
+    "value": 0.475
+   },
+   {
+    "percentile": 0.93281928266,
+    "value": 0.485
+   },
+   {
+    "percentile": 0.9412096413400001,
+    "value": 0.495
+   },
+   {
+    "percentile": 0.9496,
+    "value": 0.505
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.10500000000000001,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 0.505,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.053397,
+  0.055999,
+  0.058601,
+  0.061202,
+  0.063804,
+  0.066406,
+  0.069008,
+  0.071609,
+  0.074211,
+  0.076813,
+  0.079415,
+  0.082017,
+  0.084618,
+  0.08722,
+  0.089822,
+  0.092424,
+  0.095025,
+  0.097627,
+  0.10136,
+  0.107367,
+  0.114519,
+  0.12167,
+  0.130232,
+  0.141622,
+  0.15586,
+  0.1723,
+  0.190561,
+  0.209867,
+  0.229987,
+  0.251734,
+  0.275456,
+  0.300341,
+  0.325225,
+  0.350109,
+  0.376892,
+  0.405573,
+  0.435717,
+  0.469906,
+  0.506675,
+  0.543443,
+  0.578934,
+  0.61203,
+  0.64178,
+  0.669298,
+  0.696817,
+  0.724335,
+  0.751854,
+  0.77821,
+  0.801197,
+  0.819651,
+  0.835781,
+  0.851911,
+  0.868041,
+  0.883195,
+  0.896497,
+  0.906937,
+  0.91539,
+  0.923844,
+  0.932298,
+  0.940751,
+  0.949205
+ ],
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47105,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.053097,
+    0.055795,
+    0.058492,
+    0.061189,
+    0.063886,
+    0.066584,
+    0.069281,
+    0.071978,
+    0.074675,
+    0.077373,
+    0.08007,
+    0.082767,
+    0.085464,
+    0.088162,
+    0.090859,
+    0.093556,
+    0.096254,
+    0.098951,
+    0.101648,
+    0.110136,
+    0.124414,
+    0.138692,
+    0.15297,
+    0.167249,
+    0.181527,
+    0.195805,
+    0.215376,
+    0.24024,
+    0.265104,
+    0.289968,
+    0.314832,
+    0.339696,
+    0.36456,
+    0.389424,
+    0.418404,
+    0.451502,
+    0.484599,
+    0.517696,
+    0.550793,
+    0.583891,
+    0.614636,
+    0.643028,
+    0.671421,
+    0.699813,
+    0.728206,
+    0.756598,
+    0.784991,
+    0.807502,
+    0.824133,
+    0.840763,
+    0.857394,
+    0.874025,
+    0.890655,
+    0.902346,
+    0.909096,
+    0.915847,
+    0.922598,
+    0.929348,
+    0.936099,
+    0.942849,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 62,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.09
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.16
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.24
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.3
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.37
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.43
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.10500000000000001,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.505,
+    "zero_point": null
+   },
+   "question_id": 47105,
+   "reasoning": "(a) About 11 days remain until the IPCA for November is released on 11 December 2026.\n\n(b) If nothing changed, the outcome would be roughly the IPCA-15 reading of 0.22%. The IPCA-15 and the full-month IPCA diverge, though, so this is only a rough anchor.\n\n(c) If the current trend continued, food pressure (tomatoes, beef) would be offset by falling fuel and airfares, and the green tariff flag would keep energy flat. That points to roughly 0.25\u20130.35%.\n\n(d) Expectations: the Focus median is about 0.37%, and XP cut its forecast to 0.31% after the IPCA-15. The IPCA-15 came in below every forecast, so after the post-IPCA-15 revisions the consensus is probably around 0.30%. In October the IPCA came in 0.18 pp below the IPCA-15, and in 2026 the IPCA has often surprised to the downside late in the month. Black Friday promotions also tend to push the November IPCA down relative to the IPCA-15. The typical forecast error is about 0.10 pp.\n\n(e) Low scenario: food, particularly tomatoes and produce, reverses quickly. Black Friday discounts, falling airfares and fuel declines then push the IPCA to around 0.05\u20130.10%.\n\n(f) High scenario: the fuel tax relief expires and food keeps accelerating, with energy tariff increases on top. That would push the IPCA to about 0.50% or more.\n\nMy central estimate is about 0.27%, with a standard deviation of about 0.13.\n\nPercentile 10: 0.09\nPercentile 20: 0.16\nPercentile 40: 0.24\nPercentile 60: 0.30\nPercentile 80: 0.37\nPercentile 90: 0.43",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053387,
+    0.056374,
+    0.05936,
+    0.062347,
+    0.065334,
+    0.068321,
+    0.071308,
+    0.074294,
+    0.077281,
+    0.080268,
+    0.083255,
+    0.086241,
+    0.089228,
+    0.092215,
+    0.095202,
+    0.098189,
+    0.101175,
+    0.109808,
+    0.124086,
+    0.138364,
+    0.152643,
+    0.166921,
+    0.181199,
+    0.195477,
+    0.213676,
+    0.235796,
+    0.257915,
+    0.280035,
+    0.302154,
+    0.324274,
+    0.346393,
+    0.368513,
+    0.390632,
+    0.41824,
+    0.451338,
+    0.484435,
+    0.517532,
+    0.55063,
+    0.583727,
+    0.612707,
+    0.637571,
+    0.662435,
+    0.687299,
+    0.712163,
+    0.737027,
+    0.761891,
+    0.786755,
+    0.807502,
+    0.824133,
+    0.840763,
+    0.857394,
+    0.874025,
+    0.890655,
+    0.902346,
+    0.909096,
+    0.915847,
+    0.922598,
+    0.929348,
+    0.936099,
+    0.942849,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 62,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.07
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.14
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.23
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.29
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.37
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.43
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.10500000000000001,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.505,
+    "zero_point": null
+   },
+   "question_id": 47105,
+   "reasoning": "(a) About 11 days remain until the IBGE release on 11 December 2026.\n\n(b) If nothing changed, the November IPCA would be near the IPCA-15 reading of 0.22%, or near the Focus median of 0.37%. The IPCA-15 is the more recent information, and it came in below every market forecast. XP cut its forecast to 0.31%.\n\n(c) If the current trend continued, food would stay strong, with tomatoes and beef rising and food-at-home up 2%. Fuels and airfares would stay weak. Electricity would be neutral under the green flag, with some tariff revisions adding to the index. That points to roughly 0.25\u20130.40%.\n\n(d) Before the IPCA-15, the market median was about 0.36\u20130.37%. After it, forecasts were revised down, with XP at 0.31%. I would put the post-IPCA-15 consensus at about 0.28\u20130.32%. The Focus median, which includes stale forecasts, is 0.37%.\n\nThe gap between the IPCA-15 and the full IPCA is a key uncertainty. In October the IPCA-15 was 0.32% and the IPCA was 0.14%, a gap of -0.18 pp. The November IPCA captures the second half of the month, when Black Friday promotions lower prices. Food pressure could fade, though tomatoes may stay high. A reasonable center is about 0.27%.\n\n(e) A low outcome would come from heavy Black Friday discounts, falling fuel and airfares, and food reversing as tomatoes drop. Electricity could also be lower than expected. That could produce a print near 0.0\u20130.05%.\n\n(f) A high outcome would come from food continuing to accelerate with beef and produce, fuel tax relief expiring, and higher energy tariffs. That could produce a print of 0.45\u20130.55%.\n\nPercentile 10: 0.07\nPercentile 20: 0.14\nPercentile 40: 0.23\nPercentile 60: 0.29\nPercentile 80: 0.37\nPercentile 90: 0.43",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053234,
+    0.056068,
+    0.058903,
+    0.061737,
+    0.064571,
+    0.067405,
+    0.070239,
+    0.073074,
+    0.075908,
+    0.078742,
+    0.081576,
+    0.08441,
+    0.087245,
+    0.090079,
+    0.092913,
+    0.095747,
+    0.098581,
+    0.101416,
+    0.109972,
+    0.12425,
+    0.138528,
+    0.152807,
+    0.167085,
+    0.181363,
+    0.195641,
+    0.21384,
+    0.23596,
+    0.258079,
+    0.280199,
+    0.302318,
+    0.324438,
+    0.346557,
+    0.368677,
+    0.390796,
+    0.418404,
+    0.451502,
+    0.484599,
+    0.517696,
+    0.550793,
+    0.583891,
+    0.612871,
+    0.637735,
+    0.662599,
+    0.687463,
+    0.712327,
+    0.737191,
+    0.762055,
+    0.786919,
+    0.80649,
+    0.820768,
+    0.835046,
+    0.849325,
+    0.863603,
+    0.877881,
+    0.892159,
+    0.903871,
+    0.913017,
+    0.922163,
+    0.931308,
+    0.940454,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 62,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.08
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.15
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.24
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.3
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.38
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.45
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.10500000000000001,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.505,
+    "zero_point": null
+   },
+   "question_id": 47105,
+   "reasoning": "(a) About 11 days remain until the IPCA is published on 11 December 2026.\n\n(b) If nothing changed, the outcome would be close to the IPCA-15 reading of 0.22%. The Focus median of about 0.37% reflects the pre-IPCA-15 consensus.\n\n(c) If the current trend continued, food would stay strong, with tomatoes and beef pushing prices up. Fuel and airfares would keep falling and the green tariff flag would hold. That points to roughly 0.25\u20130.35%.\n\n(d) Experts and markets put November at about 0.31\u20130.37%. XP cut its forecast to 0.31% after the IPCA-15, and Focus sat near 0.37% beforehand. Forecasters will likely revise toward 0.30%.\n\nThe IPCA-15 and the full IPCA diverged in October (0.32% versus 0.14%). Full-month IPCA in November often comes in below the IPCA-15 when Black Friday discounts and falling airfares enter. The reverse can happen if food keeps accelerating. Last year the November IPCA (0.18%) was below the November IPCA-15 (0.20%).\n\nMy central estimate is about 0.28%. The IPCA-15 covers roughly 16 October to 14 November. It was 0.22% with food at +1.51%. The second half of the collection window would need to be similar or slightly higher for the full month to reach about 0.3%. Food may moderate after the tomato spike. Energy is flat under the green flag, and fuel is falling, but tax relief is partly expiring.\n\n(e) Low scenario: tomatoes and other fresh produce reverse sharply, fuel and airfares drop further, and Black Friday discounts weigh on goods. The print would be about 0.05\u20130.10%.\n\n(f) High scenario: fuel tax relief expires abruptly and food keeps surging (beef, a weaker real). The print would be about 0.50% or more.\n\nPercentile 10: 0.08\nPercentile 20: 0.15\nPercentile 40: 0.24\nPercentile 60: 0.30\nPercentile 80: 0.38\nPercentile 90: 0.45",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052666,
+    0.054932,
+    0.057198,
+    0.059464,
+    0.06173,
+    0.063996,
+    0.066262,
+    0.068528,
+    0.070795,
+    0.073061,
+    0.075327,
+    0.077593,
+    0.079859,
+    0.082125,
+    0.084391,
+    0.086657,
+    0.088923,
+    0.091189,
+    0.093455,
+    0.095721,
+    0.097987,
+    0.100253,
+    0.102519,
+    0.111968,
+    0.128598,
+    0.145229,
+    0.16186,
+    0.17849,
+    0.195121,
+    0.215868,
+    0.240732,
+    0.265596,
+    0.29046,
+    0.315324,
+    0.340188,
+    0.365052,
+    0.389916,
+    0.42219,
+    0.461873,
+    0.501557,
+    0.541241,
+    0.580925,
+    0.614963,
+    0.643356,
+    0.671748,
+    0.700141,
+    0.728533,
+    0.756926,
+    0.785319,
+    0.80783,
+    0.824461,
+    0.841091,
+    0.857722,
+    0.874352,
+    0.890983,
+    0.903871,
+    0.913017,
+    0.922163,
+    0.931308,
+    0.940454,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 62,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.13
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.19
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.27
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.32
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.39
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.45
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.10500000000000001,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.505,
+    "zero_point": null
+   },
+   "question_id": 47105,
+   "reasoning": "**(a) Time until the outcome is known:** About 11 days. IBGE releases the November IPCA on 11 December 2026 at 09:00 Bras\u00edlia time.\n\n**(b) Outcome if nothing changed:** The IPCA-15 printed 0.22%. Taken naively, the full-month figure would land around 0.20\u20130.25%.\n\n**(c) Outcome if the current trend continued:** The full-month figure would probably come in somewhat above the IPCA-15, around 0.28\u20130.33%, for three reasons:\n- **Electricity:** The November IPCA-15 window (mid-October to mid-November) partly captured the switch from the yellow to the green tariff flag. The full-month November IPCA compares green with green, so electricity should drop out as a drag. The distributor tariff revisions in S\u00e3o Paulo, Bras\u00edlia and Goi\u00e2nia add slightly to this.\n- **Food:** Food is accelerating, with tomatoes, beef and seasonal effects. Food-at-home rose 2.02% in the IPCA-15.\n- **Offsets:** Falling gasoline and airfares, plus Black Friday discounts, pull the other way.\n\n**(d) Expert and market expectations:**\n- The Focus median is about 0.37%, but it largely predates the IPCA-15 surprise.\n- XP cut its forecast to 0.31% after the IPCA-15.\n- Pre-IPCA-15 consensus was about 0.34\u20130.37%, and analysts are now revising down toward roughly 0.28\u20130.33%.\n\n**(e) Low-outcome scenario:** Bigger fuel cuts at the pump, a collapse in airfares, and strong Black Friday discounts on apparel and electronics combine with produce prices peaking and reversing. Another divergence like October's (IPCA 0.18 points below the IPCA-15) would put the print near 0.05\u20130.10%.\n\n**(f) High-outcome scenario:** The partial expiry of fuel tax relief lifts gasoline late in the month. Beef and produce keep surging because of El Ni\u00f1o and a weak real, and the electricity revisions weigh in fully. The print reaches 0.45\u20130.55%.\n\nMy central estimate is about 0.30%, with wide tails because the two indices diverged by 0.18 points last month.\n\nPercentile 10: 0.13\nPercentile 20: 0.19\nPercentile 40: 0.27\nPercentile 60: 0.32\nPercentile 80: 0.39\nPercentile 90: 0.45",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05258,
+    0.054761,
+    0.056941,
+    0.059121,
+    0.061301,
+    0.063482,
+    0.065662,
+    0.067842,
+    0.070022,
+    0.072203,
+    0.074383,
+    0.076563,
+    0.078743,
+    0.080924,
+    0.083104,
+    0.085284,
+    0.087464,
+    0.089645,
+    0.091825,
+    0.094005,
+    0.096185,
+    0.098366,
+    0.100546,
+    0.102726,
+    0.112132,
+    0.128762,
+    0.145393,
+    0.162023,
+    0.178654,
+    0.195285,
+    0.217796,
+    0.246189,
+    0.274581,
+    0.302974,
+    0.331366,
+    0.359759,
+    0.388151,
+    0.42219,
+    0.461873,
+    0.501557,
+    0.541241,
+    0.580925,
+    0.614963,
+    0.643356,
+    0.671748,
+    0.700141,
+    0.728533,
+    0.756926,
+    0.785319,
+    0.80783,
+    0.824461,
+    0.841091,
+    0.857722,
+    0.874352,
+    0.890983,
+    0.903871,
+    0.913017,
+    0.922163,
+    0.931308,
+    0.940454,
+    0.9496
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 62,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.14
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.2
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.27
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.32
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.39
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.45
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.10500000000000001,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.505,
+    "zero_point": null
+   },
+   "question_id": 47105,
+   "reasoning": "**(a) Time until the outcome is known:** About 11 days. IBGE publishes the November IPCA on 11 December 2026 at 09:00 Bras\u00edlia time.\n\n**(b) Outcome if nothing changed:** The November IPCA-15 printed 0.22%. That is the closest proxy, but it is not the full-month index.\n\n**(c) Outcome if the current trend continued:** The full-month figure should land somewhat above 0.22%, around 0.30%.\n- **Food keeps accelerating.** Food and beverages rose 1.51% in the IPCA-15, and the late-month window adds more of that pressure.\n- **Electricity is likely neutral.** The October-to-November IPCA-15 window probably captured part of the green-flag electricity relief that started in October. The full-month October IPCA already had that relief. With the green flag in force for both months, electricity should be roughly flat in the full November IPCA, apart from the tariff revisions in S\u00e3o Paulo, Bras\u00edlia and Goi\u00e2nia.\n- **Fuel relief is partly expiring,** which pushes prices up.\n- **Black Friday promotions and possibly airfares** pull the other way.\n\n**(d) Expert and market expectations:**\n- The Focus median is about 0.35\u20130.38%, which is largely stale since it predates the IPCA-15 surprise.\n- XP cut its forecast to 0.31% after the IPCA-15.\n- Pre-release consensus estimates should probably settle around 0.28\u20130.34%.\n\n**(e) Low scenario:** Airfares and fuels fall sharply into late November, Black Friday discounts weigh more than usual, and fresh produce such as tomatoes reverses. That combination could produce something like 0.05\u20130.15%, echoing October's large miss below the IPCA-15.\n\n**(f) High scenario:** Fuel tax relief lapses earlier and more fully than expected, beef and produce surge further under El Ni\u00f1o and a weaker real, and the tariff revisions add more than expected. That could produce 0.45\u20130.55%.\n\nPercentile 10: 0.14\nPercentile 20: 0.20\nPercentile 40: 0.27\nPercentile 60: 0.32\nPercentile 80: 0.39\nPercentile 90: 0.45",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052759,
+    0.055119,
+    0.057478,
+    0.059838,
+    0.062197,
+    0.064557,
+    0.066916,
+    0.069276,
+    0.071635,
+    0.073995,
+    0.076354,
+    0.078714,
+    0.081073,
+    0.083433,
+    0.085792,
+    0.088152,
+    0.090511,
+    0.092871,
+    0.09523,
+    0.09759,
+    0.099949,
+    0.102309,
+    0.111804,
+    0.128434,
+    0.145065,
+    0.161696,
+    0.178326,
+    0.194957,
+    0.215704,
+    0.240568,
+    0.265432,
+    0.290296,
+    0.31516,
+    0.340024,
+    0.364888,
+    0.389752,
+    0.422026,
+    0.46171,
+    0.501393,
+    0.541077,
+    0.580761,
+    0.6148,
+    0.643192,
+    0.671585,
+    0.699977,
+    0.72837,
+    0.756762,
+    0.785155,
+    0.807666,
+    0.824297,
+    0.840927,
+    0.857558,
+    0.874189,
+    0.890819,
+    0.903016,
+    0.91078,
+    0.918544,
+    0.926308,
+    0.934072,
+    0.941836,
+    0.9496
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 62,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.12
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.18
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.26
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.31
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.38
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.44
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.10500000000000001,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.505,
+    "zero_point": null
+   },
+   "question_id": 47105,
+   "reasoning": "(a) **Time left:** About 11 days. IBGE publishes the November IPCA on 11 December 2026 at 09:00 Bras\u00edlia time.\n\n(b) **If nothing changed:** The IPCA-15 reading of 0.22% would be the anchor.\n\n(c) **If current trends continue:** I expect November IPCA to land a bit above the IPCA-15, around 0.28\u20130.32%, for three reasons:\n- **Electricity:** The November IPCA-15 window (mid-October to mid-November) still contained part of the drop from the yellow to the green tariff flag. The full-month November index has green in both October and November, so the electricity drag should largely disappear. The distributor tariff revisions add a little on top.\n- **Food:** Food is accelerating, from +1.04% in the October IPCA to +1.51% in the IPCA-15.\n- **Offsets:** Cheaper fuels, lower airfares and Black Friday promotions pull the other way.\n\n(d) **Experts and markets:**\n- The Focus median is about 0.37\u20130.38%, but it likely does not fully reflect the IPCA-15 surprise.\n- XP revised its forecast down to 0.31% after the IPCA-15.\n- The IPCA-15 came in below every forecast in the survey, which points to post-preview estimates of roughly 0.28\u20130.33%.\n\n(e) **Low scenario:** Airfares and fuel fall sharply, Black Friday discounts are deep, and tomato and other fresh-produce prices reverse. The print comes in at 0.05\u20130.12%, echoing October's large gap below its IPCA-15.\n\n(f) **High scenario:** The fuel tax relief expires and pump prices rise, beef and produce keep surging, and airfares rebound. The print comes in above 0.50%.\n\nMy central estimate is about 0.29%, with wide tails to allow for the large IPCA-15/IPCA divergences seen this year.\n\nPercentile 10: 0.12\nPercentile 20: 0.18\nPercentile 40: 0.26\nPercentile 60: 0.31\nPercentile 80: 0.38\nPercentile 90: 0.44",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: Brazil IPCA month-on-month for November 2026 (resolves 11 Dec 2026)**\n\n**Current state**\n- **Latest official print:** October 2026 IPCA was 0,14%, versus 0.82% in September and 0.09% in October 2025. Year-to-date is 4.10% and 12-month is 4.63%. IBGE's release is dated 12 November.\n- **Recent monthly path (2026):** Jan 0.33, Feb 0.70, Mar 0.88, Apr 0.67, May 0.58, Jun 0.16, Jul 0.07, Aug -0.32, Sep 0.82, Oct 0.14 (from Paggo's monthly table).\n- **Mid-month signal:** The IPCA-15 for November 2026 came in at 0.22% (12-month 4.64%), with food pushing prices up and transport falling, according to Piranot's summary of the IPCA-15 and Focus figures. Note that the 0.22% is a first-half-of-month reading, not the full-month figure.\n- **Market expectations:** Focus survey medians for November differ slightly by bulletin. One report on the 30 Nov bulletin says the expected IPCA for November 2026 is 0.37%, and for December 0.64%. An earlier bulletin is reported at 0.35% rising to 0.38% (the November projection rose from 0.35% to 0.38%). The 0.38% figure is attributed by Piranot to the 23 November bulletin, while another article dates the same movement to the 30 Nov report. I could not reconcile these dates, but the consensus sits at roughly 0.35\u20130.38%.\n- **Annual context:** The Focus median for 2026 IPCA is 5.17%, up from 5.15%, which implies the remaining months carry meaningful inflation.\n\n**Scheduled before resolution**\n- Weekly Focus bulletins (Mondays), which will update the November median; the next ones fall on 7 and 14 December.\n- IBGE publishes the official November IPCA on **11 December 2026 at 09:00 Bras\u00edlia time**, per IBGE's calendar, which places the November release on 11 December.\n- I did not search for the Copom calendar or the December IPCA-15 date, so I can't confirm those.\n\n**Base rate (November prints, from the 2019\u20132025 monthly table)**\n- 2019: 0.51; 2020: 0.89; 2021: 0.95; 2022: 0.41; 2023: 0.28; 2024: 0.39; 2025: 0.18.\n- Three of seven Novembers were above 0.50%, but all three came in high-inflation years (2020\u20132021 and 2019). Since 2022, every November has been below 0.50%.\n- Negative monthly prints are not unusual in 2026: August was -0.32%, and mid-year months were below 0.20%.\n\n**Resolution if nothing changes**\n- The question resolves to the first IBGE figure published on 11 December. The bounds are -0.10% to 0.50%. The Focus consensus of about 0.37% sits inside the band, roughly 0.13 points below the upper bound. The 0.22% IPCA-15 reading also sits inside the band.\n- A figure above 0.50% would require a sizable upside surprise relative to consensus. A figure below -0.10% would require a sharp fall in administered or food prices, which I found no evidence of in the sources.\n\n**Gaps**\n- I did not find a bank or analyst forecast for November beyond the Focus median, nor a breakdown of the IPCA-15 by item that would show the November trajectory for food and energy.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Verified primary source:** IBGE's 12 November release shows October 2026 IPCA at 0.14% (September 0.82%), with a year-to-date figure of 4.10% and 12-month of 4.63%. IPCA \u2013 Quadro resumo Outubro/2026 | 0,14% Setembro/2026 | 0,82%. The November figure is due 11 December; Pr\u00f3xima divulga\u00e7\u00e3o: 11/12/2026 (IPCA de novembro).\n\n**Base rate:** I could not re-verify the 2019\u20132024 November values, so these counts rest on the first rundown's table. Only the 2025 value (0.18%) is confirmed, by Nov/2025 0,18. On that table, 3 of 7 Novembers (2019\u20132021) exceeded 0.50%, none since 2021, and none fell below -0.10%. The 2026 series is much hotter: five of ten monthly prints (Feb, Mar, Apr, May, Sep) were above 0.50%, and August (-0.32%) was the only print below -0.10%.\n\n**Newly found, not in the first rundown:**\n- The IPCA-15 for November came in at 0.22%, abaixo do esperado. A Reuters survey had expected 0.34%.\n- XP put the consensus at 0.36% and its own November projection at 0.37%, then cut its projection to 0.31% after airfare fell. This is an analyst forecast, not Focus.\n- The IPCA-15 October reading was 0.32%, versus 0.14% for full-month October, so the two series diverged last month.\n\n**Strongest evidence against an upside outcome (above 0.50%):**\n- Administered prices fell 0.41% in the IPCA-15 window, more than XP expected, and gasoline fell 1.23%. Os pre\u00e7os administrados ca\u00edram 0,41% no m\u00eas.\n- The green tariff flag applies in November, sem cobran\u00e7a adicional para os consumidores, and a bandeira verde adotada em outubro passa a ser mantida at\u00e9 julho de 2027.\n\n**Evidence for upside (to weigh against):** The Finance Ministry raised its 2026 IPCA forecast from 4.9% to 5.3% on 23 November. XP flagged the end of some fuel-price mitigation as an upside risk. Food was the main pressure: October food rose 1.04%.\n\n**Already decided?** No. The November figure has not been published, and no source suggests the outcome is settled.\n\n**Not found:** I did not locate the Focus bulletin dates behind the 0.37% and 0.38% medians, so I cannot reconcile them. I also lack a November item-level breakdown from the IPCA-15 and a full set of pre-2022 November figures verified against IBGE.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T21:33:51.114105+00:00",
+ "scheduled_resolution_time": "2026-12-11T18:00:00+00:00",
+ "status": "forecast",
+ "title": "What will Brazil's IPCA month-on-month inflation be for November 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46847"
+}
