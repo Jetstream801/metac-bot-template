@@ -1,0 +1,2343 @@
+{
+ "accessed_at": "2026-11-30T18:45:07.455297+00:00",
+ "close_time": "2026-11-30T21:37:45+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.212813,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.067816,
+   "in": 8864,
+   "out": 1618,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001159,
+   "in": 4089,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01264,
+   "in": 3550,
+   "out": 554,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.030168,
+   "in": 8864,
+   "out": 1244,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003968,
+   "in": 26830,
+   "out": 2572,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038398,
+   "in": 66920,
+   "out": 3412,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025456,
+   "in": 27206,
+   "out": 5471,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.032268,
+   "in": 4432,
+   "out": 727,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00094,
+   "in": 2368,
+   "out": 1406,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T21:37:45+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T18:46:26.203539+00:00",
+ "num_forecasters": 91,
+ "open_time": "2026-11-30T18:37:45+00:00",
+ "post_id": 46838,
+ "prediction": {
+  "cdf_size": 172,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 1.2950000000000002
+   },
+   {
+    "percentile": 0.05169082454,
+    "value": 1.3050000000000002
+   },
+   {
+    "percentile": 0.05298164904,
+    "value": 1.3150000000000002
+   },
+   {
+    "percentile": 0.05427247358,
+    "value": 1.3250000000000002
+   },
+   {
+    "percentile": 0.05556329814000001,
+    "value": 1.3350000000000002
+   },
+   {
+    "percentile": 0.05685412268000001,
+    "value": 1.3450000000000002
+   },
+   {
+    "percentile": 0.058144947179999996,
+    "value": 1.3550000000000002
+   },
+   {
+    "percentile": 0.05943577172000001,
+    "value": 1.3650000000000002
+   },
+   {
+    "percentile": 0.06072659626,
+    "value": 1.3750000000000002
+   },
+   {
+    "percentile": 0.06201742082,
+    "value": 1.3850000000000002
+   },
+   {
+    "percentile": 0.06330824532,
+    "value": 1.395
+   },
+   {
+    "percentile": 0.06459906986,
+    "value": 1.405
+   },
+   {
+    "percentile": 0.0658898944,
+    "value": 1.415
+   },
+   {
+    "percentile": 0.06718071896,
+    "value": 1.425
+   },
+   {
+    "percentile": 0.06847154344,
+    "value": 1.435
+   },
+   {
+    "percentile": 0.06976236797999999,
+    "value": 1.445
+   },
+   {
+    "percentile": 0.07105319252,
+    "value": 1.455
+   },
+   {
+    "percentile": 0.07234401704,
+    "value": 1.465
+   },
+   {
+    "percentile": 0.07363484158000001,
+    "value": 1.475
+   },
+   {
+    "percentile": 0.07492566612,
+    "value": 1.485
+   },
+   {
+    "percentile": 0.07621649068,
+    "value": 1.495
+   },
+   {
+    "percentile": 0.07750731515999999,
+    "value": 1.5050000000000001
+   },
+   {
+    "percentile": 0.0787981397,
+    "value": 1.5150000000000001
+   },
+   {
+    "percentile": 0.08008896426,
+    "value": 1.5250000000000001
+   },
+   {
+    "percentile": 0.08137978882,
+    "value": 1.5350000000000001
+   },
+   {
+    "percentile": 0.0826706133,
+    "value": 1.5450000000000002
+   },
+   {
+    "percentile": 0.08396143784,
+    "value": 1.5550000000000002
+   },
+   {
+    "percentile": 0.08525226239999999,
+    "value": 1.5650000000000002
+   },
+   {
+    "percentile": 0.08654308694000001,
+    "value": 1.5750000000000002
+   },
+   {
+    "percentile": 0.08783391142,
+    "value": 1.585
+   },
+   {
+    "percentile": 0.08912473598,
+    "value": 1.5950000000000002
+   },
+   {
+    "percentile": 0.09041556054,
+    "value": 1.605
+   },
+   {
+    "percentile": 0.09170638501999999,
+    "value": 1.6150000000000002
+   },
+   {
+    "percentile": 0.09299720956,
+    "value": 1.625
+   },
+   {
+    "percentile": 0.0942880341,
+    "value": 1.635
+   },
+   {
+    "percentile": 0.09557885866,
+    "value": 1.645
+   },
+   {
+    "percentile": 0.09749052824000001,
+    "value": 1.655
+   },
+   {
+    "percentile": 0.10002304292,
+    "value": 1.665
+   },
+   {
+    "percentile": 0.10255555760000001,
+    "value": 1.675
+   },
+   {
+    "percentile": 0.10594776062,
+    "value": 1.685
+   },
+   {
+    "percentile": 0.11019965186,
+    "value": 1.695
+   },
+   {
+    "percentile": 0.11445154315999999,
+    "value": 1.705
+   },
+   {
+    "percentile": 0.11870343449999998,
+    "value": 1.715
+   },
+   {
+    "percentile": 0.12494995322000002,
+    "value": 1.725
+   },
+   {
+    "percentile": 0.1331910994,
+    "value": 1.735
+   },
+   {
+    "percentile": 0.14143224558,
+    "value": 1.745
+   },
+   {
+    "percentile": 0.14967339182,
+    "value": 1.7550000000000001
+   },
+   {
+    "percentile": 0.157914538,
+    "value": 1.7650000000000001
+   },
+   {
+    "percentile": 0.16615568418000004,
+    "value": 1.7750000000000001
+   },
+   {
+    "percentile": 0.17498160819999997,
+    "value": 1.7850000000000001
+   },
+   {
+    "percentile": 0.18439230994,
+    "value": 1.795
+   },
+   {
+    "percentile": 0.19380301168,
+    "value": 1.8050000000000002
+   },
+   {
+    "percentile": 0.20321371346,
+    "value": 1.815
+   },
+   {
+    "percentile": 0.2126244152,
+    "value": 1.8250000000000002
+   },
+   {
+    "percentile": 0.22203511693999997,
+    "value": 1.835
+   },
+   {
+    "percentile": 0.23203391395999998,
+    "value": 1.8450000000000002
+   },
+   {
+    "percentile": 0.24349815912,
+    "value": 1.855
+   },
+   {
+    "percentile": 0.25583975722,
+    "value": 1.865
+   },
+   {
+    "percentile": 0.26818135538,
+    "value": 1.875
+   },
+   {
+    "percentile": 0.28052295346000006,
+    "value": 1.885
+   },
+   {
+    "percentile": 0.29286455158,
+    "value": 1.895
+   },
+   {
+    "percentile": 0.3052061497,
+    "value": 1.905
+   },
+   {
+    "percentile": 0.31754774782,
+    "value": 1.915
+   },
+   {
+    "percentile": 0.32988934589999996,
+    "value": 1.925
+   },
+   {
+    "percentile": 0.34223094404000004,
+    "value": 1.935
+   },
+   {
+    "percentile": 0.35513390578,
+    "value": 1.945
+   },
+   {
+    "percentile": 0.36859823114,
+    "value": 1.955
+   },
+   {
+    "percentile": 0.38237620736,
+    "value": 1.9649999999999999
+   },
+   {
+    "percentile": 0.39646783432,
+    "value": 1.975
+   },
+   {
+    "percentile": 0.41079469939999996,
+    "value": 1.9849999999999999
+   },
+   {
+    "percentile": 0.42535680257999997,
+    "value": 1.995
+   },
+   {
+    "percentile": 0.43991890572000003,
+    "value": 2.005
+   },
+   {
+    "percentile": 0.4548926755,
+    "value": 2.015
+   },
+   {
+    "percentile": 0.47063575906000005,
+    "value": 2.025
+   },
+   {
+    "percentile": 0.48673648968,
+    "value": 2.035
+   },
+   {
+    "percentile": 0.5028372203,
+    "value": 2.045
+   },
+   {
+    "percentile": 0.5184589206,
+    "value": 2.055
+   },
+   {
+    "percentile": 0.5336015906399999,
+    "value": 2.065
+   },
+   {
+    "percentile": 0.54874426062,
+    "value": 2.075
+   },
+   {
+    "percentile": 0.5638869306400001,
+    "value": 2.085
+   },
+   {
+    "percentile": 0.57902960066,
+    "value": 2.0949999999999998
+   },
+   {
+    "percentile": 0.5934388813,
+    "value": 2.105
+   },
+   {
+    "percentile": 0.6071147726199999,
+    "value": 2.115
+   },
+   {
+    "percentile": 0.62079066392,
+    "value": 2.125
+   },
+   {
+    "percentile": 0.6338598885200001,
+    "value": 2.135
+   },
+   {
+    "percentile": 0.6463224464999999,
+    "value": 2.145
+   },
+   {
+    "percentile": 0.6582530044799999,
+    "value": 2.1550000000000002
+   },
+   {
+    "percentile": 0.66965156244,
+    "value": 2.165
+   },
+   {
+    "percentile": 0.6810501203799999,
+    "value": 2.175
+   },
+   {
+    "percentile": 0.6924486784000001,
+    "value": 2.185
+   },
+   {
+    "percentile": 0.7038472363199999,
+    "value": 2.195
+   },
+   {
+    "percentile": 0.71463417526,
+    "value": 2.205
+   },
+   {
+    "percentile": 0.7248094951199999,
+    "value": 2.215
+   },
+   {
+    "percentile": 0.73498481496,
+    "value": 2.225
+   },
+   {
+    "percentile": 0.74516013484,
+    "value": 2.235
+   },
+   {
+    "percentile": 0.7553354547200001,
+    "value": 2.245
+   },
+   {
+    "percentile": 0.7655107745999999,
+    "value": 2.255
+   },
+   {
+    "percentile": 0.7756860944399999,
+    "value": 2.265
+   },
+   {
+    "percentile": 0.7848540418000001,
+    "value": 2.275
+   },
+   {
+    "percentile": 0.79301461656,
+    "value": 2.285
+   },
+   {
+    "percentile": 0.8011751913199999,
+    "value": 2.295
+   },
+   {
+    "percentile": 0.80933576606,
+    "value": 2.3049999999999997
+   },
+   {
+    "percentile": 0.81749634086,
+    "value": 2.315
+   },
+   {
+    "percentile": 0.8251658045199999,
+    "value": 2.325
+   },
+   {
+    "percentile": 0.83234415706,
+    "value": 2.335
+   },
+   {
+    "percentile": 0.8388910810399999,
+    "value": 2.3449999999999998
+   },
+   {
+    "percentile": 0.84439975292,
+    "value": 2.355
+   },
+   {
+    "percentile": 0.8495016012599999,
+    "value": 2.365
+   },
+   {
+    "percentile": 0.8546034496200001,
+    "value": 2.375
+   },
+   {
+    "percentile": 0.85970529796,
+    "value": 2.385
+   },
+   {
+    "percentile": 0.8648071463000001,
+    "value": 2.395
+   },
+   {
+    "percentile": 0.86990899466,
+    "value": 2.4050000000000002
+   },
+   {
+    "percentile": 0.8750108430000001,
+    "value": 2.415
+   },
+   {
+    "percentile": 0.8789642469000001,
+    "value": 2.425
+   },
+   {
+    "percentile": 0.8817692063399999,
+    "value": 2.4349999999999996
+   },
+   {
+    "percentile": 0.8845741657999999,
+    "value": 2.4450000000000003
+   },
+   {
+    "percentile": 0.8873791252599998,
+    "value": 2.455
+   },
+   {
+    "percentile": 0.8901840847399999,
+    "value": 2.465
+   },
+   {
+    "percentile": 0.8929890441600001,
+    "value": 2.4749999999999996
+   },
+   {
+    "percentile": 0.8957940036400001,
+    "value": 2.4850000000000003
+   },
+   {
+    "percentile": 0.8985989630999999,
+    "value": 2.495
+   },
+   {
+    "percentile": 0.9009528554399999,
+    "value": 2.505
+   },
+   {
+    "percentile": 0.9028556806799999,
+    "value": 2.5149999999999997
+   },
+   {
+    "percentile": 0.90427918512,
+    "value": 2.525
+   },
+   {
+    "percentile": 0.9052233687800001,
+    "value": 2.535
+   },
+   {
+    "percentile": 0.90616755242,
+    "value": 2.545
+   },
+   {
+    "percentile": 0.9071117360799998,
+    "value": 2.5549999999999997
+   },
+   {
+    "percentile": 0.90805591968,
+    "value": 2.565
+   },
+   {
+    "percentile": 0.90900010336,
+    "value": 2.575
+   },
+   {
+    "percentile": 0.9099442869800001,
+    "value": 2.585
+   },
+   {
+    "percentile": 0.9108884706400001,
+    "value": 2.5949999999999998
+   },
+   {
+    "percentile": 0.91183265426,
+    "value": 2.605
+   },
+   {
+    "percentile": 0.9127768379199999,
+    "value": 2.6149999999999998
+   },
+   {
+    "percentile": 0.91372102156,
+    "value": 2.625
+   },
+   {
+    "percentile": 0.91466520522,
+    "value": 2.635
+   },
+   {
+    "percentile": 0.9156093888400001,
+    "value": 2.645
+   },
+   {
+    "percentile": 0.91655357248,
+    "value": 2.655
+   },
+   {
+    "percentile": 0.9174977561400001,
+    "value": 2.665
+   },
+   {
+    "percentile": 0.9184419397799999,
+    "value": 2.675
+   },
+   {
+    "percentile": 0.9193861234,
+    "value": 2.685
+   },
+   {
+    "percentile": 0.9203303070599999,
+    "value": 2.695
+   },
+   {
+    "percentile": 0.9212744906999999,
+    "value": 2.705
+   },
+   {
+    "percentile": 0.92221867434,
+    "value": 2.715
+   },
+   {
+    "percentile": 0.9231628580199999,
+    "value": 2.7249999999999996
+   },
+   {
+    "percentile": 0.9241070416199999,
+    "value": 2.735
+   },
+   {
+    "percentile": 0.92505122526,
+    "value": 2.745
+   },
+   {
+    "percentile": 0.9259954089399999,
+    "value": 2.755
+   },
+   {
+    "percentile": 0.9269395925799999,
+    "value": 2.7649999999999997
+   },
+   {
+    "percentile": 0.9278837762000001,
+    "value": 2.775
+   },
+   {
+    "percentile": 0.9288279598400001,
+    "value": 2.785
+   },
+   {
+    "percentile": 0.9297721434999999,
+    "value": 2.795
+   },
+   {
+    "percentile": 0.9307163271400001,
+    "value": 2.8049999999999997
+   },
+   {
+    "percentile": 0.9316605107799999,
+    "value": 2.815
+   },
+   {
+    "percentile": 0.9326046943999999,
+    "value": 2.825
+   },
+   {
+    "percentile": 0.9335488780600001,
+    "value": 2.835
+   },
+   {
+    "percentile": 0.9344930617200001,
+    "value": 2.8449999999999998
+   },
+   {
+    "percentile": 0.93543724538,
+    "value": 2.8549999999999995
+   },
+   {
+    "percentile": 0.9363814289599999,
+    "value": 2.865
+   },
+   {
+    "percentile": 0.9373256126399999,
+    "value": 2.875
+   },
+   {
+    "percentile": 0.9382697963,
+    "value": 2.885
+   },
+   {
+    "percentile": 0.9392139799400001,
+    "value": 2.8949999999999996
+   },
+   {
+    "percentile": 0.9401581635599999,
+    "value": 2.905
+   },
+   {
+    "percentile": 0.9411023472,
+    "value": 2.915
+   },
+   {
+    "percentile": 0.9420465308600001,
+    "value": 2.925
+   },
+   {
+    "percentile": 0.9429907145199999,
+    "value": 2.9349999999999996
+   },
+   {
+    "percentile": 0.94393489812,
+    "value": 2.945
+   },
+   {
+    "percentile": 0.9448790817600001,
+    "value": 2.955
+   },
+   {
+    "percentile": 0.9458232654400002,
+    "value": 2.965
+   },
+   {
+    "percentile": 0.94676744908,
+    "value": 2.9749999999999996
+   },
+   {
+    "percentile": 0.9477116326800001,
+    "value": 2.985
+   },
+   {
+    "percentile": 0.94865581634,
+    "value": 2.995
+   },
+   {
+    "percentile": 0.9496,
+    "value": 3.005
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 1.2950000000000002,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 3.005,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.052129,
+  0.053463,
+  0.054797,
+  0.05613,
+  0.057464,
+  0.058798,
+  0.060132,
+  0.061466,
+  0.0628,
+  0.064133,
+  0.065467,
+  0.066801,
+  0.068135,
+  0.069469,
+  0.070802,
+  0.072136,
+  0.07347,
+  0.074804,
+  0.076138,
+  0.077471,
+  0.078805,
+  0.080139,
+  0.081473,
+  0.082807,
+  0.084141,
+  0.085474,
+  0.086808,
+  0.088142,
+  0.089476,
+  0.09081,
+  0.092143,
+  0.093477,
+  0.094811,
+  0.096145,
+  0.097479,
+  0.099426,
+  0.101987,
+  0.104547,
+  0.107957,
+  0.112216,
+  0.116476,
+  0.120735,
+  0.126965,
+  0.135166,
+  0.143367,
+  0.151567,
+  0.159768,
+  0.167969,
+  0.176747,
+  0.186104,
+  0.19546,
+  0.204816,
+  0.214172,
+  0.223529,
+  0.233466,
+  0.244851,
+  0.257103,
+  0.269355,
+  0.281607,
+  0.293859,
+  0.306111,
+  0.318363,
+  0.330615,
+  0.342867,
+  0.355673,
+  0.369035,
+  0.382706,
+  0.396687,
+  0.4109,
+  0.425346,
+  0.439792,
+  0.454644,
+  0.470257,
+  0.486223,
+  0.502189,
+  0.517682,
+  0.532701,
+  0.547721,
+  0.56274,
+  0.57776,
+  0.592054,
+  0.605625,
+  0.619195,
+  0.632166,
+  0.644537,
+  0.656383,
+  0.667703,
+  0.679024,
+  0.690344,
+  0.701664,
+  0.71238,
+  0.722492,
+  0.732604,
+  0.742715,
+  0.752827,
+  0.762939,
+  0.77305,
+  0.782167,
+  0.790288,
+  0.798409,
+  0.80653,
+  0.814651,
+  0.822287,
+  0.829438,
+  0.835965,
+  0.841466,
+  0.846565,
+  0.851664,
+  0.856763,
+  0.861862,
+  0.866961,
+  0.87206,
+  0.876025,
+  0.878855,
+  0.881684,
+  0.884514,
+  0.887344,
+  0.890174,
+  0.893004,
+  0.895833,
+  0.898217,
+  0.900156,
+  0.901621,
+  0.902612,
+  0.903603,
+  0.904595,
+  0.905586,
+  0.906577,
+  0.907569,
+  0.90856,
+  0.909551,
+  0.910543,
+  0.911534,
+  0.912525,
+  0.913517,
+  0.914508,
+  0.915499,
+  0.916491,
+  0.917482,
+  0.918473,
+  0.919465,
+  0.920456,
+  0.921447,
+  0.922439,
+  0.92343,
+  0.924421,
+  0.925413,
+  0.926404,
+  0.927395,
+  0.928387,
+  0.929378,
+  0.930369,
+  0.931361,
+  0.932352,
+  0.933343,
+  0.934335,
+  0.935326,
+  0.936317,
+  0.937309,
+  0.9383,
+  0.939291,
+  0.940283,
+  0.941274,
+  0.942265,
+  0.943257,
+  0.944248,
+  0.945239,
+  0.946231,
+  0.947222,
+  0.948213,
+  0.949205
+ ],
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47096,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.05185,
+    0.0533,
+    0.05475,
+    0.0562,
+    0.05765,
+    0.0591,
+    0.06055,
+    0.062,
+    0.06345,
+    0.0649,
+    0.06635,
+    0.0678,
+    0.06925,
+    0.0707,
+    0.07215,
+    0.0736,
+    0.07505,
+    0.076501,
+    0.077951,
+    0.079401,
+    0.080851,
+    0.082301,
+    0.083751,
+    0.085201,
+    0.086651,
+    0.088101,
+    0.089551,
+    0.091001,
+    0.092451,
+    0.093901,
+    0.095351,
+    0.096801,
+    0.098251,
+    0.099701,
+    0.101151,
+    0.105705,
+    0.113364,
+    0.121022,
+    0.128681,
+    0.136339,
+    0.143998,
+    0.151656,
+    0.159315,
+    0.166973,
+    0.174632,
+    0.18229,
+    0.189949,
+    0.197607,
+    0.207277,
+    0.218959,
+    0.230641,
+    0.242323,
+    0.254005,
+    0.265687,
+    0.277369,
+    0.289051,
+    0.300733,
+    0.312415,
+    0.324097,
+    0.335779,
+    0.347461,
+    0.359143,
+    0.370825,
+    0.382507,
+    0.394189,
+    0.408293,
+    0.424818,
+    0.441343,
+    0.457868,
+    0.474394,
+    0.490919,
+    0.507444,
+    0.523969,
+    0.540494,
+    0.557019,
+    0.573544,
+    0.59007,
+    0.604948,
+    0.61818,
+    0.631412,
+    0.644644,
+    0.657875,
+    0.671107,
+    0.684339,
+    0.697571,
+    0.710803,
+    0.724034,
+    0.737266,
+    0.750498,
+    0.76373,
+    0.776962,
+    0.790193,
+    0.800639,
+    0.808297,
+    0.815956,
+    0.823614,
+    0.831273,
+    0.838931,
+    0.846589,
+    0.854248,
+    0.861906,
+    0.869565,
+    0.877223,
+    0.884882,
+    0.89254,
+    0.896776,
+    0.897589,
+    0.898401,
+    0.899214,
+    0.900027,
+    0.900839,
+    0.901652,
+    0.902465,
+    0.903277,
+    0.90409,
+    0.904903,
+    0.905715,
+    0.906528,
+    0.907341,
+    0.908153,
+    0.908966,
+    0.909779,
+    0.910591,
+    0.911404,
+    0.912217,
+    0.913029,
+    0.913842,
+    0.914655,
+    0.915468,
+    0.91628,
+    0.917093,
+    0.917906,
+    0.918718,
+    0.919531,
+    0.920344,
+    0.921156,
+    0.921969,
+    0.922782,
+    0.923594,
+    0.924407,
+    0.92522,
+    0.926032,
+    0.926845,
+    0.927658,
+    0.92847,
+    0.929283,
+    0.930096,
+    0.930908,
+    0.931721,
+    0.932534,
+    0.933346,
+    0.934159,
+    0.934972,
+    0.935784,
+    0.936597,
+    0.93741,
+    0.938223,
+    0.939035,
+    0.939848,
+    0.940661,
+    0.941473,
+    0.942286,
+    0.943099,
+    0.943911,
+    0.944724,
+    0.945537,
+    0.946349,
+    0.947162,
+    0.947975,
+    0.948787,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 172,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1.65
+     },
+     {
+      "percentile": 0.2,
+      "value": 1.78
+     },
+     {
+      "percentile": 0.4,
+      "value": 1.95
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.07
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.22
+     },
+     {
+      "percentile": 0.9,
+      "value": 2.35
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.2950000000000002,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 3.005,
+    "zero_point": null
+   },
+   "question_id": 47096,
+   "reasoning": "(a) About 10 days remain until the auction on 10 December 2026 (today is 30 November).\n\n(b) If nothing changed, the ratio would be about 2.1 to 2.2. The last two comparable auctions came in at 2.09 (15 October) and about 2.21 (19 November). The 5 November auction was about 1.9, and the 1 October lines were weaker, at roughly 1.65 to 1.75.\n\n(c) If the current trend continued, the ratio would be roughly 2.0 to 2.2. Demand has recovered from the early-autumn weakness, though that is only a short run of data.\n\n(d) I found no formal market or expert forecast. The recent range for aggregate coverage is 1.6x to 2.3x. The December auction is the last regular bond auction of the year, and the 17 December auction follows it. Year-end liquidity is often thinner, but demand for Spanish paper has been steady. The 2026 historical mean looks to be about 2.0.\n\n(e) A low outcome would follow from a large target, a line mix without a new benchmark, or a risk-off move in yields. Thin year-end dealer balance sheets could also cut demand. Any of these could push coverage to about 1.5 to 1.6.\n\n(f) A high outcome would follow from a new benchmark or a syndication-like line, a small target, or yields that look attractive after a sell-off. Strong year-end reinvestment demand could also help. Together these could push coverage to about 2.5 or above.\n\nPercentile 10: 1.65\nPercentile 20: 1.78\nPercentile 40: 1.95\nPercentile 60: 2.07\nPercentile 80: 2.22\nPercentile 90: 2.35",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051742,
+    0.053083,
+    0.054425,
+    0.055766,
+    0.057108,
+    0.05845,
+    0.059791,
+    0.061133,
+    0.062474,
+    0.063816,
+    0.065158,
+    0.066499,
+    0.067841,
+    0.069182,
+    0.070524,
+    0.071866,
+    0.073207,
+    0.074549,
+    0.07589,
+    0.077232,
+    0.078574,
+    0.079915,
+    0.081257,
+    0.082598,
+    0.08394,
+    0.085282,
+    0.086623,
+    0.087965,
+    0.089306,
+    0.090648,
+    0.091989,
+    0.093331,
+    0.094673,
+    0.096014,
+    0.097356,
+    0.098697,
+    0.100039,
+    0.101381,
+    0.107021,
+    0.116959,
+    0.126898,
+    0.136836,
+    0.146775,
+    0.156713,
+    0.166652,
+    0.17659,
+    0.186529,
+    0.196467,
+    0.20764,
+    0.220049,
+    0.232457,
+    0.244866,
+    0.257274,
+    0.269683,
+    0.282091,
+    0.2945,
+    0.306908,
+    0.319317,
+    0.331725,
+    0.344134,
+    0.356542,
+    0.368951,
+    0.381359,
+    0.393768,
+    0.408983,
+    0.427005,
+    0.445027,
+    0.463049,
+    0.481071,
+    0.499094,
+    0.517116,
+    0.535138,
+    0.55316,
+    0.571182,
+    0.589204,
+    0.604831,
+    0.618063,
+    0.631295,
+    0.644527,
+    0.657758,
+    0.67099,
+    0.684222,
+    0.697454,
+    0.710686,
+    0.723917,
+    0.737149,
+    0.750381,
+    0.763613,
+    0.776845,
+    0.790076,
+    0.80025,
+    0.807366,
+    0.814481,
+    0.821597,
+    0.828713,
+    0.835828,
+    0.842944,
+    0.85006,
+    0.857175,
+    0.864291,
+    0.871406,
+    0.878522,
+    0.885638,
+    0.892753,
+    0.896712,
+    0.897513,
+    0.898314,
+    0.899116,
+    0.899917,
+    0.900718,
+    0.90152,
+    0.902321,
+    0.903122,
+    0.903924,
+    0.904725,
+    0.905526,
+    0.906328,
+    0.907129,
+    0.90793,
+    0.908732,
+    0.909533,
+    0.910335,
+    0.911136,
+    0.911937,
+    0.912739,
+    0.91354,
+    0.914341,
+    0.915143,
+    0.915944,
+    0.916745,
+    0.917547,
+    0.918348,
+    0.919149,
+    0.919951,
+    0.920752,
+    0.921553,
+    0.922355,
+    0.923156,
+    0.923957,
+    0.924759,
+    0.92556,
+    0.926361,
+    0.927163,
+    0.927964,
+    0.928765,
+    0.929567,
+    0.930368,
+    0.931169,
+    0.931971,
+    0.932772,
+    0.933573,
+    0.934375,
+    0.935176,
+    0.935977,
+    0.936779,
+    0.93758,
+    0.938381,
+    0.939183,
+    0.939984,
+    0.940785,
+    0.941587,
+    0.942388,
+    0.943189,
+    0.943991,
+    0.944792,
+    0.945593,
+    0.946395,
+    0.947196,
+    0.947997,
+    0.948799,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 172,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1.68
+     },
+     {
+      "percentile": 0.2,
+      "value": 1.78
+     },
+     {
+      "percentile": 0.4,
+      "value": 1.94
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.05
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.2
+     },
+     {
+      "percentile": 0.9,
+      "value": 2.34
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.2950000000000002,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 3.005,
+    "zero_point": null
+   },
+   "question_id": 47096,
+   "reasoning": "(a) About 10 days remain until the auction on 10 December 2026. The results are published the same morning.\n\n(b) If nothing changed, the ratio would be about 2.1. That is the average of the last two readings, 2.09 on 15 October and about 2.21 on 19 November. The 5 November reading was about 1.91.\n\n(c) If the current trend continued, the ratio would be about 2.0 to 2.2. The 2026 range for aggregate coverage has been roughly 1.87 to 2.2. December auctions are often smaller, with year-end thin liquidity. Smaller targets with solid demand can push coverage higher. The December 2025 comparable was about 1.9 to 2.0, and the 11 December 2025 auction was cancelled. If the 10 December 2026 auction is cancelled, the question is annulled, which does not affect my distribution.\n\n(d) I found no market or expert forecasts for this specific figure. Recent auctions show decent demand, and the base rate centers near 2.0. Yields are high, which attracts demand. Easing inflation may help sentiment.\n\n(e) A low outcome would come from a weak auction with a large target and long lines, such as the 15-year and 10-year, with a less favourable secondary market or risk-off sentiment. Demand of about 8,500 against 5,000 allotted would give about 1.7. Coverage in the 1.6 to 1.7 range is plausible.\n\n(f) A high outcome would come from a new benchmark or a syndicated-like attractive line with strong year-end demand and a small target. Demand of 13,000 against 5,000 allotted would give 2.6 or more.\n\nPercentile 10: 1.68\nPercentile 20: 1.78\nPercentile 40: 1.94\nPercentile 60: 2.05\nPercentile 80: 2.2\nPercentile 90: 2.34",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05185,
+    0.0533,
+    0.05475,
+    0.0562,
+    0.05765,
+    0.0591,
+    0.06055,
+    0.062,
+    0.06345,
+    0.0649,
+    0.06635,
+    0.0678,
+    0.06925,
+    0.0707,
+    0.07215,
+    0.0736,
+    0.07505,
+    0.076501,
+    0.077951,
+    0.079401,
+    0.080851,
+    0.082301,
+    0.083751,
+    0.085201,
+    0.086651,
+    0.088101,
+    0.089551,
+    0.091001,
+    0.092451,
+    0.093901,
+    0.095351,
+    0.096801,
+    0.098251,
+    0.099701,
+    0.101151,
+    0.105705,
+    0.113364,
+    0.121022,
+    0.128681,
+    0.136339,
+    0.143998,
+    0.151656,
+    0.159315,
+    0.166973,
+    0.174632,
+    0.18229,
+    0.189949,
+    0.197607,
+    0.206954,
+    0.217991,
+    0.229027,
+    0.240063,
+    0.251099,
+    0.262136,
+    0.273172,
+    0.284208,
+    0.295244,
+    0.306281,
+    0.317317,
+    0.328353,
+    0.339389,
+    0.350426,
+    0.361462,
+    0.372498,
+    0.383535,
+    0.394571,
+    0.407175,
+    0.421348,
+    0.435521,
+    0.449694,
+    0.463866,
+    0.478039,
+    0.492212,
+    0.506385,
+    0.520557,
+    0.53473,
+    0.548903,
+    0.563076,
+    0.577248,
+    0.591421,
+    0.604349,
+    0.616031,
+    0.627713,
+    0.639395,
+    0.651077,
+    0.662759,
+    0.674441,
+    0.686123,
+    0.697805,
+    0.709487,
+    0.721169,
+    0.732851,
+    0.744533,
+    0.756215,
+    0.767897,
+    0.779579,
+    0.791261,
+    0.800424,
+    0.807069,
+    0.813715,
+    0.82036,
+    0.827005,
+    0.83365,
+    0.840295,
+    0.84694,
+    0.853585,
+    0.860231,
+    0.866876,
+    0.873521,
+    0.880166,
+    0.886811,
+    0.893456,
+    0.89723,
+    0.898133,
+    0.899036,
+    0.899939,
+    0.900842,
+    0.901745,
+    0.902648,
+    0.903551,
+    0.904454,
+    0.905357,
+    0.90626,
+    0.907163,
+    0.908065,
+    0.908968,
+    0.909871,
+    0.910774,
+    0.911677,
+    0.91258,
+    0.913483,
+    0.914386,
+    0.915289,
+    0.916192,
+    0.917095,
+    0.917998,
+    0.918901,
+    0.919804,
+    0.920706,
+    0.921609,
+    0.922512,
+    0.923415,
+    0.924318,
+    0.925221,
+    0.926124,
+    0.927027,
+    0.92793,
+    0.928833,
+    0.929736,
+    0.930639,
+    0.931542,
+    0.932444,
+    0.933347,
+    0.93425,
+    0.935153,
+    0.936056,
+    0.936959,
+    0.937862,
+    0.938765,
+    0.939668,
+    0.940571,
+    0.941474,
+    0.942377,
+    0.94328,
+    0.944182,
+    0.945085,
+    0.945988,
+    0.946891,
+    0.947794,
+    0.948697,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 172,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1.65
+     },
+     {
+      "percentile": 0.2,
+      "value": 1.78
+     },
+     {
+      "percentile": 0.4,
+      "value": 1.96
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.1
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.27
+     },
+     {
+      "percentile": 0.9,
+      "value": 2.42
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.2950000000000002,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 3.005,
+    "zero_point": null
+   },
+   "question_id": 47096,
+   "reasoning": "(a) About 10 days remain until the result is known (today is 30 Nov 2026; the auction is on 10 Dec 2026).\n\n(b) If nothing changed, the outcome would be about 2.1. The last two comparable auctions were 2.09 on 15 October and about 2.21 on 19 November. The 5 November auction came in near 1.91.\n\n(c) If the current trend continued, the ratio would be about 2.0\u20132.2. Recent 2026 aggregates range from about 1.87 to 2.2.\n\n(d) I found no expert or market forecasts. The base rate for Spanish bond auctions is about 1.8\u20132.3.\n\nTwo risks look different from the usual ones:\n- **December seasonality:** The first-December-auction coverage in 2025 was about 1.9\u20132.0, and December liquidity is thinner. Spain did cancel a December auction in 2025, which would annul the question, but the calendar lists 10 December as a bond date. In a cancelled case the question would not resolve, so I ignore it.\n- **Line mix:** New benchmarks draw extra demand. The 10 December auction may carry a smaller target and fewer lines. Smaller auctions with fewer lines tend to show a slightly higher or more variable ratio.\n\n(e) A low outcome of about 1.6 would come from a bond market sell-off, such as inflation at 4% prompting ECB hike fears, together with weak year-end dealer balance sheets and long-dated lines on offer.\n\n(f) A high outcome of about 2.8 would come from a small target, a new benchmark or syndication-like demand, and strong investor demand at yields near 3.5\u20133.9%.\n\nMedian is about 2.05, with a modest right skew from the 19 November reading.\n\nPercentile 10: 1.65\nPercentile 20: 1.78\nPercentile 40: 1.96\nPercentile 60: 2.1\nPercentile 80: 2.27\nPercentile 90: 2.42",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051621,
+    0.052842,
+    0.054062,
+    0.055283,
+    0.056504,
+    0.057725,
+    0.058946,
+    0.060167,
+    0.061387,
+    0.062608,
+    0.063829,
+    0.06505,
+    0.066271,
+    0.067492,
+    0.068712,
+    0.069933,
+    0.071154,
+    0.072375,
+    0.073596,
+    0.074817,
+    0.076037,
+    0.077258,
+    0.078479,
+    0.0797,
+    0.080921,
+    0.082142,
+    0.083362,
+    0.084583,
+    0.085804,
+    0.087025,
+    0.088246,
+    0.089467,
+    0.090687,
+    0.091908,
+    0.093129,
+    0.09435,
+    0.095571,
+    0.096792,
+    0.098012,
+    0.099233,
+    0.100454,
+    0.101675,
+    0.106115,
+    0.113773,
+    0.121432,
+    0.12909,
+    0.136749,
+    0.144407,
+    0.152065,
+    0.159724,
+    0.167382,
+    0.175041,
+    0.182699,
+    0.190358,
+    0.198016,
+    0.207687,
+    0.219369,
+    0.231051,
+    0.242733,
+    0.254415,
+    0.266097,
+    0.277779,
+    0.289461,
+    0.301143,
+    0.312825,
+    0.324507,
+    0.336189,
+    0.347871,
+    0.359553,
+    0.371235,
+    0.382917,
+    0.394599,
+    0.408069,
+    0.423327,
+    0.438586,
+    0.453844,
+    0.469103,
+    0.484361,
+    0.49962,
+    0.514878,
+    0.530137,
+    0.545395,
+    0.560654,
+    0.575912,
+    0.591171,
+    0.603769,
+    0.613708,
+    0.623646,
+    0.633585,
+    0.643523,
+    0.653462,
+    0.6634,
+    0.673339,
+    0.683277,
+    0.693216,
+    0.703154,
+    0.713093,
+    0.723031,
+    0.732969,
+    0.742908,
+    0.752846,
+    0.762785,
+    0.772723,
+    0.782662,
+    0.7926,
+    0.800505,
+    0.806375,
+    0.812245,
+    0.818115,
+    0.823986,
+    0.829856,
+    0.835726,
+    0.841596,
+    0.847467,
+    0.853337,
+    0.859207,
+    0.865077,
+    0.870948,
+    0.876818,
+    0.882688,
+    0.888558,
+    0.894429,
+    0.897902,
+    0.898979,
+    0.900056,
+    0.901133,
+    0.90221,
+    0.903287,
+    0.904364,
+    0.905442,
+    0.906519,
+    0.907596,
+    0.908673,
+    0.90975,
+    0.910827,
+    0.911904,
+    0.912981,
+    0.914058,
+    0.915135,
+    0.916212,
+    0.917289,
+    0.918366,
+    0.919443,
+    0.92052,
+    0.921597,
+    0.922674,
+    0.923751,
+    0.924828,
+    0.925905,
+    0.926982,
+    0.928059,
+    0.929136,
+    0.930213,
+    0.93129,
+    0.932367,
+    0.933444,
+    0.934521,
+    0.935599,
+    0.936676,
+    0.937753,
+    0.93883,
+    0.939907,
+    0.940984,
+    0.942061,
+    0.943138,
+    0.944215,
+    0.945292,
+    0.946369,
+    0.947446,
+    0.948523,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 172,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1.72
+     },
+     {
+      "percentile": 0.2,
+      "value": 1.85
+     },
+     {
+      "percentile": 0.4,
+      "value": 2.02
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.15
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.35
+     },
+     {
+      "percentile": 0.9,
+      "value": 2.52
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.2950000000000002,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 3.005,
+    "zero_point": null
+   },
+   "question_id": 47096,
+   "reasoning": "(a) **Time left:** The auction is on Thursday 10 December 2026, about 10 days from now. Results are published that same morning. The line list should be announced around 4 December.\n\n(b) **If nothing changed:** The most recent auction (19 November) ran at about 2.2x. Recent nominal-only readings sit around 1.9x\u20132.2x, so the \"no change\" value is about 2.1.\n\n(c) **If the current trend continued:** Coverage has rebounded from the early-autumn weakness: about 1.9x on 5 November and about 2.2x on 19 November. December auctions are often smaller because the funding programme is nearly complete, and a smaller offering tends to lift the ratio. That points to about 2.1\u20132.3.\n\n(d) **Experts and markets:** No forecasts exist for this auction. Spanish bond auctions are typically covered about 1.8\u20132.5x. Demand looks healthy, and the 5-year line drew about 2.6x in November. December 2025 came in around 1.9\u20132.0x.\n\n(e) **Low-outcome scenario:** Long-dated lines are offered into year-end with thin dealer balance sheets. Inflation surprises or rising yields push demand down. Aggregate coverage could then fall to about 1.6\u20131.7x.\n\n(f) **High-outcome scenario:** The Treasury sells a small, reduced year-end amount, perhaps with a short Bono or an off-the-run line in demand. Requests stay near \u20ac10bn against an allotment of only about \u20ac3.5\u20134bn, giving 2.6\u20133.0x.\n\nPercentile 10: 1.72\nPercentile 20: 1.85\nPercentile 40: 2.02\nPercentile 60: 2.15\nPercentile 80: 2.35\nPercentile 90: 2.52",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051621,
+    0.052842,
+    0.054062,
+    0.055283,
+    0.056504,
+    0.057725,
+    0.058946,
+    0.060167,
+    0.061387,
+    0.062608,
+    0.063829,
+    0.06505,
+    0.066271,
+    0.067492,
+    0.068712,
+    0.069933,
+    0.071154,
+    0.072375,
+    0.073596,
+    0.074817,
+    0.076037,
+    0.077258,
+    0.078479,
+    0.0797,
+    0.080921,
+    0.082142,
+    0.083362,
+    0.084583,
+    0.085804,
+    0.087025,
+    0.088246,
+    0.089467,
+    0.090687,
+    0.091908,
+    0.093129,
+    0.09435,
+    0.095571,
+    0.096792,
+    0.098012,
+    0.099233,
+    0.100454,
+    0.101675,
+    0.106431,
+    0.114723,
+    0.123015,
+    0.131307,
+    0.139599,
+    0.14789,
+    0.156182,
+    0.164474,
+    0.172766,
+    0.181058,
+    0.189349,
+    0.197641,
+    0.208874,
+    0.223046,
+    0.237219,
+    0.251392,
+    0.265565,
+    0.279737,
+    0.29391,
+    0.308083,
+    0.322256,
+    0.336428,
+    0.350601,
+    0.364774,
+    0.378947,
+    0.393119,
+    0.408468,
+    0.424994,
+    0.441519,
+    0.458044,
+    0.474569,
+    0.491094,
+    0.507619,
+    0.524144,
+    0.54067,
+    0.557195,
+    0.57372,
+    0.590245,
+    0.604349,
+    0.616031,
+    0.627713,
+    0.639395,
+    0.651077,
+    0.662759,
+    0.674441,
+    0.686123,
+    0.697805,
+    0.709487,
+    0.721169,
+    0.732851,
+    0.744533,
+    0.756215,
+    0.767897,
+    0.779579,
+    0.791261,
+    0.800424,
+    0.807069,
+    0.813715,
+    0.82036,
+    0.827005,
+    0.83365,
+    0.840295,
+    0.84694,
+    0.853585,
+    0.860231,
+    0.866876,
+    0.873521,
+    0.880166,
+    0.886811,
+    0.893456,
+    0.89723,
+    0.898133,
+    0.899036,
+    0.899939,
+    0.900842,
+    0.901745,
+    0.902648,
+    0.903551,
+    0.904454,
+    0.905357,
+    0.90626,
+    0.907163,
+    0.908065,
+    0.908968,
+    0.909871,
+    0.910774,
+    0.911677,
+    0.91258,
+    0.913483,
+    0.914386,
+    0.915289,
+    0.916192,
+    0.917095,
+    0.917998,
+    0.918901,
+    0.919804,
+    0.920706,
+    0.921609,
+    0.922512,
+    0.923415,
+    0.924318,
+    0.925221,
+    0.926124,
+    0.927027,
+    0.92793,
+    0.928833,
+    0.929736,
+    0.930639,
+    0.931542,
+    0.932444,
+    0.933347,
+    0.93425,
+    0.935153,
+    0.936056,
+    0.936959,
+    0.937862,
+    0.938765,
+    0.939668,
+    0.940571,
+    0.941474,
+    0.942377,
+    0.94328,
+    0.944182,
+    0.945085,
+    0.945988,
+    0.946891,
+    0.947794,
+    0.948697,
+    0.9496
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 172,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1.72
+     },
+     {
+      "percentile": 0.2,
+      "value": 1.84
+     },
+     {
+      "percentile": 0.4,
+      "value": 1.98
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.1
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.27
+     },
+     {
+      "percentile": 0.9,
+      "value": 2.42
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.2950000000000002,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 3.005,
+    "zero_point": null
+   },
+   "question_id": 47096,
+   "reasoning": "(a) **Time left:** The auction is on 10 December 2026, 10 days from now. Results are published the same morning, so the outcome will be known on 10 December.\n\n(b) **Outcome if nothing changed:** The recent nominal aggregates are about 2.09 (15 October), about 1.91 (5 November, excluding the \u20aci line) and about 2.21 (19 November). These point to roughly 2.0\u20132.1.\n\n(c) **Outcome if the current trend continued:** Demand recovered into late November, and the 5-year line drew about 2.6x on 19 November. December auctions are often smaller because the Treasury has largely completed its annual programme. A smaller allotment tends to raise coverage, which suggests about 2.1\u20132.2.\n\n(d) **Expectations of experts and markets:** There is no published consensus. Dealers generally expect solid but unspectacular year-end demand. The only December comparable, 4 December 2025, came in at about 1.88\u20131.99x.\n\n(e) **Low-outcome scenario:** Year-end balance-sheet constraints, a sell-off in yields after the inflation data, or long-dated lines (15- or 30-year) with thin demand could push the aggregate down to about 1.6\u20131.7.\n\n(f) **High-outcome scenario:** A small target (for example \u20ac3\u20134bn), short lines or a new benchmark, plus reinvestment of coupon and redemption flows, could push coverage to 2.5 or more.\n\nThe 2025 precedent of a cancelled December auction does not affect the forecast, because cancellation would annul the question.\n\nPercentile 10: 1.72\nPercentile 20: 1.84\nPercentile 40: 1.98\nPercentile 60: 2.10\nPercentile 80: 2.27\nPercentile 90: 2.42",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051621,
+    0.052842,
+    0.054062,
+    0.055283,
+    0.056504,
+    0.057725,
+    0.058946,
+    0.060167,
+    0.061387,
+    0.062608,
+    0.063829,
+    0.06505,
+    0.066271,
+    0.067492,
+    0.068712,
+    0.069933,
+    0.071154,
+    0.072375,
+    0.073596,
+    0.074817,
+    0.076037,
+    0.077258,
+    0.078479,
+    0.0797,
+    0.080921,
+    0.082142,
+    0.083362,
+    0.084583,
+    0.085804,
+    0.087025,
+    0.088246,
+    0.089467,
+    0.090687,
+    0.091908,
+    0.093129,
+    0.09435,
+    0.095571,
+    0.096792,
+    0.098012,
+    0.099233,
+    0.100454,
+    0.101675,
+    0.106115,
+    0.113773,
+    0.121432,
+    0.12909,
+    0.136749,
+    0.144407,
+    0.152065,
+    0.159724,
+    0.167382,
+    0.175041,
+    0.182699,
+    0.190358,
+    0.198016,
+    0.20805,
+    0.220458,
+    0.232867,
+    0.245275,
+    0.257684,
+    0.270092,
+    0.282501,
+    0.294909,
+    0.307318,
+    0.319726,
+    0.332135,
+    0.344543,
+    0.356952,
+    0.36936,
+    0.381769,
+    0.394177,
+    0.408644,
+    0.425169,
+    0.441694,
+    0.458219,
+    0.474744,
+    0.49127,
+    0.507795,
+    0.52432,
+    0.540845,
+    0.55737,
+    0.573895,
+    0.59042,
+    0.603912,
+    0.614371,
+    0.624829,
+    0.635288,
+    0.645746,
+    0.656205,
+    0.666663,
+    0.677122,
+    0.68758,
+    0.698039,
+    0.708497,
+    0.718956,
+    0.729414,
+    0.739873,
+    0.750331,
+    0.760789,
+    0.771248,
+    0.781706,
+    0.792165,
+    0.800168,
+    0.805715,
+    0.811263,
+    0.81681,
+    0.822357,
+    0.827905,
+    0.833452,
+    0.838999,
+    0.844547,
+    0.850094,
+    0.855642,
+    0.861189,
+    0.866736,
+    0.872284,
+    0.877831,
+    0.883378,
+    0.888926,
+    0.894473,
+    0.897765,
+    0.898802,
+    0.899839,
+    0.900875,
+    0.901912,
+    0.902949,
+    0.903985,
+    0.905022,
+    0.906059,
+    0.907095,
+    0.908132,
+    0.909169,
+    0.910206,
+    0.911242,
+    0.912279,
+    0.913316,
+    0.914352,
+    0.915389,
+    0.916426,
+    0.917462,
+    0.918499,
+    0.919536,
+    0.920572,
+    0.921609,
+    0.922646,
+    0.923683,
+    0.924719,
+    0.925756,
+    0.926793,
+    0.927829,
+    0.928866,
+    0.929903,
+    0.930939,
+    0.931976,
+    0.933013,
+    0.93405,
+    0.935086,
+    0.936123,
+    0.93716,
+    0.938196,
+    0.939233,
+    0.94027,
+    0.941306,
+    0.942343,
+    0.94338,
+    0.944417,
+    0.945453,
+    0.94649,
+    0.947527,
+    0.948563,
+    0.9496
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 172,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1.72
+     },
+     {
+      "percentile": 0.2,
+      "value": 1.85
+     },
+     {
+      "percentile": 0.4,
+      "value": 2.01
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.13
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.32
+     },
+     {
+      "percentile": 0.9,
+      "value": 2.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.2950000000000002,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 3.005,
+    "zero_point": null
+   },
+   "question_id": 47096,
+   "reasoning": "**(a) Time left:** The auction is on 10 December 2026, about 10 days away. Results come out the same morning. The line list should be announced around 4 December.\n\n**(b) If nothing changed:** Recent first-round, nominal-only aggregates were about 1.91 (5 Nov), 2.09 (15 Oct) and about 2.21 (19 Nov). Taking the latest reading or a recent average gives roughly 2.0\u20132.2.\n\n**(c) If the current trend continued:** Demand rose into late November: the 19 November auction was covered about 2.2x, with the 5-year line about 2.6x. December auctions also tend to be smaller because the annual funding plan is nearly done. A smaller allotment usually lifts coverage. Together these point to about 2.1\u20132.3.\n\n**(d) Expectations of experts and markets:** Spanish auctions are routinely covered about 1.8\u20132.3x. The only December comparable found (4 December 2025) was about 1.9\u20132.0x on a small size. Inflation is falling and yields are above 3.4%, which is attractive to buyers. Year-end balance-sheet limits for dealers work the other way.\n\n**(e) Low-outcome scenario:** A risk-off move or an inflation or ECB surprise pushes yields up, or the Treasury offers only old, long-dated lines with no new benchmark. Dealers' year-end balance-sheet limits then keep bids thin, and coverage falls to about 1.5\u20131.7x.\n\n**(f) High-outcome scenario:** The Treasury offers a small amount (say \u20ac3\u20134bn) and includes a short Bono or a new benchmark line. Investors want to lock in yields above 3.5% before the year turns, and coverage reaches about 2.6\u20133.0x.\n\nCancellation, which happened in December 2025, would annul the question, so it does not affect the forecast. I centre the forecast at about 2.1, slightly above the recent range to allow for the smaller December size, and keep the 10\u201390 band wide.\n\nPercentile 10: 1.72\nPercentile 20: 1.85\nPercentile 40: 2.01\nPercentile 60: 2.13\nPercentile 80: 2.32\nPercentile 90: 2.5",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: Spain Bonos y Obligaciones auction, 10 December 2026**\n\n**Scheduled event**\n- The BOE calendar lists 10.12.2026 as an ordinary bond and obligation auction date, with the 15.12.2026 issue date. The BOE calendar was published by Resoluci\u00f3n de 14 de enero de 2026 and covers the 2026 year and January 2027. The Tesoro's English calendar shows the same 10 December auction date. (Sources: BOE-A-2026-929; tesoro.es calendar.)\n- A December press item also says the calendar includes bond and obligation issues on 10 and 17 December. (eldiario.es)\n- I did not find the line list, the target amount, or the announcement for 10 December. Recent Thursday auctions were pre-announced about three days ahead, so an announcement may come around 3\u20137 December.\n\n**Recent results and figures**\n- **5 November 2026:** The Tesoro raised 5.892,1 millones de euros adjudicados en obligaciones del Estado. Four lines were sold, including an inflation-linked line. The press reported a ratio of about 1.92x on total allotment (including the \u20aci line). From the BOE and press figures, I calculated the nominal-only ratio excluding \u20aci: requested about \u20ac10,443m (3.10% 2030 obligaci\u00f3n \u20ac3,244m + 10-year \u20ac4,343m + 15-year \u20ac2,856m) and allotted about \u20ac5,466m, giving roughly 1.91. The 15-year allotment was derived by subtraction, so treat the 1.91 as my estimate. (BOE-A-2026-24268; merca2.es)\n- **19 November 2026:** The last auction of the month was bonds and obligations, with a target of \u20ac4,500\u20135,500m. I did not find the result.\n- **15 October 2026:** The BOE shows the 3-year bond requested 4.956,694 millones de euros. The 15-year (3.55% 2033) obligaci\u00f3n requested \u20ac2,860.6m and was allotted \u20ac1,194.5m, which is about 2.4x on that line. I did not find the full-day total. (BOE-A-2026-22603)\n- **Earlier 2026 auctions with computed ratios:**\n  - 8 January (first auction of 2026): ratio of 2,06 veces reported.\n  - 18 June: demand of about \u20ac10,941m against \u20ac5,832m allotted, roughly 1.87x. (cambioslegales.es)\n  - Another 2026 auction (date not confirmed): \u20ac12,530m requested against \u20ac6,652m allotted, roughly 1.88x. (estrategiasdeinversion.com)\n  - Another auction (date not confirmed, probably late summer): demand above \u20ac13,800m against \u20ac6,273m allotted, roughly 2.2x. (elboletin.com)\n- **Program context:** The Tesoro plans \u20ac55,000m of net issuance in 2026, with \u20ac50,000m for medium- and long-term debt. (Forbes Espa\u00f1a; Ministry figures)\n\n**Base rate**\n- Based on the figures I could compute, the all-line nominal ratio in 2026 has ranged from roughly 1.9x to 2.2x, with a first-auction high near 2.06x. I found no 2025 December figure, so I cannot confirm the year-end seasonal pattern.\n- Early-2026 and mid-2026 readings were a bit below 2x in some cases, and the 5 November reading sat near 1.9x.\n\n**Resolution if nothing changes**\n- The question resolves to total requested nominal divided by total allotted nominal across all non-\u20aci bond and obligation lines on 10 December, excluding second-round allotments. Based on the 5 November pattern, this would likely be near 1.9x, and the 2026 range suggests roughly 1.8x\u20132.2x. I could not verify the 10 December line mix, the size of the target, or whether the auction will include a \u20aci line, which is excluded anyway.\n\n**Not found**\n- The 10 December line list, target amount, and any announcement\n- The 19 November results\n- A full, nominal-only set of 2026 ratios for each auction\n- December 2025 comparables\n\n---\n## Second research pass (base rate, primary source, the case against)\n**New since the first rundown**\n- **19 Nov 2026 result:** El Tesoro ha adjudicado este jueves 5.432,8 millones de euros in bonos and obligaciones. The 5-year bono drew 1.444,033 millones allotted against una demanda de 3.739,111 millones, about 2.59x. Total demand was roz\u00f3 los 12.000 millones de euros, so the total ratio is roughly 2.2x. That is my estimate from \"nearly\", not a published figure. This closes the first rundown's 19 Nov gap, and the reading sits above its ~1.9x anchor.\n\n**Base rate**\n- The only December comparable I found is 4 Dec 2025. El Tesoro P\u00fablico espa\u00f1ol ha colocado este jueves 3.360,777 millones de euros, against 6.680,842 millones de euros of demand, about 1.99x total. The 5-year line's published ratio was 1.97. My subtraction of the \u20aci line from press totals gives about 1.88x nominal-only. Treat that as approximate.\n- 2026 readings I hold: 5 Nov at about 1.92x (cerca de 1,92 veces sobre el total adjudicado) and 19 Nov at about 2.2x. Two readings two weeks apart differ by roughly 0.3x. I found no multi-year count.\n\n**Primary source**\n- I did not retrieve the Tesoro results pages directly. The 19 Nov figures come from press reports. No 10 Dec announcement or line list has surfaced. The 19 Nov lines were pre-announced by a Dep\u00f3sito previo notice dated 13 Nov, six days ahead, so a 10 Dec notice would normally come around 4 Dec.\n\n**Strongest evidence against the outcome**\n- **Against the auction happening at all:** la planificada para el d\u00eda 11 de diciembre \u2013de bonos y obligaciones del Estado\u2013 se ha cancelado como es habitual este mes. A December bond auction was cancelled in 2025. If the 10 Dec 2026 auction is cancelled, the question is annulled.\n- **Against ~1.9x:** The most recent auction read about 2.2x, and the 5-year line about 2.6x. Demand has not been weakening.\n\n**Effectively decided?** No. The 10 Dec date appears in the calendar, but I found no December BOE resolution or line list. The 2025 precedent is the main unresolved risk.\n\n**Not found:** the 10 Dec 2026 announcement and lines; a direct tesoro.es result for 19 Nov; any 2026 December cancellation notice; full-year 2025 ratios; December 2024 data.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-11-30T18:45:51.935066+00:00",
+ "scheduled_resolution_time": "2026-12-11T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What will be the overall bid-to-cover ratio of Spain's Bonos y Obligaciones auction on 10 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46838"
+}
