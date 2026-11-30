@@ -1,0 +1,612 @@
+{
+ "accessed_at": "2026-11-30T20:32:15.123699+00:00",
+ "close_time": "2026-11-30T23:31:19+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.210878,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.075508,
+   "in": 9132,
+   "out": 1949,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001153,
+   "in": 4026,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01372,
+   "in": 3560,
+   "out": 660,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.030814,
+   "in": 9132,
+   "out": 1255,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025255,
+   "in": 38459,
+   "out": 2818,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024958,
+   "in": 28241,
+   "out": 4268,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038604,
+   "in": 4566,
+   "out": 1017,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000866,
+   "in": 2469,
+   "out": 1238,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T23:31:19+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T20:33:25.615266+00:00",
+ "num_forecasters": 0,
+ "open_time": "2026-11-30T20:31:19+00:00",
+ "post_id": 46846,
+ "prediction": {
+  "cdf_size": 9,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.6202500000000001,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.8119200000000001,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.89253,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.93546,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.96053,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.97766,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.9888300000000001,
+    "value": 6.5
+   },
+   {
+    "percentile": 1.0,
+    "value": 7.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": false,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 7.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.615298,
+  0.806301,
+  0.887355,
+  0.931105,
+  0.957175,
+  0.975383,
+  0.987692,
+  1.0
+ ],
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47104,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.62125,
+    0.7925,
+    0.87375,
+    0.925,
+    0.95625,
+    0.9775,
+    0.98875,
+    1.0
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.6262626262626264,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.7979797979797982,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.8787878787878791,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.9292929292929296,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9595959595959599,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9797979797979801,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9898989898989902,
+      "value": 6.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 7.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 7.5,
+    "zero_point": null
+   },
+   "question_id": 47104,
+   "reasoning": "(a) About 11 days remain, until 23:59 CET on 11 December 2026.\n\n(b) If nothing changed, the outcome is 0, because all seven are still listed as Centre Party members.\n\n(c) If the current trend continued, local politicians would keep leaving, but the MPs would mostly stay inside the group. Ohlsson is the likeliest to go. Her departure would need to be filed with the Riksdag and registered within the window. The trend points to 0 or 1.\n\n(d) I found no markets. Media said more departures from the Riksdag group were expected, but the reporting was about assignments and not clearly about party membership. Experts would probably expect few formal exits within 11 days, since leaving the party group is an MP's own act and the Riksdag's records lag. The seven voted against the party line, but most framed it as dissent within the party. Ohlsson, who only joined recently, is a real exit risk. \u00c5dahl and Lasses are possible.\n\n(e) Low scenario: the party leadership calms the dissent, perhaps with concessions, and the dissenters stay as loyal critics. The outcome is 0.\n\n(f) High scenario: the government takes office on 4 December, and several dissenters, perhaps Ohlsson, \u00c5dahl, Lasses and Schmidt, leave together and form a group of independents. The outcome is 4 or more.\n\nMy probabilities: 0 at about 62%, 1 at about 17%, 2 at about 8%, and the remainder spread across 3 to 7.\n\nOutcome 0: 62%\nOutcome 1: 17%\nOutcome 2: 8%\nOutcome 3: 5%\nOutcome 4: 3%\nOutcome 5: 2%\nOutcome 6: 1%\nOutcome 7: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.54575,
+    0.7252,
+    0.82545,
+    0.8861,
+    0.92695,
+    0.9579,
+    0.97895,
+    1.0
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.55,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.73,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.83,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.8899999999999999,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9299999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.96,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 6.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 7.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 7.5,
+    "zero_point": null
+   },
+   "question_id": 47104,
+   "reasoning": "(a) The outcome is known on 11 December 2026, 11 days from now.\n\n(b) If nothing changed, the outcome is 0, because all seven are still recorded as Centre Party members.\n\n(c) If the current trend continued, a few more departures would come, mostly from local politicians. Reports say further departures from the Riksdag group are expected, but the seven are only partly the likely leavers. Birgitta Ohlsson is the most likely to go, since she only joined in the summer and is reconsidering her future. Emmy Ahlstedt said she is staying. Demirok is downplaying the conflict. The others show no signs of leaving. MPs who voted no and are unhappy may stay in the group to push internal change. Alternatively, they may leave the party but stay in the group, or become independents. Leaving the party would also cost them influence and committee seats. The window is short, and the Riksdag's records update with a lag after a notification.\n\n(d) There are no markets. Media expect \"fler avhopp\", but these are mostly local. TV4 reports that the leadership expects MPs to give up their assignments, which is not the same as leaving the party.\n\n(e) Low scenario: the MPs stay, perhaps after reassurances or a settling of the dispute. They may also decide to wait until after the government takes office, or the Riksdag registers changes only later. The outcome is then 0.\n\n(f) High scenario: a coordinated exit of the dissidents, for example several of them forming an independent group or joining another party. With the Riksdag's majority this tight, that would cause a crisis. The outcome could then be 4 to 7.\n\nMy estimate is that 0 is most likely, at about 55%. Ohlsson alone leaving gives 1 at about 20%. Two or more leaving is a long tail.\n\nOutcome 0: 55%\nOutcome 1: 18%\nOutcome 2: 10%\nOutcome 3: 6%\nOutcome 4: 4%\nOutcome 5: 3%\nOutcome 6: 2%\nOutcome 7: 2%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.61505,
+    0.7846,
+    0.87495,
+    0.9257,
+    0.95665,
+    0.9777,
+    0.98885,
+    1.0
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.62,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.79,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.88,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.93,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9600000000000001,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 6.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 7.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 7.5,
+    "zero_point": null
+   },
+   "question_id": 47104,
+   "reasoning": "(a) Eleven days remain, until 23:59 CET on 11 December 2026.\n\n(b) If nothing changed, the outcome is 0, because all seven are still listed as Centre Party members.\n\n(c) If the current trend continued, a few MPs might leave. Local departures and the 155-name protest list point that way. Ohlsson said she is reconsidering her political future. She only joined C in the summer, so she is the likeliest to go. Ahlstedt has said she is staying. Demirok and the others are signalling that they remain inside the party. Most dissenting MPs stay and fight inside the group, since leaving costs them committee seats and party support. An MP who left would also have to file a request, and the Riksdag would have to record it, but that is usually fast once filed. Reports of \"further departures from the Riksdag group expected\" raise the probability above the base rate. The most likely outcome is still 0, with 1 as the next most likely.\n\n(d) There are no markets. Media expect some departures, but mostly among local politicians. TV4 reports that the party leadership expects MPs to give up their assignments, which is not the same as leaving the party.\n\n(e) Low scenario: the party leadership reconciles with the dissenters, or the MPs choose to stay and influence the government from within. Ohlsson takes a leave of absence instead of leaving. The count stays at 0.\n\n(f) High scenario: a group of dissenters, such as Ohlsson, Lasses and \u00c5dahl, leaves together and sits as independents, or forms a new group. Because every Centre seat matters, this could escalate to 3 or more. A mass exit of all seven is very unlikely.\n\nProbabilities: 0 at about 62%, 1 at about 17%, 2 at about 9%, 3 at about 5%, and the rest spread thinly over 4 to 7.\n\nOutcome 0: 62%\nOutcome 1: 17%\nOutcome 2: 9%\nOutcome 3: 5%\nOutcome 4: 3%\nOutcome 5: 2%\nOutcome 6: 1%\nOutcome 7: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.61505,
+    0.8242,
+    0.90465,
+    0.9455,
+    0.96655,
+    0.9777,
+    0.98885,
+    1.0
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.62,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.83,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.9099999999999999,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.95,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.97,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.99,
+      "value": 6.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 7.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 7.5,
+    "zero_point": null
+   },
+   "question_id": 47104,
+   "reasoning": "(a) **Time left:** About 11 days, from 30 November to 23:59 CET on 11 December 2026.\n\n(b) **If nothing changes:** 0. All seven are still listed as Centerpartiet, and no MP has filed to leave the group.\n\n(c) **If the current trend continues:** Local politicians are leaving and media expect more departures from the Riksdag group. Among the seven, though, the signals point to staying.\n- Ahlstedt has said she will not leave.\n- Demirok says all views have a place in the party.\n- Ohlsson says she needs to think about her political future, which makes her the most likely to go.\n\nLeaving also requires a formal request to Riksdagsf\u00f6rvaltningen, so there is a lag between any announcement and the record changing. The trend suggests 0, with a real chance of 1.\n\n(d) **Expert and market expectations:** There are no markets. Media say further departures from the Riksdag group are \"expected\", and TV4 says the party leadership expects some MPs to give up their assignments. That is vague and may mean committee posts rather than party membership. The base rate for mid-term exits is very low: nine during the whole 2022\u20132026 term. Dissent in a vote of this kind raises the risk for these seven considerably, though I have no past episodes to calibrate against.\n\n(e) **Low-outcome scenario:** The dissidents treat their no vote as a stand within the party and stay in the group. Any who decide to leave wait until the new year, so the count is 0.\n\n(f) **High-outcome scenario:** Once ministers are appointed around 4 December, an organised revolt follows. Ohlsson, \u00c5dahl and Lasses leave together and file with the Riksdag immediately, so the count is 3 or more.\n\nOutcome 0: 62%\nOutcome 1: 21%\nOutcome 2: 8%\nOutcome 3: 4%\nOutcome 4: 2%\nOutcome 5: 1%\nOutcome 6: 1%\nOutcome 7: 1%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.64475,
+    0.8341,
+    0.90465,
+    0.9356,
+    0.95665,
+    0.9777,
+    0.98885,
+    1.0
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.65,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.84,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.9099999999999999,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.94,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.96,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.99,
+      "value": 6.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 7.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 7.5,
+    "zero_point": null
+   },
+   "question_id": 47104,
+   "reasoning": "**(a) Time left:** About 11 days, from 30 November to 23:59 CET on 11 December 2026.\n\n**(b) If nothing changes:** 0. All seven are still recorded as Centerpartiet members.\n\n**(c) If the current trend continues:** Most likely 0, possibly 1.\n- The dissent so far has stayed inside the party group.\n- Ahlstedt has said she is not leaving.\n- Demirok says all views have a place in the party.\n- Lasses, Ohlsson and \u00c5dahl framed their no votes as taking a stand, not as an exit.\n- Ohlsson is the main risk. She joined the party only this summer, coming from the Liberals, and says she must \"think about her political future.\"\n- The local departures and media expectations of further Riksdag exits add some risk.\n- A formal request to leave the group must be filed with the Riksdag before the record changes. That filing can lag the announcement, as in the Katja Nyberg case.\n\n**(d) Expert and market expectations:** There are no markets on this. Swedish media say further departures from the Riksdag group are \"expected.\" TV4 says the party leadership expects MPs to give up assignments, which is not the same as leaving the party. Historically, Swedish MPs who dissent on confidence votes usually stay in the party. In the 2022\u20132026 term, nine MPs sat without a party designation, so departures happen but are rare.\n\n**(e) Low-outcome scenario:** The leadership offers the dissidents committee posts or a reconciliation, and all seven stay. Or one of them announces an exit but doesn't file with the Riksdag before 11 December. Either way the result is 0.\n\n**(f) High-outcome scenario:** The government's policy deals with M, KD and L move further right, perhaps including cooperation with SD. A bloc of dissidents (Ohlsson, Lasses, \u00c5dahl and others) then leaves together, either as independents or to form or join another party, and files quickly. That could produce 3 to 7.\n\nOutcome 0: 65%\nOutcome 1: 19%\nOutcome 2: 7%\nOutcome 3: 3%\nOutcome 4: 2%\nOutcome 5: 2%\nOutcome 6: 1%\nOutcome 7: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.60515,
+    0.8242,
+    0.90465,
+    0.9455,
+    0.96655,
+    0.9777,
+    0.98885,
+    1.0
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.61,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.83,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.9099999999999999,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.95,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.97,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.99,
+      "value": 6.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 7.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 7.5,
+    "zero_point": null
+   },
+   "question_id": 47104,
+   "reasoning": "**(a) Time left:** About 11 days, from 30 November to 23:59 CET on 11 December 2026.\n\n**(b) Outcome if nothing changed:** 0. All seven are still listed as Centerpartiet in the Riksdag, and no formal exit request has been reported.\n\n**(c) Outcome if the current trend continued:** Probably still 0, with some chance of 1.\n- The protests and defections so far are local and regional, not MPs.\n- The MPs' dissent has been framed as staying inside the group. Demirok says \"all views have a place,\" and Ahlstedt explicitly says she is not leaving.\n- Birgitta Ohlsson is the clearest risk. She joined the party only recently and says she must \"think about her political future.\"\n- Even if someone decides to leave, the record changes only after they formally notify the Riksdag. That lag reduces the chance of a change appearing within the window.\n\n**(d) Expert and market expectations:** There are no markets. Swedish media report that \"further departures are expected,\" and TV4 says the party leadership expects MPs to give up their assignments. That wording is ambiguous: committee assignments versus the seat or the party. Commentary leans toward some fallout, but at most one or two MPs.\n\n**(e) Unexpected low-outcome scenario:** The leadership offers concessions, such as allowing dissenting votes on specific issues. All seven stay, and any exit decisions are deferred until after the government is formed or until the new year. The result is 0.\n\n**(f) Unexpected high-outcome scenario:** The government's first decisions lean on SD, for example on migration. Ohlsson, \u00c5dahl and Lasses leave together, possibly with others in a coordinated breakaway, and file with the Riksdag quickly. The result is 3 or more.\n\nBecause the base rate of MPs leaving within 11 days is very low, but this is a genuine crisis, I put the chance of at least one change appearing in the record at roughly 35\u201340%.\n\nOutcome 0: 61%\nOutcome 1: 22%\nOutcome 2: 8%\nOutcome 3: 4%\nOutcome 4: 2%\nOutcome 5: 1%\nOutcome 6: 1%\nOutcome 7: 1%",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: Centre Party MPs who voted against Kristersson (as of 30 Nov 2026)**\n\n**Current state**\n- Seven of the Centre Party's 25 MPs voted no in the prime minister vote on Monday, 30 November, and two abstained. Sju av Centerpartiets 25 riksdagsledam\u00f6ter r\u00f6stade nej i m\u00e5ndagens statsministeromr\u00f6stning om Ulf Kristersson, medan tv\u00e5 avstod sina r\u00f6ster. The seven are Muharrem Demirok, Anna Lasses, Birgitta Ohlsson, Birte Sandberg, Caroline Schmidt, Martin \u00c5dahl and Emmy Ahlstedt. Kerstin Lundgren and Rickard Nordin abstained, so they are not in the question's group. R\u00f6stningen gav 127 ja, 158 nej och 63 avst\u00e5nd, med en ledamot fr\u00e5nvarande.\n- The Centre leadership backed Kristersson. Centerpartiet ska nu ing\u00e5 i en borgerlig minoritetsregering tillsammans med Moderaterna, Kristdemokraterna och Liberalerna.\n- Some sources give different totals for the group. One says sju till antalet av totalt tjugoetta, which conflicts with the 25 in other outlets. I did not check the official figure on riksdagen.se.\n\n**Member-by-member status (from news reports, not Riksdag records)**\n- **Emmy Ahlstedt:** Said on Monday that she inte l\u00e4mnar Centerpartiet, despite voting against the party line.\n- **Birgitta Ohlsson:** Joined the Centre Party over the summer after leading the Liberals. Hon erk\u00e4nner nu att hon beh\u00f6ver fundera \u00f6ver sin politiska framtid i ljuset av omr\u00f6stningsresultatet. This is the clearest sign of possible departure among the seven, but no exit has been announced.\n- **Muharrem Demirok:** Publicly downplays the conflict and says the vote shows that alla \u00e5sikter har en plats i Centerpartiet. He also reportedly was not offered a ministerial post.\n- **Anna Lasses, Birte Sandberg, Caroline Schmidt, Martin \u00c5dahl:** I found no reports of any intention to leave the party.\n- Reporting on the wider fallout is mixed. TV4 reported that C-ledningen nu v\u00e4ntar sig att riksdagsledam\u00f6ter kommer att avs\u00e4ga sig sina uppdrag. That refers to giving up assignments, not necessarily leaving the party, and I could not confirm whether any of the seven have done so.\n\n**Scheduled events before 11 December**\n- I found no specific scheduled Riksdag or party event between now and 11 December that would change party designations. I did not check the Riksdag's calendar or any party congress dates.\n\n**Base rate**\n- I did not find a systematic base rate for mid-term party departures in the Riksdag. Party exits in this episode have so far come mainly from local or regional figures. For example, Centerpartisten Sara Lundin l\u00e4mnar Centerpartiet som medlem. Sara Lundin is not among the seven. The same reports mention Sundbybergspolitikern Fayez Hamzat under s\u00f6ndagen att han l\u00e4mnar b\u00e5de Centerpartiet och sina politiska uppdrag., who is also not an MP.\n\n**Resolution if nothing changes**\n- If none of the seven changes their designation on riksdagen.se by 23:59 CET on 11 December, the count is 0. Media reports of a departure do not count until the Riksdag's records show it. A member who announces an exit may not appear as changed in the Riksdag's records within the window.\n\n**Gaps**\n- I did not check the live Centerpartiet member list or the seven individual riksdagen.se profile pages, so I cannot confirm current designations.\n- I did not find a base rate for Riksdag party switches or the typical lag between a party exit and the Riksdag updating its records.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- An SVT Debatt count says nine MPs sat without a party designation during the 2022\u20132026 term: one S, three SD, three V and two M. Nio ledam\u00f6ter satt utan partibeteckning i riksdagen under mandatperioden 2022\u20132026, enligt riksdagens egna siffror. My own arithmetic, not a source figure: nine exits across 349 seats over about 1,460 days gives roughly 0.0002 per seat per 11 days. Dissent on a confidence-type vote raises the risk for these seven, but I found no count of past dissident-vote episodes to calibrate that.\n- An undated Riksdag information note says three MPs had left their parties earlier in one term before Johan Brohult did in January. I could not date it.\n\n**Lag and mechanism**\n- Leaving the party group is the MP's own act. Ledamoten sj\u00e4lv beg\u00e4ra uttr\u00e4de ur partigruppen f\u00f6r att riksdagen ska registrera ledamoten som \"utan partibeteckning\". Expulsion alone does not change the record.\n- Katja Nyberg shows the lag. She left SD, but var fortsatt SD-ledamot p\u00e5 pappret until she filed her request with Riksdagsf\u00f6rvaltningen.\n\n**Primary source**\n- I did not check the live Centerpartiet list or the seven profile pages, so I have no first-hand designation or date. Nothing I found shows the Riksdag has changed any of the seven.\n\n**Evidence against departure**\n- Dissent so far is inside the group. Before the vote, Anna Lasses, Birgitta Ohlsson och Martin \u00c5dahl stod fast vid att r\u00f6sta nej, which signals a stand, not an exit.\n- Demirok frames the vote as proof that alla \u00e5sikter har en plats i Centerpartiet.\n- The exits reported so far are not MPs. Sundbybergspolitikern Fayez Hamzat is a local politician, and Sara Lundin is also not among the seven.\n\n**Already decided?**\n- Nothing I found shows it is. The window is still open and no Riksdag change for the seven appeared in my searches.\n- The vote tally conflicts across sources. Nyheter24 reports 127 ledam\u00f6ter ja till Ulf Kristersson, 158 r\u00f6stade nej och 63 avstod, which is the first rundown's version. Pressen reports the reverse, 158 ja-r\u00f6ster, medan 127 r\u00f6stade nej. The Pressen version fits Kristersson being elected, so the first rundown's figures look reversed. This does not change the seven, but it should be checked.\n- Sources also conflict on the group size. TV4 and Riks both say Sju av Centerpartiets 25 riksdagsledam\u00f6ter.\n\n**Not found**\n- The live Riksdag member list and the seven profile pages.\n- The Riksdag's calendar and any party-congress dates before 11 December.\n- Any Riksdag-side statistic on the lag between a reported exit and the record change.\n- Any report that the seven have formally filed to leave the group.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T20:32:53.529233+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:00:00+00:00",
+ "status": "forecast",
+ "title": "How many of the seven Centre Party MPs who voted against Ulf Kristersson on 30 November 2026 will no longer be listed as Centre Party members in the Riksdag on 11 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46846"
+}
