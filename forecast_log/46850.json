@@ -1,0 +1,209 @@
+{
+ "accessed_at": "2026-11-30T23:35:51.902268+00:00",
+ "close_time": "2026-12-01T02:34:38+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.196324,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.069528,
+   "in": 7412,
+   "out": 1994,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00082,
+   "in": 3666,
+   "out": 907,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00993,
+   "in": 2765,
+   "out": 440,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.027104,
+   "in": 7412,
+   "out": 1228,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.002574,
+   "in": 20246,
+   "out": 1098,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024765,
+   "in": 34534,
+   "out": 2624,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025283,
+   "in": 27307,
+   "out": 5105,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.035344,
+   "in": 3706,
+   "out": 1026,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000976,
+   "in": 2371,
+   "out": 1477,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T02:34:38+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T23:37:06.311367+00:00",
+ "num_forecasters": 5,
+ "open_time": "2026-11-30T23:34:38+00:00",
+ "post_id": 46850,
+ "prediction": 0.3732841009657047,
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47108,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.37,
+   "question_id": 47108,
+   "reasoning": "(a) Time left: 11 days, from Nov 30 to Dec 11, 2026. That is about 9 trading days.\n\n(b) Status quo: the 10-year sits at about 4.93\u20134.94%, so the question resolves NO.\n\n(c) No scenario: The Fed hikes 25 bp as expected and the CPI print comes in near consensus. Yields drift sideways or lower, as they did in the late-November retreat from 5.15% to 4.85%. Soft payrolls or a risk-off move into Treasuries would also keep the yield below 5.00%. The December 11 par yield prints at 4.90\u20134.99%.\n\n(d) Yes scenario: A hot CPI print, a hawkish dot plot, or Warsh signaling more hikes pushes the long end higher. The 30-year reopening auction could also be weak, given the recent long-end stress. The curve is already bear-steepening, so the 10-year could climb 6 bp or more and print at 5.00% or above.\n\nEstimate: the gap to the threshold is about 6 bp. Daily volatility is roughly 6\u20137 bp, so over 9 trading days the standard deviation is about 18\u201320 bp. That gives z \u2248 0.3, which is a probability of about 38%. Adding some weight to the status quo, I settle at about 37%.\n\nProbability: 37%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.36,
+   "question_id": 47108,
+   "reasoning": "(a) Time left: about 11 days, until the Treasury publishes the December 11, 2026 par yield that afternoon. That covers about 9 trading days.\n\n(b) Status quo: the 10-year sits around 4.93\u20134.95%, below 5.00%, so the question resolves NO.\n\n(c) NO scenario: the Fed hikes 25 bp as expected and the dot plot and Warsh press conference add nothing new. November CPI comes in near expectations, and the 30-year reopening auction clears without trouble. Yields drift in a 4.80\u20134.98% range, helped by tech-driven flight-to-quality buying like the November 20 episode. The 10 Yr prints 4.99% or lower on December 11.\n\n(d) YES scenario: payrolls are strong, or the Fed signals more hikes (a hawkish dot plot, or Warsh hinting at 50 bp ahead). Headline CPI comes in hot, near the Cleveland Fed nowcast of 3.86%, and the 30-year reopening tails, reviving long-end stress. The 10 Yr bear-steepens back above 5.00%, as it did for most of October.\n\nReasoning: the gap to the threshold is about 6 bp. Realized volatility is high, roughly 5 bp a day, so nine days gives a standard deviation near 13\u201315 bp. A zero-drift random walk then puts the chance of finishing at or above 5.00% at about 33\u201335%. The status quo is just below the line, which argues for slightly under 50%, and the random-walk estimate already reflects that. The rebound momentum (+9 bp on November 27) and the hawkish Fed backdrop give a mild upside tilt. Against that, the hike is already priced in, and forecasters such as Nuveen and Trading Economics see about 4.91\u20134.95% by year-end. Together these roughly cancel, so I settle near 36%.\n\nProbability: 36%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.35,
+   "question_id": 47108,
+   "reasoning": "(a) About 11 days remain (Nov 30 to Dec 11). That is 9 trading days until the Treasury publishes the Dec 11 value in the afternoon.\n\n(b) The status quo is NO. The latest par yield is 4.94% (Nov 27), with market quotes around 4.93\u20134.95% on Nov 30. That is 5\u20137 bp below the 5.00% threshold.\n\n(c) NO scenario: the Fed hikes 25 bp as expected and Warsh sounds balanced. November CPI comes in near expectations, and the November payrolls report is soft or neutral. Equity or AI-related risk-off flows or a weak 30-year reopening auction reaction keep the 10-year in the 4.80\u20134.98% range. The yield could also fall back toward 4.85%, as it did on Nov 25.\n\n(d) YES scenario: payrolls are strong, CPI is hot (the Cleveland Fed nowcast is around 3.9% year on year), or the Fed signals a 50 bp path in the dot plot. The long end sells off again, and the 30-year reopening auction tails. The 10-year then moves back above 5.00%, as it did for most of October.\n\nRationale: the gap is about 6 bp. Recent realized volatility is high, roughly 5 bp per day, which gives about 12\u201315 bp of standard deviation over 9 trading days. A zero-drift random walk therefore puts about 33\u201335% on a finish at 5.00 or higher. Almost all the hike is priced in, so the decision itself should matter less than the dots, CPI and auction. I see no strong drift in either direction. Forecasts cluster around 4.91\u20134.95%, a slight lean toward NO. The status quo and the threshold being just above the current level argue for a probability a bit below one-third.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.39,
+   "question_id": 47108,
+   "reasoning": "**(a) Time left:** The outcome is known when Treasury publishes the December 11, 2026 par curve that afternoon. That is about 11 days, or 9 trading sessions, from now.\n\n**(b) Status quo:** The 10 Yr par yield is 4.94% (Nov 27), and market quotes put it around 4.93\u20134.95% on Nov 30. That is below 5.00, so if nothing changes the question resolves NO.\n\n**(c) NO scenario:** November payrolls come in soft, or the Fed hikes 25 bp as expected but the dot plot and Warsh's press conference signal it may be the last move. Or November CPI undershoots the Cleveland Fed nowcast of about 3.86%. Risk-off flows from an equity or tech selloff, like the 19 bp drop on Nov 20, pull yields back toward 4.80\u20134.90%.\n\n**(d) YES scenario:** A strong jobs report and a hawkish Fed, perhaps with Waller-style talk of 50 bp or dots implying more hikes, keep pushing the long end up. Then a hot CPI print on Dec 10 and a weak 30-year reopening auction add term premium. The curve is already bear-steepening, so the 10-year retakes 5.00%+, where it traded for most of October and mid-November.\n\n**Rationale:**\n- **The gap is small relative to volatility.** The yield needs to rise only about 6 bp. Recent realized volatility is about 5 bp per day, and November moved even faster, with 10\u201324 bp swings within days. Over 9 sessions that implies a standard deviation of roughly 15 bp or more. Under a zero-drift random walk, a 6 bp gap is about 0.4 standard deviations, which gives roughly a 33\u201335% chance of ending at or above 5.00.\n- **Drift leans slightly upward.** The curve is bear-steepening, inflation is elevated (3.7% headline CPI, with the nowcast near 3.9%), the Fed is in a hiking cycle with hawkish leadership, long-end auctions are stressed, and the 50-day average is about 5.07%.\n- **But the near-term catalyst is mostly priced.** The December hike is priced at 96\u201399%. Forecasters such as Nuveen (4.95% year-end) and the Trading Economics model (4.91%) sit just below 5.00. Flight-to-quality episodes have repeatedly pulled yields down.\n- **Event risk cuts both ways.** Payrolls, the FOMC decision and CPI all land before the observation date. That widens the distribution but does not clearly tilt it.\n\nThe status quo favors NO. The upward drift lifts the random-walk estimate somewhat.\n\nProbability: 39%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.38,
+   "question_id": 47108,
+   "reasoning": "(a) **Time left:** About 11 days. The outcome is known when Treasury publishes the December 11, 2026 par curve that afternoon, roughly 9 trading sessions from now.\n\n(b) **Status quo:** The 10 Yr par yield is 4.94% (November 27) and traded around 4.93\u20134.95% on November 30. That is below 5.00%, so if nothing changed the question resolves NO.\n\n(c) **NO scenario:** The FOMC delivers the fully priced 25 bp hike on December 9, with a dot plot and Warsh press conference that read as \"close to done.\" November CPI comes in close to expectations or soft. Risk-off flows from equity or tech weakness push money into Treasuries, as happened on November 20 (\u221219 bp). The 10-year drifts to 4.80\u20134.95% and prints below 5.00 on December 11.\n\n(d) **YES scenario:** Strong November payrolls on December 4 combine with a hawkish dot plot signaling more hikes in 2027, or open discussion of 50 bp, consistent with Waller's lean. A hot November CPI on December 10 (Cleveland Fed nowcast near 3.9% headline) and a weak 30-year reopening extend the bear-steepening in long-end yields. The 10-year moves back above 5.00%, where it sat for most of October and mid-November.\n\n**Rationale:**\n- **Gap versus volatility:** The yield needs to rise about 6\u20137 bp. Recent realized volatility is about 5 bp per day, and November ran faster. Over 9 sessions that gives a standard deviation of roughly 15\u201320 bp, so the gap is only about 0.35\u20130.45 standard deviations. A zero-drift random walk puts roughly a 33\u201336% chance on finishing at or above 5.00.\n- **Arguments for upward drift:**\n  - The Fed is in a hiking cycle.\n  - Long-end supply stress is evident, including the record-high 30-year auction yield.\n  - Inflation is elevated and CPI lands the day before observation.\n  - The 50-day moving average (about 5.07%) sits above the current level.\n  - Yields have rebounded from 4.80%.\n- **Arguments against:**\n  - The December hike is fully priced, so the decision itself may add little.\n  - Recent risk-off episodes produced sharp rallies in bonds.\n  - Some forecasts put year-end near 4.91\u20134.95%.\n- **Weighing it:** Status-quo weight keeps the estimate below 50%, while the event-heavy calendar and modest upward drift keep it near the random-walk estimate or slightly above.\n\nProbability: 38%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.38,
+   "question_id": 47108,
+   "reasoning": "(a) **Time left:** The question resolves on the Treasury's 10 Yr par yield for Friday, December 11, 2026. That is about 9 trading days away, and the figure is published that afternoon.\n\n(b) **Status quo:** The latest published par yield is 4.94% (Nov 27), and market quotes on Nov 30 are about 4.93\u20134.95%. If nothing changes, the question resolves NO, about 6 bp below the threshold.\n\n(c) **NO scenario:** The Fed hikes 25 bp as fully priced, and the dot plot and Warsh's press conference add nothing more hawkish. November CPI comes in near expectations or softer, payrolls are soft, or a risk-off equity move (like the Nov 20 tech selloff) pushes money into Treasuries. The 10-year settles around 4.80\u20134.97%.\n\n(d) **YES scenario:** Several things could push the yield up:\n- strong payrolls on Dec 4;\n- a hawkish dot plot signalling more hikes, or Warsh stressing that policy is insufficiently restrictive;\n- a hot CPI on Dec 10, given the Cleveland Fed nowcast near 3.9%;\n- a weak 30-year reopening that extends the long-end stress and bear-steepening.\n\nAny of these could lift the 10-year 6+ bp to at least 5.00% by Dec 11.\n\n**Rationale:**\n- **Volatility:** Recent realized volatility is high, about 5 bp/day or more (November saw 12\u201319 bp single-day moves and 24 bp weekly swings). That gives a standard deviation of roughly 15\u201320 bp over nine sessions.\n- **Random-walk estimate:** The 6 bp gap is about 0.3\u20130.4 standard deviations, so a zero-drift random walk gives roughly 35\u201338% for YES.\n- **Upward pressures:** The curve is bear-steepening, the long end is under supply stress, inflation is elevated with a hawkish Chair, and the yield has just rebounded 9 bp.\n- **Offsets:** The hike itself is almost fully priced. Risk-off episodes have recently produced sharp rallies. Forecasters (Nuveen, Trading Economics) expect a year-end level just below 5%.\n- **Status quo:** It sits below the threshold and deserves weight.\n\nOverall, the probability is somewhat below a coin flip.\n\nProbability: 38%",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: 10-year Treasury par yield at or above 5.00% on December 11, 2026**\n\n**Current state (as of Nov 27\u201330, 2026)**\n- The latest official-style figures I found are about 4.94%. Streetstats reports the par curve at 10-Year: 4.94%, 30-Year: 5.33% as of November 27, and StockMarketWatch shows 4.94%, +9 bp today for the same date.\n- Trading Economics put the yield at 4.95% on November 30, 2026. CNBC's intraday reading on Nov 30 was down less than 1 basis point at 4.928%. These are market quotes, not the Treasury par figure, so they can differ by a basis point or so.\n- Recent range: November 17, 2026 | 5.10%, then a low of 4.801% reported in one FXEmpire piece, and a 50-day moving average of 5.066%. So the yield was above 5% in mid-November, fell to roughly 4.80% and has since rebounded to just under 5%.\n- The current gap to the threshold is about 6 basis points.\n- I could not retrieve the Treasury's own Nov 30 par yield page directly. The figures above come from secondary sites.\n- Some search results were stale or had unclear dates, such as a TradingView snippet about yields falling back below 5%, which I did not rely on.\n\n**Drivers and sentiment**\n- Markets expect tightening. The Fed is expected to raise rates by a quarter point at its December 8-9, 2026 meeting, taking the federal funds target range from 3.75%-4.00% to 4.00%-4.25%. As of November 27, fed funds futures priced a 99.2% chance of a quarter-point hike on December 9, according to CME FedWatch data reported by Investing.com.\n- Some officials are more hawkish. Governor Christopher Waller said in mid-November that \"a 50-basis-point hike in the policy rate should be considered at the December meeting.\"\n- Inflation is elevated. One source cites the Cleveland Fed nowcast is 3.86% over 12 months (Nov 24) for November CPI.\n- Much of the hike is already priced in, so a hike alone may not push yields up much. Sources also cite geopolitical and oil-price pressure and AI-related equity swings as drivers.\n\n**Scheduled events before the December 11 observation**\n- The November jobs report on Friday, December 4.\n- The Fed's next rate decision is Wednesday, December 9, 2026 at 2:00pm ET. Projections are also due that day.\n- November consumer prices come out on December 10, the day after the vote. The November CPI print lands one day before the observation date.\n- The December 11 observation is a Friday, and I found no sign of a market closure, so the question should not be annulled for that reason.\n\n**Base rates**\n- I did not find a historical volatility figure or a frequency count for 2-week moves of this size in search results. The best I can do from general knowledge, not from my search, is that the 10-year often moves on the order of 10\u201325 basis points over about two weeks. That would make a 6 bp move entirely ordinary, and the direction is close to a coin flip absent a catalyst.\n- The recent path itself shows this: the yield moved from about 5.10% in mid-November to about 4.80%, then back to about 4.95% within roughly two weeks.\n\n**Resolution if nothing changes**\n- The question resolves on the Treasury's published \"10 Yr\" par value for December 11, 2026. With the latest value near 4.94\u20134.95%, the status quo resolves NO. Reaching YES requires a rise of roughly 5\u20136 basis points in about nine trading days, with the Fed decision and CPI release in between.\n- The reference is the Treasury par curve, not market quotes, so small differences from the sources above matter at the margin (for example, 4.995 would round to 5.00 and resolve YES only if the published figure shows 5.00 or higher).\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- I found no count of how often the 10-year moved 6bp or more over a roughly nine-trading-day window, so I cannot give a historical frequency.\n- Mercatus reported 20-day realized volatility of 5.1bp per day as of Sept 24, 2026, and a 20-day change of +52bp that ranked at the 96th percentile since 1962 (20-day yield change: +52 bp \u2014 96th percentile since 1962).\n- November was faster. The Treasury's 10-year closed Thursday at 5.10%, 24 basis points above its 4.86% close on Friday, Nov. and Investing.com shows a +12bp move on Nov 10 alone.\n- My arithmetic, not a sourced figure: at 5bp per day, nine sessions give about 15bp of standard deviation. The 6bp gap is about 0.4 standard deviations, so a zero-drift random walk puts roughly a one-in-three chance on 5.00 or higher. November's faster moves would widen that. This ignores drift and the Fed.\n\n**Primary source**\n- I did not retrieve the Treasury's own page for any date in late November. The latest figure I can tie to Treasury data is 4.94% for Nov 27, which StockMarketWatch attributes to the Treasury par curve. Its page also shows the Treasury par value at 4.94%, +9 bp today.\n- Market quotes for Nov 30 are 4.928% (CNBC, intraday) and 4.953% (Investing.com close). These are not the Treasury figure.\n\n**Strongest evidence against YES**\n- On Nov 20, the 10-year fell -19 basis points (bps) to 4.95% as a tech selloff drove investors into Treasuries, even though markets were pricing Fed tightening.\n- Nuveen expects the 10-year Treasury yield to end 2026 at 4.95% and 2027 at 4.75%. Trading Economics's model expects 4.91 percent by the end of this quarter.\n- The 5% level is not a barrier. The Investing.com 52-week range runs from 3.926 to 5.365.\n\n**Already decided?**\n- No. The latest published-style figure is below 5.00, but the December 11 value is not yet published. December 11 is a Friday, and I found no sign of a closure.\n\n**Source problems**\n- Yahoo says the 10-year settle[d] at 5.14% in the week ending Nov 13, but its table is labeled Nov 5, and Investing.com shows Nov 11 at 4.984%.\n- I did not verify the Waller quote or the 99.2% hike probability from the first rundown.\n\n**Could not find:** a Treasury par value for Nov 30 or later, a historical count of 6bp-plus two-week moves, and the December Fed-decision pricing.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T23:36:32.702247+00:00",
+ "scheduled_resolution_time": "2026-12-11T22:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the 10-year Treasury par yield be at or above 5.00% on December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46850"
+}
