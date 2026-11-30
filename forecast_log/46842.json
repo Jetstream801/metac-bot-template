@@ -1,0 +1,209 @@
+{
+ "accessed_at": "2026-11-30T19:31:08.472861+00:00",
+ "close_time": "2026-11-30T22:26:40+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.231653,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.08532,
+   "in": 9770,
+   "out": 2312,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000937,
+   "in": 4529,
+   "out": 969,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014604,
+   "in": 3887,
+   "out": 683,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.03361,
+   "in": 9770,
+   "out": 1407,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.002652,
+   "in": 21142,
+   "out": 1076,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025355,
+   "in": 38864,
+   "out": 2937,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024556,
+   "in": 29063,
+   "out": 3300,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.04384,
+   "in": 4885,
+   "out": 1215,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000779,
+   "in": 2695,
+   "out": 1018,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T22:26:40+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T19:32:15.217627+00:00",
+ "num_forecasters": 56,
+ "open_time": "2026-11-30T19:26:40+00:00",
+ "post_id": 46842,
+ "prediction": 0.40267660746573836,
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47100,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.35,
+   "question_id": 47100,
+   "reasoning": "(a) Time left: the window opens in 10 days (10 Dec) and closes in 11 days (11 Dec 23:59 UTC). Today is 30 Nov.\n\n(b) Status quo: the conflict continues at a high tempo. Houthi claims against Saudi ports came on 20, 25 and 29 Nov, which is roughly one every 3\u20135 days. But a given 2-day window 10 days out is uncertain. If the war runs the same way, there is perhaps a 40\u201355% chance of a port-named claim in any 2-day window. The \"status quo\" outcome for a specific 2-day window is more often NO, because claims are bursty and reactive to coalition strikes on Hodeidah.\n\n(c) NO scenario: a ceasefire, or a de-escalation via Oman, takes hold before 10 Dec. Alternatively, the Houthis shift their claims to non-port targets (Riyadh, Eastern Province gas plants, airports), or there are simply no claims on those two specific days. Saree's claims were frequent, but port-specific claims came on only 3 dates in 11 days, and the burst could fade.\n\n(d) YES scenario: the coalition keeps striking Hodeidah or Ras Isa, and Saree issues one of his evening statements naming Jeddah, Jazan or Yanbu port. Jazan is close to the front and is a frequent target, and Saree's statements often bundle several targets. A first-time claim of an attack in the window also counts.\n\nConsiderations: the 10-day horizon adds large uncertainty. The war is escalating, and Saudi Arabia is not responding to the ceasefire offer. Over a 12-day span the regime could shift either way (ceasefire, or further escalation with more daily claims). If escalation persists, the probability per 2-day window is perhaps 50\u201360%. If a ceasefire occurs (perhaps 20\u201325%), it is near 3%. If a lull occurs without a ceasefire, it is maybe 15%. Blended: about 0.25\u00d70.03 + 0.2\u00d70.15 + 0.55\u00d70.55 \u2248 0.34.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.3,
+   "question_id": 47100,
+   "reasoning": "(a) Today is 30 Nov 2026 and the window closes 11 Dec 23:59 UTC. That leaves about 11.5 days until the outcome is known.\n\n(b) The status quo is an ongoing Houthi\u2013Saudi exchange. Houthi claims against Saudi ports came on three dates in late November (20, 25, 29), so the status quo might be read as continued claims. However, the question needs a claim inside a specific 2-day window. Without a claim in that window, it resolves NO.\n\n(c) NO scenario: Riyadh engages the Omani-mediated ceasefire, or a lull sets in with fewer coalition strikes on Hodeidah. The Houthis then stop naming ports. Alternatively, the fighting continues but the Houthis claim only non-port targets such as Riyadh, Eastern Province gas plants or power stations. They might also claim attacks on a port on 9 or 12 Dec but not on 10 or 11 Dec. Claim clustering is bursty, and a 2-day window can easily miss it.\n\n(d) YES scenario: The coalition keeps striking Hodeidah or Ras Isa, and Saree keeps issuing evening statements. One of them names Jeddah, Jazan, Yanbu or Rabigh within the 10\u201311 Dec window. Saree's roughly daily claims in late November often included a port.\n\nEstimate: Port claims have come at roughly 3 per 11 days in the burst. That implies a probability of about 1 - exp(-0.27*2) \u2248 42% for a 2-day window if the burst continues. Over the next 10 days, the burst could end through a ceasefire, which is plausible but not likely given Saudi silence. The conflict could also escalate further. The Houthis have recently made port threats central to their messaging, and Saree's statements often list multiple targets. Against that, the burst is recent and may fade, and ceasefire diplomacy exists. Weighting persistence at about 65% and a rate of about 40% per window gives roughly 26%, plus some chance of prong (b) reports or of the burst intensifying. I'll say about 30%.\n\nProbability: 30%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.35,
+   "question_id": 47100,
+   "reasoning": "(a) Today is 30 Nov 2026. The window closes 11 Dec 23:59 UTC, so about 11.5 days remain, and the window itself covers only 2 days (10\u201311 Dec).\n\n(b) The status quo is ambiguous. The recent trend is escalation with frequent claims, but for any specific 2-day window the default outcome is no qualifying claim. Strictly, if nothing changes the escalation continues. Claims naming ports occurred on 25 Nov and 29 Nov, and possibly on other dates. That is roughly one every 2\u20134 days in the peak week.\n\n(c) No scenario: Saudi Arabia accepts the Omani-mediated ceasefire, or the fighting de-escalates, or the Houthis shift their claims to non-port targets (Riyadh, Eastern Province energy sites, airports). Claims could also become less frequent as the news cycle moves on. Even in continued fighting, a 2-day window may contain claims that name only Aramco facilities or other non-port targets. The Houthis also tend to claim in bursts after coalition strikes on Hodeidah.\n\n(d) Yes scenario: the coalition keeps striking Hodeidah and Ras Isa, and Saree keeps issuing nightly statements naming Jizan, Jeddah, Yanbu, or the Jazan refinery, which counts. One claim on 10 or 11 Dec is enough.\n\nEstimating the probability: the escalation could persist for 10 more days, say 60%. In that case the chance of a port-naming claim in a given 2-day window is about 50\u201360%. If a ceasefire or lull happens (about 40%), the chance is about 5%. That gives roughly 0.6 \u00d7 0.55 + 0.4 \u00d7 0.05 \u2248 0.35. The Jazan refinery and the Jazan port are frequent targets, which pushes the estimate up a little. Conflicts like this often have lulls and shifting target sets, and the question was created from an escalation peak, so there is regression to the mean. I settle at about 35%.\n\nProbability: 35%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.44,
+   "question_id": 47100,
+   "reasoning": "**(a) Time until the outcome is known:** The window opens in about 10 days (10 Dec 00:00 UTC) and closes on 11 Dec 23:59 UTC. Houthi claims are reported within hours, so the answer will be clear by the end of 11 December.\n\n**(b) Status quo outcome:** No qualifying claim currently exists for the window. Whether it resolves YES depends on whether the late-November tempo continues.\n- Port-qualifying claims fell on 20 Nov (Jazan port), 25 Nov (Jeddah and Jazan), 28 Nov (Jazan refinery, which sits inside the defined Jazan industrial city) and 29 Nov (Jeddah).\n- That is roughly 4 claim-dates in 10 days, or about 0.4 per day.\n- A random 2-day window at that rate has about a 55% chance of containing a claim.\n- Before mid-November, port-named claims appear to have been rare or absent.\n\n**(c) Scenario resulting in NO:**\n- The Omani-mediated ceasefire track gains traction, or the coalition pauses strikes on Hodeidah and power stations. Since Houthi port claims are largely reactive, that would remove the trigger.\n- Alternatively, the Houthis shift their claims to Riyadh and Eastern Province energy targets, which don't qualify.\n- Or the tempo simply drops to a claim every 4\u20135 days and 10\u201311 Dec falls in a gap.\n\n**(d) Scenario resulting in YES:** The coalition keeps striking Hodeidah or Ras Isa, and Saree issues an evening statement on 10 or 11 Dec naming Jeddah port, Jazan port or the Jazan refinery among several operations. This counts even if Saudi Arabia reports interceptions.\n\n**Rationale:** The fighting is in an intense, escalating phase. Saree has publicly declared all Saudi Red Sea ports to be targets, and the Saudis have given no positive response to the ceasefire offer. That supports a meaningful per-day claim rate. However, bursts like this often decay, a ceasefire channel is open, and 2 days is a narrow window. I discount the raw ~55% from the recent rate to account for possible de-escalation and for the Houthis' targets drifting away from qualifying ports.\n\nProbability: 44%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.42,
+   "question_id": 47100,
+   "reasoning": "**(a) Time until the outcome is known:** About 10\u201312 days. The window runs 10 Dec 00:00 UTC to 11 Dec 23:59 UTC. Houthi claims are usually reported within hours, so the result should be clear by the end of 11 December.\n\n**(b) Status quo outcome:** If nothing new happens in the window, the question resolves NO, because all existing claims predate it. However, the current status quo is an active campaign. Port-qualifying claims came on:\n- 20 Nov (Jazan port),\n- 25 Nov (Jeddah and Jazan),\n- 28 Nov (the Jazan refinery, which sits inside the qualifying Jazan industrial complex),\n- 29 Nov (Jeddah).\n\nThat is about four claim-dates in 10 days. If that tempo holds, a 2-day window has better-than-even odds of containing a claim.\n\n**(c) Scenario for NO:** The Omani-mediated track gains traction. Riyadh pauses strikes on Hodeidah and Ras Isa, or a partial truce or informal de-escalation takes hold in early December. Houthi port claims are explicitly reactive, so without that trigger Saree's statements stop or shift to non-port targets such as Riyadh, the Eastern Province gas plants or power stations. Alternatively, fighting continues but 10\u201311 Dec simply happens to fall between claims.\n\n**(d) Scenario for YES:** The coalition keeps striking Hodeidah, Ras Isa or Houthi power infrastructure, and the Houthis keep their declared retaliation map. Saree issues an evening Telegram statement on 10 or 11 Dec claiming a strike on Jeddah port, Jazan port or refinery, or Yanbu, and Reuters reports it that night.\n\n**Rationale:**\n- **Rate if fighting continues:** Over the last 10 days, qualifying claims arrived roughly every 2.5 days. If the campaign stays at this intensity, the chance of at least one claim in a 2-day window is about 55\u201365%.\n- **Chance it continues:**\n  - For continued fighting: there has been no Saudi response to the ceasefire offer, the coalition says the campaign could run for months, analysts see no peace ahead, and the Houthis have declared all Saudi Red Sea ports targets.\n  - Against: an Oman channel is active, the Houthis themselves floated a ceasefire, and bursts like this often fade.\n  - I put the chance the campaign is still at similar intensity on 10\u201311 Dec at around 60\u201370%.\n- **Other routes to YES:** Prong (b) could add a small amount through credible reports of hits. Escalation could also raise the claim frequency.\n\nCombining these gives roughly 0.65 \u00d7 0.6 plus a little extra, so around 40\u201345%.\n\nProbability: 42%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.45,
+   "question_id": 47100,
+   "reasoning": "**(a) Time left:** About 10\u201312 days. The window is 10 Dec 00:00 UTC to 11 Dec 23:59 UTC. Houthi claims are usually reported within hours, so the outcome should be known by late 11 Dec.\n\n**(b) Status quo outcome:** \"Nothing changes\" is ambiguous here.\n- If the late-November tempo continues, there is roughly a 4-in-10 chance of a qualifying claim on any given day. Claim dates: 20 Nov (Jazan port), 25 Nov (Jeddah and Jazan), 28 Nov (Jazan refinery, which sits inside the qualifying Jazan industrial city) and 29 Nov (Jeddah port).\n- If the status quo means nothing new is issued in the window, the question resolves NO.\n\n**(c) Scenario for No:**\n- The Omani-mediated ceasefire proposal gains traction, or the coalition pauses strikes on Hodeidah, the trigger for most port claims. Houthi operations then lull or shift to non-port targets such as Riyadh, Eastern Province gas plants or power stations.\n- Alternatively, the fighting continues but no claim names a Red Sea port during those specific 48 hours.\n\n**(d) Scenario for Yes:**\n- Coalition strikes on Hodeidah, Ras Isa or Houthi power stations continue into December. Saree issues a routine evening statement on 10 or 11 Dec naming Jeddah port, Jazan port or the Jazan refinery among the targets.\n\n**Rationale:**\n- **Recent tempo:** The burst of claims is intense. Four qualifying claim-dates in about 10 days implies roughly a 60\u201365% chance of at least one claim in a 2-day window, if the tempo holds.\n- **Fragility of the tempo:** The burst is recent and reactive. Before mid-November I found almost no port-named claims.\n- **De-escalation risk:** There is an active ceasefire proposal and both sides face strong economic pressure, with Hormuz disrupted and oil prices rising. I put roughly a 30\u201335% chance on a meaningful lull or truce by 10 Dec.\n- **Continued fighting doesn't guarantee a port claim:** Even if fighting continues, the Houthis may concentrate on Eastern Province energy targets or Riyadh, which do not qualify.\n- **Status quo weighting:** Weighting toward the status quo of continued tit-for-tat, but discounting for decay and possible de-escalation, gives about 0.65 \u00d7 0.65 plus a small extra from credible reports of hits (prong b). That lands around 45%.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Houthi claimed attacks on Saudi Red Sea ports (window 10\u201311 Dec 2026)**\n\n**Current state (as of 30 Nov 2026)**\n- The Houthis resumed fighting with Saudi Arabia in July 2026, after the 2022 truce collapsed. Fighting between the Saudi-led coalition and the Houthis resumed in July 2026 after the collapse of a 2022 UN-brokered truce.\n- Port-related claims in November, by date:\n  - Around the week before 29 Nov, the Houthis claimed responsibility for an attack on a port in Saudi Arabia's southern Jazan province. I did not find an exact date or independent confirmation.\n  - 25 Nov (Wednesday): Saree announced that the group had carried out two military operations targeting the Saudi ports of Jeddah and Jizan, framed as a response to Hodeidah strikes. The statement said the strikes hit their targets accurately and directly, causing damage, but gave no details.\n  - 29 Nov (Sunday): Saree claimed five operations. The operation targeting the Jeddah port was successfully executed, and the Houthis added that they also accurately struck the Al-Uthmaniyah gas plant in Al-Ahsa, eastern Saudi Arabia, and the Shadgam gas plant in the Eastern Province. This matches the question's example. Saudi authorities have not confirmed it: Saudi authorities have not confirmed the alleged damage or any strike on Jeddah Port. One source dates a Jeddah claim to 30 Nov, but the statement itself appears to be 29 Nov local time.\n- Threats are broader than the claims. On 29 Nov, Saree said \"Jeddah port and all Saudi enemy ports on the Red Sea coast will be targets for our forces in retaliation\" for a Saudi strike on Ras Isa, a Yemeni port (which does not count under the question).\n- Shipping is already affected. Foreign cargo-carrying vessel calls to 10 Saudi Red Sea ports fell by 74% year on year in October, with Jizan, Yanbu and King Abdullah ports among the hardest hit.\n- Saudi-led coalition activity is heavy. On 26 Nov, the coalition said it carried out a \"precision military operation\" against Houthi capabilities, destroying 50 targets across Sanaa, Hodeidah and Saada.\n- Diplomacy is ongoing but unresolved. On 29 Nov, the Houthis' governing council head put forward ceasefire terms conveyed to Saudi Arabia through Oman. As of publication, neither the Houthis nor Omani mediators have announced a withdrawal of the ceasefire terms. Earlier, a reported Saudi two-week ceasefire offer in September had neither report confirmed by Saudi authorities.\n\n**Scheduled events before the window closes**\n- I found no scheduled talks, deadlines or other dated events between now and 11 Dec. I did not confirm whether any ceasefire meeting is planned.\n- One source says Saudi officials have said the Houthi campaign extends six months into 2027. This is a stated timeline, not a dated event.\n\n**Base rate**\n- Port-specific claims are recent and clustered. I found claims naming Jazan or Jeddah on roughly three distinct dates in about a week (late Nov). Before that, claims were mostly against non-port targets. One source notes a Houthi claim against the Al-Shuqaiq power station and the port of Jazan, but its date is unclear.\n- Each Hodeidah strike has been followed by a Houthi threat or claim. One source tracks this pattern: Hodeidah on November 20 produced a Jeddah threat; Hodeidah on November 22 produced a Red Sea ports threat; Hodeidah on November 25 produced the full target map.\n- I did not find a full count of port claims since July, so a reliable long-run base rate is missing.\n\n**Resolution if nothing changes**\n- If the late-November pattern simply continues, port claims would be frequent, though not guaranteed in any given two-day window.\n- If the status quo means no new port claim is issued from 10 to 11 Dec, the question resolves NO. Claims from before 10 Dec do not count.\n- Confirmation is weak. Saudi authorities have not confirmed any port strike so far, but under the criteria a Houthi claim alone is enough. Analyst commentary and supporter accounts do not count.\n- Note for definitions: Ras Isa and Hodeidah are Yemeni and do not qualify. Shuqaiq is a power station, which qualifies only if it is inside a defined port area.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Already decided?** Not on the evidence I found. The 29 Nov Jeddah claim and the 25 Nov Jeddah/Jizan claim both predate the window, so they cannot count.\n\n**1. Base rate (my counts, not exhaustive)**\n- Port-named Houthi claims I found: On Nov. 20, Houthi military spokesman Yahya Saree threatened to attack every Saudi port on the Red Sea coast if the coalition struck Hodeidah. \"Jeddah port and all ports of the Saudi enemy on the Red Sea coast will be a target for our forces\". The Jazan port claim followed that day, per Saree then claimed attacks on the Al-Shuqaiq power station and the port of Jazan. That resolves the first rundown's undated item to 20 Nov.\n- Further claims: 25 Nov (Jazan and Jeddah ports, in response to Saudi strikes on the port of Hodeidah) and 29 Nov (Jeddah).\n- That is three claim-dates in about 11 days (20\u201330 Nov). I found no port-named claims from July to mid-November, though my search was not exhaustive. A 2-day window has therefore contained a port claim only during the recent burst.\n- Trigger pattern: Saree ties port claims to coalition strikes on Hodeidah or Houthi power stations, saying any attack on the Port of Hodeidah or power stations will be met with an immediate response. The rate therefore depends on whether such strikes continue.\n\n**2. Primary source**\n- I could not open Saree's Telegram channel (t.me/army21ye) directly. The latest port-relevant statement I can attribute is the 29 Nov one. Saree stated that five precision military operations were conducted, and that the operation targeting the Jeddah port was successfully executed. Reports date it 29 Nov, and one source says 30 Nov; both are pre-window.\n- No Saudi confirmation of any port strike was found.\n\n**3. Strongest evidence against YES**\n- A ceasefire track exists. On 30 Nov, the Houthis said they presented a \"peace\" proposal to Oman... includes a complete ceasefire, ensuring that airports and ports remain open. Its seventh point calls for a comprehensive ceasefire between Yemen and Saudi Arabia across land, sea and air.\n- Riyadh has not engaged: The Saudi-led coalition has not yet issued a formal response to the proposal.\n- The coalition says the war could end \"tomorrow\" if the Houthis accept a United Nations-backed peace plan.\n- Strikes on Hodeidah may pause. Port claims are reactive, so a lull in coalition strikes would remove the trigger.\n- Analysts still lean toward continued fighting: analysts don't see peace on the horizon.\n\n**Could not find:** a full port-claim count since July; any scheduled talks before 11 Dec; a Saudi reply; Saree's Telegram posts directly.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T19:31:42.616762+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:59:00+00:00",
+ "status": "forecast",
+ "title": "Will the Houthis claim or be reported to have attacked a Saudi Red Sea port between 10 and 11 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46842"
+}
