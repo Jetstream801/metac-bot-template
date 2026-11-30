@@ -1,0 +1,2662 @@
+{
+ "accessed_at": "2026-11-30T18:30:04.055677+00:00",
+ "close_time": "2026-11-30T21:29:08+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.26568,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.0922,
+   "in": 8450,
+   "out": 2920,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001105,
+   "in": 3553,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023136,
+   "in": 3433,
+   "out": 1627,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.04204,
+   "in": 8450,
+   "out": 2514,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003969,
+   "in": 28538,
+   "out": 2232,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025445,
+   "in": 33687,
+   "out": 4152,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024685,
+   "in": 25740,
+   "out": 4222,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.05226,
+   "in": 4225,
+   "out": 1768,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00084,
+   "in": 2042,
+   "out": 1271,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T21:29:08+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T18:31:30.016816+00:00",
+ "num_forecasters": 0,
+ "open_time": "2026-11-30T18:29:08+00:00",
+ "post_id": 46837,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 100.0
+   },
+   {
+    "percentile": 0.05150427932,
+    "value": 101.5
+   },
+   {
+    "percentile": 0.052608558660000006,
+    "value": 103.0
+   },
+   {
+    "percentile": 0.05371283798,
+    "value": 104.5
+   },
+   {
+    "percentile": 0.054817117299999996,
+    "value": 106.0
+   },
+   {
+    "percentile": 0.05592139662000001,
+    "value": 107.5
+   },
+   {
+    "percentile": 0.05702567596,
+    "value": 109.0
+   },
+   {
+    "percentile": 0.0581299553,
+    "value": 110.5
+   },
+   {
+    "percentile": 0.059234234600000005,
+    "value": 112.0
+   },
+   {
+    "percentile": 0.060338513940000005,
+    "value": 113.5
+   },
+   {
+    "percentile": 0.06144279328,
+    "value": 115.0
+   },
+   {
+    "percentile": 0.06254707258,
+    "value": 116.5
+   },
+   {
+    "percentile": 0.0636513519,
+    "value": 118.0
+   },
+   {
+    "percentile": 0.06475563125999999,
+    "value": 119.5
+   },
+   {
+    "percentile": 0.06585991056,
+    "value": 121.0
+   },
+   {
+    "percentile": 0.06696418988,
+    "value": 122.5
+   },
+   {
+    "percentile": 0.06806846924,
+    "value": 124.0
+   },
+   {
+    "percentile": 0.06917274854000001,
+    "value": 125.5
+   },
+   {
+    "percentile": 0.07027702788000001,
+    "value": 127.0
+   },
+   {
+    "percentile": 0.0713813072,
+    "value": 128.5
+   },
+   {
+    "percentile": 0.07248558651999999,
+    "value": 130.0
+   },
+   {
+    "percentile": 0.07358986585999999,
+    "value": 131.5
+   },
+   {
+    "percentile": 0.07469414517999999,
+    "value": 133.0
+   },
+   {
+    "percentile": 0.0757984245,
+    "value": 134.5
+   },
+   {
+    "percentile": 0.07690270384,
+    "value": 136.0
+   },
+   {
+    "percentile": 0.07800698316,
+    "value": 137.5
+   },
+   {
+    "percentile": 0.07911126248,
+    "value": 139.0
+   },
+   {
+    "percentile": 0.08021554182,
+    "value": 140.5
+   },
+   {
+    "percentile": 0.08131982114,
+    "value": 142.0
+   },
+   {
+    "percentile": 0.08242410046,
+    "value": 143.5
+   },
+   {
+    "percentile": 0.0835283798,
+    "value": 145.0
+   },
+   {
+    "percentile": 0.08463265912,
+    "value": 146.5
+   },
+   {
+    "percentile": 0.08573693844,
+    "value": 148.0
+   },
+   {
+    "percentile": 0.08684121776,
+    "value": 149.5
+   },
+   {
+    "percentile": 0.08794549709999999,
+    "value": 151.0
+   },
+   {
+    "percentile": 0.08904977642,
+    "value": 152.5
+   },
+   {
+    "percentile": 0.09015405573999999,
+    "value": 154.0
+   },
+   {
+    "percentile": 0.0912583351,
+    "value": 155.5
+   },
+   {
+    "percentile": 0.0923626144,
+    "value": 157.0
+   },
+   {
+    "percentile": 0.09346689372,
+    "value": 158.5
+   },
+   {
+    "percentile": 0.09457117305999999,
+    "value": 160.0
+   },
+   {
+    "percentile": 0.09567545238,
+    "value": 161.5
+   },
+   {
+    "percentile": 0.09677973170000001,
+    "value": 163.0
+   },
+   {
+    "percentile": 0.09788401104,
+    "value": 164.5
+   },
+   {
+    "percentile": 0.10046269036,
+    "value": 166.0
+   },
+   {
+    "percentile": 0.10377856967999999,
+    "value": 167.5
+   },
+   {
+    "percentile": 0.10709444902000001,
+    "value": 169.0
+   },
+   {
+    "percentile": 0.11076932211999999,
+    "value": 170.5
+   },
+   {
+    "percentile": 0.11516218282000001,
+    "value": 172.0
+   },
+   {
+    "percentile": 0.12099587683999999,
+    "value": 173.5
+   },
+   {
+    "percentile": 0.12682957088,
+    "value": 175.0
+   },
+   {
+    "percentile": 0.1326632649,
+    "value": 176.5
+   },
+   {
+    "percentile": 0.13849695892,
+    "value": 178.0
+   },
+   {
+    "percentile": 0.14433065295999997,
+    "value": 179.5
+   },
+   {
+    "percentile": 0.15016434698,
+    "value": 181.0
+   },
+   {
+    "percentile": 0.15643179710000002,
+    "value": 182.5
+   },
+   {
+    "percentile": 0.16356675942,
+    "value": 184.0
+   },
+   {
+    "percentile": 0.17099812174,
+    "value": 185.5
+   },
+   {
+    "percentile": 0.17902228405999998,
+    "value": 187.0
+   },
+   {
+    "percentile": 0.18704644638,
+    "value": 188.5
+   },
+   {
+    "percentile": 0.19507060869999998,
+    "value": 190.0
+   },
+   {
+    "percentile": 0.20435564719999996,
+    "value": 191.5
+   },
+   {
+    "percentile": 0.21364068572,
+    "value": 193.0
+   },
+   {
+    "percentile": 0.22383258414,
+    "value": 194.5
+   },
+   {
+    "percentile": 0.23402448254000002,
+    "value": 196.0
+   },
+   {
+    "percentile": 0.24421638093999992,
+    "value": 197.5
+   },
+   {
+    "percentile": 0.25440827936,
+    "value": 199.0
+   },
+   {
+    "percentile": 0.26460017778,
+    "value": 200.5
+   },
+   {
+    "percentile": 0.27479207619999996,
+    "value": 202.0
+   },
+   {
+    "percentile": 0.28561911745999996,
+    "value": 203.5
+   },
+   {
+    "percentile": 0.29644615873999997,
+    "value": 205.0
+   },
+   {
+    "percentile": 0.30727319999999997,
+    "value": 206.5
+   },
+   {
+    "percentile": 0.31810024125999997,
+    "value": 208.0
+   },
+   {
+    "percentile": 0.32892728254000003,
+    "value": 209.5
+   },
+   {
+    "percentile": 0.34036907936,
+    "value": 211.0
+   },
+   {
+    "percentile": 0.35211825395999996,
+    "value": 212.5
+   },
+   {
+    "percentile": 0.36386742858000004,
+    "value": 214.0
+   },
+   {
+    "percentile": 0.3756166032,
+    "value": 215.5
+   },
+   {
+    "percentile": 0.38736577776000003,
+    "value": 217.0
+   },
+   {
+    "percentile": 0.39939723808,
+    "value": 218.5
+   },
+   {
+    "percentile": 0.41199326983999995,
+    "value": 220.0
+   },
+   {
+    "percentile": 0.42607629148,
+    "value": 221.5
+   },
+   {
+    "percentile": 0.44015931312,
+    "value": 223.0
+   },
+   {
+    "percentile": 0.45424233478,
+    "value": 224.5
+   },
+   {
+    "percentile": 0.46832535642,
+    "value": 226.0
+   },
+   {
+    "percentile": 0.48240837808000003,
+    "value": 227.5
+   },
+   {
+    "percentile": 0.49594251080000007,
+    "value": 229.0
+   },
+   {
+    "percentile": 0.50948448484,
+    "value": 230.5
+   },
+   {
+    "percentile": 0.5235910303,
+    "value": 232.0
+   },
+   {
+    "percentile": 0.53769757576,
+    "value": 233.5
+   },
+   {
+    "percentile": 0.5518041212,
+    "value": 235.0
+   },
+   {
+    "percentile": 0.56591066666,
+    "value": 236.5
+   },
+   {
+    "percentile": 0.5800172121199999,
+    "value": 238.0
+   },
+   {
+    "percentile": 0.59335531312,
+    "value": 239.5
+   },
+   {
+    "percentile": 0.6060347474800001,
+    "value": 241.0
+   },
+   {
+    "percentile": 0.61814533332,
+    "value": 242.5
+   },
+   {
+    "percentile": 0.62977688888,
+    "value": 244.0
+   },
+   {
+    "percentile": 0.64140844444,
+    "value": 245.5
+   },
+   {
+    "percentile": 0.65304,
+    "value": 247.0
+   },
+   {
+    "percentile": 0.66467155554,
+    "value": 248.5
+   },
+   {
+    "percentile": 0.6763031111,
+    "value": 250.0
+   },
+   {
+    "percentile": 0.68708780952,
+    "value": 251.5
+   },
+   {
+    "percentile": 0.6970849717200001,
+    "value": 253.0
+   },
+   {
+    "percentile": 0.70668836578,
+    "value": 254.5
+   },
+   {
+    "percentile": 0.71629175982,
+    "value": 256.0
+   },
+   {
+    "percentile": 0.7258951539,
+    "value": 257.5
+   },
+   {
+    "percentile": 0.73549854796,
+    "value": 259.0
+   },
+   {
+    "percentile": 0.74510194204,
+    "value": 260.5
+   },
+   {
+    "percentile": 0.75470533608,
+    "value": 262.0
+   },
+   {
+    "percentile": 0.76430873016,
+    "value": 263.5
+   },
+   {
+    "percentile": 0.77391212424,
+    "value": 265.0
+   },
+   {
+    "percentile": 0.7824177404999999,
+    "value": 266.5
+   },
+   {
+    "percentile": 0.7909233568,
+    "value": 268.0
+   },
+   {
+    "percentile": 0.79942897308,
+    "value": 269.5
+   },
+   {
+    "percentile": 0.80718182746,
+    "value": 271.0
+   },
+   {
+    "percentile": 0.8142524913799999,
+    "value": 272.5
+   },
+   {
+    "percentile": 0.8207115362399999,
+    "value": 274.0
+   },
+   {
+    "percentile": 0.82678053588,
+    "value": 275.5
+   },
+   {
+    "percentile": 0.8320694450599999,
+    "value": 277.0
+   },
+   {
+    "percentile": 0.83706430666,
+    "value": 278.5
+   },
+   {
+    "percentile": 0.8414710729999999,
+    "value": 280.0
+   },
+   {
+    "percentile": 0.8458778393599999,
+    "value": 281.5
+   },
+   {
+    "percentile": 0.85028460572,
+    "value": 283.0
+   },
+   {
+    "percentile": 0.8546913720800001,
+    "value": 284.5
+   },
+   {
+    "percentile": 0.8590981383999999,
+    "value": 286.0
+   },
+   {
+    "percentile": 0.8635049047399999,
+    "value": 287.5
+   },
+   {
+    "percentile": 0.8679116711000001,
+    "value": 289.0
+   },
+   {
+    "percentile": 0.87231843744,
+    "value": 290.5
+   },
+   {
+    "percentile": 0.8767252037999999,
+    "value": 292.0
+   },
+   {
+    "percentile": 0.8801714146,
+    "value": 293.5
+   },
+   {
+    "percentile": 0.8836176254000001,
+    "value": 295.0
+   },
+   {
+    "percentile": 0.88706383618,
+    "value": 296.5
+   },
+   {
+    "percentile": 0.89051004696,
+    "value": 298.0
+   },
+   {
+    "percentile": 0.89395625778,
+    "value": 299.5
+   },
+   {
+    "percentile": 0.8967955542799999,
+    "value": 301.0
+   },
+   {
+    "percentile": 0.8989701351399999,
+    "value": 302.5
+   },
+   {
+    "percentile": 0.90042219902,
+    "value": 304.0
+   },
+   {
+    "percentile": 0.90164397714,
+    "value": 305.5
+   },
+   {
+    "percentile": 0.90240518386,
+    "value": 307.0
+   },
+   {
+    "percentile": 0.90316639056,
+    "value": 308.5
+   },
+   {
+    "percentile": 0.90392759728,
+    "value": 310.0
+   },
+   {
+    "percentile": 0.9046888039800001,
+    "value": 311.5
+   },
+   {
+    "percentile": 0.9054500107199999,
+    "value": 313.0
+   },
+   {
+    "percentile": 0.9062112174199999,
+    "value": 314.5
+   },
+   {
+    "percentile": 0.9069724241399999,
+    "value": 316.0
+   },
+   {
+    "percentile": 0.9077336308399999,
+    "value": 317.5
+   },
+   {
+    "percentile": 0.9084948375599999,
+    "value": 319.0
+   },
+   {
+    "percentile": 0.90925604426,
+    "value": 320.5
+   },
+   {
+    "percentile": 0.91001725098,
+    "value": 322.0
+   },
+   {
+    "percentile": 0.91077845768,
+    "value": 323.5
+   },
+   {
+    "percentile": 0.9115396644,
+    "value": 325.0
+   },
+   {
+    "percentile": 0.9123008711199999,
+    "value": 326.5
+   },
+   {
+    "percentile": 0.91306207782,
+    "value": 328.0
+   },
+   {
+    "percentile": 0.91382328454,
+    "value": 329.5
+   },
+   {
+    "percentile": 0.91458449124,
+    "value": 331.0
+   },
+   {
+    "percentile": 0.91534569796,
+    "value": 332.5
+   },
+   {
+    "percentile": 0.91610690466,
+    "value": 334.0
+   },
+   {
+    "percentile": 0.91686811138,
+    "value": 335.5
+   },
+   {
+    "percentile": 0.91762931808,
+    "value": 337.0
+   },
+   {
+    "percentile": 0.9183905248,
+    "value": 338.5
+   },
+   {
+    "percentile": 0.9191517315200001,
+    "value": 340.0
+   },
+   {
+    "percentile": 0.9199129382399999,
+    "value": 341.5
+   },
+   {
+    "percentile": 0.9206741449399999,
+    "value": 343.0
+   },
+   {
+    "percentile": 0.9214353516600001,
+    "value": 344.5
+   },
+   {
+    "percentile": 0.9221965583600001,
+    "value": 346.0
+   },
+   {
+    "percentile": 0.9229577650799999,
+    "value": 347.5
+   },
+   {
+    "percentile": 0.92371897178,
+    "value": 349.0
+   },
+   {
+    "percentile": 0.9244801785,
+    "value": 350.5
+   },
+   {
+    "percentile": 0.9252413852,
+    "value": 352.0
+   },
+   {
+    "percentile": 0.92600259194,
+    "value": 353.5
+   },
+   {
+    "percentile": 0.9267637986399999,
+    "value": 355.0
+   },
+   {
+    "percentile": 0.92752500536,
+    "value": 356.5
+   },
+   {
+    "percentile": 0.92828621206,
+    "value": 358.0
+   },
+   {
+    "percentile": 0.9290474187800001,
+    "value": 359.5
+   },
+   {
+    "percentile": 0.92980862548,
+    "value": 361.0
+   },
+   {
+    "percentile": 0.9305698322,
+    "value": 362.5
+   },
+   {
+    "percentile": 0.9313310389,
+    "value": 364.0
+   },
+   {
+    "percentile": 0.93209224562,
+    "value": 365.5
+   },
+   {
+    "percentile": 0.9328534523400001,
+    "value": 367.0
+   },
+   {
+    "percentile": 0.9336146590599999,
+    "value": 368.5
+   },
+   {
+    "percentile": 0.9343758657600001,
+    "value": 370.0
+   },
+   {
+    "percentile": 0.9351370724799999,
+    "value": 371.5
+   },
+   {
+    "percentile": 0.9358982791800001,
+    "value": 373.0
+   },
+   {
+    "percentile": 0.9366594858999999,
+    "value": 374.5
+   },
+   {
+    "percentile": 0.9374206926000002,
+    "value": 376.0
+   },
+   {
+    "percentile": 0.93818189932,
+    "value": 377.5
+   },
+   {
+    "percentile": 0.93894310602,
+    "value": 379.0
+   },
+   {
+    "percentile": 0.93970431276,
+    "value": 380.5
+   },
+   {
+    "percentile": 0.94046551946,
+    "value": 382.0
+   },
+   {
+    "percentile": 0.94122672618,
+    "value": 383.5
+   },
+   {
+    "percentile": 0.94198793288,
+    "value": 385.0
+   },
+   {
+    "percentile": 0.9427491396000001,
+    "value": 386.5
+   },
+   {
+    "percentile": 0.9435103463000001,
+    "value": 388.0
+   },
+   {
+    "percentile": 0.9442715530199999,
+    "value": 389.5
+   },
+   {
+    "percentile": 0.9450327597199999,
+    "value": 391.0
+   },
+   {
+    "percentile": 0.9457939664399999,
+    "value": 392.5
+   },
+   {
+    "percentile": 0.9465551731599999,
+    "value": 394.0
+   },
+   {
+    "percentile": 0.94731637988,
+    "value": 395.5
+   },
+   {
+    "percentile": 0.94807758658,
+    "value": 397.0
+   },
+   {
+    "percentile": 0.9488387933,
+    "value": 398.5
+   },
+   {
+    "percentile": 0.9496,
+    "value": 400.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 100.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 400.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.051936,
+  0.053077,
+  0.054218,
+  0.055359,
+  0.0565,
+  0.057641,
+  0.058782,
+  0.059923,
+  0.061064,
+  0.062205,
+  0.063347,
+  0.064488,
+  0.065629,
+  0.06677,
+  0.067911,
+  0.069052,
+  0.070193,
+  0.071334,
+  0.072475,
+  0.073616,
+  0.074757,
+  0.075898,
+  0.077039,
+  0.07818,
+  0.079321,
+  0.080462,
+  0.081603,
+  0.082744,
+  0.083885,
+  0.085026,
+  0.086167,
+  0.087308,
+  0.088449,
+  0.08959,
+  0.090731,
+  0.091872,
+  0.093013,
+  0.094154,
+  0.095295,
+  0.096436,
+  0.097577,
+  0.098718,
+  0.099859,
+  0.102457,
+  0.105783,
+  0.109109,
+  0.11279,
+  0.11718,
+  0.122994,
+  0.128808,
+  0.134621,
+  0.140435,
+  0.146249,
+  0.152062,
+  0.158305,
+  0.165404,
+  0.172796,
+  0.180774,
+  0.188752,
+  0.19673,
+  0.205953,
+  0.215177,
+  0.225297,
+  0.235416,
+  0.245536,
+  0.255655,
+  0.265775,
+  0.275895,
+  0.286642,
+  0.297389,
+  0.308136,
+  0.318883,
+  0.32963,
+  0.340985,
+  0.352643,
+  0.364301,
+  0.375959,
+  0.387617,
+  0.399554,
+  0.412049,
+  0.426013,
+  0.439977,
+  0.453941,
+  0.467905,
+  0.481869,
+  0.495291,
+  0.508721,
+  0.522708,
+  0.536695,
+  0.550682,
+  0.56467,
+  0.578657,
+  0.591885,
+  0.604462,
+  0.616478,
+  0.62802,
+  0.639562,
+  0.651104,
+  0.662645,
+  0.674187,
+  0.684893,
+  0.69482,
+  0.704358,
+  0.713896,
+  0.723434,
+  0.732973,
+  0.742511,
+  0.752049,
+  0.761587,
+  0.771125,
+  0.779579,
+  0.788032,
+  0.796486,
+  0.804196,
+  0.811231,
+  0.817663,
+  0.823709,
+  0.828985,
+  0.83397,
+  0.838373,
+  0.842777,
+  0.847181,
+  0.851585,
+  0.855989,
+  0.860393,
+  0.864797,
+  0.869201,
+  0.873605,
+  0.877059,
+  0.880514,
+  0.883969,
+  0.887424,
+  0.890879,
+  0.893734,
+  0.895932,
+  0.897417,
+  0.898674,
+  0.899476,
+  0.900278,
+  0.90108,
+  0.901883,
+  0.902685,
+  0.903487,
+  0.904289,
+  0.905091,
+  0.905893,
+  0.906695,
+  0.907497,
+  0.908299,
+  0.909101,
+  0.909903,
+  0.910705,
+  0.911507,
+  0.912309,
+  0.913112,
+  0.913914,
+  0.914716,
+  0.915518,
+  0.91632,
+  0.917122,
+  0.917924,
+  0.918726,
+  0.919528,
+  0.92033,
+  0.921132,
+  0.921934,
+  0.922736,
+  0.923538,
+  0.924341,
+  0.925143,
+  0.925945,
+  0.926747,
+  0.927549,
+  0.928351,
+  0.929153,
+  0.929955,
+  0.930757,
+  0.931559,
+  0.932361,
+  0.933163,
+  0.933965,
+  0.934767,
+  0.93557,
+  0.936372,
+  0.937174,
+  0.937976,
+  0.938778,
+  0.93958,
+  0.940382,
+  0.941184,
+  0.941986,
+  0.942788,
+  0.94359,
+  0.944392,
+  0.945194,
+  0.945997,
+  0.946799,
+  0.947601,
+  0.948403,
+  0.949205
+ ],
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47095,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.05159,
+    0.05278,
+    0.05397,
+    0.05516,
+    0.05635,
+    0.05754,
+    0.05873,
+    0.05992,
+    0.06111,
+    0.0623,
+    0.06349,
+    0.06468,
+    0.06587,
+    0.06706,
+    0.06825,
+    0.06944,
+    0.07063,
+    0.07182,
+    0.07301,
+    0.0742,
+    0.07539,
+    0.07658,
+    0.07777,
+    0.07896,
+    0.08015,
+    0.08134,
+    0.08253,
+    0.08372,
+    0.08491,
+    0.0861,
+    0.08729,
+    0.08848,
+    0.08967,
+    0.09086,
+    0.09205,
+    0.09324,
+    0.09443,
+    0.09562,
+    0.09681,
+    0.098,
+    0.09919,
+    0.10038,
+    0.10157,
+    0.105952,
+    0.11193,
+    0.117908,
+    0.123886,
+    0.129864,
+    0.135842,
+    0.14182,
+    0.147798,
+    0.153776,
+    0.159754,
+    0.165732,
+    0.17171,
+    0.177688,
+    0.183666,
+    0.189644,
+    0.195622,
+    0.2016,
+    0.21153,
+    0.22146,
+    0.23139,
+    0.24132,
+    0.25125,
+    0.26118,
+    0.27111,
+    0.28104,
+    0.29097,
+    0.3009,
+    0.31083,
+    0.32076,
+    0.33069,
+    0.34062,
+    0.35055,
+    0.36048,
+    0.37041,
+    0.38034,
+    0.39027,
+    0.4002,
+    0.413723,
+    0.427245,
+    0.440768,
+    0.454291,
+    0.467814,
+    0.481336,
+    0.494859,
+    0.508382,
+    0.521905,
+    0.535427,
+    0.54895,
+    0.562473,
+    0.575995,
+    0.589518,
+    0.601843,
+    0.611773,
+    0.621703,
+    0.631633,
+    0.641563,
+    0.651493,
+    0.661423,
+    0.671353,
+    0.681283,
+    0.691213,
+    0.701143,
+    0.711073,
+    0.721003,
+    0.730933,
+    0.740863,
+    0.750793,
+    0.760723,
+    0.770653,
+    0.780583,
+    0.790513,
+    0.798914,
+    0.804257,
+    0.8096,
+    0.814943,
+    0.820286,
+    0.825629,
+    0.830971,
+    0.836314,
+    0.841657,
+    0.847,
+    0.852343,
+    0.857686,
+    0.863029,
+    0.868371,
+    0.873714,
+    0.879057,
+    0.8844,
+    0.889743,
+    0.895086,
+    0.897394,
+    0.898185,
+    0.898976,
+    0.899767,
+    0.900558,
+    0.901349,
+    0.90214,
+    0.902931,
+    0.903722,
+    0.904513,
+    0.905304,
+    0.906095,
+    0.906886,
+    0.907677,
+    0.908468,
+    0.909259,
+    0.91005,
+    0.910841,
+    0.911632,
+    0.912423,
+    0.913214,
+    0.914005,
+    0.914796,
+    0.915587,
+    0.916378,
+    0.917169,
+    0.91796,
+    0.918751,
+    0.919542,
+    0.920333,
+    0.921124,
+    0.921915,
+    0.922706,
+    0.923497,
+    0.924288,
+    0.925079,
+    0.92587,
+    0.926661,
+    0.927452,
+    0.928243,
+    0.929034,
+    0.929825,
+    0.930616,
+    0.931407,
+    0.932198,
+    0.932989,
+    0.93378,
+    0.934571,
+    0.935362,
+    0.936153,
+    0.936944,
+    0.937735,
+    0.938526,
+    0.939317,
+    0.940108,
+    0.940899,
+    0.94169,
+    0.942481,
+    0.943272,
+    0.944063,
+    0.944854,
+    0.945645,
+    0.946436,
+    0.947227,
+    0.948018,
+    0.948809,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 165.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 190.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 220.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 242.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 272.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 300.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 400.0,
+    "zero_point": null
+   },
+   "question_id": 47095,
+   "reasoning": "(a) The outcome is known on December 10, 2026, the scheduled MTS release, about 10 days after the Nov 30 cutoff.\n\n(b) If nothing changed, November 2026 would match November 2025's $173.3bn. The calendar is the same in both years, since November 1 fell on a weekend and those payments moved into October. That figure came in during a year of lower outlays and higher tariff receipts, so it is a floor rather than a central estimate.\n\n(c) If the October trend continued:\n- **Receipts:** November 2025 receipts were $336bn. Net customs duties are down about $12bn or more because of tariff refunds. Withheld income tax is flat and payroll taxes are up modestly. That gives roughly $325\u2013335bn.\n- **Outlays:** November 2025 outlays were $509bn. Growth near 9\u201311%, close to October's 12.2% but a bit lower, gives roughly $555\u2013565bn.\n- **Deficit:** that implies about $220\u2013240bn.\n\n(d) Experts and markets: I found no consensus for November. The FY2027 annual deficit forecasts of $1.9\u20132.2tn imply a monthly average of about $160\u2013180bn. November is usually above average, which is consistent with roughly $200\u2013250bn.\n\n(e) Low scenario: tariff refunds slow, individual and corporate tax receipts surprise upward, and spending timing shifts push outlays into December. The deficit would then land near $150\u2013180bn.\n\n(f) High scenario: large tariff refunds continue, defense and Medicare spending run well ahead of last year, and the calendar adjustments are less favourable than assumed. The deficit could then reach $300\u2013350bn.\n\nPercentile 10: 165\nPercentile 20: 190\nPercentile 40: 220\nPercentile 60: 242\nPercentile 80: 272\nPercentile 90: 300",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051509,
+    0.052617,
+    0.053726,
+    0.054834,
+    0.055943,
+    0.057051,
+    0.05816,
+    0.059269,
+    0.060377,
+    0.061486,
+    0.062594,
+    0.063703,
+    0.064811,
+    0.06592,
+    0.067029,
+    0.068137,
+    0.069246,
+    0.070354,
+    0.071463,
+    0.072571,
+    0.07368,
+    0.074789,
+    0.075897,
+    0.077006,
+    0.078114,
+    0.079223,
+    0.080331,
+    0.08144,
+    0.082549,
+    0.083657,
+    0.084766,
+    0.085874,
+    0.086983,
+    0.088091,
+    0.0892,
+    0.090309,
+    0.091417,
+    0.092526,
+    0.093634,
+    0.094743,
+    0.095851,
+    0.09696,
+    0.098069,
+    0.099177,
+    0.100286,
+    0.101394,
+    0.104298,
+    0.110791,
+    0.117285,
+    0.123778,
+    0.130272,
+    0.136765,
+    0.143259,
+    0.149752,
+    0.156246,
+    0.162739,
+    0.169233,
+    0.175726,
+    0.18222,
+    0.188713,
+    0.195207,
+    0.2017,
+    0.212728,
+    0.223756,
+    0.234783,
+    0.245811,
+    0.256839,
+    0.267867,
+    0.278894,
+    0.289922,
+    0.30095,
+    0.311978,
+    0.323006,
+    0.334033,
+    0.345061,
+    0.356089,
+    0.367117,
+    0.378144,
+    0.389172,
+    0.4002,
+    0.41507,
+    0.42994,
+    0.44481,
+    0.45968,
+    0.47455,
+    0.48942,
+    0.50429,
+    0.51916,
+    0.53403,
+    0.5489,
+    0.56377,
+    0.57864,
+    0.59351,
+    0.605087,
+    0.615017,
+    0.624947,
+    0.634877,
+    0.644807,
+    0.654737,
+    0.664667,
+    0.674597,
+    0.684527,
+    0.694457,
+    0.704387,
+    0.714317,
+    0.724247,
+    0.734177,
+    0.744107,
+    0.754037,
+    0.763967,
+    0.773897,
+    0.783827,
+    0.793757,
+    0.799923,
+    0.804207,
+    0.808491,
+    0.812776,
+    0.81706,
+    0.821344,
+    0.825629,
+    0.829913,
+    0.834197,
+    0.838481,
+    0.842766,
+    0.84705,
+    0.851334,
+    0.855619,
+    0.859903,
+    0.864187,
+    0.868471,
+    0.872756,
+    0.87704,
+    0.881324,
+    0.885609,
+    0.889893,
+    0.894177,
+    0.89731,
+    0.89814,
+    0.89897,
+    0.8998,
+    0.90063,
+    0.90146,
+    0.90229,
+    0.90312,
+    0.90395,
+    0.90478,
+    0.90561,
+    0.90644,
+    0.90727,
+    0.9081,
+    0.90893,
+    0.90976,
+    0.91059,
+    0.91142,
+    0.91225,
+    0.91308,
+    0.91391,
+    0.91474,
+    0.91557,
+    0.9164,
+    0.91723,
+    0.91806,
+    0.91889,
+    0.91972,
+    0.92055,
+    0.92138,
+    0.92221,
+    0.92304,
+    0.92387,
+    0.9247,
+    0.92553,
+    0.92636,
+    0.92719,
+    0.92802,
+    0.92885,
+    0.92968,
+    0.93051,
+    0.93134,
+    0.93217,
+    0.933,
+    0.93383,
+    0.93466,
+    0.93549,
+    0.93632,
+    0.93715,
+    0.93798,
+    0.93881,
+    0.93964,
+    0.94047,
+    0.9413,
+    0.94213,
+    0.94296,
+    0.94379,
+    0.94462,
+    0.94545,
+    0.94628,
+    0.94711,
+    0.94794,
+    0.94877,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 170.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 193.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 220.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 240.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 270.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 305.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 400.0,
+    "zero_point": null
+   },
+   "question_id": 47095,
+   "reasoning": "(a) The November 2026 MTS is due on December 10, 2026, about 10 days from today (November 30).\n\n(b) If nothing changed, the outcome would equal November 2025, which was $173.3bn. That month had the same calendar pattern, with November 1 benefit payments pulled into October and December 1 payments staying in December. November 2025 also had some shutdown-related distortion that probably depressed its outlays.\n\n(c) If the October trend continued, the deficit would be higher. October 2026 outlays rose 12.2% and receipts fell 8.8%, with weaker customs and non-withheld taxes. Applying similar shifts to November:\n- Receipts of about $330bn, down from $336bn, because customs are lower after the tariff refunds and other receipts grow modestly.\n- Outlays of about $550\u2013565bn, up roughly 8\u201311% from $509bn, driven by Medicare, defense and interest.\n- That gives a deficit of roughly $220\u2013240bn.\n\n(d) I found no consensus forecast, and the CBO preview is not out yet. The full-year FY2027 deficit projections are $1.9\u20132.2tn, which is roughly $160\u2013180bn a month on average. November is usually above average, which fits an estimate of about $230bn.\n\n(e) A low outcome of about $150bn could come from:\n- Large one-off receipts.\n- Delayed outlays.\n- A smaller customs drag than expected, for example if tariff refunds taper off.\n- Weaker spending growth than in October.\n\n(f) A high outcome of about $330bn or more could come from:\n- Large additional tariff refunds.\n- Unexpected timing shifts in payments.\n- A big spending surge, such as defense outlays or Medicare timing.\n- Weaker corporate or individual receipts.\n\nPercentile 10: 170\nPercentile 20: 193\nPercentile 40: 220\nPercentile 60: 240\nPercentile 80: 270\nPercentile 90: 305",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051773,
+    0.053146,
+    0.05452,
+    0.055893,
+    0.057266,
+    0.058639,
+    0.060013,
+    0.061386,
+    0.062759,
+    0.064132,
+    0.065505,
+    0.066879,
+    0.068252,
+    0.069625,
+    0.070998,
+    0.072371,
+    0.073745,
+    0.075118,
+    0.076491,
+    0.077864,
+    0.079238,
+    0.080611,
+    0.081984,
+    0.083357,
+    0.08473,
+    0.086104,
+    0.087477,
+    0.08885,
+    0.090223,
+    0.091596,
+    0.09297,
+    0.094343,
+    0.095716,
+    0.097089,
+    0.098462,
+    0.099836,
+    0.101209,
+    0.105817,
+    0.112042,
+    0.118267,
+    0.124492,
+    0.130717,
+    0.136942,
+    0.143167,
+    0.149392,
+    0.155617,
+    0.161842,
+    0.168067,
+    0.174292,
+    0.180517,
+    0.186742,
+    0.192967,
+    0.199192,
+    0.207674,
+    0.217285,
+    0.226897,
+    0.236508,
+    0.246119,
+    0.255731,
+    0.265342,
+    0.274953,
+    0.284565,
+    0.294176,
+    0.303787,
+    0.313398,
+    0.32301,
+    0.332621,
+    0.342232,
+    0.351844,
+    0.361455,
+    0.371066,
+    0.380677,
+    0.390289,
+    0.3999,
+    0.414064,
+    0.428229,
+    0.442393,
+    0.456557,
+    0.470721,
+    0.484886,
+    0.49905,
+    0.513214,
+    0.527379,
+    0.541543,
+    0.555707,
+    0.569871,
+    0.584036,
+    0.5982,
+    0.608836,
+    0.619471,
+    0.630107,
+    0.640743,
+    0.651379,
+    0.662014,
+    0.67265,
+    0.683286,
+    0.693921,
+    0.704557,
+    0.715193,
+    0.725829,
+    0.736464,
+    0.7471,
+    0.757736,
+    0.768371,
+    0.779007,
+    0.789643,
+    0.798726,
+    0.804704,
+    0.810682,
+    0.81666,
+    0.822638,
+    0.828616,
+    0.834594,
+    0.840572,
+    0.84655,
+    0.852528,
+    0.858506,
+    0.864484,
+    0.870462,
+    0.87644,
+    0.882418,
+    0.888396,
+    0.894374,
+    0.89683,
+    0.897524,
+    0.898218,
+    0.898913,
+    0.899607,
+    0.900301,
+    0.900996,
+    0.90169,
+    0.902384,
+    0.903079,
+    0.903773,
+    0.904467,
+    0.905162,
+    0.905856,
+    0.90655,
+    0.907245,
+    0.907939,
+    0.908633,
+    0.909328,
+    0.910022,
+    0.910717,
+    0.911411,
+    0.912105,
+    0.9128,
+    0.913494,
+    0.914188,
+    0.914883,
+    0.915577,
+    0.916271,
+    0.916966,
+    0.91766,
+    0.918354,
+    0.919049,
+    0.919743,
+    0.920437,
+    0.921132,
+    0.921826,
+    0.92252,
+    0.923215,
+    0.923909,
+    0.924603,
+    0.925298,
+    0.925992,
+    0.926687,
+    0.927381,
+    0.928075,
+    0.92877,
+    0.929464,
+    0.930158,
+    0.930853,
+    0.931547,
+    0.932241,
+    0.932936,
+    0.93363,
+    0.934324,
+    0.935019,
+    0.935713,
+    0.936407,
+    0.937102,
+    0.937796,
+    0.93849,
+    0.939185,
+    0.939879,
+    0.940573,
+    0.941268,
+    0.941962,
+    0.942657,
+    0.943351,
+    0.944045,
+    0.94474,
+    0.945434,
+    0.946128,
+    0.946823,
+    0.947517,
+    0.948211,
+    0.948906,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 156.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 180.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 211.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 232.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 260.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 285.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 400.0,
+    "zero_point": null
+   },
+   "question_id": 47095,
+   "reasoning": "(a) The MTS for November 2026 is due December 10, 2026, about 10 days after this forecast date.\n\n(b) If nothing changed, the result would match November 2025's deficit of $173.3bn. The calendar is nearly identical in both years: November 1 benefits fall on a weekend and are paid in October, and December 1 payments stay in December. That makes the year-over-year comparison roughly like-for-like.\n\n(c) If the October trend continued, the deficit would be well above last year's.\n- Outlays rose 12% in October, led by Medicare, defense and net interest. Applying roughly 8\u201310% growth to November 2025's $509bn gives outlays of about $550\u2013560bn.\n- Customs receipts are lower because of the tariff ruling and the refunds that followed. That costs perhaps $10\u201325bn against November 2025.\n- Withheld income tax and payroll taxes should grow modestly. The large October drop in non-withheld income tax payments matters less in November.\n- Receipts of about $325\u2013335bn against outlays of about $555bn put the deficit near $220\u2013235bn.\n- Part of the November 2025 outlay base may have been distorted by the shutdown and its back-pay timing, which adds some uncertainty to the comparison.\n\n(d) The only formal numbers I have are annual. CBO projects a $1.887tn deficit for FY2027, OMB $2.172tn, and primary dealers $2.056tn. These imply a deficit growing a few percent to 10% above FY2026's $1.993tn. No November-specific consensus was found. CBO's estimate and the DTS data will arrive around December 8\u201310. Historically, early estimates have missed the final figure by $5\u201318bn.\n\n(e) A low outcome of $140\u2013160bn could come from several sources. Tariff refunds could slow while new tariffs lift customs receipts. Outlay timing could shift, with some payments landing in December or October. Corporate or other receipts could surprise to the upside.\n\n(f) A high outcome of $290\u2013340bn is possible if large tariff refunds are lumpy and concentrated in November. Other possibilities are extra outlays such as defense, interest or Medicare timing, or an unexpected payment-calendar shift pulling December benefits into November.\n\nPercentile 10: 156\nPercentile 20: 180\nPercentile 40: 211\nPercentile 60: 232\nPercentile 80: 260\nPercentile 90: 285",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05159,
+    0.05278,
+    0.05397,
+    0.05516,
+    0.05635,
+    0.05754,
+    0.05873,
+    0.05992,
+    0.06111,
+    0.0623,
+    0.06349,
+    0.06468,
+    0.06587,
+    0.06706,
+    0.06825,
+    0.06944,
+    0.07063,
+    0.07182,
+    0.07301,
+    0.0742,
+    0.07539,
+    0.07658,
+    0.07777,
+    0.07896,
+    0.08015,
+    0.08134,
+    0.08253,
+    0.08372,
+    0.08491,
+    0.0861,
+    0.08729,
+    0.08848,
+    0.08967,
+    0.09086,
+    0.09205,
+    0.09324,
+    0.09443,
+    0.09562,
+    0.09681,
+    0.098,
+    0.09919,
+    0.10038,
+    0.10157,
+    0.10694,
+    0.1144,
+    0.12186,
+    0.12932,
+    0.13678,
+    0.14424,
+    0.1517,
+    0.15916,
+    0.16662,
+    0.17408,
+    0.18154,
+    0.189,
+    0.19646,
+    0.205402,
+    0.217308,
+    0.229214,
+    0.24112,
+    0.253026,
+    0.264932,
+    0.276838,
+    0.288744,
+    0.30065,
+    0.312556,
+    0.324462,
+    0.336368,
+    0.348274,
+    0.36018,
+    0.372086,
+    0.383992,
+    0.395898,
+    0.410878,
+    0.427394,
+    0.443911,
+    0.460428,
+    0.476944,
+    0.493461,
+    0.509978,
+    0.526494,
+    0.543011,
+    0.559528,
+    0.576044,
+    0.592561,
+    0.606333,
+    0.618733,
+    0.631133,
+    0.643533,
+    0.655933,
+    0.668333,
+    0.680733,
+    0.693133,
+    0.705533,
+    0.717933,
+    0.730333,
+    0.742733,
+    0.755133,
+    0.767533,
+    0.779933,
+    0.792333,
+    0.800796,
+    0.807289,
+    0.813783,
+    0.820276,
+    0.82677,
+    0.833263,
+    0.839757,
+    0.84625,
+    0.852743,
+    0.859237,
+    0.86573,
+    0.872224,
+    0.878717,
+    0.885211,
+    0.891704,
+    0.896248,
+    0.89689,
+    0.897533,
+    0.898176,
+    0.898819,
+    0.899462,
+    0.900104,
+    0.900747,
+    0.90139,
+    0.902033,
+    0.902676,
+    0.903318,
+    0.903961,
+    0.904604,
+    0.905247,
+    0.90589,
+    0.906532,
+    0.907175,
+    0.907818,
+    0.908461,
+    0.909104,
+    0.909746,
+    0.910389,
+    0.911032,
+    0.911675,
+    0.912318,
+    0.91296,
+    0.913603,
+    0.914246,
+    0.914889,
+    0.915532,
+    0.916174,
+    0.916817,
+    0.91746,
+    0.918103,
+    0.918746,
+    0.919388,
+    0.920031,
+    0.920674,
+    0.921317,
+    0.92196,
+    0.922602,
+    0.923245,
+    0.923888,
+    0.924531,
+    0.925174,
+    0.925816,
+    0.926459,
+    0.927102,
+    0.927745,
+    0.928388,
+    0.92903,
+    0.929673,
+    0.930316,
+    0.930959,
+    0.931602,
+    0.932244,
+    0.932887,
+    0.93353,
+    0.934173,
+    0.934816,
+    0.935458,
+    0.936101,
+    0.936744,
+    0.937387,
+    0.93803,
+    0.938672,
+    0.939315,
+    0.939958,
+    0.940601,
+    0.941244,
+    0.941886,
+    0.942529,
+    0.943172,
+    0.943815,
+    0.944458,
+    0.9451,
+    0.945743,
+    0.946386,
+    0.947029,
+    0.947672,
+    0.948314,
+    0.948957,
+    0.9496
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 165.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 185.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 210.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 228.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 252.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 275.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 400.0,
+    "zero_point": null
+   },
+   "question_id": 47095,
+   "reasoning": "(a) **Time until known:** About 10 days. The November 2026 MTS is due December 10, 2026, and CBO's preview should come around December 8.\n\n(b) **If nothing changed:** Repeating November 2025 gives about $173bn. The calendar is similar: November 1 payments were pulled into October in both years, and December 1 payments stay in December in both years.\n\n(c) **If the current trend continued:** The deficit would be clearly wider than last November.\n- **Outlays:** October outlays ran +12% year-over-year, with Medicare, defense and interest all strong. Applying 8\u201312% growth to last November's $509bn gives about $550\u2013570bn.\n- **Receipts:** Net customs duties are roughly $10\u201315bn lower because of tariff refunds after the Supreme Court decision. Other receipts are growing modestly. That puts receipts around $325\u2013340bn.\n- **Result:** A deficit of about $215\u2013245bn. October's underlying deterioration ($94\u2013131bn year-over-year after timing adjustments) would argue for the upper part of that range. November's smaller receipt base and the absence of October's non-withheld tax shortfall argue for a smaller gap.\n\n(d) **Experts and markets:** I found no consensus for November yet. Full-year FY2027 projections ($1.9\u20132.2tn, against FY2026's $1.99tn) imply modest year-over-year widening. October's jump suggests the early-year run rate is worse than that. Last November's consensus of $205bn overshot the actual figure.\n\n(e) **Low scenario (~$150\u2013170bn):** Tariff refunds taper off sharply, receipts are strong, and October's defense and Medicare surge proves to be timing pulled forward from November. There is also a possible base effect from the late-2025 shutdown distorting November 2025 outlays.\n\n(f) **High scenario (~$300bn+):** A large lump of tariff refunds lands in November, defense and other spending stays elevated, and some accounting shift (for example, student loans or other credit reestimates) adds outlays.\n\nPercentile 10: 165\nPercentile 20: 185\nPercentile 40: 210\nPercentile 60: 228\nPercentile 80: 252\nPercentile 90: 275",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051354,
+    0.052307,
+    0.053261,
+    0.054215,
+    0.055168,
+    0.056122,
+    0.057076,
+    0.058029,
+    0.058983,
+    0.059937,
+    0.06089,
+    0.061844,
+    0.062798,
+    0.063751,
+    0.064705,
+    0.065659,
+    0.066612,
+    0.067566,
+    0.06852,
+    0.069473,
+    0.070427,
+    0.07138,
+    0.072334,
+    0.073288,
+    0.074241,
+    0.075195,
+    0.076149,
+    0.077102,
+    0.078056,
+    0.07901,
+    0.079963,
+    0.080917,
+    0.081871,
+    0.082824,
+    0.083778,
+    0.084732,
+    0.085685,
+    0.086639,
+    0.087593,
+    0.088546,
+    0.0895,
+    0.090454,
+    0.091407,
+    0.092361,
+    0.093315,
+    0.094268,
+    0.095222,
+    0.096176,
+    0.097129,
+    0.098083,
+    0.099037,
+    0.09999,
+    0.100944,
+    0.101898,
+    0.10502,
+    0.11248,
+    0.11994,
+    0.1274,
+    0.13486,
+    0.14232,
+    0.14978,
+    0.15724,
+    0.1647,
+    0.17216,
+    0.17962,
+    0.18708,
+    0.19454,
+    0.202,
+    0.212636,
+    0.223271,
+    0.233907,
+    0.244543,
+    0.255179,
+    0.265814,
+    0.27645,
+    0.287086,
+    0.297721,
+    0.308357,
+    0.318993,
+    0.329629,
+    0.340264,
+    0.3509,
+    0.361536,
+    0.372171,
+    0.382807,
+    0.393443,
+    0.40549,
+    0.42036,
+    0.43523,
+    0.4501,
+    0.46497,
+    0.47984,
+    0.49471,
+    0.50958,
+    0.52445,
+    0.53932,
+    0.55419,
+    0.56906,
+    0.58393,
+    0.5988,
+    0.609436,
+    0.620071,
+    0.630707,
+    0.641343,
+    0.651979,
+    0.662614,
+    0.67325,
+    0.683886,
+    0.694521,
+    0.705157,
+    0.715793,
+    0.726429,
+    0.737064,
+    0.7477,
+    0.758336,
+    0.768971,
+    0.779607,
+    0.790243,
+    0.799408,
+    0.805633,
+    0.811858,
+    0.818083,
+    0.824308,
+    0.830533,
+    0.836758,
+    0.842983,
+    0.849208,
+    0.855433,
+    0.861658,
+    0.867883,
+    0.874108,
+    0.880333,
+    0.886558,
+    0.892783,
+    0.897202,
+    0.898008,
+    0.898814,
+    0.89962,
+    0.900427,
+    0.901233,
+    0.902039,
+    0.902845,
+    0.903651,
+    0.904457,
+    0.905263,
+    0.906069,
+    0.906876,
+    0.907682,
+    0.908488,
+    0.909294,
+    0.9101,
+    0.910906,
+    0.911712,
+    0.912518,
+    0.913324,
+    0.914131,
+    0.914937,
+    0.915743,
+    0.916549,
+    0.917355,
+    0.918161,
+    0.918967,
+    0.919773,
+    0.92058,
+    0.921386,
+    0.922192,
+    0.922998,
+    0.923804,
+    0.92461,
+    0.925416,
+    0.926222,
+    0.927029,
+    0.927835,
+    0.928641,
+    0.929447,
+    0.930253,
+    0.931059,
+    0.931865,
+    0.932671,
+    0.933478,
+    0.934284,
+    0.93509,
+    0.935896,
+    0.936702,
+    0.937508,
+    0.938314,
+    0.93912,
+    0.939927,
+    0.940733,
+    0.941539,
+    0.942345,
+    0.943151,
+    0.943957,
+    0.944763,
+    0.945569,
+    0.946376,
+    0.947182,
+    0.947988,
+    0.948794,
+    0.9496
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 182.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 202.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 230.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 250.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 278.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 302.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 400.0,
+    "zero_point": null
+   },
+   "question_id": 47095,
+   "reasoning": "**(a) Time until the outcome is known:** About 10 days. The November 2026 MTS is due December 10, 2026 at 2:00 p.m. ET. CBO's Monthly Budget Review and the November Daily Treasury Statement totals should come a few days earlier.\n\n**(b) Outcome if nothing changed:** About $173bn. That is a straight repeat of November 2025, which had the same calendar: November 1 payments were pulled into October, and the December 1 payments stayed in December.\n\n**(c) Outcome if the current trend continued:** About $230\u2013270bn. My rough bottom-up estimate of the November items:\n- **Receipts:** net customs duties are down roughly $10\u201312bn year over year because of tariff refunds and lower collections. Withheld tax is roughly flat, possibly held down by lower withholding under the 2025 tax law. That puts receipts near $325\u2013335bn.\n- **Outlays:** they grew 12% in October, driven by defense (+29%), Medicare, Social Security and net interest. Growth of 8\u201312% on November 2025's $509bn gives about $550\u2013570bn.\n\nSome of October's roughly $94\u2013131bn underlying year-over-year deterioration probably reflects the October\u2013November 2025 government shutdown holding down last year's spending, so not all of it carries into November. Last November's shutdown effects cut both ways: spending was suppressed early in the month, and back pay inflated it after November 12. On balance, my central estimate is about $245bn.\n\n**(d) Expectations of experts and markets:** I found no published consensus. Full-year projections for FY2027 are $1.89\u20132.17tn, against $1.99tn for FY2026, which implies modest year-over-year widening on average. October's actual result ran well above that pace. The November 2025 consensus had been $205bn against an actual $173bn, so misses of $30bn or more are common.\n\n**(e) Low-outcome scenario (about $170\u2013190bn):** Tariff refunds largely end and gross customs collections hold up. October's defense and Medicare surge turns out to be timing, such as front-loaded contract payments, and reverses. Last year's shutdown back pay makes the November 2025 base relatively heavy. Corporate or non-withheld receipts surprise to the upside.\n\n**(f) High-outcome scenario (about $320bn+):** A large batch of court-ordered tariff refunds lands in November. Defense spending under the reconciliation law keeps accelerating. Interest costs keep compounding. A timing quirk adds outlays, for example some December-related payments or large Medicaid or education disbursements.\n\nPercentile 10: 182\nPercentile 20: 202\nPercentile 40: 230\nPercentile 60: 250\nPercentile 80: 278\nPercentile 90: 302",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051479,
+    0.052558,
+    0.053637,
+    0.054717,
+    0.055796,
+    0.056875,
+    0.057954,
+    0.059033,
+    0.060112,
+    0.061192,
+    0.062271,
+    0.06335,
+    0.064429,
+    0.065508,
+    0.066587,
+    0.067667,
+    0.068746,
+    0.069825,
+    0.070904,
+    0.071983,
+    0.073063,
+    0.074142,
+    0.075221,
+    0.0763,
+    0.077379,
+    0.078458,
+    0.079537,
+    0.080617,
+    0.081696,
+    0.082775,
+    0.083854,
+    0.084933,
+    0.086013,
+    0.087092,
+    0.088171,
+    0.08925,
+    0.090329,
+    0.091408,
+    0.092488,
+    0.093567,
+    0.094646,
+    0.095725,
+    0.096804,
+    0.097883,
+    0.098962,
+    0.100042,
+    0.101121,
+    0.1022,
+    0.110483,
+    0.118767,
+    0.12705,
+    0.135333,
+    0.143617,
+    0.1519,
+    0.160183,
+    0.168467,
+    0.17675,
+    0.185033,
+    0.193317,
+    0.2016,
+    0.212236,
+    0.222871,
+    0.233507,
+    0.244143,
+    0.254779,
+    0.265414,
+    0.27605,
+    0.286686,
+    0.297321,
+    0.307957,
+    0.318593,
+    0.329229,
+    0.339864,
+    0.3505,
+    0.361136,
+    0.371771,
+    0.382407,
+    0.393043,
+    0.40509,
+    0.41996,
+    0.43483,
+    0.4497,
+    0.46457,
+    0.47944,
+    0.49431,
+    0.50918,
+    0.52405,
+    0.53892,
+    0.55379,
+    0.56866,
+    0.58353,
+    0.5984,
+    0.609428,
+    0.620456,
+    0.631483,
+    0.642511,
+    0.653539,
+    0.664567,
+    0.675594,
+    0.686622,
+    0.69765,
+    0.708678,
+    0.719706,
+    0.730733,
+    0.741761,
+    0.752789,
+    0.763817,
+    0.774844,
+    0.785872,
+    0.7969,
+    0.802439,
+    0.807978,
+    0.813517,
+    0.819056,
+    0.824594,
+    0.830133,
+    0.835672,
+    0.841211,
+    0.84675,
+    0.852289,
+    0.857828,
+    0.863367,
+    0.868906,
+    0.874444,
+    0.879983,
+    0.885522,
+    0.891061,
+    0.8966,
+    0.897336,
+    0.898072,
+    0.898808,
+    0.899544,
+    0.900281,
+    0.901017,
+    0.901753,
+    0.902489,
+    0.903225,
+    0.903961,
+    0.904697,
+    0.905433,
+    0.906169,
+    0.906906,
+    0.907642,
+    0.908378,
+    0.909114,
+    0.90985,
+    0.910586,
+    0.911322,
+    0.912058,
+    0.912794,
+    0.913531,
+    0.914267,
+    0.915003,
+    0.915739,
+    0.916475,
+    0.917211,
+    0.917947,
+    0.918683,
+    0.919419,
+    0.920156,
+    0.920892,
+    0.921628,
+    0.922364,
+    0.9231,
+    0.923836,
+    0.924572,
+    0.925308,
+    0.926044,
+    0.926781,
+    0.927517,
+    0.928253,
+    0.928989,
+    0.929725,
+    0.930461,
+    0.931197,
+    0.931933,
+    0.932669,
+    0.933406,
+    0.934142,
+    0.934878,
+    0.935614,
+    0.93635,
+    0.937086,
+    0.937822,
+    0.938558,
+    0.939294,
+    0.940031,
+    0.940767,
+    0.941503,
+    0.942239,
+    0.942975,
+    0.943711,
+    0.944447,
+    0.945183,
+    0.945919,
+    0.946656,
+    0.947392,
+    0.948128,
+    0.948864,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 172.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 190.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 218.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 238.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 265.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 292.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 400.0,
+    "zero_point": null
+   },
+   "question_id": 47095,
+   "reasoning": "**(a) Time until the outcome is known:** about 10 days. The November 2026 MTS is due December 10, 2026; FRED lists the same date. CBO's Monthly Budget Review should give a preview around December 8.\n\n**(b) Outcome if nothing changed:** about $173bn, repeating November 2025. The calendars match: in both years the November 1 benefit payments were made in October, and December 1 payments stay in December.\n\n**(c) Outcome if the current trend continued:**\n- **Receipts:** November 2025 receipts were $336bn. Net customs duties are now cut by refunds following the Supreme Court decision, which costs roughly $10\u201315bn. Withheld income tax is flat. Receipts therefore come to roughly $325\u2013335bn.\n- **Outlays:** November 2025 outlays were $509bn. Medicare, Social Security, interest and defense are growing about 8\u201312%, giving roughly $550\u2013565bn.\n- **Implied deficit:** about $215\u2013250bn.\n\n**Caveats on the October trend:**\n- October 2026's 42% jump is likely overstated. October 2025 outlays were probably held down by the government shutdown, which ended November 12, 2025, so some catch-up spending such as back pay likely landed in November 2025.\n- Part of the drop in non-withheld tax payments probably reflects one-off deadline extensions in October 2025.\n- Both points temper the extrapolation, so I put the central estimate at about $230bn.\n\n**(d) Expert and market expectations:** No published consensus for November yet. For the full fiscal year, CBO, OMB and the primary dealers project deficits of $1.89\u20132.17tn, about the same as or above FY2026. That is consistent with a November figure above last year's $173bn.\n\n**(e) Unexpected low scenario (about $160\u2013180bn):**\n- Tariff refunds have largely run their course.\n- Corporate or non-withheld tax receipts come in strong.\n- Defense and other outlay timing reverses after October's front-loading.\n- Some November 2025 shutdown catch-up spending makes the year-ago base look heavier than it really was.\n\n**(f) Unexpected high scenario (above $300bn):**\n- A large lump of tariff refunds goes out.\n- Defense spending keeps surging.\n- Spending is accelerated, or a payment-timing quirk shifts outlays into November.\n- Receipts weaken further.\n\nPercentile 10: 172\nPercentile 20: 190\nPercentile 40: 218\nPercentile 60: 238\nPercentile 80: 265\nPercentile 90: 292",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: November 2026 U.S. federal deficit (MTS figure)**\n\n**Current state (as of Nov 30, 2026)**\n- FY2026 ended with a deficit of about $2.0 trillion. CBO says this was an increase of $217 billion (or 12 percent) from the deficit recorded in the previous year.\n- The most recent full month is October 2026. CBO estimates a deficit of $409 billion, and the monthly deficit in October is $125 billion more than in October 2025.\n- The prior month was lighter. Treasury reported a deficit of $167 billion for August, and CBO estimated September at $27 billion.\n- Revenue is not the main driver of the gap. In October, revenue totaled about $369 billion, a decrease of $36 billion from last year, while spending rose.\n\n**Scheduled before the question closes**\n- CBO's November 2026 Monthly Budget Review has not yet been found. Its prior reports came out about the 8th to 10th of the following month (e.g., December 8, 2025 for November 2025). Its estimate is not used for resolution, but it will be an early signal.\n- The MTS release date of December 10, 2026 is taken from the question. I did not confirm it against Treasury's 2026 release calendar.\n\n**Historical base rates**\n- The November 2025 MTS reported a deficit of $173.3 billion (vs $205 billion expected), which was down -52.8% YoY from the $366.8 billion deficit in November 2024.\n- CBO's early estimate for November 2025 was $155 billion, about $18 billion below the MTS figure. CBO's preliminary estimate and the MTS can differ meaningfully.\n- The November 2024 figure was inflated by calendar timing. CBO said that if not for those shifts, the deficit in November 2025 would have been $24 billion less than in the same month last year.\n- My own calendar check, not from a source: November 1, 2026 is a Sunday, and November 1, 2025 was a Saturday. Both years likely moved the November 1 benefit payments into October, so the year-over-year comparison should be roughly like-for-like on that point. December 1, 2026 is a Tuesday, so no December payments should be pulled into November.\n- Trend: FY2026 outlays rose 6%, and revenue rose 3% (CBO). Year-over-year monthly comparisons in late FY2026 have mostly shown wider deficits, but October 2026 is the only recent month I have a comparison for.\n\n**How it resolves if nothing changes**\n- The MTS for November 2026 would be published around December 10, 2026. The resolving number is the \"Total Surplus (+) or Deficit (-)\" for November in Table 1, divided by 1,000. A deficit resolves as a positive figure in billions.\n- Using the November 2025 MTS ($173.3B) as the reference point, a result in a similar range is plausible given the year-over-year trend. I did not find a consensus forecast for November 2026, and I did not find the November 2026 Daily Treasury Statement totals.\n\n**What I could not find**\n- A CBO or market estimate for November 2026.\n- Confirmation of the 2026 MTS release schedule.\n- Any November 2026 daily or preliminary Treasury data.\n- Any revisions to the November 2025 MTS, which I used as the base-year comparison.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Not decided.** The release is still ahead: FRED lists Next Release Date: Dec 10, 2026, which confirms the date the first rundown could not verify.\n\n**1. Base rate**\n- Treasury notes that November has been a deficit month 69 times out of 70 fiscal years (as of the FY2024 statement). A November surplus is historically very rare.\n- Recent Novembers: $249 billion in November [2022], a 30% increase from a year earlier. In 2023 the figure was $314.01 billion, up 26%. The 2024 figure of $367B comes from the first rundown; I did not verify it.\n- The November 2025 figure is confirmed at $173.277B in the July 2026 MTS table.\n- Over four Novembers the range was about $173B to $367B. Year-over-year moves ran roughly 26% to 53%.\n\n**2. Primary source (October 2026 MTS, released November 12)**\n- The October 2026 deficit was $404.06 billion, not the $409B CBO estimate the first rundown cited. Revenue was $368.94 billion against $773 billion of spending.\n- The MTS footnote says payments accelerated into October, because November 1, 2026 fell on a weekend. The November 2025 base had the same shift, so the year-over-year comparison is roughly like for like, as the first rundown assumed.\n- I did not find a November 2026 Daily Treasury Statement total or any revision to the November 2025 figure.\n\n**3. Strongest evidence against the first rundown's \"similar range\" framing**\n- Adjusting for the calendar shift, the October deficit was $285 billion, \u2026 a $94 billion, or 49%, jump. That is a worse underlying trend, not a flat one.\n- Tariff receipts fell 39% even after the calendar adjustment, which points to weaker revenue.\n- The first rundown's claim that Nov 2024 was inflated by timing is consistent with the calendar logic above. The 2025 base is therefore not an inflated comparison, and the trend argues against expecting a repeat of the low November 2025 result.\n\n**What I could not find**\n- CBO's November 2026 Monthly Budget Review or any market consensus.\n- Any November 2026 Daily Treasury Statement data.\n- Independent verification of the November 2024 ($367B) and CBO's November 2025 ($155B) figures.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T18:30:45.932190+00:00",
+ "scheduled_resolution_time": "2026-12-10T23:00:00+00:00",
+ "status": "forecast",
+ "title": "What will the U.S. federal budget deficit for November 2026 be, as reported in the Monthly Treasury Statement (in billions of dollars)?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46837"
+}

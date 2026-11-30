@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-11-30T18:30:04.056039+00:00",
+ "close_time": "2026-11-30T21:23:01+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.139531,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001128,
+   "in": 3775,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012828,
+   "in": 3399,
+   "out": 603,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.029882,
+   "in": 8436,
+   "out": 1301,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001568,
+   "in": 13150,
+   "out": 503,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025358,
+   "in": 38956,
+   "out": 2924,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025023,
+   "in": 27161,
+   "out": 4614,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.042692,
+   "in": 4218,
+   "out": 1291,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001052,
+   "in": 2361,
+   "out": 1632,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T21:23:01+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T18:32:00.206097+00:00",
+ "num_forecasters": 95,
+ "open_time": "2026-11-30T18:23:01+00:00",
+ "post_id": 46836,
+ "prediction": 0.27,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47094,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.25,
+   "question_id": 47094,
+   "reasoning": "(a) The flash comes out on 4 December and the regular release on 11 December, so the outcome is known in about 11 days (11 December 2026).\n\n(b) The status quo is NO: all four November figures (CPIF and CPIF-XE, each as a 12-month and a 1-month change) are identical across the two releases. Flash and final have historically matched most of the time.\n\n(c) A NO scenario: the flash shows CPIF 12-month at 1.0, CPIF monthly at 0.3, CPIF-XE 12-month at 0.2 and CPIF-XE monthly at 0.1. The final release confirms all four. The mean absolute error is about 0.01 pp, so most unrounded values are not near a rounding boundary.\n\n(d) A YES scenario: a late-arriving price correction, for example in clothing, recreation or package holidays, shifts one unrounded figure by 0.01\u20130.03 pp across a rounding boundary. The most exposed figure is the CPIF-XE monthly change, which the research notes suggest moved from -0.2 to -0.1 in October. That shift could be real, but it is unverified because the column headers were not seen. A 12-month rate could also move.\n\n**Probability estimate.** There are four figures, and they are highly correlated because CPIF and CPIF-XE share most of their underlying data. With a mean absolute error of about 0.01 pp, the chance that any single rounded figure flips is roughly 10\u201315%. The monthly CPIF-XE figure and the 12-month figures are driven by the same revisions, so the four are not independent. Across the four figures, I put the chance of at least one change at about 20\u201330%.\n\nThe October evidence is ambiguous. If the monthly CPIF-XE figure really did move from -0.2 to -0.1, that suggests such revisions occur fairly often. SCB's flash has also been revised in some other months, for instance in CPI monthly changes. I settle on about 25%.\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.2,
+   "question_id": 47094,
+   "reasoning": "(a) About 11 days remain until the outcome is known. The flash comes out on 4 December and the regular release on 11 December 2026.\n\n(b) The status quo is NO: all four figures (CPIF and CPIF-XE, each for the 12-month and 1-month change) are identical in the two releases.\n\n(c) A NO scenario: the flash is revised only at the second decimal, or not at all. The regular release then repeats the same four one-decimal figures. SCB says the mean absolute error is about 0.01 percentage points, so this is the usual outcome.\n\n(d) A YES scenario: a late-arriving or corrected price quote, for example for clothing or recreation, shifts one index by 0.02 to 0.05. That moves a figure sitting near a rounding boundary. Monthly changes are most exposed, because they are republished from reviewed microdata.\n\nReasoning on the base rate:\n- Each of the four figures has some chance of changing. With a mean absolute error of about 0.01 pp, a revision of that size flips a one-decimal rounding with probability of roughly 10% per figure.\n- The four figures are strongly correlated, because the CPIF and CPIF-XE changes share the same underlying revisions. The 12-month and 1-month figures of one measure move together. That gives a combined chance of about 15\u201325%.\n- The October 1-month CPIF-XE claim from the research assistant is unverified. The assistant's table reading may be wrong, since the 12-month figure is clearly 0.1 and the table order is uncertain. I give it little weight.\n- Historically, flash revisions at the one-decimal level seem to occur in perhaps 10\u201320% of months across the headline figures.\n- Allowing for individual months deviating more, and for the volatility of 2026 energy and seasonal items, I put the probability at about 20%.\n\nProbability: 20%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.27,
+   "question_id": 47094,
+   "reasoning": "(a) The outcome is known on 11 December 2026, when the regular release comes out. That is 11 days from now, and the flash comes out on 4 December.\n\n(b) The status quo outcome is NO. The flash and the regular release usually carry the same four one-decimal figures.\n\n(c) A NO scenario: the flash shows CPIF 12-month at 1.0, CPIF monthly at 0.2, CPIF-XE 12-month at 0.2 and CPIF-XE monthly at 0.3. The final data move by only 0.00\u20130.02 points, none of the unrounded values sits near a rounding boundary, and all four figures match.\n\n(d) A YES scenario: one of the four figures sits near a rounding boundary, for example a monthly CPIF-XE of 0.249. The microdata review then shifts it by 0.01\u20130.02 points and the printed value changes. Clothing, footwear and recreation prices, which are the least reliable in the flash, are a likely source.\n\nThe base rate matters most here. SCB reports a mean absolute error of about 0.01 points for the flash. A one-decimal figure flips when the revision crosses a rounding boundary. With a typical revision of 0.01 points, the chance per figure is roughly 10%. The 12-month and 1-month figures for the same measure are strongly correlated, but the monthly and annual figures have different rounding positions. For four figures I estimate roughly 20\u201330% that at least one changes.\n\nThe October evidence is ambiguous. My assistant thinks the monthly CPIF-XE moved from -0.2 to -0.1, but this is an inference from a table row with no column headers. The question background says all three annual rates matched in October. It also says monthly changes are especially exposed, which suggests monthly revisions are not rare. The revisions SCB mentions in the October release were 0.01 and 0.04, and a 0.04 shift would flip a figure about 40% of the time. Revisions of that size are not that uncommon.\n\nI estimate about 27%.\n\nProbability: 27%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.3,
+   "question_id": 47094,
+   "reasoning": "**(a) Time left:** The flash comes out on 4 December 2026 and the regular release on 11 December 2026, both at 08:00 CET. The outcome will be known in about 11 days.\n\n**(b) Status quo:** SCB's flash figures are usually confirmed. In October all three annual rates matched, and in July the CPI annual and monthly figures matched. Absent a revision that crosses a rounding boundary, the question resolves NO.\n\n**(c) No scenario:** The regular release revises the November indices by about 0.01 pp or less. None of the unrounded CPIF or CPIF-XE values (12-month or 1-month) sits close enough to a 0.x5 boundary to flip. All four printed figures match the flash.\n\n**(d) Yes scenario:** Reviewed microdata shifts CPIF-XE by a couple of hundredths. Clothing and recreation, which SCB flags as the most revision-prone groups, carry more weight in CPIF-XE. That shift crosses a rounding boundary in either the monthly or the annual figure. The research assistant's reading of October suggests this may already have happened once, with the CPIF-XE monthly change moving from -0.2 to -0.1, though that reading is unverified.\n\n**Rationale:**\n- SCB reports a mean absolute deviation of about 0.01 pp. If the unrounded value is spread evenly within a 0.1 rounding bin, a 0.01 revision flips the printed figure roughly 10% of the time.\n- There are four figures. A revision to an index moves both the monthly and the 12-month change for that measure by almost the same amount, so the two are correlated in size. Their positions relative to rounding boundaries are essentially independent, though, so each acts as a separate chance to flip.\n- CPIF-XE revisions are probably somewhat larger than CPIF's, because energy dominates the CPIF swings and energy prices are measured fairly precisely.\n- A naive calculation (1 \u2212 0.9\u2074) gives about 34%. Taking a slightly lower per-figure rate for CPIF gives about 25\u201330%. The possible October monthly revision nudges the estimate upward.\n- Status-quo weighting argues that confirmation is the more common outcome, and I take that as the main anchor.\n\nProbability: 30%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: SCB November 2026 CPIF/CPIF-XE flash vs. regular release**\n\n**Current state (as of 30 Nov 2026)**\n- The latest published figures are for October 2026. The flash put CPIF at 1.1% and CPIF-XE at 0.1% on a 12-month basis, with CPIF-XE falling 0.2% month on month. The preliminary CPIF rate fell from 1.5 percent in September to 1.1 percent in October. CPIF-XE dropped from 0.5 percent in September to 0.1 percent in October according to preliminary numbers. The monthly change for CPIF-XE from September to October was -0.2 percent.\n- The regular October release (12 Nov) kept CPIF at 1.1% and CPIF-XE 12-month at 0.1%. The CPIF-XE was 0.1 percent in October, compared with 0.5 percent in September. Its table row for CPIF-XE shows an index of 122.96, then -0.1 and 0.1. I read the first figure as the 1-month change and the second as the 12-month change, since the text confirms 0.1 is the 12-month figure. On that reading, the regular release's 1-month CPIF-XE (-0.1) differs from the flash (-0.2). I did not find a sentence in the release stating the 1-month figure directly, so this reading should be checked against the table.\n- The Riksbank's target measure is CPIF, and its page shows the October figure at 1.1%, with 1.5% in September. The target is for inflation to be 2 per cent per year, measured as the annual percentage change in the CPIF.\n- Trend over 2026: CPIF-XE 12-month rates have moved from 1.7% in January (flash) to 0.0% in April, 0.5% in May, 0.4% in June, 0.6% in July, 0.5% in September and 0.1% in October. Headline CPIF went from 2.0% in January to 0.8% in April, 1.5% in May, 1.3% in June, 0.7% in July, 1.5% in September and 1.1% in October. Energy has been the main driver of the swings.\n\n**Scheduled before the question closes**\n- The November flash is scheduled for 4 Dec 2026 at 08:00, per SCB's October flash page. Flash CPI estimate: 2026-12-04 08:00 am.\n- The regular November release is stated in the question as 11 Dec 2026. I did not confirm that date from an SCB source in my searches.\n- Tradingeconomics lists the 4 Dec flash with a consensus of 1.0% for headline CPI, against 0.9% in October. I found no consensus for CPIF or CPIF-XE.\n\n**Base rate for flash-to-regular revisions**\n- I found only one fully checked pair. October 2026: headline CPI (0.9%), CPIF (1.1%) and CPIF-XE 12-month (0.1%) were identical across the flash and the regular release. The CPIF-XE 1-month figure appears to have moved from -0.2% to -0.1% (see the caveat above).\n- SCB's regular release notes that the 12-month CPIF, CPIF-XE and HICP changes are sensitive to small index differences. It states that the corresponding calculation shows that the 12-month change in October 2026 would have been 0.01 and 0.04 higher and 0.01 percentage points lower. This means that a small change in underlying data can shift a rounded figure.\n- I could not find flash-versus-regular comparisons for other 2026 months (January to September). I therefore have no reliable frequency estimate beyond the October case, which I did not check beyond the single example.\n\n**Resolution if nothing changes**\n- If the 4 Dec flash and 11 Dec regular release carry the same four figures for November, the question resolves NO. If the regular release changes any one of them, it resolves YES. The question rests on the English-versus-Swedish rule, which I did not check against the Swedish releases.\n- Given the October precedent, a 1-month CPIF-XE change is the most likely place for a YES outcome, because it is reported at one decimal and sits close to rounding boundaries. I did not find SCB's November figures, so I cannot say whether they will be near a boundary.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Nothing I found shows the November outcome is already decided. No November figures are published yet.\n\n**1. Base rate**\n- The only flash-to-regular pair I could verify is October 2026. The flash put CPIF-XE's monthly change at -0.2 percent. The regular release's CPIF-XE row reads 122.96 | -0.1 | 0.1. If the columns are index, monthly change, then 12-month change, the monthly figure moved by 0.1 point. The snippet did not show column headers, so this is an inference.\n- The 12-month figures held. CPIF was 1.1 percent in October and CPIF-XE was 0.1 percent in both releases.\n- Longer history is thin. I found no other 2026 comparison. SCB's own analysis reported that KPIF inflation has on average since 2017 deviated only 0.01 percentage points from the final figure. The one-decimal flash series runs from 2024M09 to 2026M10 (about 26 months), but I did not check how many of those months were revised.\n\n**2. Primary source (from search snippets, not opened directly)**\n- The October regular release, dated 12 November, gives CPI at 0.9% and CPIF at 1.1%, with CPIF-XE at 0.1%. The CPI flash estimate for November is set for 2026-12-04 at 8.00 am.\n- I did not confirm the 11 December regular date from an SCB source.\n\n**3. Strongest evidence against YES**\n- SCB says corrections found in review have only a marginal effect at the aggregate level, and the flash has deviated from the regular headline rate by about a hundredth on average.\n- In October, the 12-month CPIF and CPIF-XE figures matched across releases. SCB's own sensitivity check says the 12-month rates would have moved only by about 0.01 to 0.04 under an alternative calculation. A one-decimal figure flips only if the unrounded value sits near a boundary; I have no evidence of where November's values sit.\n- In April 2026, the flash CPIF matched the final 0.8 percent.\n\n**Not found:** November figures; confirmation of the 11 December date; flash-versus-regular pairs for January to September 2026; the December 2025 final figures to compare against that flash; Swedish-language releases (the English-versus-Swedish rule is untested); and whether the October monthly gap is typical. The first rundown's Tradingeconomics consensus is unverified.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T18:31:23.581990+00:00",
+ "scheduled_resolution_time": "2026-12-11T07:30:00+00:00",
+ "status": "forecast",
+ "title": "Will any of SCB's headline November 2026 CPIF or CPIF-XE figures differ from the 4 December flash estimate?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46836"
+}

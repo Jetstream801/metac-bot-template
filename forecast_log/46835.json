@@ -1,0 +1,2158 @@
+{
+ "accessed_at": "2026-11-30T18:30:04.056239+00:00",
+ "close_time": "2026-11-30T21:19:42+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.151414,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001144,
+   "in": 3944,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014356,
+   "in": 3458,
+   "out": 744,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.031702,
+   "in": 8926,
+   "out": 1385,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.002639,
+   "in": 18574,
+   "out": 1564,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037828,
+   "in": 60369,
+   "out": 3582,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024286,
+   "in": 25636,
+   "out": 3444,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038552,
+   "in": 4463,
+   "out": 1035,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000907,
+   "in": 2554,
+   "out": 1304,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T21:19:42+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T18:32:34.883435+00:00",
+ "num_forecasters": 219,
+ "open_time": "2026-11-30T18:19:42+00:00",
+ "post_id": 46835,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 650.0
+   },
+   {
+    "percentile": 0.053233650800000004,
+    "value": 652.5
+   },
+   {
+    "percentile": 0.05606730160000001,
+    "value": 655.0
+   },
+   {
+    "percentile": 0.058900952400000005,
+    "value": 657.5
+   },
+   {
+    "percentile": 0.061734603199999995,
+    "value": 660.0
+   },
+   {
+    "percentile": 0.064568254,
+    "value": 662.5
+   },
+   {
+    "percentile": 0.06740190473333334,
+    "value": 665.0
+   },
+   {
+    "percentile": 0.07023555553333333,
+    "value": 667.5
+   },
+   {
+    "percentile": 0.07306920633333334,
+    "value": 670.0
+   },
+   {
+    "percentile": 0.07590285713333333,
+    "value": 672.5
+   },
+   {
+    "percentile": 0.07873650793333332,
+    "value": 675.0
+   },
+   {
+    "percentile": 0.08157015873333333,
+    "value": 677.5
+   },
+   {
+    "percentile": 0.08440380953333333,
+    "value": 680.0
+   },
+   {
+    "percentile": 0.08723746033333334,
+    "value": 682.5
+   },
+   {
+    "percentile": 0.09007111113333333,
+    "value": 685.0
+   },
+   {
+    "percentile": 0.09290476193333334,
+    "value": 687.5
+   },
+   {
+    "percentile": 0.09573841266666666,
+    "value": 690.0
+   },
+   {
+    "percentile": 0.0992278788,
+    "value": 692.5
+   },
+   {
+    "percentile": 0.10534060606666668,
+    "value": 695.0
+   },
+   {
+    "percentile": 0.11145333333333333,
+    "value": 697.5
+   },
+   {
+    "percentile": 0.11756606063333334,
+    "value": 700.0
+   },
+   {
+    "percentile": 0.12443878786666666,
+    "value": 702.5
+   },
+   {
+    "percentile": 0.13131151513333333,
+    "value": 705.0
+   },
+   {
+    "percentile": 0.13818424243333335,
+    "value": 707.5
+   },
+   {
+    "percentile": 0.1450569697,
+    "value": 710.0
+   },
+   {
+    "percentile": 0.15192969696666667,
+    "value": 712.5
+   },
+   {
+    "percentile": 0.15880242426666666,
+    "value": 715.0
+   },
+   {
+    "percentile": 0.1656751515,
+    "value": 717.5
+   },
+   {
+    "percentile": 0.17254787876666666,
+    "value": 720.0
+   },
+   {
+    "percentile": 0.17948159370000002,
+    "value": 722.5
+   },
+   {
+    "percentile": 0.18665925926666663,
+    "value": 725.0
+   },
+   {
+    "percentile": 0.19463530863333334,
+    "value": 727.5
+   },
+   {
+    "percentile": 0.20261135803333333,
+    "value": 730.0
+   },
+   {
+    "percentile": 0.2105874074,
+    "value": 732.5
+   },
+   {
+    "percentile": 0.2185634568,
+    "value": 735.0
+   },
+   {
+    "percentile": 0.2265395061666667,
+    "value": 737.5
+   },
+   {
+    "percentile": 0.23451555556666667,
+    "value": 740.0
+   },
+   {
+    "percentile": 0.24249160493333333,
+    "value": 742.5
+   },
+   {
+    "percentile": 0.25046765433333334,
+    "value": 745.0
+   },
+   {
+    "percentile": 0.2584437037,
+    "value": 747.5
+   },
+   {
+    "percentile": 0.2664197531,
+    "value": 750.0
+   },
+   {
+    "percentile": 0.27466723103333335,
+    "value": 752.5
+   },
+   {
+    "percentile": 0.28400042329999997,
+    "value": 755.0
+   },
+   {
+    "percentile": 0.2933336155333333,
+    "value": 757.5
+   },
+   {
+    "percentile": 0.30266680776666666,
+    "value": 760.0
+   },
+   {
+    "percentile": 0.312,
+    "value": 762.5
+   },
+   {
+    "percentile": 0.32133319223333334,
+    "value": 765.0
+   },
+   {
+    "percentile": 0.3306663844666667,
+    "value": 767.5
+   },
+   {
+    "percentile": 0.3399995767,
+    "value": 770.0
+   },
+   {
+    "percentile": 0.3493327689666667,
+    "value": 772.5
+   },
+   {
+    "percentile": 0.3586659612,
+    "value": 775.0
+   },
+   {
+    "percentile": 0.36851144973333333,
+    "value": 777.5
+   },
+   {
+    "percentile": 0.3784545185333333,
+    "value": 780.0
+   },
+   {
+    "percentile": 0.3883975873,
+    "value": 782.5
+   },
+   {
+    "percentile": 0.3983406560666667,
+    "value": 785.0
+   },
+   {
+    "percentile": 0.4082837248666667,
+    "value": 787.5
+   },
+   {
+    "percentile": 0.41822679366666665,
+    "value": 790.0
+   },
+   {
+    "percentile": 0.4281698624333334,
+    "value": 792.5
+   },
+   {
+    "percentile": 0.4381129312,
+    "value": 795.0
+   },
+   {
+    "percentile": 0.44805599999999995,
+    "value": 797.5
+   },
+   {
+    "percentile": 0.45799906879999996,
+    "value": 800.0
+   },
+   {
+    "percentile": 0.46794213756666664,
+    "value": 802.5
+   },
+   {
+    "percentile": 0.47788520633333337,
+    "value": 805.0
+   },
+   {
+    "percentile": 0.4878282751333334,
+    "value": 807.5
+   },
+   {
+    "percentile": 0.4987122962999999,
+    "value": 810.0
+   },
+   {
+    "percentile": 0.5098315555666667,
+    "value": 812.5
+   },
+   {
+    "percentile": 0.5209508148,
+    "value": 815.0
+   },
+   {
+    "percentile": 0.5320700740666667,
+    "value": 817.5
+   },
+   {
+    "percentile": 0.5431893333333333,
+    "value": 820.0
+   },
+   {
+    "percentile": 0.5530017143,
+    "value": 822.5
+   },
+   {
+    "percentile": 0.5628140952333333,
+    "value": 825.0
+   },
+   {
+    "percentile": 0.5719856113333334,
+    "value": 827.5
+   },
+   {
+    "percentile": 0.5807298841666667,
+    "value": 830.0
+   },
+   {
+    "percentile": 0.5894741570333334,
+    "value": 832.5
+   },
+   {
+    "percentile": 0.5982184298333334,
+    "value": 835.0
+   },
+   {
+    "percentile": 0.6069627027000001,
+    "value": 837.5
+   },
+   {
+    "percentile": 0.6157069755666668,
+    "value": 840.0
+   },
+   {
+    "percentile": 0.6244512483999999,
+    "value": 842.5
+   },
+   {
+    "percentile": 0.6331955212333332,
+    "value": 845.0
+   },
+   {
+    "percentile": 0.6419397940666667,
+    "value": 847.5
+   },
+   {
+    "percentile": 0.6500254002666667,
+    "value": 850.0
+   },
+   {
+    "percentile": 0.6579463397666666,
+    "value": 852.5
+   },
+   {
+    "percentile": 0.6658672792666667,
+    "value": 855.0
+   },
+   {
+    "percentile": 0.6737882188000001,
+    "value": 857.5
+   },
+   {
+    "percentile": 0.6817091583,
+    "value": 860.0
+   },
+   {
+    "percentile": 0.6896300978333333,
+    "value": 862.5
+   },
+   {
+    "percentile": 0.6975510372999999,
+    "value": 865.0
+   },
+   {
+    "percentile": 0.7054719768333334,
+    "value": 867.5
+   },
+   {
+    "percentile": 0.7133929163333335,
+    "value": 870.0
+   },
+   {
+    "percentile": 0.7213138558666666,
+    "value": 872.5
+   },
+   {
+    "percentile": 0.7292347953666667,
+    "value": 875.0
+   },
+   {
+    "percentile": 0.7371557348666666,
+    "value": 877.5
+   },
+   {
+    "percentile": 0.7450766743999999,
+    "value": 880.0
+   },
+   {
+    "percentile": 0.7529976139,
+    "value": 882.5
+   },
+   {
+    "percentile": 0.7609185533999999,
+    "value": 885.0
+   },
+   {
+    "percentile": 0.7688394929000001,
+    "value": 887.5
+   },
+   {
+    "percentile": 0.7767604324333334,
+    "value": 890.0
+   },
+   {
+    "percentile": 0.7835051814666666,
+    "value": 892.5
+   },
+   {
+    "percentile": 0.7902499305,
+    "value": 895.0
+   },
+   {
+    "percentile": 0.7969946795333334,
+    "value": 897.5
+   },
+   {
+    "percentile": 0.8023714285666665,
+    "value": 900.0
+   },
+   {
+    "percentile": 0.8063571428333334,
+    "value": 902.5
+   },
+   {
+    "percentile": 0.8103428571666668,
+    "value": 905.0
+   },
+   {
+    "percentile": 0.8143285714333333,
+    "value": 907.5
+   },
+   {
+    "percentile": 0.8183142857,
+    "value": 910.0
+   },
+   {
+    "percentile": 0.8222999999999999,
+    "value": 912.5
+   },
+   {
+    "percentile": 0.8262857143,
+    "value": 915.0
+   },
+   {
+    "percentile": 0.8302714285666667,
+    "value": 917.5
+   },
+   {
+    "percentile": 0.8342571428333333,
+    "value": 920.0
+   },
+   {
+    "percentile": 0.8382428571666667,
+    "value": 922.5
+   },
+   {
+    "percentile": 0.8422285714333334,
+    "value": 925.0
+   },
+   {
+    "percentile": 0.8462142857,
+    "value": 927.5
+   },
+   {
+    "percentile": 0.8502000000000001,
+    "value": 930.0
+   },
+   {
+    "percentile": 0.8541857143000001,
+    "value": 932.5
+   },
+   {
+    "percentile": 0.8581714285666666,
+    "value": 935.0
+   },
+   {
+    "percentile": 0.8621571428333333,
+    "value": 937.5
+   },
+   {
+    "percentile": 0.8661428571666668,
+    "value": 940.0
+   },
+   {
+    "percentile": 0.8701285714333333,
+    "value": 942.5
+   },
+   {
+    "percentile": 0.8741142857,
+    "value": 945.0
+   },
+   {
+    "percentile": 0.8781,
+    "value": 947.5
+   },
+   {
+    "percentile": 0.8820857143,
+    "value": 950.0
+   },
+   {
+    "percentile": 0.8846939285666666,
+    "value": 952.5
+   },
+   {
+    "percentile": 0.8873021428333333,
+    "value": 955.0
+   },
+   {
+    "percentile": 0.8899103571666668,
+    "value": 957.5
+   },
+   {
+    "percentile": 0.8925185714333334,
+    "value": 960.0
+   },
+   {
+    "percentile": 0.8941672619,
+    "value": 962.5
+   },
+   {
+    "percentile": 0.8958159523666667,
+    "value": 965.0
+   },
+   {
+    "percentile": 0.8974646428666665,
+    "value": 967.5
+   },
+   {
+    "percentile": 0.8991133333333332,
+    "value": 970.0
+   },
+   {
+    "percentile": 0.8998145370333335,
+    "value": 972.5
+   },
+   {
+    "percentile": 0.9005157407333333,
+    "value": 975.0
+   },
+   {
+    "percentile": 0.9012169444333332,
+    "value": 977.5
+   },
+   {
+    "percentile": 0.9019181481333334,
+    "value": 980.0
+   },
+   {
+    "percentile": 0.9026193518666666,
+    "value": 982.5
+   },
+   {
+    "percentile": 0.9033205555666667,
+    "value": 985.0
+   },
+   {
+    "percentile": 0.9040217592666666,
+    "value": 987.5
+   },
+   {
+    "percentile": 0.9047229629666668,
+    "value": 990.0
+   },
+   {
+    "percentile": 0.9054241666666666,
+    "value": 992.5
+   },
+   {
+    "percentile": 0.9061253703666666,
+    "value": 995.0
+   },
+   {
+    "percentile": 0.9068265740666668,
+    "value": 997.5
+   },
+   {
+    "percentile": 0.9075277777666666,
+    "value": 1000.0
+   },
+   {
+    "percentile": 0.9082289814666668,
+    "value": 1002.5
+   },
+   {
+    "percentile": 0.9089301852,
+    "value": 1005.0
+   },
+   {
+    "percentile": 0.9096313889,
+    "value": 1007.5
+   },
+   {
+    "percentile": 0.9103325926,
+    "value": 1010.0
+   },
+   {
+    "percentile": 0.9110337963,
+    "value": 1012.5
+   },
+   {
+    "percentile": 0.9117350000000001,
+    "value": 1015.0
+   },
+   {
+    "percentile": 0.9124362037,
+    "value": 1017.5
+   },
+   {
+    "percentile": 0.9131374074000002,
+    "value": 1020.0
+   },
+   {
+    "percentile": 0.9138386111000001,
+    "value": 1022.5
+   },
+   {
+    "percentile": 0.9145398147999999,
+    "value": 1025.0
+   },
+   {
+    "percentile": 0.9152410185333334,
+    "value": 1027.5
+   },
+   {
+    "percentile": 0.9159422222333333,
+    "value": 1030.0
+   },
+   {
+    "percentile": 0.9166434259333333,
+    "value": 1032.5
+   },
+   {
+    "percentile": 0.9173446296333333,
+    "value": 1035.0
+   },
+   {
+    "percentile": 0.9180458333333333,
+    "value": 1037.5
+   },
+   {
+    "percentile": 0.9187470370333334,
+    "value": 1040.0
+   },
+   {
+    "percentile": 0.9194482407333333,
+    "value": 1042.5
+   },
+   {
+    "percentile": 0.9201494444333335,
+    "value": 1045.0
+   },
+   {
+    "percentile": 0.9208506481333334,
+    "value": 1047.5
+   },
+   {
+    "percentile": 0.9215518518666667,
+    "value": 1050.0
+   },
+   {
+    "percentile": 0.9222530555666667,
+    "value": 1052.5
+   },
+   {
+    "percentile": 0.9229542592666666,
+    "value": 1055.0
+   },
+   {
+    "percentile": 0.9236554629666666,
+    "value": 1057.5
+   },
+   {
+    "percentile": 0.9243566666666667,
+    "value": 1060.0
+   },
+   {
+    "percentile": 0.9250578703666666,
+    "value": 1062.5
+   },
+   {
+    "percentile": 0.9257590740666667,
+    "value": 1065.0
+   },
+   {
+    "percentile": 0.9264602777666666,
+    "value": 1067.5
+   },
+   {
+    "percentile": 0.9271614814666668,
+    "value": 1070.0
+   },
+   {
+    "percentile": 0.9278626852,
+    "value": 1072.5
+   },
+   {
+    "percentile": 0.9285638889,
+    "value": 1075.0
+   },
+   {
+    "percentile": 0.9292650926,
+    "value": 1077.5
+   },
+   {
+    "percentile": 0.9299662962999999,
+    "value": 1080.0
+   },
+   {
+    "percentile": 0.9306674999999999,
+    "value": 1082.5
+   },
+   {
+    "percentile": 0.9313687037,
+    "value": 1085.0
+   },
+   {
+    "percentile": 0.9320699074,
+    "value": 1087.5
+   },
+   {
+    "percentile": 0.9327711111,
+    "value": 1090.0
+   },
+   {
+    "percentile": 0.9334723148,
+    "value": 1092.5
+   },
+   {
+    "percentile": 0.9341735185333334,
+    "value": 1095.0
+   },
+   {
+    "percentile": 0.9348747222333333,
+    "value": 1097.5
+   },
+   {
+    "percentile": 0.9355759259333333,
+    "value": 1100.0
+   },
+   {
+    "percentile": 0.9362771296333333,
+    "value": 1102.5
+   },
+   {
+    "percentile": 0.9369783333333334,
+    "value": 1105.0
+   },
+   {
+    "percentile": 0.9376795370333334,
+    "value": 1107.5
+   },
+   {
+    "percentile": 0.9383807407333333,
+    "value": 1110.0
+   },
+   {
+    "percentile": 0.9390819444333335,
+    "value": 1112.5
+   },
+   {
+    "percentile": 0.9397831481333333,
+    "value": 1115.0
+   },
+   {
+    "percentile": 0.9404843518666667,
+    "value": 1117.5
+   },
+   {
+    "percentile": 0.9411855555666667,
+    "value": 1120.0
+   },
+   {
+    "percentile": 0.9418867592666667,
+    "value": 1122.5
+   },
+   {
+    "percentile": 0.9425879629666666,
+    "value": 1125.0
+   },
+   {
+    "percentile": 0.9432891666666666,
+    "value": 1127.5
+   },
+   {
+    "percentile": 0.9439903703666667,
+    "value": 1130.0
+   },
+   {
+    "percentile": 0.9446915740666667,
+    "value": 1132.5
+   },
+   {
+    "percentile": 0.9453927777666666,
+    "value": 1135.0
+   },
+   {
+    "percentile": 0.9460939814666668,
+    "value": 1137.5
+   },
+   {
+    "percentile": 0.9467951852000001,
+    "value": 1140.0
+   },
+   {
+    "percentile": 0.9474963889,
+    "value": 1142.5
+   },
+   {
+    "percentile": 0.9481975926,
+    "value": 1145.0
+   },
+   {
+    "percentile": 0.9488987963,
+    "value": 1147.5
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": 1150.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 650.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 1150.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.053645,
+  0.056494,
+  0.059344,
+  0.062194,
+  0.065043,
+  0.067893,
+  0.070743,
+  0.073592,
+  0.076442,
+  0.079292,
+  0.082141,
+  0.084991,
+  0.087841,
+  0.09069,
+  0.09354,
+  0.09639,
+  0.099887,
+  0.105977,
+  0.112066,
+  0.118155,
+  0.124996,
+  0.131836,
+  0.138676,
+  0.145516,
+  0.152357,
+  0.159197,
+  0.166037,
+  0.172877,
+  0.179778,
+  0.186919,
+  0.19485,
+  0.20278,
+  0.21071,
+  0.218641,
+  0.226571,
+  0.234501,
+  0.242432,
+  0.250362,
+  0.258292,
+  0.266223,
+  0.274421,
+  0.283692,
+  0.292964,
+  0.302235,
+  0.311506,
+  0.320777,
+  0.330048,
+  0.33932,
+  0.348591,
+  0.357862,
+  0.367639,
+  0.377513,
+  0.387387,
+  0.397261,
+  0.407134,
+  0.417008,
+  0.426882,
+  0.436756,
+  0.446629,
+  0.456503,
+  0.466377,
+  0.476251,
+  0.486124,
+  0.496928,
+  0.507964,
+  0.518999,
+  0.530035,
+  0.541071,
+  0.550816,
+  0.56056,
+  0.569672,
+  0.578361,
+  0.58705,
+  0.59574,
+  0.604429,
+  0.613118,
+  0.621808,
+  0.630497,
+  0.639187,
+  0.647225,
+  0.655101,
+  0.662977,
+  0.670853,
+  0.678729,
+  0.686605,
+  0.69448,
+  0.702356,
+  0.710232,
+  0.718108,
+  0.725984,
+  0.73386,
+  0.741736,
+  0.749612,
+  0.757488,
+  0.765363,
+  0.773239,
+  0.779953,
+  0.786667,
+  0.793381,
+  0.798743,
+  0.802731,
+  0.806719,
+  0.810707,
+  0.814695,
+  0.818682,
+  0.82267,
+  0.826658,
+  0.830646,
+  0.834634,
+  0.838622,
+  0.84261,
+  0.846598,
+  0.850585,
+  0.854573,
+  0.858561,
+  0.862549,
+  0.866537,
+  0.870525,
+  0.874513,
+  0.878501,
+  0.881128,
+  0.883755,
+  0.886381,
+  0.889008,
+  0.890687,
+  0.892366,
+  0.894045,
+  0.895724,
+  0.896467,
+  0.89721,
+  0.897952,
+  0.898695,
+  0.899438,
+  0.900181,
+  0.900923,
+  0.901666,
+  0.902409,
+  0.903152,
+  0.903895,
+  0.904637,
+  0.90538,
+  0.906123,
+  0.906866,
+  0.907609,
+  0.908351,
+  0.909094,
+  0.909837,
+  0.91058,
+  0.911323,
+  0.912065,
+  0.912808,
+  0.913551,
+  0.914294,
+  0.915036,
+  0.915779,
+  0.916522,
+  0.917265,
+  0.918008,
+  0.91875,
+  0.919493,
+  0.920236,
+  0.920979,
+  0.921722,
+  0.922464,
+  0.923207,
+  0.92395,
+  0.924693,
+  0.925436,
+  0.926178,
+  0.926921,
+  0.927664,
+  0.928407,
+  0.929149,
+  0.929892,
+  0.930635,
+  0.931378,
+  0.932121,
+  0.932863,
+  0.933606,
+  0.934349,
+  0.935092,
+  0.935835,
+  0.936577,
+  0.93732,
+  0.938063,
+  0.938806,
+  0.939549,
+  0.940291,
+  0.941034,
+  0.941777,
+  0.94252,
+  0.943262,
+  0.944005,
+  0.944748,
+  0.945491,
+  0.946234,
+  0.946976,
+  0.947719,
+  0.948462,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "BOUNDS",
+    "why": "The forecast puts about 10% of its probability below 692 (cumulative 0.05"
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47093,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.05339,
+    0.056381,
+    0.059371,
+    0.062362,
+    0.065352,
+    0.068343,
+    0.071333,
+    0.074324,
+    0.077314,
+    0.080305,
+    0.083295,
+    0.086286,
+    0.089276,
+    0.092267,
+    0.095257,
+    0.098248,
+    0.102147,
+    0.109682,
+    0.117217,
+    0.124752,
+    0.132286,
+    0.139821,
+    0.147356,
+    0.154891,
+    0.162426,
+    0.169961,
+    0.177495,
+    0.18503,
+    0.192565,
+    0.2001,
+    0.21003,
+    0.21996,
+    0.22989,
+    0.23982,
+    0.24975,
+    0.25968,
+    0.26961,
+    0.27954,
+    0.28947,
+    0.2994,
+    0.30933,
+    0.31926,
+    0.32919,
+    0.33912,
+    0.34905,
+    0.35898,
+    0.36891,
+    0.37884,
+    0.38877,
+    0.3987,
+    0.409728,
+    0.420756,
+    0.431783,
+    0.442811,
+    0.453839,
+    0.464867,
+    0.475894,
+    0.486922,
+    0.49795,
+    0.508978,
+    0.520006,
+    0.531033,
+    0.542061,
+    0.553089,
+    0.564117,
+    0.575144,
+    0.586172,
+    0.5972,
+    0.604307,
+    0.611414,
+    0.618521,
+    0.625629,
+    0.632736,
+    0.639843,
+    0.64695,
+    0.654057,
+    0.661164,
+    0.668271,
+    0.675379,
+    0.682486,
+    0.689593,
+    0.6967,
+    0.703807,
+    0.710914,
+    0.718021,
+    0.725129,
+    0.732236,
+    0.739343,
+    0.74645,
+    0.753557,
+    0.760664,
+    0.767771,
+    0.774879,
+    0.781986,
+    0.789093,
+    0.7962,
+    0.799779,
+    0.803357,
+    0.806936,
+    0.810514,
+    0.814093,
+    0.817671,
+    0.82125,
+    0.824829,
+    0.828407,
+    0.831986,
+    0.835564,
+    0.839143,
+    0.842721,
+    0.8463,
+    0.849879,
+    0.853457,
+    0.857036,
+    0.860614,
+    0.864193,
+    0.867771,
+    0.87135,
+    0.874929,
+    0.878507,
+    0.882086,
+    0.885664,
+    0.889243,
+    0.892821,
+    0.8964,
+    0.8971,
+    0.8978,
+    0.8985,
+    0.8992,
+    0.8999,
+    0.9006,
+    0.9013,
+    0.902,
+    0.9027,
+    0.9034,
+    0.9041,
+    0.9048,
+    0.9055,
+    0.9062,
+    0.9069,
+    0.9076,
+    0.9083,
+    0.909,
+    0.9097,
+    0.9104,
+    0.9111,
+    0.9118,
+    0.9125,
+    0.9132,
+    0.9139,
+    0.9146,
+    0.9153,
+    0.916,
+    0.9167,
+    0.9174,
+    0.9181,
+    0.9188,
+    0.9195,
+    0.9202,
+    0.9209,
+    0.9216,
+    0.9223,
+    0.923,
+    0.9237,
+    0.9244,
+    0.9251,
+    0.9258,
+    0.9265,
+    0.9272,
+    0.9279,
+    0.9286,
+    0.9293,
+    0.93,
+    0.9307,
+    0.9314,
+    0.9321,
+    0.9328,
+    0.9335,
+    0.9342,
+    0.9349,
+    0.9356,
+    0.9363,
+    0.937,
+    0.9377,
+    0.9384,
+    0.9391,
+    0.9398,
+    0.9405,
+    0.9412,
+    0.9419,
+    0.9426,
+    0.9433,
+    0.944,
+    0.9447,
+    0.9454,
+    0.9461,
+    0.9468,
+    0.9475,
+    0.9482,
+    0.9489,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 692.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 725.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 775.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 820.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 890.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 960.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 650.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1150.0,
+    "zero_point": null
+   },
+   "question_id": 47093,
+   "reasoning": "(a) About 12 days remain until the 12 December deadline. The outcome is known once OCHA publishes its last report before then.\n\n(b) If nothing changed, no new report would state the figure and 692 would stand. At least one more report is very likely before 12 December given the roughly weekly cadence.\n\n(c) If the trend continued at about 13 cases/day, a report with data to about 30 November would show roughly 780\u2013790. A report with data to about 7 December would show roughly 870\u2013880. Clinician reports of 3\u20135 cases/day point to a slowdown, which would give about 720\u2013750 by 30 November and about 750\u2013800 by 7 December. The WHO figure of 533 since mid-October, against the ministry's roughly 100 in early November, shows the counts are noisy. Reporting lags and retrospective additions could raise the totals.\n\n(d) No markets exist for this question. The creator's range of 650\u20131150 suggests an expected value of about 850\u2013900.\n\n(e) Low scenario: OCHA stops carrying the 1 October cumulative figure, or switches to a different window, so the last qualifying report remains 692. Alternatively, the outbreak slows and the next report has data only to about 30 November, giving roughly 730.\n\n(f) High scenario: the outbreak accelerates in winter with overcrowding and rain, and a report with data to 7 December shows more than 1,000. Retrospective data catch-up from improved lab and surveillance could also push the count higher.\n\nThe likely resolving report is dated around 3 December or 10 December. Reports dated after about 10 December would probably be published after the deadline. Either date is plausible, and the 10 December report might be published on 11 December, which is still before the deadline. The accrual rate is probably 6\u201313 cases/day. From 23 November to about 7 December (14 days), that adds about 85\u2013180 cases, giving roughly 780\u2013870. For a report with data to about 30 November, the total would be about 740\u2013780.\n\nPercentile 10: 692\nPercentile 20: 725\nPercentile 40: 775\nPercentile 60: 820\nPercentile 80: 890\nPercentile 90: 960",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05339,
+    0.056381,
+    0.059371,
+    0.062362,
+    0.065352,
+    0.068343,
+    0.071333,
+    0.074324,
+    0.077314,
+    0.080305,
+    0.083295,
+    0.086286,
+    0.089276,
+    0.092267,
+    0.095257,
+    0.098248,
+    0.102297,
+    0.11058,
+    0.118863,
+    0.127147,
+    0.13543,
+    0.143713,
+    0.151997,
+    0.16028,
+    0.168563,
+    0.176847,
+    0.18513,
+    0.193413,
+    0.20188,
+    0.211078,
+    0.220276,
+    0.229474,
+    0.238672,
+    0.24787,
+    0.257069,
+    0.266267,
+    0.275465,
+    0.284663,
+    0.293861,
+    0.303059,
+    0.312257,
+    0.321456,
+    0.330654,
+    0.339852,
+    0.34905,
+    0.358248,
+    0.367446,
+    0.376644,
+    0.385843,
+    0.395041,
+    0.404678,
+    0.414608,
+    0.424538,
+    0.434468,
+    0.444398,
+    0.454328,
+    0.464258,
+    0.474188,
+    0.484118,
+    0.494048,
+    0.503978,
+    0.513908,
+    0.523838,
+    0.533768,
+    0.543698,
+    0.553628,
+    0.563558,
+    0.573488,
+    0.583418,
+    0.593348,
+    0.601355,
+    0.608081,
+    0.614807,
+    0.621532,
+    0.628258,
+    0.634984,
+    0.641709,
+    0.648435,
+    0.655161,
+    0.661886,
+    0.668612,
+    0.675338,
+    0.682064,
+    0.688789,
+    0.695515,
+    0.702241,
+    0.708966,
+    0.715692,
+    0.722418,
+    0.729143,
+    0.735869,
+    0.742595,
+    0.74932,
+    0.756046,
+    0.762772,
+    0.769497,
+    0.776223,
+    0.782949,
+    0.789674,
+    0.7964,
+    0.799979,
+    0.803557,
+    0.807136,
+    0.810714,
+    0.814293,
+    0.817871,
+    0.82145,
+    0.825029,
+    0.828607,
+    0.832186,
+    0.835764,
+    0.839343,
+    0.842921,
+    0.8465,
+    0.850079,
+    0.853657,
+    0.857236,
+    0.860814,
+    0.864393,
+    0.867971,
+    0.87155,
+    0.875129,
+    0.878707,
+    0.882286,
+    0.885864,
+    0.889443,
+    0.893021,
+    0.8966,
+    0.897336,
+    0.898072,
+    0.898808,
+    0.899544,
+    0.900281,
+    0.901017,
+    0.901753,
+    0.902489,
+    0.903225,
+    0.903961,
+    0.904697,
+    0.905433,
+    0.906169,
+    0.906906,
+    0.907642,
+    0.908378,
+    0.909114,
+    0.90985,
+    0.910586,
+    0.911322,
+    0.912058,
+    0.912794,
+    0.913531,
+    0.914267,
+    0.915003,
+    0.915739,
+    0.916475,
+    0.917211,
+    0.917947,
+    0.918683,
+    0.919419,
+    0.920156,
+    0.920892,
+    0.921628,
+    0.922364,
+    0.9231,
+    0.923836,
+    0.924572,
+    0.925308,
+    0.926044,
+    0.926781,
+    0.927517,
+    0.928253,
+    0.928989,
+    0.929725,
+    0.930461,
+    0.931197,
+    0.931933,
+    0.932669,
+    0.933406,
+    0.934142,
+    0.934878,
+    0.935614,
+    0.93635,
+    0.937086,
+    0.937822,
+    0.938558,
+    0.939294,
+    0.940031,
+    0.940767,
+    0.941503,
+    0.942239,
+    0.942975,
+    0.943711,
+    0.944447,
+    0.945183,
+    0.945919,
+    0.946656,
+    0.947392,
+    0.948128,
+    0.948864,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 692.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 722.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 776.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 826.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 900.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 970.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 650.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1150.0,
+    "zero_point": null
+   },
+   "question_id": 47093,
+   "reasoning": "(a) About 12 days remain until the 12 December deadline. The outcome becomes known when OCHA publishes its last report before then.\n\n(b) If nothing changed, no new report would carry the figure and the answer would stay at 692, the 26 November value. Cumulative counts only rise, so this is the floor.\n\n(c) If the trend continued at about 13 cases per day, a report dated around 3 December with data to about 30 November would show roughly 780\u2013800. A report dated around 10 December with data to about 7 December would show roughly 870\u2013900. If the rate slowed to 4\u20135 per day, as the clinician reports suggest, the later report would show roughly 750\u2013800. The EWARS counts may also be revised upward as late reports arrive.\n\nReport timing is uncertain. Reports have come out about every 5\u20138 days (5, 13, 18 and 26 November). The next one is likely around 2\u20135 December and the one after around 9\u201312 December, so the last one before 12 December may be dated 9\u201311 December or may fall just past the cutoff. The data date lags the report date by about 3 days. That makes the likely data end somewhere between 30 November and 7 December. Not every report carries the meningitis figure, but it is likely to appear during an active outbreak.\n\n(d) I found no markets. The question creator's bounds are 650 to 1150. The 650 floor is below 692, which suggests the creator allows for a different series or definition.\n\n(e) Low scenario: the next OCHA reports drop the 1 October cumulative figure or switch to a different window, such as weekly counts. The 26 November figure of 692 then stands. Alternatively, the outbreak slows sharply and the last report shows about 730\u2013750.\n\n(f) High scenario: the outbreak accelerates in winter conditions and EWARS adds backlog cases. A report dated about 10 December then shows 1,000 or more.\n\nMy median is about 810. The distribution is anchored at 692 on the low side with a longer tail on the high side.\n\nPercentile 10: 692\nPercentile 20: 722\nPercentile 40: 776\nPercentile 60: 826\nPercentile 80: 900\nPercentile 90: 970",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052695,
+    0.054991,
+    0.057286,
+    0.059582,
+    0.061877,
+    0.064173,
+    0.066468,
+    0.068764,
+    0.071059,
+    0.073355,
+    0.07565,
+    0.077945,
+    0.080241,
+    0.082536,
+    0.084832,
+    0.087127,
+    0.089423,
+    0.091718,
+    0.094014,
+    0.096309,
+    0.098605,
+    0.1009,
+    0.10475,
+    0.1086,
+    0.11245,
+    0.1163,
+    0.12015,
+    0.124,
+    0.12785,
+    0.1317,
+    0.13555,
+    0.1394,
+    0.14325,
+    0.1471,
+    0.15095,
+    0.1548,
+    0.15865,
+    0.1625,
+    0.16635,
+    0.1702,
+    0.17405,
+    0.1779,
+    0.18175,
+    0.1856,
+    0.18945,
+    0.1933,
+    0.19715,
+    0.201,
+    0.209283,
+    0.217567,
+    0.22585,
+    0.234133,
+    0.242417,
+    0.2507,
+    0.258983,
+    0.267267,
+    0.27555,
+    0.283833,
+    0.292117,
+    0.3004,
+    0.308683,
+    0.316967,
+    0.32525,
+    0.333533,
+    0.341817,
+    0.3501,
+    0.358383,
+    0.366667,
+    0.37495,
+    0.383233,
+    0.391517,
+    0.3998,
+    0.410828,
+    0.421856,
+    0.432883,
+    0.443911,
+    0.454939,
+    0.465967,
+    0.476994,
+    0.488022,
+    0.49905,
+    0.510078,
+    0.521106,
+    0.532133,
+    0.543161,
+    0.554189,
+    0.565217,
+    0.576244,
+    0.587272,
+    0.5983,
+    0.604937,
+    0.611573,
+    0.61821,
+    0.624847,
+    0.631483,
+    0.63812,
+    0.644757,
+    0.651393,
+    0.65803,
+    0.664667,
+    0.671303,
+    0.67794,
+    0.684577,
+    0.691213,
+    0.69785,
+    0.704487,
+    0.711123,
+    0.71776,
+    0.724397,
+    0.731033,
+    0.73767,
+    0.744307,
+    0.750943,
+    0.75758,
+    0.764217,
+    0.770853,
+    0.77749,
+    0.784127,
+    0.790763,
+    0.7974,
+    0.800194,
+    0.802989,
+    0.805783,
+    0.808578,
+    0.811372,
+    0.814167,
+    0.816961,
+    0.819756,
+    0.82255,
+    0.825344,
+    0.828139,
+    0.830933,
+    0.833728,
+    0.836522,
+    0.839317,
+    0.842111,
+    0.844906,
+    0.8477,
+    0.850494,
+    0.853289,
+    0.856083,
+    0.858878,
+    0.861672,
+    0.864467,
+    0.867261,
+    0.870056,
+    0.87285,
+    0.875644,
+    0.878439,
+    0.881233,
+    0.884028,
+    0.886822,
+    0.889617,
+    0.892411,
+    0.895206,
+    0.898,
+    0.899173,
+    0.900345,
+    0.901518,
+    0.902691,
+    0.903864,
+    0.905036,
+    0.906209,
+    0.907382,
+    0.908555,
+    0.909727,
+    0.9109,
+    0.912073,
+    0.913245,
+    0.914418,
+    0.915591,
+    0.916764,
+    0.917936,
+    0.919109,
+    0.920282,
+    0.921455,
+    0.922627,
+    0.9238,
+    0.924973,
+    0.926145,
+    0.927318,
+    0.928491,
+    0.929664,
+    0.930836,
+    0.932009,
+    0.933182,
+    0.934355,
+    0.935527,
+    0.9367,
+    0.937873,
+    0.939045,
+    0.940218,
+    0.941391,
+    0.942564,
+    0.943736,
+    0.944909,
+    0.946082,
+    0.947255,
+    0.948427,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 705.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 770.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 830.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 875.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 950.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 1040.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 650.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1150.0,
+    "zero_point": null
+   },
+   "question_id": 47093,
+   "reasoning": "(a) The outcome becomes known on 12 December 2026, about 12 days from today (30 November). Reports published before that date count.\n\n(b) If nothing changed, the most recent qualifying report would still be the 26 November one, which gives 692.\n\n(c) If the current trend continued, at about 13 cases per day:\n- A report dated around 3 December, with data to about 30 November, would show roughly 780\u2013800.\n- A report dated around 10 December, with data to about 7 December, would show roughly 870\u2013900.\n- The last report before 12 December is probably dated 9\u201311 December, with data to about 4\u20137 December. That points to roughly 850\u2013920.\n- Reports have appeared about weekly, with some irregularity. A report dated 10 December and published on 10 or 11 December would qualify. A late publication would leave the 3 December report as the latest, at about 790.\n\n(d) No markets exist for this. The question creator's range is 650\u20131150. The WHO and MoH framing suggests the outbreak is still growing, and the Ministry's epidemic alert and increased testing and surveillance could raise reported counts. The rate might also rise: the MoH figure of 100 cases in the first 23 days of November conflicts with OCHA's 312 for the same period, which means the definitions differ. The OCHA series was 380 in October and 312 in the first 23 days of November, a rate of about 13.6 per day. If the outbreak accelerates, the rate could reach 20 or more per day, giving about 1,000 or more by 7 December. If it slows, for example as the weather changes or reporting lags, the total could be about 800.\n\n(e) Low scenario: the next reports omit the cumulative figure, or the report window shifts, so that the 26 November report (692) stays the latest qualifying one. Alternatively, a report shifts the data to a different start date, or the count is revised downward after reclassification. The result would then be 692\u2013750.\n\n(f) High scenario: the outbreak accelerates with testing expansion and winter flooding of shelters, giving 25 or more cases per day. A report with data to 7 December would then show 1,100\u20131,300.\n\nPercentile 10: 705\nPercentile 20: 770\nPercentile 40: 830\nPercentile 60: 875\nPercentile 80: 950\nPercentile 90: 1040",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05292,
+    0.05544,
+    0.05796,
+    0.06048,
+    0.063,
+    0.06552,
+    0.06804,
+    0.07056,
+    0.07308,
+    0.0756,
+    0.07812,
+    0.08064,
+    0.08316,
+    0.08568,
+    0.0882,
+    0.09072,
+    0.09324,
+    0.09576,
+    0.09828,
+    0.1008,
+    0.1056,
+    0.1104,
+    0.1152,
+    0.12,
+    0.1248,
+    0.1296,
+    0.1344,
+    0.1392,
+    0.144,
+    0.1488,
+    0.1536,
+    0.1584,
+    0.1632,
+    0.168,
+    0.1728,
+    0.1776,
+    0.1824,
+    0.1872,
+    0.192,
+    0.1968,
+    0.202414,
+    0.211286,
+    0.220157,
+    0.229029,
+    0.2379,
+    0.246771,
+    0.255643,
+    0.264514,
+    0.273386,
+    0.282257,
+    0.291129,
+    0.3,
+    0.308871,
+    0.317743,
+    0.326614,
+    0.335486,
+    0.344357,
+    0.353229,
+    0.3621,
+    0.370971,
+    0.379843,
+    0.388714,
+    0.397586,
+    0.40928,
+    0.42168,
+    0.43408,
+    0.44648,
+    0.45888,
+    0.47128,
+    0.48368,
+    0.49608,
+    0.50848,
+    0.52088,
+    0.53328,
+    0.54568,
+    0.55808,
+    0.57048,
+    0.58288,
+    0.59528,
+    0.605704,
+    0.615634,
+    0.625564,
+    0.635494,
+    0.645424,
+    0.655354,
+    0.665284,
+    0.675214,
+    0.685144,
+    0.695074,
+    0.705004,
+    0.714934,
+    0.724864,
+    0.734794,
+    0.744724,
+    0.754654,
+    0.764584,
+    0.774514,
+    0.784444,
+    0.794374,
+    0.8002,
+    0.805,
+    0.8098,
+    0.8146,
+    0.8194,
+    0.8242,
+    0.829,
+    0.8338,
+    0.8386,
+    0.8434,
+    0.8482,
+    0.853,
+    0.8578,
+    0.8626,
+    0.8674,
+    0.8722,
+    0.877,
+    0.8818,
+    0.8866,
+    0.8914,
+    0.8962,
+    0.896868,
+    0.897535,
+    0.898203,
+    0.89887,
+    0.899537,
+    0.900205,
+    0.900872,
+    0.90154,
+    0.902208,
+    0.902875,
+    0.903543,
+    0.90421,
+    0.904878,
+    0.905545,
+    0.906212,
+    0.90688,
+    0.907547,
+    0.908215,
+    0.908883,
+    0.90955,
+    0.910218,
+    0.910885,
+    0.911552,
+    0.91222,
+    0.912887,
+    0.913555,
+    0.914223,
+    0.91489,
+    0.915558,
+    0.916225,
+    0.916892,
+    0.91756,
+    0.918227,
+    0.918895,
+    0.919562,
+    0.92023,
+    0.920898,
+    0.921565,
+    0.922233,
+    0.9229,
+    0.923567,
+    0.924235,
+    0.924902,
+    0.92557,
+    0.926238,
+    0.926905,
+    0.927573,
+    0.92824,
+    0.928907,
+    0.929575,
+    0.930242,
+    0.93091,
+    0.931577,
+    0.932245,
+    0.932913,
+    0.93358,
+    0.934248,
+    0.934915,
+    0.935582,
+    0.93625,
+    0.936917,
+    0.937585,
+    0.938253,
+    0.93892,
+    0.939588,
+    0.940255,
+    0.940922,
+    0.94159,
+    0.942257,
+    0.942925,
+    0.943592,
+    0.94426,
+    0.944928,
+    0.945595,
+    0.946263,
+    0.94693,
+    0.947597,
+    0.948265,
+    0.948932,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 700.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 752.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 808.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 848.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 898.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 950.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 650.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1150.0,
+    "zero_point": null
+   },
+   "question_id": 47093,
+   "reasoning": "(a) **Time left:** About 12 days. Resolution depends on OCHA reports published before 12 December 2026 00:00 UTC. At OCHA's roughly weekly cadence, that likely means one or two more reports, dated around 3 December and around 10 December, with EWARS data running to about 30 November or about 7 December.\n\n(b) **If nothing changed:** 692 cases. This is the 26 November report's figure, covering 1 October to 23 November. It applies if no later report repeats the cumulative count.\n\n(c) **If the current trend continued:** About 13 suspected cases per day accrue.\n- A report around 3 December, with data to about 30 November, would show about 780\u2013790.\n- A report around 10 December, with data to about 7 December, would show about 870\u2013880.\n- Clinician anecdotes suggest the rate may be slowing, perhaps to 7\u201310 per day across EWARS. That would give about 800\u2013850 by 7 December.\n- On the other side, EWARS backfill of late-reported cases could push figures higher.\n\n(d) **Expert expectations:** WHO and the Ministry of Health describe a rapid increase and have declared an epidemic alert. The question creator's range is 650\u20131,150. I am not aware of any market. Extrapolation centres on about 820\u2013870.\n\n(e) **Low scenario:** December reports leave out the meningitis figure, or switch to a different window, such as a 27 September start or a weekly count. That would leave 692 as the last qualifying figure. A sharp slowdown combined with only one report, around 3 December, would give about 730\u2013760.\n\n(f) **High scenario:** Cases accelerate with winter crowding and flooding of shelters, plus backlog reporting, at 18\u201320 or more per day. A report published on 11 December with data to about 9 December would then give 1,000 or more.\n\nPercentile 10: 700\nPercentile 20: 752\nPercentile 40: 808\nPercentile 60: 848\nPercentile 80: 898\nPercentile 90: 950",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: OCHA suspected meningitis count, Gaza, from 1 October 2026**\n\n**Current state (as of 30 Nov 2026)**\n\n- **Latest figure:** The most recent figure I found is 692 suspected meningitis cases from 1 October to 23 November. Secondary coverage says OCHA reported 692 suspected meningitis cases between October 1 and November 23 in its latest assessment on Thursday, which is the 26 November report. Another outlet attributes the same 692 figure to WHO, citing the World Health Organization recorded 692 suspected meningitis cases in Gaza between Oct. 1 and Nov. 23, most among infants under the age of 1. I could not open the 26 November OCHA report itself. Its page snippet did not show the meningitis section, so the 692 figure rests on secondary reporting and the question's own example.\n- **Earlier OCHA figure:** The 13 November report used a different window. It counted 294 probable viral meningitis cases and 119 probable bacterial cases had been recorded between September 27 and October 31, which totals 413. That window starts 27 September, not 1 October, so it does not match the resolution criteria.\n- **Ministry of Health data:** Gaza's ministry says meningitis cases surged to 272 in October, more than eight times the usual monthly average of between 30 and 50 cases. It also reported that another 100 cases have been recorded since the beginning of November. These are ministry figures, not OCHA's, and they cover different periods.\n- **Warnings and context:** WHO warned on 27 November of a rapid increase in meningitis cases among children in the Gaza Strip since mid-October. It also said limited laboratory testing capacity in Gaza has made it difficult to distinguish between viral and bacterial meningitis. This matters because the resolution rule adds viral and bacterial figures together when they are reported separately. The ministry declared an epidemic alert, and doctors in the besieged enclave are reporting four to five new cases of meningitis every day. OCHA also attributes the increase to overcrowding in tents and schools, deteriorating shelter and sanitation conditions, and exposure to unsafe water.\n\n**Scheduled before the deadline (12 Dec 2026)**\n\n- OCHA's 2026 Gaza situation reports I could confirm are dated 5 November, 13 November, 18 November and 26 November. Their cadence is irregular, roughly weekly to fortnightly. I found no published schedule for December 2026 reports, so the exact dates are unconfirmed.\n- Reports dated 26 November and 18 November covered reporting periods of 17\u201323 and 10\u201316 November respectively. A report dated early December would likely carry a data date in late November or early December, and I have no confirmed date for it.\n\n**Base rate and how often reports carry this figure**\n\n- The meningitis figure has appeared in OCHA's 13 November report (413) and, per the question's example and secondary coverage, the 26 November report (692). That is two reports in about two weeks, both during the current surge. I could not check how many earlier 2026 reports included it.\n- Recent pace: 692 cases over the 54 days from 1 October to 23 November is roughly 13 per day on average. The ministry's 100 cases in early November suggests about 4 per day in that period, which is in line with doctors' reports. Cumulative counts can only rise.\n\n**How the question resolves if nothing changes**\n\n- The resolution takes the most recent OCHA Humanitarian Situation Report dated before 12 December that states a 1 October 2026 cumulative suspected-case figure, using the figure's own latest data date.\n- If the next OCHA reports before 12 December repeat the cumulative count, the resolution will be the largest and latest such figure, which will almost certainly exceed 692.\n- If no later report states the cumulative figure, the 26 November report (692, if confirmed) would be the last one that does. If no report before the deadline states such a figure, the question is annulled.\n- Watch for two traps. First, the 413 figure uses a 27 September start date and does not count. Second, the 692 figure is attributed to OCHA in some outlets and to WHO in others. I could not confirm the attribution directly from the OCHA report.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** The 26 November OCHA report is now confirmed first-hand, so the 692 figure is in OCHA's own text. Because that report predates the deadline and states the figure, the question is very unlikely to be annulled, and 692 is the floor for resolution.\n\n**1. Base rate (what I could confirm)**\n- Only two OCHA reports from November 2026 carry a meningitis count. The 13 November report used a 27 September start and gave 413 (294 viral, 119 bacterial). In its November 13 humanitarian situation report, OCHA said 294 probable viral meningitis cases and 119 probable bacterial cases had been recorded between September 27 and October 31. That window does not match the criteria.\n- The 26 November report is the only one so far with a 1 October window. I could not check the 5 or 18 November reports for this figure.\n- Pace: \"At one stage, we were receiving more than 10 cases a day.\" Now we are talking about three to four cases daily. Another doctor reports \"between four and five cases every day\".\n\n**2. Primary source, first-hand**\n- The 26 November report's highlights table reads 692 suspected meningitis cases reported between 1 October and 23 November, predominantly among infants under one year of age Source: WHO, 23 November. So the figure is WHO-sourced but appears in the OCHA report, and the attribution question is resolved.\n- The 13 November report also gave a separate count: of 202 cases individually documented through 5 November, 77 per cent were infants under one year, and 10 bacterial cases were confirmed by laboratory testing.\n- I found no December 2026 report, so the next report's date and content are unknown.\n\n**3. Strongest evidence against a large rise over 692**\n- Clinician reports suggest slowing. The Al Jazeera figure of 3\u20134 per day is well below the earlier peak of more than 10 per day. At 3\u20134 per day, the cumulative count would rise by roughly 25\u201340 between 23 and 30 November, not by hundreds.\n- The 692 figure averages about 13 per day over 54 days, so the recent rate is below the period average.\n- Ministry and WHO counts use different windows and definitions. The ministry reported 272 meningitis cases in October alone, compared with a typical monthly caseload of 30 to 50. WHO says limited laboratory capacity was making it harder to distinguish between viral and bacterial meningitis, so the viral/bacterial sum rule may not match other series.\n\n**Already decided?** Partly. Since the 26 November report states the 1 October figure and predates the deadline, resolution cannot fall below 692. Any later qualifying report would be cumulative and should be equal or higher. The main open question is whether a December report repeats the cumulative figure at all. If it does not, 692 stands.\n\n**Could not find:** the full text of the 26 November report beyond the highlights table; whether the 5 or 18 November reports stated a 1 October figure; any OCHA December schedule or report; a daily-updated official count.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-11-30T18:31:59.377879+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:59:00+00:00",
+ "status": "forecast",
+ "title": "How many cumulative suspected meningitis cases in Gaza since 1 October 2026 will OCHA's most recent situation report published before 12 December 2026 report?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46835"
+}
