@@ -1,0 +1,209 @@
+{
+ "accessed_at": "2026-11-30T19:01:06.205796+00:00",
+ "close_time": "2026-11-30T21:52:34+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.217217,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.074272,
+   "in": 8398,
+   "out": 2034,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001128,
+   "in": 3780,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01229,
+   "in": 3380,
+   "out": 553,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.028586,
+   "in": 8398,
+   "out": 1179,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.002428,
+   "in": 19678,
+   "out": 921,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024855,
+   "in": 34904,
+   "out": 2729,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037492,
+   "in": 55426,
+   "out": 3898,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.035016,
+   "in": 4199,
+   "out": 911,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00115,
+   "in": 2309,
+   "out": 1838,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T21:52:34+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T19:02:21.436822+00:00",
+ "num_forecasters": 73,
+ "open_time": "2026-11-30T18:52:34+00:00",
+ "post_id": 46840,
+ "prediction": 0.2955209981405658,
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47098,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.25,
+   "question_id": 47098,
+   "reasoning": "(a) Time left: 10 days until 10 December 2026. The Investing.com value will probably show by 11 December, and the fallback window runs to 17 December.\n\n(b) Status quo: the latest Investing.com reading is about 364\u2013367.5 bp, with an intraday high of 372.5. Other reports say 371\u2013377 bp, but those are weakly sourced. All of these are below 400, so the status quo outcome is NO.\n\n(c) No scenario: AI-credit sentiment stabilizes or eases, equities hold up, and Oracle's spread consolidates or retraces to the 330\u2013380 range. Oracle has no scheduled catalyst before earnings on 14 December, so nothing forces a further widening.\n\n(d) Yes scenario: the AI-credit sell-off continues. Possible triggers are bad news on OpenAI financing, a large new Oracle debt raise, a rating-agency warning, or a broad risk-off move. The spread would need to widen about 35 bp, roughly 9\u201310%, and the trend has been steep, so this is plausible.\n\nEstimate: the spread is about 365 bp and needs to rise about 35 bp in 8 trading days. Daily volatility is high in this regime. Annualized vol of the spread is perhaps 80\u2013100%, which over 8 trading days is about 0.9 \u00d7 sqrt(8/252) \u2248 16%. The required move of ln(400/365) \u2248 9.2% is therefore about 0.57 standard deviations, which gives roughly 28% under a zero-drift assumption. Momentum has been strong, but spreads at records tend to mean-revert, and the lack of a catalyst argues for less. Uncertainty about the latest level (it might already be 371\u2013377) pushes the estimate up slightly. I settle on about 25%.\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.25,
+   "question_id": 47098,
+   "reasoning": "(a) About 10 days remain until 10 December 2026, with the Investing.com data likely visible by 11 December.\n\n(b) The status quo is NO. The last Investing.com close was 364.25 bp on 26 November, and the record close was 367.5 bp on 25 November. Both are below 400.\n\n(c) A NO scenario: AI-credit sentiment stabilizes or eases, perhaps with an equity rebound or a well-received financing. The spread then consolidates in the 340\u2013390 bp range, or retraces somewhat. Oracle's 14 December earnings date is after resolution, so nothing forces a move beforehand.\n\n(d) A YES scenario: the AI-debt sell-off continues, with more record premiums at AI-related names. Possible triggers are OpenAI funding worries, a large new Oracle debt raise, or rating-agency commentary. The spread would need to rise about 10% from the 364 level, and perhaps from the unconfirmed ~371\u2013377 bp prints. The recent trend is steep: 296 on 13 Nov to 364 on 26 Nov.\n\nEstimate: the threshold is about 36 bp, or roughly 10%, above 364. Over about 10 trading days, I'd estimate volatility at roughly 12\u201315% in this regime, because daily moves of 5\u20138% have occurred. Taking a standard deviation of about 13% over the horizon, the threshold is about 0.75 sigma away. That gives about a 22\u201325% chance with zero drift. Momentum is strong, but spreads at records also tend to mean-revert, and the drift is unclear. Possibly the level has already reached ~371\u2013377 by 28\u201330 Nov, which would raise the odds a bit. Weighting the status quo, I settle at about 25%.\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.27,
+   "question_id": 47098,
+   "reasoning": "(a) Time left: about 10 days until 10 Dec 2026, with the Investing.com value likely posted by 11\u201312 Dec.\n\n(b) Status quo: the spread stays around 365\u2013375 bp, below 400, so NO.\n\n(c) No scenario: AI-credit sentiment stabilizes or rebounds. Oracle announces financing, such as equity or asset sales, that eases fears. Spreads consolidate or retrace to 330\u2013380 bp. The Investing.com price on 10 Dec is below 400.\n\n(d) Yes scenario: the AI-credit selloff continues. There could be OpenAI funding worries, a rating-agency downgrade warning, or a large new debt issue. Equity markets weaken, and the spread gaps up another 30+ bp to 400 or more. The earlier-than-scheduled earnings release is not a factor, since the date is 14 Dec.\n\nEstimate: the spread is about 365\u2013377 bp now, so it needs a rise of roughly 25\u201335 bp (7\u20139%) over 7 trading days. The spread rose from 296 on 13 Nov to 367 on 25 Nov, about 70 bp in 12 days, so the trend is strong. Daily volatility looks like 3\u20134% (about 12 bp per day). Over 8 trading days that gives a standard deviation of roughly 10%, or 35 bp. The required move is about 0.8 standard deviations, so the probability is about 20\u201325%. Momentum adds some upside, but spreads at records also tend to mean-revert, and the latest reading is unclear. Investing.com has been running above S&P, which helps YES slightly. I'll say about 27%.\n\nProbability: 27%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.32,
+   "question_id": 47098,
+   "reasoning": "(a) **Time left:** Ten days. The resolving value is the Investing.com Price for 10 December 2026. It usually posts with about a one-day lag, so the answer should be known around 11 December.\n\n(b) **Status quo outcome:** NO. The Investing.com series last stood at about 364\u2013368 bp, with an intraday record of 372.5. The highest figure from any source is about 371\u2013377 bp, and those are weakly sourced. If spreads hold near current levels, the 10 December Price sits around 30\u201335 bp below 400.\n\n(c) **NO scenario:** AI-credit sentiment stabilizes alongside the equity rebound. Spreads drift sideways or tighten modestly into the 330\u2013390 bp range. Some protection buyers may also take profits or wait for the 14 December earnings release before adding hedges.\n\n(d) **YES scenario:** The steady widening continues. That could come from more AI financing headlines, CoreWeave or other peers coming under stress, a rating-agency outlook action, or traders hedging ahead of Oracle's 14 December earnings. Any of these could push the Investing.com Price above 400 by 10 December.\n\n**Rationale:**\n- **The trend favors further widening.** The spread has risen persistently, with 30\u201370 bp weekly moves in November and repeated new records.\n- **The move needed is plausible.** Getting to 400 requires roughly +8\u20139% in about 8 trading days. In the current regime, daily volatility of the spread is perhaps 3\u20134%, which implies an 8-day standard deviation of about 10%. That makes a move of this size roughly a 0.8\u20130.9 standard deviation event before accounting for drift.\n- **Momentum and pre-earnings hedging add upside.** Both could push the probability toward 35\u201340%.\n- **Several factors pull the other way:**\n  - Spreads often stall or mean-revert after parabolic runs.\n  - The equity rebound suggests risk appetite is improving.\n  - No Oracle-specific catalyst falls before 10 December.\n  - Status-quo weighting matters here: the spread needs to be above 400 on a specific day, not merely touch it at some point.\n\nOverall, I put YES at around one in three.\n\nProbability: 32%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.32,
+   "question_id": 47098,
+   "reasoning": "(a) **Time left:** About 10 days. The resolving value is the Investing.com Price for 10 December 2026, which typically posts with a one-day lag, so it should be known around 11 December.\n\n(b) **Status quo:** The Investing.com series was about 364\u2013368 bp in late November, possibly up to about 371\u2013377 bp on less reliable reports. If the level holds, the 10 December Price is below 400 and the question resolves NO.\n\n(c) **NO scenario:** Late-November equity rebounds carry over into credit. AI-financing headlines quiet down, and the spread consolidates or retraces into the 330\u2013390 range before the 14 December earnings release. The record run stalls short of 400.\n\n(d) **YES scenario:** The record-setting trend continues. New AI-debt issuance, more Oracle or OpenAI financing headlines, or sector stress (CoreWeave, SoftBank) push protection buying higher. Holders may also buy hedges ahead of the 14 December earnings. Any of these lifts the Investing.com print about 30 bp further to 400 or more by 10 December.\n\n**Rationale:**\n- **Distance to threshold:** The gap is roughly 8% (about 370 to 400) over about 8 trading days.\n- **Volatility:** In this regime the series moves violently. It went from about 296 to 367 bp in under two weeks, and single-day jumps of 25 bp or more have occurred. A two-week volatility of around 10\u201312% is plausible, which puts 400 roughly 0.7\u20130.8 standard deviations away.\n- **Drift:** Momentum has been strongly upward, with repeated new records. Pre-earnings hedging demand could add to it. Against that, spreads sit far wide of the investment-grade ratings, equities have rebounded, and fast spikes often partly retrace.\n- **Source effect:** Investing.com prints have run a few bp above S&P's figures for the same dates, which slightly helps YES.\n\nWeighting the status quo, I put the probability somewhat above a quarter but well below even.\n\nProbability: 32%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.32,
+   "question_id": 47098,
+   "reasoning": "(a) **Time left:** About 10 days. The resolving value is the 10 December 2026 Price, which Investing.com should post by about 11 December, with a fallback to 11 December data.\n\n(b) **Status quo:** The spread sits around 364\u2013372 bp on Investing.com, with possible prints of 371\u2013377 bp elsewhere. That is below 400, so the status quo outcome is NO.\n\n(c) **No scenario:** AI-credit sentiment stabilizes alongside the equity rebound. With no scheduled Oracle-specific catalyst before 10 December, the spread drifts sideways or tightens somewhat from its record, perhaps to 330\u2013380 bp. Some protection buyers take profits ahead of earnings, and the 10 December print comes in below 400.\n\n(d) **Yes scenario:** The widening continues for another 8\u201310%. Triggers could include fresh AI-financing headlines (new Oracle bond or loan issuance, OpenAI funding worries), a downgrade or outlook commentary from a rating agency, or broader stress spreading from CoreWeave or SoftBank. Hedging demand ahead of the 14 December earnings could also push the Investing.com series past 400, a level it can reach given that it runs a few bp above S&P's figures.\n\n**Rationale:**\n- **Distance to threshold:** 400 bp is about 8\u20139% above the ~368 bp midpoint of the latest Investing.com prints.\n- **Volatility:** In this regime the series has moved 20%+ in under two weeks; it went from 296 to 364 bp between 13 and 26 November. An annualized volatility of roughly 70\u201390% implies about a 13\u201316% one-sigma move over the ~8 trading days left.\n- **Probability without drift:** The threshold is therefore about 0.55\u20130.65 sigma away, which gives roughly a 27\u201330% chance of finishing at or above 400.\n- **Arguments for a higher number:**\n  - The trend is strongly upward, with repeated new records.\n  - Hedging demand tends to build ahead of an earnings release.\n  - Some reports may already put the level at 371\u2013377 bp.\n- **Arguments for a lower number:**\n  - Status quo weighting favours NO.\n  - Spikes to records often mean-revert partly.\n  - There is no scheduled Oracle catalyst before resolution.\n  - The equity rebound may eventually pull credit tighter.\n\nNetting these out, I land a bit above the no-drift estimate.\n\nProbability: 32%",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: Oracle 5-year CDS vs. 400 bp on 10 Dec 2026**\n\n**Current state (latest data, as of 30 Nov 2026)**\n- I could not access the Investing.com page itself, so I have no direct Investing.com value for the last few days. The question's own note gives 362.5\u2013367.5 bp for 24\u201325 Nov on that series.\n- The most recent headline figure is a record 371 bp, reported in a 29 Nov commentary. That source is a small Substack, and it does not name the data provider or the date of the print.\n- Other providers: Oracle 5-Year CDS rose 17 bps to a record 356 on Nov 25, 2026. S&P Global Market Intelligence put it at 356bp overnight, more than quadrupling from below 80bp a year earlier.\n- A 24/7 Wall St article dated 28 Nov cites a figure of 3.77% for Oracle for a date ending in \"25, 2026.\" The snippet is truncated, so I could not confirm the provider or exact date. It is consistent with about 377 bp.\n- The SEC swap-tape tracker shows 365 basis points on 24 November 2026, up 70 bp from a week earlier and up 51 bp from a month earlier. Its prints are sparse, with many days blank, so treat it as a rough cross-check.\n\n**Trajectory and recent path**\n- Mid-2025 levels were roughly 35\u201345 bp, per one source, and the 154 basis points recorded at the end of 2025.\n- Mid-October 2026: the spread rose to 288 basis points on October 15 from 260 basis points a week earlier. By 19 Oct, it was 295 basis points, after briefly hitting 300 bps on Thursday.\n- Late November: the 356 bp print on 25 Nov was described as a record, and later reports put the level at about 371 bp.\n- Movement is volatile. Single-day jumps of about 26 bp have been reported, and the SEC tracker shows weekly moves of around 50\u201370 bp in November. The 400 threshold is roughly 30\u201335 bp above the latest reported levels (about 6\u20139% higher).\n\n**Scheduled events before 10 Dec**\n- I did not find a confirmed schedule of Oracle events or credit-market catalysts for 1\u201310 Dec. I did not search for this.\n- From general background (not verified by search), Oracle's fiscal Q2 earnings have historically landed in the second week of December, which could fall close to the resolution date. Check Oracle's investor relations page for the confirmed date.\n- Context from the search: Oracle burns cash, with free cash flow of negative $5 billion after $29 billion in capex, and gives no timeline for turning positive. Management does not expect free cash flow to turn positive until the second half of FY2028.\n\n**Base rate for similar moves**\n- The series has set new records repeatedly over the past six weeks (288 in mid-Oct, 356 on 25 Nov, about 371 later in November). Sector stress is spreading: Reuters reported record protection premiums at other AI-adjacent companies too.\n- I did not find a systematic historical study of how often a name's 5-year CDS rises 30+ bp within roughly two weeks. The recent record suggests such moves are common in this regime but not the norm over longer periods.\n\n**Resolution if nothing changes**\n- If the level stays near its latest reading of roughly 365\u2013375 bp, the Investing.com Price for 10 Dec would be below 400, and the question would resolve NO.\n- A YES requires a further rise of roughly 25\u201335 bp by 10 Dec. That is plausible given recent volatility, but it would need a continued sell-off or a negative catalyst.\n- Data-source caveat: Investing.com values have run about 6\u201310 bp above the S&P figures on the same dates (362.5\u2013367.5 vs. 356 on 24\u201325 Nov), so the Investing.com series could be somewhat higher than the S&P-reported level.\n- Fallback: if Investing.com is unavailable, the S&P Global figure applies. Those prints have been running lower.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (2026 path, not a systematic study)**\n- The level rose from about 144 bp at the start of 2026 to a record 261 on 8 October, per In mid-September it was 182. Earlier this year it was around 144. On October 8 it closed at a record 261.\n- Moves of 30+ bp in one to two weeks have occurred in this regime, for example 261 on 8 Oct to 295 by 19 Oct, and the SEC tape's 317 on 23 Nov to 365 on 24 Nov (sparse prints). Reversals happen too: in February, Oracle's 5-year credit default swaps tumbled 17% after the software vendor's plan to raise $50 billion in debt and equity. I found no systematic count of such moves over longer periods.\n\n**Primary source (Investing.com)**\n- I could not get a dated Investing.com Price for late November. An undated cached snapshot shows 292.500, closed 04/11, with a 52-week range of 78.589 to 337.750. I cannot confirm it is current.\n- The 371 bp figure is weakly sourced. A Substack says it was reportedly widened to a record 371 basis points, with no provider or print date.\n\n**Evidence against YES**\n- No scheduled Oracle catalyst falls before the resolution date. One preview lists Oracle earnings on 14 December, four days after 10 Dec. The first rundown's guess of a second-week-of-December earnings date is therefore probably wrong for this purpose.\n- Credit may be easing with equities. A Saxo note says despite last week's equity rebound, five-year credit default swap spreads for several AI-linked companies, including Oracle and CoreWeave, reached record levels. It also lists narrowing spreads as a constructive signal, which is a watch item rather than evidence of narrowing.\n- Stress may be sector-wide rather than Oracle-specific, which cuts both ways. Reuters reported record protection premiums at other AI-adjacent companies too, as the first rundown noted.\n\n**Already decided?**\n- Nothing I found shows a 400 bp print on any provider. Nothing suggests the question is settled.\n\n**Not found**\n- The Investing.com value and date for the last few sessions.\n- The provider and date behind the 371 bp figure.\n- A confirmed Oracle earnings date beyond the single Saxo mention.\n- A systematic base rate for 30+ bp moves in a two-week window.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T19:01:41.026509+00:00",
+ "scheduled_resolution_time": "2026-12-11T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Oracle's 5-year CDS spread be at or above 400 basis points on 10 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46840"
+}
