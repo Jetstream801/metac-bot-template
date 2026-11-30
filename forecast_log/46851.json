@@ -1,0 +1,2673 @@
+{
+ "accessed_at": "2026-11-30T23:43:18.315966+00:00",
+ "close_time": "2026-12-01T02:41:44+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.188515,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.063764,
+   "in": 8226,
+   "out": 1543,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001108,
+   "in": 3577,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011442,
+   "in": 3206,
+   "out": 503,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.027612,
+   "in": 8226,
+   "out": 1116,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003748,
+   "in": 26292,
+   "out": 2239,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024869,
+   "in": 37144,
+   "out": 2309,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024514,
+   "in": 27744,
+   "out": 3479,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.030672,
+   "in": 4113,
+   "out": 711,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000786,
+   "in": 2124,
+   "out": 1148,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T02:41:44+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T23:44:19.099813+00:00",
+ "num_forecasters": 9,
+ "open_time": "2026-11-30T23:41:44+00:00",
+ "post_id": 46851,
+ "prediction": {
+  "cdf_size": 202,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 59.5
+   },
+   {
+    "percentile": 0.05138986008,
+    "value": 60.5
+   },
+   {
+    "percentile": 0.05237972018,
+    "value": 61.5
+   },
+   {
+    "percentile": 0.0533695803,
+    "value": 62.5
+   },
+   {
+    "percentile": 0.0543594404,
+    "value": 63.5
+   },
+   {
+    "percentile": 0.055349300479999995,
+    "value": 64.5
+   },
+   {
+    "percentile": 0.056339160580000006,
+    "value": 65.5
+   },
+   {
+    "percentile": 0.05732902070000001,
+    "value": 66.5
+   },
+   {
+    "percentile": 0.05831888079999999,
+    "value": 67.5
+   },
+   {
+    "percentile": 0.05930874088,
+    "value": 68.5
+   },
+   {
+    "percentile": 0.06029860095999999,
+    "value": 69.5
+   },
+   {
+    "percentile": 0.061288461120000005,
+    "value": 70.5
+   },
+   {
+    "percentile": 0.062278321180000006,
+    "value": 71.5
+   },
+   {
+    "percentile": 0.06326818127999999,
+    "value": 72.5
+   },
+   {
+    "percentile": 0.06425804136,
+    "value": 73.5
+   },
+   {
+    "percentile": 0.06524790152000001,
+    "value": 74.5
+   },
+   {
+    "percentile": 0.06623776159999999,
+    "value": 75.5
+   },
+   {
+    "percentile": 0.06722762168,
+    "value": 76.5
+   },
+   {
+    "percentile": 0.06821748176,
+    "value": 77.5
+   },
+   {
+    "percentile": 0.06920734192,
+    "value": 78.5
+   },
+   {
+    "percentile": 0.070197202,
+    "value": 79.5
+   },
+   {
+    "percentile": 0.07118706206,
+    "value": 80.5
+   },
+   {
+    "percentile": 0.07217692216,
+    "value": 81.5
+   },
+   {
+    "percentile": 0.0731667823,
+    "value": 82.5
+   },
+   {
+    "percentile": 0.0741566424,
+    "value": 83.5
+   },
+   {
+    "percentile": 0.07514650248,
+    "value": 84.5
+   },
+   {
+    "percentile": 0.07613636256,
+    "value": 85.5
+   },
+   {
+    "percentile": 0.0771262227,
+    "value": 86.5
+   },
+   {
+    "percentile": 0.0781160828,
+    "value": 87.5
+   },
+   {
+    "percentile": 0.07910594287999999,
+    "value": 88.5
+   },
+   {
+    "percentile": 0.08009580296,
+    "value": 89.5
+   },
+   {
+    "percentile": 0.0810856631,
+    "value": 90.5
+   },
+   {
+    "percentile": 0.08207552318000001,
+    "value": 91.5
+   },
+   {
+    "percentile": 0.08306538327999999,
+    "value": 92.5
+   },
+   {
+    "percentile": 0.08405524336,
+    "value": 93.5
+   },
+   {
+    "percentile": 0.08504510350000001,
+    "value": 94.5
+   },
+   {
+    "percentile": 0.08603496357999998,
+    "value": 95.5
+   },
+   {
+    "percentile": 0.08702482368,
+    "value": 96.5
+   },
+   {
+    "percentile": 0.08801468375999999,
+    "value": 97.5
+   },
+   {
+    "percentile": 0.08900454390000001,
+    "value": 98.5
+   },
+   {
+    "percentile": 0.08999440398,
+    "value": 99.5
+   },
+   {
+    "percentile": 0.09098426405999999,
+    "value": 100.5
+   },
+   {
+    "percentile": 0.09197412416,
+    "value": 101.5
+   },
+   {
+    "percentile": 0.0929639843,
+    "value": 102.5
+   },
+   {
+    "percentile": 0.09395384440000001,
+    "value": 103.5
+   },
+   {
+    "percentile": 0.09494370446,
+    "value": 104.5
+   },
+   {
+    "percentile": 0.09593356455999999,
+    "value": 105.5
+   },
+   {
+    "percentile": 0.09692342470000001,
+    "value": 106.5
+   },
+   {
+    "percentile": 0.0979132848,
+    "value": 107.5
+   },
+   {
+    "percentile": 0.09935017808000002,
+    "value": 108.5
+   },
+   {
+    "percentile": 0.1012341046,
+    "value": 109.5
+   },
+   {
+    "percentile": 0.1031180312,
+    "value": 110.5
+   },
+   {
+    "percentile": 0.10500195772000001,
+    "value": 111.5
+   },
+   {
+    "percentile": 0.10825026521999999,
+    "value": 112.5
+   },
+   {
+    "percentile": 0.11286295364000001,
+    "value": 113.5
+   },
+   {
+    "percentile": 0.11747564206000001,
+    "value": 114.5
+   },
+   {
+    "percentile": 0.12208833053999998,
+    "value": 115.5
+   },
+   {
+    "percentile": 0.12670101898000002,
+    "value": 116.5
+   },
+   {
+    "percentile": 0.13184529434,
+    "value": 117.5
+   },
+   {
+    "percentile": 0.13752115674,
+    "value": 118.5
+   },
+   {
+    "percentile": 0.14319701905999999,
+    "value": 119.5
+   },
+   {
+    "percentile": 0.14887288142000002,
+    "value": 120.5
+   },
+   {
+    "percentile": 0.1545487438,
+    "value": 121.5
+   },
+   {
+    "percentile": 0.16022460614000003,
+    "value": 122.5
+   },
+   {
+    "percentile": 0.16590046847999998,
+    "value": 123.5
+   },
+   {
+    "percentile": 0.17157633086000001,
+    "value": 124.5
+   },
+   {
+    "percentile": 0.1772521932,
+    "value": 125.5
+   },
+   {
+    "percentile": 0.18332011902,
+    "value": 126.5
+   },
+   {
+    "percentile": 0.18978010841999998,
+    "value": 127.5
+   },
+   {
+    "percentile": 0.19624009772,
+    "value": 128.5
+   },
+   {
+    "percentile": 0.20270008706000003,
+    "value": 129.5
+   },
+   {
+    "percentile": 0.21012985244,
+    "value": 130.5
+   },
+   {
+    "percentile": 0.21852939382,
+    "value": 131.5
+   },
+   {
+    "percentile": 0.22692893522,
+    "value": 132.5
+   },
+   {
+    "percentile": 0.23575097658000002,
+    "value": 133.5
+   },
+   {
+    "percentile": 0.24499551794,
+    "value": 134.5
+   },
+   {
+    "percentile": 0.2542400593,
+    "value": 135.5
+   },
+   {
+    "percentile": 0.26348460072,
+    "value": 136.5
+   },
+   {
+    "percentile": 0.27272914208,
+    "value": 137.5
+   },
+   {
+    "percentile": 0.28197368348,
+    "value": 138.5
+   },
+   {
+    "percentile": 0.29121822484000004,
+    "value": 139.5
+   },
+   {
+    "percentile": 0.30046276624,
+    "value": 140.5
+   },
+   {
+    "percentile": 0.30970730762,
+    "value": 141.5
+   },
+   {
+    "percentile": 0.31895184899999995,
+    "value": 142.5
+   },
+   {
+    "percentile": 0.32819639038000004,
+    "value": 143.5
+   },
+   {
+    "percentile": 0.33744093178000006,
+    "value": 144.5
+   },
+   {
+    "percentile": 0.3466854731799999,
+    "value": 145.5
+   },
+   {
+    "percentile": 0.3559300145,
+    "value": 146.5
+   },
+   {
+    "percentile": 0.36533138128,
+    "value": 147.5
+   },
+   {
+    "percentile": 0.37488957348000007,
+    "value": 148.5
+   },
+   {
+    "percentile": 0.38444776564000005,
+    "value": 149.5
+   },
+   {
+    "percentile": 0.39400595782,
+    "value": 150.5
+   },
+   {
+    "percentile": 0.40356414998000006,
+    "value": 151.5
+   },
+   {
+    "percentile": 0.41337971592,
+    "value": 152.5
+   },
+   {
+    "percentile": 0.42381439470000004,
+    "value": 153.5
+   },
+   {
+    "percentile": 0.43461081262,
+    "value": 154.5
+   },
+   {
+    "percentile": 0.44540723050000003,
+    "value": 155.5
+   },
+   {
+    "percentile": 0.45620364838,
+    "value": 156.5
+   },
+   {
+    "percentile": 0.46700006635999997,
+    "value": 157.5
+   },
+   {
+    "percentile": 0.47779648424000004,
+    "value": 158.5
+   },
+   {
+    "percentile": 0.48859290216,
+    "value": 159.5
+   },
+   {
+    "percentile": 0.49938932004,
+    "value": 160.5
+   },
+   {
+    "percentile": 0.510185738,
+    "value": 161.5
+   },
+   {
+    "percentile": 0.5209821559,
+    "value": 162.5
+   },
+   {
+    "percentile": 0.53177857382,
+    "value": 163.5
+   },
+   {
+    "percentile": 0.5425749917,
+    "value": 164.5
+   },
+   {
+    "percentile": 0.55293229848,
+    "value": 165.5
+   },
+   {
+    "percentile": 0.5628504942199999,
+    "value": 166.5
+   },
+   {
+    "percentile": 0.57276868988,
+    "value": 167.5
+   },
+   {
+    "percentile": 0.58268688558,
+    "value": 168.5
+   },
+   {
+    "percentile": 0.59260508124,
+    "value": 169.5
+   },
+   {
+    "percentile": 0.6016677673799999,
+    "value": 170.5
+   },
+   {
+    "percentile": 0.6098749439,
+    "value": 171.5
+   },
+   {
+    "percentile": 0.6172570397599999,
+    "value": 172.5
+   },
+   {
+    "percentile": 0.62381405504,
+    "value": 173.5
+   },
+   {
+    "percentile": 0.63037107026,
+    "value": 174.5
+   },
+   {
+    "percentile": 0.6369280854999999,
+    "value": 175.5
+   },
+   {
+    "percentile": 0.6434851007600001,
+    "value": 176.5
+   },
+   {
+    "percentile": 0.6500421160000001,
+    "value": 177.5
+   },
+   {
+    "percentile": 0.65659913124,
+    "value": 178.5
+   },
+   {
+    "percentile": 0.6631561464799999,
+    "value": 179.5
+   },
+   {
+    "percentile": 0.6697131617200001,
+    "value": 180.5
+   },
+   {
+    "percentile": 0.67627017694,
+    "value": 181.5
+   },
+   {
+    "percentile": 0.6828271922,
+    "value": 182.5
+   },
+   {
+    "percentile": 0.6893842074200001,
+    "value": 183.5
+   },
+   {
+    "percentile": 0.6959412226800001,
+    "value": 184.5
+   },
+   {
+    "percentile": 0.7024982379,
+    "value": 185.5
+   },
+   {
+    "percentile": 0.7090552531799998,
+    "value": 186.5
+   },
+   {
+    "percentile": 0.7156122683999999,
+    "value": 187.5
+   },
+   {
+    "percentile": 0.72216928364,
+    "value": 188.5
+   },
+   {
+    "percentile": 0.7287262988800001,
+    "value": 189.5
+   },
+   {
+    "percentile": 0.7352833141199999,
+    "value": 190.5
+   },
+   {
+    "percentile": 0.7418403293600001,
+    "value": 191.5
+   },
+   {
+    "percentile": 0.7483973446200001,
+    "value": 192.5
+   },
+   {
+    "percentile": 0.7549543598599999,
+    "value": 193.5
+   },
+   {
+    "percentile": 0.76151137506,
+    "value": 194.5
+   },
+   {
+    "percentile": 0.7677504133199999,
+    "value": 195.5
+   },
+   {
+    "percentile": 0.7736714745200001,
+    "value": 196.5
+   },
+   {
+    "percentile": 0.77959253574,
+    "value": 197.5
+   },
+   {
+    "percentile": 0.78551359696,
+    "value": 198.5
+   },
+   {
+    "percentile": 0.7911192048,
+    "value": 199.5
+   },
+   {
+    "percentile": 0.7960594426000001,
+    "value": 200.5
+   },
+   {
+    "percentile": 0.8006497637000001,
+    "value": 201.5
+   },
+   {
+    "percentile": 0.80524008484,
+    "value": 202.5
+   },
+   {
+    "percentile": 0.80953367624,
+    "value": 203.5
+   },
+   {
+    "percentile": 0.8132317476200001,
+    "value": 204.5
+   },
+   {
+    "percentile": 0.81663102872,
+    "value": 205.5
+   },
+   {
+    "percentile": 0.8200303097799999,
+    "value": 206.5
+   },
+   {
+    "percentile": 0.8234295908599998,
+    "value": 207.5
+   },
+   {
+    "percentile": 0.8268288719200001,
+    "value": 208.5
+   },
+   {
+    "percentile": 0.830228153,
+    "value": 209.5
+   },
+   {
+    "percentile": 0.83362743404,
+    "value": 210.5
+   },
+   {
+    "percentile": 0.83702671514,
+    "value": 211.5
+   },
+   {
+    "percentile": 0.8404259961999999,
+    "value": 212.5
+   },
+   {
+    "percentile": 0.84382527724,
+    "value": 213.5
+   },
+   {
+    "percentile": 0.8472245583200001,
+    "value": 214.5
+   },
+   {
+    "percentile": 0.8506238393800001,
+    "value": 215.5
+   },
+   {
+    "percentile": 0.85402312048,
+    "value": 216.5
+   },
+   {
+    "percentile": 0.85742240154,
+    "value": 217.5
+   },
+   {
+    "percentile": 0.8608216826199999,
+    "value": 218.5
+   },
+   {
+    "percentile": 0.86422096368,
+    "value": 219.5
+   },
+   {
+    "percentile": 0.86762024474,
+    "value": 220.5
+   },
+   {
+    "percentile": 0.8710195258200001,
+    "value": 221.5
+   },
+   {
+    "percentile": 0.8744188069,
+    "value": 222.5
+   },
+   {
+    "percentile": 0.87781808798,
+    "value": 223.5
+   },
+   {
+    "percentile": 0.8810120218599999,
+    "value": 224.5
+   },
+   {
+    "percentile": 0.8840006085600001,
+    "value": 225.5
+   },
+   {
+    "percentile": 0.88676645772,
+    "value": 226.5
+   },
+   {
+    "percentile": 0.8893095693799999,
+    "value": 227.5
+   },
+   {
+    "percentile": 0.8918526810399999,
+    "value": 228.5
+   },
+   {
+    "percentile": 0.8943957926800001,
+    "value": 229.5
+   },
+   {
+    "percentile": 0.89693890434,
+    "value": 230.5
+   },
+   {
+    "percentile": 0.89948201598,
+    "value": 231.5
+   },
+   {
+    "percentile": 0.9017223546400001,
+    "value": 232.5
+   },
+   {
+    "percentile": 0.90365992034,
+    "value": 233.5
+   },
+   {
+    "percentile": 0.9055974860199999,
+    "value": 234.5
+   },
+   {
+    "percentile": 0.9074100675200001,
+    "value": 235.5
+   },
+   {
+    "percentile": 0.90909766478,
+    "value": 236.5
+   },
+   {
+    "percentile": 0.9107852620799999,
+    "value": 237.5
+   },
+   {
+    "percentile": 0.9124728594,
+    "value": 238.5
+   },
+   {
+    "percentile": 0.9141604567,
+    "value": 239.5
+   },
+   {
+    "percentile": 0.9158480540200001,
+    "value": 240.5
+   },
+   {
+    "percentile": 0.91753565128,
+    "value": 241.5
+   },
+   {
+    "percentile": 0.9192232486,
+    "value": 242.5
+   },
+   {
+    "percentile": 0.9209108458999999,
+    "value": 243.5
+   },
+   {
+    "percentile": 0.9225984432199998,
+    "value": 244.5
+   },
+   {
+    "percentile": 0.92428604048,
+    "value": 245.5
+   },
+   {
+    "percentile": 0.9259736378,
+    "value": 246.5
+   },
+   {
+    "percentile": 0.9276612351000001,
+    "value": 247.5
+   },
+   {
+    "percentile": 0.92934883242,
+    "value": 248.5
+   },
+   {
+    "percentile": 0.93103642972,
+    "value": 249.5
+   },
+   {
+    "percentile": 0.9327240269800001,
+    "value": 250.5
+   },
+   {
+    "percentile": 0.9344116243,
+    "value": 251.5
+   },
+   {
+    "percentile": 0.9360992215999999,
+    "value": 252.5
+   },
+   {
+    "percentile": 0.9377868189199999,
+    "value": 253.5
+   },
+   {
+    "percentile": 0.93947441618,
+    "value": 254.5
+   },
+   {
+    "percentile": 0.9411620135,
+    "value": 255.5
+   },
+   {
+    "percentile": 0.9428496108000001,
+    "value": 256.5
+   },
+   {
+    "percentile": 0.9445372081200001,
+    "value": 257.5
+   },
+   {
+    "percentile": 0.94622480538,
+    "value": 258.5
+   },
+   {
+    "percentile": 0.9479124026999999,
+    "value": 259.5
+   },
+   {
+    "percentile": 0.9496,
+    "value": 260.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 59.5,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 260.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.051823,
+  0.052851,
+  0.053878,
+  0.054906,
+  0.055934,
+  0.056962,
+  0.057989,
+  0.059017,
+  0.060045,
+  0.061073,
+  0.0621,
+  0.063128,
+  0.064156,
+  0.065183,
+  0.066211,
+  0.067239,
+  0.068267,
+  0.069294,
+  0.070322,
+  0.07135,
+  0.072378,
+  0.073405,
+  0.074433,
+  0.075461,
+  0.076489,
+  0.077516,
+  0.078544,
+  0.079572,
+  0.080599,
+  0.081627,
+  0.082655,
+  0.083683,
+  0.08471,
+  0.085738,
+  0.086766,
+  0.087794,
+  0.088821,
+  0.089849,
+  0.090877,
+  0.091905,
+  0.092932,
+  0.09396,
+  0.094988,
+  0.096015,
+  0.097043,
+  0.098071,
+  0.099099,
+  0.100126,
+  0.101596,
+  0.103507,
+  0.105418,
+  0.107329,
+  0.110588,
+  0.115195,
+  0.119802,
+  0.124409,
+  0.129016,
+  0.134149,
+  0.139806,
+  0.145464,
+  0.151121,
+  0.156779,
+  0.162436,
+  0.168094,
+  0.173751,
+  0.179409,
+  0.185454,
+  0.191886,
+  0.198318,
+  0.20475,
+  0.212141,
+  0.220489,
+  0.228838,
+  0.237604,
+  0.246787,
+  0.25597,
+  0.265154,
+  0.274337,
+  0.28352,
+  0.292704,
+  0.301887,
+  0.31107,
+  0.320254,
+  0.329437,
+  0.33862,
+  0.347804,
+  0.356987,
+  0.366326,
+  0.375819,
+  0.385312,
+  0.394805,
+  0.404298,
+  0.414046,
+  0.424405,
+  0.435122,
+  0.445838,
+  0.456555,
+  0.467272,
+  0.477988,
+  0.488705,
+  0.499422,
+  0.510138,
+  0.520855,
+  0.531571,
+  0.542288,
+  0.552571,
+  0.56242,
+  0.572269,
+  0.582118,
+  0.591966,
+  0.60097,
+  0.609129,
+  0.616472,
+  0.623,
+  0.629528,
+  0.636056,
+  0.642584,
+  0.649112,
+  0.65564,
+  0.662168,
+  0.668697,
+  0.675225,
+  0.681753,
+  0.688281,
+  0.694809,
+  0.701337,
+  0.707865,
+  0.714393,
+  0.720921,
+  0.727449,
+  0.733977,
+  0.740505,
+  0.747033,
+  0.753562,
+  0.76009,
+  0.766304,
+  0.772203,
+  0.778103,
+  0.784003,
+  0.789591,
+  0.794522,
+  0.799107,
+  0.803692,
+  0.807983,
+  0.811687,
+  0.815095,
+  0.818503,
+  0.821912,
+  0.82532,
+  0.828728,
+  0.832136,
+  0.835545,
+  0.838953,
+  0.842361,
+  0.845769,
+  0.849178,
+  0.852586,
+  0.855994,
+  0.859402,
+  0.862811,
+  0.866219,
+  0.869627,
+  0.873035,
+  0.876443,
+  0.879649,
+  0.882651,
+  0.885434,
+  0.887996,
+  0.890558,
+  0.893121,
+  0.895683,
+  0.898245,
+  0.900509,
+  0.902473,
+  0.904437,
+  0.906277,
+  0.907994,
+  0.909712,
+  0.911429,
+  0.913146,
+  0.914863,
+  0.91658,
+  0.918297,
+  0.920014,
+  0.921731,
+  0.923448,
+  0.925165,
+  0.926883,
+  0.9286,
+  0.930317,
+  0.932034,
+  0.933751,
+  0.935468,
+  0.937185,
+  0.938902,
+  0.940619,
+  0.942336,
+  0.944054,
+  0.945771,
+  0.947488,
+  0.949205
+ ],
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47109,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.051535,
+    0.052671,
+    0.053806,
+    0.054942,
+    0.056077,
+    0.057213,
+    0.058348,
+    0.059484,
+    0.060619,
+    0.061755,
+    0.06289,
+    0.064026,
+    0.065161,
+    0.066297,
+    0.067432,
+    0.068567,
+    0.069703,
+    0.070838,
+    0.071974,
+    0.073109,
+    0.074245,
+    0.07538,
+    0.076516,
+    0.077651,
+    0.078787,
+    0.079922,
+    0.081058,
+    0.082193,
+    0.083329,
+    0.084464,
+    0.085599,
+    0.086735,
+    0.08787,
+    0.089006,
+    0.090141,
+    0.091277,
+    0.092412,
+    0.093548,
+    0.094683,
+    0.095819,
+    0.096954,
+    0.09809,
+    0.099225,
+    0.10036,
+    0.101496,
+    0.104689,
+    0.109938,
+    0.115188,
+    0.120438,
+    0.125688,
+    0.130937,
+    0.136187,
+    0.141437,
+    0.146687,
+    0.151936,
+    0.157186,
+    0.162436,
+    0.167686,
+    0.172935,
+    0.178185,
+    0.183435,
+    0.188685,
+    0.193934,
+    0.199184,
+    0.206774,
+    0.216704,
+    0.226633,
+    0.236563,
+    0.246493,
+    0.256423,
+    0.266352,
+    0.276282,
+    0.286212,
+    0.296142,
+    0.306071,
+    0.316001,
+    0.325931,
+    0.335861,
+    0.34579,
+    0.35572,
+    0.36565,
+    0.37558,
+    0.385509,
+    0.395439,
+    0.405918,
+    0.416945,
+    0.427973,
+    0.439,
+    0.450028,
+    0.461055,
+    0.472083,
+    0.48311,
+    0.494138,
+    0.505166,
+    0.516193,
+    0.527221,
+    0.538248,
+    0.549276,
+    0.560303,
+    0.571331,
+    0.582358,
+    0.593386,
+    0.602453,
+    0.60956,
+    0.616667,
+    0.623774,
+    0.630881,
+    0.637987,
+    0.645094,
+    0.652201,
+    0.659308,
+    0.666415,
+    0.673522,
+    0.680629,
+    0.687736,
+    0.694843,
+    0.701949,
+    0.709056,
+    0.716163,
+    0.72327,
+    0.730377,
+    0.737484,
+    0.744591,
+    0.751698,
+    0.758805,
+    0.765912,
+    0.773018,
+    0.780125,
+    0.787232,
+    0.794339,
+    0.799564,
+    0.802907,
+    0.80625,
+    0.809593,
+    0.812936,
+    0.81628,
+    0.819623,
+    0.822966,
+    0.826309,
+    0.829652,
+    0.832995,
+    0.836338,
+    0.839681,
+    0.843024,
+    0.846367,
+    0.84971,
+    0.853053,
+    0.856397,
+    0.85974,
+    0.863083,
+    0.866426,
+    0.869769,
+    0.873112,
+    0.876455,
+    0.879798,
+    0.883141,
+    0.886484,
+    0.889827,
+    0.89317,
+    0.896514,
+    0.89882,
+    0.900089,
+    0.901359,
+    0.902628,
+    0.903898,
+    0.905167,
+    0.906437,
+    0.907706,
+    0.908976,
+    0.910245,
+    0.911515,
+    0.912784,
+    0.914054,
+    0.915323,
+    0.916593,
+    0.917862,
+    0.919132,
+    0.920401,
+    0.921671,
+    0.92294,
+    0.92421,
+    0.925479,
+    0.926749,
+    0.928018,
+    0.929288,
+    0.930557,
+    0.931827,
+    0.933096,
+    0.934366,
+    0.935635,
+    0.936905,
+    0.938174,
+    0.939444,
+    0.940713,
+    0.941983,
+    0.943252,
+    0.944522,
+    0.945791,
+    0.947061,
+    0.94833,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 202,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 105.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 124.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 144.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 162.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 190.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 220.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 59.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 260.5,
+    "zero_point": null
+   },
+   "question_id": 47109,
+   "reasoning": "(a) The outcome becomes known on 11 December 2026 at 08:00 Kyiv time, about 11 days from now (today is 30 November).\n\n(b) If nothing changed, the late-November level would hold at roughly 130\u2013170 clashes. The median of the recent full-day figures is about 150.\n\n(c) If the current trend continued, the count would stay flat or drift lower, in the 130\u2013160 range. Freezing ground and more infiltration could push it up toward 170\u2013200. In December 2025 the figures were roughly 150\u2013250. The 2026 winter level appears lower than the summer and early-autumn level.\n\n(d) I found no markets. The question creator's bounds of 60 to 260 suggest a central expectation near 150\u2013170. A ceasefire by 10 December looks unlikely, perhaps 3\u20135%, since talks are only tentative.\n\n(e) Low scenario: a ceasefire or partial truce takes effect, or there is a reporting anomaly or heavy weather. The count could then fall to 20\u2013100.\n\n(f) High scenario: Russia launches a major pre-talks offensive push, such as around Lyman, Huliaipole or Kostiantynivka, with the ground frozen. The count could then reach 250\u2013300.\n\nThe day-to-day volatility is high (131 to 278 in November). A right-skewed distribution centered around 155 seems appropriate.\n\nPercentile 10: 105\nPercentile 20: 124\nPercentile 40: 144\nPercentile 60: 162\nPercentile 80: 190\nPercentile 90: 220",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051468,
+    0.052537,
+    0.053605,
+    0.054673,
+    0.055742,
+    0.05681,
+    0.057878,
+    0.058946,
+    0.060015,
+    0.061083,
+    0.062151,
+    0.06322,
+    0.064288,
+    0.065356,
+    0.066425,
+    0.067493,
+    0.068561,
+    0.06963,
+    0.070698,
+    0.071766,
+    0.072834,
+    0.073903,
+    0.074971,
+    0.076039,
+    0.077108,
+    0.078176,
+    0.079244,
+    0.080313,
+    0.081381,
+    0.082449,
+    0.083518,
+    0.084586,
+    0.085654,
+    0.086722,
+    0.087791,
+    0.088859,
+    0.089927,
+    0.090996,
+    0.092064,
+    0.093132,
+    0.094201,
+    0.095269,
+    0.096337,
+    0.097406,
+    0.098474,
+    0.099542,
+    0.10061,
+    0.101679,
+    0.104982,
+    0.110521,
+    0.11606,
+    0.121598,
+    0.127137,
+    0.132675,
+    0.138214,
+    0.143753,
+    0.149291,
+    0.15483,
+    0.160369,
+    0.165907,
+    0.171446,
+    0.176985,
+    0.182523,
+    0.188062,
+    0.1936,
+    0.199139,
+    0.206638,
+    0.216097,
+    0.225557,
+    0.235016,
+    0.244475,
+    0.253934,
+    0.263394,
+    0.272853,
+    0.282312,
+    0.291772,
+    0.301231,
+    0.31069,
+    0.320149,
+    0.329609,
+    0.339068,
+    0.348527,
+    0.357986,
+    0.367446,
+    0.376905,
+    0.386364,
+    0.395824,
+    0.406067,
+    0.417095,
+    0.428122,
+    0.43915,
+    0.450177,
+    0.461205,
+    0.472232,
+    0.48326,
+    0.494287,
+    0.505315,
+    0.516342,
+    0.52737,
+    0.538397,
+    0.549425,
+    0.560452,
+    0.57148,
+    0.582507,
+    0.593535,
+    0.602367,
+    0.609003,
+    0.61564,
+    0.622276,
+    0.628913,
+    0.635549,
+    0.642185,
+    0.648822,
+    0.655458,
+    0.662095,
+    0.668731,
+    0.675368,
+    0.682004,
+    0.68864,
+    0.695277,
+    0.701913,
+    0.70855,
+    0.715186,
+    0.721822,
+    0.728459,
+    0.735095,
+    0.741732,
+    0.748368,
+    0.755005,
+    0.761641,
+    0.768277,
+    0.774914,
+    0.78155,
+    0.788187,
+    0.794823,
+    0.79987,
+    0.803326,
+    0.806783,
+    0.81024,
+    0.813696,
+    0.817153,
+    0.82061,
+    0.824066,
+    0.827523,
+    0.830979,
+    0.834436,
+    0.837893,
+    0.841349,
+    0.844806,
+    0.848263,
+    0.851719,
+    0.855176,
+    0.858633,
+    0.862089,
+    0.865546,
+    0.869003,
+    0.872459,
+    0.875916,
+    0.879373,
+    0.882829,
+    0.886286,
+    0.889742,
+    0.893199,
+    0.896656,
+    0.899086,
+    0.900489,
+    0.901892,
+    0.903295,
+    0.904698,
+    0.906102,
+    0.907505,
+    0.908908,
+    0.910311,
+    0.911714,
+    0.913117,
+    0.914521,
+    0.915924,
+    0.917327,
+    0.91873,
+    0.920133,
+    0.921536,
+    0.92294,
+    0.924343,
+    0.925746,
+    0.927149,
+    0.928552,
+    0.929956,
+    0.931359,
+    0.932762,
+    0.934165,
+    0.935568,
+    0.936971,
+    0.938375,
+    0.939778,
+    0.941181,
+    0.942584,
+    0.943987,
+    0.94539,
+    0.946794,
+    0.948197,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 202,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 108.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 126.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 147.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 165.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 195.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 224.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 59.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 260.5,
+    "zero_point": null
+   },
+   "question_id": 47109,
+   "reasoning": "(a) About 11 days until the 08:00 update on 11 December 2026, which will give the final figure.\n\n(b) If nothing changed, the late-November level would hold at roughly 130\u2013170 clashes. The November mean was about 180 and the median about 160.\n\n(c) If the current trend continued, the count would stay around 140\u2013180. Counts have been flat to slightly down since the summer and early autumn, when they ran 200\u2013280. The Lyman ground freezing could push them up a little. December 2025 averaged around 187 in the sampled days, with a range of 149 to 235.\n\n(d) I found no markets. The question creator's bounds are 60 to 260. The research assistant expects 130\u2013170 but notes that December 2025 ran higher.\n\n(e) Low scenario: a ceasefire, full or partial, takes effect before 10 December, and the count falls below 50. This is unlikely, since Lavrov ruled out a suspension of hostilities. A less extreme version is a weather lull, or a day of incomplete reporting, which would put the count near 100\u2013120.\n\n(f) High scenario: Russia launches an intensified push before the talks, or uses the frozen ground for assaults. That could produce 230\u2013290 clashes, matching the spikes of 273 and 278 seen in November.\n\nThe distribution is right-skewed. The median is around 160, and a ceasefire gives a small left tail.\n\nPercentile 10: 172 is too high for a 10th percentile, so I set it lower, as below.\n\n\"\nPercentile 10: 170 is not used; the final answer is below.\n\"\n\nFinal answer:\n\n\"\nPercentile 10: 108\nPercentile 20: 126\nPercentile 40: 147\nPercentile 60: 165\nPercentile 80: 195\nPercentile 90: 224\n\"",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051309,
+    0.052218,
+    0.053127,
+    0.054036,
+    0.054944,
+    0.055853,
+    0.056762,
+    0.057671,
+    0.05858,
+    0.059489,
+    0.060398,
+    0.061307,
+    0.062215,
+    0.063124,
+    0.064033,
+    0.064942,
+    0.065851,
+    0.06676,
+    0.067669,
+    0.068578,
+    0.069487,
+    0.070395,
+    0.071304,
+    0.072213,
+    0.073122,
+    0.074031,
+    0.07494,
+    0.075849,
+    0.076758,
+    0.077666,
+    0.078575,
+    0.079484,
+    0.080393,
+    0.081302,
+    0.082211,
+    0.08312,
+    0.084029,
+    0.084938,
+    0.085846,
+    0.086755,
+    0.087664,
+    0.088573,
+    0.089482,
+    0.090391,
+    0.0913,
+    0.092209,
+    0.093117,
+    0.094026,
+    0.094935,
+    0.095844,
+    0.096753,
+    0.097662,
+    0.098571,
+    0.09948,
+    0.100388,
+    0.101297,
+    0.102206,
+    0.105773,
+    0.111998,
+    0.118223,
+    0.124447,
+    0.130672,
+    0.136897,
+    0.143122,
+    0.149346,
+    0.155571,
+    0.161796,
+    0.168021,
+    0.174245,
+    0.18047,
+    0.186695,
+    0.19292,
+    0.199144,
+    0.207482,
+    0.217931,
+    0.228381,
+    0.238831,
+    0.249281,
+    0.25973,
+    0.27018,
+    0.28063,
+    0.29108,
+    0.301529,
+    0.311979,
+    0.322429,
+    0.332879,
+    0.343328,
+    0.353778,
+    0.364228,
+    0.374678,
+    0.385127,
+    0.395577,
+    0.406316,
+    0.417343,
+    0.428371,
+    0.439398,
+    0.450426,
+    0.461453,
+    0.472481,
+    0.483508,
+    0.494536,
+    0.505564,
+    0.516591,
+    0.527619,
+    0.538646,
+    0.549674,
+    0.560701,
+    0.571729,
+    0.582756,
+    0.593784,
+    0.602729,
+    0.609593,
+    0.616456,
+    0.62332,
+    0.630183,
+    0.637047,
+    0.643911,
+    0.650774,
+    0.657638,
+    0.664501,
+    0.671365,
+    0.678228,
+    0.685092,
+    0.691955,
+    0.698819,
+    0.705682,
+    0.712546,
+    0.71941,
+    0.726273,
+    0.733137,
+    0.74,
+    0.746864,
+    0.753727,
+    0.760591,
+    0.767454,
+    0.774318,
+    0.781181,
+    0.788045,
+    0.794909,
+    0.800195,
+    0.803904,
+    0.807613,
+    0.811322,
+    0.815031,
+    0.81874,
+    0.822449,
+    0.826158,
+    0.829867,
+    0.833576,
+    0.837285,
+    0.840994,
+    0.844703,
+    0.848412,
+    0.852121,
+    0.85583,
+    0.859539,
+    0.863248,
+    0.866957,
+    0.870666,
+    0.874375,
+    0.878084,
+    0.881793,
+    0.885502,
+    0.889211,
+    0.89292,
+    0.896629,
+    0.899224,
+    0.900706,
+    0.902188,
+    0.903669,
+    0.905151,
+    0.906633,
+    0.908114,
+    0.909596,
+    0.911077,
+    0.912559,
+    0.914041,
+    0.915522,
+    0.917004,
+    0.918486,
+    0.919967,
+    0.921449,
+    0.922931,
+    0.924412,
+    0.925894,
+    0.927375,
+    0.928857,
+    0.930339,
+    0.93182,
+    0.933302,
+    0.934784,
+    0.936265,
+    0.937747,
+    0.939229,
+    0.94071,
+    0.942192,
+    0.943673,
+    0.945155,
+    0.946637,
+    0.948118,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 202,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 117.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 133.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 152.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 170.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 199.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 226.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 59.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 260.5,
+    "zero_point": null
+   },
+   "question_id": 47109,
+   "reasoning": "(a) About 11 days until the 10 December count is known, since it is published on the morning of 11 December.\n\n(b) If nothing changed, the late-November level of about 130\u2013170 would persist. The November mean is about 180 and the median about 160.\n\n(c) If the current trend continued, the count would be roughly 140\u2013170. Late November ran lower than early November, but December 2025 showed no seasonal dip, and the ground freezing could push counts up.\n\n(d) I found no markets or expert forecasts. The question creator's bounds of 60 to 260 are consistent with a central estimate around 160\u2013180.\n\n(e) Low scenario: a ceasefire, full or partial, takes effect before 10 December, or weather or a reporting change cuts the count. That would put it below 60 or even near 0. The probability is low, perhaps 3\u20135%.\n\n(f) High scenario: Russia launches a major pre-talks offensive, or a freeze brings intensified assaults on Lyman, Kostiantynivka and Huliaipole. That would push the count to 250\u2013300 or more. The all-time record is 311.\n\nThe distribution is right-skewed. A median near 163 fits both the November data and the December 2025 sample (mean about 187).\n\nPercentile 10: 172 is too high for a 10th percentile, so I set the low end from the late-November range of about 130 and allow for a small ceasefire tail.\n\nPercentile 10: 117\nPercentile 20: 175 is also too high, so I use 133 instead.\n\n\"\nPercentile 10: 117\nPercentile 20: 133\nPercentile 40: 152\nPercentile 60: 170\nPercentile 80: 199\nPercentile 90: 226\n\"",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051391,
+    0.052381,
+    0.053372,
+    0.054363,
+    0.055354,
+    0.056344,
+    0.057335,
+    0.058326,
+    0.059316,
+    0.060307,
+    0.061298,
+    0.062288,
+    0.063279,
+    0.06427,
+    0.065261,
+    0.066251,
+    0.067242,
+    0.068233,
+    0.069223,
+    0.070214,
+    0.071205,
+    0.072195,
+    0.073186,
+    0.074177,
+    0.075168,
+    0.076158,
+    0.077149,
+    0.07814,
+    0.07913,
+    0.080121,
+    0.081112,
+    0.082103,
+    0.083093,
+    0.084084,
+    0.085075,
+    0.086065,
+    0.087056,
+    0.088047,
+    0.089037,
+    0.090028,
+    0.091019,
+    0.09201,
+    0.093,
+    0.093991,
+    0.094982,
+    0.095972,
+    0.096963,
+    0.097954,
+    0.098944,
+    0.099935,
+    0.100926,
+    0.101917,
+    0.105181,
+    0.11072,
+    0.116259,
+    0.121797,
+    0.127336,
+    0.132874,
+    0.138413,
+    0.143952,
+    0.14949,
+    0.155029,
+    0.160568,
+    0.166106,
+    0.171645,
+    0.177184,
+    0.182722,
+    0.188261,
+    0.1938,
+    0.199338,
+    0.206428,
+    0.215069,
+    0.22371,
+    0.232351,
+    0.240992,
+    0.249633,
+    0.258274,
+    0.266915,
+    0.275556,
+    0.284197,
+    0.292839,
+    0.30148,
+    0.310121,
+    0.318762,
+    0.327403,
+    0.336044,
+    0.344685,
+    0.353326,
+    0.361967,
+    0.370608,
+    0.379249,
+    0.38789,
+    0.396531,
+    0.406077,
+    0.416526,
+    0.426976,
+    0.437426,
+    0.447876,
+    0.458325,
+    0.468775,
+    0.479225,
+    0.489675,
+    0.500124,
+    0.510574,
+    0.521024,
+    0.531474,
+    0.541923,
+    0.552373,
+    0.562823,
+    0.573273,
+    0.583722,
+    0.594172,
+    0.602609,
+    0.609033,
+    0.615457,
+    0.621881,
+    0.628305,
+    0.634729,
+    0.641153,
+    0.647577,
+    0.654001,
+    0.660424,
+    0.666848,
+    0.673272,
+    0.679696,
+    0.68612,
+    0.692544,
+    0.698968,
+    0.705392,
+    0.711816,
+    0.71824,
+    0.724664,
+    0.731088,
+    0.737512,
+    0.743936,
+    0.75036,
+    0.756784,
+    0.763208,
+    0.769632,
+    0.776055,
+    0.782479,
+    0.788903,
+    0.795327,
+    0.800268,
+    0.803724,
+    0.807181,
+    0.810638,
+    0.814094,
+    0.817551,
+    0.821008,
+    0.824464,
+    0.827921,
+    0.831377,
+    0.834834,
+    0.838291,
+    0.841747,
+    0.845204,
+    0.848661,
+    0.852117,
+    0.855574,
+    0.859031,
+    0.862487,
+    0.865944,
+    0.869401,
+    0.872857,
+    0.876314,
+    0.879771,
+    0.883227,
+    0.886684,
+    0.89014,
+    0.893597,
+    0.897054,
+    0.899674,
+    0.901457,
+    0.90324,
+    0.905023,
+    0.906806,
+    0.908589,
+    0.910372,
+    0.912155,
+    0.913938,
+    0.915721,
+    0.917504,
+    0.919288,
+    0.921071,
+    0.922854,
+    0.924637,
+    0.92642,
+    0.928203,
+    0.929986,
+    0.931769,
+    0.933552,
+    0.935335,
+    0.937118,
+    0.938901,
+    0.940685,
+    0.942468,
+    0.944251,
+    0.946034,
+    0.947817,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 202,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 112.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 130.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 153.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 172.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 203.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 232.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 59.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 260.5,
+    "zero_point": null
+   },
+   "question_id": 47109,
+   "reasoning": "(a) **Time until the outcome is known:** about 11 days. The figure for 10 December 2026 will be published in the 08:00 update on 11 December 2026.\n\n(b) **Outcome if nothing changes:** the late-November level holds at roughly 130\u2013170 clashes per day, with a median near 150\u2013160.\n\n(c) **Outcome if the current trend continues:** several factors push the count up slightly, toward about 160\u2013190:\n- Frozen ground in the Lyman direction is helping Russian infiltration and rotations.\n- Fighting may intensify before any talks.\n- December 2025 was not quiet. A sample of ten days averaged about 187, and half of them were above 170.\n\n(d) **Expert and market expectations:** there is no market on this. ISW notes intensified Russian activity as the ground freezes. The question creator's plausible range is 60\u2013260.\n\n(e) **Low-outcome scenario:** a ceasefire along the current line takes effect before 10 December, or a partial or holiday truce does. Counts could then fall to near zero or a few dozen. This looks unlikely, since Lavrov has ruled out a suspension of hostilities. Separately, a quiet day caused by bad weather could give about 100.\n\n(f) **High-outcome scenario:** Russia launches a large offensive push on frozen ground, especially on the Pokrovsk, Kostiantynivka or Huliaipole axes, to gain leverage before a trilateral round. That could produce 250\u2013300 or more clashes, near the 2025 record of 311.\n\nI keep the 10\u201390 range wide because the daily series is volatile (131 to 278 within November alone) and the ceasefire risk is small but real.\n\nPercentile 10: 112\nPercentile 20: 130\nPercentile 40: 153\nPercentile 60: 172\nPercentile 80: 203\nPercentile 90: 232",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051391,
+    0.052381,
+    0.053372,
+    0.054363,
+    0.055354,
+    0.056344,
+    0.057335,
+    0.058326,
+    0.059316,
+    0.060307,
+    0.061298,
+    0.062288,
+    0.063279,
+    0.06427,
+    0.065261,
+    0.066251,
+    0.067242,
+    0.068233,
+    0.069223,
+    0.070214,
+    0.071205,
+    0.072195,
+    0.073186,
+    0.074177,
+    0.075168,
+    0.076158,
+    0.077149,
+    0.07814,
+    0.07913,
+    0.080121,
+    0.081112,
+    0.082103,
+    0.083093,
+    0.084084,
+    0.085075,
+    0.086065,
+    0.087056,
+    0.088047,
+    0.089037,
+    0.090028,
+    0.091019,
+    0.09201,
+    0.093,
+    0.093991,
+    0.094982,
+    0.095972,
+    0.096963,
+    0.097954,
+    0.098944,
+    0.099935,
+    0.100926,
+    0.101917,
+    0.105181,
+    0.11072,
+    0.116259,
+    0.121797,
+    0.127336,
+    0.132874,
+    0.138413,
+    0.143952,
+    0.14949,
+    0.155029,
+    0.160568,
+    0.166106,
+    0.171645,
+    0.177184,
+    0.182722,
+    0.188261,
+    0.1938,
+    0.199338,
+    0.206428,
+    0.215069,
+    0.22371,
+    0.232351,
+    0.240992,
+    0.249633,
+    0.258274,
+    0.266915,
+    0.275556,
+    0.284197,
+    0.292839,
+    0.30148,
+    0.310121,
+    0.318762,
+    0.327403,
+    0.336044,
+    0.344685,
+    0.353326,
+    0.361967,
+    0.370608,
+    0.379249,
+    0.38789,
+    0.396531,
+    0.406077,
+    0.416526,
+    0.426976,
+    0.437426,
+    0.447876,
+    0.458325,
+    0.468775,
+    0.479225,
+    0.489675,
+    0.500124,
+    0.510574,
+    0.521024,
+    0.531474,
+    0.541923,
+    0.552373,
+    0.562823,
+    0.573273,
+    0.583722,
+    0.594172,
+    0.602509,
+    0.608734,
+    0.614959,
+    0.621184,
+    0.627408,
+    0.633633,
+    0.639858,
+    0.646083,
+    0.652307,
+    0.658532,
+    0.664757,
+    0.670982,
+    0.677206,
+    0.683431,
+    0.689656,
+    0.695881,
+    0.702105,
+    0.70833,
+    0.714555,
+    0.72078,
+    0.727004,
+    0.733229,
+    0.739454,
+    0.745679,
+    0.751903,
+    0.758128,
+    0.764353,
+    0.770578,
+    0.776802,
+    0.783027,
+    0.789252,
+    0.795477,
+    0.800207,
+    0.803444,
+    0.806681,
+    0.809918,
+    0.813155,
+    0.816392,
+    0.819629,
+    0.822865,
+    0.826102,
+    0.829339,
+    0.832576,
+    0.835813,
+    0.83905,
+    0.842287,
+    0.845523,
+    0.84876,
+    0.851997,
+    0.855234,
+    0.858471,
+    0.861708,
+    0.864944,
+    0.868181,
+    0.871418,
+    0.874655,
+    0.877892,
+    0.881129,
+    0.884366,
+    0.887602,
+    0.890839,
+    0.894076,
+    0.897313,
+    0.899925,
+    0.901912,
+    0.903899,
+    0.905886,
+    0.907873,
+    0.90986,
+    0.911847,
+    0.913834,
+    0.915821,
+    0.917808,
+    0.919795,
+    0.921782,
+    0.923769,
+    0.925756,
+    0.927743,
+    0.92973,
+    0.931717,
+    0.933704,
+    0.935691,
+    0.937678,
+    0.939665,
+    0.941652,
+    0.943639,
+    0.945626,
+    0.947613,
+    0.9496
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 202,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 112.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 130.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 153.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 172.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 204.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 235.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 59.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 260.5,
+    "zero_point": null
+   },
+   "question_id": 47109,
+   "reasoning": "(a) **Time until the outcome is known:** About 11 days. The question resolves on the General Staff's 08:00 update on 11 December 2026, which covers 10 December.\n\n(b) **Outcome if nothing changed:** Late-November full-day counts mostly fell between 131 and 167, with a median of about 160. A repeat of that level would put 10 December somewhere around 140\u2013165.\n\n(c) **Outcome if the current trend continued:** The decline from summer levels of 200\u2013280 appears to have levelled off in the 130\u2013170 range. Two things push slightly upward:\n- The ground freezing in the Lyman direction could make assaults easier and raise engagement counts.\n- December 2025 showed no seasonal dip: ten sampled days averaged about 187.\n\nTogether these suggest a central value around 160\u2013175.\n\n(d) **Expectations of experts and markets:** There is no market for this number. ISW has flagged that frozen ground could intensify Russian activity. The question creator's plausible range is 60\u2013260.\n\n(e) **Unexpected low scenario:** A ceasefire along the current line takes effect before 10 December, following on from Zelensky's offer and the planned trilateral talks. This looks unlikely, since Lavrov ruled out a suspension of hostilities. A partial lull or a reporting anomaly could also push the count below 100.\n\n(f) **Unexpected high scenario:** Russia launches a major push before the talks to improve its negotiating position, using the frozen ground. That could produce more than 250 clashes, similar to the 273\u2013278 days seen in November.\n\nI have kept the interval wide and right-skewed because the series is volatile day to day.\n\nPercentile 10: 112\nPercentile 20: 130\nPercentile 40: 153\nPercentile 60: 172\nPercentile 80: 204\nPercentile 90: 235",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051391,
+    0.052381,
+    0.053372,
+    0.054363,
+    0.055354,
+    0.056344,
+    0.057335,
+    0.058326,
+    0.059316,
+    0.060307,
+    0.061298,
+    0.062288,
+    0.063279,
+    0.06427,
+    0.065261,
+    0.066251,
+    0.067242,
+    0.068233,
+    0.069223,
+    0.070214,
+    0.071205,
+    0.072195,
+    0.073186,
+    0.074177,
+    0.075168,
+    0.076158,
+    0.077149,
+    0.07814,
+    0.07913,
+    0.080121,
+    0.081112,
+    0.082103,
+    0.083093,
+    0.084084,
+    0.085075,
+    0.086065,
+    0.087056,
+    0.088047,
+    0.089037,
+    0.090028,
+    0.091019,
+    0.09201,
+    0.093,
+    0.093991,
+    0.094982,
+    0.095972,
+    0.096963,
+    0.097954,
+    0.098944,
+    0.099935,
+    0.100926,
+    0.101917,
+    0.105181,
+    0.11072,
+    0.116259,
+    0.121797,
+    0.127336,
+    0.132874,
+    0.138413,
+    0.143952,
+    0.14949,
+    0.155029,
+    0.160568,
+    0.166106,
+    0.171645,
+    0.177184,
+    0.182722,
+    0.188261,
+    0.1938,
+    0.199338,
+    0.206623,
+    0.215655,
+    0.224686,
+    0.233718,
+    0.24275,
+    0.251781,
+    0.260813,
+    0.269844,
+    0.278876,
+    0.287907,
+    0.296939,
+    0.305971,
+    0.315002,
+    0.324034,
+    0.333065,
+    0.342097,
+    0.351128,
+    0.36016,
+    0.369191,
+    0.378223,
+    0.387255,
+    0.396286,
+    0.406316,
+    0.417343,
+    0.428371,
+    0.439398,
+    0.450426,
+    0.461453,
+    0.472481,
+    0.483508,
+    0.494536,
+    0.505564,
+    0.516591,
+    0.527619,
+    0.538646,
+    0.549674,
+    0.560701,
+    0.571729,
+    0.582756,
+    0.593784,
+    0.602616,
+    0.609252,
+    0.615889,
+    0.622525,
+    0.629161,
+    0.635798,
+    0.642434,
+    0.649071,
+    0.655707,
+    0.662343,
+    0.66898,
+    0.675616,
+    0.682253,
+    0.688889,
+    0.695526,
+    0.702162,
+    0.708798,
+    0.715435,
+    0.722071,
+    0.728708,
+    0.735344,
+    0.74198,
+    0.748617,
+    0.755253,
+    0.76189,
+    0.768526,
+    0.775163,
+    0.781799,
+    0.788435,
+    0.795072,
+    0.799959,
+    0.803096,
+    0.806233,
+    0.80937,
+    0.812508,
+    0.815645,
+    0.818782,
+    0.821919,
+    0.825057,
+    0.828194,
+    0.831331,
+    0.834468,
+    0.837606,
+    0.840743,
+    0.84388,
+    0.847017,
+    0.850155,
+    0.853292,
+    0.856429,
+    0.859566,
+    0.862704,
+    0.865841,
+    0.868978,
+    0.872115,
+    0.875253,
+    0.87839,
+    0.881527,
+    0.884664,
+    0.887802,
+    0.890939,
+    0.894076,
+    0.897213,
+    0.899674,
+    0.901457,
+    0.90324,
+    0.905023,
+    0.906806,
+    0.908589,
+    0.910372,
+    0.912155,
+    0.913938,
+    0.915721,
+    0.917504,
+    0.919288,
+    0.921071,
+    0.922854,
+    0.924637,
+    0.92642,
+    0.928203,
+    0.929986,
+    0.931769,
+    0.933552,
+    0.935335,
+    0.937118,
+    0.938901,
+    0.940685,
+    0.942468,
+    0.944251,
+    0.946034,
+    0.947817,
+    0.9496
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 202,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 112.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 130.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 152.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 170.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 200.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 232.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 59.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 260.5,
+    "zero_point": null
+   },
+   "question_id": 47109,
+   "reasoning": "(a) **Time until the outcome is known:** about 11 days. The figure for 10 December appears in the 08:00 Kyiv-time update on 11 December 2026.\n\n(b) **Outcome if nothing changed:** the late-November 2026 full-day counts cluster at 131\u2013167, apart from occasional spikes to the 270s. A typical day on that pattern lands near 145\u2013160.\n\n(c) **Outcome if the current trend continued:** two forces pull in different directions.\n- Counts fell from roughly 200\u2013280 per day in summer and early autumn to about 130\u2013170 in late November.\n- Frozen ground in early December may push activity back up.\n- December 2025 counts did not dip; ten sampled days averaged about 187, with a range of 149\u2013235.\n\nA reasonable central estimate under this scenario is about 160\u2013175.\n\n(d) **Expectations of experts and markets:** there is no market. ISW expects continued Russian pressure on Pokrovsk, Kostiantynivka, Huliaipole and Lyman, with infiltration rising as the ground freezes. Diplomats are talking, but Lavrov ruled out a suspension of hostilities. I put the chance of a ceasefire taking effect by 10 December at about 5%.\n\n(e) **Low-outcome scenario:** a surprise ceasefire or partial truce takes effect after a trilateral round, cutting reported clashes to a few dozen or fewer. A milder version is a lull caused by bad weather or rotations, giving counts around 100\u2013120.\n\n(f) **High-outcome scenario:** Russia launches a pre-negotiation offensive push on frozen ground, for example 40+ attacks on the Pokrovsk axis plus a surge toward Lyman and Huliaipole. That would take the count to 250\u2013300, near the 2026 record of 286 and the all-time record of 311.\n\nI widen the tails to allow for unknowns, especially the small ceasefire probability on the low side and occasional spike days on the high side.\n\nPercentile 10: 112\nPercentile 20: 130\nPercentile 40: 152\nPercentile 60: 170\nPercentile 80: 200\nPercentile 90: 232",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: General Staff combat clashes for 10 December 2026 (resolves on the 08:00 update of 11 Dec)**\n\n**Current state (late November 2026)**\n- The most recent full-day 08:00 figures I found are lower than the autumn peaks. The 08:00 update of 24 Nov reported 161 combat engagements between the Ukrainian Defense Forces and Russian troops along the front line on November 23.\n- On 26 Nov, 136 combat clashes were recorded at the front, which is the figure for 26 Nov. A separate report from the same week put the count for the 25th at 167 combat engagements.\n- For 27 Nov, the 08:00 figure was 146 combat clashes, and the General Staff reported 131 combat clashes over the past day for 28 Nov, published at 08:00 on 29 Nov.\n- Intraday figures (for example, 134 clashes as of 22:00 on 27 November) are partial counts and are not comparable with the 08:00 totals.\n- Early November was higher. A total of 208 combat clashes were recorded over the past day in the 4 Nov report, and a 6 Nov report listed 188 combat clashes.\n- The 9 Nov report listed 140 clashes, so the series is volatile day to day.\n\n**Longer-run levels and base rates**\n- In September, the General Staff reported figures such as 277 combat clashes recorded over past day (10 Sep) and 238 clashes recorded in past day (21 Sep). On 3 Oct it reported 194 combat clashes.\n- Monthly averages: the daily average stood at 240 combat engagements in June 2026, according to a summary of that month's General Staff data.\n- Record and high marks: the Ukrainian General Staff recorded 286 combat engagements on 18 March, which was the highest single-day total of 2026 at that point. The all-time record I found is 311 set on 28 November 2025.\n- Taken together, the level has trended down from roughly 200\u2013280 per day in the summer and early autumn to roughly 130\u2013170 in the last week of November. I found no data on how this pattern behaves in December.\n\n**Scheduled events before the question closes**\n- I found no scheduled events specific to 10 December 2026 that would plausibly change the General Staff's count. I also found no announced ceasefire or change in reporting format.\n\n**Reporting mechanics**\n- Figures are taken from the 08:00 update, which covers the previous calendar day. For this question, that is the update posted on 11 Dec covering 10 Dec.\n- Media outlets have reported these figures consistently since at least 2025, so the Telegram post is likely to be accessible. I did not directly verify the Telegram post itself.\n\n**Resolution if nothing changes**\n- If the late-November level persists, the 10 Dec figure would most likely fall in the 130\u2013170 range. Early-November and September levels were higher, so a figure near 200 is plausible if intensity rises again.\n- If the 08:00 update is published with a total, it resolves to that number. Explicit zero or annulment would only apply in the unusual cases the question lists.\n\n**What I could not find**\n- Data for December 2025 or any other seasonal comparison for December.\n- Any count for 10 December 2026 or for early December 2026.\n- Direct access to the Telegram post itself.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (December 2025, sampled, not the full series)**\nMy search found 08:00 General Staff totals for ten December 2025 days: 170 on 4 Dec (Battlefield sees 170 clashes over past day), 234 on 11 Dec (234 combat clashes have been recorded over the past day), 174 on 12 Dec (174 combat clashes), 158 on 15 Dec (158 combat clashes), 165 on 19 Dec (165 combat clashes on December 19), 220 on 20 Dec (220 combat clashes on December 20), 235 on 21 Dec (235 armed clashes recorded), 151 on 25 Dec (151 combat clashes were recorded over the past day), 209 on 29 Dec (209 combat clashes), and 149 on 31 Dec (149 enemy assaults). The mean of these ten is about 187. The series did not fall through December 2025, so there is no evidence of a seasonal December dip. I did not find 2026 December data.\n\n**Primary source**\nI could not access the Telegram channel, so I have no first-hand 2026 value. Nothing I found confirms the first rundown's late-November 2026 figures. Some December 2025 General Staff updates were labelled as published on Facebook, so the Telegram post is not the only channel. The resolution fallback to credible sources matters if the Telegram post is missing.\n\n**Evidence against the first rundown's 130\u2013170 central range**\nFive of the ten December 2025 days above were above 170. The first rundown's range therefore looks low relative to last December.\n\n**Evidence for a lower count (ceasefire pathway)**\n- On 30 Nov 2026, Zelensky said Ukraine is prepared to halt fighting along the current front line.\n- Lavrov ruled out a suspension of hostilities.\n- The Kremlin expects talks by the end of 2026, but no specific agreements regarding the date of the meeting have been reached yet.\n- A Rosatom local ceasefire from 5 December covers only a power-line repair, and Ukraine had not responded to the proposal.\n- A reported ceasefire before Christmas is unconfirmed: neither the Russian nor the Ukrainian side issued any official comment.\n\n**Has the question been decided already?**\nNo. Nothing I found settles the 10 December count. A truce in force by 10 December would be the main thing that could lower it sharply, and current statements point against that.\n\n**Could not find**\n- Any 2026 Telegram or General Staff value, including the first rundown's late-November figures.\n- Any December 2026 count.\n- The full December 2025 series.\n- Whether the short 2026 truces (April Easter, May 9\u201311) reduced daily counts.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T23:43:47.365797+00:00",
+ "scheduled_resolution_time": "2026-12-11T08:00:00+00:00",
+ "status": "forecast",
+ "title": "How many combat clashes will Ukraine's General Staff report for 10 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46851"
+}
