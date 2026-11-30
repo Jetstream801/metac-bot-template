@@ -1,0 +1,1023 @@
+{
+ "accessed_at": "2026-11-30T18:14:48.161452+00:00",
+ "close_time": "2026-11-30T21:03:25+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.200378,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.067304,
+   "in": 9686,
+   "out": 1428,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00116,
+   "in": 4104,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01229,
+   "in": 3805,
+   "out": 468,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.029162,
+   "in": 9686,
+   "out": 979,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003716,
+   "in": 25830,
+   "out": 2263,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025505,
+   "in": 37941,
+   "out": 3422,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024617,
+   "in": 29134,
+   "out": 3407,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.035752,
+   "in": 4843,
+   "out": 819,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000872,
+   "in": 2620,
+   "out": 1220,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T21:03:25+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T18:15:54.170387+00:00",
+ "num_forecasters": 171,
+ "open_time": "2026-11-30T18:03:25+00:00",
+ "post_id": 46834,
+ "prediction": {
+  "cdf_size": 52,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.00697100346,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.013942006940000001,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.0209130104,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.02788401384,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.03485501732,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.04182602078,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.04879702418,
+    "value": 6.500000000000001
+   },
+   {
+    "percentile": 0.05576802766,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.06273903112,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.06971003458,
+    "value": 9.5
+   },
+   {
+    "percentile": 0.07668103804,
+    "value": 10.5
+   },
+   {
+    "percentile": 0.0836520415,
+    "value": 11.5
+   },
+   {
+    "percentile": 0.09180984496000001,
+    "value": 12.5
+   },
+   {
+    "percentile": 0.10115444841999999,
+    "value": 13.500000000000002
+   },
+   {
+    "percentile": 0.11228948294,
+    "value": 14.5
+   },
+   {
+    "percentile": 0.1307182549,
+    "value": 15.5
+   },
+   {
+    "percentile": 0.1546503333,
+    "value": 16.5
+   },
+   {
+    "percentile": 0.17990107846,
+    "value": 17.5
+   },
+   {
+    "percentile": 0.2079539902,
+    "value": 18.5
+   },
+   {
+    "percentile": 0.24194090194,
+    "value": 19.5
+   },
+   {
+    "percentile": 0.28037831375999994,
+    "value": 20.5
+   },
+   {
+    "percentile": 0.31881572550000004,
+    "value": 21.5
+   },
+   {
+    "percentile": 0.35725313723999996,
+    "value": 22.5
+   },
+   {
+    "percentile": 0.39634988239999996,
+    "value": 23.5
+   },
+   {
+    "percentile": 0.43808396080000006,
+    "value": 24.5
+   },
+   {
+    "percentile": 0.48179603919999997,
+    "value": 25.5
+   },
+   {
+    "percentile": 0.5255081176,
+    "value": 26.5
+   },
+   {
+    "percentile": 0.5692201961000001,
+    "value": 27.500000000000004
+   },
+   {
+    "percentile": 0.60643313162,
+    "value": 28.5
+   },
+   {
+    "percentile": 0.6364875910200001,
+    "value": 29.5
+   },
+   {
+    "percentile": 0.6658827170799999,
+    "value": 30.499999999999996
+   },
+   {
+    "percentile": 0.6952778431400001,
+    "value": 31.5
+   },
+   {
+    "percentile": 0.7246729692,
+    "value": 32.5
+   },
+   {
+    "percentile": 0.75406809526,
+    "value": 33.5
+   },
+   {
+    "percentile": 0.78346322132,
+    "value": 34.5
+   },
+   {
+    "percentile": 0.8062650140000001,
+    "value": 35.5
+   },
+   {
+    "percentile": 0.82247347342,
+    "value": 36.5
+   },
+   {
+    "percentile": 0.8386819327599999,
+    "value": 37.5
+   },
+   {
+    "percentile": 0.85489039216,
+    "value": 38.5
+   },
+   {
+    "percentile": 0.87109885158,
+    "value": 39.5
+   },
+   {
+    "percentile": 0.8873073109,
+    "value": 40.5
+   },
+   {
+    "percentile": 0.8990045422399999,
+    "value": 41.5
+   },
+   {
+    "percentile": 0.90535945306,
+    "value": 42.5
+   },
+   {
+    "percentile": 0.91088327144,
+    "value": 43.5
+   },
+   {
+    "percentile": 0.9164070898200001,
+    "value": 44.5
+   },
+   {
+    "percentile": 0.9219309081799999,
+    "value": 45.5
+   },
+   {
+    "percentile": 0.92745472648,
+    "value": 46.5
+   },
+   {
+    "percentile": 0.9329785448599999,
+    "value": 47.5
+   },
+   {
+    "percentile": 0.9385023632399999,
+    "value": 48.5
+   },
+   {
+    "percentile": 0.94402618162,
+    "value": 49.5
+   },
+   {
+    "percentile": 0.94955,
+    "value": 50.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 50.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.00709,
+  0.014181,
+  0.021271,
+  0.028362,
+  0.035452,
+  0.042542,
+  0.049633,
+  0.056723,
+  0.063814,
+  0.070904,
+  0.077994,
+  0.085085,
+  0.093349,
+  0.102787,
+  0.113995,
+  0.132418,
+  0.156283,
+  0.181452,
+  0.209392,
+  0.243201,
+  0.281412,
+  0.319622,
+  0.357833,
+  0.396696,
+  0.438167,
+  0.481594,
+  0.525022,
+  0.568449,
+  0.605449,
+  0.635369,
+  0.664636,
+  0.693904,
+  0.723172,
+  0.75244,
+  0.781708,
+  0.804455,
+  0.820681,
+  0.836907,
+  0.853134,
+  0.86936,
+  0.885586,
+  0.897351,
+  0.903832,
+  0.909491,
+  0.91515,
+  0.920809,
+  0.926468,
+  0.932128,
+  0.937787,
+  0.943446,
+  0.949105
+ ],
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47092,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.007017,
+    0.014034,
+    0.02105,
+    0.028067,
+    0.035084,
+    0.042101,
+    0.049117,
+    0.056134,
+    0.063151,
+    0.070168,
+    0.077184,
+    0.084201,
+    0.091218,
+    0.098235,
+    0.111731,
+    0.131707,
+    0.151683,
+    0.171659,
+    0.191635,
+    0.218205,
+    0.251368,
+    0.28453,
+    0.317693,
+    0.350856,
+    0.384019,
+    0.425423,
+    0.475069,
+    0.524715,
+    0.574361,
+    0.613411,
+    0.641864,
+    0.670317,
+    0.698771,
+    0.727224,
+    0.755677,
+    0.78413,
+    0.806697,
+    0.823376,
+    0.840055,
+    0.856735,
+    0.873414,
+    0.890094,
+    0.90144,
+    0.907454,
+    0.913468,
+    0.919481,
+    0.925495,
+    0.931509,
+    0.937523,
+    0.943536,
+    0.94955
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 52,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 14.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 19.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 25.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 29.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 36.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 42.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47092,
+   "reasoning": "(a) About 11\u201312 days until the 12 December 08:00 update that completes the outcome. Today is 30 November.\n\n(b) If nothing changed, the daily figure would be about 14\u201315, so the two-day sum would be about 28\u201330.\n\n(c) If the current trend continued, the late-November daily counts run 7\u201318 with a mean around 13. That gives a sum of about 26\u201330.\n\n(d) I found no experts or markets forecasting this. The question creator thinks the sum is likely not above 50. The ISW assessment points to continued high tempo around Kostiantynivka.\n\n(e) Low scenario: a de facto local ceasefire or humanitarian pause takes hold, or bad weather or a Russian operational pause cuts the counts to single digits. Alternatively, Russia captures the city and counts fall as the fighting shifts to other axes. The sum could then fall to roughly 5\u201315.\n\n(f) High scenario: Russia launches a major assault push, as in early November when daily counts were 23\u201324. The sum could then reach 45\u201355. Reclassification of axes that moves nearby directions into the Kostiantynivka grouping could also raise it.\n\nThe early-November peak was 24 a day, so the sum has a fat right tail. I set wide intervals.\n\nPercentile 10: 14\nPercentile 20: 19\nPercentile 40: 25\nPercentile 60: 29\nPercentile 80: 36\nPercentile 90: 42",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.006577,
+    0.013153,
+    0.01973,
+    0.026307,
+    0.032884,
+    0.03946,
+    0.046037,
+    0.052614,
+    0.059191,
+    0.065767,
+    0.072344,
+    0.078921,
+    0.085497,
+    0.092074,
+    0.098651,
+    0.1144,
+    0.139321,
+    0.164242,
+    0.189163,
+    0.221502,
+    0.261258,
+    0.301014,
+    0.34077,
+    0.380526,
+    0.425227,
+    0.474873,
+    0.524519,
+    0.574165,
+    0.613215,
+    0.641668,
+    0.670121,
+    0.698575,
+    0.727028,
+    0.755481,
+    0.783934,
+    0.8065,
+    0.82318,
+    0.839859,
+    0.856539,
+    0.873218,
+    0.889898,
+    0.900938,
+    0.906339,
+    0.911741,
+    0.917142,
+    0.922543,
+    0.927945,
+    0.933346,
+    0.938747,
+    0.944149,
+    0.94955
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 52,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 15.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 19.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 24.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 28.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 35.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 41.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47092,
+   "reasoning": "(a) About 12 days until the 12 December update is published, which is when the outcome becomes known.\n\n(b) If nothing changed, the daily figure would stay near the late-November level of about 12\u201315 attacks, giving a two-day sum of roughly 26\u201328.\n\n(c) If the current trend continued, the daily average of about 11\u201315 gives a sum of roughly 24\u201330. Late November ran lower than October, when the sector averaged about 22 a day. Winter weather and Russian rotations could push the figure either way.\n\n(d) I found no expert or market forecasts for this. ISW and the General Staff both describe the sector as very active, so double-digit daily counts are expected.\n\n(e) Low scenario: a de facto local pause, bad weather, or a Russian shift of effort to other sectors such as Pokrovsk or Huliaipole could cut daily counts to about 5. A change in how the General Staff reports the sector could also lower the figure. The sum could then fall to about 10\u201314.\n\n(f) High scenario: a Russian push to take the city could bring 30\u201337 attacks a day, as on 21 October, giving a sum of 60 or more.\n\nLate-November values were 7, 12, 12, 15 and 18. I treat the mean of about 13 per day as the central estimate, with a wide spread and a right skew.\n\nPercentile 10: 15\nPercentile 20: 19\nPercentile 40: 24\nPercentile 60: 28\nPercentile 80: 35\nPercentile 90: 41",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.008108,
+    0.016216,
+    0.024324,
+    0.032432,
+    0.04054,
+    0.048648,
+    0.056757,
+    0.064865,
+    0.072973,
+    0.081081,
+    0.089189,
+    0.097297,
+    0.111339,
+    0.131315,
+    0.151291,
+    0.171267,
+    0.191243,
+    0.217813,
+    0.250975,
+    0.284138,
+    0.317301,
+    0.350464,
+    0.383626,
+    0.420086,
+    0.459842,
+    0.499598,
+    0.539354,
+    0.57911,
+    0.613215,
+    0.641668,
+    0.670121,
+    0.698575,
+    0.727028,
+    0.755481,
+    0.783934,
+    0.8065,
+    0.82318,
+    0.839859,
+    0.856539,
+    0.873218,
+    0.889898,
+    0.900938,
+    0.906339,
+    0.911741,
+    0.917142,
+    0.922543,
+    0.927945,
+    0.933346,
+    0.938747,
+    0.944149,
+    0.94955
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 52,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 12.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 17.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 23.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 28.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 35.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 41.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47092,
+   "reasoning": "(a) About 11\u201313 days until the outcome is known. The two reports are published on 11 and 12 December, and today is 30 November.\n\n(b) If nothing changed, the daily count stays around 12\u201315, so the two-day sum is about 26\u201330.\n\n(c) If the current trend continued, late-November counts of 7\u201318 per day (mean about 12\u201313) give a sum of about 25. Over the longer window, the October and early-November levels (20 or more per day) would put the sum at 40 or higher, so there is upside risk.\n\n(d) No markets or experts exist for this. ISW describes the Kostiantynivka front as active and unstable, and Russia is still pushing toward the city. A ceasefire is unlikely, though winter weather and Russian reallocation of forces could shift daily counts.\n\n(e) Low scenario: a de facto local pause or humanitarian mission, bad weather, or Russian forces shifting toward other sectors such as Pokrovsk or Huliaipole. Alternatively, Russia captures the city and the General Staff reports fewer attacks. The sum could then be 5\u201315.\n\n(f) High scenario: Russia launches an intensified assault on Kostiantynivka, with daily counts of 25\u201337 as seen in October. The sum could then reach 50\u201370.\n\nThe distribution is centered at about 27, with a right skew.\n\nPercentile 10: 12\nPercentile 20: 17\nPercentile 40: 23\nPercentile 60: 28\nPercentile 80: 35\nPercentile 90: 41",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.006577,
+    0.013153,
+    0.01973,
+    0.026307,
+    0.032884,
+    0.03946,
+    0.046037,
+    0.052614,
+    0.059191,
+    0.065767,
+    0.072344,
+    0.078921,
+    0.085497,
+    0.092074,
+    0.098651,
+    0.1144,
+    0.139321,
+    0.164242,
+    0.189163,
+    0.221502,
+    0.261258,
+    0.301014,
+    0.34077,
+    0.380526,
+    0.420282,
+    0.460038,
+    0.499794,
+    0.53955,
+    0.579306,
+    0.615766,
+    0.648928,
+    0.682091,
+    0.715254,
+    0.748417,
+    0.781579,
+    0.8065,
+    0.82318,
+    0.839859,
+    0.856539,
+    0.873218,
+    0.889898,
+    0.900938,
+    0.906339,
+    0.911741,
+    0.917142,
+    0.922543,
+    0.927945,
+    0.933346,
+    0.938747,
+    0.944149,
+    0.94955
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 52,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 15.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 19.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 24.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 29.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 35.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 41.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47092,
+   "reasoning": "**(a) Time left:** About 12 days. The two updates come out on the mornings of 11 and 12 December 2026.\n\n**(b) If nothing changed:** At the 30 November level of 15 per day, the sum is about 30. At the late-November average of roughly 12\u201313 per day, it is about 24\u201326.\n\n**(c) If the current trend continued:** The trend is a gentle decline, from about 22 per day in October to about 11\u201314 in late November. That points to a sum of roughly 20\u201326.\n\n**(d) Experts and markets:** ISW sees no feasible ceasefire and expects continued Russian assaults on Kostiantynivka. Zelensky said on 26 November that the sector remains an active offensive area. There are no markets on this question. Experts expect double-digit daily counts to continue.\n\n**(e) Unexpected low scenario:** A surprise agreement on Putin's humanitarian-mission proposal, or a de facto local pause, could drive daily counts near zero. A severe weather lull, or Russia shifting assault groups to Pokrovsk or Huliaipole, could also cut counts to 3\u20136 per day. The sum would then be under 12.\n\n**(f) Unexpected high scenario:** Russia could launch a renewed push to take the rest of the city, for instance by exploiting the ceasefire narrative or bringing in fresh reserves. That could send counts back to October-level peaks of 25\u201337 per day, for a sum of 50\u201370.\n\nThe central estimate is about 27, with a wide spread to cover day-to-day noise and regime shifts.\n\nPercentile 10: 15\nPercentile 20: 19\nPercentile 40: 24\nPercentile 60: 29\nPercentile 80: 35\nPercentile 90: 41",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.007017,
+    0.014034,
+    0.02105,
+    0.028067,
+    0.035084,
+    0.042101,
+    0.049117,
+    0.056134,
+    0.063151,
+    0.070168,
+    0.077184,
+    0.084201,
+    0.091218,
+    0.098235,
+    0.114204,
+    0.139125,
+    0.164046,
+    0.188967,
+    0.221305,
+    0.261062,
+    0.300818,
+    0.340574,
+    0.38033,
+    0.420086,
+    0.459842,
+    0.499598,
+    0.539354,
+    0.57911,
+    0.613215,
+    0.641668,
+    0.670121,
+    0.698575,
+    0.727028,
+    0.755481,
+    0.783934,
+    0.805323,
+    0.819648,
+    0.833972,
+    0.848297,
+    0.862622,
+    0.876946,
+    0.891271,
+    0.90144,
+    0.907454,
+    0.913468,
+    0.919481,
+    0.925495,
+    0.931509,
+    0.937523,
+    0.943536,
+    0.94955
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 52,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 14.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 18.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 23.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 28.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 35.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 42.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47092,
+   "reasoning": "(a) **Time left:** About 12 days. The two updates that count are published on the mornings of 11 and 12 December 2026.\n\n(b) **If nothing changed:** The latest update (30 Nov) shows 15 attacks. Two days at that level would sum to about 30. Using the late-November average of about 13 per day, the sum would be about 26.\n\n(c) **If the current trend continued:** Daily counts fell from about 22 per day in October to about 12\u201314 per day in late November. If that continues, two-day sums of roughly 20\u201328 are most likely. A further drift lower in December, from weather or Russian rotations, would put it near 20.\n\n(d) **Experts and markets:** There are no markets on this. ISW calls a ceasefire infeasible and expects continued Russian assaults on Kostiantynivka. Zelensky says the sector remains active. No forecaster expects a pause.\n\n(e) **Low-outcome scenario:** Some de facto local pause takes hold around Kostiantynivka, possibly linked to an agreed humanitarian corridor, or heavy weather sharply suppresses assaults. Either could push daily counts to 0\u20135, giving a sum under 10.\n\n(f) **High-outcome scenario:** Russia launches a renewed storming push into Kostiantynivka, as on 21 October when one day saw 37 attacks. Two such days could produce a sum of 50\u201370.\n\nOverall I put the median at about 26, with a right-skewed spread to allow for escalation.\n\nPercentile 10: 14\nPercentile 20: 18\nPercentile 40: 23\nPercentile 60: 28\nPercentile 80: 35\nPercentile 90: 42",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.006577,
+    0.013153,
+    0.01973,
+    0.026307,
+    0.032884,
+    0.03946,
+    0.046037,
+    0.052614,
+    0.059191,
+    0.065767,
+    0.072344,
+    0.078921,
+    0.085497,
+    0.092074,
+    0.098651,
+    0.1144,
+    0.139321,
+    0.164242,
+    0.189163,
+    0.221502,
+    0.261258,
+    0.301014,
+    0.34077,
+    0.380526,
+    0.425227,
+    0.474873,
+    0.524519,
+    0.574165,
+    0.613215,
+    0.641668,
+    0.670121,
+    0.698575,
+    0.727028,
+    0.755481,
+    0.783934,
+    0.8065,
+    0.82318,
+    0.839859,
+    0.856539,
+    0.873218,
+    0.889898,
+    0.900938,
+    0.906339,
+    0.911741,
+    0.917142,
+    0.922543,
+    0.927945,
+    0.933346,
+    0.938747,
+    0.944149,
+    0.94955
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 52,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 15.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 19.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 24.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 28.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 35.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 41.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47092,
+   "reasoning": "(a) **Time left:** About 12 days. The two updates that decide the outcome come out on the mornings of 11 and 12 December 2026, so the answer will be known by 12 December.\n\n(b) **Outcome if nothing changes:** The latest daily figure is 15 (30 Nov update). Recent days ran 12, 12 and 15. Two days at that tempo gives roughly 26\u201330.\n\n(c) **Outcome if the current trend continues:** The tempo has eased from October (about 22 per day, peak 37) to late November (about 11\u201315 per day). If that continues, each day lands around 12\u201314, for a sum of about 24\u201328. Winter weather in December could push it a little lower.\n\n(d) **Expert expectations:** ISW sees no feasible ceasefire, an unstable front line, and continued Russian offensive operations in the city. Zelensky also highlighted the sector as active. There are no markets on this. Experts expect double-digit daily counts to continue.\n\n(e) **Low-outcome scenario:** Russia pauses assaults to regroup, or a de facto local ceasefire for the Kostiantynivka humanitarian mission takes hold after a surprise Ukrainian agreement. Heavy fog or a thaw that ruins the roads could also suppress assaults. Any of these could produce days of 0\u20137, for a sum under 12.\n\n(f) **High-outcome scenario:** Russia launches a renewed push to take the whole city, perhaps to back up its claim of control during negotiations. That could bring October-like days of 20\u201337 and a sum of 45 or more.\n\nThe central estimate is about 26\u201327. The 10th\u201390th percentile band is set wide to allow for the day-to-day noise seen in the data and the scenarios above.\n\nPercentile 10: 15\nPercentile 20: 19\nPercentile 40: 24\nPercentile 60: 28\nPercentile 80: 35\nPercentile 90: 41",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Russian attacks in the Kostiantynivka sector, 10\u201311 December 2026 (two-day sum)**\n\n**Current state (08:00 General Staff updates, as reported by Ukrinform or mirrors)**\n\n- 30 Nov update (covering 29 Nov): 15 attacks, near Kostiantynivka and Rozkishne, and toward Mykolaipillia and Novopavlivka. In the Kostiantynivka sector, 15 Russian attacks were recorded in Ukrinform's report. The same day's total was 145 clashes.\n- 29 Nov update (covering 28 Nov): 12 attacks. In the Kostiantynivka sector, 12 attacks were recorded.\n- 28 Nov update (covering 27 Nov): 12 attacks. In the Kostiantynivka sector, 12 Russian attacks were recorded.\n- 26 Nov update (covering 25 Nov): 7 attacks. In the Kostiantynivka sector, seven attacks were recorded.\n- 24 Nov update (covering 23 Nov): 18 attacks, per In the Kostiantynivka sector, 18 Russian attacks were recorded.\n\n**Earlier November data points (08:00 updates)**\n- 9 Nov update: 9 attacks (In the Kostiantynivka sector, nine enemy attacks were recorded.)\n- 12 Nov update: 14 attacks (per In the Kostiantynivka sector, 14 Russian attacks were recorded., dated 12 Nov)\n- 8 Nov update: 23 attacks (Russian forces launched the most attacks on the Kostiantynivka axis \u2013 23.)\n- 4 Nov Ukrinform article (covering 3 Nov): 24 attacks (The Kostiantynivka sector saw 24 Russian attacks.)\n- 7 Nov Ukrinform article: 15 attacks (In the Kostiantynivka sector, 15 attacks were recorded.)\n\nSome figures I found came from intraday 22:00 updates (for example, 10 on 21 Nov and 12 as of 22:00 on 12 Nov). Those are not the 08:00 daily figures this question uses, so I excluded them from the series above.\n\n**Base rate**\n- Across the ten 08:00 daily figures I could date (9, 12, 12, 7, 15, 18, 15, 14, 23, 24), the mean is about 15 and the range is 7\u201324. Two-day sums would therefore typically fall around 30, with a plausible range of roughly 14\u201348.\n- I found no 08:00 daily report in these samples with zero Kostiantynivka attacks. Kostiantynivka has been among the most active sectors in November, and it was often the sector with the highest count.\n- I did not find a clear upward or downward trend. Late-November figures (7\u201318) are somewhat lower than the early-November peak (23\u201324).\n- My sample is small (about two weeks), and I could not get a longer historical series, so these base rates are rough.\n\n**Scheduled before close**\n- Nothing specific is scheduled that I could confirm. The General Staff issues these daily 08:00 (Kyiv time) updates, and Ukrinform republishes them the same morning. The resolution days (11 and 12 December) fall within that routine.\n- I found no sign of a planned merger of the Kostiantynivka sector with Kramatorsk or any change to the reporting structure. That would trigger annulment, and nothing I found points to it.\n\n**Resolution mechanics if nothing changes**\n- The answer is the sum of two integers: the 11 December 08:00 figure and the 12 December 08:00 figure, each taken from the Ukrinform update (or the General Staff's own 08:00 update if Ukrinform omits the sector figure).\n- Interim 22:00 figures and \"ongoing\" assaults are not added.\n- If either day lacks a figure, the question is annulled.\n\n**Gaps**\n- I could not find any reports for 10\u201312 December, since they have not happened yet.\n- I could not confirm the exact publication dates for a few undated articles (for example, one ua.news item and a Censor.net item showing 13 Kostiantynivka assaults as of 22:00). I excluded those from the base rate.\n- I could not establish a longer historical series (months, not weeks) for this sector.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate, longer window**\n- October 08:00 figures I could find: 3 Oct, 21; 5 Oct, 23; 6 Oct, 18; 21 Oct, 37 (the highest I saw). Ukraine's General Staff reports 269 combat clashes over the past day, with 37 Russian attacks on the Kostiantynivka front. A 25 Oct figure is 13 (on the Kostyantynivka axis, during the 24 hours leading up to the morning of October 25, Russian troops attacked the positions of Ukrainian defenders 13 times). The five October values average about 22.\n- Late November is lower. According to the General Staff of the Armed Forces of Ukraine, seven enemy attacks were recorded in the Kostiantynivka sector over the past day. That was 25 Nov. Ukrinform's 28 Nov update gives 12 for 27 Nov (In the Kostiantynivka sector, 12 Russian attacks were recorded.). The verified late-November values (7, 12, 15) average about 11.\n- I found no zero-attack day in any sample, October or November. I could not find a sample from months before October, so I cannot give a multi-month base rate or typical drift.\n- Rough two-day sums: about 44 at October levels, about 22\u201324 at late-November levels.\n\n**Primary source**\n- I confirmed the latest figure first-hand. In the Kostiantynivka sector, 15 Russian attacks were recorded near Kostiantynivka and Rozkishne, and toward Mykolaipillia and Novopavlivka. This is from the 30 Nov 08:00 update, covering 29 Nov, published 30.11.2026 09:27. The Ukrinform rubric page itself was not retrieved, only individual articles.\n\n**Strongest evidence against a high sum**\n- The sector has dropped from October's range to late November's. The 30 Nov update put Pokrovsk first (The most attacks were recorded on the Pokrovsk axis, where Ukrainian defenders repelled 21 assaults.), so Kostiantynivka is not always the top sector.\n- Recent reporting points to Ukrainian holding of ground in Kostiantynivka. Geolocated footage from November 28 shows that Ukrainian forces are also holding positions in the northern part of Kostiantynivka. This is weak evidence on daily counts.\n\n**Already decided?**\n- Nothing I found suggests this is decided. There is no sign of a sector merger or change in reporting. Zelensky's 26 Nov focus on the sector points the other way, toward continued activity (Kostiantynivka remains one of the frontline areas where Russian forces continue their offensive operations.).\n\n**Could not find**\n- Any reports for 10\u201312 December, which have not happened yet.\n- A history older than October for this sector.\n- Confirmation of the 29 Nov (covering 28 Nov) figure of 12 from the first rundown, or of its 24 Nov figure of 18.\n- Reliable dates for a 24 Oct figure of 23 (Censor.net), which I did not use.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T18:15:22.458608+00:00",
+ "scheduled_resolution_time": "2026-12-12T12:00:00+00:00",
+ "status": "forecast",
+ "title": "How many Russian attacks will Ukraine's General Staff report in total in the Kostiantynivka sector for 10\u201311 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46834"
+}
