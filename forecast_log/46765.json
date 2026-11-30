@@ -1,0 +1,214 @@
+{
+ "accessed_at": "2026-11-30T09:06:56.423379+00:00",
+ "close_time": "2026-11-30T12:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.185559,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.062356,
+   "in": 6114,
+   "out": 1895,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00103,
+   "in": 3730,
+   "out": 1315,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.010868,
+   "in": 2039,
+   "out": 679,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.024538,
+   "in": 6114,
+   "out": 1231,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.002385,
+   "in": 20304,
+   "out": 713,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025062,
+   "in": 34920,
+   "out": 3139,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024089,
+   "in": 25960,
+   "out": 2986,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.034468,
+   "in": 3057,
+   "out": 1112,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000763,
+   "in": 2517,
+   "out": 1022,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T12:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T09:08:03.244708+00:00",
+ "num_forecasters": 142,
+ "open_time": "2026-11-30T09:00:00+00:00",
+ "post_id": 46765,
+ "prediction": 0.7067571020407684,
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [
+   {
+    "kind": "CRITERIA",
+    "why": "The reasoning says a Foreign Ministry statement that \"names Iran\" would resolve Yes, and that \"Iranian attacks\" wording would likely be accepted, but the criteria also require the statement to accuse Iran of launching from Iranian land territory, which a generic attribution does not show."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47022,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.72,
+   "question_id": 47022,
+   "reasoning": "(a) About 31 days remain, from Dec 1 to Dec 31, 2026.\n\n(b) The status quo is ambiguous. The trend is an active conflict with no deal and attacks clustering again in November: Bahrain on Nov 13 and 15, Kuwait on Nov 18 and 26. If that tempo holds, at least one attack occurs and at least one government blames Iran, which means Yes. If the lull of September to mid-November returns, the outcome is No.\n\n(c) No scenario: Qatari-mediated talks or a quiet US posture lead Iran to pause attacks. Alternatively, the Nov 26 deaths of Italian technicians bring diplomatic pressure on Iran. Any attacks that do happen are attributed vaguely, or to unnamed \"hostile\" drones. The Kuwaiti Defence Ministry did not name Iran, though the Foreign Ministry did. Attacks might also come from Iraqi militias rather than Iranian territory.\n\n(d) Yes scenario: US strikes or preparations, which are accelerating, trigger Iranian retaliation on US bases in Kuwait or Bahrain. Even one drone attack followed by a Foreign Ministry statement that names Iran would resolve Yes. Given Kuwait's and Bahrain's routine attribution, this seems quite likely.\n\nReasoning: the recent tempo is four incidents in about two weeks, and the attribution pattern is consistent. The summer lull shows attacks can stop for months, and the clusters seem tied to US actions. The Solace headline says US military preparations are accelerating, which points toward escalation. The question also requires that the statement attribute launch from Iranian territory. The criteria are somewhat strict, but a statement of \"Iranian attacks\" would likely be accepted. I estimate about 70%.\n\nProbability: 72%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.68,
+   "question_id": 47022,
+   "reasoning": "(a) About 31 days remain, until December 31, 2026. The outcome could resolve Yes at any point during that window.\n\n(b) The status quo is a stalemate with no deal and a recent resurgence of Iranian drone attacks on Kuwait and Bahrain in November. If that tempo continues, at least one attack and one official statement naming Iran is likely. If the pre-November lull returns, the outcome is No. The status quo is ambiguous, but the most recent trend (four or more incidents in the last 2.5 weeks, with explicit official attribution by Kuwait's Foreign Ministry and Bahrain's) leans toward Yes.\n\n(c) A No scenario: backchannel talks through Qatar, or US restraint, produce a de facto quiet like the September to mid-November lull. Alternatively, attacks continue but Gulf governments refer only to \"hostile drones\" without naming Iran. Iran's denial of the Nov 26 incident, after it killed Italians, could also make it more cautious, since it brought diplomatic costs.\n\n(d) A Yes scenario: US strikes on Iran, such as on Qeshm, prompt Iranian retaliation against US facilities in Kuwait or Bahrain. A Gulf foreign ministry then issues a statement condemning the \"Iranian attack.\" Even one drone from Iranian territory, intercepted, would count if the government attributes it to Iran.\n\nConsiderations: Cluster dynamics suggest attacks are likely to continue into December, since the recent escalation seems driven by stalled negotiations and US military buildup. Attribution is fairly routine from Kuwait and Bahrain. However, the question requires the incident to be launched from Iranian land territory and to be officially accused of this, and lulls of ten weeks have occurred before. Over 31 days, with a recent hot phase, I estimate about 65\u201370%.\n\nProbability: 68%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.68,
+   "question_id": 47022,
+   "reasoning": "(a) About 31 days remain (Dec 1 to Dec 31, 2026).\n\n(b) The status quo is a stalemate with sporadic Iranian drone and missile attacks on Gulf states. Attacks resumed in mid-to-late November, with Kuwait on Nov 18 and Nov 26 and Bahrain around Nov 22. If that tempo continues, at least one attack would draw an official accusation. Kuwait and Bahrain usually attribute attacks to Iran after casualties or damage. So the status quo leans Yes, though the recent cluster followed a lull of roughly 2.5 months.\n\n(c) No scenario: A diplomatic breakthrough through Qatari mediation, or a de facto pause, ends the attacks in December. Alternatively, attacks continue but governments describe them vaguely as \"aggression\" or \"hostile drones\" without naming Iran. Another possibility is that attacks come from Iraq-based militias, or that the origin is not attributed to Iranian territory. The resolution requires the statement to accuse Iran of launching from Iranian land, which is a somewhat strict test, although a resolver would probably be lenient about \"Iranian attacks.\"\n\n(d) Yes scenario: The recent escalation continues, with US military preparations accelerating and negotiations stalled. Iran strikes US assets in Kuwait or Bahrain, or retaliates for US strikes, and the Kuwaiti or Bahraini ministry of defense or interior says Iranian drones or missiles were intercepted or caused damage. The resulting statement names Iran explicitly.\n\nThe key uncertainty is whether the November uptick persists. Three attacks in about nine days suggest an active phase, and the US buildup points toward more escalation. Kuwait's statement on Nov 26 named Iran explicitly, which suggests attribution is now routine. Against that, Kuwait had no attack from early September to mid-November, so lulls are plausible. Over a 31-day window I put the probability of at least one attributed attack at around 65\u201370%.\n\nProbability: 68%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.72,
+   "question_id": 47022,
+   "reasoning": "(a) **Time left:** About 31 days. The window runs December 1\u201331, 2026, with resolution shortly after.\n\n(b) **Status quo:** Iranian drone and missile strikes on Gulf states resumed in mid-November after a roughly ten-week lull: Bahrain on Nov 13 and 15, Kuwait possibly on Nov 18 and certainly on Nov 26. Kuwait's Foreign Ministry and Bahrain's foreign ministry explicitly blamed Iran. If this tempo continues, roughly one incident a week, December very likely brings at least one attack with an official accusation, so the status quo leans Yes. Talks are stalled, Trump has said a deal isn't needed, and the US is visibly preparing militarily. None of that points to imminent de-escalation.\n\n(c) **No scenario:** The November cluster turns out to be a brief flare-up, like the handful of drone attacks in August. Iran, wary of US retaliation such as the Qeshm strikes, or engaged through Qatari mediation, holds fire through December. Alternatively, an attack happens but is attributed only to \"hostile drones\" or to proxies (Iraqi militias, Houthis), with no ministry naming Iran.\n\n(d) **Yes scenario:** A US strike on Iran, or continued Iranian pressure on US bases (Ali Al Salem, the radar in Bahrain), triggers another drone or missile launch at Kuwait, Bahrain or the UAE. The foreign ministry summons Iran's envoy and condemns \"Iranian aggression\", as happened on Nov 27.\n\n**Rationale:** The recent base rate is about four incidents in November, with consistent explicit attribution by foreign ministries. The structural drivers (no deal, US buildup) favour continuation. The main risk is a return to a lull: the September\u2013mid-November gap shows attacks can stop for months, and lulls of over a month have occurred. Wording risk is modest, because Kuwait and Bahrain have repeatedly named Iran.\n\nProbability: 72%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.7,
+   "question_id": 47022,
+   "reasoning": "(a) **Time left:** About 31 days. The window runs December 1\u201331, 2026, and resolution should be clear by early January 2027.\n\n(b) **Status quo:** The status quo is a renewed pattern of attacks. After a roughly ten-week lull (September to mid-November), November saw about four incidents:\n- Bahrain on November 13 and 15.\n- Kuwait on November 18 (unconfirmed) and November 26.\n\nThe governments attributed these to Iran in official statements. Bahrain's foreign ministry said it holds Iran fully responsible. Kuwait's Foreign Ministry summoned Iran's ambassador over \"continued Iranian attacks.\" Diplomacy has stalled: Trump said the US no longer needs a deal, and US military preparations are reportedly accelerating. If this continues, at least one attributed attack in December is more likely than not.\n\n(c) **No scenario:** The November cluster turns out to be a brief flare-up, like the handful of limited drone attacks during the summer lull. Qatari mediation or deterrence calms things, Iran holds fire through December, and no listed state issues a statement naming Iran. A second route to No is that attacks happen but statements refer only to unnamed \"hostile drones\" or \"aggression.\" Another is that attacks are attributed to Iraqi militias or the Houthis instead.\n\n(d) **Yes scenario:** US strikes on Iranian targets, possibly following the accelerated US military buildup, provoke Iranian retaliation against US-linked sites in Kuwait, Bahrain, Qatar or the UAE. Alternatively, Iran simply continues its November drone harassment. The targeted government's foreign or defence ministry condemns \"Iranian aggression\" or summons Iran's envoy, as Kuwait and Bahrain did in November.\n\n**Rationale:** The base rate since the summer is lumpy. There were months with almost no attacks, but the most recent month had several, each attributed to Iran. Regimes tend to persist over a 31-day horizon, and the latest regime is \"active and escalating,\" with the US posture hardening and negotiations stalled. Official attribution has been consistent: Kuwait and Bahrain name Iran readily.\n\nThe main risks are:\n- A return to the summer-style lull.\n- Wording issues: a statement must accuse Iran, and the drone or missile must have been launched from Iranian land territory. Iran claims the November 26 drone was not launched from its territory, but the test is the accusing government's statement, not Iran's denial.\n\nWeighing these, I put the probability around 70%.\n\nProbability: 70%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.7,
+   "question_id": 47022,
+   "reasoning": "**(a) Time left:** The window runs December 1\u201331, 2026, so the outcome will be known about a month from now, by early January 2027.\n\n**(b) Status quo:** The status quo is ambiguous. Since mid-November the region has been in an active cluster of attacks:\n- Bahrain was hit on November 13 and 15, and Bahrain said it holds Iran fully responsible.\n- Kuwait was hit on November 18, though no Kuwaiti statement blaming Iran for that attack has been confirmed.\n- Kuwait was hit again on November 26. Its Foreign Ministry summoned Iran's ambassador over \"continued Iranian attacks.\"\n\nIf that tempo continues, Yes is likely. Before mid-November, however, there was a lull of about ten weeks with essentially no strikes. Stalled talks, Trump saying on November 12 that the US no longer needs a deal, and reports of accelerating US military preparations all point toward continued or higher tension rather than calm.\n\n**(c) No scenario:** Iran pulls back after the November 26 attack, which killed two Italians and drew international attention. Qatari mediation keeps a de facto calm, and the US delays any strike. December looks like September\u2013October, with no attacks. Alternatively, an incident does happen, but the official statements only condemn \"hostile drones\" without naming Iran. Or the attack is attributed to Iraqi militias or the Houthis rather than to Iran.\n\n**(d) Yes scenario:** The US or Israel strikes Iranian targets, as happened at Qeshm Island before, and Iran retaliates against US assets in Kuwait, Bahrain, Qatar or the UAE. Or Iran continues its November pattern of harassment strikes on radar and Patriot sites. The affected state's foreign ministry then condemns \"Iranian aggression\" and summons the envoy. Both Kuwait and Bahrain have done exactly this in recent weeks.\n\n**Rationale:**\n- Four attack episodes in the second half of November, with routine attribution to Iran, suggest a high monthly hazard rate in the current regime.\n- The prior summer and autumn lull shows that quiet months do happen, and Iran's denials could push some statements toward vaguer wording.\n- The criterion that the missile or drone be launched \"from Iranian land territory\" may add slight ambiguity, but statements accusing Iran will likely be read as satisfying it.\n- The escalatory backdrop of US preparations and failed talks tilts toward Yes.\n\nProbability: 70%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will a Gulf state or Jordan officially accuse Iran of a missile or drone strike on its territory in December 2026?**\n\n**Current state (as of Nov 30, 2026)**\n\n- **Most recent incident (Nov 26):** A drone strike on a Kuwaiti military or radar site killed two Italian technicians. The Kuwaiti ministry blamed what it called \"Iranian aggression\" for the attack on a \"vital site,\" saying falling shrapnel wounded two other people. Kuwait summoned Iran's ambassador. Kuwait's Foreign Ministry condemned the attack as a \"flagrant violation\" of its sovereignty and reserved the right to take all necessary measures to defend itself. Iran denies involvement; its embassy in Rome insists it wasn't launched from Iranian territory and has blamed Ukraine. Italy's foreign minister said investigations showed the drone was manufactured in Iran.\n- **Nov 18:** Kuwait activated its air defences to counter drone strikes launched by Iran, the first since early September. Iran's military claimed the strike on US Patriot systems and launchers at Ali Al Salem. I did not find a Kuwaiti official statement attributing that specific attack to Iran.\n- **Bahrain:** One source says Bahrain on Sunday said an Iranian attack injured at least two people. I could not confirm the exact date. Another report says Iran said it targeted a U.S. radar system in Bahrain, and that the U.S. then struck Qeshm Island. Dates for these reports are unclear.\n- **Broader war context:** The US and Israel launched a war on Iran on February 28. A two-week ceasefire was agreed April 7\u20138. Britannica reports that conflict virtually ceased through most of August, except for a handful of limited drone attacks by Iran on targets in the Gulf Arab states. Britannica also raises the question of why Trump declared the ceasefire with Iran over in July 2026. Reports from November describe a stalemate after large-scale exchanges ended over the summer.\n- **Diplomacy:** Qatari mediators held talks with Iranian officials. Iran called the US response to its latest proposal \"not convincing\", and its foreign minister said a 10-nation regional bloc had backed Tehran's proposed plan. I found no confirmed agreement or deadline.\n- **Cumulative scale:** One account attributes to a Kuwaiti official the claim that Iran had fired 925 missiles and drones at Kuwait since the start of the war. I could not verify this figure independently.\n\n**Scheduled before Dec 31:** I found no specific scheduled events, such as talks deadlines, ceasefire expiry dates, or summits, tied to December. This is a gap. Diplomatic exchanges are ongoing but undated.\n\n**Base rate:** Attacks on Gulf states were frequent from February through April. They dropped sharply over the summer, with a near-lull from early September to mid-November for Kuwait. They then clustered again in mid-to-late November (Kuwait Nov 18, Bahrain around Nov 22, Kuwait Nov 26). Kuwait and Bahrain are described as among the most frequently targeted countries. Official attribution has been routine when casualties or significant damage occur. Iran's denials do not affect the criteria, since the test is whether the government accuses Iran.\n\n**Resolution if nothing changes:** The recent pattern suggests that a single drone or missile attack from Iranian territory in December, followed by a standard statement from Kuwait, Bahrain, the UAE, or another listed state, would resolve Yes. The main uncertainties are whether attacks resume at the November tempo or drop back to the summer lull, and whether a statement names Iran explicitly rather than referring to unnamed \"aggression.\" Attacks by Houthis or Iraq-based militias would not count unless they are attributed to Iranian forces launching from Iranian territory. I did not find any specific December events confirmed in the sources.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Corrections to the first rundown**\n\n- Bahrain's attacks were on Friday 13 November and Sunday 15 November, not around 22 November. RTE reports that the Friday strikes were the first strikes since September against countries in the energy-rich Gulf.\n- The first rundown's Kuwait 18 November item is not confirmed by my searches.\n\n**1. Base rate**\n\n- Iranian strikes on Gulf states were frequent in the war's early months. Kuwait's airport was hit by drones and missiles on 3 June, and the foreign ministry summoned Iran's charge d'affaires and handed a protest note.\n- Over the autumn, the pattern was a lull followed by a cluster. Bahrain's 13 and 15 November attacks ended a gap that ran from September. Kuwait's 18 and 26 November incidents followed. That gives about four episodes in November after roughly ten weeks with almost none.\n- Official attribution has been consistent. Kuwait's Foreign Ministry summoned Iran's ambassador after the 26 November attack, and Bahrain's foreign ministry said it holds Iran fully responsible for these attacks.\n\n**2. Primary source and latest statement**\n\n- The 26 November attack killed two Italians. The Defence Ministry's statement, as reported by KUNA, said the armed forces had detected and responded to several hostile drones. It did not name Iran in that wording.\n- The attribution to Iran came from the Foreign Ministry. It summoned the Iranian ambassador on Friday, 27 November, for the continued Iranian attacks against the State of Kuwait. A Kuwait Times headline has the Kuwaiti government condemning \"continued Iranian aggression\".\n- I did not check Kuwait's Foreign Ministry or KUNA pages directly. The 925-missile figure is still unverified.\n\n**3. Strongest evidence against Yes**\n\n- The summer lull shows that attacks can stop for months. Between September and mid-November, I found no Iranian strikes on these states.\n- Diplomacy has broken down, which cuts both ways. On 12 November, Trump said the US no longer needs a deal with Iran. That suggests no negotiated calm, but it also means no deal to stop attacks.\n- Iran denies the 26 November drone was launched from its territory. Its embassy in Rome blamed Ukraine. Iranian denials do not change the criteria, but they could affect whether any later incident is attributed clearly.\n- Attacks have followed US strikes. The 3 June airport attack came after US strikes on Qeshm Island. A December US strike could trigger another round, but a quiet US posture would make Iranian strikes less likely.\n\n**Already decided?** No. The 26 November attack and the 13\u201315 November Bahrain attacks fall before 1 December and do not count. Nothing I found fixes a December outcome.\n\n**Could not find:** any scheduled December deadline, any confirmed December incident, the Kuwaiti 925 figure, or the Kuwait 18 November official statement.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T09:07:28.647105+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46765"
+}
