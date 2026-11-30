@@ -1,0 +1,2667 @@
+{
+ "accessed_at": "2026-11-30T20:17:06.661018+00:00",
+ "close_time": "2026-11-30T23:03:20+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.230921,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.078516,
+   "in": 9144,
+   "out": 2097,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00104,
+   "in": 4021,
+   "out": 1275,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013716,
+   "in": 3658,
+   "out": 640,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.030748,
+   "in": 9144,
+   "out": 1246,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003976,
+   "in": 27296,
+   "out": 2494,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024861,
+   "in": 32291,
+   "out": 3264,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.039261,
+   "in": 55751,
+   "out": 7371,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037808,
+   "in": 4572,
+   "out": 976,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000995,
+   "in": 2502,
+   "out": 1490,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-11-30T23:03:20+00:00",
+ "errors": [],
+ "forecast_time": "2026-11-30T20:18:37.271593+00:00",
+ "num_forecasters": 250,
+ "open_time": "2026-11-30T20:03:20+00:00",
+ "post_id": 46845,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": 0.0
+   },
+   {
+    "percentile": 0.015253571419999997,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.030507142859999996,
+    "value": 1.0
+   },
+   {
+    "percentile": 0.045760714279999996,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.06101428571999999,
+    "value": 2.0
+   },
+   {
+    "percentile": 0.07626785714,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.09152142858,
+    "value": 3.0
+   },
+   {
+    "percentile": 0.103805,
+    "value": 3.5000000000000004
+   },
+   {
+    "percentile": 0.11608857142,
+    "value": 4.0
+   },
+   {
+    "percentile": 0.12837214286,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.14065571428,
+    "value": 5.0
+   },
+   {
+    "percentile": 0.15293928572,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.16522285714,
+    "value": 6.0
+   },
+   {
+    "percentile": 0.17750642858000001,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.18979,
+    "value": 7.000000000000001
+   },
+   {
+    "percentile": 0.20394115384,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.21809230770000002,
+    "value": 8.0
+   },
+   {
+    "percentile": 0.23356346154000002,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.24903461538,
+    "value": 9.0
+   },
+   {
+    "percentile": 0.26450576924,
+    "value": 9.5
+   },
+   {
+    "percentile": 0.27997692308,
+    "value": 10.0
+   },
+   {
+    "percentile": 0.29544807691999997,
+    "value": 10.5
+   },
+   {
+    "percentile": 0.31091923076,
+    "value": 11.0
+   },
+   {
+    "percentile": 0.32639038462000003,
+    "value": 11.5
+   },
+   {
+    "percentile": 0.34186153846,
+    "value": 12.0
+   },
+   {
+    "percentile": 0.3573326923,
+    "value": 12.5
+   },
+   {
+    "percentile": 0.37280384616,
+    "value": 13.0
+   },
+   {
+    "percentile": 0.38827500000000004,
+    "value": 13.5
+   },
+   {
+    "percentile": 0.4043,
+    "value": 14.000000000000002
+   },
+   {
+    "percentile": 0.42098500000000005,
+    "value": 14.499999999999998
+   },
+   {
+    "percentile": 0.43766999999999995,
+    "value": 15.0
+   },
+   {
+    "percentile": 0.45435499999999995,
+    "value": 15.5
+   },
+   {
+    "percentile": 0.47104,
+    "value": 16.0
+   },
+   {
+    "percentile": 0.48807857142,
+    "value": 16.5
+   },
+   {
+    "percentile": 0.50511714286,
+    "value": 17.0
+   },
+   {
+    "percentile": 0.52215571428,
+    "value": 17.5
+   },
+   {
+    "percentile": 0.53919428572,
+    "value": 18.0
+   },
+   {
+    "percentile": 0.55623285714,
+    "value": 18.5
+   },
+   {
+    "percentile": 0.5732714285799999,
+    "value": 19.0
+   },
+   {
+    "percentile": 0.58711071426,
+    "value": 19.5
+   },
+   {
+    "percentile": 0.60095,
+    "value": 20.0
+   },
+   {
+    "percentile": 0.6147892856999999,
+    "value": 20.5
+   },
+   {
+    "percentile": 0.6286285714400001,
+    "value": 21.0
+   },
+   {
+    "percentile": 0.64246785714,
+    "value": 21.5
+   },
+   {
+    "percentile": 0.6563071428799999,
+    "value": 22.0
+   },
+   {
+    "percentile": 0.6701464285800001,
+    "value": 22.5
+   },
+   {
+    "percentile": 0.68398571426,
+    "value": 23.0
+   },
+   {
+    "percentile": 0.6974714285799999,
+    "value": 23.5
+   },
+   {
+    "percentile": 0.7109571428400001,
+    "value": 24.0
+   },
+   {
+    "percentile": 0.72444285716,
+    "value": 24.5
+   },
+   {
+    "percentile": 0.7379285714200001,
+    "value": 25.0
+   },
+   {
+    "percentile": 0.75141428574,
+    "value": 25.5
+   },
+   {
+    "percentile": 0.7649,
+    "value": 26.0
+   },
+   {
+    "percentile": 0.7756599999999999,
+    "value": 26.5
+   },
+   {
+    "percentile": 0.78642,
+    "value": 27.0
+   },
+   {
+    "percentile": 0.796505,
+    "value": 27.500000000000004
+   },
+   {
+    "percentile": 0.8065899999999999,
+    "value": 28.000000000000004
+   },
+   {
+    "percentile": 0.816675,
+    "value": 28.499999999999996
+   },
+   {
+    "percentile": 0.8267599999999999,
+    "value": 28.999999999999996
+   },
+   {
+    "percentile": 0.836845,
+    "value": 29.5
+   },
+   {
+    "percentile": 0.8469300000000001,
+    "value": 30.0
+   },
+   {
+    "percentile": 0.857015,
+    "value": 30.5
+   },
+   {
+    "percentile": 0.8671,
+    "value": 31.0
+   },
+   {
+    "percentile": 0.87245124224,
+    "value": 31.5
+   },
+   {
+    "percentile": 0.8761470100000001,
+    "value": 32.0
+   },
+   {
+    "percentile": 0.8798427778000001,
+    "value": 32.5
+   },
+   {
+    "percentile": 0.88188521224,
+    "value": 33.0
+   },
+   {
+    "percentile": 0.8839276467000001,
+    "value": 33.5
+   },
+   {
+    "percentile": 0.88597008114,
+    "value": 34.0
+   },
+   {
+    "percentile": 0.88801251558,
+    "value": 34.5
+   },
+   {
+    "percentile": 0.89005495006,
+    "value": 35.0
+   },
+   {
+    "percentile": 0.8920973844800001,
+    "value": 35.5
+   },
+   {
+    "percentile": 0.89413981892,
+    "value": 36.0
+   },
+   {
+    "percentile": 0.8961822533999999,
+    "value": 36.5
+   },
+   {
+    "percentile": 0.89822468788,
+    "value": 37.0
+   },
+   {
+    "percentile": 0.9002671223000001,
+    "value": 37.5
+   },
+   {
+    "percentile": 0.90230955678,
+    "value": 38.0
+   },
+   {
+    "percentile": 0.9030973829199999,
+    "value": 38.5
+   },
+   {
+    "percentile": 0.9038852090799999,
+    "value": 39.0
+   },
+   {
+    "percentile": 0.9046730352399999,
+    "value": 39.5
+   },
+   {
+    "percentile": 0.9054608613799999,
+    "value": 40.0
+   },
+   {
+    "percentile": 0.90624868754,
+    "value": 40.5
+   },
+   {
+    "percentile": 0.9070365136999999,
+    "value": 41.0
+   },
+   {
+    "percentile": 0.9078243398400001,
+    "value": 41.5
+   },
+   {
+    "percentile": 0.9086121659999999,
+    "value": 42.0
+   },
+   {
+    "percentile": 0.90939999216,
+    "value": 42.5
+   },
+   {
+    "percentile": 0.9101878183200001,
+    "value": 43.0
+   },
+   {
+    "percentile": 0.91097564446,
+    "value": 43.5
+   },
+   {
+    "percentile": 0.9117634706200001,
+    "value": 44.0
+   },
+   {
+    "percentile": 0.91255129678,
+    "value": 44.5
+   },
+   {
+    "percentile": 0.9133391229200001,
+    "value": 45.0
+   },
+   {
+    "percentile": 0.9141269490799999,
+    "value": 45.5
+   },
+   {
+    "percentile": 0.91491477522,
+    "value": 46.0
+   },
+   {
+    "percentile": 0.9157026013599999,
+    "value": 46.5
+   },
+   {
+    "percentile": 0.91649042754,
+    "value": 47.0
+   },
+   {
+    "percentile": 0.9172782536799999,
+    "value": 47.5
+   },
+   {
+    "percentile": 0.91806607982,
+    "value": 48.0
+   },
+   {
+    "percentile": 0.9188539060400001,
+    "value": 48.5
+   },
+   {
+    "percentile": 0.91964173218,
+    "value": 49.0
+   },
+   {
+    "percentile": 0.9204295583200001,
+    "value": 49.5
+   },
+   {
+    "percentile": 0.9212173845,
+    "value": 50.0
+   },
+   {
+    "percentile": 0.9220052106400001,
+    "value": 50.5
+   },
+   {
+    "percentile": 0.9227930368000001,
+    "value": 51.0
+   },
+   {
+    "percentile": 0.9235808629600001,
+    "value": 51.5
+   },
+   {
+    "percentile": 0.9243686890999999,
+    "value": 52.0
+   },
+   {
+    "percentile": 0.9251565152600001,
+    "value": 52.5
+   },
+   {
+    "percentile": 0.9259443414199999,
+    "value": 53.0
+   },
+   {
+    "percentile": 0.92673216756,
+    "value": 53.5
+   },
+   {
+    "percentile": 0.92751999372,
+    "value": 54.0
+   },
+   {
+    "percentile": 0.92830781988,
+    "value": 54.50000000000001
+   },
+   {
+    "percentile": 0.92909564602,
+    "value": 55.00000000000001
+   },
+   {
+    "percentile": 0.92988347218,
+    "value": 55.50000000000001
+   },
+   {
+    "percentile": 0.9306712983400001,
+    "value": 56.00000000000001
+   },
+   {
+    "percentile": 0.9314591244999999,
+    "value": 56.49999999999999
+   },
+   {
+    "percentile": 0.93224695064,
+    "value": 56.99999999999999
+   },
+   {
+    "percentile": 0.9330347767999999,
+    "value": 57.49999999999999
+   },
+   {
+    "percentile": 0.9338226029600001,
+    "value": 57.99999999999999
+   },
+   {
+    "percentile": 0.9346104290999999,
+    "value": 58.5
+   },
+   {
+    "percentile": 0.93539825526,
+    "value": 59.0
+   },
+   {
+    "percentile": 0.93618608142,
+    "value": 59.5
+   },
+   {
+    "percentile": 0.9369739076,
+    "value": 60.0
+   },
+   {
+    "percentile": 0.93776173378,
+    "value": 60.5
+   },
+   {
+    "percentile": 0.93854955992,
+    "value": 61.0
+   },
+   {
+    "percentile": 0.93933738604,
+    "value": 61.5
+   },
+   {
+    "percentile": 0.9401252122200001,
+    "value": 62.0
+   },
+   {
+    "percentile": 0.9409130383600001,
+    "value": 62.5
+   },
+   {
+    "percentile": 0.9417008644999999,
+    "value": 63.0
+   },
+   {
+    "percentile": 0.9424886906800001,
+    "value": 63.5
+   },
+   {
+    "percentile": 0.9432765168199999,
+    "value": 64.0
+   },
+   {
+    "percentile": 0.94406434298,
+    "value": 64.5
+   },
+   {
+    "percentile": 0.94485216914,
+    "value": 65.0
+   },
+   {
+    "percentile": 0.94563999528,
+    "value": 65.5
+   },
+   {
+    "percentile": 0.94642782144,
+    "value": 66.0
+   },
+   {
+    "percentile": 0.9472156476,
+    "value": 66.5
+   },
+   {
+    "percentile": 0.94800347374,
+    "value": 67.0
+   },
+   {
+    "percentile": 0.9487912998999999,
+    "value": 67.5
+   },
+   {
+    "percentile": 0.94957912606,
+    "value": 68.0
+   },
+   {
+    "percentile": 0.9503669522199999,
+    "value": 68.5
+   },
+   {
+    "percentile": 0.95115477836,
+    "value": 69.0
+   },
+   {
+    "percentile": 0.9519426045199999,
+    "value": 69.5
+   },
+   {
+    "percentile": 0.95273043068,
+    "value": 70.0
+   },
+   {
+    "percentile": 0.95351825682,
+    "value": 70.5
+   },
+   {
+    "percentile": 0.95430608298,
+    "value": 71.0
+   },
+   {
+    "percentile": 0.95509390918,
+    "value": 71.5
+   },
+   {
+    "percentile": 0.95588173532,
+    "value": 72.0
+   },
+   {
+    "percentile": 0.9566695614999998,
+    "value": 72.5
+   },
+   {
+    "percentile": 0.9574573876400001,
+    "value": 73.0
+   },
+   {
+    "percentile": 0.95824521378,
+    "value": 73.5
+   },
+   {
+    "percentile": 0.9590330399600001,
+    "value": 74.0
+   },
+   {
+    "percentile": 0.9598208661,
+    "value": 74.5
+   },
+   {
+    "percentile": 0.9606086922399999,
+    "value": 75.0
+   },
+   {
+    "percentile": 0.96139651842,
+    "value": 75.5
+   },
+   {
+    "percentile": 0.96218434456,
+    "value": 76.0
+   },
+   {
+    "percentile": 0.9629721707200002,
+    "value": 76.5
+   },
+   {
+    "percentile": 0.96375999686,
+    "value": 77.0
+   },
+   {
+    "percentile": 0.964547823,
+    "value": 77.5
+   },
+   {
+    "percentile": 0.96533564916,
+    "value": 78.0
+   },
+   {
+    "percentile": 0.9661234753200001,
+    "value": 78.5
+   },
+   {
+    "percentile": 0.96691130146,
+    "value": 79.0
+   },
+   {
+    "percentile": 0.9676991276200001,
+    "value": 79.5
+   },
+   {
+    "percentile": 0.9684869537799999,
+    "value": 80.0
+   },
+   {
+    "percentile": 0.9692747799199999,
+    "value": 80.5
+   },
+   {
+    "percentile": 0.97006260608,
+    "value": 81.0
+   },
+   {
+    "percentile": 0.97085043224,
+    "value": 81.5
+   },
+   {
+    "percentile": 0.9716382584,
+    "value": 82.0
+   },
+   {
+    "percentile": 0.97242608454,
+    "value": 82.5
+   },
+   {
+    "percentile": 0.97321391074,
+    "value": 83.0
+   },
+   {
+    "percentile": 0.9740017368999998,
+    "value": 83.5
+   },
+   {
+    "percentile": 0.9747895630400001,
+    "value": 84.0
+   },
+   {
+    "percentile": 0.9755773892,
+    "value": 84.5
+   },
+   {
+    "percentile": 0.9763652153600001,
+    "value": 85.0
+   },
+   {
+    "percentile": 0.9771530415,
+    "value": 85.5
+   },
+   {
+    "percentile": 0.9779408676799999,
+    "value": 86.0
+   },
+   {
+    "percentile": 0.9787286938199999,
+    "value": 86.5
+   },
+   {
+    "percentile": 0.97951651996,
+    "value": 87.0
+   },
+   {
+    "percentile": 0.9803043461400002,
+    "value": 87.5
+   },
+   {
+    "percentile": 0.98109217228,
+    "value": 88.0
+   },
+   {
+    "percentile": 0.98187999842,
+    "value": 88.5
+   },
+   {
+    "percentile": 0.9826678246,
+    "value": 89.0
+   },
+   {
+    "percentile": 0.9834556507400001,
+    "value": 89.5
+   },
+   {
+    "percentile": 0.9842434769,
+    "value": 90.0
+   },
+   {
+    "percentile": 0.9850313030599999,
+    "value": 90.5
+   },
+   {
+    "percentile": 0.9858191291999999,
+    "value": 91.0
+   },
+   {
+    "percentile": 0.9866069553599999,
+    "value": 91.5
+   },
+   {
+    "percentile": 0.9873947815200002,
+    "value": 92.0
+   },
+   {
+    "percentile": 0.98818260764,
+    "value": 92.5
+   },
+   {
+    "percentile": 0.9889704337999999,
+    "value": 93.0
+   },
+   {
+    "percentile": 0.98975825996,
+    "value": 93.5
+   },
+   {
+    "percentile": 0.99054608612,
+    "value": 94.0
+   },
+   {
+    "percentile": 0.9913339123,
+    "value": 94.5
+   },
+   {
+    "percentile": 0.9921217384600001,
+    "value": 95.0
+   },
+   {
+    "percentile": 0.99290956462,
+    "value": 95.5
+   },
+   {
+    "percentile": 0.9936973907600001,
+    "value": 96.0
+   },
+   {
+    "percentile": 0.9944852169199999,
+    "value": 96.5
+   },
+   {
+    "percentile": 0.9952730430800001,
+    "value": 97.0
+   },
+   {
+    "percentile": 0.9960608692200001,
+    "value": 97.5
+   },
+   {
+    "percentile": 0.9968486954000001,
+    "value": 98.0
+   },
+   {
+    "percentile": 0.9976365215400002,
+    "value": 98.5
+   },
+   {
+    "percentile": 0.99842434768,
+    "value": 99.0
+   },
+   {
+    "percentile": 0.9992121738599999,
+    "value": 99.5
+   },
+   {
+    "percentile": 1.0,
+    "value": 100.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 0.0,
+  "open_lower_bound": false,
+  "open_upper_bound": false,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 100.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.007601,
+  0.015201,
+  0.045453,
+  0.060604,
+  0.075755,
+  0.090906,
+  0.103117,
+  0.115328,
+  0.127538,
+  0.139749,
+  0.15196,
+  0.164171,
+  0.176381,
+  0.188592,
+  0.202652,
+  0.216711,
+  0.232078,
+  0.247444,
+  0.262811,
+  0.278177,
+  0.293544,
+  0.30891,
+  0.324276,
+  0.339643,
+  0.355009,
+  0.370376,
+  0.385742,
+  0.401657,
+  0.418225,
+  0.434793,
+  0.451361,
+  0.46793,
+  0.484848,
+  0.501766,
+  0.518684,
+  0.535602,
+  0.552521,
+  0.569439,
+  0.58319,
+  0.59694,
+  0.610691,
+  0.624442,
+  0.638193,
+  0.651944,
+  0.665695,
+  0.679446,
+  0.692847,
+  0.706248,
+  0.719648,
+  0.733049,
+  0.74645,
+  0.759851,
+  0.770553,
+  0.781256,
+  0.79129,
+  0.801324,
+  0.811358,
+  0.821392,
+  0.831427,
+  0.841461,
+  0.851495,
+  0.861529,
+  0.866877,
+  0.870586,
+  0.874294,
+  0.876366,
+  0.878438,
+  0.88051,
+  0.882582,
+  0.884654,
+  0.886726,
+  0.888798,
+  0.89087,
+  0.892942,
+  0.895014,
+  0.897086,
+  0.897916,
+  0.898746,
+  0.899576,
+  0.900406,
+  0.901236,
+  0.902066,
+  0.902896,
+  0.903726,
+  0.904556,
+  0.905386,
+  0.906216,
+  0.907046,
+  0.907876,
+  0.908706,
+  0.909536,
+  0.910366,
+  0.911196,
+  0.912026,
+  0.912855,
+  0.913685,
+  0.914515,
+  0.915345,
+  0.916175,
+  0.917005,
+  0.917835,
+  0.918665,
+  0.919495,
+  0.920325,
+  0.921155,
+  0.921985,
+  0.922815,
+  0.923645,
+  0.924475,
+  0.925305,
+  0.926135,
+  0.926965,
+  0.927795,
+  0.928624,
+  0.929454,
+  0.930284,
+  0.931114,
+  0.931944,
+  0.932774,
+  0.933604,
+  0.934434,
+  0.935264,
+  0.936094,
+  0.936924,
+  0.937754,
+  0.938584,
+  0.939414,
+  0.940244,
+  0.941074,
+  0.941904,
+  0.942734,
+  0.943564,
+  0.944393,
+  0.945223,
+  0.946053,
+  0.946883,
+  0.947713,
+  0.948543,
+  0.949373,
+  0.950203,
+  0.951033,
+  0.951863,
+  0.952693,
+  0.953523,
+  0.954353,
+  0.955183,
+  0.956013,
+  0.956843,
+  0.957673,
+  0.958503,
+  0.959333,
+  0.960163,
+  0.960992,
+  0.961822,
+  0.962652,
+  0.963482,
+  0.964312,
+  0.965142,
+  0.965972,
+  0.966802,
+  0.967632,
+  0.968462,
+  0.969292,
+  0.970122,
+  0.970952,
+  0.971782,
+  0.972612,
+  0.973442,
+  0.974272,
+  0.975102,
+  0.975932,
+  0.976761,
+  0.977591,
+  0.978421,
+  0.979251,
+  0.980081,
+  0.980911,
+  0.981741,
+  0.982571,
+  0.983401,
+  0.984231,
+  0.985061,
+  0.985891,
+  0.986721,
+  0.987551,
+  0.988381,
+  0.989211,
+  0.990041,
+  0.990871,
+  0.991701,
+  0.99253,
+  0.99336,
+  0.99419,
+  0.99502,
+  0.99585,
+  0.99668,
+  0.99751,
+  0.99834,
+  0.99956,
+  1.0
+ ],
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [
+   {
+    "kind": "CRITERIA",
+    "why": "The forecaster treats 32.52% as the Nov 24 baseline, but the research estimates about 31.7%, and 32.52 appears in the resolution criteria only as an illustrative example."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47103,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.01655,
+    0.0331,
+    0.04965,
+    0.0662,
+    0.08275,
+    0.0993,
+    0.10925,
+    0.1192,
+    0.12915,
+    0.1391,
+    0.14905,
+    0.159,
+    0.16895,
+    0.1789,
+    0.18885,
+    0.1988,
+    0.211225,
+    0.22365,
+    0.236075,
+    0.2485,
+    0.260925,
+    0.27335,
+    0.285775,
+    0.2982,
+    0.310625,
+    0.32305,
+    0.335475,
+    0.3479,
+    0.360325,
+    0.37275,
+    0.385175,
+    0.3976,
+    0.411793,
+    0.425986,
+    0.440179,
+    0.454371,
+    0.468564,
+    0.482757,
+    0.49695,
+    0.511143,
+    0.525336,
+    0.539529,
+    0.553721,
+    0.567914,
+    0.582107,
+    0.5963,
+    0.608725,
+    0.62115,
+    0.633575,
+    0.646,
+    0.658425,
+    0.67085,
+    0.683275,
+    0.6957,
+    0.708125,
+    0.72055,
+    0.732975,
+    0.7454,
+    0.757825,
+    0.77025,
+    0.782675,
+    0.7951,
+    0.802221,
+    0.809343,
+    0.816464,
+    0.823586,
+    0.830707,
+    0.837829,
+    0.84495,
+    0.852071,
+    0.859193,
+    0.866314,
+    0.873436,
+    0.880557,
+    0.887679,
+    0.8948,
+    0.895648,
+    0.896497,
+    0.897345,
+    0.898194,
+    0.899042,
+    0.89989,
+    0.900739,
+    0.901587,
+    0.902435,
+    0.903284,
+    0.904132,
+    0.904981,
+    0.905829,
+    0.906677,
+    0.907526,
+    0.908374,
+    0.909223,
+    0.910071,
+    0.910919,
+    0.911768,
+    0.912616,
+    0.913465,
+    0.914313,
+    0.915161,
+    0.91601,
+    0.916858,
+    0.917706,
+    0.918555,
+    0.919403,
+    0.920252,
+    0.9211,
+    0.921948,
+    0.922797,
+    0.923645,
+    0.924494,
+    0.925342,
+    0.92619,
+    0.927039,
+    0.927887,
+    0.928735,
+    0.929584,
+    0.930432,
+    0.931281,
+    0.932129,
+    0.932977,
+    0.933826,
+    0.934674,
+    0.935523,
+    0.936371,
+    0.937219,
+    0.938068,
+    0.938916,
+    0.939765,
+    0.940613,
+    0.941461,
+    0.94231,
+    0.943158,
+    0.944006,
+    0.944855,
+    0.945703,
+    0.946552,
+    0.9474,
+    0.948248,
+    0.949097,
+    0.949945,
+    0.950794,
+    0.951642,
+    0.95249,
+    0.953339,
+    0.954187,
+    0.955035,
+    0.955884,
+    0.956732,
+    0.957581,
+    0.958429,
+    0.959277,
+    0.960126,
+    0.960974,
+    0.961823,
+    0.962671,
+    0.963519,
+    0.964368,
+    0.965216,
+    0.966065,
+    0.966913,
+    0.967761,
+    0.96861,
+    0.969458,
+    0.970306,
+    0.971155,
+    0.972003,
+    0.972852,
+    0.9737,
+    0.974548,
+    0.975397,
+    0.976245,
+    0.977094,
+    0.977942,
+    0.97879,
+    0.979639,
+    0.980487,
+    0.981335,
+    0.982184,
+    0.983032,
+    0.983881,
+    0.984729,
+    0.985577,
+    0.986426,
+    0.987274,
+    0.988123,
+    0.988971,
+    0.989819,
+    0.990668,
+    0.991516,
+    0.992365,
+    0.993213,
+    0.994061,
+    0.99491,
+    0.995758,
+    0.996606,
+    0.997455,
+    0.998303,
+    0.999152,
+    1.0
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 8.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 16.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 23.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 31.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 38.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 100.0,
+    "zero_point": null
+   },
+   "question_id": 47103,
+   "reasoning": "(a) The question resolves on December 10, 2026, which is 10 days from today (Nov 30). The map's data is valid Dec 8.\n\n(b) If nothing changed, the figure would stay at 32.52%, the Nov 24 value from the question background.\n\n(c) If the trend continued, the figure would fall further. The weekly drops were 72 to 48 to 33. Two more weeks of storms could bring it into the teens or lower. The remaining D0 is probably in the interior, desert, and southern or eastern areas. Forecasts call for a thorough soaking of Southern California and the deserts around Dec 1 and Dec 5\u20136, which should erase a lot of that D0. Heavy rain can lift D0 quickly, since D0 is easily removed. USDM authors are also often conservative about removing long-term dryness in the Southeast desert regions. The Jan\u2013Oct deficit is large, but the 90-day totals are well above normal. Their statement of 350% of median snow water equivalent also supports removal.\n\n(d) Experts: CPC favors a wet pattern and a strong El Ni\u00f1o, and the 6\u201310 day outlook is centered on California. No markets exist. I expect a decline to roughly 15\u201325%.\n\n(e) Low scenario: a strong atmospheric river drenches the whole state, including the deserts, and USDM removes nearly all D0 and D1. The figure would fall to about 0\u20135%.\n\n(f) High scenario: the storms miss the south or the east, or the USDM authors keep D0 for long-term deficits, or a dry spell sets in. D0 might even expand, and the figure would stay around 32\u201345%.\n\nI'll set a median of about 20%, with a wide spread.\n\nPercentile 10: 3\nPercentile 20: 8\nPercentile 40: 16\nPercentile 60: 23\nPercentile 80: 31\nPercentile 90: 38",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.012425,
+    0.02485,
+    0.037275,
+    0.0497,
+    0.062125,
+    0.07455,
+    0.086975,
+    0.0994,
+    0.11045,
+    0.1215,
+    0.13255,
+    0.1436,
+    0.15465,
+    0.1657,
+    0.17675,
+    0.1878,
+    0.19885,
+    0.214131,
+    0.229412,
+    0.244692,
+    0.259973,
+    0.275254,
+    0.290535,
+    0.305815,
+    0.321096,
+    0.336377,
+    0.351658,
+    0.366938,
+    0.382219,
+    0.3975,
+    0.41405,
+    0.4306,
+    0.44715,
+    0.4637,
+    0.48025,
+    0.4968,
+    0.51335,
+    0.5299,
+    0.54645,
+    0.563,
+    0.57955,
+    0.5961,
+    0.608525,
+    0.62095,
+    0.633375,
+    0.6458,
+    0.658225,
+    0.67065,
+    0.683075,
+    0.6955,
+    0.707925,
+    0.72035,
+    0.732775,
+    0.7452,
+    0.757625,
+    0.77005,
+    0.782475,
+    0.7949,
+    0.80485,
+    0.8148,
+    0.82475,
+    0.8347,
+    0.84465,
+    0.8546,
+    0.86455,
+    0.8745,
+    0.88445,
+    0.8944,
+    0.8952,
+    0.896,
+    0.8968,
+    0.8976,
+    0.8984,
+    0.8992,
+    0.9,
+    0.9008,
+    0.9016,
+    0.9024,
+    0.9032,
+    0.904,
+    0.9048,
+    0.9056,
+    0.9064,
+    0.9072,
+    0.908,
+    0.9088,
+    0.9096,
+    0.9104,
+    0.9112,
+    0.912,
+    0.9128,
+    0.9136,
+    0.9144,
+    0.9152,
+    0.916,
+    0.9168,
+    0.9176,
+    0.9184,
+    0.9192,
+    0.92,
+    0.9208,
+    0.9216,
+    0.9224,
+    0.9232,
+    0.924,
+    0.9248,
+    0.9256,
+    0.9264,
+    0.9272,
+    0.928,
+    0.9288,
+    0.9296,
+    0.9304,
+    0.9312,
+    0.932,
+    0.9328,
+    0.9336,
+    0.9344,
+    0.9352,
+    0.936,
+    0.9368,
+    0.9376,
+    0.9384,
+    0.9392,
+    0.94,
+    0.9408,
+    0.9416,
+    0.9424,
+    0.9432,
+    0.944,
+    0.9448,
+    0.9456,
+    0.9464,
+    0.9472,
+    0.948,
+    0.9488,
+    0.9496,
+    0.9504,
+    0.9512,
+    0.952,
+    0.9528,
+    0.9536,
+    0.9544,
+    0.9552,
+    0.956,
+    0.9568,
+    0.9576,
+    0.9584,
+    0.9592,
+    0.96,
+    0.9608,
+    0.9616,
+    0.9624,
+    0.9632,
+    0.964,
+    0.9648,
+    0.9656,
+    0.9664,
+    0.9672,
+    0.968,
+    0.9688,
+    0.9696,
+    0.9704,
+    0.9712,
+    0.972,
+    0.9728,
+    0.9736,
+    0.9744,
+    0.9752,
+    0.976,
+    0.9768,
+    0.9776,
+    0.9784,
+    0.9792,
+    0.98,
+    0.9808,
+    0.9816,
+    0.9824,
+    0.9832,
+    0.984,
+    0.9848,
+    0.9856,
+    0.9864,
+    0.9872,
+    0.988,
+    0.9888,
+    0.9896,
+    0.9904,
+    0.9912,
+    0.992,
+    0.9928,
+    0.9936,
+    0.9944,
+    0.9952,
+    0.996,
+    0.9968,
+    0.9976,
+    0.9984,
+    0.9992,
+    1.0
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 4.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.4,
+      "value": 15.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 21.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 29.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 34.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 100.0,
+    "zero_point": null
+   },
+   "question_id": 47103,
+   "reasoning": "(a) The outcome is known on December 10, 2026, when the map with data valid December 8 is released. That is about 10 days from now (today is November 30).\n\n(b) If nothing changed, the value would stay at 32.52%.\n\n(c) The trend has been steeply downward: 72.12% on Nov 10, 47.67% on Nov 17, and 32.52% on Nov 24. Continued wet weather, including the Dec 1 Southern California storm and more rain around Dec 5-6, would push it lower. The remaining D0 is probably in the interior and desert areas (Southeast deserts, the Central Valley, and perhaps the northeast). Heavy rain in Southern California and the deserts could remove much of it. The USDM often lags, though, and authors tend to be conservative about removing D0 in the deserts. Two more weeks of storms could plausibly bring the figure to 10-25%. D1 at 3.7% is probably also in the south or northeast.\n\n(d) Experts expect a wet pattern, with the CPC favoring above-normal precipitation and a strong El Ni\u00f1o. There are no markets on this. Wet conditions favor further improvement, so the central estimate is about 20%.\n\n(e) Low scenario: a big atmospheric river soaks the deserts and Southern California, and the USDM removes nearly all remaining D0, leaving about 2-5%.\n\n(f) High scenario: the storms miss the interior areas, or the pattern turns dry. Alternatively, the authors hold D0 in place because of long-term deficits, or even expand it, leaving about 35-45%.\n\nWet-year improvements often come in steps. The Dec 1 map might show 25%, and Dec 8 perhaps 15-22%. The distribution is wide, with a median around 20%.\n\nPercentile 10: 4\nPercentile 20: 8.5\nPercentile 40: 15\nPercentile 60: 21\nPercentile 80: 29\nPercentile 90: 34",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.01655,
+    0.0331,
+    0.04965,
+    0.0662,
+    0.08275,
+    0.0993,
+    0.111725,
+    0.12415,
+    0.136575,
+    0.149,
+    0.161425,
+    0.17385,
+    0.186275,
+    0.1987,
+    0.213981,
+    0.229262,
+    0.244542,
+    0.259823,
+    0.275104,
+    0.290385,
+    0.305665,
+    0.320946,
+    0.336227,
+    0.351508,
+    0.366788,
+    0.382069,
+    0.39735,
+    0.4154,
+    0.43345,
+    0.4515,
+    0.46955,
+    0.4876,
+    0.50565,
+    0.5237,
+    0.54175,
+    0.5598,
+    0.57785,
+    0.5959,
+    0.608325,
+    0.62075,
+    0.633175,
+    0.6456,
+    0.658025,
+    0.67045,
+    0.682875,
+    0.6953,
+    0.707725,
+    0.72015,
+    0.732575,
+    0.745,
+    0.757425,
+    0.76985,
+    0.782275,
+    0.7947,
+    0.80375,
+    0.8128,
+    0.82185,
+    0.8309,
+    0.83995,
+    0.849,
+    0.85805,
+    0.8671,
+    0.87615,
+    0.8852,
+    0.89425,
+    0.895033,
+    0.895817,
+    0.8966,
+    0.897383,
+    0.898167,
+    0.89895,
+    0.899733,
+    0.900517,
+    0.9013,
+    0.902083,
+    0.902867,
+    0.90365,
+    0.904433,
+    0.905217,
+    0.906,
+    0.906783,
+    0.907567,
+    0.90835,
+    0.909133,
+    0.909917,
+    0.9107,
+    0.911483,
+    0.912267,
+    0.91305,
+    0.913833,
+    0.914617,
+    0.9154,
+    0.916183,
+    0.916967,
+    0.91775,
+    0.918533,
+    0.919317,
+    0.9201,
+    0.920883,
+    0.921667,
+    0.92245,
+    0.923233,
+    0.924017,
+    0.9248,
+    0.925583,
+    0.926367,
+    0.92715,
+    0.927933,
+    0.928717,
+    0.9295,
+    0.930283,
+    0.931067,
+    0.93185,
+    0.932633,
+    0.933417,
+    0.9342,
+    0.934983,
+    0.935767,
+    0.93655,
+    0.937333,
+    0.938117,
+    0.9389,
+    0.939683,
+    0.940467,
+    0.94125,
+    0.942033,
+    0.942817,
+    0.9436,
+    0.944383,
+    0.945167,
+    0.94595,
+    0.946733,
+    0.947517,
+    0.9483,
+    0.949083,
+    0.949867,
+    0.95065,
+    0.951433,
+    0.952217,
+    0.953,
+    0.953783,
+    0.954567,
+    0.95535,
+    0.956133,
+    0.956917,
+    0.9577,
+    0.958483,
+    0.959267,
+    0.96005,
+    0.960833,
+    0.961617,
+    0.9624,
+    0.963183,
+    0.963967,
+    0.96475,
+    0.965533,
+    0.966317,
+    0.9671,
+    0.967883,
+    0.968667,
+    0.96945,
+    0.970233,
+    0.971017,
+    0.9718,
+    0.972583,
+    0.973367,
+    0.97415,
+    0.974933,
+    0.975717,
+    0.9765,
+    0.977283,
+    0.978067,
+    0.97885,
+    0.979633,
+    0.980417,
+    0.9812,
+    0.981983,
+    0.982767,
+    0.98355,
+    0.984333,
+    0.985117,
+    0.9859,
+    0.986683,
+    0.987467,
+    0.98825,
+    0.989033,
+    0.989817,
+    0.9906,
+    0.991383,
+    0.992167,
+    0.99295,
+    0.993733,
+    0.994517,
+    0.9953,
+    0.996083,
+    0.996867,
+    0.99765,
+    0.998433,
+    0.999217,
+    1.0
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 7.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 19.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 27.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 32.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 100.0,
+    "zero_point": null
+   },
+   "question_id": 47103,
+   "reasoning": "(a) The map with data valid December 8 is released December 10, so the outcome is known in about 10 days.\n\n(b) If nothing changed, the figure would stay at the November 24 value of 32.52%.\n\n(c) The trend is steeply downward: 72 to 48 to 32.5 over three weeks. If it continued, the December 8 figure would be roughly 10\u201320%. The remaining D0 is mostly in interior and desert areas. Those areas are slower to clear, but the forecast storms on December 1 and December 5\u20136 target Southern California and the deserts, so they could clear a lot. The D1 area of 3.7% is probably in the north or in some other pocket and might be removed.\n\n(d) Experts: CPC favors a wet pattern, and a strong El Ni\u00f1o supports a wet winter. The USDM authors tend to improve D0 after big storms, but they often leave D0 in areas with long-term deficits. The calendar year is dry, which supports lingering D0. Heavy precipitation in the desert Southwest could remove D0 there. No markets exist for this.\n\n(e) Low scenario: a thorough soaking of Southern California and the deserts removes nearly all D0, leaving 0\u20135%. This is possible, as in late 2025 and early 2026 when the state went to 0%.\n\n(f) High scenario: storms underperform or miss, and the authors hold the D0 areas. Alternatively, a dry stretch brings D0 expansion, and the figure stays at 30\u201340%. Little chance of going above 45%.\n\nCentral estimate is about 17%, with a wide distribution because the weekly changes are large. The December 1 map might already show some improvement. The USDM often moves conservatively, though, so the median sits somewhat above the pure-trend value.\n\nPercentile 10: 3\nPercentile 20: 7\nPercentile 40: 13.5\nPercentile 60: 19\nPercentile 80: 27\nPercentile 90: 32.5",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.012425,
+    0.02485,
+    0.037275,
+    0.0497,
+    0.062125,
+    0.07455,
+    0.086975,
+    0.0994,
+    0.111825,
+    0.12425,
+    0.136675,
+    0.1491,
+    0.161525,
+    0.17395,
+    0.186375,
+    0.1988,
+    0.21535,
+    0.2319,
+    0.24845,
+    0.265,
+    0.28155,
+    0.2981,
+    0.31465,
+    0.3312,
+    0.34775,
+    0.3643,
+    0.38085,
+    0.3974,
+    0.41725,
+    0.4371,
+    0.45695,
+    0.4768,
+    0.49665,
+    0.5165,
+    0.53635,
+    0.5562,
+    0.57605,
+    0.5959,
+    0.610093,
+    0.624286,
+    0.638479,
+    0.652671,
+    0.666864,
+    0.681057,
+    0.69525,
+    0.709443,
+    0.723636,
+    0.737829,
+    0.752021,
+    0.766214,
+    0.780407,
+    0.7946,
+    0.80455,
+    0.8145,
+    0.82445,
+    0.8344,
+    0.84435,
+    0.8543,
+    0.86425,
+    0.8742,
+    0.88415,
+    0.8941,
+    0.894867,
+    0.895635,
+    0.896402,
+    0.89717,
+    0.897937,
+    0.898704,
+    0.899472,
+    0.900239,
+    0.901007,
+    0.901774,
+    0.902541,
+    0.903309,
+    0.904076,
+    0.904843,
+    0.905611,
+    0.906378,
+    0.907146,
+    0.907913,
+    0.90868,
+    0.909448,
+    0.910215,
+    0.910983,
+    0.91175,
+    0.912517,
+    0.913285,
+    0.914052,
+    0.91482,
+    0.915587,
+    0.916354,
+    0.917122,
+    0.917889,
+    0.918657,
+    0.919424,
+    0.920191,
+    0.920959,
+    0.921726,
+    0.922493,
+    0.923261,
+    0.924028,
+    0.924796,
+    0.925563,
+    0.92633,
+    0.927098,
+    0.927865,
+    0.928633,
+    0.9294,
+    0.930167,
+    0.930935,
+    0.931702,
+    0.93247,
+    0.933237,
+    0.934004,
+    0.934772,
+    0.935539,
+    0.936307,
+    0.937074,
+    0.937841,
+    0.938609,
+    0.939376,
+    0.940143,
+    0.940911,
+    0.941678,
+    0.942446,
+    0.943213,
+    0.94398,
+    0.944748,
+    0.945515,
+    0.946283,
+    0.94705,
+    0.947817,
+    0.948585,
+    0.949352,
+    0.95012,
+    0.950887,
+    0.951654,
+    0.952422,
+    0.953189,
+    0.953957,
+    0.954724,
+    0.955491,
+    0.956259,
+    0.957026,
+    0.957793,
+    0.958561,
+    0.959328,
+    0.960096,
+    0.960863,
+    0.96163,
+    0.962398,
+    0.963165,
+    0.963933,
+    0.9647,
+    0.965467,
+    0.966235,
+    0.967002,
+    0.96777,
+    0.968537,
+    0.969304,
+    0.970072,
+    0.970839,
+    0.971607,
+    0.972374,
+    0.973141,
+    0.973909,
+    0.974676,
+    0.975443,
+    0.976211,
+    0.976978,
+    0.977746,
+    0.978513,
+    0.97928,
+    0.980048,
+    0.980815,
+    0.981583,
+    0.98235,
+    0.983117,
+    0.983885,
+    0.984652,
+    0.98542,
+    0.986187,
+    0.986954,
+    0.987722,
+    0.988489,
+    0.989257,
+    0.990024,
+    0.990791,
+    0.991559,
+    0.992326,
+    0.993093,
+    0.993861,
+    0.994628,
+    0.995396,
+    0.996163,
+    0.99693,
+    0.997698,
+    0.998465,
+    0.999233,
+    1.0
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 4.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 8.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 14.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 19.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 26.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 31.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 100.0,
+    "zero_point": null
+   },
+   "question_id": 47103,
+   "reasoning": "(a) **Time left.** About 10 days. The answer comes from the map with data valid Tuesday, December 8, released Thursday, December 10, 2026. One intermediate map (data valid December 1) comes out December 3.\n\n(b) **If nothing changes.** The figure would stay at about 32.5% D0\u2013D4 (the official November 24 value). D1 would stay near 3.7%, and the rest of the total is D0.\n\n(c) **If the current trend continues.** D0\u2013D4 has gone 72 \u2192 48 \u2192 33 over the last three weeks. A wet pattern is forecast: a soaking Southern California and desert storm around December 1, more rain and mountain snow around December 5\u20136, and strong El Ni\u00f1o support. Two more maps of improvement could plausibly take the total to roughly 10\u201320%. Late 2025 is a precedent: wet weeks cut D0 to about 9% by early December.\n\n(d) **Experts and outlooks.** CPC's 6\u201310 day and winter outlooks favor above-normal precipitation centered on California, and media forecasts describe a persistent storm pattern. No market exists for this. The USDM authors tend to keep D0 in deserts and interior areas because of long-term deficits: calendar-year precipitation is still well below normal. That argues against a quick drop to zero.\n\n(e) **Low-outcome scenario.** The December 1 and December 5\u20136 storms both deliver heavily statewide, including the deserts and the northeast, and the authors clear nearly all D0 and D1. The total falls to about 0\u20135%.\n\n(f) **High-outcome scenario.** The storms underperform or miss the remaining D0 areas (southeastern deserts, Modoc plateau, interior), and the authors hold categories steady pending more data. The total stays near 30\u201333%, and could edge up slightly if dryness returns.\n\nPercentile 10: 4\nPercentile 20: 8\nPercentile 40: 14\nPercentile 60: 19\nPercentile 80: 26\nPercentile 90: 31",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.014193,
+    0.028386,
+    0.042579,
+    0.056771,
+    0.070964,
+    0.085157,
+    0.09935,
+    0.113543,
+    0.127736,
+    0.141929,
+    0.156121,
+    0.170314,
+    0.184507,
+    0.1987,
+    0.21525,
+    0.2318,
+    0.24835,
+    0.2649,
+    0.28145,
+    0.298,
+    0.31455,
+    0.3311,
+    0.34765,
+    0.3642,
+    0.38075,
+    0.3973,
+    0.41385,
+    0.4304,
+    0.44695,
+    0.4635,
+    0.48005,
+    0.4966,
+    0.51315,
+    0.5297,
+    0.54625,
+    0.5628,
+    0.57935,
+    0.5959,
+    0.610093,
+    0.624286,
+    0.638479,
+    0.652671,
+    0.666864,
+    0.681057,
+    0.69525,
+    0.709443,
+    0.723636,
+    0.737829,
+    0.752021,
+    0.766214,
+    0.780407,
+    0.7946,
+    0.80365,
+    0.8127,
+    0.82175,
+    0.8308,
+    0.83985,
+    0.8489,
+    0.85795,
+    0.867,
+    0.87605,
+    0.8851,
+    0.89415,
+    0.894923,
+    0.895695,
+    0.896468,
+    0.897241,
+    0.898013,
+    0.898786,
+    0.899558,
+    0.900331,
+    0.901104,
+    0.901876,
+    0.902649,
+    0.903422,
+    0.904194,
+    0.904967,
+    0.905739,
+    0.906512,
+    0.907285,
+    0.908057,
+    0.90883,
+    0.909603,
+    0.910375,
+    0.911148,
+    0.91192,
+    0.912693,
+    0.913466,
+    0.914238,
+    0.915011,
+    0.915784,
+    0.916556,
+    0.917329,
+    0.918101,
+    0.918874,
+    0.919647,
+    0.920419,
+    0.921192,
+    0.921965,
+    0.922737,
+    0.92351,
+    0.924282,
+    0.925055,
+    0.925828,
+    0.9266,
+    0.927373,
+    0.928146,
+    0.928918,
+    0.929691,
+    0.930464,
+    0.931236,
+    0.932009,
+    0.932781,
+    0.933554,
+    0.934327,
+    0.935099,
+    0.935872,
+    0.936645,
+    0.937417,
+    0.93819,
+    0.938962,
+    0.939735,
+    0.940508,
+    0.94128,
+    0.942053,
+    0.942826,
+    0.943598,
+    0.944371,
+    0.945143,
+    0.945916,
+    0.946689,
+    0.947461,
+    0.948234,
+    0.949007,
+    0.949779,
+    0.950552,
+    0.951324,
+    0.952097,
+    0.95287,
+    0.953642,
+    0.954415,
+    0.955188,
+    0.95596,
+    0.956733,
+    0.957505,
+    0.958278,
+    0.959051,
+    0.959823,
+    0.960596,
+    0.961369,
+    0.962141,
+    0.962914,
+    0.963686,
+    0.964459,
+    0.965232,
+    0.966004,
+    0.966777,
+    0.96755,
+    0.968322,
+    0.969095,
+    0.969868,
+    0.97064,
+    0.971413,
+    0.972185,
+    0.972958,
+    0.973731,
+    0.974503,
+    0.975276,
+    0.976049,
+    0.976821,
+    0.977594,
+    0.978366,
+    0.979139,
+    0.979912,
+    0.980684,
+    0.981457,
+    0.98223,
+    0.983002,
+    0.983775,
+    0.984547,
+    0.98532,
+    0.986093,
+    0.986865,
+    0.987638,
+    0.988411,
+    0.989183,
+    0.989956,
+    0.990728,
+    0.991501,
+    0.992274,
+    0.993046,
+    0.993819,
+    0.994592,
+    0.995364,
+    0.996137,
+    0.996909,
+    0.997682,
+    0.998455,
+    0.999227,
+    1.0
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.2,
+      "value": 7.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 13.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 19.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 26.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 31.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 100.0,
+    "zero_point": null
+   },
+   "question_id": 47103,
+   "reasoning": "**(a) Time left:** The answer comes from the map released Thursday, December 10, 2026, with data valid December 8. That is about 10 days away. Two more weekly maps will be issued before then: December 1 and December 8.\n\n**(b) If nothing changed:** The value would stay at the November 24 figure of **32.52%**.\n\n**(c) If the current trend continued:**\n- California's D0\u2013D4 share has fallen from 72.12% to 47.67% to 32.52% over the last two weeks.\n- Similar drops of 10\u201315 points per week would leave roughly 5\u201315% by December 8.\n- The remaining D0 is probably concentrated in interior and desert areas, which tend to be cleared more slowly.\n\n**(d) Expert and market expectations:**\n- The CPC 6\u201310 day outlook strongly favors above-normal precipitation centered on California.\n- A strong storm is forecast for Southern California on December 1, with more rain and mountain snow around December 5\u20136.\n- The winter outlook leans wet under a strong El Ni\u00f1o.\n- Last year's analog points the same way: a wet spell cut the map to under 9% D0 by December 9, 2025.\n- On the other side, the January\u2013October 2026 precipitation deficit may make the USDM authors cautious about removing all remaining D0.\n\n**(e) Low-outcome scenario:** The December 1 and December 5\u20136 storms soak the deserts and Southern California. The authors then clear nearly all remaining D0 and D1, leaving 0\u20133%.\n\n**(f) High-outcome scenario:** The storms underperform or miss the dry pockets. The authors hold D0 because of long-term deficits, so the figure stays near 30\u201333%. In a less likely case, a dry week elsewhere or a reassessment of long-term dryness slightly expands D0.\n\n**Shape of the distribution:** I center it around 15\u201320%, with a wide range from near 0 to the current level.\n\nPercentile 10: 3.5\nPercentile 20: 7\nPercentile 40: 13\nPercentile 60: 19\nPercentile 80: 26\nPercentile 90: 31.5",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.01655,
+    0.0331,
+    0.04965,
+    0.0662,
+    0.08275,
+    0.0993,
+    0.111725,
+    0.12415,
+    0.136575,
+    0.149,
+    0.161425,
+    0.17385,
+    0.186275,
+    0.1987,
+    0.21525,
+    0.2318,
+    0.24835,
+    0.2649,
+    0.28145,
+    0.298,
+    0.31455,
+    0.3311,
+    0.34765,
+    0.3642,
+    0.38075,
+    0.3973,
+    0.41385,
+    0.4304,
+    0.44695,
+    0.4635,
+    0.48005,
+    0.4966,
+    0.51315,
+    0.5297,
+    0.54625,
+    0.5628,
+    0.57935,
+    0.5959,
+    0.610093,
+    0.624286,
+    0.638479,
+    0.652671,
+    0.666864,
+    0.681057,
+    0.69525,
+    0.709443,
+    0.723636,
+    0.737829,
+    0.752021,
+    0.766214,
+    0.780407,
+    0.7946,
+    0.80455,
+    0.8145,
+    0.82445,
+    0.8344,
+    0.84435,
+    0.8543,
+    0.86425,
+    0.8742,
+    0.88415,
+    0.8941,
+    0.894867,
+    0.895635,
+    0.896402,
+    0.89717,
+    0.897937,
+    0.898704,
+    0.899472,
+    0.900239,
+    0.901007,
+    0.901774,
+    0.902541,
+    0.903309,
+    0.904076,
+    0.904843,
+    0.905611,
+    0.906378,
+    0.907146,
+    0.907913,
+    0.90868,
+    0.909448,
+    0.910215,
+    0.910983,
+    0.91175,
+    0.912517,
+    0.913285,
+    0.914052,
+    0.91482,
+    0.915587,
+    0.916354,
+    0.917122,
+    0.917889,
+    0.918657,
+    0.919424,
+    0.920191,
+    0.920959,
+    0.921726,
+    0.922493,
+    0.923261,
+    0.924028,
+    0.924796,
+    0.925563,
+    0.92633,
+    0.927098,
+    0.927865,
+    0.928633,
+    0.9294,
+    0.930167,
+    0.930935,
+    0.931702,
+    0.93247,
+    0.933237,
+    0.934004,
+    0.934772,
+    0.935539,
+    0.936307,
+    0.937074,
+    0.937841,
+    0.938609,
+    0.939376,
+    0.940143,
+    0.940911,
+    0.941678,
+    0.942446,
+    0.943213,
+    0.94398,
+    0.944748,
+    0.945515,
+    0.946283,
+    0.94705,
+    0.947817,
+    0.948585,
+    0.949352,
+    0.95012,
+    0.950887,
+    0.951654,
+    0.952422,
+    0.953189,
+    0.953957,
+    0.954724,
+    0.955491,
+    0.956259,
+    0.957026,
+    0.957793,
+    0.958561,
+    0.959328,
+    0.960096,
+    0.960863,
+    0.96163,
+    0.962398,
+    0.963165,
+    0.963933,
+    0.9647,
+    0.965467,
+    0.966235,
+    0.967002,
+    0.96777,
+    0.968537,
+    0.969304,
+    0.970072,
+    0.970839,
+    0.971607,
+    0.972374,
+    0.973141,
+    0.973909,
+    0.974676,
+    0.975443,
+    0.976211,
+    0.976978,
+    0.977746,
+    0.978513,
+    0.97928,
+    0.980048,
+    0.980815,
+    0.981583,
+    0.98235,
+    0.983117,
+    0.983885,
+    0.984652,
+    0.98542,
+    0.986187,
+    0.986954,
+    0.987722,
+    0.988489,
+    0.989257,
+    0.990024,
+    0.990791,
+    0.991559,
+    0.992326,
+    0.993093,
+    0.993861,
+    0.994628,
+    0.995396,
+    0.996163,
+    0.99693,
+    0.997698,
+    0.998465,
+    0.999233,
+    1.0
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 7.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 13.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 19.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 26.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 31.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 100.0,
+    "zero_point": null
+   },
+   "question_id": 47103,
+   "reasoning": "**(a) Time left:** The answer comes from the map with data valid December 8, 2026, released Thursday, December 10. That is about 10 days away. Two map updates fall in between: the December 1 map, released December 3, and the December 8 map.\n\n**(b) If nothing changed:** 32.52%, the official value for the November 24 map. The research assistant's reconstruction of ~31.7% comes from third-party figures and is superseded by the official number.\n\n**(c) If the current trend continued:** D0\u2013D4 fell from 72.12% to 47.67% to 32.52%, which is roughly 15\u201325 points per week. Extending that would give about 10\u201320% by December 8. It probably flattens out, though, because the remaining D0 sits in interior and desert areas where longer-term deficits persist. In late 2025 a similar wet run took the state to only a little under 9% D0 by December 9, and to 0% by early January.\n\n**(d) Expert and market expectations:** There is no market on this. CPC's 6\u201310 day outlook gives the highest above-normal precipitation odds to California and Nevada. A storm was forecast for December 1 that would soak Southern California and its deserts, with more rain around December 5\u20136. The winter outlook under a strong El Ni\u00f1o leans wet. All of this points toward further reductions. USDM authors do tend to be cautious about removing D0 where calendar-year deficits remain.\n\n**(e) Low-outcome scenario:** The December 1 atmospheric river and the December 5\u20136 storm deliver heavy rain to the southeastern deserts and the remaining dry pockets. Authors then clear nearly all D0, leaving under 5%.\n\n**(f) High-outcome scenario:** The storms underperform or miss the D0 areas, and authors hold D0 because long-term deficits remain. The figure stays near 30\u201333%. Slight D0 expansion in a dry northeastern corner is very unlikely but possible.\n\nPercentile 10: 3\nPercentile 20: 7\nPercentile 40: 13\nPercentile 60: 19\nPercentile 80: 26\nPercentile 90: 31",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Bottom line:** The latest California figures I found are from the Nov. 24, 2026 map. Its D0-D4 total is about 31.7%, but that is my arithmetic from two sources rather than a published table value. I found no December map yet.\n\n**Current state**\n- **Nov. 24, 2026 map (latest found):** Plantmaps reports that a small part of California (4%) is in drought this week, all of it moderate drought (D1). It also says another 28% is abnormally dry. Its category table lists D0 at 28.1% and D1 at 3.6%, with D0 shown as a separate category. Adding them gives roughly 31.7% for D0-D4. The USDM table's D0-D4 column is cumulative, so this is my estimate, not a reported figure. Ecoticias gives California's D1-D4 as from 8.7% to 3.7% for the week, so the D1-D4 figure is 3.6-3.7%.\n- **Trend:** California's drought share has fallen quickly. 23% of California was in drought (D1-D4) or worse as of Sep 29, 2026, and by late November it was under 4%. Ecoticias attributes the drop to parts of California, Nevada, Utah, Arizona, Colorado and New Mexico got more than 150% of normal precipitation over the prior 90 days.\n- **Conflicting older figure:** Plantmaps reported a Nov. 3 map showing California at 13% in drought (D1-D4) and 58% abnormally dry. I could not confirm whether the 58% is D0-only or cumulative, so I would not rely on it for the baseline. A USDM PDF labeled \"October 27, 2026\" in the search results shows a D0-D4 value of 72.12, but its own date label is inconsistent (it is tagged as 1,455 days old), so I treated it as unreliable.\n- **Data-source gap:** Drought.gov's California page says its population statistics were last updated 10/13/26, which conflicts with the other sources. I did not find an official USDM table for the Nov. 24 or Dec. 1 map.\n\n**Scheduled before the question closes**\n- Maps valid Dec. 1 and Dec. 8 will be released on Thursdays, Dec. 3 and Dec. 10. The USDM is updated weekly on Thursday mornings, with data valid through Tuesday of that week.\n- A storm was forecast for Southern California on Tuesday, Dec. 1. One outlet reports a major flood threat to Southern California on Tuesday, December 1, including Los Angeles and San Diego. Another says \"This looks to bring a thorough soaking to Southern California and parts of the deserts.\" Accuweather also mentions more rain and mountain snow to parts of California and the Desert Southwest around Dec. 5-6. The Dec. 1 storm falls within the Dec. 1 and Dec. 8 map windows, but I did not find an official rainfall total or a drought-map response.\n- NOAA's CPC winter outlook (issued Nov. 19) says CPC leans wetter than normal across all or nearly all of California: a 33\u201370% chance of above-normal precipitation. The next CPC update: 17 December 2026. That update falls after the Dec. 8 map's valid date.\n- Fox Weather describes a relentless storm pattern for California through December, tied to a strong El Ni\u00f1o. This is a media forecast, not an official outlook.\n\n**Base rates**\n- I did not find a long-run historical frequency for how often California's D0-D4 share moves by a given amount in two weeks. The recent data show large weekly swings during wet spells: D1-D4 fell from 8.7% to 3.7% in one week, and from 23% in late September to under 4% by late November.\n- Historical timing of drought-to-wet transitions in California is not something I verified.\n\n**Resolution if nothing changes**\n- If the Dec. 8 map is essentially unchanged from Nov. 24, the D0-D4 value would be close to the estimated ~31.7%. This is my reconstruction, so check the official table before relying on it.\n- Lower values would be expected if the forecast storms reduce D0 coverage. Higher values would need dryness or D0 expansion, which the forecasts I found do not indicate for early December.\n- The question's own rule applies if the table or PDF is unavailable: the resolution moves to credible sources.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (first-hand where noted)**\n- The latest official USDM California table I found is a PDF titled \"October 13, 2026 Valid 8 a.m. EDT (Released Thursday, Oct. 15, 2026)\". It shows D0-D4 72.12 and D1-D4 23.26. The first rundown's \"Oct. 27\" label is wrong per the document's own title, but the values may be stale, since a January 2026 report said just three months ago, more than 70% of the state was experiencing some level of drought. Treat the 2026 timeline as unresolved.\n- I did not find the official table for the Nov. 24 or Dec. 1 map. The Nov. 24 figures are third-party. Plantmaps reports 4% in drought this week, all of it moderate drought (D1), and D0 Abnormally Dry at 28.1%.\n- My inference, not a published value: Plantmaps' national table lists D0 at 20% and D1\u2013D4 summing to about 34.8%, which matches its 35% of the United States in drought. That suggests its D0 row is exclusive, so 28.1 + 3.6 \u2248 31.7 is the right arithmetic for the Nov. 24 map.\n\n**Base rate**\n- I found no count of how often California's D0-D4 moves over two weeks, so I can't give a frequency. Examples: D0-D4 fell from 65.38 (Jan. 10, 2017) to 61.27 (Jan. 24, 2017), a 4.1-point drop in two weeks, while in December 2021 exceptional drought was nearly erased after 23 percent of the state was under the most severe category one week ago.\n- Wet spells can clear D0 fast. The first map with no drought in the state was the week of Dec. 9, with a little under 9% of the state abnormally dry. By the Jan. 6, 2026 map, the entire state was free of drought.\n\n**Strongest evidence against the ~31.7% outcome**\n- D0 is about 28 points of the total. A storm sequence like the one forecast for Dec. 1 and Dec. 5\u20136 could remove much of it within two map weeks, as happened in late 2025. This makes the downside tail large. I'm not forecasting the size of the move.\n\n**Already decided?**\n- Nothing I found suggests the question is decided. The Dec. 3 and Dec. 8 maps are unreleased as of today, and I found no rainfall totals or drought-map response for the Dec. 1 storm.\n\n**Could not find**\n- An official USDM table for Nov. 24 or Dec. 1.\n- A historical distribution of two-week changes.\n- Any reconciliation of the 2026 timeline (the Oct. 13 PDF versus the January report).",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-11-30T20:17:59.295170+00:00",
+ "scheduled_resolution_time": "2026-12-11T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What percentage of California's area will the U.S. Drought Monitor map released on December 10, 2026 show as abnormally dry or in drought (D0\u2013D4)?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46845"
+}
