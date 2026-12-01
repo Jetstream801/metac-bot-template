@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-01T10:47:10.964243+00:00",
+ "close_time": "2026-12-01T13:46:24+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.135143,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00102,
+   "in": 3983,
+   "out": 1243,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012982,
+   "in": 3841,
+   "out": 530,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.03021,
+   "in": 9490,
+   "out": 1123,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001635,
+   "in": 12668,
+   "out": 733,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024884,
+   "in": 35383,
+   "out": 2692,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023755,
+   "in": 25442,
+   "out": 2422,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03976,
+   "in": 4745,
+   "out": 1039,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000897,
+   "in": 2426,
+   "out": 1309,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T13:46:24+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T10:48:11.201175+00:00",
+ "num_forecasters": 1,
+ "open_time": "2026-12-01T10:46:24+00:00",
+ "post_id": 46883,
+ "prediction": 0.06000000000000001,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47141,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.06,
+   "question_id": 47141,
+   "reasoning": "(a) Time left: about 9 days, until the December 10, 2026 broadcast (roughly 4.5 hours of Q&A).\n\n(b) Status quo: the Kremlin has made no decision, and Putin said \"I will think about it.\" Putin has not attended a G20 summit in person since 2019. The status quo is therefore a hedged or non-committal answer, or a statement that Russia will be represented at a high level, which resolves No.\n\n(c) No scenario: Putin is asked about the G20 and says something like \"I'll decide closer to the date\" or \"Russia will be represented at the appropriate level.\" He might also say he will not go, or that the situation at home and the Washington backlash make a trip unlikely. He might send Oreshkin or Lavrov, or join by video. Putin's usual style is to hedge. He has also never visited the US except for UNGA in 2015 and the Alaska summit. A trip to Florida four days after the press conference would need security, sanctions and logistics arrangements, and the Kremlin tends to announce such trips only shortly beforehand.\n\n(d) Yes scenario: Putin has decided to go, perhaps to meet Trump in connection with peace talks. He uses the press conference to say plainly \"I will go\" or \"I have accepted the invitation.\" This is plausible because the event falls four days before the summit and he will certainly be asked. However, the criteria require an unhedged statement, and Putin tends to add caveats such as \"if conditions allow.\" Putin's earlier answers also suggest he leans against attending, noting that foreign travel is \"not always comfortable,\" and Bloomberg reported he would most likely skip it.\n\nI put the chance he decides to attend at roughly 15%. The chance he announces it unhedged at this event is lower, so about 7%.\n\nProbability: 6%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.04,
+   "question_id": 47141,
+   "reasoning": "(a) Nine days remain, from December 1 to December 10, 2026, when the programme airs.\n\n(b) Status quo: the Kremlin says no decision has been made. At the programme Putin would most likely give a hedged answer, such as \"I'll think about it\", or say that Russia will be represented at a high level. That resolves No.\n\n(c) No scenario: Putin is asked about the G20 and says the decision is not final, or that a delegation will go, perhaps led by Oreshkin or Lavrov. He may add that his schedule and domestic matters come first. He might also say flatly that he won't go. The ICC warrant and the sanctions complications are not obstacles in the US, but domestic opposition in Washington and his reluctance to travel abroad frequently make attendance unlikely. Bloomberg reported he would likely skip. Any hedge or any condition makes the answer No.\n\n(d) Yes scenario: a deal on Ukraine, or a warming in relations with Trump, leads Putin to decide to go. He then announces at the programme, \"I will go to Miami\", with no hedge. Putin tends to keep such announcements for his own timing, though a press conference four days before the summit is a natural place for one. A Yes also needs the statement to be unhedged, and Putin usually hedges. A Putin visit would require extensive logistics, and a decision that late is unlikely given his preference for a formal Kremlin announcement via Ushakov. The probability that he decides to go is perhaps 12%. The probability that he announces it unhedged at the programme, given he is going, is perhaps 40%. That gives about 5%.\n\nProbability: 4%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.05,
+   "question_id": 47141,
+   "reasoning": "(a) Time left: about 9 days, until December 10, 2026 at roughly 12:00 MSK. The programme runs about 4+ hours, so the outcome will be known that day.\n\n(b) Status quo: Putin has not decided. He said \"I will think about it and see,\" and Peskov repeated that no decision had been made. At the programme he would most likely be asked about the G20 and give a hedged answer, such as \"we'll see\" or \"Russia will be represented at the appropriate level.\" Under the criteria a hedged answer resolves No.\n\n(c) No scenario: He is asked and says he is still thinking, or that the decision depends on circumstances. Alternatively, he says Russia will send a delegation led by Oreshkin or Lavrov, or that he'll join by video. He might also decline outright, citing domestic matters and the discomfort of frequent travel. The strict criteria rule out \"probably\" and \"if\" statements, which makes this the dominant outcome.\n\n(d) Yes scenario: Between now and December 10, a US-Russia deal advances, perhaps with a Ukraine settlement framework. Putin then uses the programme to announce \"I will go to Miami\" to show strength and secure a summit with Trump. This would need his sanctions and security concerns resolved, and the Washington political backlash is a deterrent. Putin tends to avoid advance commitments on foreign trips, though he sometimes makes firm statements. The Bloomberg report that he would likely skip the summit, the pattern of sending delegates, his own noncommittal language, and Trump's doubts all point toward No.\n\nThe chance he commits unhedged is low, around 5-7%.\n\nProbability: 5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.08,
+   "question_id": 47141,
+   "reasoning": "**(a) Time left:** The programme airs December 10, 2026, nine days from now. The answer will be known that day, once the Kremlin transcript is published, which usually happens within hours.\n\n**(b) Status quo:** No decision has been announced. Putin, Peskov and Trump all say the matter is open. If nothing changes, Putin either says he is still considering it or gives a hedged or non-committal answer, which resolves No.\n\n**(c) No scenario:**\n- Putin is asked about Miami and says something like \"We'll see, a decision will be made closer to the date.\" Or he says Russia will be represented at a high level, perhaps by Lavrov or Oreshkin, or that he might join by video.\n- He may also cite security concerns, domestic affairs, or the congressional opposition and sanctions complications.\n- Alternatively, he does intend to go but follows normal Kremlin practice: he hedges publicly and leaves the announcement to Ushakov or Peskov a few days before departure.\n\n**(d) Yes scenario:** Putin has privately decided to go, perhaps after a positive Ukraine-related signal from Trump. When asked on December 10, he says plainly \"Yes, I have accepted the invitation and will go to Miami.\" The aim would be to show his relationship with Trump and Russia's return to the top table.\n\n**Rationale:**\n- Putin has not attended a G20 in person since 2019.\n- The early Bloomberg sourcing said he would likely skip Miami.\n- The Kremlin has kept saying \"no decision\" for weeks.\n- There is visible bipartisan opposition in Washington, plus sanctions and security complications.\n\nAgainst that, the Trump-Putin relationship is unusually warm, he met Trump in person at APEC, and an invitation to a US venue owned by Trump is a large symbolic prize. So the chance he actually attends is meaningful, perhaps 20\u201325%.\n\nEven if he intends to go, the question needs an unhedged first-person commitment during this specific broadcast. Putin habitually hedges on travel (\"if nothing changes,\" \"we'll see\"), and the Kremlin usually announces trips through aides close to departure for security reasons. I put the conditional chance of a clean, qualifying statement at roughly 30\u201340%. Multiplying the two gives about 7\u20139%.\n\nProbability: 8%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will Putin say on December 10 that he will personally attend the Miami G20?**\n\n**Current state (as of Dec 1, 2026)**\n- The Kremlin has not decided. On November 26, Peskov said \"The decision on whether the president will attend the G20 summit in Miami has not yet been made.\" He also said the format of Russia's participation will be determined closer to the event.\n- The invitation is formal. Rubio said on September 23 that \"We've invited President Putin to the G20\", and a senior U.S. official said \"All G20 members will be invited to attend ministerial meetings and the leaders' summit.\"\n- Trump is unsure. On November 26 he said \"If it were up to me, I'd like to have him,\" while expressing uncertainty about whether Putin would attend. Earlier, in April, he said \"I don't know that he's coming.\"\n- An early signal was negative. Bloomberg reported on September 22, citing sources, that Putin would most likely skip the summit in Miami. I could not find a more recent report on this.\n- Aide Yuri Ushakov said in September that Putin's visit to the G20 summit had not yet been discussed.\n- Russia may send a substitute. Reuters reported earlier in 2026 that the Kremlin said Putin may travel to Miami, or Russia might send another representative.\n- Putin's attendance record: Putin last attended a G20 summit in person in 2019, in Osaka, Japan. He participated remotely in the 2020 and 2021 summits, while Russia was represented by Foreign Minister Sergey Lavrov at the 2022 summit in Bali, Indonesia. He skipped 2023 and 2024, and in 2025 Russia's delegation was led by Deputy Chief of the Presidential Administration Maxim Oreshkin.\n- Sanctions are a complication. Putin is sanctioned, which creates sanctions-related complications that the administration would have to address for a Miami visit. The U.S. did grant an exception for the August 2025 Alaska summit (the Treasury Department temporarily authorized otherwise prohibited transactions).\n\n**Scheduled before the question closes**\n- The programme is confirmed. The Kremlin said the \"Results of Year With Vladimir Putin\" program will be broadcast on December 10 at 12:00 Moscow time (09:00 GMT). Questions will be accepted from 00:00 Moscow time on November 27 and until the end of the program on December 10.\n- The G20 leaders' summit is at Trump National Doral Miami, from Dec. 14-15. The programme is four days before it.\n- I did not find any announced Kremlin timeline for deciding on attendance beyond Peskov's comment that the format would be settled \"closer to the event.\"\n\n**Base rates and precedent**\n- Putin's year-end events are regular. The Kremlin said the Q&A and news conference will be held jointly for the fifth time so far. The exception was 2022, when Putin will not hold his traditional televised end-of-year news conference for the first time in a decade.\n- I did not find data on how often Putin has pre-announced foreign summit attendance at these events. I also did not find a record of him addressing G20 plans at a year-end event. Both gaps matter for the base rate and I could not fill them.\n- Putin has recently chosen remote participation for G20 summits. More recently, he has opted to attend the annual event via video link due to an International Criminal Court warrant for his arrest.\n\n**Resolution if nothing changes**\n- Under the question's wording, a Yes needs an unhedged first-person commitment in the broadcast. Answers like \"considering,\" \"probably,\" or \"if the situation allows,\" and statements that Russia will be represented by someone else, do not count.\n- The Kremlin's stated position is that no decision has been made, and Peskov said the format would be settled closer to the event. If that holds, the most likely outcome is a non-committal or hedged answer, or a statement that the decision is still pending.\n- I could not confirm that the Kremlin will publish a full English and Russian transcript of this specific programme, though it has published transcripts of past events. Under the question's terms, if no transcript is published, the outcome would depend on credible-source reporting of Putin's exact words.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** I found nothing suggesting the question is already decided. As of late November, the Kremlin still had no decision, and Putin himself had not committed.\n\n**1. Base rate (what I could and could not establish)**\n- In-person G20 attendance: Putin's last in-person summit was in 2019 in Osaka. He joined 2020 and 2021 remotely and sent Lavrov or another delegate from 2022 through 2025. Putin joined the 2020 and 2021 G20 summits remotely and then sent Lavrov or another delegate in 2022 through 2025. Miami would be his first in-person G20 in seven years.\n- Year-end precedent: I could not find a count of how often Putin pre-announced foreign summit attendance at these events. The closest case is the December 2024 presser, where he said of meeting Assad, \"I'm planning to do it. I will definitely talk to him.\" That shows firm forward-looking language at these events, but it is not a G20 precedent.\n- The 2025 presser was held on December 19, 2025. Russian President Vladimir Putin held his annual end-of-year press conference on Friday.\n\n**2. Primary source and latest statement**\n- Latest Kremlin position: Peskov told Izvestia on November 24 that \"A decision hasn't been made yet,\" Peskov told Izvestia when asked whether Putin would attend the upcoming summit. Other outlets date the same position to November 26\u201327, so the exact date is contested.\n- Putin's own words: On November 19, after China, he said no final decision had been reached on a trip to the United States for the G20 summit. I found no Putin statement since then.\n- I did not check the Kremlin transcript pages directly, so I cannot confirm they will publish this programme's transcript.\n\n**3. Strongest evidence against a Yes**\n- Putin's own November 19 statement that no final decision exists.\n- Peskov's November 18 remark that the decision depends on the outcome of Putin's talks with US President Donald Trump in Shenzhen. The format is also still open: Russia's participation in the Miami summit has not been confirmed, and the Kremlin said the format will be set closer to the event.\n- Trump, on November 26, added that some people would not like to see Putin at the Dec. 14-15 meeting and that he doubted Putin would want to attend.\n- The September Bloomberg report that Putin would likely skip the summit has not been updated (first rundown's claim, not re-verified).\n- The 2022\u20132025 pattern of sending delegates.\n\n**Not found:** Any statement from Putin about Miami after November 19; the 2026 transcript publication plan; a record of Putin pre-announcing G20 attendance at a year-end event.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T10:47:36.782320+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Putin say at his December 10, 2026 year-end press conference that he will personally attend the G20 summit in Miami?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46883"
+}
