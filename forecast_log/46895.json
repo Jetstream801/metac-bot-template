@@ -1,0 +1,138 @@
+{
+ "accessed_at": "2026-12-01T16:38:02.831092+00:00",
+ "close_time": "2026-12-01T19:33:09+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.067851,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000953,
+   "in": 3391,
+   "out": 1227,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.039356,
+   "in": 11613,
+   "out": 1613,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 6,
+   "cost": 0.00116,
+   "in": 9106,
+   "out": 497,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02526,
+   "in": 37179,
+   "out": 3084,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001122,
+   "in": 2016,
+   "out": 1840,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T19:33:09+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T16:38:47.977830+00:00",
+ "num_forecasters": 43,
+ "open_time": "2026-12-01T16:33:09+00:00",
+ "post_id": 46895,
+ "prediction": 0.09,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": false,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "usual_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "lean"
+ },
+ "question_id": 47153,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.09,
+   "question_id": 47153,
+   "reasoning": "(a) Time left: about 10 days, from December 1 to 23:59 UTC on December 11, 2026. The outage began 14 November, so the window ends about 4 weeks after that.\n\n(b) Status quo: No. The latest NASA reporting describes a carrier signal only, with no frame sync and no science or engineering data.\n\n(c) No scenario: Engineers keep diagnosing at a 48-hour cycle. The fault is in the flight data subsystem, as it was in 2023. NASA posts nothing new, or posts only \"still investigating\" updates. The most recent report on December 11 then still describes carrier-only status, so the question resolves No.\n\n(d) Yes scenario: The team finds that the problem is a known type, for example a bit flip, a power-on reset, or a fault-protection state like the one in October 2024. They send a reset or reconfiguration command. Frame sync returns within one or two command cycles, and NASA posts on the blog or on X that engineering data is flowing again before December 11. The team's remark that this is \"not something unseen before\" slightly raises this chance. The October 2026 self-recovery suggests a possibly transient or resettable fault, and the October 2024 transmitter fault was fixed in about a week. Still, a carrier with no frame sync points to the FDS, and the 2023 recovery of that kind took months.\n\nWeighing these: the first 17 days produced no recovery, and each command cycle takes 2 days, so only about 5 cycles remain. A fix would also have to be announced by NASA within the window, and NASA's blog updates are slow. The hazard of a quick resolution is low but not negligible, given the \"seen before\" comment and the possibility of a simple reset. I estimate about 10%.\n\nProbability: 9%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.11,
+   "question_id": 47153,
+   "reasoning": "(a) About 10 days remain, from Dec 1 to the 23:59 UTC Dec 11 resolution time. That is roughly four weeks after the outage began on Nov 14.\n\n(b) The status quo is No. The latest NASA reporting describes a carrier signal only, with no frame sync and no science or engineering data, and the issue is still ongoing.\n\n(c) No scenario: The team keeps diagnosing the flight data subsystem with a 48-hour round trip per command. NASA posts nothing new, or posts that the investigation continues. The 2023 fix took about five months, so a repeat of that timeline gives a No by Dec 11.\n\n(d) Yes scenario: The team recognizes the fault as \"not something unseen before.\" It could be a bit flip or a fault-protection state, and the team could reset it or send a command that restores frame sync. They would see data return within a few command cycles, and NASA would post on the blog or X that engineering data is flowing again. A link to the October 48-hour self-recovery suggests a possible transient or a reset-type fix, and a quick fix is plausible. The Oct 2024 transmitter fault was fixed in about a week, though it was much simpler.\n\nWeighing these: the problem is in the flight data subsystem, where the 2023 fix took months. The team has had 17 days already with no recovery, and the hazard rate of a fix in any given 10-day window is perhaps 10\u201315%. NASA also has to report the fix by Dec 11, and the blog is updated slowly. A \"not seen before\" fault could be solved faster than in 2023, since the team knows the FDS well, but the lack of an update by Dec 1 suggests the work is still slow.\n\nProbability: 11%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_3",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.08,
+   "question_id": 47153,
+   "reasoning": "(a) About 10 days remain, from December 1 to December 11, 2026 at 23:59 UTC. The outage itself began about 17 days before December 1.\n\n(b) The status quo is No. NASA's latest reporting describes a carrier signal with no frame sync, no science or engineering data, and a diagnosis still ongoing.\n\n(c) A No scenario: the team keeps probing the flight data subsystem with weekly commands and 48-hour round trips. NASA posts nothing new, or posts only \"still investigating\" updates. This is the most likely path, since the fault looks similar to the 2023 memory corruption, which took about 5 months to get engineering data back. The 2024 transmitter fault took about a week for contact and 6 weeks to resume regular operations.\n\n(d) A Yes scenario: the team finds a quick fix. One possibility is a reset or a power cycle of the flight data subsystem, or a switch to a different telemetry mode, in the same way the October 2026 outage cleared on its own. Frame sync returns and engineering data flows. NASA posts a blog update or an X post before December 11 saying data has returned. The team's statement that the anomaly is \"not something unseen before\" slightly raises the odds of a fast fix. A command-response cycle takes 2 days, so only about 4 cycles fit in the window. NASA may also be slow to announce, as it was in 2023\u201324 when it waited until it was sure.\n\nI put the chance at roughly 8\u201310%.\n\nProbability: 8%",
+   "research": "first",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Voyager 1 data return, as of Dec 1, 2026**\n\n**Current state**\n- Voyager 1 stopped returning readable science and engineering data on November 14, 2026. A Deep Space Network antenna in Canberra locked on and received only a carrier signal with no data in it (NASA said the probe has sent no science or engineering data since November 14. A Deep Space Network antenna at Canberra, Australia, locked onto the spacecraft and received only the carrier signal that carries the data, with no data in it.)\n- NASA's explanation is that the carrier signal shows the attitude control computer is keeping the probe pointed at Earth and the antenna and broadcast equipment still work. The fault is believed to sit in the flight data subsystem, which packages data before transmission (The presence of a carrier signal means Voyager 1's Attitude and Articulation Control computer is doing its job to keep the spacecraft pointed at Earth, and that its antenna and broadcast equipment still work, NASA said.; NASA engineers identified an issue with the flight data subsystem, or FDS \u2013 one of Voyager 1's three onboard computers. The FDS collects and packages the science and engineering data before transmitting it.). NASA has not confirmed the cause.\n- The most recent items I found are dated around November 30 to December 1. A Gizmodo piece dated November 30 describes the carrier-only state (By Passant Rabie Published November 30, 2026). A December 1 piece says NASA is still investigating (The agency recently shared an update on X, confirming that Voyager 1 is still sending a signal to Earth while the team works to diagnose the issue.). I did not find any NASA report after that which says data has returned.\n- One source states that NASA had posted no newer Voyager blog update beyond its mid-November update as of late November (NASA had posted no newer update on its Voyager blog as of Nov.). I could not verify whether anything was posted between about December 1 and today.\n- Pace of diagnosis: NASA says pinpointing the cause could take weeks or longer because each exchange takes about 48 hours (NASA says pinpointing the cause could take weeks or longer because every exchange takes 48 hours.). The project manager said \"Even traveling at the speed of light, signals now take 24 hours to reach the spacecraft and 24 hours to reach us.\"\n- Milestone context: Voyager 1 reached one light-day from Earth on November 18, confirmed by trajectory calculations rather than data (After traveling through space for more than 49 years, Voyager 1 reached one light-day from Earth on November 18 at 5:16 a.m. Although the Voyager engineers have not been receiving science and engineering data from the spacecraft, they were able to confirm the distance milestone using trajectory calculations.).\n- Separate prior event: an unrelated loss of contact of about 48 hours occurred in October 2026. The spacecraft resumed communicating without intervention (On October 18 this year, NASA lost contact with Voyager 1 entirely for around 48 hours, before the spacecraft began communicating again with no intervention from the space agency.). NASA suspects the two may be linked (NASA suspects that the current issue may be connected to a brief communications gap earlier in October, when the interstellar probe went completely silent for 48 hours.).\n\n**Scheduled events before December 11**\n- I found no scheduled NASA milestone, press briefing, or announced fix date between now and December 11. The November 19 mission discussion has already happened.\n- Routine activity continues: the team listens to the spacecraft daily and sends commands weekly (\"We listen to Voyager 1 every day and send commands to the spacecraft weekly.). Any fix would need to be uplinked and then confirmed over the roughly 48-hour round trip.\n\n**Base rate from the 2023 precedent**\n- The November 2023 episode is the closest comparison. The team first saw the carrier-only state in November 2023, and NASA announced engineering data had returned in April 2024, about five months later (For the first time since November, NASA's Voyager 1 spacecraft is returning usable data about the health and status of its onboard engineering systems.; After receiving data about the health and status of Voyager 1 for the first time in five months). Science data was commanded back on May 19, 2024 (On May 19, the mission team executed the second step of that repair process and beamed a command to the spacecraft to begin returning science data.).\n- That precedent suggests recovery took months, not weeks. It was also a fix that required engineers to bypass a defective memory section in the same computer.\n- I found no other precedent for a recovery in under about four weeks. The October 2026 outage recovered on its own in about two days, but it was a full loss of signal, not a carrier-only state.\n\n**How the question resolves if nothing changes**\n- The question asks about the most recent NASA reporting as of 23:59 UTC on December 11, 2026. If NASA's latest report still describes a carrier signal with no science or engineering data, or no data at all, the question resolves **No**.\n- Resolution to **Yes** requires a NASA statement that frame synchronization has been regained, with engineering or science data returning. Engineering-only return also counts.\n- Because the most recent NASA reporting I found still describes the carrier-only state, the status quo points to No. The question resolves on whatever NASA says last, so an update posted on December 10 or 11 would control.\n\n**Gaps**\n- I could not access the Voyager blog or the JPL news archive directly. My information comes from news coverage quoting NASA, so I may have missed a NASA post from the last few days.\n- I did not confirm the exact date of NASA's most recent X post. Coverage dates it only as \"recently.\"",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_time": "2026-12-01T16:38:18.109824+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:59:00+00:00",
+ "status": "forecast",
+ "title": "As of December 11, 2026, will NASA report that Voyager 1 is again transmitting science or engineering data?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46895"
+}
