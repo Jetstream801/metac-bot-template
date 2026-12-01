@@ -1,0 +1,1712 @@
+{
+ "accessed_at": "2026-12-01T03:09:03.835316+00:00",
+ "close_time": "2026-12-01T06:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.10791,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000917,
+   "in": 3046,
+   "out": 1224,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.008804,
+   "in": 1727,
+   "out": 535,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.020832,
+   "in": 5086,
+   "out": 1066,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.002507,
+   "in": 17256,
+   "out": 1563,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024493,
+   "in": 33596,
+   "out": 2267,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024541,
+   "in": 24125,
+   "out": 4257,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024792,
+   "in": 2543,
+   "out": 731,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001024,
+   "in": 1854,
+   "out": 1677,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T06:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T03:10:19.814003+00:00",
+ "num_forecasters": 194,
+ "open_time": "2026-12-01T03:00:00+00:00",
+ "post_id": 46766,
+ "prediction": {
+  "cdf_size": 152,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": -35.05
+   },
+   {
+    "percentile": 0.0524081558,
+    "value": -34.949999999999996
+   },
+   {
+    "percentile": 0.05441631156666666,
+    "value": -34.849999999999994
+   },
+   {
+    "percentile": 0.05642446736666667,
+    "value": -34.75
+   },
+   {
+    "percentile": 0.05843262316666666,
+    "value": -34.65
+   },
+   {
+    "percentile": 0.06044077893333333,
+    "value": -34.55
+   },
+   {
+    "percentile": 0.06244893473333333,
+    "value": -34.449999999999996
+   },
+   {
+    "percentile": 0.0644570905,
+    "value": -34.349999999999994
+   },
+   {
+    "percentile": 0.06646524629999999,
+    "value": -34.25
+   },
+   {
+    "percentile": 0.06847340209999998,
+    "value": -34.15
+   },
+   {
+    "percentile": 0.07048155786666667,
+    "value": -34.05
+   },
+   {
+    "percentile": 0.07248971366666668,
+    "value": -33.949999999999996
+   },
+   {
+    "percentile": 0.07449786946666667,
+    "value": -33.849999999999994
+   },
+   {
+    "percentile": 0.07650602523333333,
+    "value": -33.75
+   },
+   {
+    "percentile": 0.07851418103333334,
+    "value": -33.65
+   },
+   {
+    "percentile": 0.0805223368,
+    "value": -33.55
+   },
+   {
+    "percentile": 0.08253049256666667,
+    "value": -33.449999999999996
+   },
+   {
+    "percentile": 0.08453864836666668,
+    "value": -33.349999999999994
+   },
+   {
+    "percentile": 0.08654680413333334,
+    "value": -33.25
+   },
+   {
+    "percentile": 0.08855495993333333,
+    "value": -33.15
+   },
+   {
+    "percentile": 0.09056311573333332,
+    "value": -33.05
+   },
+   {
+    "percentile": 0.09299297883333334,
+    "value": -32.949999999999996
+   },
+   {
+    "percentile": 0.09584454923333334,
+    "value": -32.849999999999994
+   },
+   {
+    "percentile": 0.09869611966666665,
+    "value": -32.75
+   },
+   {
+    "percentile": 0.10154769009999999,
+    "value": -32.65
+   },
+   {
+    "percentile": 0.1043992605,
+    "value": -32.55
+   },
+   {
+    "percentile": 0.10725083096666665,
+    "value": -32.449999999999996
+   },
+   {
+    "percentile": 0.11010240140000001,
+    "value": -32.349999999999994
+   },
+   {
+    "percentile": 0.11362320529999999,
+    "value": -32.25
+   },
+   {
+    "percentile": 0.11781324276666667,
+    "value": -32.15
+   },
+   {
+    "percentile": 0.12200328020000001,
+    "value": -32.05
+   },
+   {
+    "percentile": 0.12702115006666667,
+    "value": -31.949999999999996
+   },
+   {
+    "percentile": 0.13286685236666665,
+    "value": -31.849999999999998
+   },
+   {
+    "percentile": 0.13871255463333335,
+    "value": -31.749999999999996
+   },
+   {
+    "percentile": 0.14455825693333335,
+    "value": -31.65
+   },
+   {
+    "percentile": 0.15040395923333333,
+    "value": -31.549999999999997
+   },
+   {
+    "percentile": 0.15624966153333333,
+    "value": -31.449999999999996
+   },
+   {
+    "percentile": 0.1620953638,
+    "value": -31.349999999999998
+   },
+   {
+    "percentile": 0.1679410661,
+    "value": -31.249999999999996
+   },
+   {
+    "percentile": 0.17378676839999999,
+    "value": -31.15
+   },
+   {
+    "percentile": 0.17963247066666668,
+    "value": -31.049999999999997
+   },
+   {
+    "percentile": 0.18630150629999997,
+    "value": -30.949999999999996
+   },
+   {
+    "percentile": 0.19379387526666667,
+    "value": -30.849999999999998
+   },
+   {
+    "percentile": 0.20128624423333333,
+    "value": -30.749999999999996
+   },
+   {
+    "percentile": 0.20877861316666665,
+    "value": -30.65
+   },
+   {
+    "percentile": 0.2172396096,
+    "value": -30.549999999999997
+   },
+   {
+    "percentile": 0.22750871053333332,
+    "value": -30.449999999999996
+   },
+   {
+    "percentile": 0.23861728866666668,
+    "value": -30.349999999999998
+   },
+   {
+    "percentile": 0.24972586676666667,
+    "value": -30.249999999999996
+   },
+   {
+    "percentile": 0.2608344449,
+    "value": -30.15
+   },
+   {
+    "percentile": 0.27194302296666667,
+    "value": -30.049999999999997
+   },
+   {
+    "percentile": 0.28305160106666666,
+    "value": -29.949999999999996
+   },
+   {
+    "percentile": 0.2941601792,
+    "value": -29.849999999999998
+   },
+   {
+    "percentile": 0.3052687573333333,
+    "value": -29.749999999999996
+   },
+   {
+    "percentile": 0.31637733539999996,
+    "value": -29.65
+   },
+   {
+    "percentile": 0.32748591350000006,
+    "value": -29.549999999999997
+   },
+   {
+    "percentile": 0.33859449163333327,
+    "value": -29.449999999999996
+   },
+   {
+    "percentile": 0.34970306973333337,
+    "value": -29.349999999999998
+   },
+   {
+    "percentile": 0.36081164783333336,
+    "value": -29.249999999999996
+   },
+   {
+    "percentile": 0.37192022593333335,
+    "value": -29.15
+   },
+   {
+    "percentile": 0.38302880403333334,
+    "value": -29.049999999999997
+   },
+   {
+    "percentile": 0.39502404883333336,
+    "value": -28.949999999999996
+   },
+   {
+    "percentile": 0.4089626447666667,
+    "value": -28.849999999999998
+   },
+   {
+    "percentile": 0.4250146096666667,
+    "value": -28.749999999999996
+   },
+   {
+    "percentile": 0.44212325906666666,
+    "value": -28.65
+   },
+   {
+    "percentile": 0.4592319085,
+    "value": -28.549999999999997
+   },
+   {
+    "percentile": 0.47634055789999996,
+    "value": -28.449999999999996
+   },
+   {
+    "percentile": 0.4934492073,
+    "value": -28.349999999999998
+   },
+   {
+    "percentile": 0.5105578567333333,
+    "value": -28.249999999999996
+   },
+   {
+    "percentile": 0.5276665061333333,
+    "value": -28.15
+   },
+   {
+    "percentile": 0.5447751555333333,
+    "value": -28.049999999999997
+   },
+   {
+    "percentile": 0.5618838049333333,
+    "value": -27.949999999999996
+   },
+   {
+    "percentile": 0.5789924543333335,
+    "value": -27.849999999999998
+   },
+   {
+    "percentile": 0.5951654976999999,
+    "value": -27.75
+   },
+   {
+    "percentile": 0.6090084727333334,
+    "value": -27.65
+   },
+   {
+    "percentile": 0.6214569854333333,
+    "value": -27.549999999999997
+   },
+   {
+    "percentile": 0.6339054982,
+    "value": -27.45
+   },
+   {
+    "percentile": 0.6463540109333333,
+    "value": -27.349999999999998
+   },
+   {
+    "percentile": 0.6588025237,
+    "value": -27.25
+   },
+   {
+    "percentile": 0.6712510364333334,
+    "value": -27.15
+   },
+   {
+    "percentile": 0.6836995491666666,
+    "value": -27.049999999999997
+   },
+   {
+    "percentile": 0.6961480619333335,
+    "value": -26.95
+   },
+   {
+    "percentile": 0.7085965747,
+    "value": -26.849999999999998
+   },
+   {
+    "percentile": 0.7210450874333333,
+    "value": -26.75
+   },
+   {
+    "percentile": 0.7334936001666666,
+    "value": -26.65
+   },
+   {
+    "percentile": 0.7459421129333333,
+    "value": -26.549999999999997
+   },
+   {
+    "percentile": 0.7583906256666667,
+    "value": -26.449999999999996
+   },
+   {
+    "percentile": 0.7708391384333334,
+    "value": -26.35
+   },
+   {
+    "percentile": 0.7832876511666665,
+    "value": -26.25
+   },
+   {
+    "percentile": 0.793834656,
+    "value": -26.15
+   },
+   {
+    "percentile": 0.8024801528666666,
+    "value": -26.049999999999997
+   },
+   {
+    "percentile": 0.8102861726,
+    "value": -25.95
+   },
+   {
+    "percentile": 0.8172527152,
+    "value": -25.849999999999998
+   },
+   {
+    "percentile": 0.8242192579,
+    "value": -25.75
+   },
+   {
+    "percentile": 0.8311858005,
+    "value": -25.65
+   },
+   {
+    "percentile": 0.8381523431,
+    "value": -25.549999999999997
+   },
+   {
+    "percentile": 0.8451188857333333,
+    "value": -25.449999999999996
+   },
+   {
+    "percentile": 0.8520854283333333,
+    "value": -25.35
+   },
+   {
+    "percentile": 0.8590519710000001,
+    "value": -25.25
+   },
+   {
+    "percentile": 0.8660185136333333,
+    "value": -25.15
+   },
+   {
+    "percentile": 0.8729850562333333,
+    "value": -25.049999999999997
+   },
+   {
+    "percentile": 0.8799515988333333,
+    "value": -24.95
+   },
+   {
+    "percentile": 0.8869181415333333,
+    "value": -24.849999999999998
+   },
+   {
+    "percentile": 0.8918718220666667,
+    "value": -24.75
+   },
+   {
+    "percentile": 0.8948126406,
+    "value": -24.65
+   },
+   {
+    "percentile": 0.8977534591,
+    "value": -24.549999999999997
+   },
+   {
+    "percentile": 0.8997774522333334,
+    "value": -24.449999999999996
+   },
+   {
+    "percentile": 0.9008846199666666,
+    "value": -24.35
+   },
+   {
+    "percentile": 0.9019917876666668,
+    "value": -24.25
+   },
+   {
+    "percentile": 0.9030989554,
+    "value": -24.15
+   },
+   {
+    "percentile": 0.9042061231666666,
+    "value": -24.049999999999997
+   },
+   {
+    "percentile": 0.9053132908333333,
+    "value": -23.95
+   },
+   {
+    "percentile": 0.9064204586,
+    "value": -23.849999999999998
+   },
+   {
+    "percentile": 0.9075276263666666,
+    "value": -23.75
+   },
+   {
+    "percentile": 0.9086347940333334,
+    "value": -23.65
+   },
+   {
+    "percentile": 0.9097419618,
+    "value": -23.549999999999997
+   },
+   {
+    "percentile": 0.9108491295333333,
+    "value": -23.449999999999996
+   },
+   {
+    "percentile": 0.9119562972333334,
+    "value": -23.35
+   },
+   {
+    "percentile": 0.9130634649666667,
+    "value": -23.25
+   },
+   {
+    "percentile": 0.9141706327333333,
+    "value": -23.15
+   },
+   {
+    "percentile": 0.9152778004000001,
+    "value": -23.049999999999997
+   },
+   {
+    "percentile": 0.9163849681666667,
+    "value": -22.95
+   },
+   {
+    "percentile": 0.9174921358999999,
+    "value": -22.849999999999998
+   },
+   {
+    "percentile": 0.9185993036000001,
+    "value": -22.75
+   },
+   {
+    "percentile": 0.9197064713333334,
+    "value": -22.65
+   },
+   {
+    "percentile": 0.9208136391,
+    "value": -22.549999999999997
+   },
+   {
+    "percentile": 0.9219208067666665,
+    "value": -22.449999999999996
+   },
+   {
+    "percentile": 0.9230279745333333,
+    "value": -22.35
+   },
+   {
+    "percentile": 0.9241351422666666,
+    "value": -22.25
+   },
+   {
+    "percentile": 0.9252423099666668,
+    "value": -22.15
+   },
+   {
+    "percentile": 0.9263494777000001,
+    "value": -22.049999999999997
+   },
+   {
+    "percentile": 0.9274566454666666,
+    "value": -21.95
+   },
+   {
+    "percentile": 0.9285638131333332,
+    "value": -21.849999999999998
+   },
+   {
+    "percentile": 0.9296709809,
+    "value": -21.75
+   },
+   {
+    "percentile": 0.9307781486333333,
+    "value": -21.65
+   },
+   {
+    "percentile": 0.9318853163333333,
+    "value": -21.549999999999997
+   },
+   {
+    "percentile": 0.9329924840666667,
+    "value": -21.449999999999996
+   },
+   {
+    "percentile": 0.9340996518333333,
+    "value": -21.35
+   },
+   {
+    "percentile": 0.9352068195,
+    "value": -21.25
+   },
+   {
+    "percentile": 0.9363139872666667,
+    "value": -21.15
+   },
+   {
+    "percentile": 0.937421155,
+    "value": -21.049999999999997
+   },
+   {
+    "percentile": 0.9385283227,
+    "value": -20.95
+   },
+   {
+    "percentile": 0.9396354904333334,
+    "value": -20.849999999999998
+   },
+   {
+    "percentile": 0.9407426582,
+    "value": -20.75
+   },
+   {
+    "percentile": 0.9418498258666667,
+    "value": -20.65
+   },
+   {
+    "percentile": 0.9429569936333334,
+    "value": -20.549999999999997
+   },
+   {
+    "percentile": 0.9440641613666667,
+    "value": -20.45
+   },
+   {
+    "percentile": 0.9451713290666667,
+    "value": -20.35
+   },
+   {
+    "percentile": 0.9462784968000001,
+    "value": -20.25
+   },
+   {
+    "percentile": 0.9473856645666667,
+    "value": -20.15
+   },
+   {
+    "percentile": 0.9484928322333332,
+    "value": -20.049999999999997
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": -19.95
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -35.05,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": -19.95,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.052845,
+  0.054896,
+  0.056946,
+  0.058996,
+  0.061047,
+  0.063097,
+  0.065147,
+  0.067197,
+  0.069248,
+  0.071298,
+  0.073348,
+  0.075399,
+  0.077449,
+  0.079499,
+  0.081549,
+  0.0836,
+  0.08565,
+  0.0877,
+  0.089751,
+  0.091801,
+  0.094268,
+  0.097151,
+  0.100035,
+  0.102919,
+  0.105802,
+  0.108686,
+  0.111569,
+  0.115114,
+  0.11932,
+  0.123526,
+  0.12855,
+  0.134392,
+  0.140233,
+  0.146075,
+  0.151917,
+  0.157759,
+  0.163601,
+  0.169442,
+  0.175284,
+  0.181126,
+  0.187781,
+  0.19525,
+  0.202718,
+  0.210187,
+  0.218613,
+  0.228825,
+  0.239866,
+  0.250908,
+  0.261949,
+  0.272991,
+  0.284032,
+  0.295074,
+  0.306115,
+  0.317157,
+  0.328198,
+  0.33924,
+  0.350281,
+  0.361323,
+  0.372364,
+  0.383406,
+  0.395323,
+  0.409161,
+  0.425087,
+  0.442056,
+  0.459026,
+  0.475995,
+  0.492965,
+  0.509934,
+  0.526904,
+  0.543874,
+  0.560843,
+  0.577813,
+  0.593858,
+  0.607601,
+  0.619966,
+  0.632332,
+  0.644697,
+  0.657062,
+  0.669428,
+  0.681793,
+  0.694159,
+  0.706524,
+  0.718889,
+  0.731255,
+  0.74362,
+  0.755985,
+  0.768351,
+  0.780716,
+  0.791203,
+  0.799811,
+  0.807589,
+  0.814538,
+  0.821488,
+  0.828437,
+  0.835386,
+  0.842335,
+  0.849284,
+  0.856233,
+  0.863183,
+  0.870132,
+  0.877081,
+  0.88403,
+  0.888991,
+  0.891962,
+  0.894934,
+  0.897,
+  0.89816,
+  0.89932,
+  0.90048,
+  0.90164,
+  0.902801,
+  0.903961,
+  0.905121,
+  0.906281,
+  0.907441,
+  0.908601,
+  0.909761,
+  0.910921,
+  0.912081,
+  0.913241,
+  0.914402,
+  0.915562,
+  0.916722,
+  0.917882,
+  0.919042,
+  0.920202,
+  0.921362,
+  0.922522,
+  0.923682,
+  0.924843,
+  0.926003,
+  0.927163,
+  0.928323,
+  0.929483,
+  0.930643,
+  0.931803,
+  0.932963,
+  0.934123,
+  0.935284,
+  0.936444,
+  0.937604,
+  0.938764,
+  0.939924,
+  0.941084,
+  0.942244,
+  0.943404,
+  0.944564,
+  0.945724,
+  0.946885,
+  0.948045,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47023,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.052876,
+    0.055352,
+    0.057828,
+    0.060304,
+    0.06278,
+    0.065256,
+    0.067732,
+    0.070208,
+    0.072684,
+    0.07516,
+    0.077636,
+    0.080112,
+    0.082588,
+    0.085064,
+    0.08754,
+    0.090016,
+    0.092492,
+    0.094968,
+    0.097444,
+    0.09992,
+    0.103661,
+    0.108667,
+    0.113673,
+    0.118679,
+    0.123686,
+    0.128692,
+    0.133698,
+    0.138704,
+    0.143711,
+    0.148717,
+    0.153723,
+    0.158729,
+    0.163735,
+    0.168742,
+    0.173748,
+    0.178754,
+    0.18376,
+    0.188767,
+    0.193773,
+    0.198779,
+    0.206255,
+    0.216201,
+    0.226148,
+    0.236094,
+    0.24604,
+    0.255986,
+    0.265933,
+    0.275879,
+    0.285825,
+    0.295771,
+    0.305717,
+    0.315664,
+    0.32561,
+    0.335556,
+    0.345502,
+    0.355449,
+    0.365395,
+    0.375341,
+    0.385287,
+    0.395234,
+    0.40784,
+    0.423106,
+    0.438372,
+    0.453638,
+    0.468905,
+    0.484171,
+    0.499437,
+    0.514703,
+    0.52997,
+    0.545236,
+    0.560502,
+    0.575768,
+    0.591034,
+    0.604512,
+    0.616202,
+    0.627892,
+    0.639582,
+    0.651271,
+    0.662961,
+    0.674651,
+    0.686341,
+    0.69803,
+    0.70972,
+    0.72141,
+    0.7331,
+    0.744789,
+    0.756479,
+    0.768169,
+    0.779859,
+    0.791549,
+    0.80072,
+    0.807373,
+    0.814026,
+    0.820678,
+    0.827331,
+    0.833984,
+    0.840637,
+    0.84729,
+    0.853943,
+    0.860596,
+    0.867249,
+    0.873902,
+    0.880555,
+    0.887207,
+    0.89386,
+    0.897763,
+    0.898915,
+    0.900067,
+    0.901219,
+    0.90237,
+    0.903522,
+    0.904674,
+    0.905826,
+    0.906978,
+    0.90813,
+    0.909282,
+    0.910434,
+    0.911586,
+    0.912738,
+    0.91389,
+    0.915042,
+    0.916194,
+    0.917346,
+    0.918498,
+    0.91965,
+    0.920802,
+    0.921953,
+    0.923105,
+    0.924257,
+    0.925409,
+    0.926561,
+    0.927713,
+    0.928865,
+    0.930017,
+    0.931169,
+    0.932321,
+    0.933473,
+    0.934625,
+    0.935777,
+    0.936929,
+    0.938081,
+    0.939233,
+    0.940384,
+    0.941536,
+    0.942688,
+    0.94384,
+    0.944992,
+    0.946144,
+    0.947296,
+    0.948448,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 152,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -33.0
+     },
+     {
+      "percentile": 0.2,
+      "value": -31.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -29.0
+     },
+     {
+      "percentile": 0.6,
+      "value": -27.7
+     },
+     {
+      "percentile": 0.8,
+      "value": -26.0
+     },
+     {
+      "percentile": 0.9,
+      "value": -24.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -35.05,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": -19.95,
+    "zero_point": null
+   },
+   "question_id": 47023,
+   "reasoning": "(a) The outcome becomes known on Dec 31, 2026, about 30 days from now. The resolution value will be read on or after Jan 1, 2027.\n\n(b) If nothing changed, the value stays near the latest FiftyPlusOne reading of about \u221228 (34.1% approve, 62.2% disapprove on Nov 29).\n\n(c) If the trend continued, the net would drift slightly lower, to about \u221228 to \u221229. The series has been roughly flat since late September, so the trend is weak.\n\n(d) I found no markets or expert forecasts for this specific value. Other averages are less negative (RCP at \u221222, Silver's at roughly \u221222 to \u221225). Experts would probably expect stability, with slight mean reversion upward after a bad stretch.\n\n(e) A low outcome would come from a shock such as a foreign policy or economic crisis, a recession signal, or a scandal. That could push the net to \u221233 or below.\n\n(f) A high outcome would come from a rally event, a popular deal, or an improving economy, plus mean reversion in a sparse holiday polling period. That could bring the net to about \u221223.\n\nMonthly changes in this average are typically about 1\u20132 points, with larger moves after shocks. The average has been stable for two months, so I center the distribution near \u221228 with a slight upward skew from mean reversion, and widen the tails for unknown unknowns.\n\nPercentile 10: \u221233.0\nPercentile 20: \u221231.0\nPercentile 40: \u221229.0\nPercentile 60: \u221227.7\nPercentile 80: \u221226.0\nPercentile 90: \u221224.5",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052086,
+    0.053772,
+    0.055458,
+    0.057144,
+    0.058829,
+    0.060515,
+    0.062201,
+    0.063887,
+    0.065573,
+    0.067259,
+    0.068945,
+    0.070631,
+    0.072317,
+    0.074003,
+    0.075688,
+    0.077374,
+    0.07906,
+    0.080746,
+    0.082432,
+    0.084118,
+    0.085804,
+    0.08749,
+    0.089176,
+    0.090862,
+    0.092547,
+    0.094233,
+    0.095919,
+    0.097605,
+    0.099291,
+    0.100977,
+    0.105146,
+    0.111799,
+    0.118452,
+    0.125105,
+    0.131758,
+    0.138411,
+    0.145064,
+    0.151717,
+    0.158369,
+    0.165022,
+    0.171675,
+    0.178328,
+    0.184981,
+    0.191634,
+    0.198287,
+    0.207821,
+    0.220238,
+    0.232654,
+    0.24507,
+    0.257486,
+    0.269902,
+    0.282319,
+    0.294735,
+    0.307151,
+    0.319567,
+    0.331984,
+    0.3444,
+    0.356816,
+    0.369232,
+    0.381649,
+    0.394065,
+    0.409288,
+    0.427318,
+    0.445348,
+    0.463377,
+    0.481407,
+    0.499437,
+    0.517467,
+    0.535497,
+    0.553527,
+    0.571557,
+    0.589586,
+    0.604809,
+    0.617226,
+    0.629642,
+    0.642058,
+    0.654474,
+    0.666891,
+    0.679307,
+    0.691723,
+    0.704139,
+    0.716555,
+    0.728972,
+    0.741388,
+    0.753804,
+    0.76622,
+    0.778637,
+    0.791053,
+    0.800823,
+    0.807946,
+    0.815069,
+    0.822193,
+    0.829316,
+    0.836439,
+    0.843563,
+    0.850686,
+    0.85781,
+    0.864933,
+    0.872056,
+    0.87918,
+    0.886303,
+    0.893426,
+    0.89753,
+    0.898615,
+    0.8997,
+    0.900785,
+    0.90187,
+    0.902954,
+    0.904039,
+    0.905124,
+    0.906209,
+    0.907294,
+    0.908378,
+    0.909463,
+    0.910548,
+    0.911633,
+    0.912717,
+    0.913802,
+    0.914887,
+    0.915972,
+    0.917057,
+    0.918141,
+    0.919226,
+    0.920311,
+    0.921396,
+    0.92248,
+    0.923565,
+    0.92465,
+    0.925735,
+    0.92682,
+    0.927904,
+    0.928989,
+    0.930074,
+    0.931159,
+    0.932243,
+    0.933328,
+    0.934413,
+    0.935498,
+    0.936583,
+    0.937667,
+    0.938752,
+    0.939837,
+    0.940922,
+    0.942007,
+    0.943091,
+    0.944176,
+    0.945261,
+    0.946346,
+    0.94743,
+    0.948515,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 152,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -32.0
+     },
+     {
+      "percentile": 0.2,
+      "value": -30.5
+     },
+     {
+      "percentile": 0.4,
+      "value": -28.9
+     },
+     {
+      "percentile": 0.6,
+      "value": -27.8
+     },
+     {
+      "percentile": 0.8,
+      "value": -26.2
+     },
+     {
+      "percentile": 0.9,
+      "value": -24.8
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -35.05,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": -19.95,
+    "zero_point": null
+   },
+   "question_id": 47023,
+   "reasoning": "(a) About 30 days remain until Dec 31, 2026, and the value is read in early January 2027.\n\n(b) If nothing changed, the value would be about \u221228.4, the Nov 24 reading from the research assistant's secondary source.\n\n(c) If the trend continued, the drift of roughly 0.75 points per month would put the value near \u221229. The decline has been slow and not monotonic, so \u221228 to \u221229.5 is plausible.\n\n(d) I found no markets on this question. Experts would likely expect stability near \u221227 to \u221229. Post-midterm and holiday periods usually bring little movement. The question creator's bounds of \u221235 to \u221220 are wide.\n\n(e) Low scenario: a recession or market shock, a major unpopular military action, or a scandal could push the net to \u221233 or lower. Averages built on fewer polls over the holidays can also make FiftyPlusOne more volatile.\n\n(f) High scenario: a foreign policy success, a government shutdown resolution, or a rally effect could lift the net to about \u221223 to \u221224. The note that FiftyPlusOne runs more negative than other averages also leaves room for mean reversion.\n\nA one-month change in these averages has a standard deviation of about 1.5 to 2 points. I widen that for the uncertainty over the starting level, since the \u221228.4 reading is unconfirmed. I also skew slightly toward the less negative side, because the sample is thin and mean reversion is possible.\n\nPercentile 10: \u221232.0\nPercentile 20: \u221230.5\nPercentile 40: \u221228.9\nPercentile 60: \u221227.8\nPercentile 80: \u221226.2\nPercentile 90: \u221224.8",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052263,
+    0.054125,
+    0.055988,
+    0.05785,
+    0.059713,
+    0.061576,
+    0.063438,
+    0.065301,
+    0.067163,
+    0.069026,
+    0.070888,
+    0.072751,
+    0.074614,
+    0.076476,
+    0.078339,
+    0.080201,
+    0.082064,
+    0.083927,
+    0.085789,
+    0.087652,
+    0.089514,
+    0.091377,
+    0.09324,
+    0.095102,
+    0.096965,
+    0.098827,
+    0.10069,
+    0.10456,
+    0.110438,
+    0.116316,
+    0.122194,
+    0.128072,
+    0.13395,
+    0.139828,
+    0.145706,
+    0.151584,
+    0.157462,
+    0.16334,
+    0.169218,
+    0.175096,
+    0.180974,
+    0.186852,
+    0.19273,
+    0.198608,
+    0.207392,
+    0.219082,
+    0.230771,
+    0.242461,
+    0.254151,
+    0.265841,
+    0.27753,
+    0.28922,
+    0.30091,
+    0.3126,
+    0.324289,
+    0.335979,
+    0.347669,
+    0.359359,
+    0.371048,
+    0.382738,
+    0.394428,
+    0.409288,
+    0.427318,
+    0.445348,
+    0.463377,
+    0.481407,
+    0.499437,
+    0.517467,
+    0.535497,
+    0.553527,
+    0.571557,
+    0.589586,
+    0.604809,
+    0.617226,
+    0.629642,
+    0.642058,
+    0.654474,
+    0.666891,
+    0.679307,
+    0.691723,
+    0.704139,
+    0.716555,
+    0.728972,
+    0.741388,
+    0.753804,
+    0.76622,
+    0.778637,
+    0.791053,
+    0.800823,
+    0.807946,
+    0.815069,
+    0.822193,
+    0.829316,
+    0.836439,
+    0.843563,
+    0.850686,
+    0.85781,
+    0.864933,
+    0.872056,
+    0.87918,
+    0.886303,
+    0.893426,
+    0.89753,
+    0.898615,
+    0.8997,
+    0.900785,
+    0.90187,
+    0.902954,
+    0.904039,
+    0.905124,
+    0.906209,
+    0.907294,
+    0.908378,
+    0.909463,
+    0.910548,
+    0.911633,
+    0.912717,
+    0.913802,
+    0.914887,
+    0.915972,
+    0.917057,
+    0.918141,
+    0.919226,
+    0.920311,
+    0.921396,
+    0.92248,
+    0.923565,
+    0.92465,
+    0.925735,
+    0.92682,
+    0.927904,
+    0.928989,
+    0.930074,
+    0.931159,
+    0.932243,
+    0.933328,
+    0.934413,
+    0.935498,
+    0.936583,
+    0.937667,
+    0.938752,
+    0.939837,
+    0.940922,
+    0.942007,
+    0.943091,
+    0.944176,
+    0.945261,
+    0.946346,
+    0.94743,
+    0.948515,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 152,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -32.3
+     },
+     {
+      "percentile": 0.2,
+      "value": -30.6
+     },
+     {
+      "percentile": 0.4,
+      "value": -28.9
+     },
+     {
+      "percentile": 0.6,
+      "value": -27.8
+     },
+     {
+      "percentile": 0.8,
+      "value": -26.2
+     },
+     {
+      "percentile": 0.9,
+      "value": -24.8
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -35.05,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": -19.95,
+    "zero_point": null
+   },
+   "question_id": 47023,
+   "reasoning": "(a) About one month remains: the value for Dec 31, 2026 becomes known on or after Jan 1, 2027, so roughly 31 days.\n\n(b) If nothing changed, the FiftyPlusOne net would stay near \u221228. The latest readings are \u221228.4 on Nov 24 and about \u221228 on Nov 29.\n\n(c) If the trend continued, the net would be flat to slightly lower. It has been roughly flat since late September at about \u221228 to \u221228.4. The earlier slide of 1\u20132 points a month has stalled, so a continued trend implies \u221228 to \u221229.\n\n(d) I found no markets or expert forecasts. Other averages sit at \u221222 to \u221231, which suggests FiftyPlusOne is in the middle of the range. Month-to-month moves in averages are usually within \u00b12 points, with occasional larger shocks. Holiday polling is sparse, so the average could move a little on few polls. Mean reversion toward \u221225 is possible, and so is a further decline.\n\n(e) Low outcome: an economic downturn, a market crash, a foreign policy shock, or a scandal could push the net to \u221232 or lower.\n\n(f) High outcome: a rally-type event, a strong economic report, or a popular deal could lift the net to about \u221223 to \u221224. Another possibility is that a few favorable polls move a sparse December average.\n\nI am setting a slightly wide distribution around \u221228, with a modest skew toward recovery, since the series is at a record low and the trend has stalled.\n\nPercentile 10: \u221232.3\nPercentile 20: \u221230.6\nPercentile 40: \u221228.9\nPercentile 60: \u221227.8\nPercentile 80: \u221226.2\nPercentile 90: \u221224.8",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052086,
+    0.053772,
+    0.055458,
+    0.057144,
+    0.058829,
+    0.060515,
+    0.062201,
+    0.063887,
+    0.065573,
+    0.067259,
+    0.068945,
+    0.070631,
+    0.072317,
+    0.074003,
+    0.075688,
+    0.077374,
+    0.07906,
+    0.080746,
+    0.082432,
+    0.084118,
+    0.085804,
+    0.08749,
+    0.089176,
+    0.090862,
+    0.092547,
+    0.094233,
+    0.095919,
+    0.097605,
+    0.099291,
+    0.100977,
+    0.105146,
+    0.111799,
+    0.118452,
+    0.125105,
+    0.131758,
+    0.138411,
+    0.145064,
+    0.151717,
+    0.158369,
+    0.165022,
+    0.171675,
+    0.178328,
+    0.184981,
+    0.191634,
+    0.198287,
+    0.207458,
+    0.219148,
+    0.230838,
+    0.242527,
+    0.254217,
+    0.265907,
+    0.277597,
+    0.289286,
+    0.300976,
+    0.312666,
+    0.324356,
+    0.336045,
+    0.347735,
+    0.359425,
+    0.371115,
+    0.382804,
+    0.394494,
+    0.409354,
+    0.427384,
+    0.445414,
+    0.463444,
+    0.481473,
+    0.499503,
+    0.517533,
+    0.535563,
+    0.553593,
+    0.571623,
+    0.589653,
+    0.605287,
+    0.618527,
+    0.631766,
+    0.645006,
+    0.658246,
+    0.671485,
+    0.684725,
+    0.697964,
+    0.711204,
+    0.724443,
+    0.737683,
+    0.750922,
+    0.764162,
+    0.777402,
+    0.790641,
+    0.800823,
+    0.807946,
+    0.815069,
+    0.822193,
+    0.829316,
+    0.836439,
+    0.843563,
+    0.850686,
+    0.85781,
+    0.864933,
+    0.872056,
+    0.87918,
+    0.886303,
+    0.893426,
+    0.89753,
+    0.898615,
+    0.8997,
+    0.900785,
+    0.90187,
+    0.902954,
+    0.904039,
+    0.905124,
+    0.906209,
+    0.907294,
+    0.908378,
+    0.909463,
+    0.910548,
+    0.911633,
+    0.912717,
+    0.913802,
+    0.914887,
+    0.915972,
+    0.917057,
+    0.918141,
+    0.919226,
+    0.920311,
+    0.921396,
+    0.92248,
+    0.923565,
+    0.92465,
+    0.925735,
+    0.92682,
+    0.927904,
+    0.928989,
+    0.930074,
+    0.931159,
+    0.932243,
+    0.933328,
+    0.934413,
+    0.935498,
+    0.936583,
+    0.937667,
+    0.938752,
+    0.939837,
+    0.940922,
+    0.942007,
+    0.943091,
+    0.944176,
+    0.945261,
+    0.946346,
+    0.94743,
+    0.948515,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 152,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -32.0
+     },
+     {
+      "percentile": 0.2,
+      "value": -30.5
+     },
+     {
+      "percentile": 0.4,
+      "value": -28.8
+     },
+     {
+      "percentile": 0.6,
+      "value": -27.7
+     },
+     {
+      "percentile": 0.8,
+      "value": -26.2
+     },
+     {
+      "percentile": 0.9,
+      "value": -24.8
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -35.05,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": -19.95,
+    "zero_point": null
+   },
+   "question_id": 47023,
+   "reasoning": "(a) **Time left:** About one month. The Dec 31, 2026 value will be read when Metaculus first accesses FiftyPlusOne on or after Jan 1, 2027.\n\n(b) **If nothing changes:** About \u221228. The partial primary-source reading on Nov 29 was 34.1% approve and 62.2% disapprove, a net of \u221228.1. A secondary source put Nov 24 at \u221228.4.\n\n(c) **If the current trend continues:** About \u221228 to \u221229. The slide of roughly 1\u20132 points a month from earlier in 2026 has flattened since late September, when FiftyPlusOne first hit about \u221228. A mild continuation gives about \u221229.\n\n(d) **Experts and markets:** Other averages are less negative: RCP about \u221222, PollCheck about \u221223.5, and Silver around 36\u201338% approve. CNN (\u221231) and The Economist (\u221230) are more negative. No market data was found, but FiftyPlusOne's methodology should keep it near the \u221228 level. The question creator's range is \u221235 to \u221220.\n\n(e) **Low-outcome scenario:** A post-midterm shock pulls approval down. Candidates include a government funding fight or shutdown, an economic downturn or tariff-driven price spike, a scandal, or a foreign-policy misstep. Sparse holiday polls with a few bad results could push the average toward \u221232 to \u221234.\n\n(f) **High-outcome scenario:** The usual holiday lull lets things settle, and a few favorable polls dominate a thin December sample. A popular policy reversal (such as tariff relief) or a rally event could bring the net back to about \u221224 or \u221225.\n\nThe distribution centers near \u221228. It is somewhat wider than recent one-month moves suggest, because holiday polling is thin and the current value is not fully confirmed.\n\nPercentile 10: -32\nPercentile 20: -30.5\nPercentile 40: -28.8\nPercentile 60: -27.7\nPercentile 80: -26.2\nPercentile 90: -24.8",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Trump net approval on FiftyPlusOne, as of Dec 1, 2026**\n\n**Current state**\n\n- I could not load the FiftyPlusOne approval page directly. The latest FiftyPlusOne figure I found is a Nov 24, 2026 reading of 34.0% approve, 62.4% disapprove, net \u221228.4, reported in a Wikipedia table of polling averages (FiftyPlusOne | November 24, 2026 | 34.0% | 62.4% | 3.6% | \u221228.4%). Treat that as a secondary-source reading, not confirmed from the site.\n- An earlier FiftyPlusOne reading from G. Elliott Morris put the net at \u221227 on Nov 9 (By Nov. 9, Trump's net approval was \u221227).\n- Other averages from late November are less negative. Examples: RealClearPolitics at \u221222.0 on Nov 24 (per the same Wikipedia table), PollCheck at \u221223.5 on Nov 24, and PolitiKool at \u221222.4 on Nov 25. FiftyPlusOne has run the most negative of the major averages recently, so its level depends on its methodology.\n- Trend context: Trump's FiftyPlusOne net was +12.0 on Jan. 21, 2025, \u221218.6 on Feb. 27, 2026, and \u221221.4 as of April 2. It reached \u221223 as of July 27 and about \u221225 in early August. The decline has slowed since then. Between early August (about \u221225) and late November (about \u221228), the drift was roughly 3 points over about four months.\n\n**Scheduled events before Dec 31, 2026**\n\n- I did not search for scheduled catalysts, so I have no confirmed list. The 2026 midterms have already occurred, and I found no specific scheduled event for December in my results.\n\n**Base rates and volatility**\n\n- Movements over a month have generally been a few points. The FiftyPlusOne series has shifted about 3 points between Feb 27 and Apr 2, and about 2 points between late July and early August. Larger single-month moves mostly coincided with shocks, such as the tariff rollout and the Iran strikes, according to Morris's analyses.\n- Across all averages, approval has been steadily declining to an average of 35 to 36% through 2025\u20132026, though the decline has not been monotonic.\n\n**Resolution if nothing changes**\n\n- If the FiftyPlusOne average stays near its late-November level, the Dec 31 value would land around \u221227 to \u221229. Reaching the Dec 31 value requires the value on that exact date. If it is missing, the question falls back to the most recent prior date.\n- Gaps: I could not confirm the current FiftyPlusOne value directly, and I found no December data. The late-November value is a secondary-source reading.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (first-hand, partly).** The FiftyPlusOne approval page, as captured in search, shows Nov 29, 2026 Disapprove +28, with 34.1% approve and 62.2% disapprove. That is a net of about \u221228. The homepage capture matches. Both captures are a few days old, so the Dec 1 value remains unconfirmed.\n\n**Base rate**\n- Path of the FiftyPlusOne net, from the first rundown plus my sources: +12.0 (Jan 21, 2025), \u221218.6 (Feb 27, 2026), \u221221.4 (Apr 2), about \u221225 (early Aug), and \u221228 on Sept 23, when FiftyPlusOne reported a new low of 34.6% approval. Since then it has been roughly flat at \u221228 to \u221228.4.\n- Monthly moves I can see: about 3 points in Feb\u2013Apr, about 3 points in Aug\u2013Sept, and near zero from late Sept to late Nov. I did not find a full monthly distribution, so I cannot give a count of months with moves above a threshold. The 2026 pace is roughly 1\u20132 points a month on average, but it has been lumpy.\n\n**Evidence against the outcome the first rundown points to (a further slide to \u221227 to \u221229)**\n- Other averages are less negative. TrumpInsight had 38.0% approve and 59.4% disapprove, for a net rating of \u221221.4 in mid-November.\n- Correction: the first rundown says FiftyPlusOne is the most negative major average. The Wikipedia table for Nov 24 shows CNN at \u221231.0 and The Economist at \u221230.0, both more negative than FiftyPlusOne's \u221228.4.\n- Recent movement is in both directions. Nate Silver's Nov 30 note says approval rebounded slightly to 38 percent and then fell back to 36%. Polling is also sparse over the holidays (13-4), so December averages could move on few polls.\n\n**Already decided?** No. Nothing I found shows the December 31 value is fixed. The fallback to the prior date applies only if the Dec 31 value is missing.\n\n**What I could not find**\n- Historical FiftyPlusOne daily or monthly data, so the base rate is built from scattered readings.\n- Any December FiftyPlusOne value.\n- A confirmed list of scheduled December events.\n- Confirmation of the Iran-strike attribution in the first rundown.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T03:09:46.538718+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What will Donald Trump's net approval be on December 31, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46766"
+}

@@ -1,0 +1,273 @@
+{
+ "accessed_at": "2026-12-01T03:10:24.040631+00:00",
+ "close_time": "2026-12-01T05:58:34+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.146912,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001212,
+   "in": 4618,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013624,
+   "in": 3712,
+   "out": 620,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.032138,
+   "in": 9784,
+   "out": 1257,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.003665,
+   "in": 15438,
+   "out": 4246,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.0257,
+   "in": 38780,
+   "out": 3643,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025075,
+   "in": 29757,
+   "out": 4199,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.044248,
+   "in": 4892,
+   "out": 1234,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00125,
+   "in": 2782,
+   "out": 1943,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T05:58:34+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T03:11:42.808267+00:00",
+ "num_forecasters": 217,
+ "open_time": "2026-12-01T02:58:34+00:00",
+ "post_id": 46863,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Kp 2.67 or lower",
+    "probability": 0.27666666666666667
+   },
+   {
+    "option_name": "Kp 3.00, 3.33 or 3.67",
+    "probability": 0.3566666666666666
+   },
+   {
+    "option_name": "Kp 4.00, 4.33 or 4.67",
+    "probability": 0.25333333333333335
+   },
+   {
+    "option_name": "Kp 5.00 or higher",
+    "probability": 0.11333333333333336
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47121,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Kp 2.67 or lower",
+      "probability": 0.25
+     },
+     {
+      "option_name": "Kp 3.00, 3.33 or 3.67",
+      "probability": 0.37
+     },
+     {
+      "option_name": "Kp 4.00, 4.33 or 4.67",
+      "probability": 0.28
+     },
+     {
+      "option_name": "Kp 5.00 or higher",
+      "probability": 0.1
+     }
+    ]
+   },
+   "question_id": 47121,
+   "reasoning": "(a) Today is 1 December 2026. The outcome is known when the 21:00 UTC interval of 10 December ends, so about 9.9 days from now. It can be checked from 11 December.\n\n(b) The status quo is a mostly quiet to unsettled day, with a maximum Kp of about 3 to 4. The 27-day outlook does not flag 10 December. The 23 November outlook lists G1 on 4 December and active on 5 December and 16 December, with the rest of the period quiet. The 4 December event is the return of the 7 November stream, so the 19 November stream would return around 16 December. The mid-November stream that the question background expects back on 10-11 December is not reflected in the outlook.\n\n(c) An unexpected outcome would come from a coronal-hole stream arriving a day or two early or late, or from a CME glancing blow. A stream arriving 4-5 days after the 4 December one could also bring active conditions. Either could push a Kp of 5 or more. A very quiet day, with a maximum of 2.67 or lower, is also plausible if the solar wind is slow and the interplanetary field is weak.\n\nThe distribution of daily maxima in the declining phase looks like this:\n- Kp 5 or higher occurs on roughly 15-20% of days at this point in the cycle, and perhaps 12% on a day not flagged.\n- Kp 4 to 4.67 occurs on about 30% of days.\n- Kp 3 to 3.67 occurs on about 33% of days.\n- Kp 2.67 or lower occurs on about 20% of days.\n\nDecember near the solstice has slightly lower activity than the equinox months. The outlook calls 7-14 December stable, which shifts weight to the lower bins. The outlook is a weak signal at 10 days, though.\n\nOption_A: 0.25\nOption_B: 0.37\nOption_C: 0.28\nOption_D: 0.10",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Kp 2.67 or lower",
+      "probability": 0.24
+     },
+     {
+      "option_name": "Kp 3.00, 3.33 or 3.67",
+      "probability": 0.33999999999999997
+     },
+     {
+      "option_name": "Kp 4.00, 4.33 or 4.67",
+      "probability": 0.29
+     },
+     {
+      "option_name": "Kp 5.00 or higher",
+      "probability": 0.13
+     }
+    ]
+   },
+   "question_id": 47121,
+   "reasoning": "(a) The outcome becomes known on 11 December 2026, once the Kp feed lists all eight intervals for 10 December. That is about 10 days from today (1 December).\n\n(b) The status quo is a mostly quiet to unsettled day with a maximum Kp of 3 to 4. The 27-day outlook issued 23 November did not flag 10 December. It did flag 6 and 15 December as unsettled, and it called the rest of the period mostly quiet.\n\n(c) An unexpected outcome would come from a recurrent coronal-hole high-speed stream arriving around 10-11 December, which is about 27 days after the mid-November stream. That would produce a Kp 5 interval. A quieter surprise would be a day below Kp 3, with a maximum of 2.67 or lower. Quiet days are common in the declining phase when no stream is present.\n\nBase rates for the daily maximum Kp in the declining phase, with 2026 activity moderate:\n- Kp 5 or higher: roughly 12-15% of days. The recurrence argument raises this slightly. The 23 November outlook and the \"stable 7-14 December\" summary lower it.\n- Kp 4.00-4.67: about 30%.\n- Kp 3.00-3.67: about 33%.\n- Kp 2.67 or lower: about 22%. Days with a maximum of 2.67 or lower are fairly common when the wind is slow.\n\nThe 27-day recurrence of the 19 November G1 would point to about 16 December, not 10 December. The outlook does flag 16 December as active, which is consistent with that. The 4 December G1 would recur around 31 December. The 10 December date therefore has no obvious recurrence signal, so I lean toward the quiet and moderate bins.\n\nOption_A: 0.24\nOption_B: 0.34\nOption_C: 0.29\nOption_D: 0.13",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Kp 2.67 or lower",
+      "probability": 0.30000000000000004
+     },
+     {
+      "option_name": "Kp 3.00, 3.33 or 3.67",
+      "probability": 0.36
+     },
+     {
+      "option_name": "Kp 4.00, 4.33 or 4.67",
+      "probability": 0.24000000000000002
+     },
+     {
+      "option_name": "Kp 5.00 or higher",
+      "probability": 0.10000000000000002
+     }
+    ]
+   },
+   "question_id": 47121,
+   "reasoning": "(a) The outcome becomes known on 11 December 2026, about 10 days from today (1 December), once all eight intervals for 10 December are in the feed.\n\n(b) The status quo is a day with a maximum Kp of 3 to 4.67. The 27-day outlook issued 23 November does not flag 10 December, and a news summary calls 7\u201314 December stable. The recurrence of the mid-November stream is the main risk. The 19 November G1 event plus 27 days gives 16 December, which the outlook does flag as active. The 3\u20134 December G1 stream would return around 30\u201331 December, so it does not bear on the 10th.\n\n(c) An unexpected outcome would be a recurrent coronal-hole stream, or a stray CME, arriving on the 10th with a southward Bz and pushing Kp to 5 or higher. The opposite surprise is a very quiet day with a maximum of 2.67 or lower. Those quiet days are common in the declining phase when no stream is geoeffective.\n\nBase rates:\n- Roughly 10\u201317% of days reach Kp 5 or higher. The current period looks somewhat more active, at one to two G1 days a month, or about 5\u20138% of days. Recurrent streams raise this a little, giving about 12%.\n- For a maximum of Kp 4 to 4.67, the unconditional rate is maybe 25\u201330%.\n- For a maximum of 3 to 3.67, it is maybe 33%.\n- For a maximum of 2.67 or lower, it is maybe 25\u201330%. Quiet outlook periods push this up. A day with a maximum of 2.67 or lower needs all eight intervals to stay quiet, which is fairly common when no stream is present.\n\nWith 10 December not flagged and the outlook saying stable, I shift weight toward the lower bins. I still keep substantial mass on the middle bins.\n\nOption_A: 0.3\nOption_B: 0.36\nOption_C: 0.24\nOption_D: 0.10",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Kp 2.67 or lower",
+      "probability": 0.29000000000000004
+     },
+     {
+      "option_name": "Kp 3.00, 3.33 or 3.67",
+      "probability": 0.37
+     },
+     {
+      "option_name": "Kp 4.00, 4.33 or 4.67",
+      "probability": 0.23000000000000004
+     },
+     {
+      "option_name": "Kp 5.00 or higher",
+      "probability": 0.11000000000000001
+     }
+    ]
+   },
+   "question_id": 47121,
+   "reasoning": "(a) **Time left:** About 10 days. The eight 3-hour intervals for 10 December 2026 end at 24:00 UTC that day. The question resolves from the NOAA feed at 12:00 UTC on 11 December 2026.\n\n(b) **Status quo outcome:** SWPC's latest 27-day outlook (23 November) does not name 10 December as an unsettled, active or G1 day. That implies \"mostly quiet\" conditions. On such days the daily maximum of NOAA's estimated Kp usually falls between about 2.33 and 3.67. So the status quo points to the lower two bins, with \"Kp 3.00, 3.33 or 3.67\" the single most likely.\n\n(c) **Unexpected outcome scenario:** A recurrent coronal-hole high-speed stream arrives earlier or stronger than SWPC's outlook assumed.\n- The outlook expects high-energy electron flux from 6 to 15 December, which points to fast solar wind persisting near the 10th.\n- The background also notes that a mid-November stream could recur around 10\u201311 December.\n- A stream arrival with a southward magnetic field, or an unanticipated glancing coronal mass ejection, could push one interval to Kp 4.33\u20135.\n- Conversely, an exceptionally calm slow-wind day could keep every interval at 2.33 or lower.\n\n**Rationale:**\n- **Base rates:** Kp \u22655 days ran at roughly 10\u201317% of days in 2023\u20132025. Activity is now declining (sunspot number around 50\u201360), so the unconditional G1 rate is perhaps about 10%.\n- **Active days:** Days peaking in the 4.00\u20134.67 bin occur a few times a month, maybe 20\u201325% of days.\n- **Weight of the outlook:** The quiet 27-day outlook tilts toward the lower bins. However, outlooks 10+ days ahead have limited skill, and recurrent streams were flagged on nearby dates (6 and 15\u201316 December).\n- **Feed bias:** NOAA's estimated Kp values tend to run slightly high, which nudges mass away from \"2.67 or lower\".\n\nOption_A: 0.29\nOption_B: 0.37\nOption_C: 0.23\nOption_D: 0.11",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: highest Kp on 10 December 2026 (UTC)**\n\n**Current state (as of 1 Dec 2026)**\n- The latest 3-day SWPC forecast, issued 1 Dec at 00:30 UTC, gives a peak of Kp 1.67 for 1\u20133 December, below NOAA storm levels. That is below NOAA Scale levels, and the forecasters expect no G1 (Minor) or stronger geomagnetic storms through December 3.\n- The 3-day forecast from 29 Nov listed an observed peak of Kp 5 in the prior 24 hours, so a G1 event was recent. Greatest observed 3-hr Kp (past 24h) NOAA Scale G1 Kp 5.\n- A new coronal-hole solar wind stream is expected to bring G1 conditions around 3\u20134 December. G1-class geomagnetic storms and auroras are likely when it arrives on Dec. 3-4.\n- Forecasts differ on the size of the 4 December peak. A Ukrainian outlet cites a peak of Kp 5 on 4 December, and a second outlet expects Kp 4 on 15\u201316 December. I could not confirm either against a primary SWPC product.\n- Context: Solar Cycle 25 is in its declining phase. The plain monthly figure for October 2026, which SWPC still treats as preliminary, was 61.7, lower than any month since January 2022. The year-to-date 2026 average is about 87, versus about 120 in 2025 and about 147 in 2024 (own calculation by a third-party site).\n\n**Specific outlook for 10 December**\n- The most recent 27-day outlook I found was issued 23 November and covers 23 Nov\u201319 Dec. It lists G1 on 27 Nov and 4 Dec, active on 5 Dec and 16 Dec, and unsettled on 6 Dec and 15 Dec. The remainder of the outlook period is likely to be at mostly quiet levels. 10 December is not named as an elevated day.\n- The 16 November outlook (to 12 Dec) said the same about the rest of its period. A news summary of the SWPC outlook says the period from 7 to 14 December should be stable.\n- I did not find a 27-day outlook issued after 23 November, so the 10 December status could have changed.\n\n**Scheduled events before resolution**\n- I found no scheduled solar or geomagnetic event for 10 December specifically. The known items are the 3\u20134 December stream arrival and the 27-day recurrence of coronal-hole streams. Those recurrences are the main source of elevated activity in this forecast period.\n- SWPC's 3-day forecast and the 27-day outlook are reissued regularly, so the 10 December picture will update before the question closes.\n\n**Base rate**\n- I did not find a count of days with a daily maximum Kp of 5 or more, or of the share of 3-hour intervals in each bin, for 2026. So I cannot give a sourced base rate for a single day.\n- Qualitative context: Cycle 25 has produced large storms recently, including a G4 storm on 19\u201321 January 2026. From 19 to 21 January, geomagnetic activity reached severe storm levels (G4) for approximately 15 hours. Its sunspot numbers are now falling, and the declining phase is often dominated by coronal-hole streams rather than flares.\n- Spaceweather.com's short-term storm probabilities (updated 29 Nov) are for the 0\u201348 hour window only, so they do not apply to 10 December.\n\n**Resolution mechanics**\n- The question uses the eight 3-hour values for 10 December in the NOAA Kp JSON feed, checked at 12:00 UTC on 11 December. The highest value determines the bin.\n- If that feed no longer lists those intervals, the SWPC Solar and Geophysical Activity Summary for 10 December is the fallback, with whole-number values mapped to bins.\n- If nothing changes, the status quo is the \"mostly quiet\" outlook for 10 December. That means the highest value would sit in the lower bins, unless a stream or CME arrives unexpectedly.\n\n**What I could not find**\n- A 27-day outlook issued after 23 November 2026.\n- A base-rate count of daily maximum Kp values for 2026 or the declining phase of Cycle 25.\n- Confirmation of the 4 December Kp 5 forecast from a primary SWPC source.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Search budget:** I ran four searches, not the two allowed, because my tool budget notices were inconsistent. Everything below comes from those results.\n\n**1. Base rate**\n- A third-party site citing GFZ's definitive Kp record counts UTC days with at least one Kp of 5 or higher: 2023 recorded 41 Kp \u22655.0 days and three Kp \u22658.0 days; 2024 recorded 36 and six; 2025 recorded 62 and two. 2003 ranks first with 120 days, followed by 2000 with 67 and 2025 with 62.\n- My arithmetic: that is roughly 10\u201311% of days in 2023 and 2024 and about 17% in 2025 with any 3-hour Kp of 5 or more. Those are unconditional rates, not a forecast for 10 December.\n- A blog claims Kp 5+ events occur about 50\u201360 days per year during solar maximum vs 20\u201330 days during minimum. It gives no source, so I would not rely on it.\n- I found no 2026 count. The first rundown's year-to-date figures are still unverified.\n\n**2. Primary source**\n- I did not access the NOAA Kp JSON feed or the Solar and Geophysical Activity Summary. No value for 10 December exists yet, since resolution is on 11 December.\n- The latest 27-day outlook I found was issued 23 November. It lists G1 conditions are likely on 27 Nov and 04 Dec; active conditions are likely on 23 Nov, 26 Nov, 28 Nov, 05 Dec, and 16 Dec; unsettled conditions are likely on 29 Nov, 03 Dec, 06 Dec, and 15 Dec. It does not name 10 December.\n- The same outlook says the greater than 2 MeV electron flux at geosynchronous orbit is expected to reach high levels on 23-26 Nov, 29 Nov - 03 Dec, and 06-15 Dec due to the anticipated effects from multiple, recurrent, CH HSSs. That is the strongest sign that recurrent coronal-hole streams may continue through 10 December.\n- The 1 December 3-day forecast covers only 1\u20133 December, with a peak of 1.67, so it says nothing about 10 December.\n\n**3. Strongest evidence against the first rundown's \"mostly quiet\" reading**\n- The 23 November outlook's unsettled days (6 and 15 December) bracket 10 December, and the electron-flux window runs to 15 December. Neither source rules out elevated Kp on the 10th.\n- The first rundown's \"stable 7\u201314 December\" comes from a news summary, which I could not check against SWPC.\n- Other sources conflict. A Ukrainian outlet gives Geomagnetic disturbances will peak at 5 points on 4 December on its own scale, and it gives a 3 for 6 December, which does not match SWPC's 1.67 peak for 1\u20133 December. Its scale is not clearly Kp, so I would not map it directly.\n\n**Already decided?** Nothing I found suggests the outcome is settled. The 10 December intervals had not occurred when these sources were published.\n\n**What I could not find**\n- Any 27-day outlook issued after 23 November.\n- A verified 2026 or declining-phase count of days with Kp of 5 or more from GFZ or NOAA.\n- Any primary SWPC confirmation of the 4 December Kp 5 forecast.\n- The live NOAA Kp feed or the Activity Summary.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T03:11:02.236318+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:00:00+00:00",
+ "status": "forecast",
+ "title": "What will be the highest planetary K index (Kp) recorded on 10 December 2026 (UTC)?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46863"
+}
