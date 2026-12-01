@@ -1,0 +1,2153 @@
+{
+ "accessed_at": "2026-12-01T10:01:56.286761+00:00",
+ "close_time": "2026-12-01T12:47:13+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.1542,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001166,
+   "in": 4162,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014792,
+   "in": 3916,
+   "out": 696,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.032864,
+   "in": 9542,
+   "out": 1378,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.002719,
+   "in": 18454,
+   "out": 1743,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025519,
+   "in": 37418,
+   "out": 3554,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.036916,
+   "in": 53378,
+   "out": 3156,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.039264,
+   "in": 4771,
+   "out": 1009,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00096,
+   "in": 2392,
+   "out": 1442,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T12:47:13+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T10:03:10.091692+00:00",
+ "num_forecasters": 251,
+ "open_time": "2026-12-01T09:47:13+00:00",
+ "post_id": 46882,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 0.002
+   },
+   {
+    "percentile": 0.05258806233333333,
+    "value": 0.0022400000000000002
+   },
+   {
+    "percentile": 0.054776124700000005,
+    "value": 0.00248
+   },
+   {
+    "percentile": 0.056964187,
+    "value": 0.00272
+   },
+   {
+    "percentile": 0.05915224933333333,
+    "value": 0.00296
+   },
+   {
+    "percentile": 0.061340311700000004,
+    "value": 0.0032
+   },
+   {
+    "percentile": 0.06352837403333333,
+    "value": 0.00344
+   },
+   {
+    "percentile": 0.06571643636666667,
+    "value": 0.00368
+   },
+   {
+    "percentile": 0.06790449873333333,
+    "value": 0.00392
+   },
+   {
+    "percentile": 0.07009256103333333,
+    "value": 0.0041600000000000005
+   },
+   {
+    "percentile": 0.07228062336666667,
+    "value": 0.0044
+   },
+   {
+    "percentile": 0.07446868573333333,
+    "value": 0.00464
+   },
+   {
+    "percentile": 0.07665674806666667,
+    "value": 0.00488
+   },
+   {
+    "percentile": 0.0788448104,
+    "value": 0.00512
+   },
+   {
+    "percentile": 0.08103287273333333,
+    "value": 0.00536
+   },
+   {
+    "percentile": 0.08322093506666667,
+    "value": 0.0056
+   },
+   {
+    "percentile": 0.0854089974,
+    "value": 0.00584
+   },
+   {
+    "percentile": 0.08759705973333333,
+    "value": 0.00608
+   },
+   {
+    "percentile": 0.0897851221,
+    "value": 0.00632
+   },
+   {
+    "percentile": 0.09197318443333334,
+    "value": 0.00656
+   },
+   {
+    "percentile": 0.09416124673333333,
+    "value": 0.0068000000000000005
+   },
+   {
+    "percentile": 0.0963493091,
+    "value": 0.00704
+   },
+   {
+    "percentile": 0.1007790521,
+    "value": 0.00728
+   },
+   {
+    "percentile": 0.10889516666666667,
+    "value": 0.007520000000000001
+   },
+   {
+    "percentile": 0.11727847620000002,
+    "value": 0.0077599999999999995
+   },
+   {
+    "percentile": 0.1256617857,
+    "value": 0.008
+   },
+   {
+    "percentile": 0.13404509523333333,
+    "value": 0.00824
+   },
+   {
+    "percentile": 0.14353990476666667,
+    "value": 0.008480000000000001
+   },
+   {
+    "percentile": 0.1552577143,
+    "value": 0.008720000000000002
+   },
+   {
+    "percentile": 0.1669755238,
+    "value": 0.00896
+   },
+   {
+    "percentile": 0.17869333333333334,
+    "value": 0.0092
+   },
+   {
+    "percentile": 0.19438832996666666,
+    "value": 0.00944
+   },
+   {
+    "percentile": 0.21143059933333333,
+    "value": 0.009680000000000001
+   },
+   {
+    "percentile": 0.22847286866666663,
+    "value": 0.00992
+   },
+   {
+    "percentile": 0.2455151380666667,
+    "value": 0.01016
+   },
+   {
+    "percentile": 0.26255740740000005,
+    "value": 0.0104
+   },
+   {
+    "percentile": 0.2822343434333333,
+    "value": 0.01064
+   },
+   {
+    "percentile": 0.3019112794666667,
+    "value": 0.01088
+   },
+   {
+    "percentile": 0.3215882155,
+    "value": 0.01112
+   },
+   {
+    "percentile": 0.34126515150000003,
+    "value": 0.01136
+   },
+   {
+    "percentile": 0.3614148148,
+    "value": 0.011600000000000001
+   },
+   {
+    "percentile": 0.3822262963,
+    "value": 0.01184
+   },
+   {
+    "percentile": 0.4042923809666667,
+    "value": 0.01208
+   },
+   {
+    "percentile": 0.42677666666666664,
+    "value": 0.01232
+   },
+   {
+    "percentile": 0.44926095236666663,
+    "value": 0.01256
+   },
+   {
+    "percentile": 0.4717452381,
+    "value": 0.0128
+   },
+   {
+    "percentile": 0.4964250793666667,
+    "value": 0.013040000000000001
+   },
+   {
+    "percentile": 0.5211049206333334,
+    "value": 0.01328
+   },
+   {
+    "percentile": 0.5441744393333333,
+    "value": 0.013519999999999999
+   },
+   {
+    "percentile": 0.5656336354666667,
+    "value": 0.01376
+   },
+   {
+    "percentile": 0.5870928315333334,
+    "value": 0.014
+   },
+   {
+    "percentile": 0.6055409800333335,
+    "value": 0.014240000000000001
+   },
+   {
+    "percentile": 0.6239891285333333,
+    "value": 0.014480000000000002
+   },
+   {
+    "percentile": 0.6405161658999999,
+    "value": 0.01472
+   },
+   {
+    "percentile": 0.6551220921666666,
+    "value": 0.014960000000000001
+   },
+   {
+    "percentile": 0.6697280184333333,
+    "value": 0.015200000000000002
+   },
+   {
+    "percentile": 0.6843339447000001,
+    "value": 0.015440000000000002
+   },
+   {
+    "percentile": 0.6989398709666667,
+    "value": 0.01568
+   },
+   {
+    "percentile": 0.7135457972333333,
+    "value": 0.01592
+   },
+   {
+    "percentile": 0.7281517235,
+    "value": 0.01616
+   },
+   {
+    "percentile": 0.7427576498,
+    "value": 0.016399999999999998
+   },
+   {
+    "percentile": 0.7557062857,
+    "value": 0.016640000000000002
+   },
+   {
+    "percentile": 0.7674711428333333,
+    "value": 0.01688
+   },
+   {
+    "percentile": 0.779236,
+    "value": 0.01712
+   },
+   {
+    "percentile": 0.7910008571333332,
+    "value": 0.01736
+   },
+   {
+    "percentile": 0.8017071428666668,
+    "value": 0.0176
+   },
+   {
+    "percentile": 0.8104641312666666,
+    "value": 0.01784
+   },
+   {
+    "percentile": 0.8168846332333334,
+    "value": 0.01808
+   },
+   {
+    "percentile": 0.8233051351333334,
+    "value": 0.018320000000000003
+   },
+   {
+    "percentile": 0.8297256370666667,
+    "value": 0.01856
+   },
+   {
+    "percentile": 0.8361461389999999,
+    "value": 0.018799999999999997
+   },
+   {
+    "percentile": 0.8425666409333333,
+    "value": 0.01904
+   },
+   {
+    "percentile": 0.8489871428666667,
+    "value": 0.01928
+   },
+   {
+    "percentile": 0.8554076447666668,
+    "value": 0.019520000000000003
+   },
+   {
+    "percentile": 0.8618281467333334,
+    "value": 0.01976
+   },
+   {
+    "percentile": 0.8682486486333333,
+    "value": 0.020000000000000004
+   },
+   {
+    "percentile": 0.8725425981999999,
+    "value": 0.02024
+   },
+   {
+    "percentile": 0.8768365477333333,
+    "value": 0.020479999999999998
+   },
+   {
+    "percentile": 0.8811304973,
+    "value": 0.020720000000000002
+   },
+   {
+    "percentile": 0.8854244468333334,
+    "value": 0.02096
+   },
+   {
+    "percentile": 0.8897183964000001,
+    "value": 0.021200000000000004
+   },
+   {
+    "percentile": 0.8940123459333332,
+    "value": 0.02144
+   },
+   {
+    "percentile": 0.8954301333333333,
+    "value": 0.021679999999999998
+   },
+   {
+    "percentile": 0.8958892,
+    "value": 0.021920000000000002
+   },
+   {
+    "percentile": 0.8963482666666667,
+    "value": 0.02216
+   },
+   {
+    "percentile": 0.8968073333333333,
+    "value": 0.022400000000000003
+   },
+   {
+    "percentile": 0.8972664,
+    "value": 0.02264
+   },
+   {
+    "percentile": 0.8977254666666666,
+    "value": 0.022879999999999998
+   },
+   {
+    "percentile": 0.8981845333333333,
+    "value": 0.02312
+   },
+   {
+    "percentile": 0.8986435999999999,
+    "value": 0.02336
+   },
+   {
+    "percentile": 0.8991026666666667,
+    "value": 0.023600000000000003
+   },
+   {
+    "percentile": 0.8995617333333333,
+    "value": 0.02384
+   },
+   {
+    "percentile": 0.9000208,
+    "value": 0.024080000000000004
+   },
+   {
+    "percentile": 0.9004798666666667,
+    "value": 0.02432
+   },
+   {
+    "percentile": 0.9009389333333333,
+    "value": 0.02456
+   },
+   {
+    "percentile": 0.9013979999999999,
+    "value": 0.024800000000000003
+   },
+   {
+    "percentile": 0.9018570666666667,
+    "value": 0.02504
+   },
+   {
+    "percentile": 0.9023161333333333,
+    "value": 0.025279999999999997
+   },
+   {
+    "percentile": 0.9027751999999999,
+    "value": 0.02552
+   },
+   {
+    "percentile": 0.9032342666666665,
+    "value": 0.025759999999999998
+   },
+   {
+    "percentile": 0.9036933333333333,
+    "value": 0.026000000000000002
+   },
+   {
+    "percentile": 0.9041524,
+    "value": 0.02624
+   },
+   {
+    "percentile": 0.9046114666666666,
+    "value": 0.026480000000000004
+   },
+   {
+    "percentile": 0.9050705333333333,
+    "value": 0.02672
+   },
+   {
+    "percentile": 0.9055295999999999,
+    "value": 0.026960000000000005
+   },
+   {
+    "percentile": 0.9059886666666666,
+    "value": 0.027200000000000002
+   },
+   {
+    "percentile": 0.9064477333333333,
+    "value": 0.02744
+   },
+   {
+    "percentile": 0.9069067999999999,
+    "value": 0.027680000000000003
+   },
+   {
+    "percentile": 0.9073658666666665,
+    "value": 0.02792
+   },
+   {
+    "percentile": 0.9078249333333334,
+    "value": 0.028160000000000004
+   },
+   {
+    "percentile": 0.908284,
+    "value": 0.0284
+   },
+   {
+    "percentile": 0.9087430666666666,
+    "value": 0.028640000000000006
+   },
+   {
+    "percentile": 0.9092021333333333,
+    "value": 0.028880000000000003
+   },
+   {
+    "percentile": 0.9096612,
+    "value": 0.02912
+   },
+   {
+    "percentile": 0.9101202666666666,
+    "value": 0.029359999999999997
+   },
+   {
+    "percentile": 0.9105793333333333,
+    "value": 0.0296
+   },
+   {
+    "percentile": 0.9110383999999999,
+    "value": 0.02984
+   },
+   {
+    "percentile": 0.9114974666666665,
+    "value": 0.030079999999999996
+   },
+   {
+    "percentile": 0.9119565333333334,
+    "value": 0.03032
+   },
+   {
+    "percentile": 0.9124156,
+    "value": 0.030559999999999997
+   },
+   {
+    "percentile": 0.9128746666666666,
+    "value": 0.0308
+   },
+   {
+    "percentile": 0.9133337333333333,
+    "value": 0.031039999999999998
+   },
+   {
+    "percentile": 0.9137928,
+    "value": 0.03128
+   },
+   {
+    "percentile": 0.9142518666666666,
+    "value": 0.03152
+   },
+   {
+    "percentile": 0.9147109333333333,
+    "value": 0.031760000000000004
+   },
+   {
+    "percentile": 0.9151699999999999,
+    "value": 0.032
+   },
+   {
+    "percentile": 0.9156290666666665,
+    "value": 0.03224
+   },
+   {
+    "percentile": 0.9160881333333334,
+    "value": 0.03248
+   },
+   {
+    "percentile": 0.9165472,
+    "value": 0.03272
+   },
+   {
+    "percentile": 0.9170062666666666,
+    "value": 0.03296
+   },
+   {
+    "percentile": 0.9174653333333334,
+    "value": 0.0332
+   },
+   {
+    "percentile": 0.9179244,
+    "value": 0.033440000000000004
+   },
+   {
+    "percentile": 0.9183834666666666,
+    "value": 0.03368
+   },
+   {
+    "percentile": 0.9188425333333333,
+    "value": 0.033920000000000006
+   },
+   {
+    "percentile": 0.9193015999999999,
+    "value": 0.03416
+   },
+   {
+    "percentile": 0.9197606666666666,
+    "value": 0.03440000000000001
+   },
+   {
+    "percentile": 0.9202197333333334,
+    "value": 0.034640000000000004
+   },
+   {
+    "percentile": 0.9206788,
+    "value": 0.03488000000000001
+   },
+   {
+    "percentile": 0.9211378666666666,
+    "value": 0.03512
+   },
+   {
+    "percentile": 0.9215969333333334,
+    "value": 0.03536
+   },
+   {
+    "percentile": 0.922056,
+    "value": 0.0356
+   },
+   {
+    "percentile": 0.9225150666666666,
+    "value": 0.035840000000000004
+   },
+   {
+    "percentile": 0.9229741333333333,
+    "value": 0.03608
+   },
+   {
+    "percentile": 0.9234332,
+    "value": 0.03632
+   },
+   {
+    "percentile": 0.9238922666666666,
+    "value": 0.03656
+   },
+   {
+    "percentile": 0.9243513333333334,
+    "value": 0.0368
+   },
+   {
+    "percentile": 0.9248104,
+    "value": 0.037040000000000003
+   },
+   {
+    "percentile": 0.9252694666666667,
+    "value": 0.03728
+   },
+   {
+    "percentile": 0.9257285333333334,
+    "value": 0.037520000000000005
+   },
+   {
+    "percentile": 0.9261876,
+    "value": 0.03776
+   },
+   {
+    "percentile": 0.9266466666666666,
+    "value": 0.038000000000000006
+   },
+   {
+    "percentile": 0.9271057333333333,
+    "value": 0.03824
+   },
+   {
+    "percentile": 0.9275648,
+    "value": 0.03848
+   },
+   {
+    "percentile": 0.9280238666666666,
+    "value": 0.038720000000000004
+   },
+   {
+    "percentile": 0.9284829333333334,
+    "value": 0.03896
+   },
+   {
+    "percentile": 0.928942,
+    "value": 0.039200000000000006
+   },
+   {
+    "percentile": 0.9294010666666667,
+    "value": 0.03944
+   },
+   {
+    "percentile": 0.9298601333333334,
+    "value": 0.03968000000000001
+   },
+   {
+    "percentile": 0.9303192,
+    "value": 0.039920000000000004
+   },
+   {
+    "percentile": 0.9307782666666666,
+    "value": 0.04016
+   },
+   {
+    "percentile": 0.9312373333333334,
+    "value": 0.040400000000000005
+   },
+   {
+    "percentile": 0.9316964,
+    "value": 0.04064
+   },
+   {
+    "percentile": 0.9321554666666666,
+    "value": 0.04088000000000001
+   },
+   {
+    "percentile": 0.9326145333333334,
+    "value": 0.04112
+   },
+   {
+    "percentile": 0.9330736000000001,
+    "value": 0.04136
+   },
+   {
+    "percentile": 0.9335326666666667,
+    "value": 0.0416
+   },
+   {
+    "percentile": 0.9339917333333334,
+    "value": 0.04184
+   },
+   {
+    "percentile": 0.9344508,
+    "value": 0.04208
+   },
+   {
+    "percentile": 0.9349098666666666,
+    "value": 0.04232
+   },
+   {
+    "percentile": 0.9353689333333334,
+    "value": 0.04256
+   },
+   {
+    "percentile": 0.935828,
+    "value": 0.042800000000000005
+   },
+   {
+    "percentile": 0.9362870666666666,
+    "value": 0.04304
+   },
+   {
+    "percentile": 0.9367461333333335,
+    "value": 0.04328
+   },
+   {
+    "percentile": 0.9372052000000001,
+    "value": 0.04352
+   },
+   {
+    "percentile": 0.9376642666666667,
+    "value": 0.04376
+   },
+   {
+    "percentile": 0.9381233333333333,
+    "value": 0.044000000000000004
+   },
+   {
+    "percentile": 0.9385824,
+    "value": 0.04424
+   },
+   {
+    "percentile": 0.9390414666666667,
+    "value": 0.044480000000000006
+   },
+   {
+    "percentile": 0.9395005333333333,
+    "value": 0.04472
+   },
+   {
+    "percentile": 0.9399596,
+    "value": 0.04496000000000001
+   },
+   {
+    "percentile": 0.9404186666666666,
+    "value": 0.045200000000000004
+   },
+   {
+    "percentile": 0.9408777333333332,
+    "value": 0.04544
+   },
+   {
+    "percentile": 0.9413368000000001,
+    "value": 0.045680000000000005
+   },
+   {
+    "percentile": 0.9417958666666667,
+    "value": 0.04592
+   },
+   {
+    "percentile": 0.9422549333333333,
+    "value": 0.04616000000000001
+   },
+   {
+    "percentile": 0.9427139999999999,
+    "value": 0.046400000000000004
+   },
+   {
+    "percentile": 0.9431730666666667,
+    "value": 0.04664000000000001
+   },
+   {
+    "percentile": 0.9436321333333333,
+    "value": 0.046880000000000005
+   },
+   {
+    "percentile": 0.9440911999999999,
+    "value": 0.04712
+   },
+   {
+    "percentile": 0.9445502666666666,
+    "value": 0.04736
+   },
+   {
+    "percentile": 0.9450093333333333,
+    "value": 0.0476
+   },
+   {
+    "percentile": 0.9454683999999999,
+    "value": 0.04784
+   },
+   {
+    "percentile": 0.9459274666666667,
+    "value": 0.04808
+   },
+   {
+    "percentile": 0.9463865333333333,
+    "value": 0.04832
+   },
+   {
+    "percentile": 0.9468456,
+    "value": 0.04856
+   },
+   {
+    "percentile": 0.9473046666666667,
+    "value": 0.0488
+   },
+   {
+    "percentile": 0.9477637333333333,
+    "value": 0.04904
+   },
+   {
+    "percentile": 0.9482227999999999,
+    "value": 0.049280000000000004
+   },
+   {
+    "percentile": 0.9486818666666667,
+    "value": 0.04952
+   },
+   {
+    "percentile": 0.9491409333333333,
+    "value": 0.049760000000000006
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": 0.05
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 0.002,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 0.05,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.053007,
+  0.055219,
+  0.057431,
+  0.059642,
+  0.061854,
+  0.064066,
+  0.066278,
+  0.06849,
+  0.070701,
+  0.072913,
+  0.075125,
+  0.077337,
+  0.079549,
+  0.08176,
+  0.083972,
+  0.086184,
+  0.088396,
+  0.090608,
+  0.09282,
+  0.095031,
+  0.097243,
+  0.10167,
+  0.109738,
+  0.118071,
+  0.126404,
+  0.134737,
+  0.144167,
+  0.155795,
+  0.167422,
+  0.179049,
+  0.194606,
+  0.211493,
+  0.228381,
+  0.245269,
+  0.262157,
+  0.281648,
+  0.301138,
+  0.320629,
+  0.34012,
+  0.360078,
+  0.38069,
+  0.402541,
+  0.424805,
+  0.44707,
+  0.469334,
+  0.493768,
+  0.518202,
+  0.541044,
+  0.562296,
+  0.583548,
+  0.601824,
+  0.620101,
+  0.63648,
+  0.650961,
+  0.665441,
+  0.679922,
+  0.694403,
+  0.708883,
+  0.723364,
+  0.737845,
+  0.750688,
+  0.762361,
+  0.774035,
+  0.785709,
+  0.796337,
+  0.805039,
+  0.811432,
+  0.817825,
+  0.824219,
+  0.830612,
+  0.837006,
+  0.843399,
+  0.849793,
+  0.856186,
+  0.86258,
+  0.866872,
+  0.871165,
+  0.875457,
+  0.879749,
+  0.884042,
+  0.888334,
+  0.889785,
+  0.890289,
+  0.890792,
+  0.891296,
+  0.891799,
+  0.892303,
+  0.892806,
+  0.89331,
+  0.893813,
+  0.894317,
+  0.894821,
+  0.895324,
+  0.895828,
+  0.896331,
+  0.896835,
+  0.897338,
+  0.897842,
+  0.898345,
+  0.898849,
+  0.899353,
+  0.899856,
+  0.90036,
+  0.900863,
+  0.901367,
+  0.90187,
+  0.902374,
+  0.902877,
+  0.903381,
+  0.903885,
+  0.904388,
+  0.904892,
+  0.905395,
+  0.905899,
+  0.906402,
+  0.906906,
+  0.907409,
+  0.907913,
+  0.908417,
+  0.90892,
+  0.909424,
+  0.909927,
+  0.910431,
+  0.910934,
+  0.911438,
+  0.911942,
+  0.912445,
+  0.912949,
+  0.913452,
+  0.913956,
+  0.914459,
+  0.914963,
+  0.915466,
+  0.91597,
+  0.916474,
+  0.916977,
+  0.917481,
+  0.917984,
+  0.918488,
+  0.918991,
+  0.919495,
+  0.919998,
+  0.920502,
+  0.921006,
+  0.921509,
+  0.922013,
+  0.922516,
+  0.92302,
+  0.923523,
+  0.924027,
+  0.92453,
+  0.925034,
+  0.925538,
+  0.926041,
+  0.926545,
+  0.927048,
+  0.927552,
+  0.928055,
+  0.928559,
+  0.929062,
+  0.929566,
+  0.93007,
+  0.930573,
+  0.931077,
+  0.93158,
+  0.932084,
+  0.932587,
+  0.933091,
+  0.933595,
+  0.934098,
+  0.934602,
+  0.935105,
+  0.935609,
+  0.936112,
+  0.936616,
+  0.937119,
+  0.937623,
+  0.938127,
+  0.93863,
+  0.939134,
+  0.939637,
+  0.940141,
+  0.940644,
+  0.941148,
+  0.941651,
+  0.942155,
+  0.942659,
+  0.943162,
+  0.943666,
+  0.944169,
+  0.944673,
+  0.945176,
+  0.94568,
+  0.946183,
+  0.946687,
+  0.947191,
+  0.947694,
+  0.948198,
+  0.948701,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47140,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.052687,
+    0.054974,
+    0.057261,
+    0.059548,
+    0.061835,
+    0.064122,
+    0.066409,
+    0.068696,
+    0.070983,
+    0.07327,
+    0.075557,
+    0.077844,
+    0.080131,
+    0.082418,
+    0.084705,
+    0.086992,
+    0.089279,
+    0.091566,
+    0.093853,
+    0.09614,
+    0.098427,
+    0.100714,
+    0.111818,
+    0.123724,
+    0.13563,
+    0.147536,
+    0.159442,
+    0.171348,
+    0.183254,
+    0.19516,
+    0.212725,
+    0.234331,
+    0.255937,
+    0.277544,
+    0.29915,
+    0.320756,
+    0.342363,
+    0.363969,
+    0.385575,
+    0.4086,
+    0.43361,
+    0.45862,
+    0.48363,
+    0.50864,
+    0.53365,
+    0.55866,
+    0.58367,
+    0.603849,
+    0.619197,
+    0.634545,
+    0.649893,
+    0.665241,
+    0.680589,
+    0.695937,
+    0.711285,
+    0.726634,
+    0.741982,
+    0.75733,
+    0.772678,
+    0.788026,
+    0.798402,
+    0.805227,
+    0.812052,
+    0.818877,
+    0.825701,
+    0.832526,
+    0.839351,
+    0.846176,
+    0.853001,
+    0.859826,
+    0.866651,
+    0.873475,
+    0.8803,
+    0.887125,
+    0.89395,
+    0.894395,
+    0.89484,
+    0.895286,
+    0.895731,
+    0.896176,
+    0.896621,
+    0.897066,
+    0.897512,
+    0.897957,
+    0.898402,
+    0.898847,
+    0.899292,
+    0.899738,
+    0.900183,
+    0.900628,
+    0.901073,
+    0.901518,
+    0.901964,
+    0.902409,
+    0.902854,
+    0.903299,
+    0.903744,
+    0.90419,
+    0.904635,
+    0.90508,
+    0.905525,
+    0.90597,
+    0.906416,
+    0.906861,
+    0.907306,
+    0.907751,
+    0.908196,
+    0.908642,
+    0.909087,
+    0.909532,
+    0.909977,
+    0.910422,
+    0.910868,
+    0.911313,
+    0.911758,
+    0.912203,
+    0.912648,
+    0.913094,
+    0.913539,
+    0.913984,
+    0.914429,
+    0.914874,
+    0.91532,
+    0.915765,
+    0.91621,
+    0.916655,
+    0.9171,
+    0.917546,
+    0.917991,
+    0.918436,
+    0.918881,
+    0.919326,
+    0.919772,
+    0.920217,
+    0.920662,
+    0.921107,
+    0.921552,
+    0.921998,
+    0.922443,
+    0.922888,
+    0.923333,
+    0.923778,
+    0.924224,
+    0.924669,
+    0.925114,
+    0.925559,
+    0.926004,
+    0.92645,
+    0.926895,
+    0.92734,
+    0.927785,
+    0.92823,
+    0.928676,
+    0.929121,
+    0.929566,
+    0.930011,
+    0.930456,
+    0.930902,
+    0.931347,
+    0.931792,
+    0.932237,
+    0.932682,
+    0.933128,
+    0.933573,
+    0.934018,
+    0.934463,
+    0.934908,
+    0.935354,
+    0.935799,
+    0.936244,
+    0.936689,
+    0.937134,
+    0.93758,
+    0.938025,
+    0.93847,
+    0.938915,
+    0.93936,
+    0.939806,
+    0.940251,
+    0.940696,
+    0.941141,
+    0.941586,
+    0.942032,
+    0.942477,
+    0.942922,
+    0.943367,
+    0.943812,
+    0.944258,
+    0.944703,
+    0.945148,
+    0.945593,
+    0.946038,
+    0.946484,
+    0.946929,
+    0.947374,
+    0.947819,
+    0.948264,
+    0.94871,
+    0.949155,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.0073
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.0093
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.0115
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.0134
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.0165
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.02
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.002,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.05,
+    "zero_point": null
+   },
+   "question_id": 47140,
+   "reasoning": "(a) About 10 days remain, from December 1 to the 12:00 UTC candle on December 11, 2026.\n\n(b) If nothing changed, the price would be about $0.0135\u20130.0145. The Coinbase price was $0.01236 on November 30 and has bounced to about $0.0142\u20130.0148 since.\n\n(c) If the current trend continued, the price would keep falling. The weekly decline is about 65%, but RSI is deeply oversold, so a further straight-line drop is unlikely to persist. Continued bleeding would put the price around $0.008\u20130.011. The disclosed liquidation level near $0.0063 is a cascade risk below that range.\n\n(d) Markets are pricing roughly the current level. Funding is negative, so shorts are paying to stay short, which leaves room for a squeeze. The buyback programme and the project's collateral top-ups offer some support. Expert views are not available. Daily volatility is very high, probably 6\u20138% a day, which gives a 10-day standard deviation of about 25% in log terms, and more given the regime. The distribution is wide and skewed to the downside in the fat tail, but a relief rally is also plausible.\n\n(e) Low scenario: the Dolomite position cascades toward liquidation, the USD1 depeg returns, and exchanges delist or limit WLFI. The price could then reach $0.005\u20130.008. If Coinbase delisted the pair, the Binance fallback would apply, and it would also be low.\n\n(f) High scenario: a short squeeze with open interest at $140 million, aggressive buybacks, and a Trump-related news catalyst. This could send the price to $0.022\u20130.03.\n\nMedian is about $0.0128, slightly below the current level, because post-crash dead-cat bounces often fade and continued drift is common. The wide spread reflects the unknowns.\n\n\"\nPercentile 10: 0.0073\nPercentile 20: 0.0093\nPercentile 40: 0.0115\nPercentile 60: 0.0134\nPercentile 80: 0.0165\nPercentile 90: 0.0200\n\"",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052775,
+    0.055149,
+    0.057524,
+    0.059899,
+    0.062274,
+    0.064648,
+    0.067023,
+    0.069398,
+    0.071772,
+    0.074147,
+    0.076522,
+    0.078896,
+    0.081271,
+    0.083646,
+    0.086021,
+    0.088395,
+    0.09077,
+    0.093145,
+    0.095519,
+    0.097894,
+    0.100269,
+    0.109369,
+    0.12071,
+    0.132051,
+    0.143393,
+    0.154734,
+    0.166076,
+    0.177417,
+    0.188759,
+    0.2001,
+    0.217714,
+    0.235329,
+    0.252943,
+    0.270558,
+    0.288172,
+    0.305787,
+    0.323401,
+    0.341016,
+    0.35863,
+    0.376244,
+    0.393859,
+    0.415237,
+    0.43787,
+    0.460503,
+    0.483136,
+    0.505769,
+    0.528401,
+    0.551034,
+    0.573667,
+    0.5963,
+    0.6099,
+    0.623499,
+    0.637099,
+    0.650699,
+    0.664299,
+    0.677898,
+    0.691498,
+    0.705098,
+    0.718697,
+    0.732297,
+    0.745897,
+    0.759497,
+    0.773096,
+    0.786696,
+    0.79712,
+    0.803098,
+    0.809076,
+    0.815054,
+    0.821032,
+    0.82701,
+    0.832988,
+    0.838966,
+    0.844944,
+    0.850922,
+    0.8569,
+    0.862878,
+    0.868856,
+    0.874834,
+    0.880812,
+    0.88679,
+    0.892768,
+    0.894612,
+    0.895078,
+    0.895544,
+    0.89601,
+    0.896476,
+    0.896942,
+    0.897408,
+    0.897874,
+    0.89834,
+    0.898806,
+    0.899272,
+    0.899738,
+    0.900204,
+    0.90067,
+    0.901136,
+    0.901602,
+    0.902068,
+    0.902534,
+    0.903,
+    0.903466,
+    0.903932,
+    0.904398,
+    0.904864,
+    0.90533,
+    0.905796,
+    0.906262,
+    0.906728,
+    0.907194,
+    0.90766,
+    0.908126,
+    0.908592,
+    0.909058,
+    0.909524,
+    0.90999,
+    0.910456,
+    0.910922,
+    0.911388,
+    0.911854,
+    0.91232,
+    0.912786,
+    0.913252,
+    0.913718,
+    0.914184,
+    0.91465,
+    0.915116,
+    0.915582,
+    0.916048,
+    0.916514,
+    0.91698,
+    0.917446,
+    0.917912,
+    0.918378,
+    0.918844,
+    0.91931,
+    0.919776,
+    0.920242,
+    0.920708,
+    0.921174,
+    0.92164,
+    0.922106,
+    0.922572,
+    0.923038,
+    0.923504,
+    0.92397,
+    0.924436,
+    0.924902,
+    0.925368,
+    0.925834,
+    0.9263,
+    0.926766,
+    0.927232,
+    0.927698,
+    0.928164,
+    0.92863,
+    0.929096,
+    0.929562,
+    0.930028,
+    0.930494,
+    0.93096,
+    0.931426,
+    0.931892,
+    0.932358,
+    0.932824,
+    0.93329,
+    0.933756,
+    0.934222,
+    0.934688,
+    0.935154,
+    0.93562,
+    0.936086,
+    0.936552,
+    0.937018,
+    0.937484,
+    0.93795,
+    0.938416,
+    0.938882,
+    0.939348,
+    0.939814,
+    0.94028,
+    0.940746,
+    0.941212,
+    0.941678,
+    0.942144,
+    0.94261,
+    0.943076,
+    0.943542,
+    0.944008,
+    0.944474,
+    0.94494,
+    0.945406,
+    0.945872,
+    0.946338,
+    0.946804,
+    0.94727,
+    0.947736,
+    0.948202,
+    0.948668,
+    0.949134,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.0071
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.0092
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.0119
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.014
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.0175
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.0215
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.002,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.05,
+    "zero_point": null
+   },
+   "question_id": 47140,
+   "reasoning": "(a) About 10 days remain until the outcome is known (Dec 1 to Dec 11, 2026, 12:00 UTC).\n\n(b) If nothing changed, the price would stay near $0.0135\u20130.0148. The latest quotes put it at about $0.0142 on Dec 1, and Coinbase's own page shows $0.0148.\n\n(c) If the trend continued, the token would keep falling toward $0.008\u20130.010. The one-week change is about -65% and the one-month change is about -74%. Even so, RSI is deeply oversold and the price has bounced roughly 10\u201315% off its low. A further leg down would run into cascade risk near $0.0085 and $0.0063.\n\n(d) Markets and experts offer little here. Perp funding is negative, so shorts are paying, which leaves room for a squeeze. The buyback program and the project's collateral top-ups are supportive. Justin Sun's delisting call is a tail risk. After a crash like this, volatility is very high, so I assume roughly 100\u2013120% annualised. Over 10 days that gives a standard deviation of about 20\u201325% in log terms. I also add some negative drift for continued distress and fat tails.\n\n(e) Low scenario: further cascades or a collateral liquidation push the price to $0.005\u20130.007. Another cause could be a USD1 depeg that deepens, a delisting wave, or regulatory trouble. The price could go lower still, and a Coinbase delisting would shift resolution to the Binance price, which would likely be low as well.\n\n(f) High scenario: a short squeeze combined with aggressive buybacks, or political or news catalysts, could send the price to $0.022\u20130.03. Open interest is large relative to market cap, and the token is deeply oversold, so a relief rally is plausible.\n\nThe median is around $0.0132, slightly below the current price. The distribution is wide and skewed to the upside in dollar terms.\n\nPercentile 10: 0.0071\nPercentile 20: 0.0092\nPercentile 40: 0.0119\nPercentile 60: 0.0140\nPercentile 80: 0.0175\nPercentile 90: 0.0215",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053085,
+    0.055769,
+    0.058454,
+    0.061139,
+    0.063823,
+    0.066508,
+    0.069193,
+    0.071877,
+    0.074562,
+    0.077247,
+    0.079931,
+    0.082616,
+    0.085301,
+    0.087985,
+    0.09067,
+    0.093355,
+    0.096039,
+    0.098724,
+    0.104455,
+    0.119325,
+    0.134195,
+    0.149065,
+    0.163935,
+    0.178805,
+    0.193675,
+    0.211427,
+    0.231237,
+    0.251047,
+    0.270857,
+    0.290667,
+    0.310477,
+    0.330287,
+    0.350097,
+    0.369907,
+    0.389717,
+    0.411173,
+    0.433806,
+    0.456439,
+    0.479072,
+    0.501705,
+    0.524338,
+    0.54697,
+    0.569603,
+    0.592236,
+    0.6084,
+    0.62327,
+    0.63814,
+    0.65301,
+    0.66788,
+    0.68275,
+    0.69762,
+    0.71249,
+    0.72736,
+    0.74223,
+    0.7571,
+    0.77197,
+    0.78684,
+    0.797504,
+    0.803963,
+    0.810422,
+    0.81688,
+    0.823339,
+    0.829798,
+    0.836256,
+    0.842715,
+    0.849174,
+    0.855632,
+    0.862091,
+    0.868549,
+    0.875008,
+    0.881467,
+    0.887925,
+    0.893882,
+    0.894321,
+    0.89476,
+    0.895199,
+    0.895637,
+    0.896076,
+    0.896515,
+    0.896953,
+    0.897392,
+    0.897831,
+    0.89827,
+    0.898708,
+    0.899147,
+    0.899586,
+    0.900024,
+    0.900463,
+    0.900902,
+    0.901341,
+    0.901779,
+    0.902218,
+    0.902657,
+    0.903096,
+    0.903534,
+    0.903973,
+    0.904412,
+    0.90485,
+    0.905289,
+    0.905728,
+    0.906167,
+    0.906605,
+    0.907044,
+    0.907483,
+    0.907921,
+    0.90836,
+    0.908799,
+    0.909238,
+    0.909676,
+    0.910115,
+    0.910554,
+    0.910993,
+    0.911431,
+    0.91187,
+    0.912309,
+    0.912747,
+    0.913186,
+    0.913625,
+    0.914064,
+    0.914502,
+    0.914941,
+    0.91538,
+    0.915818,
+    0.916257,
+    0.916696,
+    0.917135,
+    0.917573,
+    0.918012,
+    0.918451,
+    0.91889,
+    0.919328,
+    0.919767,
+    0.920206,
+    0.920644,
+    0.921083,
+    0.921522,
+    0.921961,
+    0.922399,
+    0.922838,
+    0.923277,
+    0.923715,
+    0.924154,
+    0.924593,
+    0.925032,
+    0.92547,
+    0.925909,
+    0.926348,
+    0.926786,
+    0.927225,
+    0.927664,
+    0.928103,
+    0.928541,
+    0.92898,
+    0.929419,
+    0.929858,
+    0.930296,
+    0.930735,
+    0.931174,
+    0.931612,
+    0.932051,
+    0.93249,
+    0.932929,
+    0.933367,
+    0.933806,
+    0.934245,
+    0.934683,
+    0.935122,
+    0.935561,
+    0.936,
+    0.936438,
+    0.936877,
+    0.937316,
+    0.937755,
+    0.938193,
+    0.938632,
+    0.939071,
+    0.939509,
+    0.939948,
+    0.940387,
+    0.940826,
+    0.941264,
+    0.941703,
+    0.942142,
+    0.94258,
+    0.943019,
+    0.943458,
+    0.943897,
+    0.944335,
+    0.944774,
+    0.945213,
+    0.945652,
+    0.94609,
+    0.946529,
+    0.946968,
+    0.947406,
+    0.947845,
+    0.948284,
+    0.948723,
+    0.949161,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.0065
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.0081
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.0105
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.0126
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.0158
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.0195
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.002,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.05,
+    "zero_point": null
+   },
+   "question_id": 47140,
+   "reasoning": "(a) About 10 days remain until the outcome is known (today is Dec 1, resolution at 12:00 UTC on Dec 11, 2026).\n\n(b) If nothing changed, the price would be about $0.013\u20130.0145. The latest Coinbase print was $0.01236 on Nov 30, and the research snapshots show $0.013\u20130.015, which suggests a small bounce on Dec 1.\n\n(c) If the trend continued, WLFI would keep falling. It is down about 65% in a week, and the further cascade risk sits at $0.0085 and $0.0063. A continued slide could put it at $0.006\u20130.009. Trends after crashes of this size often stall or bounce, though.\n\n(d) Markets: perpetual funding is deeply negative (-0.35% per 8 hours), so shorts are crowded and a squeeze is possible. The buyback program and the project's collateral top-ups give some support. Token unlock overhang and the Justin Sun delisting pressure weigh on the price. No expert price targets are available. Volatility is extreme, roughly 120\u2013150% annualized or higher after a crash like this. Over 10 days that implies a standard deviation of about 25\u201335% in log terms. The median is around $0.0125, with a slight downward drift because the token has been bleeding steadily, offset by the bounce potential.\n\n(e) Low scenario: Dolomite liquidation or further forced selling triggers a cascade through $0.0085 and $0.0063. USD1 depegs again, Coinbase or other exchanges delist WLFI, and the price falls to $0.005\u20130.007.\n\n(f) High scenario: a short squeeze combined with an aggressive buyback, an exchange refusing to delist, or Trump-linked news. The price rebounds to $0.02\u20130.025 as shorts cover.\n\nPercentiles are set wide and slightly right-skewed in dollar terms.\n\nPercentile 10: 0.0065\nPercentile 20: 0.0081\nPercentile 40: 0.0105\nPercentile 60: 0.0126\nPercentile 80: 0.0158\nPercentile 90: 0.0195",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052303,
+    0.054205,
+    0.056107,
+    0.05801,
+    0.059913,
+    0.061815,
+    0.063717,
+    0.06562,
+    0.067522,
+    0.069425,
+    0.071328,
+    0.07323,
+    0.075133,
+    0.077035,
+    0.078937,
+    0.08084,
+    0.082742,
+    0.084645,
+    0.086547,
+    0.08845,
+    0.090353,
+    0.092255,
+    0.094158,
+    0.09606,
+    0.097962,
+    0.099865,
+    0.105102,
+    0.117008,
+    0.128914,
+    0.14082,
+    0.152726,
+    0.164632,
+    0.176538,
+    0.188444,
+    0.20035,
+    0.22016,
+    0.23997,
+    0.25978,
+    0.27959,
+    0.2994,
+    0.31921,
+    0.33902,
+    0.35883,
+    0.37864,
+    0.39845,
+    0.424847,
+    0.451243,
+    0.47764,
+    0.504037,
+    0.530433,
+    0.55683,
+    0.583227,
+    0.60386,
+    0.61873,
+    0.6336,
+    0.64847,
+    0.66334,
+    0.67821,
+    0.69308,
+    0.70795,
+    0.72282,
+    0.73769,
+    0.75256,
+    0.76743,
+    0.7823,
+    0.795768,
+    0.802227,
+    0.808685,
+    0.815144,
+    0.821603,
+    0.828061,
+    0.83452,
+    0.840979,
+    0.847437,
+    0.853896,
+    0.860355,
+    0.866813,
+    0.873272,
+    0.879731,
+    0.886189,
+    0.892648,
+    0.894612,
+    0.895078,
+    0.895544,
+    0.89601,
+    0.896476,
+    0.896942,
+    0.897408,
+    0.897874,
+    0.89834,
+    0.898806,
+    0.899272,
+    0.899738,
+    0.900204,
+    0.90067,
+    0.901136,
+    0.901602,
+    0.902068,
+    0.902534,
+    0.903,
+    0.903466,
+    0.903932,
+    0.904398,
+    0.904864,
+    0.90533,
+    0.905796,
+    0.906262,
+    0.906728,
+    0.907194,
+    0.90766,
+    0.908126,
+    0.908592,
+    0.909058,
+    0.909524,
+    0.90999,
+    0.910456,
+    0.910922,
+    0.911388,
+    0.911854,
+    0.91232,
+    0.912786,
+    0.913252,
+    0.913718,
+    0.914184,
+    0.91465,
+    0.915116,
+    0.915582,
+    0.916048,
+    0.916514,
+    0.91698,
+    0.917446,
+    0.917912,
+    0.918378,
+    0.918844,
+    0.91931,
+    0.919776,
+    0.920242,
+    0.920708,
+    0.921174,
+    0.92164,
+    0.922106,
+    0.922572,
+    0.923038,
+    0.923504,
+    0.92397,
+    0.924436,
+    0.924902,
+    0.925368,
+    0.925834,
+    0.9263,
+    0.926766,
+    0.927232,
+    0.927698,
+    0.928164,
+    0.92863,
+    0.929096,
+    0.929562,
+    0.930028,
+    0.930494,
+    0.93096,
+    0.931426,
+    0.931892,
+    0.932358,
+    0.932824,
+    0.93329,
+    0.933756,
+    0.934222,
+    0.934688,
+    0.935154,
+    0.93562,
+    0.936086,
+    0.936552,
+    0.937018,
+    0.937484,
+    0.93795,
+    0.938416,
+    0.938882,
+    0.939348,
+    0.939814,
+    0.94028,
+    0.940746,
+    0.941212,
+    0.941678,
+    0.942144,
+    0.94261,
+    0.943076,
+    0.943542,
+    0.944008,
+    0.944474,
+    0.94494,
+    0.945406,
+    0.945872,
+    0.946338,
+    0.946804,
+    0.94727,
+    0.947736,
+    0.948202,
+    0.948668,
+    0.949134,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.0084
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.0104
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.0128
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.0146
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.0178
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.0215
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.002,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.05,
+    "zero_point": null
+   },
+   "question_id": 47140,
+   "reasoning": "(a) **Time left:** About 10.5 days. The question resolves on the open of the 12:00 UTC hourly candle on Coinbase WLFI-USD on December 11, 2026.\n\n(b) **If nothing changed:** About $0.014. The latest prints are $0.0142 to $0.0148 on Dec 1. That is a slight bounce from the $0.01237 all-time low on Nov 30.\n\n(c) **If the current trend continued:** The token is down about 65% in a week and about 74% in a month. A continuation would push it toward $0.008\u20130.010, which is roughly where the leveraged position reportedly breaks near $0.0085. Strictly extrapolating the weekly pace would be even lower, but sell-offs this sharp usually slow down. A daily RSI near 12 points to a bounce or sideways drift first.\n\n(d) **Experts and markets:** The futures market is positioned bearish. Funding is negative at about -0.35% per 8 hours, so shorts are paying to stay short. Open interest of about $140M is large relative to the token's value, which also creates squeeze fuel. Commentators describe the token as deeply oversold, and the buyback programme and repeated collateral top-ups give it some support. No consensus price target exists. My central expectation is roughly flat, with very high volatility. I estimate about 0.35 to 0.4 log standard deviation over the 10 days, with fat tails.\n\n(e) **Low scenario:** A major exchange delists WLFI after Justin Sun's campaign, or USD1 depegs again. Either could break the $0.0085 position and push the price toward the $0.0063 Dolomite liquidation level. Forced selling into thin liquidity could print $0.006\u20130.008 at resolution.\n\n(f) **High scenario:** World Liberty announces an aggressive buyback or a large reserve purchase. Combined with heavily negative funding, this could trigger a short squeeze. A relief rally of 50\u2013100% would put the price at $0.022\u20130.028.\n\nPercentile 10: 0.0084\nPercentile 20: 0.0104\nPercentile 40: 0.0128\nPercentile 60: 0.0146\nPercentile 80: 0.0178\nPercentile 90: 0.0215",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**WLFI rundown for the Coinbase WLFI-USD 12:00 UTC, 11 Dec 2026 open question**\n\n**1. Current state (as of the search snapshots, which are undated or loosely dated)**\n- Coinbase's price page lists WLFI at $0.01483, with a labelled 24-hour change of +11.73%.\n- CoinGecko shows $0.01430 today with a 24-hour trading volume of $190,972,705.78, and a -63.50% price decline in the past 7 days.\n- Kraken shows about $0.013, with -16.52% over 24 hours and a one-week change of about -69%.\n- The Block shows $0.01313 USD, down 19.60% in the last 24 hours, with the 30-day change at -73.52%.\n- Across the sources with recent-looking labels, the price sits roughly between $0.013 and $0.015. I could not confirm the exact timestamp of each quote, so treat this as a snapshot from around late November to 1 December 2026, not a verified close.\n- Some results were stale or unreliable and I excluded them: a CoinCarp figure of about $0.056 and a TradingView figure labelled 451 days old. A Crypto.com US figure of roughly $0.0000000000004 looks like a data error.\n- I did not directly check the Coinbase WLFI-USD candle endpoint or confirm that the WLFI-USD pair is currently trading normally on Coinbase. The Coinbase price page confirms a WLFI price but not the pair's status.\n\n**2. Relevant background and scheduled events**\n- Governance: In April 2026 WLFI holders approved a proposal to unlock about 62 billion tokens. The plan would see insiders burn 10% of their holdings and begin unlocking 40.7 billion tokens after a two-year cliff. Under the proposal, the tokens do not enter circulation until after that cliff, so this tranche should not reach the market before about 2028 if the terms hold.\n- Price reaction: The token fell sharply around the vote. One report said it was down nearly 13% at publication time to $0.064, and others reported drops of about 16\u201320% around 30 April 2026.\n- Lock-up rule: On 16 March 2026, holders approved a six-month lock-up rule for certain transfers. That would imply some restrictions expired around September 2026, but I did not verify what has changed since. This is my inference, not a sourced fact.\n- Litigation: Justin Sun has sued the project over frozen tokens. I did not check the current status of that case.\n- Scheduled events before 11 Dec 2026: I found no scheduled governance votes, unlocks, or other dated catalysts in the window. This is an absence of evidence from one search, not confirmation that none exist.\n\n**3. How often things like this have happened (base rate)**\n- Large single-day moves are common for WLFI in the sources I found. Reported examples include drops of about 13% and 20% in April 2026, and 24-hour swings of roughly +7% to +12% and -19% to -20% in various snapshots.\n- The 7-day and 30-day figures show a persistent downtrend: about -63% to -69% over a week and about -73% to -74% over a month in several snapshots. Over one year, the sources show declines of about 90% or more.\n- I did not compute a historical volatility figure or a distribution of 10-day returns, so I cannot give a quantified base rate.\n\n**4. How the question resolves if nothing changes**\n- The primary value is the open of Coinbase's one-hour WLFI-USD candle starting at 12:00:00 UTC on 11 Dec 2026, read from the fourth field of the candle row.\n- If Coinbase's market is delisted, suspended, or limit-only during that hour, the fallback is the open of Binance's WLFI/USDT 12:00 UTC candle.\n- If Coinbase is operating normally but has no trade in that hour, the value is the close of the most recent earlier hourly candle.\n- If neither exchange gives a usable value, the fallback is the CoinGecko price at or before 12:00 UTC on that date.\n- Under a no-change scenario, the resolved value would be whatever the market prints at that hour. The most recent reference level I found is about $0.013\u2013$0.015.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate.** WLFI has no comparable history to count against. Its monthly closes were mostly $0.05\u20130.06 from April to October 2026, then fell to about $0.013 in November. Coinlib lists April at $0.061 and October at $0.050, and it puts November at $0.013 with a -73.7% move (Nov 2026 | $0.050084 | $0.051873 | $0.01237 | $0.013156 | -73.73%). That regime change is the main fact. I could not count how often 10-day moves of this size occurred, and I did not compute volatility.\n\n**Primary source.** I did not access Coinbase's candle endpoint, so I have no first-hand open for the 12:00 UTC hour. Reported levels, all undated or from Nov 30\u2013Dec 1:\n- A CoinGecko reading of $0.01354 at 12:13 UTC on 30 November (WLFI was trading at $0.01354 at 12:13 PM UTC, according to CoinGecko).\n- About $0.0142 on 1 December, up 7.6% over 24 hours (crypto.news).\n- The Coinbase page's $0.01483, which I could not date.\n\nLows vary by source: $0.01237 on 30 November per Coinlib, and $0.0129 on Binance on Sunday night per Unchained.\n\n**Evidence against the first rundown's bearish path:**\n- Daily RSI was about 12, which crypto.news called deeply oversold (same article as the 1 Dec price).\n- World Liberty cut the liquidation price on its WLFI-backed loan from above $0.02 to about $0.00631, which lowers forced-selling pressure (Gizmodo).\n- Coinlib says the price had risen about 10% from its low. A possible buyback programme was also previously outlined (NewsBTC).\n- Yahoo cited Coinbase data for the crash, which suggests the WLFI-USD pair was trading normally. That makes fallback (1) less likely, but I did not confirm the pair's status.\n\n**Risk to the Coinbase primary:** Justin Sun publicly called on regulators to delist WLFI and USD1 (CBS). I found no delisting order, so this is a tail risk, not a finding.\n\n**Already decided?** No. The resolution hour is 10 days away, and I found no sign the outcome is fixed. The sources do not agree on the current level.\n\n**Could not find:** the Coinbase candle values, a historical 10-day return distribution, any dated catalysts before 11 December, and the status of the Sun litigation.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T10:02:34.505513+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:15:00+00:00",
+ "status": "forecast",
+ "title": "What will the Coinbase WLFI/USD price be at 12:00 UTC on December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46882"
+}
