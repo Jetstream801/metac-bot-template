@@ -1,0 +1,2153 @@
+{
+ "accessed_at": "2026-12-01T06:27:57.418006+00:00",
+ "close_time": "2026-12-01T09:21:06+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.140116,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001149,
+   "in": 3993,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015044,
+   "in": 3952,
+   "out": 714,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.03291,
+   "in": 9620,
+   "out": 1367,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.002655,
+   "in": 18280,
+   "out": 1653,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025017,
+   "in": 36817,
+   "out": 2670,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.0245,
+   "in": 26989,
+   "out": 3602,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03796,
+   "in": 4810,
+   "out": 936,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000881,
+   "in": 2386,
+   "out": 1285,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T09:21:06+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T06:29:04.114879+00:00",
+ "num_forecasters": 92,
+ "open_time": "2026-12-01T06:21:06+00:00",
+ "post_id": 46873,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.05126641456666667,
+    "value": 0.515
+   },
+   {
+    "percentile": 0.052132829133333336,
+    "value": 0.53
+   },
+   {
+    "percentile": 0.052999243700000004,
+    "value": 0.545
+   },
+   {
+    "percentile": 0.053865658233333336,
+    "value": 0.56
+   },
+   {
+    "percentile": 0.054732072799999996,
+    "value": 0.575
+   },
+   {
+    "percentile": 0.05559848736666667,
+    "value": 0.59
+   },
+   {
+    "percentile": 0.05646490193333333,
+    "value": 0.605
+   },
+   {
+    "percentile": 0.0573313165,
+    "value": 0.62
+   },
+   {
+    "percentile": 0.05819773113333334,
+    "value": 0.635
+   },
+   {
+    "percentile": 0.059064145699999994,
+    "value": 0.65
+   },
+   {
+    "percentile": 0.05993056023333334,
+    "value": 0.665
+   },
+   {
+    "percentile": 0.060796974799999993,
+    "value": 0.6799999999999999
+   },
+   {
+    "percentile": 0.06166338936666666,
+    "value": 0.6950000000000001
+   },
+   {
+    "percentile": 0.06252980393333334,
+    "value": 0.71
+   },
+   {
+    "percentile": 0.0633962185,
+    "value": 0.725
+   },
+   {
+    "percentile": 0.06426263306666667,
+    "value": 0.74
+   },
+   {
+    "percentile": 0.06512904763333334,
+    "value": 0.755
+   },
+   {
+    "percentile": 0.06599546216666667,
+    "value": 0.77
+   },
+   {
+    "percentile": 0.06686187673333334,
+    "value": 0.785
+   },
+   {
+    "percentile": 0.06772829130000001,
+    "value": 0.8
+   },
+   {
+    "percentile": 0.06859470586666666,
+    "value": 0.815
+   },
+   {
+    "percentile": 0.06946112043333334,
+    "value": 0.8300000000000001
+   },
+   {
+    "percentile": 0.070327535,
+    "value": 0.845
+   },
+   {
+    "percentile": 0.07119394956666668,
+    "value": 0.86
+   },
+   {
+    "percentile": 0.0720603641,
+    "value": 0.875
+   },
+   {
+    "percentile": 0.07292677873333332,
+    "value": 0.89
+   },
+   {
+    "percentile": 0.07379319329999999,
+    "value": 0.905
+   },
+   {
+    "percentile": 0.07465960786666666,
+    "value": 0.92
+   },
+   {
+    "percentile": 0.07552602243333333,
+    "value": 0.9349999999999999
+   },
+   {
+    "percentile": 0.076392437,
+    "value": 0.95
+   },
+   {
+    "percentile": 0.07725885156666666,
+    "value": 0.965
+   },
+   {
+    "percentile": 0.0781252661,
+    "value": 0.98
+   },
+   {
+    "percentile": 0.07899168066666666,
+    "value": 0.995
+   },
+   {
+    "percentile": 0.07985809523333333,
+    "value": 1.01
+   },
+   {
+    "percentile": 0.0807245098,
+    "value": 1.025
+   },
+   {
+    "percentile": 0.08159092436666666,
+    "value": 1.04
+   },
+   {
+    "percentile": 0.08245733893333333,
+    "value": 1.055
+   },
+   {
+    "percentile": 0.0833237535,
+    "value": 1.07
+   },
+   {
+    "percentile": 0.08419016803333335,
+    "value": 1.085
+   },
+   {
+    "percentile": 0.0850565826,
+    "value": 1.1
+   },
+   {
+    "percentile": 0.08592299716666667,
+    "value": 1.115
+   },
+   {
+    "percentile": 0.08678941173333334,
+    "value": 1.13
+   },
+   {
+    "percentile": 0.08765582636666668,
+    "value": 1.145
+   },
+   {
+    "percentile": 0.08852224093333333,
+    "value": 1.1600000000000001
+   },
+   {
+    "percentile": 0.08938865550000001,
+    "value": 1.175
+   },
+   {
+    "percentile": 0.09025507003333333,
+    "value": 1.19
+   },
+   {
+    "percentile": 0.09112148460000001,
+    "value": 1.205
+   },
+   {
+    "percentile": 0.09198789916666666,
+    "value": 1.22
+   },
+   {
+    "percentile": 0.09285431373333332,
+    "value": 1.2349999999999999
+   },
+   {
+    "percentile": 0.0937207283,
+    "value": 1.25
+   },
+   {
+    "percentile": 0.09458714286666665,
+    "value": 1.2650000000000001
+   },
+   {
+    "percentile": 0.09545355743333334,
+    "value": 1.28
+   },
+   {
+    "percentile": 0.09631997196666668,
+    "value": 1.295
+   },
+   {
+    "percentile": 0.09718638653333334,
+    "value": 1.31
+   },
+   {
+    "percentile": 0.09805280109999999,
+    "value": 1.3250000000000002
+   },
+   {
+    "percentile": 0.09891921566666666,
+    "value": 1.34
+   },
+   {
+    "percentile": 0.1005769643,
+    "value": 1.355
+   },
+   {
+    "percentile": 0.10381738096666666,
+    "value": 1.3699999999999999
+   },
+   {
+    "percentile": 0.10705779763333333,
+    "value": 1.385
+   },
+   {
+    "percentile": 0.11029821426666668,
+    "value": 1.4
+   },
+   {
+    "percentile": 0.11353863093333333,
+    "value": 1.415
+   },
+   {
+    "percentile": 0.1167790476,
+    "value": 1.43
+   },
+   {
+    "percentile": 0.12001946429999999,
+    "value": 1.445
+   },
+   {
+    "percentile": 0.12325988096666667,
+    "value": 1.46
+   },
+   {
+    "percentile": 0.12650029763333334,
+    "value": 1.475
+   },
+   {
+    "percentile": 0.1297407143,
+    "value": 1.49
+   },
+   {
+    "percentile": 0.13298113093333333,
+    "value": 1.5050000000000001
+   },
+   {
+    "percentile": 0.13622154760000002,
+    "value": 1.52
+   },
+   {
+    "percentile": 0.13946196426666665,
+    "value": 1.535
+   },
+   {
+    "percentile": 0.14270238096666668,
+    "value": 1.5499999999999998
+   },
+   {
+    "percentile": 0.14785538563333334,
+    "value": 1.565
+   },
+   {
+    "percentile": 0.15300839026666666,
+    "value": 1.58
+   },
+   {
+    "percentile": 0.15816139493333334,
+    "value": 1.595
+   },
+   {
+    "percentile": 0.16331439956666668,
+    "value": 1.6099999999999999
+   },
+   {
+    "percentile": 0.1684674042333333,
+    "value": 1.625
+   },
+   {
+    "percentile": 0.17362040889999997,
+    "value": 1.6400000000000001
+   },
+   {
+    "percentile": 0.17877341356666665,
+    "value": 1.655
+   },
+   {
+    "percentile": 0.18392641823333333,
+    "value": 1.67
+   },
+   {
+    "percentile": 0.19072276963333334,
+    "value": 1.685
+   },
+   {
+    "percentile": 0.19751912106666666,
+    "value": 1.7000000000000002
+   },
+   {
+    "percentile": 0.20572690110000003,
+    "value": 1.715
+   },
+   {
+    "percentile": 0.21393468110000002,
+    "value": 1.73
+   },
+   {
+    "percentile": 0.2221424611,
+    "value": 1.7449999999999999
+   },
+   {
+    "percentile": 0.23035024110000002,
+    "value": 1.76
+   },
+   {
+    "percentile": 0.2385580211,
+    "value": 1.775
+   },
+   {
+    "percentile": 0.24796858373333333,
+    "value": 1.79
+   },
+   {
+    "percentile": 0.25798053763333334,
+    "value": 1.805
+   },
+   {
+    "percentile": 0.2679924915333333,
+    "value": 1.82
+   },
+   {
+    "percentile": 0.2780044454666667,
+    "value": 1.835
+   },
+   {
+    "percentile": 0.28801639939999996,
+    "value": 1.85
+   },
+   {
+    "percentile": 0.29802835330000005,
+    "value": 1.865
+   },
+   {
+    "percentile": 0.3080403072,
+    "value": 1.8800000000000001
+   },
+   {
+    "percentile": 0.31805226113333335,
+    "value": 1.895
+   },
+   {
+    "percentile": 0.32806421506666666,
+    "value": 1.91
+   },
+   {
+    "percentile": 0.33807616896666665,
+    "value": 1.9249999999999998
+   },
+   {
+    "percentile": 0.34808812289999996,
+    "value": 1.94
+   },
+   {
+    "percentile": 0.3581000768,
+    "value": 1.955
+   },
+   {
+    "percentile": 0.3681120307333334,
+    "value": 1.97
+   },
+   {
+    "percentile": 0.37855858873333337,
+    "value": 1.9849999999999999
+   },
+   {
+    "percentile": 0.38987435499999995,
+    "value": 2.0
+   },
+   {
+    "percentile": 0.40119012119999997,
+    "value": 2.015
+   },
+   {
+    "percentile": 0.41250588743333333,
+    "value": 2.0300000000000002
+   },
+   {
+    "percentile": 0.4250696537,
+    "value": 2.045
+   },
+   {
+    "percentile": 0.4383861818333334,
+    "value": 2.06
+   },
+   {
+    "percentile": 0.45207909090000004,
+    "value": 2.075
+   },
+   {
+    "percentile": 0.465772,
+    "value": 2.09
+   },
+   {
+    "percentile": 0.4794649091,
+    "value": 2.105
+   },
+   {
+    "percentile": 0.49315781816666665,
+    "value": 2.12
+   },
+   {
+    "percentile": 0.5068507272666666,
+    "value": 2.1350000000000002
+   },
+   {
+    "percentile": 0.5205436363666667,
+    "value": 2.1500000000000004
+   },
+   {
+    "percentile": 0.5342365454666668,
+    "value": 2.165
+   },
+   {
+    "percentile": 0.5479294545333332,
+    "value": 2.18
+   },
+   {
+    "percentile": 0.5616223636333333,
+    "value": 2.195
+   },
+   {
+    "percentile": 0.5746737142999999,
+    "value": 2.21
+   },
+   {
+    "percentile": 0.5873176190333333,
+    "value": 2.2249999999999996
+   },
+   {
+    "percentile": 0.5997881904666666,
+    "value": 2.2399999999999998
+   },
+   {
+    "percentile": 0.6122587619000001,
+    "value": 2.255
+   },
+   {
+    "percentile": 0.6247293333333334,
+    "value": 2.27
+   },
+   {
+    "percentile": 0.6371999047666667,
+    "value": 2.285
+   },
+   {
+    "percentile": 0.6496704762,
+    "value": 2.3
+   },
+   {
+    "percentile": 0.6617176190666666,
+    "value": 2.315
+   },
+   {
+    "percentile": 0.6737647618999999,
+    "value": 2.33
+   },
+   {
+    "percentile": 0.6858119047666666,
+    "value": 2.3449999999999998
+   },
+   {
+    "percentile": 0.6978590476000001,
+    "value": 2.36
+   },
+   {
+    "percentile": 0.7099061904666667,
+    "value": 2.375
+   },
+   {
+    "percentile": 0.7219533333333334,
+    "value": 2.39
+   },
+   {
+    "percentile": 0.7340004762,
+    "value": 2.4050000000000002
+   },
+   {
+    "percentile": 0.7460476190666667,
+    "value": 2.42
+   },
+   {
+    "percentile": 0.7562422619000001,
+    "value": 2.435
+   },
+   {
+    "percentile": 0.7664369047666666,
+    "value": 2.45
+   },
+   {
+    "percentile": 0.7766315476000001,
+    "value": 2.465
+   },
+   {
+    "percentile": 0.7868261904666666,
+    "value": 2.48
+   },
+   {
+    "percentile": 0.7950360119000001,
+    "value": 2.495
+   },
+   {
+    "percentile": 0.8032458333333333,
+    "value": 2.5100000000000002
+   },
+   {
+    "percentile": 0.8114556547666667,
+    "value": 2.5250000000000004
+   },
+   {
+    "percentile": 0.8196654762,
+    "value": 2.54
+   },
+   {
+    "percentile": 0.8278752976333333,
+    "value": 2.555
+   },
+   {
+    "percentile": 0.8360851190333333,
+    "value": 2.57
+   },
+   {
+    "percentile": 0.8426936594333333,
+    "value": 2.585
+   },
+   {
+    "percentile": 0.8460996376666667,
+    "value": 2.5999999999999996
+   },
+   {
+    "percentile": 0.8495056159333334,
+    "value": 2.6149999999999998
+   },
+   {
+    "percentile": 0.8529115942000001,
+    "value": 2.63
+   },
+   {
+    "percentile": 0.8563175724666666,
+    "value": 2.645
+   },
+   {
+    "percentile": 0.8597235507333334,
+    "value": 2.66
+   },
+   {
+    "percentile": 0.8631295290000001,
+    "value": 2.675
+   },
+   {
+    "percentile": 0.8665355072333334,
+    "value": 2.69
+   },
+   {
+    "percentile": 0.8699414855000001,
+    "value": 2.705
+   },
+   {
+    "percentile": 0.8733474637666667,
+    "value": 2.7199999999999998
+   },
+   {
+    "percentile": 0.8767534420333334,
+    "value": 2.735
+   },
+   {
+    "percentile": 0.8801594203,
+    "value": 2.75
+   },
+   {
+    "percentile": 0.8835653985666667,
+    "value": 2.765
+   },
+   {
+    "percentile": 0.8869713768,
+    "value": 2.7800000000000002
+   },
+   {
+    "percentile": 0.8903773550666667,
+    "value": 2.795
+   },
+   {
+    "percentile": 0.8929894047666668,
+    "value": 2.81
+   },
+   {
+    "percentile": 0.8952044901666666,
+    "value": 2.825
+   },
+   {
+    "percentile": 0.8974195755666666,
+    "value": 2.84
+   },
+   {
+    "percentile": 0.8996346609666667,
+    "value": 2.855
+   },
+   {
+    "percentile": 0.9018497463666666,
+    "value": 2.87
+   },
+   {
+    "percentile": 0.9040648317666667,
+    "value": 2.8850000000000002
+   },
+   {
+    "percentile": 0.9062799172,
+    "value": 2.9000000000000004
+   },
+   {
+    "percentile": 0.9073629192666667,
+    "value": 2.915
+   },
+   {
+    "percentile": 0.9084459213333332,
+    "value": 2.93
+   },
+   {
+    "percentile": 0.9095289233666667,
+    "value": 2.945
+   },
+   {
+    "percentile": 0.9106119254666667,
+    "value": 2.96
+   },
+   {
+    "percentile": 0.9116949275333334,
+    "value": 2.9749999999999996
+   },
+   {
+    "percentile": 0.9127779296000001,
+    "value": 2.9899999999999998
+   },
+   {
+    "percentile": 0.9138609317,
+    "value": 3.005
+   },
+   {
+    "percentile": 0.9149439337666666,
+    "value": 3.02
+   },
+   {
+    "percentile": 0.9160269358,
+    "value": 3.035
+   },
+   {
+    "percentile": 0.9171099378666666,
+    "value": 3.05
+   },
+   {
+    "percentile": 0.9181929399666666,
+    "value": 3.065
+   },
+   {
+    "percentile": 0.9192759420333334,
+    "value": 3.08
+   },
+   {
+    "percentile": 0.9203589441000001,
+    "value": 3.0949999999999998
+   },
+   {
+    "percentile": 0.9214419461999999,
+    "value": 3.11
+   },
+   {
+    "percentile": 0.9225249482333334,
+    "value": 3.125
+   },
+   {
+    "percentile": 0.9236079503,
+    "value": 3.14
+   },
+   {
+    "percentile": 0.9246909523666665,
+    "value": 3.1550000000000002
+   },
+   {
+    "percentile": 0.9257739544666667,
+    "value": 3.17
+   },
+   {
+    "percentile": 0.9268569565333333,
+    "value": 3.185
+   },
+   {
+    "percentile": 0.9279399585666667,
+    "value": 3.2
+   },
+   {
+    "percentile": 0.9290229606666668,
+    "value": 3.215
+   },
+   {
+    "percentile": 0.9301059627333333,
+    "value": 3.23
+   },
+   {
+    "percentile": 0.9311889647999999,
+    "value": 3.245
+   },
+   {
+    "percentile": 0.9322719668666668,
+    "value": 3.2600000000000002
+   },
+   {
+    "percentile": 0.9333549689666666,
+    "value": 3.2750000000000004
+   },
+   {
+    "percentile": 0.934437971,
+    "value": 3.29
+   },
+   {
+    "percentile": 0.9355209730666667,
+    "value": 3.305
+   },
+   {
+    "percentile": 0.9366039751666667,
+    "value": 3.32
+   },
+   {
+    "percentile": 0.9376869772333333,
+    "value": 3.335
+   },
+   {
+    "percentile": 0.9387699793,
+    "value": 3.3499999999999996
+   },
+   {
+    "percentile": 0.9398529813666666,
+    "value": 3.3649999999999998
+   },
+   {
+    "percentile": 0.9409359834333334,
+    "value": 3.38
+   },
+   {
+    "percentile": 0.9420189855,
+    "value": 3.395
+   },
+   {
+    "percentile": 0.9431019875666666,
+    "value": 3.41
+   },
+   {
+    "percentile": 0.9441849896666666,
+    "value": 3.425
+   },
+   {
+    "percentile": 0.9452679917333334,
+    "value": 3.44
+   },
+   {
+    "percentile": 0.9463509938,
+    "value": 3.455
+   },
+   {
+    "percentile": 0.9474339958333333,
+    "value": 3.4699999999999998
+   },
+   {
+    "percentile": 0.9485169979333333,
+    "value": 3.485
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": 3.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 0.5,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 3.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.051701,
+  0.052607,
+  0.053513,
+  0.054419,
+  0.055325,
+  0.056231,
+  0.057137,
+  0.058043,
+  0.058949,
+  0.059855,
+  0.060761,
+  0.061667,
+  0.062573,
+  0.063479,
+  0.064385,
+  0.065291,
+  0.066197,
+  0.067104,
+  0.06801,
+  0.068916,
+  0.069822,
+  0.070728,
+  0.071634,
+  0.07254,
+  0.073446,
+  0.074352,
+  0.075258,
+  0.076164,
+  0.07707,
+  0.077976,
+  0.078882,
+  0.079788,
+  0.080694,
+  0.0816,
+  0.082506,
+  0.083412,
+  0.084318,
+  0.085224,
+  0.08613,
+  0.087036,
+  0.087942,
+  0.088848,
+  0.089754,
+  0.09066,
+  0.091566,
+  0.092472,
+  0.093378,
+  0.094284,
+  0.09519,
+  0.096096,
+  0.097002,
+  0.097908,
+  0.098814,
+  0.09972,
+  0.100626,
+  0.101532,
+  0.10322,
+  0.106472,
+  0.109723,
+  0.112975,
+  0.116226,
+  0.119478,
+  0.122729,
+  0.125981,
+  0.129232,
+  0.132484,
+  0.135735,
+  0.138987,
+  0.142238,
+  0.14549,
+  0.150631,
+  0.155772,
+  0.160913,
+  0.166055,
+  0.171196,
+  0.176337,
+  0.181478,
+  0.186619,
+  0.193384,
+  0.200149,
+  0.208308,
+  0.216467,
+  0.224627,
+  0.232786,
+  0.240945,
+  0.250293,
+  0.260235,
+  0.270177,
+  0.280118,
+  0.29006,
+  0.300002,
+  0.309944,
+  0.319886,
+  0.329827,
+  0.339769,
+  0.349711,
+  0.359653,
+  0.369595,
+  0.379966,
+  0.391196,
+  0.402426,
+  0.413656,
+  0.426119,
+  0.439326,
+  0.452904,
+  0.466483,
+  0.480061,
+  0.49364,
+  0.507219,
+  0.520797,
+  0.534376,
+  0.547954,
+  0.561533,
+  0.574478,
+  0.58702,
+  0.599391,
+  0.611762,
+  0.624133,
+  0.636504,
+  0.648874,
+  0.660827,
+  0.67278,
+  0.684732,
+  0.696685,
+  0.708637,
+  0.72059,
+  0.732542,
+  0.744495,
+  0.754617,
+  0.76474,
+  0.774862,
+  0.784984,
+  0.793146,
+  0.801307,
+  0.809468,
+  0.817629,
+  0.825791,
+  0.833952,
+  0.840531,
+  0.843946,
+  0.847362,
+  0.850777,
+  0.854192,
+  0.857607,
+  0.861022,
+  0.864437,
+  0.867852,
+  0.871267,
+  0.874682,
+  0.878098,
+  0.881513,
+  0.884928,
+  0.888343,
+  0.890974,
+  0.893212,
+  0.895451,
+  0.897689,
+  0.899928,
+  0.902166,
+  0.904405,
+  0.905525,
+  0.906645,
+  0.907765,
+  0.908885,
+  0.910005,
+  0.911125,
+  0.912245,
+  0.913365,
+  0.914485,
+  0.915605,
+  0.916725,
+  0.917845,
+  0.918965,
+  0.920085,
+  0.921205,
+  0.922325,
+  0.923445,
+  0.924565,
+  0.925685,
+  0.926805,
+  0.927925,
+  0.929045,
+  0.930165,
+  0.931285,
+  0.932405,
+  0.933525,
+  0.934645,
+  0.935765,
+  0.936885,
+  0.938005,
+  0.939125,
+  0.940245,
+  0.941365,
+  0.942485,
+  0.943605,
+  0.944725,
+  0.945845,
+  0.946965,
+  0.948085,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47131,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.051322,
+    0.052244,
+    0.053165,
+    0.054087,
+    0.055009,
+    0.055931,
+    0.056852,
+    0.057774,
+    0.058696,
+    0.059618,
+    0.060539,
+    0.061461,
+    0.062383,
+    0.063305,
+    0.064226,
+    0.065148,
+    0.06607,
+    0.066992,
+    0.067914,
+    0.068835,
+    0.069757,
+    0.070679,
+    0.071601,
+    0.072522,
+    0.073444,
+    0.074366,
+    0.075288,
+    0.076209,
+    0.077131,
+    0.078053,
+    0.078975,
+    0.079896,
+    0.080818,
+    0.08174,
+    0.082662,
+    0.083584,
+    0.084505,
+    0.085427,
+    0.086349,
+    0.087271,
+    0.088192,
+    0.089114,
+    0.090036,
+    0.090958,
+    0.091879,
+    0.092801,
+    0.093723,
+    0.094645,
+    0.095566,
+    0.096488,
+    0.09741,
+    0.098332,
+    0.099254,
+    0.100175,
+    0.101097,
+    0.102019,
+    0.104061,
+    0.108346,
+    0.11263,
+    0.116914,
+    0.121199,
+    0.125483,
+    0.129767,
+    0.134051,
+    0.138336,
+    0.14262,
+    0.146904,
+    0.151189,
+    0.155473,
+    0.159757,
+    0.164041,
+    0.168326,
+    0.17261,
+    0.176894,
+    0.181179,
+    0.185463,
+    0.189747,
+    0.194031,
+    0.198316,
+    0.2026,
+    0.211119,
+    0.219637,
+    0.228156,
+    0.236674,
+    0.245193,
+    0.253711,
+    0.26223,
+    0.270749,
+    0.279267,
+    0.287786,
+    0.296304,
+    0.304823,
+    0.313341,
+    0.32186,
+    0.330379,
+    0.338897,
+    0.347416,
+    0.355934,
+    0.364453,
+    0.372971,
+    0.38149,
+    0.390009,
+    0.398527,
+    0.409304,
+    0.42121,
+    0.433116,
+    0.445022,
+    0.456928,
+    0.468834,
+    0.48074,
+    0.492646,
+    0.504552,
+    0.516458,
+    0.528364,
+    0.54027,
+    0.552176,
+    0.564082,
+    0.575988,
+    0.587894,
+    0.5998,
+    0.610436,
+    0.621071,
+    0.631707,
+    0.642343,
+    0.652979,
+    0.663614,
+    0.67425,
+    0.684886,
+    0.695521,
+    0.706157,
+    0.716793,
+    0.727429,
+    0.738064,
+    0.7487,
+    0.759336,
+    0.769971,
+    0.780607,
+    0.791243,
+    0.799894,
+    0.804575,
+    0.809256,
+    0.813937,
+    0.818619,
+    0.8233,
+    0.827981,
+    0.832662,
+    0.837344,
+    0.842025,
+    0.846706,
+    0.851387,
+    0.856069,
+    0.86075,
+    0.865431,
+    0.870112,
+    0.874794,
+    0.879475,
+    0.884156,
+    0.888837,
+    0.893519,
+    0.8982,
+    0.899485,
+    0.90077,
+    0.902055,
+    0.90334,
+    0.904625,
+    0.90591,
+    0.907195,
+    0.90848,
+    0.909765,
+    0.91105,
+    0.912335,
+    0.91362,
+    0.914905,
+    0.91619,
+    0.917475,
+    0.91876,
+    0.920045,
+    0.92133,
+    0.922615,
+    0.9239,
+    0.925185,
+    0.92647,
+    0.927755,
+    0.92904,
+    0.930325,
+    0.93161,
+    0.932895,
+    0.93418,
+    0.935465,
+    0.93675,
+    0.938035,
+    0.93932,
+    0.940605,
+    0.94189,
+    0.943175,
+    0.94446,
+    0.945745,
+    0.94703,
+    0.948315,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1.35
+     },
+     {
+      "percentile": 0.2,
+      "value": 1.7
+     },
+     {
+      "percentile": 0.4,
+      "value": 2.05
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.3
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.58
+     },
+     {
+      "percentile": 0.9,
+      "value": 2.9
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 3.5,
+    "zero_point": null
+   },
+   "question_id": 47131,
+   "reasoning": "(a) The outcome becomes known on December 11, 2026, which is 10 days from today (December 1). DefiLlama's snapshot for that date is published shortly after 00:00 UTC.\n\n(b) If nothing changed, the value would be about 2.50B, the November 30 reading of 2.519B.\n\n(c) If the trend continued, supply fell about 37% over the last 30 days, and by $100\u2013260M per day in the final week. Extrapolating the recent pace of roughly 0.3B per week gives about 1.9B by December 11. Declines usually decay after a panic, though. The depeg was repaired by arbitrage, and the remaining holders may be stickier. Some DeFi positions, such as Dolomite, may unwind further. A more likely path is a slower decline to about 2.0\u20132.4B.\n\n(d) There are no explicit expert or market forecasts. Sentiment is bearish: crypto is in extreme fear, WLFI has crashed, and Congressional scrutiny is expected in January. The question creator's range of 0.5\u20133.5B is wide and centered around 2B.\n\n(e) Low scenario: a second wave of redemptions follows another WLFI or Dolomite shock, or a negative attestation finding. BitGo-approved clients and trading firms keep redeeming, and supply falls to about 1.0\u20131.5B. A bank-run dynamic could push it lower.\n\n(f) High scenario: WLF mints new USD1 to repay Dolomite or to fund a partner deal, such as an MGX-style transaction or an exchange listing incentive. Alternatively, a clean KPMG attestation restores confidence. Supply then rebounds to 3.0\u20133.5B.\n\nI put the median a bit below the current level, at about 2.2B, with a fat left tail and a modest right tail.\n\nPercentile 10: 1.35\nPercentile 20: 1.7\nPercentile 40: 2.05\nPercentile 60: 2.3\nPercentile 80: 2.58\nPercentile 90: 2.9",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051322,
+    0.052244,
+    0.053165,
+    0.054087,
+    0.055009,
+    0.055931,
+    0.056852,
+    0.057774,
+    0.058696,
+    0.059618,
+    0.060539,
+    0.061461,
+    0.062383,
+    0.063305,
+    0.064226,
+    0.065148,
+    0.06607,
+    0.066992,
+    0.067914,
+    0.068835,
+    0.069757,
+    0.070679,
+    0.071601,
+    0.072522,
+    0.073444,
+    0.074366,
+    0.075288,
+    0.076209,
+    0.077131,
+    0.078053,
+    0.078975,
+    0.079896,
+    0.080818,
+    0.08174,
+    0.082662,
+    0.083584,
+    0.084505,
+    0.085427,
+    0.086349,
+    0.087271,
+    0.088192,
+    0.089114,
+    0.090036,
+    0.090958,
+    0.091879,
+    0.092801,
+    0.093723,
+    0.094645,
+    0.095566,
+    0.096488,
+    0.09741,
+    0.098332,
+    0.099254,
+    0.100175,
+    0.101097,
+    0.102019,
+    0.104297,
+    0.109287,
+    0.114277,
+    0.119267,
+    0.124257,
+    0.129247,
+    0.134237,
+    0.139227,
+    0.144217,
+    0.149207,
+    0.154197,
+    0.159187,
+    0.164177,
+    0.169167,
+    0.174157,
+    0.179147,
+    0.184137,
+    0.189127,
+    0.194117,
+    0.199107,
+    0.205273,
+    0.213791,
+    0.22231,
+    0.230829,
+    0.239347,
+    0.247866,
+    0.256384,
+    0.264903,
+    0.273421,
+    0.28194,
+    0.290459,
+    0.298977,
+    0.307496,
+    0.316014,
+    0.324533,
+    0.333051,
+    0.34157,
+    0.350089,
+    0.358607,
+    0.367126,
+    0.375644,
+    0.384163,
+    0.392681,
+    0.4012,
+    0.413106,
+    0.425012,
+    0.436918,
+    0.448824,
+    0.46073,
+    0.472636,
+    0.484542,
+    0.496448,
+    0.508354,
+    0.52026,
+    0.532166,
+    0.544072,
+    0.555978,
+    0.567884,
+    0.57979,
+    0.591696,
+    0.602943,
+    0.612873,
+    0.622803,
+    0.632733,
+    0.642663,
+    0.652593,
+    0.662523,
+    0.672453,
+    0.682383,
+    0.692313,
+    0.702243,
+    0.712173,
+    0.722103,
+    0.732033,
+    0.741963,
+    0.751893,
+    0.761823,
+    0.771753,
+    0.781683,
+    0.791613,
+    0.799897,
+    0.804887,
+    0.809877,
+    0.814867,
+    0.819857,
+    0.824847,
+    0.829837,
+    0.834827,
+    0.839817,
+    0.844807,
+    0.849797,
+    0.854787,
+    0.859777,
+    0.864767,
+    0.869757,
+    0.874747,
+    0.879737,
+    0.884727,
+    0.889717,
+    0.894707,
+    0.89843,
+    0.89962,
+    0.90081,
+    0.902,
+    0.90319,
+    0.90438,
+    0.90557,
+    0.90676,
+    0.90795,
+    0.90914,
+    0.91033,
+    0.91152,
+    0.91271,
+    0.9139,
+    0.91509,
+    0.91628,
+    0.91747,
+    0.91866,
+    0.91985,
+    0.92104,
+    0.92223,
+    0.92342,
+    0.92461,
+    0.9258,
+    0.92699,
+    0.92818,
+    0.92937,
+    0.93056,
+    0.93175,
+    0.93294,
+    0.93413,
+    0.93532,
+    0.93651,
+    0.9377,
+    0.93889,
+    0.94008,
+    0.94127,
+    0.94246,
+    0.94365,
+    0.94484,
+    0.94603,
+    0.94722,
+    0.94841,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1.35
+     },
+     {
+      "percentile": 0.2,
+      "value": 1.65
+     },
+     {
+      "percentile": 0.4,
+      "value": 2.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.55
+     },
+     {
+      "percentile": 0.9,
+      "value": 2.85
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 3.5,
+    "zero_point": null
+   },
+   "question_id": 47131,
+   "reasoning": "(a) The question resolves on December 11, 2026, so about 10 days remain from today, December 1.\n\n(b) If nothing changed, the supply would stay near 2.5B, the November 30 reading of 2.519B. The CoinGecko figure is slightly lower at 2.47B.\n\n(c) If the trend continued, supply would keep falling by roughly 100\u2013250M per day at first. The pace would probably slow as the peg recovered and the panic redemptions ran out. A decline of about 37% per month would put supply near 1.9B after 11 days. Redemption is limited to approved BitGo clients, and arbitrageurs have already taken the discounted tokens. Over the last week the decline was about 12%, or roughly 0.34B. Continuing at that rate would give about 2.5 \u2212 0.5 = 2.0B by December 11. Accelerating outflows from lost confidence could push it toward 1.5B.\n\n(d) No market or expert forecasts exist. The question creator's range is 0.5\u20133.5B. Analysts expect continued scrutiny, and the next attestation is due in December. If it shows full backing, that would stabilize confidence.\n\n(e) Low scenario: the attestation or a congressional or regulatory development revives the depeg. Further WLFI token collapse and Dolomite liquidations could trigger a run, and large holders such as Binance-related market makers or DeFi pools could redeem. Supply could fall to about 1.0\u20131.3B.\n\n(f) High scenario: a large partner mints, for example an exchange or MGX-style deal, or WLFI incentives revive demand. Supply could rebound to 3.0\u20133.5B. The peg is restored and the attestation is clean, so there is some chance of stabilization or a modest rebound.\n\nThe median is about 2.2B. Outflows were slowing after the depeg spike, but momentum is negative. Redemption pressure was large through November 30, and the first days of December likely continued the decline, though more slowly.\n\nPercentile 10: 1.35\nPercentile 20: 1.65\nPercentile 40: 2.0\nPercentile 60: 2.25\nPercentile 80: 2.55\nPercentile 90: 2.85",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051322,
+    0.052244,
+    0.053165,
+    0.054087,
+    0.055009,
+    0.055931,
+    0.056852,
+    0.057774,
+    0.058696,
+    0.059618,
+    0.060539,
+    0.061461,
+    0.062383,
+    0.063305,
+    0.064226,
+    0.065148,
+    0.06607,
+    0.066992,
+    0.067914,
+    0.068835,
+    0.069757,
+    0.070679,
+    0.071601,
+    0.072522,
+    0.073444,
+    0.074366,
+    0.075288,
+    0.076209,
+    0.077131,
+    0.078053,
+    0.078975,
+    0.079896,
+    0.080818,
+    0.08174,
+    0.082662,
+    0.083584,
+    0.084505,
+    0.085427,
+    0.086349,
+    0.087271,
+    0.088192,
+    0.089114,
+    0.090036,
+    0.090958,
+    0.091879,
+    0.092801,
+    0.093723,
+    0.094645,
+    0.095566,
+    0.096488,
+    0.09741,
+    0.098332,
+    0.099254,
+    0.100175,
+    0.101097,
+    0.102019,
+    0.104194,
+    0.108875,
+    0.113556,
+    0.118237,
+    0.122919,
+    0.1276,
+    0.132281,
+    0.136962,
+    0.141644,
+    0.146325,
+    0.151006,
+    0.155688,
+    0.160369,
+    0.16505,
+    0.169731,
+    0.174412,
+    0.179094,
+    0.183775,
+    0.188456,
+    0.193137,
+    0.197819,
+    0.2025,
+    0.212111,
+    0.221723,
+    0.231334,
+    0.240945,
+    0.250556,
+    0.260168,
+    0.269779,
+    0.27939,
+    0.289002,
+    0.298613,
+    0.308224,
+    0.317835,
+    0.327447,
+    0.337058,
+    0.346669,
+    0.356281,
+    0.365892,
+    0.375503,
+    0.385115,
+    0.394726,
+    0.405641,
+    0.419164,
+    0.432686,
+    0.446209,
+    0.459732,
+    0.473255,
+    0.486777,
+    0.5003,
+    0.513823,
+    0.527345,
+    0.540868,
+    0.554391,
+    0.567914,
+    0.581436,
+    0.594959,
+    0.606557,
+    0.617193,
+    0.627829,
+    0.638464,
+    0.6491,
+    0.659736,
+    0.670371,
+    0.681007,
+    0.691643,
+    0.702279,
+    0.712914,
+    0.72355,
+    0.734186,
+    0.744821,
+    0.755457,
+    0.766093,
+    0.776729,
+    0.787364,
+    0.798,
+    0.802681,
+    0.807362,
+    0.812044,
+    0.816725,
+    0.821406,
+    0.826087,
+    0.830769,
+    0.83545,
+    0.840131,
+    0.844812,
+    0.849494,
+    0.854175,
+    0.858856,
+    0.863537,
+    0.868219,
+    0.8729,
+    0.877581,
+    0.882262,
+    0.886944,
+    0.891625,
+    0.896306,
+    0.898606,
+    0.899714,
+    0.900823,
+    0.901931,
+    0.90304,
+    0.904149,
+    0.905257,
+    0.906366,
+    0.907474,
+    0.908583,
+    0.909691,
+    0.9108,
+    0.911909,
+    0.913017,
+    0.914126,
+    0.915234,
+    0.916343,
+    0.917451,
+    0.91856,
+    0.919669,
+    0.920777,
+    0.921886,
+    0.922994,
+    0.924103,
+    0.925211,
+    0.92632,
+    0.927429,
+    0.928537,
+    0.929646,
+    0.930754,
+    0.931863,
+    0.932971,
+    0.93408,
+    0.935189,
+    0.936297,
+    0.937406,
+    0.938514,
+    0.939623,
+    0.940731,
+    0.94184,
+    0.942949,
+    0.944057,
+    0.945166,
+    0.946274,
+    0.947383,
+    0.948491,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1.35
+     },
+     {
+      "percentile": 0.2,
+      "value": 1.67
+     },
+     {
+      "percentile": 0.4,
+      "value": 1.98
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.2
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.48
+     },
+     {
+      "percentile": 0.9,
+      "value": 2.8
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 3.5,
+    "zero_point": null
+   },
+   "question_id": 47131,
+   "reasoning": "(a) The outcome is known on December 11, 2026, which is 10 days after today (December 1), plus a short delay until DefiLlama publishes the 00:00 UTC snapshot.\n\n(b) If nothing changed, the value would be about 2.52B, the DefiLlama reading at 00:00 UTC on November 30. The December 1 snapshot is probably lower, since daily declines were still running at $100-260M in the last week of November.\n\n(c) If the trend continued, the decline was about $343M per week in the last week, or roughly 12%. Over 11 days from November 30 that would take supply to about 2.0B, or to about 1.8B if the pace slowed only partially. The decline probably decelerates once the peg is restored, because the panic-driven redemptions fade. But the 30-day decline of 37% suggests persistent outflows. Part of that is likely a structural unwind of large holders (for example Binance-related and institutional allocations). Another 15-25% decline is plausible, which gives about 1.9-2.2B.\n\n(d) I found no formal market expectations. WLFI says the token is fully backed. Analysts are skeptical, and Congressional scrutiny is expected in January 2027. The question creator's range of 0.5-3.5B brackets the plausible outcomes.\n\n(e) Low scenario: a renewed depeg or a run, for example from a WLFI governance or Dolomite crisis, an adverse attestation, or a regulatory action. Redemptions would then accelerate, and supply could fall to around 1.0-1.3B.\n\n(f) High scenario: WLF or a partner mints a large amount, for example to repay the Dolomite debt, or a large exchange partner mints. Confidence would also return after the peg recovers. Supply could then rebound to 3.0-3.5B or more.\n\nMy median is about 2.15B. The distribution is skewed to the downside by momentum, but with a fat upper tail from possible mints.\n\nPercentile 10: 1.35\nPercentile 20: 1.67\nPercentile 40: 1.98\nPercentile 60: 2.2\nPercentile 80: 2.48\nPercentile 90: 2.8",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051156,
+    0.051911,
+    0.052667,
+    0.053423,
+    0.054179,
+    0.054934,
+    0.05569,
+    0.056446,
+    0.057201,
+    0.057957,
+    0.058713,
+    0.059469,
+    0.060224,
+    0.06098,
+    0.061736,
+    0.062491,
+    0.063247,
+    0.064003,
+    0.064759,
+    0.065514,
+    0.06627,
+    0.067026,
+    0.067781,
+    0.068537,
+    0.069293,
+    0.070049,
+    0.070804,
+    0.07156,
+    0.072316,
+    0.073071,
+    0.073827,
+    0.074583,
+    0.075339,
+    0.076094,
+    0.07685,
+    0.077606,
+    0.078361,
+    0.079117,
+    0.079873,
+    0.080629,
+    0.081384,
+    0.08214,
+    0.082896,
+    0.083651,
+    0.084407,
+    0.085163,
+    0.085919,
+    0.086674,
+    0.08743,
+    0.088186,
+    0.088941,
+    0.089697,
+    0.090453,
+    0.091209,
+    0.091964,
+    0.09272,
+    0.093476,
+    0.094231,
+    0.094987,
+    0.095743,
+    0.096499,
+    0.097254,
+    0.09801,
+    0.098766,
+    0.099521,
+    0.100277,
+    0.101033,
+    0.101789,
+    0.102544,
+    0.1033,
+    0.109793,
+    0.116287,
+    0.12278,
+    0.129274,
+    0.135767,
+    0.142261,
+    0.148754,
+    0.155248,
+    0.161741,
+    0.168235,
+    0.174728,
+    0.181222,
+    0.187715,
+    0.194209,
+    0.200702,
+    0.210804,
+    0.22271,
+    0.234616,
+    0.246522,
+    0.258428,
+    0.270334,
+    0.28224,
+    0.294146,
+    0.306052,
+    0.317958,
+    0.329864,
+    0.34177,
+    0.353676,
+    0.365582,
+    0.377488,
+    0.389394,
+    0.4013,
+    0.41695,
+    0.4326,
+    0.44825,
+    0.4639,
+    0.47955,
+    0.4952,
+    0.51085,
+    0.5265,
+    0.54215,
+    0.5578,
+    0.57345,
+    0.5891,
+    0.60449,
+    0.61936,
+    0.63423,
+    0.6491,
+    0.66397,
+    0.67884,
+    0.69371,
+    0.70858,
+    0.72345,
+    0.73832,
+    0.75319,
+    0.76806,
+    0.78293,
+    0.7978,
+    0.807113,
+    0.816425,
+    0.825738,
+    0.83505,
+    0.844363,
+    0.853675,
+    0.862988,
+    0.8723,
+    0.881613,
+    0.890925,
+    0.897418,
+    0.898274,
+    0.899129,
+    0.899985,
+    0.90084,
+    0.901696,
+    0.902551,
+    0.903407,
+    0.904262,
+    0.905117,
+    0.905973,
+    0.906828,
+    0.907684,
+    0.908539,
+    0.909395,
+    0.91025,
+    0.911105,
+    0.911961,
+    0.912816,
+    0.913672,
+    0.914527,
+    0.915383,
+    0.916238,
+    0.917093,
+    0.917949,
+    0.918804,
+    0.91966,
+    0.920515,
+    0.921371,
+    0.922226,
+    0.923082,
+    0.923937,
+    0.924792,
+    0.925648,
+    0.926503,
+    0.927359,
+    0.928214,
+    0.92907,
+    0.929925,
+    0.93078,
+    0.931636,
+    0.932491,
+    0.933347,
+    0.934202,
+    0.935058,
+    0.935913,
+    0.936768,
+    0.937624,
+    0.938479,
+    0.939335,
+    0.94019,
+    0.941046,
+    0.941901,
+    0.942757,
+    0.943612,
+    0.944467,
+    0.945323,
+    0.946178,
+    0.947034,
+    0.947889,
+    0.948745,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1.55
+     },
+     {
+      "percentile": 0.2,
+      "value": 1.78
+     },
+     {
+      "percentile": 0.4,
+      "value": 2.03
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.22
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.42
+     },
+     {
+      "percentile": 0.9,
+      "value": 2.58
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 3.5,
+    "zero_point": null
+   },
+   "question_id": 47131,
+   "reasoning": "(a) **Time left:** about 10 days. The DefiLlama 00:00 UTC snapshot for December 11, 2026 will be readable that day.\n\n(b) **If nothing changed:** about 2.50\u20132.52B. That is the last DefiLlama reading, taken November 30.\n\n(c) **If the trend continued:**\n- At the 30-day average decline of about 50M/day, supply would be about 1.95B.\n- At last week's pace of about 90M/day, it would be about 1.5B.\n- Pace has probably slowed since the peg was restored, so something in between, or a slower decline, is more likely.\n\n(d) **Expectations of experts and markets:**\n- There is no formal consensus or market on this number.\n- Sentiment is \"extreme fear,\" the stablecoin market as a whole is contracting, and there is political and attestation scrutiny ahead.\n- That points to continued net redemptions, but at a decelerating rate now that the peg is back near $1.\n- The November 30 attestation, expected during December, could steady confidence if it is clean.\n\n(e) **Unexpected low scenario:**\n- The WLFI token keeps collapsing, or the Dolomite position is liquidated, triggering a second depeg.\n- The attestation is delayed or questioned, or a congressional probe headline lands.\n- Large market makers and exchanges such as Binance pull their USD1 for redemption, taking supply down to about 1.2\u20131.5B.\n\n(f) **Unexpected high scenario:**\n- WLF mints new USD1 to repay the roughly $105M Dolomite debt or to recapitalize.\n- A large exchange or OTC partner mints for a promotion or for liquidity.\n- Confidence returns after a clean attestation, so supply stabilizes or rebounds to about 2.6\u20132.8B.\n\nPercentile 10: 1.55\nPercentile 20: 1.78\nPercentile 40: 2.03\nPercentile 60: 2.22\nPercentile 80: 2.42\nPercentile 90: 2.58",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Bottom line:** USD1's DefiLlama circulating supply has fallen sharply through November 2026, from about $4.0B in mid-October to about $2.50B on November 30. I could not find the value for any date after November 30, and I found no scheduled event tied to December 11.\n\n**Current state (latest data)**\n- The most recent figure I found is from a November 30, 2026 DefiLlama pull: USD1 at $2.50B, with a 7-day change of \u2212$343M (\u221212.07%) and a 0.9% share of total stablecoin supply. This is a secondary aggregator's reading of DefiLlama, not the endpoint itself, which I could not access.\n- Earlier November readings: supply fell to $2.99 billion from $3.35 billion on Nov. 10 (DefiLlama, via The Defiant/Cryptonews), and a Coinstancy guide cites $3.30 billion in circulation on November 10, 2026. The two sources differ slightly for November 10.\n- Sub-$3B was reached on November 17 (lower than each of the preceding 29 daily observations).\n- Chain split: as of November 10, most of the supply was on BNB Chain ($1.16 billion), Solana ($1.14 billion) and Ethereum ($961 million).\n- Undated or conflicting figures I did not rely on: a TradingView page showing 2.50B with no date, and a Gemini page showing 2.461B with no date.\n\n**Recent trajectory**\n- Peak: supply peaked at about $5.4 billion on 11 February 2026.\n- Mid-June trough: a mid-June trough of $4.34 billion, followed by a recovery.\n- Early October: about $4.4 billion as of 2 October 2026.\n- Peak in the 30-day window: the peak on October 19 reached $4.04 billion (per DefiLlama, as reported by TechFlow; the Oct 2 figure above is from a different source and does not square with it).\n- Monthly change: USD1 supply changed by -22.6% in the month to November 10, 2026, from $4.27 billion to $3.30 billion.\n- Week to November 30: the figure fell from about $2.84B seven days earlier (derived from the \u2212$343M change).\n\n**Market context**\n- Total USD-pegged supply on DefiLlama was $282.17B on 30 November 2026 (\u22120.79% week on week), so the USD1 decline is much steeper than the market-wide one.\n- A Glassnode-reported contraction: total stablecoin supply fell by $14.2 billion in the 30 days to 9 November, the steepest 30-day contraction since June 2022.\n- Attribution for USD1's drop: burns are visible on-chain (for example, a transaction on Ethereum on November 15 burned approximately 5.51 million USD1 tokens), and the drop spans several chains.\n\n**Scheduled or known items before December 11**\n- I found no scheduled mint, redemption, or large settlement tied to December 11.\n- I did not find the date or content of WLF's next reserve attestation, which the sources describe only as monthly. I could not confirm whether one falls in the window.\n\n**Base rates for large moves**\n- Weekly moves of roughly \u00b110% have occurred in the past several months: a \u221211% week to November 17, a \u221212% week to November 30, and a +9.7% seven-day recovery in June/July.\n- Monthly moves of about \u221220% have also occurred (\u221222.6% to November 10).\n- Over 11 days, moves of this size are plausible but not the norm. I did not find a systematic count of how often USD1 has moved this much in a given window.\n\n**Resolution if nothing changed**\n- The question uses DefiLlama's totalCirculating for December 11, 2026 00:00 UTC, expressed in billions. If the supply stayed at the latest reading (~$2.50B on November 30), the resolution would be about 2.50.\n- If DefiLlama stopped publishing, the fallback is CoinGecko's circulating supply at about 12:00 UTC on December 11. I did not find a current CoinGecko figure for USD1.\n\n**Gaps:** No DefiLlama reading after November 30 was found. No data was found for early December. The exact DefiLlama series was not verified directly; all figures come from secondary reports.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (counts are thin)**\n- I found only two issuer-driven mints of USD1 in reporting. A $205M treasury mint on August 20, 2025 was the token's largest supply increase since April. A $25M mint on April 13, 2026 came with a $3M burn, a net $22 million increase in USD1 circulation.\n- I found no systematic count of USD1 moves of \u00b110% or more over 11-day windows. The November 2026 decline is the largest run I found, and the sources describe it as an outlier. USD1 saw its supply reduced while the total market contracted.\n\n**Primary source (DefiLlama) status**\n- I could not access the DefiLlama endpoint. The latest DefiLlama reading I have is still the secondary report of about $2.50B on November 30.\n- A Coinbase page gives the current circulating supply of World Liberty Financial USD is 2.4 billion. Its date is unclear, and it is not the DefiLlama series, so it cannot be used for resolution.\n\n**Strongest evidence against further decline**\n- Mint precedent: WLF has issued USD1 to fund treasury or repay obligations. On April 13, 2026 a mint matched a repayment it had announced.\n- Dolomite pressure: a December 1 report says Dolomite's USD1 pool held fewer than two tokens against $105 million owed on 30 November. The same report models repayment with new USD1, which would land about 76 million tokens in the contract. That is not the same as new circulating supply, but it creates a path to minting.\n- Event-driven drop: a PYMNTS piece reports that USD1 dropped to $0.94, and de-pegged briefly, and that the circulating supply of USD1 contracted by approximately $250 million. The article's date is unclear, so I cannot confirm it is the November episode. If it is a one-off shock, the trend may not persist.\n\n**Already decided?**\n- Nothing I found fixes the December 11 value. No scheduled mint, burn, or maturity is tied to that date.\n\n**Market context**\n- Total dollar-pegged supply was around $282 billion to $283 billion as of November 25 to 26, 2026.\n\n**Discrepancies to note**\n- The first rundown's October figures conflict: about $4.4B on October 2 versus a $4.04B peak on October 19. I could not resolve this.\n\n**Could not find**\n- Any DefiLlama reading after November 30.\n- A current CoinGecko figure for USD1.\n- The date of WLF's next reserve attestation.\n- A verified systematic base rate.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T06:28:30.672715+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:00:00+00:00",
+ "status": "forecast",
+ "title": "What will USD1's circulating supply be on December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46873"
+}
