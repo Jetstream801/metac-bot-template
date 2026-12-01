@@ -1,0 +1,538 @@
+{
+ "accessed_at": "2026-12-01T02:23:17.544640+00:00",
+ "close_time": "2026-12-01T05:13:49+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.17468,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001203,
+   "in": 4532,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02434,
+   "in": 4090,
+   "out": 1616,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.052396,
+   "in": 9818,
+   "out": 3276,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025395,
+   "in": 37436,
+   "out": 3302,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024289,
+   "in": 27141,
+   "out": 3149,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.046056,
+   "in": 4909,
+   "out": 1321,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001001,
+   "in": 2651,
+   "out": 1472,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T05:13:49+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T02:24:24.642942+00:00",
+ "num_forecasters": 108,
+ "open_time": "2026-12-01T02:13:49+00:00",
+ "post_id": 46856,
+ "prediction": {
+  "cdf_size": 12,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.26793909089999995,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.5523615151333333,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.7411806060333334,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.8442863636000001,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.9012387878333333,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.9334662121666666,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.9541553030666666,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.9675917273,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.9767424848666666,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.9832559091,
+    "value": 9.5
+   },
+   {
+    "percentile": 0.988121,
+    "value": 10.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 10.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.265901,
+  0.548104,
+  0.735755,
+  0.838636,
+  0.895871,
+  0.928653,
+  0.950023,
+  0.964221,
+  0.97418,
+  0.981531,
+  0.987252
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47114,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.208599,
+    0.486428,
+    0.695027,
+    0.814616,
+    0.884755,
+    0.925225,
+    0.950859,
+    0.966603,
+    0.977402,
+    0.985234,
+    0.991088
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.21,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.49,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.7,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.82,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8899999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9299999999999999,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.955,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.97,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.987,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.992,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47114,
+   "reasoning": "**(a) Time left:** The target day is 10 December 2026 UTC, about 9 days from today (1 December). The result is known after 11 December 12:00 UTC, about 10.5 days from now.\n\n**(b) Outcome if nothing changed:** There is no fixed baseline here, since the rate keeps decaying. The nearest analogue is the rate near the end of the first two days, which was low but not zero.\n\n**(c) Outcome if the current trend continued:**\n- The first ~29 hours had 22 events of M2.5+ and 127 events in total. I estimate about 60 events of M2.0+ in that window.\n- With Omori decay (p near 1, c about 0.05 day), the M2.5+ rate integrates to roughly 7 events per unit of ln(time).\n- The target window runs from about 11.3 to 12.3 days after the mainshock, so ln(12.3/11.3) is about 0.085.\n- That gives about 0.6 events of M2.5+. Scaling to M2.0+ with b between 0.8 and 1.0 gives about 1.5\u20131.9 events.\n- Working from the estimated M2.0+ total gives a similar figure, about 1.6.\n- Background seismicity in a 30 km circle adds only about 0.03\u20130.05 events per day.\n- The expected count is therefore about 1.7. Clustering and secondary bursts make the distribution overdispersed, meaning the count varies more than a plain Poisson would.\n\n**(d) Expectations of experts and markets:** There are no markets. Lucy Jones said M3-level aftershocks could continue for a week or two. The question creator thinks the count is likely no higher than 10. The USGS forecast of a 97% chance of M3+ in the week after 29 November is consistent with this low daily rate.\n\n**(e) Low scenario:** The sequence decays faster than expected (p above 1), with no secondary bursts. A quiet day then has 0 events of M2.0+.\n\n**(f) High scenario:** A new M4+ event, or a late burst near day 11, produces its own aftershocks. A single such event can add 5\u201320 events of M2.0+ in one day, pushing the count above 10.\n\nOutcome 0: 21%\nOutcome 1: 28%\nOutcome 2: 21%\nOutcome 3: 12%\nOutcome 4: 7%\nOutcome 5: 4%\nOutcome 6: 2.5%\nOutcome 7: 1.5%\nOutcome 8: 1%\nOutcome 9: 0.7%\nOutcome 10: 0.5%\nOutcome above 10: 0.8%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.307499,
+    0.605108,
+    0.784037,
+    0.873956,
+    0.91937,
+    0.945005,
+    0.960749,
+    0.971548,
+    0.97938,
+    0.985234,
+    0.98911
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.31,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.61,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.79,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.88,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.925,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9500000000000001,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9650000000000001,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9750000000000001,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9820000000000001,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9870000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47114,
+   "reasoning": "**(a) Time until the outcome is known.** About 10.5 days. The target day is 10 Dec UTC, and the count is read at 12:00 UTC on 11 Dec.\n\n**(b) Outcome if nothing changed.** If the current rate simply held, the count would be very high. But aftershock rates do not hold steady, so this is not a realistic scenario.\n\n**(c) Outcome if the current trend continued.**\n- **Early rate:** About 22 events of M2.5+ fell in the first ~2 days.\n- **Decay fit:** I assumed the daily rate falls roughly as 1/t after the mainshock, with a small time offset of c \u2248 0.05 days. That gives a productivity constant of about 6 events of M2.5+ (per unit of 1/t).\n- **Target window:** 10 Dec UTC runs from 11.27 to 12.27 days after the mainshock. Over that window the expected M2.5+ count is 6 \u00d7 ln(12.27/11.27) \u2248 0.5.\n- **Scaling to M2.0+:** With a b-value of 0.6\u20131.0, each M2.5+ event implies about 2\u20133 events of M2.0+. That gives roughly 1\u20131.5 aftershocks.\n- **Background:** Ordinary seismicity in the circle adds only about 0.05 events per day.\n- **Total:** The expected count is about 1.2, and lower if the decay is faster than 1/t.\n\n**(d) Expert expectations.** The USGS forecasts are steadily declining. Jones expects M3-level events for \"a week or two.\" Both are consistent with low single digits by day 12.\n\n**(e) Low scenario.** The sequence decays faster than 1/t, which is common for modest sequences, and the count is 0.\n\n**(f) High scenario.** A late M4+ aftershock, or a burst on a neighbouring fault, lands on 10 Dec and produces a cluster of 10 or more M2+ events.\n\nStarting from a Poisson spread around 1.2, I widened the probabilities to allow for clustering and the chance of a late burst.\n\nOutcome 0: 31%\nOutcome 1: 30%\nOutcome 2: 18%\nOutcome 3: 9%\nOutcome 4: 4.5%\nOutcome 5: 2.5%\nOutcome 6: 1.5%\nOutcome 7: 1%\nOutcome 8: 0.7%\nOutcome 9: 0.5%\nOutcome 10: 0.3%\nOutcome above 10: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.287719,
+    0.565548,
+    0.744477,
+    0.844286,
+    0.89959,
+    0.93017,
+    0.950859,
+    0.964625,
+    0.973446,
+    0.9793,
+    0.984165
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.29,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5700000000000001,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.75,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.85,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.905,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.935,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9550000000000001,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9680000000000001,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9760000000000001,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9810000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47114,
+   "reasoning": "**(a) Time left:** The outcome is known after 11 December 2026 00:00 UTC, and the question is checked at 12:00 UTC that day. That is about 10 days from now (1 December).\n\n**(b) Outcome if nothing changed:** This is unclear. The sequence is decaying, so the count should be well below the first-day rate. The first ~29 hours produced about 22 events of M2.5+. Using a b-value near 0.8\u20131.0, that implies roughly 50\u201370 events of M2.0+.\n\n**(c) Outcome if the current trend continued:** I assumed an Omori decay with p near 1 and c of about 0.05 days. Then about 55 M2+ events in the first 1.2 days gives K of roughly 17 per ln-unit of time. Day 10 UTC covers 11.3 to 12.3 days after the mainshock, and ln(12.3/11.3) is about 0.085. That gives an expected 1.3\u20131.5 events. Background M2+ seismicity in the 30 km circle adds only about 0.03 per day. A steeper decay (p above 1) would lower the count, and a shallower one would raise it. So the expected count is about 1.3, with the distribution overdispersed because aftershocks cluster.\n\n**(d) Expert views:**\n- Husker expects the activity to keep diminishing.\n- Lucy Jones said M3-level aftershocks could continue for a week or two.\n- The USGS forecast gives about 97% for at least one M3+ in a week, which is consistent with a few M2+ events per day at this stage.\n\nNo markets are available.\n\n**(e) Low-outcome scenario:** The sequence decays faster than Omori p=1 (a higher p-value), and there are no secondary bursts. A quiet UTC day then gives 0 events. This is plausible, at roughly 30%.\n\n**(f) High-outcome scenario:** A large secondary aftershock, for example an M4+, occurs on or just before 10 December and triggers its own sequence. Alternatively, a new burst or swarm occurs in the circle. Either could produce more than 10 events of M2+ in the day.\n\nOutcome 0: 29%\nOutcome 1: 28%\nOutcome 2: 18%\nOutcome 3: 10%\nOutcome 4: 5.5%\nOutcome 5: 3%\nOutcome 6: 2%\nOutcome 7: 1.3%\nOutcome 8: 0.8%\nOutcome 9: 0.5%\nOutcome 10: 0.4%\nOutcome above 10: 1.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.228379,
+    0.506208,
+    0.704917,
+    0.824506,
+    0.894645,
+    0.935115,
+    0.960749,
+    0.973526,
+    0.981358,
+    0.986223,
+    0.990099
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.23,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.51,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.71,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.83,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8999999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.94,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.965,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.977,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.984,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.988,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.991,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47114,
+   "reasoning": "**(a) Time left:** The outcome is known about 10 days from now. The target day is 10 December UTC, and the count is taken at 12:00 UTC on 11 December.\n\n**(b) Outcome if nothing changed:** There would be no further decay and no new bursts, so the count would stay at today's rate. That rate is far above the target day's expected rate, so this scenario is not useful for forecasting.\n\n**(c) Outcome if the current trend continued:**\n- About 22 events of M2.5+ occurred in roughly the first 29 hours.\n- With an Omori decay (rate proportional to 1/t) and a small c value, the sequence rate is about 5\u20137 M2.5+ events per day at t=1 day.\n- Integrating over day 11.5\u201312.5 gives about 0.45\u20130.6 M2.5+ events.\n- Scaling to M2.0+ with b of about 0.8\u20131.0 gives about 1.1\u20131.9 events.\n- Background seismicity in the 30 km circle adds roughly 0.03\u20130.05 events per day.\n- The expected value is about 1.5 events. The distribution is overdispersed because aftershocks cluster, and a p-value below 1 would raise the rate.\n\n**(d) Expert and market views:** No markets exist for this question. USGS and Caltech expect continued decay, with M3 events possible for a week or two. That is consistent with a count of a few events or fewer on day 12.\n\n**(e) Low outcome:** The sequence decays faster than a p-value of 1 implies, with a steep Omori p of about 1.2 or higher. Few events reach M2.0 on that day, and the count is 0.\n\n**(f) High outcome:** A large late aftershock, such as an M4 or larger, occurs on or just before 10 December and produces its own sequence. Alternatively, a secondary burst in the same area adds many M2+ events. Either would push the count above 10.\n\nOutcome 0: 23%\nOutcome 1: 28%\nOutcome 2: 20%\nOutcome 3: 12%\nOutcome 4: 7%\nOutcome 5: 4%\nOutcome 6: 2.5%\nOutcome 7: 1.2%\nOutcome 8: 0.7%\nOutcome 9: 0.4%\nOutcome 10: 0.3%\nOutcome above 10: 0.9%",
+   "research": "first",
+   "role": "control"
+  }
+ ],
+ "research": "**Rundown: Manhattan Beach M5.0 aftershock sequence, count of M2.0+ ComCat events within 30 km on 10 Dec 2026 (UTC)**\n\n**Current state**\n- **Mainshock:** The USGS event page (ci41581136) lists an M5.0 (Mw) at 2026-11-28 17:30:29 UTC, at 33.857\u00b0N, 118.460\u00b0W, with depth 12.8 km. Those coordinates match the question's center exactly. Other outlets give depths of 7.5 km and 10 km, but the USGS figure is the one that matters here. [USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136)\n- **Aftershock count:** One NBC Los Angeles recap from the first day reported nearly 100 aftershocks, with three at M4.0 or above. [NBC LA recap](https://www.nbclosangeles.com/news/earthquakes/live-updates-manhattan-beach-earthquake-aftershocks-shake-la/3975757/) By 30 Nov, ABC7 reported more than 150 aftershocks recorded. [ABC7 live updates](https://abc7.com/live-updates/live-50-magnitude-earthquake-rattles-manhattan-beach-area-least-40-aftershocks-recorded-seismologists-say/20096437/) FOX Weather, citing the USGS, reported at least 24 aftershocks of M2.5 or greater as of 29 Nov. [FOX Weather](https://www.foxweather.com/weather-news/earthquakes-shake-los-angeles-no-tsunami-danger) I did not find a count of M2.0+ events specifically.\n- **USGS forecasts (snapshots differ):**\n  - The USGS event page's initial forecast gave M5+ 3%, M4+ 30%, and M3+ 97% over the following week. [USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136)\n  - A later snapshot on the same page family gave M5+ 4%, M4+ 26%, and M3+ 78%. [USGS event page variant](https://earthquake.usgs.gov/earthquakes/eventpage/ew1795887030/executive)\n  - A Sunday update gave a 12% chance of M4+ within a day and 33% within a week. [Baller Alert](https://balleralert.com/manhattan-beach-earthquake-aftershocks-usgs-forecast/)\n  - Later coverage put the one-week M5+ chance at 3.8%. [Baller Alert](https://balleralert.com/manhattan-beach-earthquake-aftershocks-usgs-forecast/) I did not find a forecast for M2.0+ counts on a specific day.\n- **Expert view:** Seismologist Lucy Jones described the sequence as \"a bit more active than average, but well within the normal range.\" [ABC7](https://abc7.com/post/47-magnitude-earthquake-strike-manhattan-beach-area-usgs-says/20095830/)\n\n**Scheduled before the question closes**\n- I found no scheduled events. The USGS updates its aftershock forecast as new events come in, so the forecast will change, but no fixed release date was found.\n- The target day, 10 Dec 2026 UTC, falls about 11 to 12 days after the mainshock. The resolution check runs at 12:00 UTC on 11 Dec.\n\n**Historical base rate**\n- **Sequence decay:** One outlet says aftershocks will likely continue for weeks to months but become far less frequent within days. [Nacionale](https://www.nacionale.com/en/articles/how-long-will-manhattan-beach-earthquake-aftershocks-last-what-happens-next) The USGS says activity typically decreases over time but can remain elevated for a year or longer. [Parade](https://parade.com/news/california-earthquake-aftershocks-manhattan-beach-los-angeles)\n- **Background rate:** I did not find a background count of M2.0+ events in this 30 km circle, which covers offshore and South Bay areas. This is the main gap for any count-based estimate.\n- **Comparable events:** I did not find a comparable historical sequence with daily M2+ counts at day 11\u201312.\n\n**How it resolves if nothing changes**\n- The resolved value is the number of ComCat earthquakes with magnitude 2.0 or greater within 30 km of the epicenter between 00:00 and 24:00 UTC on 10 Dec 2026, checked at 12:00 UTC on 11 Dec. Later magnitude revisions or late additions do not change the count.\n- Aftershocks count regardless of label, so the count will include both sequence aftershocks and any background events in the circle.\n- If the sequence keeps decaying as expected, the count depends on the sequence's rate at about day 12 plus the background rate in the circle. I could not find either quantity directly, so the rundown ends here without a forecast.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (partial)**\n- No count of M2.0+ events in the 30 km circle, and no comparable past sequence with daily counts at day 11\u201312, turned up in my searches.\n- Regional averages are the closest proxy. One source gives 2 or higher: 1,000 quakes per year (or 2.8 quakes per day) for Southern California, and another gives 933 quakes per year. These cover a much larger box than the 30 km circle, so they overstate the background there. The circle's share is unknown.\n\n**Primary source (ComCat)**\n- I did not get a first-hand ComCat M2.0+ count for the circle. The newest figures I found are media tallies citing USGS, and they are not comparable:\n  - At least 24 aftershocks of magnitude 2.5 or greater occurred off Manhattan Beach, according to the USGS. (FOX Weather, around 29 Nov.)\n  - At least 155 aftershocks have been recorded by the U.S. Geological Survey since the 5-magnitude Manhattan Beach earthquake Saturday morning. (ABC7, 30 Nov.) This count appears to include all magnitudes, so it is not an M2.0+ count.\n- Tallies conflict. One report said as of 5 p.m. Saturday, the USGS reported more than 80 aftershocks. Another said the aftershock count reached well over 100 by Sunday morning. The gap may reflect differing definitions or timing, not just growth.\n\n**Strongest evidence against high counts**\n- Aftershock rates usually fall roughly with the inverse of elapsed time, so day 11\u201312 should be well below the first-day rate. The 24 M2.5+ events came mostly in the first 1\u20132 days.\n- The largest aftershocks were M4.6 or smaller in the reports I saw, so the sequence is modest, which limits how many M2.0+ events are likely in the circle by day 12.\n- The circle is small compared with the regional averages above, so background events alone may give few M2.0+ events per day.\n\n**Already decided?**\n- Nothing I found suggests the count is settled. The target day has not occurred, and I found no ComCat changes that would fix the answer in advance.\n\n**Could not find**\n- ComCat M2.0+ counts for the 30 km circle, current or historical.\n- A USGS forecast for M2.0+ counts on a single day.\n- A comparable historical offshore sequence with daily M2+ counts.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T02:23:49.837518+00:00",
+ "scheduled_resolution_time": "2026-12-11T18:00:00+00:00",
+ "status": "forecast",
+ "title": "How many earthquakes of magnitude 2.0 or greater will the USGS record within 30 km of the 28 November 2026 Manhattan Beach epicenter during 10 December 2026 (UTC)?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46856"
+}
