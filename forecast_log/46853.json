@@ -1,0 +1,2123 @@
+{
+ "accessed_at": "2026-12-01T00:20:58.903738+00:00",
+ "close_time": "2026-12-01T03:17:10+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.196901,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.067596,
+   "in": 8214,
+   "out": 1737,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001097,
+   "in": 3617,
+   "out": 1471,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012862,
+   "in": 3321,
+   "out": 622,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.028088,
+   "in": 8214,
+   "out": 1166,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003547,
+   "in": 26600,
+   "out": 1774,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024765,
+   "in": 33969,
+   "out": 2737,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024305,
+   "in": 25743,
+   "out": 3462,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.033748,
+   "in": 4107,
+   "out": 866,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000893,
+   "in": 2125,
+   "out": 1362,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T03:17:10+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T00:22:07.449865+00:00",
+ "num_forecasters": 28,
+ "open_time": "2026-12-01T00:17:10+00:00",
+ "post_id": 46853,
+ "prediction": {
+  "cdf_size": 152,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.003663917,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.007327834000000001,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.010991751000000001,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.01465566804,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.01831958504,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.02198350202,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.02564741904,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.029311336040000004,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.032975252999999996,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.036639170060000004,
+    "value": 9.5
+   },
+   {
+    "percentile": 0.04030308706,
+    "value": 10.5
+   },
+   {
+    "percentile": 0.043967004080000004,
+    "value": 11.5
+   },
+   {
+    "percentile": 0.047630921060000005,
+    "value": 12.5
+   },
+   {
+    "percentile": 0.05129483804,
+    "value": 13.5
+   },
+   {
+    "percentile": 0.05495875508,
+    "value": 14.499999999999998
+   },
+   {
+    "percentile": 0.05862267207999999,
+    "value": 15.5
+   },
+   {
+    "percentile": 0.062286589059999994,
+    "value": 16.5
+   },
+   {
+    "percentile": 0.0659505061,
+    "value": 17.5
+   },
+   {
+    "percentile": 0.06961442308,
+    "value": 18.5
+   },
+   {
+    "percentile": 0.0732783401,
+    "value": 19.5
+   },
+   {
+    "percentile": 0.07694225707999999,
+    "value": 20.5
+   },
+   {
+    "percentile": 0.0806061741,
+    "value": 21.5
+   },
+   {
+    "percentile": 0.08427009112,
+    "value": 22.5
+   },
+   {
+    "percentile": 0.0879340081,
+    "value": 23.5
+   },
+   {
+    "percentile": 0.09209334258,
+    "value": 24.500000000000004
+   },
+   {
+    "percentile": 0.09797038796,
+    "value": 25.5
+   },
+   {
+    "percentile": 0.10506972688,
+    "value": 26.5
+   },
+   {
+    "percentile": 0.11216906586,
+    "value": 27.5
+   },
+   {
+    "percentile": 0.11926840475999997,
+    "value": 28.5
+   },
+   {
+    "percentile": 0.12636774369999998,
+    "value": 29.499999999999996
+   },
+   {
+    "percentile": 0.13413182029999998,
+    "value": 30.5
+   },
+   {
+    "percentile": 0.14256063468,
+    "value": 31.5
+   },
+   {
+    "percentile": 0.150989449,
+    "value": 32.5
+   },
+   {
+    "percentile": 0.15994720613999996,
+    "value": 33.5
+   },
+   {
+    "percentile": 0.1697478743,
+    "value": 34.5
+   },
+   {
+    "percentile": 0.18000447244,
+    "value": 35.5
+   },
+   {
+    "percentile": 0.19074019140000004,
+    "value": 36.5
+   },
+   {
+    "percentile": 0.20181306946,
+    "value": 37.5
+   },
+   {
+    "percentile": 0.21288594752,
+    "value": 38.5
+   },
+   {
+    "percentile": 0.22395882554000002,
+    "value": 39.5
+   },
+   {
+    "percentile": 0.2352789536,
+    "value": 40.5
+   },
+   {
+    "percentile": 0.24684633166000003,
+    "value": 41.5
+   },
+   {
+    "percentile": 0.2584137097,
+    "value": 42.5
+   },
+   {
+    "percentile": 0.26998108776,
+    "value": 43.5
+   },
+   {
+    "percentile": 0.28154846582000004,
+    "value": 44.5
+   },
+   {
+    "percentile": 0.29345520655999996,
+    "value": 45.5
+   },
+   {
+    "percentile": 0.30570131011999996,
+    "value": 46.5
+   },
+   {
+    "percentile": 0.31794741362000006,
+    "value": 47.5
+   },
+   {
+    "percentile": 0.33019351718,
+    "value": 48.5
+   },
+   {
+    "percentile": 0.34243962073999995,
+    "value": 49.50000000000001
+   },
+   {
+    "percentile": 0.35468572424,
+    "value": 50.5
+   },
+   {
+    "percentile": 0.36693182780000005,
+    "value": 51.5
+   },
+   {
+    "percentile": 0.3793545385,
+    "value": 52.5
+   },
+   {
+    "percentile": 0.39195385629999996,
+    "value": 53.5
+   },
+   {
+    "percentile": 0.40483078816000007,
+    "value": 54.49999999999999
+   },
+   {
+    "percentile": 0.41798533408000005,
+    "value": 55.5
+   },
+   {
+    "percentile": 0.43122229663999995,
+    "value": 56.5
+   },
+   {
+    "percentile": 0.44454167585999993,
+    "value": 57.5
+   },
+   {
+    "percentile": 0.4578610551000001,
+    "value": 58.5
+   },
+   {
+    "percentile": 0.4711804343,
+    "value": 59.49999999999999
+   },
+   {
+    "percentile": 0.48449981352,
+    "value": 60.5
+   },
+   {
+    "percentile": 0.49781919276000003,
+    "value": 61.5
+   },
+   {
+    "percentile": 0.51082275686,
+    "value": 62.5
+   },
+   {
+    "percentile": 0.52351050582,
+    "value": 63.5
+   },
+   {
+    "percentile": 0.5361982548,
+    "value": 64.5
+   },
+   {
+    "percentile": 0.5488860038,
+    "value": 65.5
+   },
+   {
+    "percentile": 0.56105998652,
+    "value": 66.5
+   },
+   {
+    "percentile": 0.57272020304,
+    "value": 67.5
+   },
+   {
+    "percentile": 0.5843804195600001,
+    "value": 68.5
+   },
+   {
+    "percentile": 0.59554613604,
+    "value": 69.5
+   },
+   {
+    "percentile": 0.60621735256,
+    "value": 70.5
+   },
+   {
+    "percentile": 0.61646899332,
+    "value": 71.5
+   },
+   {
+    "percentile": 0.6263010582999999,
+    "value": 72.5
+   },
+   {
+    "percentile": 0.6361331232999999,
+    "value": 73.5
+   },
+   {
+    "percentile": 0.6459651882999999,
+    "value": 74.5
+   },
+   {
+    "percentile": 0.65579725326,
+    "value": 75.5
+   },
+   {
+    "percentile": 0.66562931824,
+    "value": 76.50000000000001
+   },
+   {
+    "percentile": 0.67508462136,
+    "value": 77.5
+   },
+   {
+    "percentile": 0.68416316254,
+    "value": 78.5
+   },
+   {
+    "percentile": 0.6932417037199999,
+    "value": 79.5
+   },
+   {
+    "percentile": 0.7023202449199999,
+    "value": 80.5
+   },
+   {
+    "percentile": 0.71139878608,
+    "value": 81.5
+   },
+   {
+    "percentile": 0.7204773272399999,
+    "value": 82.5
+   },
+   {
+    "percentile": 0.72916340812,
+    "value": 83.5
+   },
+   {
+    "percentile": 0.73745702868,
+    "value": 84.5
+   },
+   {
+    "percentile": 0.74575064922,
+    "value": 85.5
+   },
+   {
+    "percentile": 0.7540442697999999,
+    "value": 86.49999999999999
+   },
+   {
+    "percentile": 0.76233789034,
+    "value": 87.5
+   },
+   {
+    "percentile": 0.77022691996,
+    "value": 88.5
+   },
+   {
+    "percentile": 0.7777113587,
+    "value": 89.5
+   },
+   {
+    "percentile": 0.78519579742,
+    "value": 90.5
+   },
+   {
+    "percentile": 0.79268023614,
+    "value": 91.5
+   },
+   {
+    "percentile": 0.8001646749000001,
+    "value": 92.5
+   },
+   {
+    "percentile": 0.8069173347399999,
+    "value": 93.5
+   },
+   {
+    "percentile": 0.8129382157,
+    "value": 94.5
+   },
+   {
+    "percentile": 0.8189590966599999,
+    "value": 95.5
+   },
+   {
+    "percentile": 0.82497997766,
+    "value": 96.49999999999999
+   },
+   {
+    "percentile": 0.8310008586199998,
+    "value": 97.5
+   },
+   {
+    "percentile": 0.83660036116,
+    "value": 98.5
+   },
+   {
+    "percentile": 0.8417784852399999,
+    "value": 99.50000000000001
+   },
+   {
+    "percentile": 0.8469566092999999,
+    "value": 100.5
+   },
+   {
+    "percentile": 0.8516851879199999,
+    "value": 101.5
+   },
+   {
+    "percentile": 0.85596422112,
+    "value": 102.5
+   },
+   {
+    "percentile": 0.8602432542799999,
+    "value": 103.5
+   },
+   {
+    "percentile": 0.86452228744,
+    "value": 104.5
+   },
+   {
+    "percentile": 0.8688013205999999,
+    "value": 105.5
+   },
+   {
+    "percentile": 0.87308035378,
+    "value": 106.5
+   },
+   {
+    "percentile": 0.87735938696,
+    "value": 107.5
+   },
+   {
+    "percentile": 0.88126027308,
+    "value": 108.5
+   },
+   {
+    "percentile": 0.88478301212,
+    "value": 109.49999999999999
+   },
+   {
+    "percentile": 0.8883057511600001,
+    "value": 110.5
+   },
+   {
+    "percentile": 0.89182849024,
+    "value": 111.5
+   },
+   {
+    "percentile": 0.8949591445200001,
+    "value": 112.5
+   },
+   {
+    "percentile": 0.8976977140600001,
+    "value": 113.5
+   },
+   {
+    "percentile": 0.90010081066,
+    "value": 114.5
+   },
+   {
+    "percentile": 0.90216843436,
+    "value": 115.5
+   },
+   {
+    "percentile": 0.9042360580400001,
+    "value": 116.5
+   },
+   {
+    "percentile": 0.9059307673400001,
+    "value": 117.5
+   },
+   {
+    "percentile": 0.9072525622400001,
+    "value": 118.5
+   },
+   {
+    "percentile": 0.9085743572,
+    "value": 119.49999999999999
+   },
+   {
+    "percentile": 0.90989615212,
+    "value": 120.5
+   },
+   {
+    "percentile": 0.9112179470600001,
+    "value": 121.5
+   },
+   {
+    "percentile": 0.9125397419799999,
+    "value": 122.50000000000001
+   },
+   {
+    "percentile": 0.91386153692,
+    "value": 123.5
+   },
+   {
+    "percentile": 0.91518333184,
+    "value": 124.5
+   },
+   {
+    "percentile": 0.91650512678,
+    "value": 125.5
+   },
+   {
+    "percentile": 0.9178269216999999,
+    "value": 126.5
+   },
+   {
+    "percentile": 0.91914871662,
+    "value": 127.5
+   },
+   {
+    "percentile": 0.9204705115600001,
+    "value": 128.5
+   },
+   {
+    "percentile": 0.9217923065000001,
+    "value": 129.5
+   },
+   {
+    "percentile": 0.92311410142,
+    "value": 130.5
+   },
+   {
+    "percentile": 0.92443589636,
+    "value": 131.5
+   },
+   {
+    "percentile": 0.9257576912800001,
+    "value": 132.5
+   },
+   {
+    "percentile": 0.9270794861999999,
+    "value": 133.5
+   },
+   {
+    "percentile": 0.92840128114,
+    "value": 134.5
+   },
+   {
+    "percentile": 0.9297230760599999,
+    "value": 135.5
+   },
+   {
+    "percentile": 0.9310448709799999,
+    "value": 136.5
+   },
+   {
+    "percentile": 0.9323666659400001,
+    "value": 137.5
+   },
+   {
+    "percentile": 0.93368846086,
+    "value": 138.5
+   },
+   {
+    "percentile": 0.93501025578,
+    "value": 139.5
+   },
+   {
+    "percentile": 0.9363320506999999,
+    "value": 140.5
+   },
+   {
+    "percentile": 0.9376538456400001,
+    "value": 141.5
+   },
+   {
+    "percentile": 0.93897564058,
+    "value": 142.5
+   },
+   {
+    "percentile": 0.9402974355,
+    "value": 143.5
+   },
+   {
+    "percentile": 0.9416192304200001,
+    "value": 144.5
+   },
+   {
+    "percentile": 0.94294102538,
+    "value": 145.5
+   },
+   {
+    "percentile": 0.94426282028,
+    "value": 146.5
+   },
+   {
+    "percentile": 0.9455846152199999,
+    "value": 147.5
+   },
+   {
+    "percentile": 0.9469064101400001,
+    "value": 148.5
+   },
+   {
+    "percentile": 0.9482282050599998,
+    "value": 149.5
+   },
+   {
+    "percentile": 0.94955,
+    "value": 150.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 150.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.00369,
+  0.00738,
+  0.01107,
+  0.014759,
+  0.018449,
+  0.022139,
+  0.025829,
+  0.029519,
+  0.033209,
+  0.036898,
+  0.040588,
+  0.044278,
+  0.047968,
+  0.051658,
+  0.055348,
+  0.059037,
+  0.062727,
+  0.066417,
+  0.070107,
+  0.073797,
+  0.077487,
+  0.081176,
+  0.084866,
+  0.088556,
+  0.092736,
+  0.098615,
+  0.105702,
+  0.11279,
+  0.119877,
+  0.126964,
+  0.134709,
+  0.143112,
+  0.151514,
+  0.160439,
+  0.170199,
+  0.180409,
+  0.191092,
+  0.20211,
+  0.213127,
+  0.224144,
+  0.235406,
+  0.246912,
+  0.258419,
+  0.269925,
+  0.281432,
+  0.293274,
+  0.305451,
+  0.317629,
+  0.329806,
+  0.341984,
+  0.354162,
+  0.366339,
+  0.378692,
+  0.391219,
+  0.40402,
+  0.417096,
+  0.430254,
+  0.443493,
+  0.456732,
+  0.469971,
+  0.48321,
+  0.496449,
+  0.509376,
+  0.52199,
+  0.534605,
+  0.547219,
+  0.559325,
+  0.570924,
+  0.582522,
+  0.593631,
+  0.604251,
+  0.614456,
+  0.624246,
+  0.634036,
+  0.643826,
+  0.653617,
+  0.663407,
+  0.672824,
+  0.681869,
+  0.690914,
+  0.699959,
+  0.709004,
+  0.718049,
+  0.726706,
+  0.734974,
+  0.743243,
+  0.751511,
+  0.75978,
+  0.767648,
+  0.775117,
+  0.782585,
+  0.790053,
+  0.797522,
+  0.804266,
+  0.810287,
+  0.816308,
+  0.822329,
+  0.82835,
+  0.833954,
+  0.839141,
+  0.844329,
+  0.849072,
+  0.85337,
+  0.857668,
+  0.861966,
+  0.866264,
+  0.870563,
+  0.874861,
+  0.878785,
+  0.882335,
+  0.885885,
+  0.889436,
+  0.892598,
+  0.895373,
+  0.897816,
+  0.899927,
+  0.902038,
+  0.90378,
+  0.905154,
+  0.906527,
+  0.907901,
+  0.909274,
+  0.910648,
+  0.912021,
+  0.913394,
+  0.914768,
+  0.916141,
+  0.917515,
+  0.918888,
+  0.920262,
+  0.921635,
+  0.923009,
+  0.924382,
+  0.925756,
+  0.927129,
+  0.928503,
+  0.929876,
+  0.93125,
+  0.932623,
+  0.933997,
+  0.93537,
+  0.936744,
+  0.938117,
+  0.939491,
+  0.940864,
+  0.942238,
+  0.943611,
+  0.944985,
+  0.946358,
+  0.947731,
+  0.949105
+ ],
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47111,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.003945,
+    0.007889,
+    0.011834,
+    0.015779,
+    0.019723,
+    0.023668,
+    0.027613,
+    0.031557,
+    0.035502,
+    0.039447,
+    0.043391,
+    0.047336,
+    0.051281,
+    0.055225,
+    0.05917,
+    0.063115,
+    0.067059,
+    0.071004,
+    0.074948,
+    0.078893,
+    0.082838,
+    0.086782,
+    0.090727,
+    0.094672,
+    0.098616,
+    0.106116,
+    0.117171,
+    0.128227,
+    0.139282,
+    0.150337,
+    0.161392,
+    0.172447,
+    0.183502,
+    0.194557,
+    0.207182,
+    0.221377,
+    0.235572,
+    0.249767,
+    0.263961,
+    0.278156,
+    0.292351,
+    0.306546,
+    0.320741,
+    0.334935,
+    0.34913,
+    0.363325,
+    0.37752,
+    0.391715,
+    0.405909,
+    0.420104,
+    0.434299,
+    0.448494,
+    0.462689,
+    0.476883,
+    0.491078,
+    0.505273,
+    0.519468,
+    0.533662,
+    0.547857,
+    0.562052,
+    0.576247,
+    0.590442,
+    0.602282,
+    0.611767,
+    0.621252,
+    0.630738,
+    0.640223,
+    0.649708,
+    0.659193,
+    0.668679,
+    0.678164,
+    0.687649,
+    0.697134,
+    0.70662,
+    0.716105,
+    0.72559,
+    0.735076,
+    0.744561,
+    0.754046,
+    0.763531,
+    0.773017,
+    0.782502,
+    0.791987,
+    0.79951,
+    0.805071,
+    0.810631,
+    0.816192,
+    0.821753,
+    0.827313,
+    0.832874,
+    0.838435,
+    0.843995,
+    0.849556,
+    0.855117,
+    0.860678,
+    0.866238,
+    0.871799,
+    0.87736,
+    0.88292,
+    0.888481,
+    0.894042,
+    0.897354,
+    0.89842,
+    0.899485,
+    0.90055,
+    0.901615,
+    0.902681,
+    0.903746,
+    0.904811,
+    0.905876,
+    0.906941,
+    0.908007,
+    0.909072,
+    0.910137,
+    0.911202,
+    0.912267,
+    0.913333,
+    0.914398,
+    0.915463,
+    0.916528,
+    0.917594,
+    0.918659,
+    0.919724,
+    0.920789,
+    0.921854,
+    0.92292,
+    0.923985,
+    0.92505,
+    0.926115,
+    0.92718,
+    0.928246,
+    0.929311,
+    0.930376,
+    0.931441,
+    0.932507,
+    0.933572,
+    0.934637,
+    0.935702,
+    0.936767,
+    0.937833,
+    0.938898,
+    0.939963,
+    0.941028,
+    0.942093,
+    0.943159,
+    0.944224,
+    0.945289,
+    0.946354,
+    0.94742,
+    0.948485,
+    0.94955
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 152,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 25.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 34.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 48.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 62.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 83.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 101.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47111,
+   "reasoning": "(a) About 10 days until the 10 December value is known, and the 11 December bulletin follows a day later.\n\n(b) If nothing changed, the value would be about 50. The last five EISN values were 30, 26, 49, 55 and 54, and the 10.7 cm flux was about 102 sfu and rising.\n\n(c) If the downward trend continued, the monthly mean for December would be around 55 to 70. SILSO's smoothed prediction for December is about 69, and the October monthly mean was revised down to 45.7. The monthly mean for November, though, was about 75 (preliminary). Daily values scatter widely around the monthly mean. The 10.7 cm flux is rising to 108 sfu, which suggests activity is increasing a little. Active longitudes from mid-November, when values were in the 90s to 110s, return around the east limb in early to mid December. On 10 December, a region that appeared at the east limb around 5 December would be near the disk's east-central part. So a value of 60 to 80 is plausible.\n\n(d) SILSO's prediction is about 69 for the December smoothed value, and SWPC's forecasts are similar. Daily EISN values are typically noisier than that.\n\n(e) Low scenario: the returning regions decay, the disk is nearly bare of spots, and the EISN comes in at 15 to 30. The EISN is also based on only a few prompt stations and can run low.\n\n(f) High scenario: a productive active longitude rotates into view and new flux emerges. This could push the EISN to 120 to 160, as in November when values reached 90 to 148.\n\nMy median is about 58, with a right skew.\n\nPercentile 10: 25\nPercentile 20: 34\nPercentile 40: 48\nPercentile 60: 62\nPercentile 80: 83\nPercentile 90: 101",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.003536,
+    0.007073,
+    0.010609,
+    0.014146,
+    0.017682,
+    0.021218,
+    0.024755,
+    0.028291,
+    0.031828,
+    0.035364,
+    0.0389,
+    0.042437,
+    0.045973,
+    0.04951,
+    0.053046,
+    0.056582,
+    0.060119,
+    0.063655,
+    0.067192,
+    0.070728,
+    0.074264,
+    0.077801,
+    0.081337,
+    0.084874,
+    0.08841,
+    0.091946,
+    0.095483,
+    0.099019,
+    0.106315,
+    0.11737,
+    0.128425,
+    0.13948,
+    0.150535,
+    0.161591,
+    0.172646,
+    0.183701,
+    0.194756,
+    0.207381,
+    0.221576,
+    0.23577,
+    0.249965,
+    0.26416,
+    0.278355,
+    0.29255,
+    0.306744,
+    0.320939,
+    0.335134,
+    0.349329,
+    0.363524,
+    0.377718,
+    0.391913,
+    0.406651,
+    0.421933,
+    0.437215,
+    0.452496,
+    0.467778,
+    0.483059,
+    0.498341,
+    0.513623,
+    0.528904,
+    0.544186,
+    0.559467,
+    0.574749,
+    0.590031,
+    0.602414,
+    0.611899,
+    0.621385,
+    0.63087,
+    0.640355,
+    0.649841,
+    0.659326,
+    0.668811,
+    0.678296,
+    0.687782,
+    0.697267,
+    0.706752,
+    0.716237,
+    0.725723,
+    0.735208,
+    0.744693,
+    0.754179,
+    0.763664,
+    0.773149,
+    0.782634,
+    0.79212,
+    0.799804,
+    0.805688,
+    0.811572,
+    0.817456,
+    0.82334,
+    0.829224,
+    0.835107,
+    0.840991,
+    0.846875,
+    0.852759,
+    0.858643,
+    0.864527,
+    0.870411,
+    0.876295,
+    0.882178,
+    0.888062,
+    0.893946,
+    0.897431,
+    0.898517,
+    0.899603,
+    0.900688,
+    0.901774,
+    0.90286,
+    0.903946,
+    0.905032,
+    0.906117,
+    0.907203,
+    0.908289,
+    0.909375,
+    0.910461,
+    0.911547,
+    0.912632,
+    0.913718,
+    0.914804,
+    0.91589,
+    0.916976,
+    0.918061,
+    0.919147,
+    0.920233,
+    0.921319,
+    0.922405,
+    0.92349,
+    0.924576,
+    0.925662,
+    0.926748,
+    0.927834,
+    0.92892,
+    0.930005,
+    0.931091,
+    0.932177,
+    0.933263,
+    0.934349,
+    0.935434,
+    0.93652,
+    0.937606,
+    0.938692,
+    0.939778,
+    0.940863,
+    0.941949,
+    0.943035,
+    0.944121,
+    0.945207,
+    0.946293,
+    0.947378,
+    0.948464,
+    0.94955
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 152,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 28.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 37.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 51.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 64.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 85.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 102.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47111,
+   "reasoning": "(a) The outcome is known on 11 December 2026, about 10 days from today (1 December 2026).\n\n(b) If nothing changed, the value would be about 54, the latest EISN (30 Nov). The 10.7 cm flux is around 102\u2013108 sfu and rising slightly. That suggests the sunspot number could be somewhat higher than the recent 26\u201355 range.\n\n(c) If the downward trend continued, the monthly mean would be around 60\u201370 in December. SILSO's smoothed prediction is 69 for December, and the actual monthly mean was 45.7 for October (revised). November's preliminary mean is about 75, which is probably revised down to roughly 60\u201365. EISN preliminary values tend to run higher than the revised ones. The daily scatter around the monthly mean is large, roughly a factor of 1.5 to 2. The median is perhaps 60.\n\nActive longitudes that were productive in mid-November, when daily values ran 90\u2013110, return around the east limb in early to mid December. By 10 December they would be roughly 10\u201340\u00b0 onto the disk, so the number could be higher than the recent lull. Regions rotating off the disk have been weak, though, and the end of November was below 50.\n\n(d) Experts and markets: SILSO predicts a smoothed value of about 69 for December, and SWPC predicts a similar or somewhat higher value. No daily forecasts exist for this far out.\n\n(e) Low scenario: the returning regions have decayed, new emergence is weak, and the disk is nearly bare except for a few small spots. The value would then be around 20\u201330.\n\n(f) High scenario: the productive longitudes return with large, complex regions, or there is rapid flux emergence. The value would then be 120\u2013150 or more.\n\nPercentile 10: 28\nPercentile 20: 37\nPercentile 40: 51\nPercentile 60: 64\nPercentile 80: 85\nPercentile 90: 102",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.003945,
+    0.007889,
+    0.011834,
+    0.015779,
+    0.019723,
+    0.023668,
+    0.027613,
+    0.031557,
+    0.035502,
+    0.039447,
+    0.043391,
+    0.047336,
+    0.051281,
+    0.055225,
+    0.05917,
+    0.063115,
+    0.067059,
+    0.071004,
+    0.074948,
+    0.078893,
+    0.082838,
+    0.086782,
+    0.090727,
+    0.094672,
+    0.098616,
+    0.105117,
+    0.114174,
+    0.123232,
+    0.132289,
+    0.141346,
+    0.150403,
+    0.15946,
+    0.168517,
+    0.177574,
+    0.186632,
+    0.195689,
+    0.206432,
+    0.21886,
+    0.231289,
+    0.243718,
+    0.256146,
+    0.268575,
+    0.281004,
+    0.293433,
+    0.305861,
+    0.31829,
+    0.330719,
+    0.343148,
+    0.355576,
+    0.368005,
+    0.380434,
+    0.392862,
+    0.406174,
+    0.420369,
+    0.434564,
+    0.448759,
+    0.462953,
+    0.477148,
+    0.491343,
+    0.505538,
+    0.519733,
+    0.533927,
+    0.548122,
+    0.562317,
+    0.576512,
+    0.590707,
+    0.602333,
+    0.61139,
+    0.620447,
+    0.629504,
+    0.638561,
+    0.647618,
+    0.656675,
+    0.665732,
+    0.67479,
+    0.683847,
+    0.692904,
+    0.701961,
+    0.711018,
+    0.720075,
+    0.729132,
+    0.73819,
+    0.747247,
+    0.756304,
+    0.765361,
+    0.774418,
+    0.783475,
+    0.792532,
+    0.799567,
+    0.804578,
+    0.809589,
+    0.8146,
+    0.819611,
+    0.824623,
+    0.829634,
+    0.834645,
+    0.839656,
+    0.844668,
+    0.849679,
+    0.85469,
+    0.859701,
+    0.864712,
+    0.869724,
+    0.874735,
+    0.879746,
+    0.884757,
+    0.889769,
+    0.89478,
+    0.8979,
+    0.89913,
+    0.90036,
+    0.90159,
+    0.902819,
+    0.904049,
+    0.905279,
+    0.906509,
+    0.907738,
+    0.908968,
+    0.910198,
+    0.911428,
+    0.912657,
+    0.913887,
+    0.915117,
+    0.916347,
+    0.917576,
+    0.918806,
+    0.920036,
+    0.921266,
+    0.922495,
+    0.923725,
+    0.924955,
+    0.926185,
+    0.927414,
+    0.928644,
+    0.929874,
+    0.931104,
+    0.932333,
+    0.933563,
+    0.934793,
+    0.936023,
+    0.937252,
+    0.938482,
+    0.939712,
+    0.940942,
+    0.942171,
+    0.943401,
+    0.944631,
+    0.945861,
+    0.94709,
+    0.94832,
+    0.94955
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 152,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 25.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 36.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 52.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 66.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 88.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 108.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47111,
+   "reasoning": "(a) About 10 days remain until the value is known: the 11 December 2026 bulletin reports the figure for 10 December.\n\n(b) If nothing changed, the value would be about 50 to 55, matching the last few days of November (54 on 30 Nov, 55 on 29 Nov).\n\n(c) If the downward trend continued, the monthly mean would be in the 50s to 70s. SILSO's smoothed prediction for December is about 69. Recent months came in lower than predicted: October's preliminary mean was 54 and was revised to 45.7, and November is about 75 preliminary. A daily value in the 40s to 70s is therefore plausible.\n\n(d) Experts: SILSO's smoothed forecast for December is about 69, with the SWPC forecast somewhat higher. No markets exist. Early November values were 90 to 110 and the end of the month was 26 to 55. The active longitudes that were productive in mid-November return around the east limb in early to mid December, so a moderate rebound is possible. The 10.7 cm flux was rising, with 108 sfu predicted for 2 December, which supports values of 50 to 90. EISN preliminary values often run higher than the final ones.\n\n(e) Low scenario: the returning regions decay, the disk is left with a few small spots, and the value falls to 15 to 25. A very low value of 10 or less is also possible.\n\n(f) High scenario: a productive active longitude returns and new regions emerge, giving 120 to 160 or more. May 2026 had days up to 174.\n\nMy median is about 62, with a wide distribution skewed to the upside.\n\nPercentile 10: 25\nPercentile 20: 36\nPercentile 40: 52\nPercentile 60: 66\nPercentile 80: 88\nPercentile 90: 108",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.003309,
+    0.006618,
+    0.009927,
+    0.013235,
+    0.016544,
+    0.019853,
+    0.023162,
+    0.026471,
+    0.02978,
+    0.033088,
+    0.036397,
+    0.039706,
+    0.043015,
+    0.046324,
+    0.049633,
+    0.052942,
+    0.05625,
+    0.059559,
+    0.062868,
+    0.066177,
+    0.069486,
+    0.072795,
+    0.076104,
+    0.079412,
+    0.082721,
+    0.08603,
+    0.089339,
+    0.092648,
+    0.095957,
+    0.099265,
+    0.105898,
+    0.115854,
+    0.12581,
+    0.135767,
+    0.145723,
+    0.155679,
+    0.165635,
+    0.175592,
+    0.185548,
+    0.195504,
+    0.206696,
+    0.219125,
+    0.231554,
+    0.243983,
+    0.256411,
+    0.26884,
+    0.281269,
+    0.293698,
+    0.306126,
+    0.318555,
+    0.330984,
+    0.343412,
+    0.355841,
+    0.36827,
+    0.380699,
+    0.393127,
+    0.405968,
+    0.419221,
+    0.432474,
+    0.445727,
+    0.45898,
+    0.472233,
+    0.485486,
+    0.498738,
+    0.511991,
+    0.525244,
+    0.538497,
+    0.55175,
+    0.565003,
+    0.578256,
+    0.591509,
+    0.602664,
+    0.611721,
+    0.620778,
+    0.629835,
+    0.638892,
+    0.647949,
+    0.657006,
+    0.666064,
+    0.675121,
+    0.684178,
+    0.693235,
+    0.702292,
+    0.711349,
+    0.720406,
+    0.729464,
+    0.738521,
+    0.747578,
+    0.756635,
+    0.765692,
+    0.774749,
+    0.783806,
+    0.792863,
+    0.800028,
+    0.805299,
+    0.810571,
+    0.815842,
+    0.821114,
+    0.826385,
+    0.831657,
+    0.836928,
+    0.8422,
+    0.847471,
+    0.852743,
+    0.858014,
+    0.863286,
+    0.868557,
+    0.873829,
+    0.8791,
+    0.884372,
+    0.889643,
+    0.894915,
+    0.898226,
+    0.899576,
+    0.900927,
+    0.902278,
+    0.903628,
+    0.904979,
+    0.906329,
+    0.90768,
+    0.909031,
+    0.910381,
+    0.911732,
+    0.913083,
+    0.914433,
+    0.915784,
+    0.917135,
+    0.918485,
+    0.919836,
+    0.921187,
+    0.922537,
+    0.923888,
+    0.925238,
+    0.926589,
+    0.92794,
+    0.92929,
+    0.930641,
+    0.931992,
+    0.933342,
+    0.934693,
+    0.936044,
+    0.937394,
+    0.938745,
+    0.940096,
+    0.941446,
+    0.942797,
+    0.944147,
+    0.945498,
+    0.946849,
+    0.948199,
+    0.94955
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 152,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 30.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 40.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 56.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 71.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 93.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 112.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47111,
+   "reasoning": "(a) **Time left:** The value is known when the first SIDC \"meu\" bulletin is issued on 11 December 2026, about 10 days from now.\n\n(b) **If nothing changed:** The recent EISN level holds at roughly 50\u201355. That is 49, 55 and 54 for 28\u201330 November, with a mid-day estimate of 53.\n\n(c) **If the current trend continued:**\n- The underlying trend is a slow decline. SILSO's smoothed forecast is about 69 for December.\n- Rotation matters more than the trend. Mid-November daily values were in the 90s\u2013110s, and the longitudes that produced them return near 10 December, which is 27 days after 13 November. This favours a rebound from the late-November dip toward 60\u201390, if those regions survived.\n- Preliminary EISN runs high relative to revised values. The preliminary October mean of about 54 was revised to 45.7.\n\n(d) **Expert expectations:** SILSO predicts a smoothed value of about 69 for December. SWPC predicts a monthly mean in the low 80s for November. There are no markets. Daily scatter around these means is large.\n\n(e) **Low scenario:** The mid-November active regions decay on the far side and only a few small spots are visible, giving an EISN of 15\u201330. A day near zero is unlikely at this cycle phase.\n\n(f) **High scenario:** A strong active longitude returns, new flux emerges and several groups are on the disk. That gives an EISN of 120\u2013150 or more, as in May 2026, when single days reached 174.\n\nI centre the forecast around 65, with a wide spread to allow for routine factor-of-two daily swings.\n\nPercentile 10: 30\nPercentile 20: 40\nPercentile 40: 56\nPercentile 60: 71\nPercentile 80: 93\nPercentile 90: 112",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.003018,
+    0.006037,
+    0.009055,
+    0.012074,
+    0.015092,
+    0.018111,
+    0.021129,
+    0.024148,
+    0.027166,
+    0.030185,
+    0.033203,
+    0.036222,
+    0.03924,
+    0.042258,
+    0.045277,
+    0.048295,
+    0.051314,
+    0.054332,
+    0.057351,
+    0.060369,
+    0.063388,
+    0.066406,
+    0.069425,
+    0.072443,
+    0.075462,
+    0.07848,
+    0.081499,
+    0.084517,
+    0.087535,
+    0.090554,
+    0.093572,
+    0.096591,
+    0.099609,
+    0.105272,
+    0.11358,
+    0.121888,
+    0.130196,
+    0.138504,
+    0.146812,
+    0.15512,
+    0.163428,
+    0.171736,
+    0.180044,
+    0.188351,
+    0.196659,
+    0.206664,
+    0.218366,
+    0.230067,
+    0.241769,
+    0.25347,
+    0.265172,
+    0.276873,
+    0.288575,
+    0.300276,
+    0.311978,
+    0.323679,
+    0.335381,
+    0.347082,
+    0.358784,
+    0.370485,
+    0.382187,
+    0.393888,
+    0.406366,
+    0.419618,
+    0.432871,
+    0.446124,
+    0.459377,
+    0.47263,
+    0.485883,
+    0.499136,
+    0.512389,
+    0.525642,
+    0.538894,
+    0.552147,
+    0.5654,
+    0.578653,
+    0.591906,
+    0.603275,
+    0.61276,
+    0.622246,
+    0.631731,
+    0.641216,
+    0.650701,
+    0.660187,
+    0.669672,
+    0.679157,
+    0.688643,
+    0.698128,
+    0.707613,
+    0.717098,
+    0.726584,
+    0.736069,
+    0.745554,
+    0.755039,
+    0.764525,
+    0.77401,
+    0.783495,
+    0.792981,
+    0.800359,
+    0.80563,
+    0.810902,
+    0.816173,
+    0.821445,
+    0.826716,
+    0.831988,
+    0.837259,
+    0.842531,
+    0.847802,
+    0.853074,
+    0.858345,
+    0.863617,
+    0.868888,
+    0.87416,
+    0.879431,
+    0.884703,
+    0.889974,
+    0.895246,
+    0.898653,
+    0.900195,
+    0.901737,
+    0.90328,
+    0.904822,
+    0.906364,
+    0.907907,
+    0.909449,
+    0.910991,
+    0.912534,
+    0.914076,
+    0.915618,
+    0.917161,
+    0.918703,
+    0.920245,
+    0.921788,
+    0.92333,
+    0.924872,
+    0.926415,
+    0.927957,
+    0.9295,
+    0.931042,
+    0.932584,
+    0.934127,
+    0.935669,
+    0.937211,
+    0.938754,
+    0.940296,
+    0.941838,
+    0.943381,
+    0.944923,
+    0.946465,
+    0.948008,
+    0.94955
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 152,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 33.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 45.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 62.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 77.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 98.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 117.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47111,
+   "reasoning": "**(a) Time left:** The outcome will be known on 11 December 2026, when SIDC issues its first \"meu\" bulletin. That is about 10 days from now.\n\n**(b) If nothing changed:** The current disk gives estimated sunspot numbers of about 50\u201355. Recent values were 49, 55 and 54, with a mid-day estimate of 53. On that basis the answer would be roughly 50.\n\n**(c) If the current trend continued:** The cycle is declining slowly. SILSO's smoothed forecast is about 69 for December, and the preliminary estimates tend to run above revised values (October's preliminary ~54 was revised to 45.7). That points to a typical December day of about 55\u201375. The rotation argument pushes higher:\n- 10 December is 27 days after 13 November, one full solar rotation.\n- Mid-November daily values were in the 90s\u2013110s.\n- If those active longitudes survived, they would sit near disk centre around 10 December.\n- The 10.7 cm flux is already rising: 102 sfu observed, with 104\u2013108 sfu predicted.\n\nThe likely outcome is a recovery toward roughly 70\u201390, though regions decay, so this is not guaranteed.\n\n**(d) Experts and markets:** SILSO predicts a smoothed value of about 69 and a centred mean of about 89 for December. SWPC's predicted monthly means are in the 70s\u201380s. Neither agency gives a specific daily forecast, and there are no prediction markets on this.\n\n**(e) Unexpected low scenario:** The returning mid-November regions have decayed and new emergence stalls. The disk then holds only one or two small groups, and the estimate falls to 15\u201330.\n\n**(f) Unexpected high scenario:** The returning active longitude brings several large, complex groups, and new flux emerges near disk centre. That could push the estimate to 130\u2013170, as single days did in May 2026.\n\nCombining these, I centre the distribution in the low-to-mid 70s and keep it wide, because day-to-day swings of a factor of two are routine.\n\nPercentile 10: 33\nPercentile 20: 45\nPercentile 40: 62\nPercentile 60: 77\nPercentile 80: 98\nPercentile 90: 117",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.004103,
+    0.008206,
+    0.012309,
+    0.016412,
+    0.020515,
+    0.024618,
+    0.028721,
+    0.032824,
+    0.036927,
+    0.04103,
+    0.045133,
+    0.049236,
+    0.053338,
+    0.057441,
+    0.061544,
+    0.065647,
+    0.06975,
+    0.073853,
+    0.077956,
+    0.082059,
+    0.086162,
+    0.090265,
+    0.094368,
+    0.098471,
+    0.105051,
+    0.114108,
+    0.123165,
+    0.132222,
+    0.14128,
+    0.150337,
+    0.159394,
+    0.168451,
+    0.177508,
+    0.186565,
+    0.195622,
+    0.205389,
+    0.215866,
+    0.226343,
+    0.23682,
+    0.247296,
+    0.257773,
+    0.26825,
+    0.278727,
+    0.289203,
+    0.29968,
+    0.310157,
+    0.320634,
+    0.33111,
+    0.341587,
+    0.352064,
+    0.362541,
+    0.373017,
+    0.383494,
+    0.393971,
+    0.405836,
+    0.419089,
+    0.432342,
+    0.445594,
+    0.458847,
+    0.4721,
+    0.485353,
+    0.498606,
+    0.511859,
+    0.525112,
+    0.538365,
+    0.551618,
+    0.56487,
+    0.578123,
+    0.591376,
+    0.602157,
+    0.610464,
+    0.618772,
+    0.62708,
+    0.635388,
+    0.643696,
+    0.652004,
+    0.660312,
+    0.66862,
+    0.676928,
+    0.685236,
+    0.693543,
+    0.701851,
+    0.710159,
+    0.718467,
+    0.726775,
+    0.735083,
+    0.743391,
+    0.751699,
+    0.760007,
+    0.768314,
+    0.776622,
+    0.78493,
+    0.793238,
+    0.79978,
+    0.804556,
+    0.809331,
+    0.814107,
+    0.818883,
+    0.823659,
+    0.828434,
+    0.83321,
+    0.837986,
+    0.842762,
+    0.847537,
+    0.852313,
+    0.857089,
+    0.861865,
+    0.86664,
+    0.871416,
+    0.876192,
+    0.880968,
+    0.885743,
+    0.890519,
+    0.895295,
+    0.898393,
+    0.899814,
+    0.901235,
+    0.902656,
+    0.904077,
+    0.905498,
+    0.906919,
+    0.90834,
+    0.909761,
+    0.911182,
+    0.912603,
+    0.914025,
+    0.915446,
+    0.916867,
+    0.918288,
+    0.919709,
+    0.92113,
+    0.922551,
+    0.923972,
+    0.925393,
+    0.926814,
+    0.928235,
+    0.929656,
+    0.931077,
+    0.932498,
+    0.933919,
+    0.93534,
+    0.936761,
+    0.938182,
+    0.939603,
+    0.941024,
+    0.942445,
+    0.943866,
+    0.945287,
+    0.946708,
+    0.948129,
+    0.94955
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 152,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 24.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 35.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 54.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 69.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 93.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 114.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47111,
+   "reasoning": "**(a) Time until the outcome is known:** About 10 days. The resolving SIDC \"meu\" bulletin is issued on 11 December 2026.\n\n**(b) Outcome if nothing changed:** About 50\u201355, which is the late-November EISN level (49, 55 and 54 on 28\u201330 November).\n\n**(c) Outcome if the current trend continued:**\n- The cycle-scale decline points to monthly means of roughly 45\u201370. Preliminary EISN runs above final values: October's preliminary 54 was revised down to 45.7.\n- The 27-day rotation matters more over ten days. The productive mid-November longitudes, which gave daily values in the 90s\u2013110s around 9\u201320 November, should return to the visible disk around 6\u201317 December.\n- The 10.7 cm flux is also rising (102 \u2192 108 sfu predicted). Together these push the expectation toward about 60\u201375.\n\n**(d) Expert expectations:**\n- SILSO forecasts a smoothed value of about 69 for December 2026, with a centred mean around 89.\n- SWPC's predicted monthly values are in the 70s\u201380s.\n- There is no market. A consensus daily value would be roughly 60\u201375, with very wide day-to-day spread.\n\n**(e) Low-outcome scenario:** The returning regions decayed on the far side and no new flux emerges. The disk is left with one or two small groups, giving an EISN in the 10s\u201320s. Late-declining-phase dips like this happen, as the nine-day run below 50 in late November showed.\n\n**(f) High-outcome scenario:** The mid-November active longitude returns intact or strengthened, and new complex regions emerge. The disk then carries 8\u201310 groups with many spots, pushing the EISN above 120\u2013150, as in May 2026 when single days reached 174.\n\nFinal answer:\n\nPercentile 10: 24\nPercentile 20: 35\nPercentile 40: 54\nPercentile 60: 69\nPercentile 80: 93\nPercentile 90: 114",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: daily international sunspot number for 10 December 2026**\n\n**Current state (late November 2026)**\n- The SILSO homepage shows a daily estimated sunspot number of 35 (25 Nov), 29 (26 Nov), 26 (27 Nov), 47 (28 Nov) and 50 (29 Nov). Latest USET observations (ROB, Brussels) 28/11/2026. The page's age metadata is inconsistent, so I can't fully confirm it is the live value, but the dates match late November 2026.\n- Spaceweather.com reports a sunspot number of 30 for 28 November, with two new sunspots that were growing. Its figure for 19 November was 148 (Sunspot number: 148). Its numbers may use a different series from SILSO's, so they are not directly comparable.\n- NOAA's 30 November report says solar activity remained at very low levels and three numbered sunspot regions were on the disk.\n- Blackett Observatory's weekly figures in November were 30 (week of 2 Nov), 93 (week of 9 Nov) and 121 (week of 16 Nov). These are weekly snapshots and not daily ISN values.\n\n**Longer-term trend**\n- Cycle 25 peaked in October 2024. The SWPC smoothed monthly number reached 153.6 in October 2024 and had dropped to 91.7 by April 2026.\n- NOAA's preliminary count for October 2026 was 61.7 (a preliminary 61.7 in October 2026).\n- SILSO's predicted smoothed values are 72 for November 2026 and 69 for December 2026 (Nov 72 90 \u2026 Dec 69 89, where the first column is the smoothed value and the second is the centred mean). SWPC's predicted monthly mean for November 2026 is 83.2 (November 2026 | 83.2). These two forecasts differ, so the trend is downward either way.\n- A SolarHam item reports that the average sunspot number for the month of October fell to 45.7. Its date is unclear and it may refer to a different year or series, so I would not rely on it.\n\n**Scheduled events before the question closes**\n- The SIDC/ursigram \"meu\" bulletin for 11 December 2026 is the resolution source. Its issue time and whether it is published on schedule are not confirmed.\n- SILSO's monthly bulletin for November 2026 is likely to appear in early December. I did not confirm its date.\n- I found no 27-day or other formal outlook for the 10 December window.\n\n**Base-rate and variability observations**\n- I did not run a dedicated search for a historical distribution of day-to-day ISN changes. The gap is that I cannot give a statistically grounded spread.\n- The recent data show large swings: the SILSO values above range from 26 to 50 within five days, and the weekly snapshots range from 30 to 121 across November.\n- Any value near 10 December will depend on which active regions rotate into view and on how the ISN estimate is built. The 11 December bulletin's estimate for 10 December can also differ from later definitive values.\n\n**How it resolves if nothing changes**\n- The resolution value is the whole number on the estimated international sunspot number line for 10 December 2026 in the first \"meu\" bulletin issued on 11 December 2026. The 11 December mid-day estimate is not used.\n- Later SILSO revisions do not change the resolution. If that bulletin is unavailable or has no 10 December value, the next bulletin that gives one is used.\n- If conditions stay as they were in late November (a low-to-moderate daily level with a few regions on the disk), the value would most likely fall in the 20s to 50s. I can't say more precisely without a base-rate check.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate and variability**\n\n- I could not find a count of comparable 9-day moves. The best local sample is May 2026: the provisional daily values ranged from 47 on the 15th to 174 on the 27th, with a monthly mean of 101.4. Day-to-day moves were often 20 to 40 points, for example 157 to 139 and 79 to 58 to 63.\n- Over 1850\u20132010, more than 14% of days have a zero sunspot number. That is a long-run figure, not a count for this phase.\n- The character of day-to-day fluctuations of the sunspot number is starkly different during different phases of the solar cycle. I found no study that gives the spread specifically for late-declining phases.\n\n**Primary source status**\n\n- I did not see the 11 December bulletin, which has not been issued (today is 1 December). I did see a November archive entry. The 5 November bulletin gave an estimated ISN of 078 for 04 Nov in its \"solar indices\" block, which is the same block format the resolution uses for 10 December. Its same-day mid-day value of 097 is not used for resolution.\n- The SILSO homepage shows 25\u201329 November values of 35, 29, 26, 47 and 50. Its page metadata reads 846 days ago, so I could not confirm these as live values, as the first rundown noted.\n- The SILSO August monthly bulletin's table lists smoothed forecasts of 72 for Nov 2026 and 69 for Dec 2026. These are consistent with the first rundown.\n\n**Strongest evidence against the low-end outlook**\n\n- The first rundown's \"20s to 50s\" range is set by the late-November SILSO values. Early November archive values were 78 and 97, and the weekly snapshots reached 93 and 121, so the low readings may be a short dip.\n- The May sample shows that single days in this phase can exceed 150.\n- My inference, not verified: 10 December is 27 days after 13 November, and active regions visible then would return near that date if they survived. I did not check which regions were on disk on 13 November.\n\n**Already decided?**\n\n- Nothing I found suggests the question is decided. The resolution bulletin is not yet out.\n\n**Not found**\n\n- Any historical count of 9-day changes from the same phase, the 11 December bulletin itself, the November SILSO monthly bulletin, and a verified live SILSO value.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T00:21:30.974224+00:00",
+ "scheduled_resolution_time": "2026-12-11T18:00:00+00:00",
+ "status": "forecast",
+ "title": "What will the daily international sunspot number be for 10 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46853"
+}

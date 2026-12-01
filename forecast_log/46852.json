@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-01T00:20:58.904337+00:00",
+ "close_time": "2026-12-01T03:07:43+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.143875,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001109,
+   "in": 3586,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012322,
+   "in": 2976,
+   "out": 637,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02995,
+   "in": 7940,
+   "out": 1407,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001647,
+   "in": 13330,
+   "out": 629,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024627,
+   "in": 36199,
+   "out": 2014,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037607,
+   "in": 56117,
+   "out": 3990,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.0358,
+   "in": 3970,
+   "out": 996,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000813,
+   "in": 2126,
+   "out": 1200,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T03:07:43+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T00:22:40.174491+00:00",
+ "num_forecasters": 179,
+ "open_time": "2026-12-01T00:07:43+00:00",
+ "post_id": 46852,
+ "prediction": 0.4,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47110,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.38,
+   "question_id": 47110,
+   "reasoning": "(a) Listing is on 11 December 2026, so about 10 days remain. The IPO opens 4 December and closes 8 December.\n\n(b) Status quo: no listing has happened yet, so there is no price. The nearest proxy is that the stock lists near the issue price, plus or minus the GMP. A close at or below \u20b9540 is the default, because the threshold sits 14.2% above the cap and the base-rate medians are below it.\n\n(c) No scenario: subscription is middling, since Encube Ethicals is drawing money away in the same week. The GMP fades from about \u20b950\u201380 to \u20b920\u201340. The stock lists at roughly \u20b9500\u2013530 and closes near that level. Valuation concerns, the OFS component, and the weak ROCE of 4.2% weigh on it, so it does not reach \u20b9540. A listing delay or a weak market would also give NO.\n\n(d) Yes scenario: strong QIB and HNI demand, with subscription above 30\u201350x. The GMP firms to \u20b980 or more. The stock lists at about \u20b9550\u2013560 and holds or rises on the day, closing above \u20b9540. A supportive market and the scarcity of listed stent makers would help.\n\nEstimate:\n- The GMP of roughly \u20b950\u201390 is noisy and early, and trackers disagree. Some show \u20b90.\n- The GMP of \u20b980\u201384 would imply about \u20b9553\u2013557. Medians for listing gains are 4\u20138%, well below the 14.2% needed.\n- A GMP of +15% at the start of an IPO often fades or rises depending on subscription. Strong GMP names with a \u20b91,100 crore issue often get strong subscription, since healthcare names have been popular.\n- GMP-implied listing gains have been somewhat reliable, but the close can deviate by about \u00b110%.\n- Given the GMP centered around +15% with a standard deviation of about 10 points, the probability of exceeding +14.2% is roughly 45% before shrinking toward the base rates. After that shrinkage, I estimate about 35\u201340%.\n\nProbability: 38%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.42,
+   "question_id": 47110,
+   "reasoning": "(a) About 10 days remain until the outcome is known (listing and close on 11 December 2026).\n\n(b) The status quo is NO. The stock has not listed, so nothing has closed above \u20b9540. If listing were the only thing that happened, the price would sit near the \u20b9473 issue price, and a close above \u20b9540 needs a gain of more than 14.2%.\n\n(c) A No scenario: Encube Ethicals draws away subscription money and Integris is only modestly subscribed. The market softens, or the grey-market premium fades to about \u20b930\u201340 as subscription data arrive. Integris lists at \u20b9500\u2013530, and valuation concerns weigh on it. Its ROCE is only 4.23%, and the large OFS component adds to the pressure. It closes below \u20b9540.\n\n(d) A Yes scenario: Subscription is strong, especially from QIBs and HNIs, and the GMP firms up to \u20b980 or more. The stock lists around \u20b9550\u2013560 and holds or rises, helped by the market rally and the sector's appeal. It closes above \u20b9540.\n\nReasoning on the odds: GMP of roughly \u20b951\u201390 implies a listing price of \u20b9524\u2013563, and the research assistant's sources center on \u20b980\u201384, which implies \u20b9553\u2013557. Those GMP readings were taken before the IPO opened, so they are not very reliable. GMPs often drift after subscription numbers come in. Listing-day closes also vary a lot, with a standard deviation of about 10 percentage points around the GMP-implied level. A median expectation of about +12\u201314% puts \u20b9540 almost at the median, so the probability is close to 45%.\n\nSeveral factors push the estimate down a little. The early GMP may be hype. Encube is a competing issue in the same week. The company has a high valuation with low ROCE. The OFS is large. Market conditions are supportive, which pushes the other way. Overall I put the probability a bit below 50%.\n\nProbability: 42%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.4,
+   "question_id": 47110,
+   "reasoning": "(a) Time left: about 10 days, from 1 Dec to the 11 Dec 2026 listing-day close.\n\n(b) Status quo: the shares have not listed, so there is no close yet. If nothing changes, the IPO lists on 11 Dec at a price set by the subscription and market mood. The status quo does not point clearly either way. The \u20b9540 threshold is +14.2% over the \u20b9473 cap, which is above most base-rate medians.\n\n(c) No scenario: subscription is modest because Encube Ethicals competes for the same money, or the stock lists flat to slightly higher. Valuation worries and OFS supply then keep it below \u20b9540. Alternatively, it lists at a premium of about 10% and fades by the close. Weak markets or a poor GMP in the final days would also produce this outcome.\n\n(d) Yes scenario: the QIB and HNI portions are strongly oversubscribed (for example 30x or more overall), which supports a GMP near \u20b980 or higher. It lists at \u20b9540\u2013560 and holds or rises on the day. Medtech and stent-maker sentiment and a strong Nifty would help.\n\nConsiderations:\n- GMP of about \u20b951\u201390 centres roughly on \u20b9540\u2013550, so the GMP-implied outcome is near a coin flip.\n- GMP is often overstated early on. The trackers disagree, and some show \u20b90.\n- Base rates are below the hurdle. The \u20b91,000\u20135,000 crore band has a median listing gain of about 4%, and the overall median is about 8%.\n- The GMP is a selected signal of strong interest, since a high GMP before the issue opens suggests hype. Even so, listing gains above 14% occur in only roughly 25\u201330% of mainboard IPOs.\n- Closes can differ from listing prices in either direction. Hot IPOs often hit the upper circuit on listing day, and weak ones fade.\n- The valuation is demanding: market cap of about \u20b95,500 crore against profit after tax of \u20b9291 crore, a P/E of about 19x on FY26. That is not that expensive, and it supports a premium.\n- Weighing the GMP signal against the base rates, I put the probability slightly below 45%.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.46,
+   "question_id": 47110,
+   "reasoning": "**(a) Time until the outcome is known.** About 10 days. Subscription runs 4\u20138 December and listing is scheduled for 11 December 2026. The answer will be known at the NSE close that day.\n\n**(b) Status quo.** There is no price yet. The best current anchor is the grey-market premium (GMP) consensus of about \u20b980\u201384, which implies a listing near \u20b9553\u2013557. That is slightly above the \u20b9540 threshold. Lower GMP readings (\u20b951\u201353) and \u20b90 readings imply a listing below \u20b9540.\n\n**(c) A scenario that resolves No.**\n- The large Encube Ethicals issue absorbs subscription money, so demand for Integris is only moderate.\n- The market softens before 11 December.\n- The stock opens around +10% and sells off as flippers exit, or opens near GMP and fades during the session to close at \u20b9500\u2013535.\n\n**(d) A scenario that resolves Yes.**\n- The valuation looks cheap. A market cap of about \u20b95,600 crore on FY26 profit of about \u20b9292 crore is roughly 19x earnings, well below listed medical-device peers that often trade above 50x.\n- That draws heavy demand from institutional buyers (QIBs), and the issue is subscribed 50x or more.\n- The stock opens at \u20b9550 or higher and holds or extends gains, closing above \u20b9540.\n\n**Rationale.**\n- The threshold is 14.2% above the upper band. That is above the 2026 median listing gains (about 4\u20138%), including the 4.34% median for issues of \u20b91,000\u20135,000 crore.\n- Those base rates are measured at the open and cover all issues. Issues with a GMP in the +15% range list well above the median.\n- GMP is somewhat optimistic on average, and listing-day closes often fade from the open. Trackers also disagree, with readings ranging from \u20b951 to \u20b990.\n- On the other side, the apparently attractive valuation, the profitable business and the deleveraging use of proceeds support strong demand.\n- Netting these out, I put the outcome near a coin flip, slightly below 50%.\n\nProbability: 46%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Integris Medtech (NSE/BSE listing, threshold \u20b9540): rundown as of 1 Dec 2026**\n\n**Current state**\n- **Offer terms:** The issue is a \u20b91,112.6 crore mainboard IPO, comprising a fresh issue of \u20b9600 crore and an offer for sale (OFS) of \u20b9512.60 crore by promoter Evercure Holdings. The price band is \u20b9450-473 per share. At the \u20b9473 cap, the market valuation is between \u20b95,475 crore and \u20b95,724 crore.\n- **Use of proceeds:** About 85% of the fresh-issue proceeds, roughly \u20b9509.85 crore, are earmarked for repaying borrowings of its subsidiaries.\n- **Leverage:** One source reports total debt of \u20b9793.42 crore as of FY26 with a debt-to-equity ratio of 0.34x, while ROCE was reported at 4.23%.\n- **Grey market:** Several sites show a GMP of about \u20b980\u201384 as of 30 Nov. One reports a GMP of \u20b980, indicating an estimated listing price of \u20b9553. Another shows a current GMP of +\u20b984 (Est. Listing: 4 Dec - 8 Dec) (Updated: 30 Nov 2026). Other trackers show \u20b90 or no GMP, and an older page shows \u20b953. Grey-market figures do not affect resolution. They only indicate sentiment, and the sources are inconsistent.\n- **Subscription:** I found no reliable subscription data. One page lists \"473x\" as of 30 Nov, but the issue has not opened yet, so that figure is unreliable.\n\n**Scheduled events before close**\n- Anchor bidding was scheduled for Dec 3.\n- The public issue runs December 4 to December 8.\n- Allotment is expected to be finalized on Dec 9, 2026.\n- Listing is tentatively fixed as Dec 11, 2026 on NSE and BSE. Most sources agree on this date. Some aggregator pages show an earlier 4 Dec listing and a 27 Nov opening at \u20b9172. Those pages look stale or erroneous and conflict with the current price band, so I weight them low.\n- Remaining risk: a delay past 11 Dec would shift resolution to the first trading day. Annulment applies only if the shares have not listed on either exchange by 31 Dec.\n\n**Base rates**\n- I did not find a base rate for listing-day closes of Indian mainboard IPOs relative to the cap price. I cannot give a historical frequency from these results.\n\n**Resolution if nothing changes**\n- If the stock lists on 11 Dec and nothing else changes, the question resolves on the NSE official close for 11 Dec. YES requires a close strictly above \u20b9540.00. \u20b9540 is about 14.2% above the \u20b9473 cap price, and it is the figure the question uses as the threshold.\n- If NSE publishes no close, the BSE close is used.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** I found nothing suggesting the question is already decided. The issue has not opened, so no NSE close exists yet.\n\n**1. Base rates (2026 mainboard)**\n- Sources conflict widely. One tracker reports 108 mainboard IPOs have listed in 2026 so far. 68 of them opened above the issue price, and the average listing-day gain was +13.7%. Another, using compiled data, reports mainboard IPOs averaged 1.68% listing gains with 43.48% of them listing at a premium.\n- Medians sit well below the hurdle. One tracker gives a mainboard median gain of +8.3% across 62 listings. Another reports a median listing gain of 7.61% for the 30 days to 9 Nov.\n- The hurdle is +14.2% over the \u20b9473 cap (540/473 \u2248 1.142). It is above these medians.\n- The closest size band is \u20b91,000\u20135,000 crore. Integris's \u20b91,112.6 crore issue falls in it. That band had 25 listings, a median listing gain of 4.34%, and 15 opened above issue price. These figures are open-based, not closes.\n- I did not find the share of 2026 mainboard closes above +14%.\n\n**2. Primary source and latest status**\n- I could not access the NSE quote page or any NSE daily data. Those resolve the question but cannot exist until trading begins.\n- Latest first-hand dating: the equity shares are proposed to be listed on the BSE and NSE on December 11 (Business Standard, 30 Nov). A 1 Dec-dated guide still gives allotment on 9 December 2026 and listing on BSE and NSE on 11 December 2026. Chittorgarh calls it a tentative listing date fixed as Dec 11, 2026.\n- Subscription: 0.00 times as on November 30, 2026. Anchor bidding was set for 3 Dec, so there is no demand data yet.\n\n**3. Strongest evidence against YES**\n- The \u20b91,000\u20135,000 crore band data above: a 4.34% median, with only about 60% opening above issue.\n- Premium valuation drag: IPOs priced above 50 times P/E averaged only a 1.92% listing gain across 15 issues. I did not check Integris's P/E.\n- Large-issue downside exists. Innovision listed at \u20b9467.70 against an issue price of \u20b9548, a \u221214.65% listing gain per one tracker.\n- The grey-market figures in the first rundown (\u20b980\u201384) are unverified. Another page shows \u20b90, so they are inconsistent. GMP does not affect resolution anyway.\n\n**Timing risk:** Some aggregators show a 4 Dec listing, which looks stale. If listing slips past 11 Dec, resolution moves to the first trading day.\n\n**Could not find:** Any NSE or BSE primary data, final subscription, the closing-price distribution for +14% or more, and the issue's P/E.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T00:22:03.347690+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Integris Medtech's shares close above \u20b9540 on their NSE listing day (11 December 2026)?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46852"
+}
