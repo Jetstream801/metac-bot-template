@@ -18,23 +18,23 @@
   "2026-11-28": 0.4103,
   "2026-11-29": 1.0976,
   "2026-11-30": 4.6624,
-  "2026-12-01": 4.8221
+  "2026-12-01": 4.8885
  },
  "cap": 90.0,
  "minibench_by_day": {
   "2026-11-17": 0.3924,
   "2026-11-18": 0.2,
   "2026-11-30": 3.9664,
-  "2026-12-01": 4.586
+  "2026-12-01": 4.6524
  },
  "note": "Season total includes two practice runs (about $3). Today's allowance was reset once after the second practice run so real forecasting could start. 2026-11-18: corrected to the Anthropic console's real figure ($3.83; the old ledger over-charged about 2.6 times); earlier days scaled by the same factor.",
  "research_search_hist": {
   "1": 4,
-  "2": 75,
+  "2": 76,
   "3": 16
  },
- "spent": 20.7837,
- "stage_questions": 99,
+ "spent": 20.8501,
+ "stage_questions": 100,
  "stage_since": "2026-11-18",
  "stages": {
   "boost": {
@@ -50,10 +50,10 @@
   "check": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 94,
-   "cost": 0.097702,
-   "in": 343741,
-   "out": 126654,
+   "calls": 95,
+   "cost": 0.098698,
+   "in": 346738,
+   "out": 128046,
    "searches": 0,
    "timeouts": 0
   },
@@ -70,31 +70,31 @@
   "forecast": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 199,
-   "cost": 3.002422,
-   "in": 725441,
-   "out": 155154,
+   "calls": 202,
+   "cost": 3.040472,
+   "in": 735221,
+   "out": 157003,
    "searches": 0,
    "timeouts": 0
   },
   "parse": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 908,
-   "cost": 0.271047,
-   "in": 1767488,
-   "out": 188582,
+   "calls": 914,
+   "cost": 0.272919,
+   "in": 1780810,
+   "out": 189662,
    "searches": 0,
    "timeouts": 0
   },
   "research": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 99,
-   "cost": 2.679852,
-   "in": 3911483,
-   "out": 297399,
-   "searches": 214,
+   "calls": 100,
+   "cost": 2.704616,
+   "in": 3945113,
+   "out": 300200,
+   "searches": 216,
    "timeouts": 0
   },
   "research2": {
@@ -120,10 +120,10 @@
   "summarise": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 99,
-   "cost": 0.087759,
-   "in": 222609,
-   "out": 130989,
+   "calls": 100,
+   "cost": 0.088441,
+   "in": 224268,
+   "out": 132022,
    "searches": 0,
    "timeouts": 0
   }
