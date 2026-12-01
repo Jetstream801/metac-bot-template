@@ -1,0 +1,138 @@
+{
+ "accessed_at": "2026-12-01T20:56:15.095558+00:00",
+ "close_time": "2026-12-01T23:53:13+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.066188,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000887,
+   "in": 3078,
+   "out": 1159,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.03805,
+   "in": 9750,
+   "out": 1855,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 6,
+   "cost": 0.001362,
+   "in": 9590,
+   "out": 807,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025274,
+   "in": 37137,
+   "out": 3120,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000615,
+   "in": 1574,
+   "out": 915,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T23:53:13+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T20:56:59.223656+00:00",
+ "num_forecasters": 32,
+ "open_time": "2026-12-01T20:53:13+00:00",
+ "post_id": 46897,
+ "prediction": 0.24,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": false,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "usual_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "lean"
+ },
+ "question_id": 47155,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.18,
+   "question_id": 47155,
+   "reasoning": "(a) About 11 days remain until 00:00 UTC on December 12, 2026. The summit itself is Dec 14-15.\n\n(b) Status quo: no official invitation to Ukraine has been announced. Trump has only said \"we'll see what happens,\" and Zelensky says he has received nothing. The outcome is NO.\n\n(c) No scenario: Trump keeps stalling, perhaps because he is wary of Russia, whose attendance is uncertain, and of Putin's reported rejection of talks at the G20. The guest list stays small. Any Ukraine-US-Russia contact happens separately, or Zelensky is invited only after Dec 12, or only to a sideline meeting. Zelensky keeps saying he has not been invited.\n\n(d) Yes scenario: Trump decides to invite Zelensky, perhaps tied to peace-talk momentum, and says so publicly. Or Zelensky announces that an invitation arrived. The Armenia addition on Nov 19 shows invitations are still being issued late. Trump said \"no problem\" and Rubio floated it. Several European leaders are lobbying Washington. Zelensky is also actively seeking a trilateral meeting there. An invitation could also come in the last days, and a Trump remark like \"he's coming\" would count under (b).\n\nWeighing these: Trump is unpredictable and has said he would invite Zelensky, but on Nov 29 he was noncommittal. With Putin invited, and Putin reportedly rejecting a Zelensky meeting, inviting Zelensky risks complicating Putin's attendance. The window is short, and late invitations do happen, but the status quo is a strong anchor. I estimate roughly 20%.\n\nProbability: 18%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_3",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.24,
+   "question_id": 47155,
+   "reasoning": "(a) About 11 days remain until 00:00 UTC on December 12, 2026. The summit itself is 13 days away.\n\n(b) The status quo is NO. As of December 1, Ukraine has not been officially invited. Trump's latest comment on November 29 was \"We'll see what happens,\" and Zelensky says Kyiv has received nothing.\n\n(c) No scenario: Trump stays noncommittal. Putin has reportedly rejected sideline talks, and the White House wants a smaller guest list. Washington may not want a Zelensky\u2013Putin awkwardness at the summit, so it keeps Ukraine off the list. Any Ukraine-US-Russia contact happens separately, or not at all. Nothing is announced before December 12, or an invitation comes only on December 12-14, which is outside the window.\n\n(d) Yes scenario: European leaders and Rubio lobby for an invitation, and Trump reaffirms it. Zelensky or his office then says an invitation has been received, or Trump says Zelensky will come. This could follow a call between the two, or progress in peace talks that makes Zelensky's presence useful. Guest invitations were still being added in mid-November (Armenia), so a late addition is plausible. Trump's loose talk also gives some chance that he says \"he's invited\" or \"he'll be there\" in passing, which would meet criterion (b).\n\nWeighing these: Trump said \"no problem\" in October, but the question is whether it becomes official in this window. Trump's habit of speaking loosely makes criterion (b) easy to satisfy by accident. Still, he is hedging, and the Russia angle cuts against inviting Ukraine. Late invitations are plausible, but they could also come after December 12, or Ukraine might attend only through a sideline meeting. I estimate about 25%.\n\nProbability: 24%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.24,
+   "question_id": 47155,
+   "reasoning": "(a) About 11 days remain until 00:00 UTC on December 12, 2026. The summit itself is Dec 14-15.\n\n(b) Status quo: no official invitation has been issued. Trump said \"We'll see what happens\" on Nov 29, and Zelensky said on Nov 21 that Kyiv had received nothing. The question resolves NO.\n\n(c) NO scenario: Trump stays noncommittal while the guest list stays small. Putin refuses to attend alongside Zelensky, or the White House avoids inviting Ukraine to keep Russia on board. Any Ukraine-US-Russia talks are handled as a separate track, and Ukraine is left out of the summit. Congressional criticism of Russia's invitation makes this less awkward for Ukraine's exclusion but also makes the White House cautious about adding either party. Time is short, and the host has shown it can be selective, as with the South Africa exclusion.\n\n(d) YES scenario: Trump says \"yes, Zelensky is invited,\" or Zelensky announces he received an invitation. This could follow a diplomatic push from European leaders, who have reportedly urged Washington to invite Ukraine, or a peace-talks breakthrough that makes a trilateral meeting in Miami attractive. Trump has already said \"No problem\" and Rubio signaled openness, so a late invitation is plausible. Invitations were still being added in mid-November (Armenia), so the list is still open. The criteria are also fairly loose: a Trump statement that Zelensky \"will attend\" is enough, and so is a Zelensky statement that Ukraine will take part. Zelensky is likely to say publicly if he gets an invitation.\n\nWeighing these: Trump's stated openness and European pressure raise the chance of an invitation. Against that, no invitation had come by Dec 1 despite weeks of discussion, and Trump's most recent comment was noncommittal. Trump may also want Putin to attend, and Putin reportedly rejected sideline talks. A last-minute invitation is possible, but the status quo of continued delay seems more likely. I estimate about 25%.\n\nProbability: 24%",
+   "research": "first",
+   "role": "member"
+  }
+ ],
+ "research": "**Bottom line for the forecaster:** As of about December 1, 2026, I found no official U.S. invitation to Ukraine for the Leaders' Summit. Trump has said he would invite Zelensky, and Zelensky says he is awaiting one. The window closes two days before the summit, so the invitation would have to be established by December 12.\n\n**Current state (dates and figures)**\n- **Trump (Oct 31, Halloween remarks):** Asked whether he would invite Zelensky, he replied: \"Yes, I would. No problem.\" This was future-tense, made before the window, and does not by itself meet criterion (b), which requires a statement that Ukraine or Zelensky \"has been invited, or will attend.\"\n- **Rubio (Oct 31):** Suggested Washington may invite Zelenskyy to the G20 leaders' summit in December, particularly if his attendance could produce positive results. On 1 November, Trump did not rule out inviting Zelenskyy.\n- **Zelensky (around Nov 19, Berlin):** He said he has not yet received an invitation from the United States to the G20 summit, scheduled to take place in Miami on December 14\u201315. He said: \"If I am invited, of course, I will represent my country and my people. If not, then not.\" He also said he is receiving mixed signals about Ukraine's possible participation in the summit.\n- **Zelensky (later, roughly Nov 21\u201322, per the most recent report found):** He said that many leaders had suggested the American side officially invite Ukraine to the G20. \"We have not yet received an official invitation from the US.\"\n- **Putin's invitation (for contrast):** Rubio said in September \"We've invited President Putin to the G20,\" at a press conference on the sidelines of the UN General Assembly. A senior administration official said in April that \"All G20 members will be invited to attend ministerial meetings and the leaders' summit.\" Ukraine is not a G20 member, so that statement does not cover Ukraine.\n- **Ukraine's trilateral aim:** Zelensky has suggested a Trump\u2013Putin\u2013Zelensky meeting could happen in Miami, but the date and location would be decided afterward. A trilateral meeting on the sidelines would be a separate meeting and would not count. Also, it was reported that Putin rejected a proposal from Zelenskyy to hold talks on ending the war on the sidelines of the G20 summit.\n\n**Scheduled events**\n- **Leaders' Summit:** December 14\u201315, 2026, at Trump National Doral. This is after the question's December 12 deadline.\n- **Ukraine-related talks:** Zelensky reported that national security advisers are preparing the next round of trilateral talks before Christmas. This timing is also after the deadline.\n- **Guest list:** The White House said it expects \"the guest list to be smaller than recent G20 summits.\"\n- I did not find the contents of the Wikipedia \"Invited guests\" section, so I cannot confirm whether it lists Ukraine.\n\n**Base rates**\n- In 2022, Indonesia's host publicly invited Zelenskyy to the summit on Wednesday, following a call with Widodo. Zelensky then addressed the 2022 summit virtually.\n- For India's 2023 summit, India had not yet committed an invitation for Zelenskyy to address the G20 summit. I did not confirm whether Ukraine was invited to the 2025 Johannesburg summit.\n- Under this U.S. presidency, invitations have been announced selectively. The U.S. invited Putin and Central Asian leaders, and said South Africa \"will NOT be receiving an invitation.\"\n\n**Resolution if nothing changes**\nNo official invitation is established by December 12, so the question resolves NO. Continued statements such as \"would invite,\" \"signals,\" or \"awaiting an invitation\" would not meet criteria (a)\u2013(c). A YES would require a White House, State Department, or host-site announcement, a Trump statement that Zelensky has been invited or will attend, or a Zelensky or Ukrainian presidential office statement that an official invitation was received, all made by 00:00 UTC on December 12.\n\n**Caveats**\n- Some source dates are inconsistent, and a few cited article dates look like typos. I relied on the dates given in the main reporting.\n- I found no report from the last few days confirming or ruling out an invitation, so the latest status may be missing.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_time": "2026-12-01T20:56:30.710530+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:59:00+00:00",
+ "status": "forecast",
+ "title": "Will the United States have officially invited Ukraine to the Miami G20 Leaders' Summit before December 12, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46897"
+}
