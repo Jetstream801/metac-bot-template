@@ -1,0 +1,1874 @@
+{
+ "accessed_at": "2026-12-01T16:06:59.383004+00:00",
+ "close_time": "2026-12-01T18:53:15+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.072314,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001094,
+   "in": 3444,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.043382,
+   "in": 11166,
+   "out": 2105,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 6,
+   "cost": 0.002046,
+   "in": 13864,
+   "out": 1320,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024769,
+   "in": 32144,
+   "out": 3110,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001023,
+   "in": 1948,
+   "out": 1657,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T18:53:15+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T16:08:07.248827+00:00",
+ "num_forecasters": 175,
+ "open_time": "2026-12-01T15:53:15+00:00",
+ "post_id": 46892,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 3000.0
+   },
+   {
+    "percentile": 0.051532268666666665,
+    "value": 3007.5
+   },
+   {
+    "percentile": 0.05266453723333333,
+    "value": 3015.0
+   },
+   {
+    "percentile": 0.0537968059,
+    "value": 3022.5
+   },
+   {
+    "percentile": 0.05492907453333334,
+    "value": 3030.0
+   },
+   {
+    "percentile": 0.0560613432,
+    "value": 3037.5
+   },
+   {
+    "percentile": 0.05719361176666667,
+    "value": 3045.0
+   },
+   {
+    "percentile": 0.05832588043333333,
+    "value": 3052.5
+   },
+   {
+    "percentile": 0.05945814906666667,
+    "value": 3060.0
+   },
+   {
+    "percentile": 0.060590417733333325,
+    "value": 3067.5
+   },
+   {
+    "percentile": 0.061722686299999996,
+    "value": 3075.0
+   },
+   {
+    "percentile": 0.06285495496666667,
+    "value": 3082.5
+   },
+   {
+    "percentile": 0.0639872236,
+    "value": 3090.0
+   },
+   {
+    "percentile": 0.0651194922,
+    "value": 3097.5
+   },
+   {
+    "percentile": 0.06625176083333334,
+    "value": 3105.0
+   },
+   {
+    "percentile": 0.0673840295,
+    "value": 3112.5
+   },
+   {
+    "percentile": 0.06851629813333333,
+    "value": 3120.0
+   },
+   {
+    "percentile": 0.06964856673333332,
+    "value": 3127.5
+   },
+   {
+    "percentile": 0.07078083536666667,
+    "value": 3135.0
+   },
+   {
+    "percentile": 0.07191310403333333,
+    "value": 3142.5
+   },
+   {
+    "percentile": 0.07304537266666666,
+    "value": 3150.0
+   },
+   {
+    "percentile": 0.07417764126666666,
+    "value": 3157.5
+   },
+   {
+    "percentile": 0.07530990990000001,
+    "value": 3165.0
+   },
+   {
+    "percentile": 0.07644217856666667,
+    "value": 3172.5
+   },
+   {
+    "percentile": 0.07757444713333334,
+    "value": 3180.0
+   },
+   {
+    "percentile": 0.0787067158,
+    "value": 3187.5
+   },
+   {
+    "percentile": 0.07983898443333333,
+    "value": 3195.0
+   },
+   {
+    "percentile": 0.0809712531,
+    "value": 3202.5
+   },
+   {
+    "percentile": 0.08210352166666667,
+    "value": 3210.0
+   },
+   {
+    "percentile": 0.08323579033333334,
+    "value": 3217.5
+   },
+   {
+    "percentile": 0.08436805896666667,
+    "value": 3225.0
+   },
+   {
+    "percentile": 0.08550032763333333,
+    "value": 3232.5
+   },
+   {
+    "percentile": 0.08663259620000001,
+    "value": 3240.0
+   },
+   {
+    "percentile": 0.08776486486666667,
+    "value": 3247.5
+   },
+   {
+    "percentile": 0.0888971335,
+    "value": 3255.0
+   },
+   {
+    "percentile": 0.09002940209999999,
+    "value": 3262.5
+   },
+   {
+    "percentile": 0.09116167073333332,
+    "value": 3270.0
+   },
+   {
+    "percentile": 0.09229393940000001,
+    "value": 3277.5
+   },
+   {
+    "percentile": 0.09342620806666667,
+    "value": 3285.0
+   },
+   {
+    "percentile": 0.09455847663333333,
+    "value": 3292.5
+   },
+   {
+    "percentile": 0.0956907453,
+    "value": 3300.0
+   },
+   {
+    "percentile": 0.09682301393333333,
+    "value": 3307.5
+   },
+   {
+    "percentile": 0.09795528260000001,
+    "value": 3315.0
+   },
+   {
+    "percentile": 0.09908755116666668,
+    "value": 3322.5
+   },
+   {
+    "percentile": 0.10021981983333333,
+    "value": 3330.0
+   },
+   {
+    "percentile": 0.10490739146666667,
+    "value": 3337.5
+   },
+   {
+    "percentile": 0.10959496316666667,
+    "value": 3345.0
+   },
+   {
+    "percentile": 0.1142825348,
+    "value": 3352.5
+   },
+   {
+    "percentile": 0.11897010646666668,
+    "value": 3360.0
+   },
+   {
+    "percentile": 0.12365767813333334,
+    "value": 3367.5
+   },
+   {
+    "percentile": 0.12976939393333334,
+    "value": 3375.0
+   },
+   {
+    "percentile": 0.13659318183333335,
+    "value": 3382.5
+   },
+   {
+    "percentile": 0.14341696969999998,
+    "value": 3390.0
+   },
+   {
+    "percentile": 0.1502407575666667,
+    "value": 3397.5
+   },
+   {
+    "percentile": 0.15706454546666668,
+    "value": 3405.0
+   },
+   {
+    "percentile": 0.16388833333333333,
+    "value": 3412.5
+   },
+   {
+    "percentile": 0.1707121212,
+    "value": 3420.0
+   },
+   {
+    "percentile": 0.17753590910000003,
+    "value": 3427.5
+   },
+   {
+    "percentile": 0.18435969696666668,
+    "value": 3435.0
+   },
+   {
+    "percentile": 0.19170166666666666,
+    "value": 3442.5
+   },
+   {
+    "percentile": 0.20008,
+    "value": 3450.0
+   },
+   {
+    "percentile": 0.20992857143333332,
+    "value": 3457.5
+   },
+   {
+    "percentile": 0.2197771428666667,
+    "value": 3465.0
+   },
+   {
+    "percentile": 0.23023426503333333,
+    "value": 3472.5
+   },
+   {
+    "percentile": 0.2419084886,
+    "value": 3480.0
+   },
+   {
+    "percentile": 0.2535827122,
+    "value": 3487.5
+   },
+   {
+    "percentile": 0.26525693580000004,
+    "value": 3495.0
+   },
+   {
+    "percentile": 0.2769311594333333,
+    "value": 3502.5
+   },
+   {
+    "percentile": 0.28860538303333333,
+    "value": 3510.0
+   },
+   {
+    "percentile": 0.30027960663333336,
+    "value": 3517.5
+   },
+   {
+    "percentile": 0.31195383023333334,
+    "value": 3525.0
+   },
+   {
+    "percentile": 0.3236280538,
+    "value": 3532.5
+   },
+   {
+    "percentile": 0.33530227743333335,
+    "value": 3540.0
+   },
+   {
+    "percentile": 0.3469765010333334,
+    "value": 3547.5
+   },
+   {
+    "percentile": 0.3586507246333333,
+    "value": 3555.0
+   },
+   {
+    "percentile": 0.3703249482333333,
+    "value": 3562.5
+   },
+   {
+    "percentile": 0.38199917186666665,
+    "value": 3570.0
+   },
+   {
+    "percentile": 0.3950733954666667,
+    "value": 3577.5
+   },
+   {
+    "percentile": 0.40814761903333335,
+    "value": 3585.0
+   },
+   {
+    "percentile": 0.4223222222333334,
+    "value": 3592.5
+   },
+   {
+    "percentile": 0.4368888889,
+    "value": 3600.0
+   },
+   {
+    "percentile": 0.45145555556666667,
+    "value": 3607.5
+   },
+   {
+    "percentile": 0.4660222222333334,
+    "value": 3615.0
+   },
+   {
+    "percentile": 0.4805888889,
+    "value": 3622.5
+   },
+   {
+    "percentile": 0.4951555555666667,
+    "value": 3630.0
+   },
+   {
+    "percentile": 0.5097222222333334,
+    "value": 3637.5
+   },
+   {
+    "percentile": 0.5242888889,
+    "value": 3645.0
+   },
+   {
+    "percentile": 0.5388555555666666,
+    "value": 3652.5
+   },
+   {
+    "percentile": 0.5534222222333334,
+    "value": 3660.0
+   },
+   {
+    "percentile": 0.5675728889,
+    "value": 3667.5
+   },
+   {
+    "percentile": 0.5808915555666666,
+    "value": 3675.0
+   },
+   {
+    "percentile": 0.5937435555666667,
+    "value": 3682.5
+   },
+   {
+    "percentile": 0.6056622222333333,
+    "value": 3690.0
+   },
+   {
+    "percentile": 0.6175808889,
+    "value": 3697.5
+   },
+   {
+    "percentile": 0.6294995555666666,
+    "value": 3705.0
+   },
+   {
+    "percentile": 0.6411437777666666,
+    "value": 3712.5
+   },
+   {
+    "percentile": 0.6522391111,
+    "value": 3720.0
+   },
+   {
+    "percentile": 0.6633344444333333,
+    "value": 3727.5
+   },
+   {
+    "percentile": 0.6744297777666667,
+    "value": 3735.0
+   },
+   {
+    "percentile": 0.6855251111,
+    "value": 3742.5
+   },
+   {
+    "percentile": 0.6966204444333334,
+    "value": 3750.0
+   },
+   {
+    "percentile": 0.7077157777666666,
+    "value": 3757.5
+   },
+   {
+    "percentile": 0.7188111111,
+    "value": 3765.0
+   },
+   {
+    "percentile": 0.7299064444333333,
+    "value": 3772.5
+   },
+   {
+    "percentile": 0.7410017777666668,
+    "value": 3780.0
+   },
+   {
+    "percentile": 0.7520971111,
+    "value": 3787.5
+   },
+   {
+    "percentile": 0.7622044444333334,
+    "value": 3795.0
+   },
+   {
+    "percentile": 0.7718177777666666,
+    "value": 3802.5
+   },
+   {
+    "percentile": 0.7814311110999999,
+    "value": 3810.0
+   },
+   {
+    "percentile": 0.7897144444333334,
+    "value": 3817.5
+   },
+   {
+    "percentile": 0.7979977777666667,
+    "value": 3825.0
+   },
+   {
+    "percentile": 0.8062811111,
+    "value": 3832.5
+   },
+   {
+    "percentile": 0.8145644444333332,
+    "value": 3840.0
+   },
+   {
+    "percentile": 0.8228477777666666,
+    "value": 3847.5
+   },
+   {
+    "percentile": 0.8311311110999999,
+    "value": 3855.0
+   },
+   {
+    "percentile": 0.8390027777666665,
+    "value": 3862.5
+   },
+   {
+    "percentile": 0.8460511111,
+    "value": 3870.0
+   },
+   {
+    "percentile": 0.8530994444333334,
+    "value": 3877.5
+   },
+   {
+    "percentile": 0.8601477777666666,
+    "value": 3885.0
+   },
+   {
+    "percentile": 0.8664402641,
+    "value": 3892.5
+   },
+   {
+    "percentile": 0.8712210564666667,
+    "value": 3900.0
+   },
+   {
+    "percentile": 0.8760018488,
+    "value": 3907.5
+   },
+   {
+    "percentile": 0.8792755225333333,
+    "value": 3915.0
+   },
+   {
+    "percentile": 0.8817956369000001,
+    "value": 3922.5
+   },
+   {
+    "percentile": 0.8843157513,
+    "value": 3930.0
+   },
+   {
+    "percentile": 0.8868358656666667,
+    "value": 3937.5
+   },
+   {
+    "percentile": 0.8893559800666666,
+    "value": 3945.0
+   },
+   {
+    "percentile": 0.8918760944333334,
+    "value": 3952.5
+   },
+   {
+    "percentile": 0.8943962088333334,
+    "value": 3960.0
+   },
+   {
+    "percentile": 0.8969163232,
+    "value": 3967.5
+   },
+   {
+    "percentile": 0.8994364376,
+    "value": 3975.0
+   },
+   {
+    "percentile": 0.9013496075333333,
+    "value": 3982.5
+   },
+   {
+    "percentile": 0.9020488886,
+    "value": 3990.0
+   },
+   {
+    "percentile": 0.9027481696333334,
+    "value": 3997.5
+   },
+   {
+    "percentile": 0.9034474507,
+    "value": 4005.0
+   },
+   {
+    "percentile": 0.9041467317333334,
+    "value": 4012.5
+   },
+   {
+    "percentile": 0.9048460128000001,
+    "value": 4020.0
+   },
+   {
+    "percentile": 0.9055452938333334,
+    "value": 4027.5
+   },
+   {
+    "percentile": 0.9062445749,
+    "value": 4035.0
+   },
+   {
+    "percentile": 0.9069438559333333,
+    "value": 4042.5
+   },
+   {
+    "percentile": 0.9076431369666667,
+    "value": 4050.0
+   },
+   {
+    "percentile": 0.9083424180333334,
+    "value": 4057.5
+   },
+   {
+    "percentile": 0.9090416990666667,
+    "value": 4065.0
+   },
+   {
+    "percentile": 0.9097409801333334,
+    "value": 4072.5
+   },
+   {
+    "percentile": 0.9104402611666665,
+    "value": 4080.0
+   },
+   {
+    "percentile": 0.9111395422333333,
+    "value": 4087.5
+   },
+   {
+    "percentile": 0.9118388232666667,
+    "value": 4095.0
+   },
+   {
+    "percentile": 0.9125381043333333,
+    "value": 4102.5
+   },
+   {
+    "percentile": 0.9132373853666667,
+    "value": 4110.0
+   },
+   {
+    "percentile": 0.9139366664333334,
+    "value": 4117.5
+   },
+   {
+    "percentile": 0.9146359474666667,
+    "value": 4125.0
+   },
+   {
+    "percentile": 0.9153352285333334,
+    "value": 4132.5
+   },
+   {
+    "percentile": 0.9160345095666668,
+    "value": 4140.0
+   },
+   {
+    "percentile": 0.9167337906333334,
+    "value": 4147.5
+   },
+   {
+    "percentile": 0.9174330716666667,
+    "value": 4155.0
+   },
+   {
+    "percentile": 0.9181323527333335,
+    "value": 4162.5
+   },
+   {
+    "percentile": 0.9188316337666667,
+    "value": 4170.0
+   },
+   {
+    "percentile": 0.9195309148333334,
+    "value": 4177.5
+   },
+   {
+    "percentile": 0.9202301958666667,
+    "value": 4185.0
+   },
+   {
+    "percentile": 0.9209294769333334,
+    "value": 4192.5
+   },
+   {
+    "percentile": 0.9216287579666668,
+    "value": 4200.0
+   },
+   {
+    "percentile": 0.9223280390333334,
+    "value": 4207.5
+   },
+   {
+    "percentile": 0.9230273200666667,
+    "value": 4215.0
+   },
+   {
+    "percentile": 0.9237266011333333,
+    "value": 4222.5
+   },
+   {
+    "percentile": 0.9244258821666667,
+    "value": 4230.0
+   },
+   {
+    "percentile": 0.9251251632333334,
+    "value": 4237.5
+   },
+   {
+    "percentile": 0.9258244442666667,
+    "value": 4245.0
+   },
+   {
+    "percentile": 0.9265237253333334,
+    "value": 4252.5
+   },
+   {
+    "percentile": 0.9272230063666665,
+    "value": 4260.0
+   },
+   {
+    "percentile": 0.9279222874333333,
+    "value": 4267.5
+   },
+   {
+    "percentile": 0.9286215684666667,
+    "value": 4275.0
+   },
+   {
+    "percentile": 0.9293208495666666,
+    "value": 4282.5
+   },
+   {
+    "percentile": 0.9300201306,
+    "value": 4290.0
+   },
+   {
+    "percentile": 0.9307194116666667,
+    "value": 4297.5
+   },
+   {
+    "percentile": 0.9314186927,
+    "value": 4305.0
+   },
+   {
+    "percentile": 0.9321179737666667,
+    "value": 4312.5
+   },
+   {
+    "percentile": 0.9328172548000001,
+    "value": 4320.0
+   },
+   {
+    "percentile": 0.9335165358666666,
+    "value": 4327.5
+   },
+   {
+    "percentile": 0.9342158169000001,
+    "value": 4335.0
+   },
+   {
+    "percentile": 0.9349150979666666,
+    "value": 4342.5
+   },
+   {
+    "percentile": 0.935614379,
+    "value": 4350.0
+   },
+   {
+    "percentile": 0.9363136600666667,
+    "value": 4357.5
+   },
+   {
+    "percentile": 0.9370129411,
+    "value": 4365.0
+   },
+   {
+    "percentile": 0.9377122221666667,
+    "value": 4372.5
+   },
+   {
+    "percentile": 0.9384115032000001,
+    "value": 4380.0
+   },
+   {
+    "percentile": 0.9391107842666666,
+    "value": 4387.5
+   },
+   {
+    "percentile": 0.9398100653,
+    "value": 4395.0
+   },
+   {
+    "percentile": 0.9405093463666666,
+    "value": 4402.5
+   },
+   {
+    "percentile": 0.9412086274,
+    "value": 4410.0
+   },
+   {
+    "percentile": 0.9419079084666667,
+    "value": 4417.5
+   },
+   {
+    "percentile": 0.9426071895,
+    "value": 4425.0
+   },
+   {
+    "percentile": 0.9433064705666666,
+    "value": 4432.5
+   },
+   {
+    "percentile": 0.9440057515999999,
+    "value": 4440.0
+   },
+   {
+    "percentile": 0.9447050326666666,
+    "value": 4447.5
+   },
+   {
+    "percentile": 0.9454043137,
+    "value": 4455.0
+   },
+   {
+    "percentile": 0.9461035947666666,
+    "value": 4462.5
+   },
+   {
+    "percentile": 0.9468028758,
+    "value": 4470.0
+   },
+   {
+    "percentile": 0.9475021568666667,
+    "value": 4477.5
+   },
+   {
+    "percentile": 0.9482014379,
+    "value": 4485.0
+   },
+   {
+    "percentile": 0.9489007189666667,
+    "value": 4492.5
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": 4500.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 3000.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 4500.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.051964,
+  0.053133,
+  0.054301,
+  0.05547,
+  0.056639,
+  0.057807,
+  0.058976,
+  0.060145,
+  0.061313,
+  0.062482,
+  0.063651,
+  0.064819,
+  0.065988,
+  0.067157,
+  0.068325,
+  0.069494,
+  0.070663,
+  0.071831,
+  0.073,
+  0.074169,
+  0.075338,
+  0.076506,
+  0.077675,
+  0.078844,
+  0.080012,
+  0.081181,
+  0.08235,
+  0.083518,
+  0.084687,
+  0.085856,
+  0.087024,
+  0.088193,
+  0.089362,
+  0.09053,
+  0.091699,
+  0.092868,
+  0.094036,
+  0.095205,
+  0.096374,
+  0.097542,
+  0.098711,
+  0.09988,
+  0.101049,
+  0.102217,
+  0.106899,
+  0.11158,
+  0.116261,
+  0.120942,
+  0.125624,
+  0.131712,
+  0.138504,
+  0.145296,
+  0.152088,
+  0.15888,
+  0.165672,
+  0.172464,
+  0.179255,
+  0.186047,
+  0.193351,
+  0.201679,
+  0.211459,
+  0.22124,
+  0.231621,
+  0.243206,
+  0.25479,
+  0.266374,
+  0.277958,
+  0.289542,
+  0.301126,
+  0.31271,
+  0.324295,
+  0.335879,
+  0.347463,
+  0.359047,
+  0.370631,
+  0.382215,
+  0.395183,
+  0.40815,
+  0.422204,
+  0.436646,
+  0.451088,
+  0.46553,
+  0.479972,
+  0.494414,
+  0.508856,
+  0.523297,
+  0.537739,
+  0.552181,
+  0.566212,
+  0.579421,
+  0.592169,
+  0.603994,
+  0.61582,
+  0.627646,
+  0.6392,
+  0.650212,
+  0.661224,
+  0.672237,
+  0.683249,
+  0.694261,
+  0.705273,
+  0.716285,
+  0.727298,
+  0.73831,
+  0.749322,
+  0.759358,
+  0.768906,
+  0.778454,
+  0.786688,
+  0.794922,
+  0.803156,
+  0.81139,
+  0.819624,
+  0.827858,
+  0.835685,
+  0.842698,
+  0.849712,
+  0.856726,
+  0.862993,
+  0.867766,
+  0.87254,
+  0.875824,
+  0.878364,
+  0.880904,
+  0.883444,
+  0.885984,
+  0.888524,
+  0.891063,
+  0.893603,
+  0.896143,
+  0.898083,
+  0.898824,
+  0.899565,
+  0.900306,
+  0.901047,
+  0.901788,
+  0.902529,
+  0.90327,
+  0.904011,
+  0.904751,
+  0.905492,
+  0.906233,
+  0.906974,
+  0.907715,
+  0.908456,
+  0.909197,
+  0.909938,
+  0.910679,
+  0.911419,
+  0.91216,
+  0.912901,
+  0.913642,
+  0.914383,
+  0.915124,
+  0.915865,
+  0.916606,
+  0.917347,
+  0.918087,
+  0.918828,
+  0.919569,
+  0.92031,
+  0.921051,
+  0.921792,
+  0.922533,
+  0.923274,
+  0.924015,
+  0.924755,
+  0.925496,
+  0.926237,
+  0.926978,
+  0.927719,
+  0.92846,
+  0.929201,
+  0.929942,
+  0.930683,
+  0.931423,
+  0.932164,
+  0.932905,
+  0.933646,
+  0.934387,
+  0.935128,
+  0.935869,
+  0.93661,
+  0.937351,
+  0.938091,
+  0.938832,
+  0.939573,
+  0.940314,
+  0.941055,
+  0.941796,
+  0.942537,
+  0.943278,
+  0.944019,
+  0.944759,
+  0.9455,
+  0.946241,
+  0.946982,
+  0.947723,
+  0.948464,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": false,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "usual_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "lean"
+ },
+ "question_id": 47150,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.051573,
+    0.052745,
+    0.053918,
+    0.055091,
+    0.056264,
+    0.057436,
+    0.058609,
+    0.059782,
+    0.060955,
+    0.062127,
+    0.0633,
+    0.064473,
+    0.065645,
+    0.066818,
+    0.067991,
+    0.069164,
+    0.070336,
+    0.071509,
+    0.072682,
+    0.073855,
+    0.075027,
+    0.0762,
+    0.077373,
+    0.078545,
+    0.079718,
+    0.080891,
+    0.082064,
+    0.083236,
+    0.084409,
+    0.085582,
+    0.086755,
+    0.087927,
+    0.0891,
+    0.090273,
+    0.091445,
+    0.092618,
+    0.093791,
+    0.094964,
+    0.096136,
+    0.097309,
+    0.098482,
+    0.099655,
+    0.100827,
+    0.102,
+    0.108786,
+    0.115573,
+    0.122359,
+    0.129145,
+    0.135932,
+    0.142718,
+    0.149505,
+    0.156291,
+    0.163077,
+    0.169864,
+    0.17665,
+    0.183436,
+    0.190223,
+    0.197009,
+    0.20535,
+    0.2168,
+    0.22825,
+    0.2397,
+    0.25115,
+    0.2626,
+    0.27405,
+    0.2855,
+    0.29695,
+    0.3084,
+    0.31985,
+    0.3313,
+    0.34275,
+    0.3542,
+    0.36565,
+    0.3771,
+    0.38855,
+    0.4,
+    0.41565,
+    0.4313,
+    0.44695,
+    0.4626,
+    0.47825,
+    0.4939,
+    0.50955,
+    0.5252,
+    0.54085,
+    0.5565,
+    0.57215,
+    0.5878,
+    0.602202,
+    0.614108,
+    0.626014,
+    0.63792,
+    0.649826,
+    0.661732,
+    0.673638,
+    0.685544,
+    0.69745,
+    0.709356,
+    0.721262,
+    0.733168,
+    0.745074,
+    0.75698,
+    0.768886,
+    0.780792,
+    0.792698,
+    0.80164,
+    0.8091,
+    0.81656,
+    0.82402,
+    0.83148,
+    0.83894,
+    0.8464,
+    0.85386,
+    0.86132,
+    0.86878,
+    0.87624,
+    0.8837,
+    0.89116,
+    0.896352,
+    0.89701,
+    0.897667,
+    0.898325,
+    0.898982,
+    0.899639,
+    0.900297,
+    0.900954,
+    0.901611,
+    0.902269,
+    0.902926,
+    0.903584,
+    0.904241,
+    0.904898,
+    0.905556,
+    0.906213,
+    0.90687,
+    0.907528,
+    0.908185,
+    0.908843,
+    0.9095,
+    0.910157,
+    0.910815,
+    0.911472,
+    0.91213,
+    0.912787,
+    0.913444,
+    0.914102,
+    0.914759,
+    0.915416,
+    0.916074,
+    0.916731,
+    0.917389,
+    0.918046,
+    0.918703,
+    0.919361,
+    0.920018,
+    0.920675,
+    0.921333,
+    0.92199,
+    0.922648,
+    0.923305,
+    0.923962,
+    0.92462,
+    0.925277,
+    0.925934,
+    0.926592,
+    0.927249,
+    0.927907,
+    0.928564,
+    0.929221,
+    0.929879,
+    0.930536,
+    0.931193,
+    0.931851,
+    0.932508,
+    0.933166,
+    0.933823,
+    0.93448,
+    0.935138,
+    0.935795,
+    0.936452,
+    0.93711,
+    0.937767,
+    0.938425,
+    0.939082,
+    0.939739,
+    0.940397,
+    0.941054,
+    0.941711,
+    0.942369,
+    0.943026,
+    0.943684,
+    0.944341,
+    0.944998,
+    0.945656,
+    0.946313,
+    0.94697,
+    0.947628,
+    0.948285,
+    0.948943,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3330.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 3440.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 3570.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 3665.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 3790.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 3890.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 3000.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 4500.0,
+    "zero_point": null
+   },
+   "question_id": 47150,
+   "reasoning": "(a) About 10 days remain, roughly 8-9 trading days from 1 December to 11 December 2026.\n\n(b) If nothing changed, the PM fix would be about $3,650. The 30 November PM fix was about $3,653, and spot was around $3,630-3,653.\n\n(c) If the downtrend continued (three monthly declines of about 6-7% each), the fix would drift toward $3,550-3,600. Momentum in gold over short horizons is weak, though. The Fed hike is already about 96% priced in, so the decline may already reflect it.\n\n(d) Markets price a 25bp Fed hike on 9 December, with a further hike possible in January. Realized volatility is 26-31% annualized, so one standard deviation over about 9 trading days is roughly 5.5%, or about $200. Expert forecasts (such as the $4,500 year-end figure) are stale. The market median is near the current price, perhaps slightly lower given the trend.\n\n(e) Low scenario: a hawkish surprise, such as a hot CPI print or signals of faster hikes, sends the dollar and yields higher and triggers further liquidation. Gold falls through $3,400-3,500 and the fix lands near $3,300.\n\n(f) High scenario: the Fed hikes but signals a pause, CPI comes in soft, or a Middle East escalation drives safe-haven buying. The dollar reverses and short covering after the record weekly drop lifts gold to $4,000 or more.\n\nI set a wide distribution, centered slightly below the current level, with fat tails.\n\nPercentile 10: 3330\nPercentile 20: 3440\nPercentile 40: 3570\nPercentile 60: 3665\nPercentile 80: 3790\nPercentile 90: 3890",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051451,
+    0.052503,
+    0.053554,
+    0.054605,
+    0.055657,
+    0.056708,
+    0.057759,
+    0.058811,
+    0.059862,
+    0.060914,
+    0.061965,
+    0.063016,
+    0.064068,
+    0.065119,
+    0.06617,
+    0.067222,
+    0.068273,
+    0.069324,
+    0.070376,
+    0.071427,
+    0.072478,
+    0.07353,
+    0.074581,
+    0.075632,
+    0.076684,
+    0.077735,
+    0.078786,
+    0.079838,
+    0.080889,
+    0.081941,
+    0.082992,
+    0.084043,
+    0.085095,
+    0.086146,
+    0.087197,
+    0.088249,
+    0.0893,
+    0.090351,
+    0.091403,
+    0.092454,
+    0.093505,
+    0.094557,
+    0.095608,
+    0.096659,
+    0.097711,
+    0.098762,
+    0.099814,
+    0.100865,
+    0.101916,
+    0.10724,
+    0.1147,
+    0.12216,
+    0.12962,
+    0.13708,
+    0.14454,
+    0.152,
+    0.15946,
+    0.16692,
+    0.17438,
+    0.18184,
+    0.1893,
+    0.19676,
+    0.206046,
+    0.218983,
+    0.23192,
+    0.244857,
+    0.257793,
+    0.27073,
+    0.283667,
+    0.296604,
+    0.309541,
+    0.322478,
+    0.335415,
+    0.348352,
+    0.361289,
+    0.374226,
+    0.387163,
+    0.4001,
+    0.41575,
+    0.4314,
+    0.44705,
+    0.4627,
+    0.47835,
+    0.494,
+    0.50965,
+    0.5253,
+    0.54095,
+    0.5566,
+    0.57225,
+    0.5879,
+    0.60215,
+    0.6136,
+    0.62505,
+    0.6365,
+    0.64795,
+    0.6594,
+    0.67085,
+    0.6823,
+    0.69375,
+    0.7052,
+    0.71665,
+    0.7281,
+    0.73955,
+    0.751,
+    0.76245,
+    0.7739,
+    0.78535,
+    0.7968,
+    0.80426,
+    0.81172,
+    0.81918,
+    0.82664,
+    0.8341,
+    0.84156,
+    0.84902,
+    0.85648,
+    0.86394,
+    0.8714,
+    0.87886,
+    0.88632,
+    0.89378,
+    0.896719,
+    0.897397,
+    0.898075,
+    0.898753,
+    0.899431,
+    0.900108,
+    0.900786,
+    0.901464,
+    0.902142,
+    0.90282,
+    0.903498,
+    0.904176,
+    0.904854,
+    0.905532,
+    0.90621,
+    0.906888,
+    0.907566,
+    0.908244,
+    0.908922,
+    0.9096,
+    0.910278,
+    0.910956,
+    0.911634,
+    0.912312,
+    0.91299,
+    0.913668,
+    0.914346,
+    0.915024,
+    0.915702,
+    0.91638,
+    0.917058,
+    0.917736,
+    0.918414,
+    0.919092,
+    0.919769,
+    0.920447,
+    0.921125,
+    0.921803,
+    0.922481,
+    0.923159,
+    0.923837,
+    0.924515,
+    0.925193,
+    0.925871,
+    0.926549,
+    0.927227,
+    0.927905,
+    0.928583,
+    0.929261,
+    0.929939,
+    0.930617,
+    0.931295,
+    0.931973,
+    0.932651,
+    0.933329,
+    0.934007,
+    0.934685,
+    0.935363,
+    0.936041,
+    0.936719,
+    0.937397,
+    0.938075,
+    0.938753,
+    0.939431,
+    0.940108,
+    0.940786,
+    0.941464,
+    0.942142,
+    0.94282,
+    0.943498,
+    0.944176,
+    0.944854,
+    0.945532,
+    0.94621,
+    0.946888,
+    0.947566,
+    0.948244,
+    0.948922,
+    0.9496
+   ],
+   "member": "usual_3",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3370.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 3470.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 3585.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 3680.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 3810.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 3910.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 3000.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 4500.0,
+    "zero_point": null
+   },
+   "question_id": 47150,
+   "reasoning": "(a) About 10 days remain, roughly 8 to 9 trading days from 1 December to 11 December 2026.\n\n(b) If nothing changed, the PM fix would be about $3,650, in line with the 30 November PM fix of $3,653.20 and spot near $3,640.\n\n(c) If the current trend continued, gold would fall for a fourth month, to around $3,550\u20133,600. The trend is down, but a 9% weekly drop followed by a rebound suggests the selling may be exhausting. A hike is already about 96% priced in, so the FOMC decision itself may not move gold much. Hawkish guidance on January hikes would be the main downside risk.\n\n(d) Markets expect a 25bp hike on 9 December, with a substantial chance of another in January. The dollar and yields are elevated. The LBMA forecast of about $4,500 is stale. Implied volatility is about 26\u201331% annualized. Over 9 trading days that gives a one-standard-deviation move of about 5.5%, or roughly \u00b1$200.\n\n(e) Low scenario: a hawkish surprise, such as a hot CPI print and signals of faster hikes, pushes the 10-year yield above 5% and the dollar higher. Another liquidation wave takes gold below $3,400, perhaps to $3,300.\n\n(f) High scenario: a soft CPI print or a dovish hike, combined with Middle East escalation or a sharp risk-off move, triggers short covering and a rebound of 8\u201310% to around $3,950\u20134,000.\n\nI set a median near $3,640, with slightly fat tails and a mild upward skew from mean reversion after the sharp selloff.\n\nPercentile 10: 3370\nPercentile 20: 3470\nPercentile 40: 3590\nPercentile 60: 3585 is not allowed, so I use the values below.\n\nPercentile 10: 3370\nPercentile 20: 3650 is not right either. The final list is:\n\nPercentile 10: 3370\nPercentile 20: 3470\nPercentile 40: 3585\nPercentile 60: 3680\nPercentile 80: 3810\nPercentile 90: 3910",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051573,
+    0.052745,
+    0.053918,
+    0.055091,
+    0.056264,
+    0.057436,
+    0.058609,
+    0.059782,
+    0.060955,
+    0.062127,
+    0.0633,
+    0.064473,
+    0.065645,
+    0.066818,
+    0.067991,
+    0.069164,
+    0.070336,
+    0.071509,
+    0.072682,
+    0.073855,
+    0.075027,
+    0.0762,
+    0.077373,
+    0.078545,
+    0.079718,
+    0.080891,
+    0.082064,
+    0.083236,
+    0.084409,
+    0.085582,
+    0.086755,
+    0.087927,
+    0.0891,
+    0.090273,
+    0.091445,
+    0.092618,
+    0.093791,
+    0.094964,
+    0.096136,
+    0.097309,
+    0.098482,
+    0.099655,
+    0.100827,
+    0.102,
+    0.108225,
+    0.11445,
+    0.120675,
+    0.1269,
+    0.133125,
+    0.13935,
+    0.145575,
+    0.1518,
+    0.158025,
+    0.16425,
+    0.170475,
+    0.1767,
+    0.182925,
+    0.18915,
+    0.195375,
+    0.2016,
+    0.212236,
+    0.222871,
+    0.233507,
+    0.244143,
+    0.254779,
+    0.265414,
+    0.27605,
+    0.286686,
+    0.297321,
+    0.307957,
+    0.318593,
+    0.329229,
+    0.339864,
+    0.3505,
+    0.361136,
+    0.371771,
+    0.382407,
+    0.393043,
+    0.404267,
+    0.416667,
+    0.429067,
+    0.441467,
+    0.453867,
+    0.466267,
+    0.478667,
+    0.491067,
+    0.503467,
+    0.515867,
+    0.528267,
+    0.540667,
+    0.553067,
+    0.565467,
+    0.577867,
+    0.590267,
+    0.601843,
+    0.611773,
+    0.621703,
+    0.631633,
+    0.641563,
+    0.651493,
+    0.661423,
+    0.671353,
+    0.681283,
+    0.691213,
+    0.701143,
+    0.711073,
+    0.721003,
+    0.730933,
+    0.740863,
+    0.750793,
+    0.760723,
+    0.770653,
+    0.780583,
+    0.790513,
+    0.799208,
+    0.805433,
+    0.811658,
+    0.817883,
+    0.824108,
+    0.830333,
+    0.836558,
+    0.842783,
+    0.849008,
+    0.855233,
+    0.861458,
+    0.867683,
+    0.873908,
+    0.880133,
+    0.886358,
+    0.892583,
+    0.896988,
+    0.89775,
+    0.898513,
+    0.899275,
+    0.900038,
+    0.9008,
+    0.901563,
+    0.902325,
+    0.903088,
+    0.90385,
+    0.904613,
+    0.905375,
+    0.906138,
+    0.9069,
+    0.907663,
+    0.908425,
+    0.909188,
+    0.90995,
+    0.910713,
+    0.911475,
+    0.912238,
+    0.913,
+    0.913763,
+    0.914525,
+    0.915288,
+    0.91605,
+    0.916813,
+    0.917575,
+    0.918338,
+    0.9191,
+    0.919863,
+    0.920625,
+    0.921388,
+    0.92215,
+    0.922913,
+    0.923675,
+    0.924438,
+    0.9252,
+    0.925963,
+    0.926725,
+    0.927488,
+    0.92825,
+    0.929013,
+    0.929775,
+    0.930538,
+    0.9313,
+    0.932063,
+    0.932825,
+    0.933588,
+    0.93435,
+    0.935113,
+    0.935875,
+    0.936638,
+    0.9374,
+    0.938163,
+    0.938925,
+    0.939688,
+    0.94045,
+    0.941213,
+    0.941975,
+    0.942738,
+    0.9435,
+    0.944263,
+    0.945025,
+    0.945788,
+    0.94655,
+    0.947313,
+    0.948075,
+    0.948838,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3330.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 3450.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 3590.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 3710.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 3860.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 3980.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 3000.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 4500.0,
+    "zero_point": null
+   },
+   "question_id": 47150,
+   "reasoning": "(a) About 10 days remain until the 11 December 2026 PM fix, which is roughly 8\u20139 trading days from now.\n\n(b) If nothing changed, the PM fix would be about $3,650, in line with the 30 November fix of $3,653.20 and spot near $3,630\u20133,650.\n\n(c) If the downtrend continued (three straight monthly declines of about 6\u20137%), the fix could land around $3,550\u20133,600. The trend is not a reliable predictor over 10 days, though. Gold just rebounded from a low near $3,500, and a Fed hike is already about 96% priced in.\n\n(d) Markets price a 25bp Fed hike on 9 December, with a substantial chance of another in January. The dollar and yields are high. Realized volatility is about 26\u201331% annualized, which implies a one-standard-deviation move of about \u00b1$180\u2013200 over this horizon. I found no useful analyst forecasts. The one year-end figure of $4,500 is stale.\n\n(e) Low scenario: the Fed turns more hawkish than expected, for example by signalling a series of hikes, or November CPI comes in hot. Real yields and the dollar jump, and forced liquidation continues, as in the November 20 week when gold fell nearly 9%. The fix could then fall to $3,300 or lower.\n\n(f) High scenario: the Fed hikes but sounds less hawkish, or CPI is soft, so yields and the dollar drop. Alternatively, Middle East or Strait of Hormuz escalation drives safe-haven buying, or short covering follows the 15-month low. The fix could then reach $4,000 or higher.\n\nI use a median near $3,650, a slightly fat-tailed spread, and a slight upward skew because gold has just bounced off a low and the market is oversold.\n\nPercentile 10: 3330\nPercentile 20: 3440\nPercentile 40: 3590\nPercentile 60: 3585\nPercentile 80: 3860\nPercentile 90: 3980\n\nCorrecting the ordering, since percentile 40 must be below percentile 60 with sensible spacing:\n\n\"\nPercentile 10: 3330\nPercentile 20: 3450\nPercentile 40: 3585\nPercentile 60: 3560\nPercentile 80: 3860\nPercentile 90: 3980\n\"\n\nThat still has an error. Final, correctly ordered:\n\nPercentile 10: 3330\nPercentile 20: 3450\nPercentile 40: 3590\nPercentile 60: 3710\nPercentile 80: 3860\nPercentile 90: 3980",
+   "research": "first",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: LBMA Gold Price PM for Friday, 11 December 2026**\n\n**Current state (as of 1 Dec 2026)**\n- The most recent PM fix I found is $3,653.20 for 30 November, with the prior day at $3,634.50 ([MacroMicro](https://en.macromicro.me/series/4886/lbma-gold-price)). I could not confirm this against the LBMA site itself, which was not readable in my results.\n- A Raiffeisen page showed an indicative PM of $3,654.12 on 27 November, after a 2.46% one-day rise and a day range of $3,616.41 to $3,685.26 ([Raiffeisen](https://www.raiffeisenzertifikate.at/en/produkt/commodity/gold-XC0009655157)).\n- Spot gold was about $3,629.55 on 30 November in New York, down about 6.3% for the month ([The Nation](https://www.nationthailand.com/business/trading-investment/40074121)). Another report put the 1 December spot price at $3,653.17 ([AOL](https://aol.com/articles/gold-price-today-december-01-110915000.html)).\n- The trend is down. Gold has fallen for three straight months, from a record of about $5,598 in January ([tafs.uz](https://tafs.uz/en/2026/12/01/gold-falls-for-third-month-in-a-row-ounce-drops-to-3-625-amid-a-strong-dollar)). Reported monthly losses were about 6.6% in September and 6.9% in October ([Company Chronicle](https://thecompanychronicle.com/story/gold-third-monthly-decline-22-percent-below-august-peak-november-30-2026)).\n- Drivers cited in coverage are a strong US dollar, near a 20-month high, and expectations of Fed rate hikes tied to inflation from oil prices during the Middle East war ([tafs.uz](https://tafs.uz/en/2026/12/01/gold-falls-for-third-month-in-a-row-ounce-drops-to-3-625-amid-a-strong-dollar); [The Nation](https://www.nationthailand.com/business/trading-investment/40074121)).\n- The November low close was about $3,515.40 on 20 November, and the steepest daily drop was 4.6% that day ([goldpricetoday.info](https://goldpricetoday.info/gold-price-history/2026/november/)). Some other sources cite a 52-week low around $3,427\u20133,533, so the figures vary by source.\n- The $3,712.40 figure in the question text is an example. I found no published LBMA value for 11 December.\n- I found no LBMA Snapshot analyst forecast in a usable form. An older LBMA page cited a year-end forecast of about $4,500, which predates the recent decline ([LBMA](https://www.lbma.org.uk/prices-and-data/lbma-precious-metal-prices)).\n\n**Scheduled before the question closes**\n- The US jobs report is due 4 December, and traders are watching it for rate signals ([The Nation](https://www.nationthailand.com/business/trading-investment/40074121)).\n- A December Fed policy meeting is referenced ([FXBrokerTrust](https://www.fxbrokertrust.com/insights/gold-edges-higher-but-heads-for-third-monthly-decline)). I did not confirm its exact date.\n- Ongoing Middle East and Strait of Hormuz tensions are a live risk factor ([TLDR/Kitco](https://tldrdailynews.com/news/business/economy/gold-and-silver-close-november-lower-as-fed-hike-expectations-and-strong-dollar-offset-geopolitical-risks-6yd8rf1t33)).\n- I did not confirm any LBMA holiday or schedule change for 11 December. It is a normal London business day as far as I can tell.\n\n**Base rates and volatility**\n- Realized volatility was about 26\u201331% annualized across 1-week, 1-month, 3-month and 1-year windows as of 27 November ([Raiffeisen](https://www.raiffeisenzertifikate.at/en/produkt/commodity/gold-XC0009655157)).\n- My own arithmetic: from the 30 November fix to 11 December is about 9 trading days. At 30% annualized, one standard deviation is roughly 5.7%, or about \u00b1$200 around $3,650. At 26%, it is about \u00b1$180. This is a volatility-based dispersion, not a forecast.\n- Monthly moves of 5\u20137% have occurred three months running. Historically, gold has risen in about 15 of 26 Novembers since 2000 ([goldpricetoday.info](https://goldpricetoday.info/gold-price-history/2026/november/)).\n\n**Resolution if nothing changes**\n- The question resolves to the LBMA PM fix for 11 December 2026, published on the LBMA site after midnight London time that day. The fallback is the World Gold Council page, then other credible sources. Any LBMA correction takes precedence.\n- If no PM fix is published for that date, the question is annulled.\n- Spot quotes, COMEX futures and other venues do not count. Futures have recently traded slightly above spot, for example $3,637.70 settle against $3,629.55 spot on 30 November ([The Nation](https://www.nationthailand.com/business/trading-investment/40074121)), so the benchmark may not match the spot figures in headlines.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_time": "2026-12-01T16:07:36.167563+00:00",
+ "scheduled_resolution_time": "2026-12-12T12:00:00+00:00",
+ "status": "forecast",
+ "title": "What will the LBMA Gold Price PM be on Friday, December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46892"
+}

@@ -1,0 +1,143 @@
+{
+ "accessed_at": "2026-12-01T16:06:59.383224+00:00",
+ "close_time": "2026-12-01T18:53:02+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.078592,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00095,
+   "in": 2986,
+   "out": 1302,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.038012,
+   "in": 9981,
+   "out": 1805,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 6,
+   "cost": 0.001195,
+   "in": 9490,
+   "out": 492,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037788,
+   "in": 65329,
+   "out": 2511,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000647,
+   "in": 1572,
+   "out": 980,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T18:53:02+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T16:08:30.301099+00:00",
+ "num_forecasters": 191,
+ "open_time": "2026-12-01T15:53:02+00:00",
+ "post_id": 46891,
+ "prediction": 0.44999999999999996,
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "DATE",
+    "why": "The reasoning gives the earlier tentative meeting dates as \"27-29 November,\" but the research says the floated dates were 27 or 28 November."
+   }
+  ],
+  "control": false,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "usual_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "lean"
+ },
+ "question_id": 47149,
+ "rationales": [
+  {
+   "member": "usual_3",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.45,
+   "question_id": 47149,
+   "reasoning": "(a) About 10-11 days remain: the window closes at the end of 11 December 2026 BST, and today is 1 December.\n\n(b) The status quo outcome is NO. As of 30 November, no date, venue or formal invitation has been set for a meeting with Jamaat or the 11-party alliance, and the earlier tentative dates (27-29 November) slipped.\n\n(c) A NO scenario: the venue dispute over the PMO versus a neutral site drags on. Shafiqur Rahman's absence abroad, the crowded December rallies, the Election Commission talks and the 16 December Hasina-return tension all push scheduling later. The meeting then happens after 12 December, or the format dispute stalls it entirely.\n\n(d) A YES scenario: the government and alliance settle on a venue such as Jamuna or the Jatiya Sangsad building. The Ameer returns and the meeting is held within the first or second week of December, for example around 7-10 December. Both sides have said it is a matter of \"when, not whether,\" and the government is positive about the alliance format. Momentum is also there, since the PMO said the meetings would proceed in phases and the NCP meeting has already taken place.\n\nWeighing these: both sides want the meeting, so the odds are decent over an 11-day window. Against that, the slippage so far, the unresolved venue dispute, and the government's reluctance to call it a \"dialogue\" all count against a quick meeting. There is also some resolution ambiguity over whether the meeting would be reported as part of the dialogue initiative, though it likely would be. The 10 and 13 December events and the 16 December Hasina issue crowd the calendar, but the window includes about 8 working days. I estimate roughly 50%, shading slightly lower for the status quo and the track record of delays.\n\nProbability: 45%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.42,
+   "question_id": 47149,
+   "reasoning": "(a) Time left: about 11 days, until the end of 11 December 2026 BST. Only about 8 working days fall in that window (Sunday\u2013Thursday).\n\n(b) Status quo: no formal meeting has been held, and no date or venue is fixed. The status quo resolves NO.\n\n(c) NO scenario: The venue dispute continues, and Jamaat insists on a neutral venue and on attending as an alliance. Shafiqur Rahman's absence abroad and the crowded December programmes (BNP's Victory Month, Jamaat's 40-day programme, Hasina's announced 16 December return) keep pushing the meeting back. The date then slips past 11 December, perhaps to the week of 13\u201317 December or later.\n\n(d) YES scenario: The government and the alliance settle on the Jatiya Sangsad building or the Foreign Service Academy. The meeting is held in the first or second week of December, for example 3\u20139 December, once Shafiqur Rahman returns. Both sides say it is a matter of \"when, not whether,\" and the government is positive about it.\n\nRationale: Both sides want the meeting, and the government has said it is planned in phases. That favours a meeting happening soon. However, the date has already slipped once, and the venue and format issues remain unresolved. The ameer's travel adds delay, and he may still be abroad. Dialogues of this kind often drift, but an 11-day window is reasonably long when both sides are willing. The meeting may also be framed as something other than \"dialogue\", though the question counts any meeting reported as part of the consultation initiative. I put the chance of a meeting by 11 December at a bit under half.\n\nProbability: 42%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.47,
+   "question_id": 47149,
+   "reasoning": "(a) About 10-11 days remain (through 11 December 2026, BSTD). Working days are roughly 1-3 and 6-10 December, since Fridays and Saturdays are the weekend.\n\n(b) The status quo is NO. As of 30 Nov no date, venue or invitation exists for a meeting with Jamaat or the 11-party alliance. The earlier tentative dates of 27-29 Nov slipped.\n\n(c) No scenario: the venue dispute (alliance wants somewhere other than the PMO), the format dispute, and Shafiqur Rahman's travel or a crowded calendar keep delaying the meeting. The calendar includes the BNP rally on 1 Dec, the Election Commission talks, the 10 Dec events and the run-up to 16 Dec. The meeting then slips past 11 Dec into mid-December or later. Jamaat's insistence on a joint alliance slot and its demand that the government issue the invitation first could also drag things out.\n\n(d) Yes scenario: the government issues a formal invitation, the sides settle on Jamuna or the Foreign Service Academy, and Shafiqur Rahman returns. The meeting is held in the week of 6-10 Dec, or earlier, as the \"when, not whether\" meeting that both sides have said is coming. Both sides are positive and have an incentive to show unity ahead of 16 Dec and Hasina's announced return. Pressure to avoid a drawn-out delay also helps.\n\nWeighing these: both sides want the meeting, and a roughly 10-day window is reasonable for finalizing something that was nearly scheduled for 27-29 Nov. But the slippage has been repeated, Jamaat has set conditions, and the ameer was reported abroad. The government is also reluctant to call it a \"dialogue.\" The resolution requires the meeting to be reported as part of the dialogue initiative, which adds slight ambiguity but probably would be satisfied. I estimate about 50%, shaded slightly lower for the status quo and the slippage pattern.\n\nProbability: 47%",
+   "research": "first",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Tarique Rahman and Jamaat/11-party alliance dialogue (as of 1 Dec 2026)**\n\n**Current state**\n- The government's outreach started on 23 November, when Prime Minister Tarique Rahman met a delegation of the National Citizen Party (NCP). Reports differ on venue: one says it was at State Guest House Jamuna, while Prothom Alo and the Daily Star describe a meeting at the Secretariat. The dialogue is due to start with a meeting with the National Citizen Party (NCP) at the state guest house Jamuna. Prime Minister Tarique Rahman is scheduled to meet a four-member NCP delegation at the Secretariat today.\n- Jamaat is next in line. After the NCP, the prime minister is due to hold dialogue with Jamaat-e-Islami, the opposition party in parliament. As the party's ameer, Shafiqur Rahman, is abroad, the date of the meeting has not yet been fixed. The 18 November contact between Tarique and Shafiqur Rahman was an informal tea meeting, not the formal dialogue. On 18 November, on the final day of the fourth session of the Thirteenth National Parliament, an informal tea party took place at Parliament Building between Prime Minister Tarique Rahman and Shafiqur Rahman, leader of the opposition.\n- Jamaat's position is that it will attend only as part of the 11-party alliance. Its executive council decided this. \"Our executive council meeting has decided that we, the 11-party alliance, will take part in this dialogue together as an alliance.\" Its conditions include a neutral venue. Jamaat has also proposed holding the meeting at a neutral venue. In their view, if there is discussion among political parties, it should be in an acceptable neutral environment rather than at one party's office or a venue fixed by the government. Jamaat has also cited the July Charter and a national referendum as the basis for talks.\n- The government does not want to call this a \"dialogue\" from its side. The government does not want to call it a \"dialogue\" from its side.\n- Latest status (30 Nov): The date for a formal meeting between Jamaat and the prime minister has not yet been finalised. Jamaat's Hamidur Rahman Azad said \"Let the invitation to dialogue be issued first; these matters will be discussed and announced later.\"\n- Earlier reporting (27\u201328 Nov) said preliminary talks had floated a meeting on 27 or 28 November. That did not happen. The date has not been finalized yet.\n- Jamaat and the NCP also differ on format. The NCP wants to go separately to the Election Commission's dialogue, while most of the alliance wants to go together. That is a separate Election Commission process, not a meeting with the prime minister.\n\n**Scheduled before 12 Dec**\n- I found no confirmed date, venue, or formal invitation for a Jamaat or 11-party meeting with the prime minister. The most recent reports say no date has been set.\n- The Election Commission's talks with parties began on 1 December. These do not count for this question.\n- I could not find any reporting on a national all-party meeting being scheduled.\n\n**Base rate and pace**\n- Tarique's formal outreach to parties has been slow. The NCP meeting on 23 November came about five days after the 18 November tea. Jamaat has been \"next\" since then, with no date set for over a week.\n- The first formal meeting with allied parties came on 20 July 2026, five months after the government formed. That meeting was a gathering of allies, not this dialogue.\n- Jamaat's own timelines have slipped: a 27\u201328 November meeting was floated and then dropped. Jamaat also said in late November that the date would be \"fixed very soon,\" but that has not happened.\n\n**Resolution if nothing changes**\n- With no date set as of 30 November and an ~11-day window to 11 December, the question resolves NO unless a meeting is announced and held in that window. The main obstacles are the venue dispute, the alliance-versus-solo format, and the Jamaat ameer's absence (which the reports tie to the scheduling delay).\n- Caveat: I did not check Daily Star's politics page directly. My reporting runs through about 30 November, so anything on 1 December or later is not captured.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_time": "2026-12-01T16:07:59.814620+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:59:00+00:00",
+ "status": "forecast",
+ "title": "Will Prime Minister Tarique Rahman hold a formal dialogue meeting with Bangladesh Jamaat-e-Islami or the 11-party alliance it leads before 12 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46891"
+}

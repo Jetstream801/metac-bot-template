@@ -1,0 +1,138 @@
+{
+ "accessed_at": "2026-12-01T16:06:59.382613+00:00",
+ "close_time": "2026-12-01T19:05:56+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.063827,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000737,
+   "in": 2539,
+   "out": 966,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.036306,
+   "in": 9078,
+   "out": 1815,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 6,
+   "cost": 0.001224,
+   "in": 9510,
+   "out": 548,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024891,
+   "in": 35879,
+   "out": 2606,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000669,
+   "in": 1293,
+   "out": 1080,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T19:05:56+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T16:07:40.804353+00:00",
+ "num_forecasters": 1,
+ "open_time": "2026-12-01T16:05:56+00:00",
+ "post_id": 46893,
+ "prediction": 0.17000000000000004,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": false,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "usual_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "lean"
+ },
+ "question_id": 47151,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.22,
+   "question_id": 47151,
+   "reasoning": "(a) The window closes at 23:59 CET on 12 December 2026, so about 11 days remain from today (1 December).\n\n(b) The status quo is NO. No bilateral in-person meeting has been reported. Talks are run by staff (Tellado, Varela, Lluis, M\u00e9ndez Monasterio). Contact so far has been by phone. The formal milestones (Cortes constitution on 23 December, King's consultations in late December, investiture in January) all fall after the window. Vox sources describe the talks as slow (\"va para largo\"). Feij\u00f3o has also historically preferred to avoid showing close contact with Vox. In 2023, Feij\u00f3o met Abascal only after the King's consultations, and the meeting was brief.\n\n(c) NO scenario: negotiations stay with the staff teams through mid-December. Leaders talk by phone, and a summit is saved for after the Cortes constitution or the King's consultations, when the deal is closing. Vox uses the delay to raise its price, and Feij\u00f3o avoids the image of a coalition before the investiture timetable is set.\n\n(d) YES scenario: the PP and Vox want to settle the form of the deal early (coalition or outside support). They also want to coordinate the Mesa del Congreso agreements before 23 December, such as Congress presidency and seats. Feij\u00f3o and Abascal then hold a first leaders' meeting in Congress or at G\u00e9nova in the week of 7\u201311 December. Both parties confirm it, and the press covers it widely. The Mesa negotiations give some push for an early meeting, and the PP has an incentive to move quickly given its 132 seats and its dependence on Vox. But staff-level talks usually come first, and leaders usually meet to seal a deal.\n\nOverall, an in-person meeting within 11 days is possible but less likely than not. I put it at about 22%.\n\nProbability: 22%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_3",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.17,
+   "question_id": 47151,
+   "reasoning": "(a) Time left: about 11 days, from 1 Dec to the end of 12 Dec 2026. The window for the meeting itself closes 11 Dec.\n\n(b) Status quo: no bilateral in-person meeting has been reported, and negotiations are run by staff (Tellado, Varela, Lluis, M\u00e9ndez Monasterio). The milestones (Cortes constitution on 23 Dec, King's consultations in late Dec, investiture in Jan) all fall after the window. The status quo is NO.\n\n(c) NO scenario: the teams negotiate quietly through the first half of December. Vox says the talks \"va para largo\" and uses delay to build leverage. The PP wants to appear to govern alone and avoids photos with Abascal before the Cortes constitution. Any leader-level meeting happens around 15\u201322 December, before the constitutive session or the King's consultations, or not until January.\n\n(d) YES scenario: both sides want an early deal, perhaps tied to agreement on the Mesa del Congreso positions at the 23 Dec constitution. Feij\u00f3o and Abascal then meet at Congress or at G\u00e9nova or Bamb\u00fa to unblock the talks, and both confirm it. Since the PP won 132 seats, Vox has 52, and the right bloc holds a majority, a leaders' meeting early in the process is plausible. A secret meeting reported by the press also counts.\n\nAssessment: in the 2023 and 2024 precedents leaders met rarely, and in-person meetings came late in the process. Both leaders have a history of keeping their distance, and Vox wants to look tough. The window ends 11 days before the Cortes constitution, so a meeting is more likely in the 14\u201322 Dec stretch. A quick, discreet meeting still has some chance, since Abascal said \"negotiations would proceed soon.\" I estimate about 17%.\n\nProbability: 17%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.16,
+   "question_id": 47151,
+   "reasoning": "(a) Time left: about 11 days until the window closes on 11 December. Reports published by 23:59 CET on 12 December still count.\n\n(b) Status quo: NO. No bilateral meeting has been reported. Talks are run by staff (Tellado, Varela, Lluis, M\u00e9ndez Monasterio). The Cortes constitution (23 December), the King's consultations and the investiture all fall after the window. Vox describes the talks as slow (\"va para largo\"), and the PP would prefer to govern alone.\n\n(c) NO scenario: The teams negotiate through the first half of December, and the leaders only talk by phone. Vox lets the PP wait to raise its price. Feij\u00f3o avoids a photo with Abascal before the Cortes are constituted, because it would signal a coalition with Vox. The first leaders' meeting comes in late December or January, just before the King's consultations or the investiture, or when a deal is announced.\n\n(d) YES scenario: Talks move quickly, and Feij\u00f3o and Abascal meet at Congress or at party headquarters to settle the main points. Both sides confirm it, perhaps to set the schedule for the Cortes constitution and the Mesa (Congress governing board) negotiations. Both parties also need to agree on the Mesa and Senate posts before 23 December, which could prompt an earlier leaders' meeting.\n\nAssessment: The two leaders rarely meet in person. In earlier cycles, such as 2023, Feij\u00f3o and Abascal met only at the stage of the King's consultations or an investiture negotiation. The window is short and falls before the credentials are issued and before the Cortes are formed. A meeting is possible, since Vox is strong and the PP needs it. But the usual pattern is staff-level talks first and a leaders' meeting later. I estimate roughly 17%.\n\nProbability: 16%",
+   "research": "first",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Feij\u00f3o\u2013Abascal in-person meeting, window 29 Nov\u201311 Dec 2026**\n\n**Current state (as of 1 Dec 2026)**\n- The general election was held on 29 November. The right bloc won, and Vox rose from 33 to 52 seats. Vox passed from 33 to 52 deputies and is now in a position to decide Alberto N\u00fa\u00f1ez Feij\u00f3o's investiture.\n- PP, Vox and UPN together reach 186 seats, against the 176 needed for an absolute majority.\n- Contact so far is by phone or brief exchange. Feij\u00f3o and Abascal spoke after the election, but briefly and almost protocolarily, to congratulate each other. One outlet describes this as first contact, with formal negotiations pending. I found no report of an in-person bilateral meeting since the election.\n- Negotiations are being run by staff, not the leaders. Miguel Tellado and Feij\u00f3o's chief of staff Marta Varela lead for the PP. Montserrat Lluis, Vox's deputy secretary general, and Kiko M\u00e9ndez Monasterio lead for Vox.\n- Sources disagree on the tone. One says Feij\u00f3o has demanded \"loyalty\" from the caretaker government and is taking an agreement with Vox for granted. Another notes that Feij\u00f3o had not agreed anything with Abascal beforehand.\n\n**Scheduled events before the window closes (11 Dec)**\n- No dated event in the window requires a Feij\u00f3o\u2013Abascal meeting. Neither the PP nor Vox has detailed a calendar of meetings, according to sources.\n- The Cortes constitution is set for 23 December. Moncloa's published information says the new Cortes Generales will be constituted on 23 December at 10:00. This falls after the window.\n- The King's consultations are expected in late December. One source puts them between 28 and 31 December. The investiture vote has no fixed date. One outlet says the investiture session will be held from the Epiphany holiday onward, in the second half of January. Another notes that the date of these consultations depends on the head of state's agenda and how negotiations evolve.\n- Tellado set the start of 2027 as a reasonable date for having the new government in place.\n- Public events in the window were not checked, so I cannot rule out a shared event. Shared events do not count under the criteria anyway.\n\n**Base rate**\n- In-person bilateral meetings between the two leaders are rare. A 2025 report, roughly 18 months earlier, said it had been a long time since Feij\u00f3o and Abascal had met in person. That meeting took place after the last ordinary plenary control session before the summer.\n- I found no other reported bilateral meetings in the search results, so the base rate is thin.\n- Precedent does exist for a leader-level meeting in a negotiation phase. However, the current talks have been delegated to staff, and I found no report that a leader-level meeting is planned.\n\n**How the question resolves if nothing changes**\n- Nothing in the search results points to a bilateral in-person meeting between 29 November and 11 December. The formal milestones (Cortes constitution, King's consultations, investiture) all fall after 11 December. The negotiating teams are working without a published calendar.\n- If nothing changes, the question resolves NO.\n\n**Gaps I could not fill**\n- I could not confirm whether any leader-level meeting has been arranged for the window, or whether any was held and not yet reported.\n- I did not check for a Feij\u00f3o\u2013Abascal meeting in news coverage dated after 1 December.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_time": "2026-12-01T16:07:13.449626+00:00",
+ "scheduled_resolution_time": "2026-12-12T22:59:00+00:00",
+ "status": "forecast",
+ "title": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o and Santiago Abascal meet in person before 12 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46893"
+}
