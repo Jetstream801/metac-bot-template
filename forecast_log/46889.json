@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-01T14:50:50.129643+00:00",
+ "close_time": "2026-12-01T17:40:23+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.130152,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000884,
+   "in": 3742,
+   "out": 1020,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012788,
+   "in": 3339,
+   "out": 611,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.029052,
+   "in": 8536,
+   "out": 1198,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001644,
+   "in": 12754,
+   "out": 740,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024923,
+   "in": 36160,
+   "out": 2614,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024453,
+   "in": 26590,
+   "out": 3589,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.035472,
+   "in": 4268,
+   "out": 920,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000936,
+   "in": 2370,
+   "out": 1397,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T17:40:23+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T14:51:55.843371+00:00",
+ "num_forecasters": 236,
+ "open_time": "2026-12-01T14:40:23+00:00",
+ "post_id": 46889,
+ "prediction": 0.06000000000000001,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47147,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.06,
+   "question_id": 47147,
+   "reasoning": "(a) Ten days remain, from December 1 to December 11, 2026, with resolution by December 31 at the latest.\n\n(b) Status quo: the count stays at zero. On November 30 the Court of Appeal stayed the Superior Court order, so Bill 4 applies provisionally and MNAs can sit without swearing to the King. The full hearing is January 11, 2027. Nothing forces an oath before December 11, and the Premier and his government say they will not swear.\n\n(c) No scenario: the Assembly sits from December 1 under the stay. The Liberals and Conservatives accept the Quebec oath alone, in line with Bill 4 and the unanimous 2022 vote. No caucus swears the King oath voluntarily, and the count is still zero on December 11.\n\n(d) Yes scenario: the Liberals (39) or Conservatives (19) decide to swear the King oath as a caucus. Possible motives are to remove any legal doubt about the validity of legislation, or to make a political point against the PQ. Duhaime and Milliard reportedly have not ruled out swearing. A second route is a surprise reversal of the stay, which would force oaths. The Liberals might swear to protect the validity of the laws they vote on, but with the stay in place and the PQ government's legitimacy contested, there is little pressure to do so now. Duhaime is a monarchist-leaning populist who might swear for show, and 19 Conservatives would be enough. Even so, the stay means swearing is not needed to sit, and the opposition would probably wait for the appeal. A few individual oaths would not reach 10.\n\nThe status quo is strong, and the short window leaves little room for a caucus-wide decision. I put the chance of a Yes at about 6%.\n\nProbability: 6%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.04,
+   "question_id": 47147,
+   "reasoning": "(a) About 10 days remain until December 11, 2026, and the count could be confirmed shortly after that.\n\n(b) The status quo is No. The count is zero. On November 30 the Court of Appeal stayed the Superior Court order, so MNAs can sit on December 1 without swearing the oath to the King. The full appeal is not heard until January 11, 2027. Nothing compels any oath before December 11.\n\n(c) No scenario: the stay holds, the Assembly sits from December 1 with only the Quebec oath, and the opposition parties choose not to swear voluntarily. They would avoid it for political reasons, since swearing would break the unanimous consensus behind Bill 4 and look like deference to the Crown in Quebec. The count stays at zero on December 11.\n\n(d) Yes scenario: the Court of Appeal or another court reverses the stay, or the Liberals (39) or Conservatives (19) decide to swear in order to protect the legitimacy of legislation passed by the Assembly. Duhaime and Milliard might do this out of concern that laws adopted by unsworn members could be challenged. Alternatively, the Liberals could swear in a private ceremony as a precaution. Duhaime's caucus is the most likely to do it, but even a Conservative caucus of 19 swearing the oath is a low-probability event. The risk of invalid legislation is real but only becomes pressing later, when bills are actually passed. Few bills would pass in the first sitting weeks, and the January 11 hearing offers a more natural moment to act.\n\nA further consideration is that individual Conservative or Liberal MNAs might swear privately and quietly, and that could be reported. Reaching 10 would still need most of a caucus. The question's creator notes that Milliard and Duhaime warned against another postponement, but with the stay in place there is no postponement to avoid.\n\nI put the probability at about 4%.\n\nProbability: 4%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.06,
+   "question_id": 47147,
+   "reasoning": "(a) About 10 days remain, from December 1 to December 11, 2026.\n\n(b) Status quo: no MNA has sworn the King oath since the election, and the Court of Appeal stay of November 30 lets members sit without it. The count stays at zero and the question resolves No.\n\n(c) No scenario: the stay holds until the January 11 hearing. The Assembly sits with the Quebec oath only. Liberals and Conservatives choose not to swear, either to avoid looking like they're defying the legitimacy of the sitting or because they see no need once the stay is in place. Even if a few individual members swear privately, the total stays under 10.\n\n(d) Yes scenario: the Liberals (39) or Conservatives (19) decide as a caucus to swear the oath, for example to protect the validity of legislation, to make a political point, or to hedge against the January ruling. Duhaime is a monarchist-leaning federalist and might have his caucus swear to signal legitimacy. Milliard's Liberals could do the same to challenge the PQ. A caucus-wide private swearing, as QS did in 2022, would reach 10. Another route is the stay being lifted early, which is unlikely.\n\nThe Conservatives and Liberals have a real incentive to swear. The Superior Court warned that legislation passed by unsworn members could be unconstitutional, and swearing is cheap and popular with their base. Duhaime in particular might do it to contrast with the PQ. But all 127 members were sworn in without taking it, no reporting suggests any plan to swear, and the opposition leaders asked for no further delay. Milliard and Duhaime would probably also avoid a visible split in the Assembly. Some individual Liberal or Conservative members may swear, though 10 would need an organized decision. The chance that one of these caucuses acts within 10 days is perhaps 7%.\n\nProbability: 6%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.06,
+   "question_id": 47147,
+   "reasoning": "(a) **Time left:** About 10 days, until December 11, 2026. Resolution may draw on reporting up to December 31.\n\n(b) **Status quo:** Zero MNAs have taken the oath to King Charles III. On November 30 the Court of Appeal stayed Justice Demers's order, so Bill 4 applies provisionally and all 127 members can sit from December 1 without swearing. If nothing changes, the question resolves No.\n\n(c) **No scenario:** The Assembly sits December 1\u201311 under the stay. The PQ government refuses the royal oath. The Liberals and Conservatives see no practical need to swear, since Duhaime himself hoped the ruling would be overturned and the PLQ voted for Bill 4 in 2022. At most a few individual members swear for symbolic reasons, and the question resolves No.\n\n(d) **Yes scenario:** One caucus decides to swear the royal oath, most plausibly the Liberals (39) or the Conservatives (19). Their motive would be Demers's warning that legislation adopted by unsworn members could be unconstitutional, or a wish to make a federalist statement. They might hold a private swearing session, as Qu\u00e9bec solidaire did in 2022. A less likely route is the stay being lifted before December 11. Either way, at least 10 members swear.\n\n**Rationale:**\n- Every mass oath in the precedents (2018, 2022) happened because swearing was a condition of sitting. The stay removes that condition through at least the January 11 hearing.\n- Milliard and Duhaime had floated swearing only to avoid another postponement. That motive is now gone.\n- Swearing voluntarily would carry political costs in a francophone electorate. It would also mean conceding a constitutional point that the opposition parties themselves helped legislate in 2022.\n- The residual risk is a federalist caucus swearing to shield legislation from challenge, or as a stance against the PQ government. That is possible but has not been announced.\n\nProbability: 6%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Quebec MNAs and the King Charles III oath (as of Dec 1, 2026)**\n\n**Current state**\n- All 127 MNAs elected on October 5, 2026 were sworn in between October 15 and October 29, and none pledged allegiance to the Crown. All 127 MNAs were sworn in between October 15 and October 29, and none pledged allegiance to the Crown, Radio-Canada reported.\n- On November 23, Quebec Superior Court Justice Ian Demers suspended the 2022 law (Bill 4) that made the King oath optional, and ruled that MNAs must swear it before sitting. Demers held that the oath required by section 128 of the Constitution Act, 1867 applies, so members must swear allegiance to the King to take their seats.\n- On November 30, Justice Lori Ren\u00e9e Weitzman of the Quebec Court of Appeal stayed that order. The Quebec Court of Appeal ruled on November 30 that all 127 MNAs elected on October 5 may take their seats when the National Assembly opens on December 1 without first swearing allegiance to King Charles III; the full appeal will be heard on January 11, 2027. The November 30 decision is only a stay, not a final ruling.\n- The government is the Parti Qu\u00e9b\u00e9cois, which holds a minority. Premier Paul St-Pierre Plamondon has said he cannot swear fealty to Canada's monarch. The government also argues the court decision does not prevent MNAs from sitting without the oath. Justice Minister Marie-Claude Sarrazin said the court decision does not explicitly order MNAs to swear allegiance to the King.\n- Opposition position: Conservative Leader \u00c9ric Duhaime has pressed the Premier for legal opinions supporting sitting without the oath. I found no reporting on whether any Liberal, CAQ, Conservative, or other MNA intends to swear the King oath voluntarily.\n\n**Scheduled before December 11**\n- The Assembly resumed on December 1. The session was originally set for November 17, then postponed to November 24 and then December 1 because of the litigation.\n- The appellant's brief in the Court of Appeal is due December 11. The respondents' brief is due December 29. The full appeal hearing is January 11, 2027.\n- I did not find the December sitting calendar or any scheduled oath-taking ceremony.\n\n**Base rates / precedent**\n- In 2022, the CAQ MNAs took the King oath in the normal swearing-in. Qu\u00e9bec solidaire's 11 MNAs initially refused, and 10 of 11 later swore it behind closed doors in late November 2022 so they could table a bill. Ten out of 11 newly elected Qu\u00e9bec solidaire MNAS have sworn the oath of allegiance to King Charles III and now are legally entitled to sit in the National Assembly. That shift happened because the oath was then a condition of sitting, which is no longer the case.\n- The three PQ MNAs refused in 2022 and were barred from the chamber. In 2026 the PQ is in government, and its leader has publicly welcomed the stay.\n- I did not find data on the 2026 seat distribution among parties, so I cannot estimate how many non-PQ MNAs might swear voluntarily.\n\n**Resolution if nothing changes**\n- The stay keeps the oath optional through December 11, and the reporting I found says no MNA has sworn the King oath since the election. Absent a change, the count stays at zero, which resolves the question No. A yes outcome would need at least 10 voluntary oaths, from a group that includes no government members, or a reinstated requirement that forces them.\n- Possible triggers to watch: a Court of Appeal decision lifting the stay before December 11 (the hearing is January 11, so this looks unlikely), a government or caucus change of position, or a party-wide decision to swear. Note the question's rule that a caucus reported to have sworn in full counts all its members.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source:** The question resolves on National Assembly records or credible reporting. The latest reporting I found, dated December 1, says all 127 members have sworn allegiance only to the people of Quebec All 127 members have sworn allegiance only to the people of Quebec. I found no later reporting and did not reach the Assembly's own records.\n\n**Base rate:**\n- **2022 (law still mandatory):** 14 MNAs refused at swearing-in, 11 from Qu\u00e9bec solidaire and 3 from the PQ. Ten out of 11 newly elected Qu\u00e9bec solidaire MNAS have sworn the oath of allegiance to King Charles III by late November 2022, roughly five weeks after the election. They ultimately relented, taking the pledge in private after the Speaker ruled they couldn't sit without doing so.\n- **2018:** Qu\u00e9bec solidaire members... took the oath behind closed doors without cameras present. The PQ reportedly swore with an added qualifier (17-7).\n- **Pattern:** Every mass oath I found was tied to a sitting requirement. Since October 5, 2026, which is about eight weeks, I found zero voluntary oaths. I did not search 2023\u20132025 for voluntary oaths under the optional regime.\n\n**Strongest evidence against Yes:**\n- **The stay removes the trigger.** The Court of Appeal ruling lets all 127 MNAs take their seats without first swearing allegiance (8-1). The full appeal is not heard until January 11, 2027 (1-5), so no reinstated requirement is likely before December 11.\n- **Government position.** The government argues that the court decision does not prevent MNAs from sitting without the oath (3-1). The Premier says \"I cannot take an oath to the King of England\".\n- **No announced defections.** I found no statement from any caucus that it will swear voluntarily.\n- **Tight timeline.** Ten oaths in nine days would need a caucus-level decision soon. I found no oath-taking ceremony scheduled.\n\n**Main risk to No:** Duhaime and Milliard have not ruled out the possibility of taking an oath to the Crown if it prevents a delay to the legislative session. Whether any caucus has 10 or more members is unknown, since I could not find the 2026 seat distribution.\n\n**Already decided?** Not formally. The November 30 decision is a stay, and the appeal is unresolved. In practice, the status quo through December 11 is no requirement and no oaths. The December 11 date is a filing deadline, not a ruling.\n\n**Could not find:** the December sitting calendar; the 2026 seat distribution; any post-stay statement from the Liberal, CAQ, or Conservative caucuses on voluntary oaths; National Assembly records; and any reporting after December 1.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T14:51:22.481864+00:00",
+ "scheduled_resolution_time": "2026-12-12T04:59:00+00:00",
+ "status": "forecast",
+ "title": "Will at least 10 of Quebec's 127 MNAs have taken the oath of allegiance to King Charles III by December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46889"
+}
