@@ -1,0 +1,902 @@
+{
+ "accessed_at": "2026-12-01T13:04:44.003667+00:00",
+ "close_time": "2026-12-01T15:55:27+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.141009,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001117,
+   "in": 3673,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.017062,
+   "in": 3176,
+   "out": 1071,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.033336,
+   "in": 7908,
+   "out": 1752,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.00269,
+   "in": 18118,
+   "out": 1758,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02575,
+   "in": 36151,
+   "out": 4269,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024803,
+   "in": 25365,
+   "out": 4533,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.035496,
+   "in": 3954,
+   "out": 984,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000755,
+   "in": 1996,
+   "out": 1110,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T15:55:27+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T13:05:59.386487+00:00",
+ "num_forecasters": 205,
+ "open_time": "2026-12-01T12:55:27+00:00",
+ "post_id": 46887,
+ "prediction": {
+  "cdf_size": 62,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 66.95
+   },
+   {
+    "percentile": 0.05314291343333333,
+    "value": 67.05
+   },
+   {
+    "percentile": 0.0558858268,
+    "value": 67.15
+   },
+   {
+    "percentile": 0.05862874023333334,
+    "value": 67.25
+   },
+   {
+    "percentile": 0.0613716536,
+    "value": 67.35000000000001
+   },
+   {
+    "percentile": 0.06411456703333333,
+    "value": 67.45
+   },
+   {
+    "percentile": 0.06685748046666667,
+    "value": 67.55
+   },
+   {
+    "percentile": 0.06960039383333333,
+    "value": 67.65
+   },
+   {
+    "percentile": 0.07234330726666667,
+    "value": 67.75
+   },
+   {
+    "percentile": 0.07508622063333333,
+    "value": 67.85000000000001
+   },
+   {
+    "percentile": 0.07782913406666665,
+    "value": 67.95
+   },
+   {
+    "percentile": 0.08057204750000001,
+    "value": 68.05
+   },
+   {
+    "percentile": 0.08331496086666668,
+    "value": 68.15
+   },
+   {
+    "percentile": 0.0860578743,
+    "value": 68.25
+   },
+   {
+    "percentile": 0.08880078766666666,
+    "value": 68.35000000000001
+   },
+   {
+    "percentile": 0.09154370106666666,
+    "value": 68.45
+   },
+   {
+    "percentile": 0.09428661450000002,
+    "value": 68.55
+   },
+   {
+    "percentile": 0.09702952786666667,
+    "value": 68.65
+   },
+   {
+    "percentile": 0.0997724413,
+    "value": 68.75
+   },
+   {
+    "percentile": 0.10755919853333333,
+    "value": 68.85
+   },
+   {
+    "percentile": 0.12915091073333332,
+    "value": 68.95
+   },
+   {
+    "percentile": 0.1595037341,
+    "value": 69.05
+   },
+   {
+    "percentile": 0.1937771923,
+    "value": 69.15
+   },
+   {
+    "percentile": 0.2358919203666667,
+    "value": 69.25
+   },
+   {
+    "percentile": 0.2860439500333333,
+    "value": 69.35
+   },
+   {
+    "percentile": 0.3403126464,
+    "value": 69.45
+   },
+   {
+    "percentile": 0.40210896176666666,
+    "value": 69.55
+   },
+   {
+    "percentile": 0.4714328961666667,
+    "value": 69.65
+   },
+   {
+    "percentile": 0.5413057195,
+    "value": 69.75
+   },
+   {
+    "percentile": 0.6079636221999999,
+    "value": 69.85
+   },
+   {
+    "percentile": 0.6708577153666666,
+    "value": 69.95
+   },
+   {
+    "percentile": 0.7241462529333335,
+    "value": 70.05
+   },
+   {
+    "percentile": 0.7678292349333332,
+    "value": 70.15
+   },
+   {
+    "percentile": 0.8021026932333334,
+    "value": 70.25
+   },
+   {
+    "percentile": 0.8363761514333333,
+    "value": 70.35
+   },
+   {
+    "percentile": 0.8627269681666666,
+    "value": 70.45
+   },
+   {
+    "percentile": 0.8767732573,
+    "value": 70.55
+   },
+   {
+    "percentile": 0.8864376603333334,
+    "value": 70.65
+   },
+   {
+    "percentile": 0.8961020634,
+    "value": 70.75
+   },
+   {
+    "percentile": 0.9020157257000001,
+    "value": 70.85
+   },
+   {
+    "percentile": 0.9041786472333334,
+    "value": 70.95
+   },
+   {
+    "percentile": 0.9063415687999999,
+    "value": 71.05
+   },
+   {
+    "percentile": 0.9085044903666667,
+    "value": 71.15
+   },
+   {
+    "percentile": 0.9106674119,
+    "value": 71.25
+   },
+   {
+    "percentile": 0.9128303334666666,
+    "value": 71.35
+   },
+   {
+    "percentile": 0.9149932550333334,
+    "value": 71.45
+   },
+   {
+    "percentile": 0.9171561766333333,
+    "value": 71.55
+   },
+   {
+    "percentile": 0.9193190981666666,
+    "value": 71.65
+   },
+   {
+    "percentile": 0.9214820197,
+    "value": 71.75
+   },
+   {
+    "percentile": 0.9236449413000001,
+    "value": 71.85
+   },
+   {
+    "percentile": 0.9258078628333334,
+    "value": 71.95
+   },
+   {
+    "percentile": 0.9279707843999999,
+    "value": 72.05
+   },
+   {
+    "percentile": 0.9301337059666667,
+    "value": 72.14999999999999
+   },
+   {
+    "percentile": 0.9322966275,
+    "value": 72.25
+   },
+   {
+    "percentile": 0.9344595490666666,
+    "value": 72.35
+   },
+   {
+    "percentile": 0.9366224706333334,
+    "value": 72.45
+   },
+   {
+    "percentile": 0.9387853922333335,
+    "value": 72.55
+   },
+   {
+    "percentile": 0.9409483137666667,
+    "value": 72.64999999999999
+   },
+   {
+    "percentile": 0.9431112353333333,
+    "value": 72.75
+   },
+   {
+    "percentile": 0.9452741568666667,
+    "value": 72.85
+   },
+   {
+    "percentile": 0.9474370784333334,
+    "value": 72.95
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": 73.05
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 66.95,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 73.05,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.053669,
+  0.056543,
+  0.059417,
+  0.062291,
+  0.065165,
+  0.068039,
+  0.070913,
+  0.073787,
+  0.076661,
+  0.079535,
+  0.082408,
+  0.085282,
+  0.088156,
+  0.09103,
+  0.093904,
+  0.096778,
+  0.099652,
+  0.102526,
+  0.110383,
+  0.13188,
+  0.162032,
+  0.196058,
+  0.237832,
+  0.287546,
+  0.341327,
+  0.402546,
+  0.471202,
+  0.5404,
+  0.606422,
+  0.668725,
+  0.721538,
+  0.764861,
+  0.798887,
+  0.832913,
+  0.859112,
+  0.873154,
+  0.882866,
+  0.892578,
+  0.898585,
+  0.900886,
+  0.903187,
+  0.905488,
+  0.907789,
+  0.910089,
+  0.91239,
+  0.914691,
+  0.916992,
+  0.919293,
+  0.921594,
+  0.923895,
+  0.926196,
+  0.928497,
+  0.930798,
+  0.933098,
+  0.935399,
+  0.9377,
+  0.940001,
+  0.942302,
+  0.944603,
+  0.946904,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47145,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.053234,
+    0.056068,
+    0.058903,
+    0.061737,
+    0.064571,
+    0.067405,
+    0.070239,
+    0.073074,
+    0.075908,
+    0.078742,
+    0.081576,
+    0.08441,
+    0.087245,
+    0.090079,
+    0.092913,
+    0.095747,
+    0.098581,
+    0.101416,
+    0.119381,
+    0.152479,
+    0.185576,
+    0.230435,
+    0.287056,
+    0.343677,
+    0.400298,
+    0.479502,
+    0.558706,
+    0.631323,
+    0.697354,
+    0.763385,
+    0.808832,
+    0.833696,
+    0.85856,
+    0.883424,
+    0.89687,
+    0.898898,
+    0.900926,
+    0.902954,
+    0.904982,
+    0.90701,
+    0.909038,
+    0.911066,
+    0.913094,
+    0.915123,
+    0.917151,
+    0.919179,
+    0.921207,
+    0.923235,
+    0.925263,
+    0.927291,
+    0.929319,
+    0.931347,
+    0.933375,
+    0.935403,
+    0.937431,
+    0.93946,
+    0.941488,
+    0.943516,
+    0.945544,
+    0.947572,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 62,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 68.8
+     },
+     {
+      "percentile": 0.2,
+      "value": 69.1
+     },
+     {
+      "percentile": 0.4,
+      "value": 69.45
+     },
+     {
+      "percentile": 0.6,
+      "value": 69.7
+     },
+     {
+      "percentile": 0.8,
+      "value": 70.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 70.4
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 66.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 73.05,
+    "zero_point": null
+   },
+   "question_id": 47145,
+   "reasoning": "(a) The report is published on 10 December 2026, which is 9 days after today (1 December). The 3 December report comes first.\n\n(b) If nothing changed, the figure would stay at 67.6%, the week 47 value. That is the floor, since cumulative uptake cannot fall except through revision.\n\n(c) If the current trend continued, the weekly increments have been 9.5, 5.5, 4.0, 2.7 and 1.8. Decay of roughly 0.67 per week gives about +1.2 for week 48 and +0.8 for week 49, which is 69.6%. Last season's increments were +1.3 and +0.8, a total of 2.1, which gives 69.7%. The UKHSA blog on 30 November said \"just under 70%\", which suggests the figure may be around 69.5% or so by then. That is slightly ahead of the trend, possibly because of rounding or later data.\n\nIncreased flu concern could lift the increments to roughly +1.5 and +1.1, which gives about 70.2%. Upside beyond that is limited.\n\n(d) No market exists for this. UKHSA's messaging implies continued uptake, and the trend-based expectation is about 69.6%.\n\n(e) Low scenario: the 65+ figure is excluded or delayed because pharmacy data are incomplete, and resolution waits for a later value that is probably similar. Alternatively, uptake slows faster than expected, giving about 69.0%. A revision that lowers the series is also possible. The low tail is about 68.7%.\n\n(f) High scenario: an early epidemic drives a surge of vaccinations, with increments of about +2 and +1.5, giving about 71.1%. A change in the data denominator could also lift the figure.\n\nThe blog's \"just under 70%\" refers to the figure as of 30 November, which is the week 47 data of 67.6% or possibly a newer provisional figure. Since 67.6% is not \"just under 70%\", the blog may be using data through week 48, around 68.8%, or it may simply be rounding loosely. Either way, the 69-70% central range stands.\n\nMedian is about 69.6%.\n\nPercentile 10: 68.8\nPercentile 20: 69.1\nPercentile 40: 69.45\nPercentile 60: 69.7\nPercentile 80: 70.0\nPercentile 90: 70.4",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053097,
+    0.055795,
+    0.058492,
+    0.061189,
+    0.063886,
+    0.066584,
+    0.069281,
+    0.071978,
+    0.074675,
+    0.077373,
+    0.08007,
+    0.082767,
+    0.085464,
+    0.088162,
+    0.090859,
+    0.093556,
+    0.096254,
+    0.098951,
+    0.101648,
+    0.119545,
+    0.152643,
+    0.18574,
+    0.230599,
+    0.28722,
+    0.343841,
+    0.400462,
+    0.479666,
+    0.55887,
+    0.626783,
+    0.683404,
+    0.740025,
+    0.796646,
+    0.825038,
+    0.853431,
+    0.881823,
+    0.89707,
+    0.899171,
+    0.901273,
+    0.903374,
+    0.905475,
+    0.907576,
+    0.909677,
+    0.911779,
+    0.91388,
+    0.915981,
+    0.918082,
+    0.920183,
+    0.922285,
+    0.924386,
+    0.926487,
+    0.928588,
+    0.930689,
+    0.93279,
+    0.934892,
+    0.936993,
+    0.939094,
+    0.941195,
+    0.943296,
+    0.945398,
+    0.947499,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 62,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 68.9
+     },
+     {
+      "percentile": 0.2,
+      "value": 69.2
+     },
+     {
+      "percentile": 0.4,
+      "value": 69.55
+     },
+     {
+      "percentile": 0.6,
+      "value": 69.8
+     },
+     {
+      "percentile": 0.8,
+      "value": 70.15
+     },
+     {
+      "percentile": 0.9,
+      "value": 70.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 66.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 73.05,
+    "zero_point": null
+   },
+   "question_id": 47145,
+   "reasoning": "(a) The outcome becomes known on 10 December 2026, nine days from today (1 December).\n\n(b) If nothing changed, uptake would stay at the latest published figure of 67.6%. Uptake is cumulative, so it cannot fall, but two more weekly data steps (weeks 48 and 49) will certainly be added.\n\n(c) If the current trend continued:\n- The weekly gains have been shrinking by a factor of about 0.7 a week (+4.0, +2.7, +1.8). That implies roughly +1.2 for week 48 and +0.8 for week 49.\n- Last season's increments from week 47 were +1.3 and +0.8, a total of +2.1.\n- Both approaches give about 69.6\u201369.7%.\n\n(d) I found no expert forecasts or markets for this figure. The UKHSA blog's \"just under 70%\" is loose wording, consistent with a figure in the high 60s. Early flu activity and the publicity around it should add a small boost of perhaps 0.1\u20130.5 points.\n\n(e) A low outcome would come from faster fade-out than expected, with increments of about +1.0 and +0.5, which gives roughly 69.1%. The sector could also see lower pharmacy or GP data completeness, or a revision that lowers the series. A value near 68.5% is possible but unlikely.\n\n(f) A high outcome would come from a strong response to the early flu epidemic and the \"get vaccinated\" messaging, with increments of about +1.8 and +1.3. That gives roughly 70.7\u201371%.\n\nBecause the creator's stated range is 67.0\u201373.0, and the plausible spread here is much narrower, I set a moderately wide interval around about 69.7%.\n\n\"\nPercentile 10: 68.9\nPercentile 20: 69.2\nPercentile 40: 69.55\nPercentile 60: 69.8\nPercentile 80: 70.15\nPercentile 90: 70.5\n\"",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053387,
+    0.056374,
+    0.05936,
+    0.062347,
+    0.065334,
+    0.068321,
+    0.071308,
+    0.074294,
+    0.077281,
+    0.080268,
+    0.083255,
+    0.086241,
+    0.089228,
+    0.092215,
+    0.095202,
+    0.098189,
+    0.101175,
+    0.115101,
+    0.139965,
+    0.164829,
+    0.189693,
+    0.226907,
+    0.27647,
+    0.326034,
+    0.375598,
+    0.433396,
+    0.499426,
+    0.565457,
+    0.623254,
+    0.672818,
+    0.722382,
+    0.771946,
+    0.80916,
+    0.834024,
+    0.858888,
+    0.883752,
+    0.897274,
+    0.899454,
+    0.901634,
+    0.903815,
+    0.905995,
+    0.908175,
+    0.910355,
+    0.912536,
+    0.914716,
+    0.916896,
+    0.919076,
+    0.921257,
+    0.923437,
+    0.925617,
+    0.927797,
+    0.929978,
+    0.932158,
+    0.934338,
+    0.936518,
+    0.938699,
+    0.940879,
+    0.943059,
+    0.945239,
+    0.94742,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 62,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 68.7
+     },
+     {
+      "percentile": 0.2,
+      "value": 69.1
+     },
+     {
+      "percentile": 0.4,
+      "value": 69.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 69.8
+     },
+     {
+      "percentile": 0.8,
+      "value": 70.2
+     },
+     {
+      "percentile": 0.9,
+      "value": 70.6
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 66.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 73.05,
+    "zero_point": null
+   },
+   "question_id": 47145,
+   "reasoning": "(a) The report is due on 10 December 2026, nine days from today (1 December). Two more weekly data steps, to weeks 48 and 49, are still to come.\n\n(b) If nothing changed, the figure would stay at 67.6%, the week 47 value. That is not realistic, because uptake only rises cumulatively.\n\n(c) If the current trend continued, the weekly gains of +9.5, +5.5, +4.0, +2.7 and +1.8 shrink by a factor of about 0.65\u20130.7 each week. That gives roughly +1.2 for week 48 (68.8%) and +0.8 to +0.9 for week 49, so about 69.6\u201369.8%. Last season's late increments were +1.3 and +0.8, which gives about 69.7%.\n\n(d) I have no market or expert forecasts. The UKHSA blog on 30 November said \"just under 70%\", which fits a value of about 69\u201369.7% and is a mild sign of upside. Early flu activity and the urging of over-65s to get vaccinated could lift take-up slightly above the trend.\n\n(e) A low outcome: a decline in demand, with increments dropping to about 0.7 and 0.5, gives about 68.8%. A data problem, such as incomplete pharmacy data, could also hold the figure down, or a revision could lower it.\n\n(f) A high outcome: the early epidemic and media coverage drive a late surge, with increments of about 1.6 and 1.4, giving about 70.6\u201371%.\n\nPercentile 10: 68.7\nPercentile 20: 69.1\nPercentile 40: 69.5\nPercentile 60: 69.8\nPercentile 80: 70.2\nPercentile 90: 70.6",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053097,
+    0.055795,
+    0.058492,
+    0.061189,
+    0.063886,
+    0.066584,
+    0.069281,
+    0.071978,
+    0.074675,
+    0.077373,
+    0.08007,
+    0.082767,
+    0.085464,
+    0.088162,
+    0.090859,
+    0.093556,
+    0.096254,
+    0.098951,
+    0.101648,
+    0.115429,
+    0.140293,
+    0.165157,
+    0.19002,
+    0.227234,
+    0.276798,
+    0.326362,
+    0.375926,
+    0.433723,
+    0.499754,
+    0.565785,
+    0.623582,
+    0.673146,
+    0.72271,
+    0.772274,
+    0.809488,
+    0.834352,
+    0.859216,
+    0.88408,
+    0.897691,
+    0.900051,
+    0.90241,
+    0.90477,
+    0.907129,
+    0.909489,
+    0.911848,
+    0.914208,
+    0.916567,
+    0.918927,
+    0.921286,
+    0.923646,
+    0.926005,
+    0.928365,
+    0.930724,
+    0.933084,
+    0.935443,
+    0.937803,
+    0.940162,
+    0.942522,
+    0.944881,
+    0.947241,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 62,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 68.9
+     },
+     {
+      "percentile": 0.2,
+      "value": 69.3
+     },
+     {
+      "percentile": 0.4,
+      "value": 69.7
+     },
+     {
+      "percentile": 0.6,
+      "value": 70.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 70.4
+     },
+     {
+      "percentile": 0.9,
+      "value": 70.8
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 66.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 73.05,
+    "zero_point": null
+   },
+   "question_id": 47145,
+   "reasoning": "**(a) Time left:** The outcome will be known on 10 December 2026, about 9 days from today (1 December 2026). There is one more weekly report (3 December, data to week 48) before then.\n\n**(b) If nothing changed:** The figure would stay at 67.6%. That is a floor, because cumulative uptake cannot fall except through small revisions.\n\n**(c) If the current trend continued:**\n- Weekly gains this season have been +2.7 and then +1.8 points.\n- Continued decay suggests about +1.2 at week 48 and +0.8 at week 49, giving roughly 69.6%.\n- Last season gained +1.3 and +0.8 over the same two weeks. Applied to 67.6%, that gives 69.7%.\n- UKHSA's 30 November blog said \"just under 70%\" of over-65s were vaccinated. That probably reflects more recent data than 67.6%, consistent with week 48 at about 69%.\n- The early flu surge and media push may lift late uptake slightly, so the central estimate is about 69.9%.\n\n**(d) Experts and markets:** There is no market on this. UKHSA's messaging implies the figure is approaching 70%. The question creator's range of 67\u201373% is wide but centred similarly.\n\n**(e) Low scenario:** Late-season fatigue makes increments collapse, for example +0.8 and then +0.5. Alternatively, pharmacy data lag or a methodology change depresses the provisional figure. Either way the result would be around 68.5\u201369.0%.\n\n**(f) High scenario:** The epidemic surge and heavy media coverage drive a late rush, perhaps alongside a catch-up of backlogged pharmacy returns. Gains of +1.8 and +1.3 would take the figure to about 70.7\u201371.0%.\n\nPercentile 10: 68.9\nPercentile 20: 69.3\nPercentile 40: 69.7\nPercentile 60: 70.0\nPercentile 80: 70.4\nPercentile 90: 70.8",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Current state (2026\u201327 season, England, adults 65+, cumulative provisional GP-patient uptake)**\n\nEach weekly report covers vaccinations up to the end of the week before its title week. The series so far:\n\n- Report of 8 October (data to week 40): 9.9% in all those aged over 65 years.\n- Report of 22 October (week 42 data): 44.1% in all those aged over 65 years.\n- Report of 29 October (week 43 data): 53.6%, against 56.9% at the same point last season.\n- Report of 12 November (week 45 data): 63.1%, against 65.1% last season.\n- Report of 19 November (week 46 data): 65.8%, against 67.8% last season.\n- Report of 26 November (week 47 data): 67.6%, against 69.6% last season.\n\nThe latest weekly gain was about 1.8 points, down from about 2.7 the week before. The gap to last season has stayed around 2 points at matching weeks. The earlier rise was steep: about 9.5 points across the two reports from 29 October to 12 November.\n\n**Scheduled before the question closes**\n\n- The 10 December 2026 report would cover data to week 49 (Sunday 6 December). That leaves two more weekly steps (data to weeks 48 and 49) after the 26 November figure. I did not confirm the 3 December report's date directly, but the weekly Thursday pattern implies it.\n- I could not verify the 10 December report on gov.uk. One secondary source (CASRAI) says the next monthly uptake release would be 24 December 2026, but it is not a reliable source for the schedule, and I did not confirm it.\n- The reports have excluded the 65+ figure before. The 15 October report said results for those aged 65 years and over ... have been excluded because pharmacy data were incomplete. Reports also say the figures may be revised when more pharmacy data arrive. The question uses the first-published value, so a withheld figure would trigger the delay clause.\n\n**Base rate and last season's comparison**\n\n- Last season's (2025\u201326) comparable weeks were 65.1% (week 45 data), 67.8% (week 46) and 69.6% (week 47). Those are the figures the 2026 reports compare against, as cited above.\n- For week 49 of 2025\u201326 I did not find the exact over-65 figure. A commentary on the 11 December 2025 report said vaccine uptake is over 70% in those aged over 65 years, so last season's week 49 value was just above 70%.\n- The final 2025\u201326 over-65 figure was 74.5%, per a secondary source, and the season before was 74.9%.\n\n**Resolution if nothing changes**\n\nIf the pace stayed on the current trend and the 65+ figure was published normally, the 10 December report would show the week 49 value in the \"Influenza vaccine uptake in GP patients\" bullet, in the form \"X% in all those aged over 65 years\". The weekly increments have been shrinking, so the week 49 value would likely be a small step above 67.6%. I have not forecast a number.\n\n**What I could not find**\n\n- Direct confirmation of the 10 December 2026 publication and its contents.\n- The exact week 49 figure for last season's over-65 group.\n- Any announced change to how the 65+ figure is compiled this season.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Nothing I found shows the question is already decided. The latest primary value is the 26 November 2026 report, which gives 67.6% in all those aged over 65 years, with data up to week 47 of 2026. The 3 December report is not out yet, so this is the newest figure.\n\n**Correction to the first rundown:** Last season's week 49 value was not \"just above 70%.\" The 11 December 2025 report gave cumulative data up to the end of week 49 2025 (Sunday 7 December 2025), and 71.7% in all those aged over 65 years. The prior week's report gave 70.9% in all those aged over 65 years.\n\n**Base rate (counts and years):**\n- Last season (2025\u201326) rose from 69.6% (week 47) to 70.9% (week 48) and 71.7% (week 49), a gain of about 2.1 points over the two steps the question leaves.\n- This season's latest step (+1.8, 65.8 to 67.6) matches last season's same-week step. The gap to last season has been about 2 points since week 46.\n- In 2024\u201325, the comparable week 48 figure was 71.4% in all those aged over 65 years. Final season figures were 74.5% for those aged 65 years and over in 2025\u201326 and 74.9% in 2024\u201325.\n- Withholding: I found one exclusion in this season's reports. The 15 October report said results for those aged 65 years and over and those aged 6 months to under 65 years in clinical risk groups have been excluded from this report. I could not confirm the 5 November report, which is absent from the series.\n\n**Strongest evidence against the first rundown's trend:**\n- The exclusion precedent above shows the 65+ figure can be dropped, which would trigger the delay clause.\n- The 26 November report still warns that results may be subject to change when additional data become available, particularly for those 65 or older.\n- The season is running below last season at matching weeks, so any extrapolation from last season's path should carry that gap.\n- The CASRAI claim of a 24 December release is unreliable; it conflicts with the weekly Thursday pattern and I have not verified it.\n\n**What I could not find:**\n- The 10 December 2026 report itself, or the 3 December report.\n- Any announced change to how the 65+ figure is compiled this season.\n- The 5 November 2026 report.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T13:05:26.385680+00:00",
+ "scheduled_resolution_time": "2026-12-11T17:00:00+00:00",
+ "status": "forecast",
+ "title": "What will cumulative flu vaccine uptake among adults aged 65 and over in England be in UKHSA's report published on 10 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46887"
+}
