@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-01T15:51:58.890076+00:00",
+ "close_time": "2026-12-01T18:36:32+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.16223,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001157,
+   "in": 4069,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015076,
+   "in": 3783,
+   "out": 751,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.034962,
+   "in": 9596,
+   "out": 1577,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001977,
+   "in": 14124,
+   "out": 1129,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025519,
+   "in": 37028,
+   "out": 3632,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037688,
+   "in": 60884,
+   "out": 3200,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.044852,
+   "in": 4798,
+   "out": 1283,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000999,
+   "in": 2739,
+   "out": 1450,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T18:36:32+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T15:53:13.260586+00:00",
+ "num_forecasters": 296,
+ "open_time": "2026-12-01T15:36:32+00:00",
+ "post_id": 46890,
+ "prediction": 0.47000000000000003,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47148,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.45,
+   "question_id": 47148,
+   "reasoning": "(a) Time left: about 10 days, until 23:59 KST on December 11, 2026.\n\n(b) Status quo: Cho remains Chief Justice and no impeachment motion has passed, so the question resolves YES.\n\n(c) NO scenario: The DPK tables the motion around December 3 and reports it at a separate plenary on December 7 or 8. It then holds the anonymous vote on December 9, the last day of the regular session. At least 151 members vote in favour, the motion passes, and Cho is suspended, which resolves the question NO.\n\n(d) YES scenario: The DPK delays the motion. Budget negotiations, soft public opinion, judiciary pushback or internal dissent could each cause this. It might also move to an extraordinary session after December 11, or the vote might fail or fall short of 151 votes. Cho stays in office through December 11.\n\nReasoning:\n- The DPK has formally adopted impeachment as its party position and has a task force. It has 161 seats and needs 151, so it can pass the motion alone, although absences or defections could erode that margin.\n- The stated target was passage before the regular session ends on December 9. That date creates urgency, and the DPK says it must act before Cho's term ends in June 2027.\n- The timetable has been unsettled. Reports on November 29-30 and December 1 describe the schedule as tied to budget talks, with no filing yet.\n- The 24-72 hour rule requires the motion to be reported at a plenary before the vote. This needs a separate plenary on December 7 or 8, which is feasible.\n- Extraordinary sessions can be called easily, so the DPK could slip into mid or late December without losing its goal. Its original statement was \"by end of 2026\". That gives it room to delay beyond December 11.\n- Public opinion is against impeachment, at roughly 35-44% in favour against 42-50% opposed. Judges are rallying against it, and Minbyun is urging Cho to resign. The DPK may be cautious.\n- Cho could resign before the motion is served, but he has shown no sign of doing so. If he did, that would also resolve NO, but the DPK would probably not accept a quiet resignation.\n- Korean ruling parties usually follow through once they have formally committed. However, this is an unprecedented step against a Chief Justice, and the DPK is hesitant about timing.\n\nI estimate about a 50% chance the vote happens and passes by December 11. Schedule slippage is the main reason for YES, so I put YES slightly below even.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.47,
+   "question_id": 47148,
+   "reasoning": "(a) Time left: about 10 days, from December 1 to the end of December 11, 2026.\n\n(b) Status quo: Cho remains Chief Justice and no impeachment motion has passed, so the question resolves YES.\n\n(c) NO scenario: The DPK files the motion around December 3 and reports it at a plenary session on December 7 or 8. It then holds the anonymous vote on December 9 and gets at least 151 votes. The impeachment passes and Cho is suspended. A second route to NO is that Cho resigns and the President accepts it before the resolution is served. That seems unlikely given his silence and the judiciary's support for him.\n\n(d) YES scenario: The DPK's timetable slips because of budget negotiations, soft public opinion, defections, or a push for a more cautious approach, such as hearings first. The vote then falls after December 11, perhaps late December as the party originally framed it. Alternatively, the motion is reported but not voted on within 72 hours and is discarded, or it falls short of 151 votes.\n\nReasoning: The DPK has formally adopted impeachment as party policy, set up a task force, and holds 161 seats. Five parties reportedly agreed to pursue it jointly, so the votes are there. The plan is to vote by December 9, the last day of the regular session, and a 24-72 hour rule makes that date a natural deadline. The DPK has shown it will follow through on impeachments, and the base rate for the Lee-era DPK acting on stated plans is fairly high.\n\nAgainst that, the timetable was described as unsettled as of November 29-30. Polls lean against impeachment, and judges are mobilizing publicly. An extraordinary session could also be called after December 9, so the vote might move to later in December, which would not affect this question. The stated goal was \"before end of 2026,\" and the plan to act before the regular session ends is a reported plan rather than a firm commitment. Impeaching a Chief Justice is also unprecedented, and some DPK members have doubts about the grounds. Budget talks on December 2 may crowd the schedule.\n\nI put the chance that the vote happens by December 9-11 and passes at about 50%. A DPK that has declared a position and set a target date probably follows through, but slippage is common. The resulting probability of YES is about 48%.\n\nProbability: 47%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.55,
+   "question_id": 47148,
+   "reasoning": "(a) Time left: about 10 days, until 23:59 KST on December 11, 2026.\n\n(b) Status quo: Cho remains Chief Justice and no impeachment motion has passed, so the question resolves YES.\n\n(c) NO scenario: the DPK tables the motion around December 3. A separate plenary reports it on December 7 or 8, and the anonymous vote on December 9 gets at least 151 votes. Alternatively, the vote is held on December 2 or 3 or on another date before December 11. Cho is then suspended, which counts as impeachment passed. The party formally adopted impeachment as its position, set up a task force, and has 161 seats. It also has a deadline: the regular session ends December 9, and Cho retires in June 2027. A special session could be called, but the plan has centred on the regular session ending.\n\n(d) YES scenario: the timeline slips. Budget negotiations take priority, public opinion stays against impeachment, and the judiciary rallies behind Cho. DPK moderates defect, or leadership delays to late December, possibly using an extraordinary session. A vote after December 11 still leaves Cho in office on the resolution date.\n\nAssessment: the DPK has strong intent and the numbers, since 161 votes against a threshold of 151 leaves 10 to spare. Korean ruling parties usually follow through once they formally adopt such a position, as with prosecutor impeachments. The key uncertainty is timing. Reports say the schedule is unsettled and tied to budget talks. The plan to table the motion on December 3 and vote on December 9 is the main reported path, and the procedural rule requires a vote within 72 hours of reporting. If the motion is not reported by about December 8, a vote falls outside the window. Because the DPK explicitly wants to finish before the regular session ends on December 9, I estimate a roughly 50% chance of a vote by December 9. Soft public opinion, judiciary opposition, and the difficulty of impeaching a Chief Justice for the first time are further reasons for hesitation. A separate extraordinary session could also be convened for a vote on December 10 or 11. Weighing the status quo and the slippage already seen against the party's clear intent, I put the probability of a pass by December 11 at about 45%, so YES is around 55%.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.47,
+   "question_id": 47148,
+   "reasoning": "**(a) Time left:** About 10 days, from December 1 to 23:59 KST on December 11, 2026.\n\n**(b) Status quo:** No impeachment motion has been filed and Cho has not resigned. If nothing changes, he is still exercising his duties on December 11, so the question resolves YES.\n\n**(c) Scenario for NO:** The budget passes around December 2. The DPK files the motion around December 3 and reports it at a plenary on December 7 or 8. On December 9 the DPK's 161 members, plus allied parties, carry the anonymous vote and Cho is suspended. A resignation accepted before the vote would also produce NO, but there is no sign he intends to resign.\n\n**(d) Scenario for YES:** Budget wrangling, soft polling (most surveys show more people opposed than in favour) and pressure from the judiciary push the DPK to delay. Filing slips past about December 6, so the 24\u201372-hour window forces the vote into a December extraordinary session after December 11. The party could also keep \"end of December\" as its target and vote around December 17\u201330.\n\n**Rationale**\n\n- **If a vote happens, it almost certainly passes.** The ruling bloc has 161 seats against a threshold of 151, and five parties agreed on November 30 to pursue impeachment jointly. Defections, under an anonymous ballot, are the main risk, but I put passage at roughly 90\u201395%.\n- **The real question is timing, and here the evidence is mixed.**\n  - *For a vote by December 9:* The DPK says it is leaning toward filing around December 3 and voting on December 9. The regular session ending on December 9 is a natural deadline. Party figures stress urgency because Cho retires in June 2027, so they want him suspended as soon as possible.\n  - *Against:* The schedule has already slipped. The Rebuilding Korea Party's proposed December 2\u20133 vote did not happen. Floor leadership is explicitly tying the timing to budget negotiations, and no extra plenary for reporting the motion has been scheduled. The DPK's stated public target is \"by the end of December,\" which allows a vote in an extraordinary session after December 11 without breaking any commitment.\n- **Combining the two:** I put the chance of a vote by December 11 at about 55%, which gives roughly a 50\u201352% chance of NO.\n- **Status quo:** Leaning slightly toward the status quo, as the world usually changes slowly, I estimate YES at around 47%.\n\nProbability: 47%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will Cho Hee-dae still hold the office of Chief Justice on December 11, 2026?**\n\n**Current state (as of December 1, 2026)**\n- **Motion status:** I found no report that a formal impeachment motion has been filed or voted on. On November 30, five parties agreed to jointly pursue the impeachment of Supreme Court Chief Justice Cho Hee-dae. The Democratic Party (DPK) is strongly considering introducing the motion and holding a plenary vote on December 9. That date is reported as under consideration, not confirmed.\n- **Party timeline:** On November 22, the DPK said it would seek a National Assembly vote by the end of December, but did not give a date for filing the motion. The Rebuilding Korea Party had pushed for a December 2 report and December 3 vote, and said it would pursue \"a third alternative\" if that did not proceed. I found no confirmation that the December 3 schedule was followed.\n- **Votes available:** Reports put the DPK at 161 of the Assembly's 299 seats. The question's threshold is a majority of all 300 members (151 votes). On these figures the DPK could carry the motion alone if its members all vote in favour and attend. The DPK is not monolithic on this: one editorial says the validity of these grounds is disputed, including among DPK members.\n- **Opposition and pressure:** The People Power Party opposes the move. Judges nationwide issued a statement on November 30 calling it a \"political attempt\" that threatens judicial independence, though the statement did not explicitly mention Supreme Court Chief Justice Cho Hee-dae. Minbyun, a progressive lawyers' group, stated that attempts to impeach him should be halted, but also urged Chief Justice Cho to step down from his post voluntarily.\n- **Public opinion:** One survey reported 50.1 percent opposed the motion and 44.6 percent supported it.\n- **Resignation:** I found no report of Cho planning to resign. Under the question's terms, a resignation only ends his tenure if accepted before an impeachment resolution is served.\n- **Stated grounds:** The DPK cites the Supreme Court's handling of President Lee Jae Myung's election law case and Cho's refusal to recommend a replacement for a vacant Supreme Court seat. Other grounds include its response to the December 2024 martial law crisis, disputes over judicial appointments and Cho's refusal to testify before the National Assembly.\n\n**Scheduled events before December 11**\n- A possible plenary vote on December 9 (under consideration, not confirmed).\n- The DPK's stated goal is a vote before December ends. A vote after December 11 would not affect this question's resolution unless it happened earlier.\n- Judicial meetings: meetings of nationwide chief judges and individual court judge meetings are set to follow. These are unlikely to change the outcome directly.\n- I found no confirmed date for a Constitutional Court ruling. The question makes that irrelevant anyway.\n\n**Base rates and precedent**\n- No sitting chief justice has ever been impeached. The closest precedent is a 1985 attempt to impeach then-Chief Justice Yoo Tai-heung, which failed in a National Assembly plenary vote.\n- For presidents, the Yoon Suk Yeol motion in December 2024 was carried. It needed a two-thirds majority, and the vote was 204 of the 300 members. The first Yoon motion on December 7, 2024 failed for lack of quorum after ruling PPP members boycotted the vote. This shows that boycotts and attendance can derail a vote even with a majority.\n- Once passed, impeachment suspends the official. One report notes that the motion would immediately suspend Jo from his duties, with the most senior justice acting in the role. Another says that would be Chun Dae-yup.\n\n**Resolution if nothing changes**\n- The question resolves NO only if the National Assembly carries the motion (majority of all 300) or Cho leaves office by 23:59 KST on December 11.\n- If no vote occurs by December 11 and Cho does not resign, it resolves YES.\n- Key timing issue: the only specific vote date I found is December 9. A slip past December 11 would leave Cho in office, so the question turns on whether the DPK keeps to a vote before that deadline.\n\n**Gaps I could not fill**\n- Whether the motion has been formally filed, and the exact vote date.\n- The current number of DPK defectors or abstainers, and whether the PPP will boycott.\n- Cho's term end date: one source says Cho's tenure as chief justice ends next June. Another says he took office as the 17th Chief Justice of the Supreme Court in December 2023. Neither affects a December 11 resolution, but the discrepancy is unresolved.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- No Chief Justice has ever been impeached by the Assembly. Edaily reports there is no precedent in the history of the Republic of Korea for an impeachment motion against a Chief Justice to be passed by the National Assembly's plenary session. I did not verify the 1985 Yoo Tai-heung attempt from the first rundown.\n- Across officials, IPU data show seven motions for impeachment were tabled in the Assembly and five of them were accepted between 1990 and 2000. Over the same decade, there were 161 recommendations for removal from office tabled in the Assembly... Only three motions led to a removal from office.\n- Volume has risen sharply: in the 33 years before Yoon's inauguration, the assembly submitted 20 impeachment motions against senior officials; in the two and a half years after he took office in 2022, the number rose sharply to 29.\n\n**Primary source and latest status (as of 1 Dec)**\n- I did not reach the National Assembly bill system or the Supreme Court site, so there is no first-hand record of a filed motion.\n- Latest reporting (1 Dec, Asia Today): the DPK caucus meeting on 1 December received no report on the motion. A task-force leader said the draft would go to floor leadership \"today,\" and that floor leadership would set filing and vote dates. To vote on the 9th, a separate plenary must first receive the motion. No extra plenary between the 2nd and 9th has been discussed yet.\n- Hankyung (1 Dec) reports the DPK is leaning toward filing around the 3rd and voting on the 9th, but the timing of filing and plenary processing is expected to be settled by floor leadership, linked to next year's budget negotiations.\n- Cho's tenure: Asia Today says Cho faces mandatory retirement next June, so the DPK says it must hurry the process.\n\n**Strongest evidence against a NO outcome (i.e., for Cho staying)**\n- The schedule has already slipped. The DPK said on 22 November it would seek a vote by the end of December, and the proposed 2\u20133 December vote did not happen.\n- The DPK is explicitly tying timing to budget talks and has said it will avoid giving dates until then (Hankyung).\n- Procedure is a real constraint. A plenary must receive the motion, and the 72-hour window applies. A filing after about 6 December would likely push any vote past 11 December.\n- Opposition is broad. The national judges' conference opposed the move, and Minbyun urged Cho to step down, not for the Assembly to act.\n- Public support is split: one poll had 50.1 percent opposed the motion and 44.6 percent supported it.\n\n**Already decided?** Nothing I found shows the outcome is settled. No motion has been filed, and no vote has been scheduled.\n\n**Could not find:** Any filed motion text, a confirmed plenary date, the DPK's current defector count, PPP boycott plans, or a national-level count of Chief Justice-specific precedents beyond the single \"no passage\" statement.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T15:52:34.964927+00:00",
+ "scheduled_resolution_time": "2026-12-12T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Cho Hee-dae still be exercising the duties of Chief Justice of South Korea as of December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46890"
+}
