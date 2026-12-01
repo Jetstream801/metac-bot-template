@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-01T09:01:03.453341+00:00",
+ "close_time": "2026-12-01T12:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.128221,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00093,
+   "in": 3113,
+   "out": 1237,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01354,
+   "in": 1555,
+   "out": 1043,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02104,
+   "in": 5000,
+   "out": 1104,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001585,
+   "in": 12614,
+   "out": 647,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025082,
+   "in": 36276,
+   "out": 2908,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024314,
+   "in": 21725,
+   "out": 4283,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.04082,
+   "in": 2500,
+   "out": 1541,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00091,
+   "in": 2159,
+   "out": 1388,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T12:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T09:02:25.904739+00:00",
+ "num_forecasters": 7,
+ "open_time": "2026-12-01T09:00:00+00:00",
+ "post_id": 46767,
+ "prediction": 0.12,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47024,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.12,
+   "question_id": 47024,
+   "reasoning": "(a) About 31 days remain. The question resolves when December 31, 2026 ends, though it resolves Yes as soon as any day shows a zero.\n\n(b) The status quo is No. Recent sunspot numbers have been 30\u2013120, with several active regions. A spotless day needs the Sun to drop to zero, which has happened rarely in the past few years.\n\n(c) No scenario: active regions keep rotating onto the visible disk and new ones keep forming. The daily number stays above zero all month, as it did in 2023\u20132025 and through most of 2026.\n\n(d) Yes scenario: the autumn decline continues and the active regions rotate off the disk. If no new regions emerge for a day, the SpaceWeatherLive daily number reads 0. This almost happened on 28 Nov, when two new spots appeared just in time to prevent a spotless day. A spotless day also occurred in Sep\u2013Oct, and the monthly mean fell to about 46 in October.\n\nReasoning on probability: Spotless days have appeared in about 2 of the 11 months of 2026, so the base rate per month is roughly 18%. The smoothed December forecast is around 80, though the autumn numbers came in below that. The 28 Nov near-miss suggests the Sun can get close to zero. The 30 Nov count of 52 with three spots, and the high mid-November activity, point to the Sun being somewhat more active again. Cycle 25 is declining, so the chance of a spotless day is slowly rising, but a full-disk zero is still unusual at this stage. The sunspot number is also computed with weighting that rarely gives zero while any spot is visible. I estimate about 12%.\n\nProbability: 12%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.11,
+   "question_id": 47024,
+   "reasoning": "(a) About 31 days remain; the question resolves on 31 December 2026, though a Yes could come earlier if any day has a sunspot number of 0.\n\n(b) The status quo is No. Recent sunspot numbers are in the 30 to 120 range with several active regions, and no spotless day has been recorded in December so far.\n\n(c) No scenario: Cycle 25 is declining, but activity stays moderate. Monthly means run around 45 to 60, and new regions keep rotating onto the visible disk. Every day in December has a nonzero sunspot number.\n\n(d) Yes scenario: Active regions rotate off the western limb and no new ones emerge for a day or more. The sunspot number drops to 0 on at least one day. This nearly happened on 28 Nov, when two new spots appeared just in time to prevent a spotless day. The 2026 spotless days so far came in two or three short episodes.\n\nBase rate and trend: In 2026, about 2 of 11 months had a spotless day, a frequency of roughly 18%. The monthly mean has been falling, from 60 in September to 46 in October, and the late-November near-miss shows the Sun can get close to zero. A decline phase raises the odds somewhat. Against that, the 30 Nov sunspot number was 52 with three spots, and the smoothed forecast for December is about 80. A spotless day needs the whole visible disk to be empty. At a smoothed number near 60 to 80, that is rare, though it did occur in Feb and in autumn.\n\nAlso, spaceweatherlive's daily numbers sometimes differ slightly from other sources, which adds a bit of resolution ambiguity. I estimate about 12%.\n\nProbability: 11%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.2,
+   "question_id": 47024,
+   "reasoning": "**(a) Time left:** The question resolves at the end of December 2026, so 31 days remain, and each day is observed individually.\n\n**(b) Status quo:** The Sun currently has several active regions, with a sunspot number of about 52 on 30 November. Under the status quo, no day in December has a sunspot number of zero, so the question resolves No.\n\n**(c) No scenario:** The several active regions keep rotating across the disk, and new ones keep emerging. Daily numbers stay at 30 to 120 or higher throughout December. Solar Cycle 25 is only about two years past its peak, so this is the more likely outcome.\n\n**(d) Yes scenario:** The decline continues, as in October when the monthly number fell by about 25% in one month. The current regions decay or rotate off the visible disk while no new ones emerge, which leaves a brief gap of one or two days with a count of zero. The late-November near-miss on 28 November shows the Sun can come close to blank. The Fox Weather article also shows spotless days have returned occasionally since February.\n\n**Reasoning:** Spotless days are rare this far from solar minimum. There were none in 2023\u20132025 and only three in February 2026, as far as I can tell. The monthly mean is around 45 to 60, which makes a zero day uncommon but not impossible given how much daily numbers fluctuate. The status quo favors No, but with 31 days and a declining cycle, the chance of a Yes is meaningful.\n\nProbability: 20%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.36,
+   "question_id": 47024,
+   "reasoning": "**(a) Time left:** One month. The outcome will be known by about 31 December 2026, or a few days later once daily values are finalized.\n\n**(b) Status quo:** No spotless day. Late November showed several active regions, with a sunspot number of 52 on 30 November and a weekly value of about 121 in mid-November.\n\n**(c) No scenario:** New regions keep emerging on the visible disk, or older ones rotate back into view, throughout December. The daily sunspot number stays at roughly 15 or more every day, and the cycle keeps declining slowly without reaching zero.\n\n**(d) Yes scenario:** The remaining spots decay or rotate off the disk and nothing new emerges for a day. That nearly happened on 28 November, when two new spots appeared just in time to prevent a blank day. One zero day in the SILSO/EISN data shown on SpaceWeatherLive would be enough.\n\n**Rationale**\n\n*Where the cycle is:*\n- Solar Cycle 25 peaked in October 2024 and is now about two years past maximum, which puts it in the declining phase.\n- The monthly mean fell from 60.3 in September to 45.7 in October.\n- 2026 has at least 4 spotless days: the 22\u201324 February run and at least one more between mid-September and late October.\n- The 28 November near-miss shows the disk can get close to blank even now.\n\n*Analog from Cycle 24:*\n- Cycle 24 peaked in April 2014, and its first spotless day came in June 2016, about 26 months after the peak.\n- By my rough recollection, spotless days became intermittent through the second half of 2016, in months with SILSO V2 means of roughly 35\u201355. Those figures are from memory, not checked.\n- Cycle 25 is following a broadly similar timeline, with zero days now appearing occasionally.\n\n*Arguments against:*\n- So far only about 2 of 11 months in 2026 contained a spotless day.\n- November looked fairly active.\n- NASA's smoothed forecast for December (median 83.4) is well above zero.\n\n*Arguments for:*\n- The decline is accelerating, with actual values coming in below forecasts (September's 60.3 against a predicted 87.6).\n- A single zero day is enough, and the 28 November near-miss came close.\n\n*Overall:* The status quo favors No, but the chance of at least one blank day in December is meaningful. I put it somewhat under 40%.\n\nProbability: 36%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will the Sun have a spotless day (daily sunspot number 0) in December 2026?**\n\n**Current state (as of 1 Dec 2026)**\n\n- **Spotless days so far in 2026:** The SpaceWeatherLive snapshot I found reports 2026 \u00b7 3 days (2%), with the last spotless day \u00b7 2026/02/24. The Feb 22 to 24 run was the first since 2022: February 22, 2026, marked the first fully spotless day since June 8, 2022. That SpaceWeatherLive page appears to date from about late August 2026 (it lists a last M-flare of 2026/08/26), so I could not confirm the daily count from September through November.\n- **Late November:** On 28 Nov, spaceweather.com showed a sunspot number of 30 and said two new sunspots are rapidly growing and they appeared just in time to prevent a spotless day. On 30 Nov it reported a sunspot number of 52 and three sunspots pose no threat for significant solar flares.\n- **Monthly trend:** NOAA's October 2026 monthly sunspot number was 45.7 from September's 60.3, a drop of about 25% in a single month. I did not find the November monthly mean. Mid-November was more active: the Sun currently has 8 active regions and the sunspot number is 121 for the week of 16 November (Blackett Observatory).\n- **Cycle context:** Solar Cycle 25 peaked in October 2024, with a Smoothed Sunspot Number of 161. A NASA prediction file (issued January 2026) gives a median smoothed sunspot number of 83.4 for December 2026, with a 5th\u201395th percentile range of 54.0 to 122.1. That is a forecast for the smoothed number, not for individual days, and it predates the autumn decline.\n\n**Scheduled before the question closes**\n\n- I found no scheduled solar events for December 2026. Sunspot activity is not forecast on a calendar, so this question depends on daily observations.\n- NOAA normally publishes the November monthly sunspot number in early December. I did not find that release.\n\n**Base rates**\n\n- Spotless days cluster around solar minimum. SpaceWeatherLive notes that this is a frequent occurrence in the years around and during solar minimum. Solar Cycle 25 is past its maximum, but it is not at minimum yet.\n- Recent history is sparse. Per the spaceweather.com counts, 2022 had 1 spotless day, and 2023, 2024 and 2025 had none. In 2026 there were 3, all in February. Nearly all recent spotless days have come in short runs, and none in the year-end months I checked.\n- Earlier minima were much more barren: 2019 had 281 spotless days and 2020 had 208 (SpaceWeather.com counts).\n\n**Resolution if nothing changes**\n\n- The question resolves Yes if any day in December 2026 has a daily sunspot number of 0 on SpaceWeatherLive (or another accepted source).\n- If the current pattern continues, with several active regions and sunspot numbers in the 30 to 120 range, no spotless day would occur and the question would resolve No.\n- Gaps: I could not confirm the daily counts for September through November, the November monthly mean, or any December daily data, since December had not yet begun when my sources were published.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Corrections to the first rundown**\n\n- Spaceweather.com's 30 Oct 2026 archive gives a 2026 total of 4 spotless days. Its 16 Sep page gave 3. Its disappearance would bring the 4th spotless day of 2026 on 16 Sep, so at least one spotless day fell between 17 Sep and 30 Oct. The first rundown's count of 3 is out of date.\n- The SpaceWeatherLive snapshot is older than the first rundown assumed. Its flare entries run to early June 2026 (Last X-flare \u00b7 2026/06/03 \u00b7 X1.0), so its \"3 days\" and \"last spotless day 2026/02/24\" predate the autumn spotless day. I could not get a current SpaceWeatherLive reading.\n\n**Base rate (spaceweather.com counts)**\n\n- Yearly spotless days: 2019 total: 281 days, 2020: 208, 2021: 64, 2022: 1, and 2023 through 2025: zero each. 2026 has at least 4 through 30 Oct.\n- In 2026 spotless days have come in about two episodes: the 22\u201324 Feb run and one in late Sep to Oct. Roughly 2 of the 11 months Jan\u2013Nov contained one. This is an observed frequency, not a forecast.\n- Monthly means: a sky guide reports a total of 60.3 for the last full month's collection date (September's), below the predicted 87.6. The latest monthly value on spaceweathertracker is 46 (2026-10), consistent with the first rundown's 45.7.\n- Smoothed forecast: NASA's January 2026 file gives a December 2026 median of 83.4 (5th\u201395th percentile 54.0\u2013122.1). Its July 2026 file has a December 2026 row of 115.9 / 80.3 / 64.8. I could not confirm that column order, so treat it as unverified.\n\n**Strongest evidence against Yes**\n\n- Activity was high in mid-to-late November. The first rundown's figures (121 for the week of 16 Nov, 52 on 30 Nov) point to several active regions. Three spots on 30 Nov were judged no flare threat.\n- Caveat: the 28 Nov page describes two new spots that appeared just before a spotless day would have occurred. That near-miss shows how close the Sun can get to zero, which cuts toward Yes.\n\n**Already decided?**\n\nNo. No source I found shows a December 2026 spotless day, and December had not begun when the sources were published.\n\n**Could not find**\n\n- NOAA's or SILSO's November 2026 monthly mean.\n- A current SpaceWeatherLive count or latest value.\n- Any December daily sunspot data.\n- The date of the autumn spotless day. The sources show only that it fell between 17 Sep and 30 Oct.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T09:01:48.380947+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the Sun have a spotless day during December 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46767"
+}
