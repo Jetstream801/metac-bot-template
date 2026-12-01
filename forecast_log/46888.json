@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-01T14:20:25.899454+00:00",
+ "close_time": "2026-12-01T17:19:02+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.122497,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00106,
+   "in": 3557,
+   "out": 1409,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011144,
+   "in": 2897,
+   "out": 535,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02571,
+   "in": 7740,
+   "out": 1023,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.0015,
+   "in": 12242,
+   "out": 555,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025139,
+   "in": 36122,
+   "out": 3053,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024894,
+   "in": 25998,
+   "out": 4589,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.0322,
+   "in": 3870,
+   "out": 836,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00085,
+   "in": 2324,
+   "out": 1236,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T17:19:02+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T14:21:38.416592+00:00",
+ "num_forecasters": 5,
+ "open_time": "2026-12-01T14:19:02+00:00",
+ "post_id": 46888,
+ "prediction": 0.15,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47146,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.15,
+   "question_id": 47146,
+   "reasoning": "(a) The session is 9 days away (1 Dec to 10 Dec), and the Farside row should be populated by the evening of 10 Dec.\n\n(b) The status quo is No. On most days the total is not below \u2212$400M, even in a bear market. In November, about 5 of 19\u201320 sessions were below \u2212$400M. Over 2026 as a whole, days that large are rare (roughly 5\u201310 outside November).\n\n(c) No scenario: bitcoin stabilizes or bounces after the FOMC and CPI. Flows come in small, between \u2212$200M and +$200M, or turn positive. The streak ends, and IBIT outflows shrink to under $400M.\n\n(d) Yes scenario: a hot CPI print on 10 Dec, a hawkish read of the FOMC, or a fresh breakdown below the $55.5k low. BTC falls and IBIT sees $400M or more of redemptions, which pushes the total past \u2212$400M. Outflows are clustered, so the high-outflow regime of November could persist.\n\nProbability estimate: The November hit rate of about 25% is the regime-conditional rate. Mean reversion after a record month pulls it down, and persistent bear-market outflows push it up. The macro-heavy session adds variance, which slightly raises the tail probability. The broader 2026 base rate is about 3\u20135%. Blending the two regimes gives roughly 15%.\n\nProbability: 15%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.17,
+   "question_id": 47146,
+   "reasoning": "(a) About 9 days until the 10 Dec 2026 session, with the figure published that evening or the next morning.\n\n(b) The status quo is No. A single-day outflow above $400M is a tail event even in a bad month. In November, roughly 4 of 20 sessions cleared that bar (19, 20, 25 and 30 Nov), about 20%. The largest outflow in the past three months was $809.7M, so more than $400M is a high bar for a typical day.\n\n(c) No scenario: the bear market stabilizes or bounces, and flows are small, flat or positive. Alternatively, outflows continue but stay in the $100\u2013400M range. CPI and FOMC are scheduled around then, and traders might sit tight. Outflows tend to fade after capitulation lows, and BTC bounced off $55.5k.\n\n(d) Yes scenario: a hawkish FOMC on 9 Dec or a hot CPI print on 10 Dec pushes BTC toward or below the $55k cycle low. That triggers another IBIT-led redemption wave of $400M or more, as seen on four November days. Momentum is persistent, with a 10-day outflow streak, and macro-heavy days increase variance.\n\nEstimate: if the November regime persists, the chance of a >$400M day is about 20\u201325%. If the regime shifts to calmer flows, it falls to about 5%. Weighting these gives roughly 15\u201318%. Heavy flows often cluster, and the CPI timing adds some variance, but note that the CPI print comes at 8:30 am, so its effect is fully captured within the session, which slightly raises the tail.\n\nProbability: 17%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.14,
+   "question_id": 47146,
+   "reasoning": "(a) About 9 days until the 10 Dec 2026 session, with the figure published that evening or the next morning.\n\n(b) Status quo: on a typical day the net outflow is below $400M, or flows are positive. Most sessions across 2024\u20132026 had no outflow above $400M. Even in the worst month on record, only about 5 of 20 sessions exceeded that threshold. The status quo outcome is No.\n\n(c) No scenario: The post-FOMC and CPI session brings a relief bounce or a quiet day. Bitcoin stabilizes near $60k, IBIT sees small outflows or modest inflows, and the Total lands somewhere between \u2212$300M and +$300M. Outflow streaks often end once the price stabilizes, and the heaviest selling tends to cluster around sharp price drops.\n\n(d) Yes scenario: A hawkish Fed outcome on 9 Dec, or a hot CPI print on 10 Dec, pushes bitcoin to new cycle lows below $55.5k. Capitulation redemptions from IBIT then exceed $400M, as on 19, 20, 25 and 30 Nov.\n\nBase-rate reasoning: outside November, there were about 5 days above $400M in roughly 230 sessions of 2026, around 2%. In November, 5 of 20 sessions exceeded it, about 25%. The regime is currently bearish and the flows are autocorrelated, but nine days is a long horizon and regimes decay. A blend of roughly 20% weight on the November regime persisting and 80% on a calmer regime gives a probability in the low teens. The macro-heavy day adds some variance, which pushes it up slightly. I estimate about 14%.\n\nProbability: 14%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.16,
+   "question_id": 47146,
+   "reasoning": "(a) **Time left.** The outcome will be known after the 10 December 2026 session, once Farside's row is populated. That is about 9\u201310 days from now, with resolution likely by 11 December.\n\n(b) **Status quo.** On a typical day the answer is No. Even in the record-outflow month of November 2026, only about 5\u20136 of roughly 20 sessions exceeded a $400M net outflow (19, 20, 23, 25 and 30 Nov). Across 2026 outside November, I can find only about five such days. Most days, including many outflow days, land below the threshold.\n\n(c) **No scenario.** Bitcoin stabilizes after its late-November cycle low, and it is already bouncing on 1 Dec. The outflow streak breaks and IBIT redemptions slow. The FOMC result and CPI print are benign or mixed. The 10 Dec total is a modest outflow (say \u2212$100M to \u2212$300M) or an inflow.\n\n(d) **Yes scenario.** The bear market resumes and BTC breaks below $55.5K. A hawkish FOMC on 9 Dec and/or a hot CPI on the morning of 10 Dec trigger risk-off redemptions concentrated in IBIT. The Farside Total prints something like (450)\u2013(700).\n\n**Rationale.** The unconditional base rate for a single day with more than $400M of outflows is low, roughly 5\u201310% of 2026 sessions. In the current heavy-outflow regime it is higher, about 25\u201330% of November sessions.\n\nRegimes persist somewhat, but nine days is long enough for a nine-session streak to fade. Outflows usually ease after capitulation-like lows, and BTC is rebounding. The macro-heavy session raises variance in both directions, and only the outflow tail counts here.\n\nWeighting a continued-bear scenario (about 25% chance of Yes) against an easing scenario (about 5\u20138%) gives roughly 15%.\n\nProbability: 16%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: US spot bitcoin ETF flows, threshold of more than $400M net outflow on 10 Dec 2026 (Farside Total)**\n\n**1. Current state (as of 1 Dec 2026)**\n- The outflow streak was long. Per Farside data, US spot Bitcoin ETFs had net outflows for a 10th straight trading day as of the 30 November session.\n- Recent daily Farside totals I found:\n  - 19 Nov: $582.3 million in net outflows.\n  - 20 Nov: $669.2 million out in a day, with IBIT at $544.7 million.\n  - 24 Nov: $231.4 million.\n  - 25 Nov: $453 million.\n  - 27 Nov: $389 million of net withdrawals.\n  - 30 Nov: $423.5 million of net outflows for 30 November, with BlackRock's IBIT at $410 million.\n- IBIT dominates the flows. One source says over November, IBIT lost $2.94 billion, or 85% of the $3.47 billion in total withdrawals (through 19 Nov). Another says the 30 Nov total was about 96.8% of the day's total net outflows from IBIT.\n- Monthly totals conflict. One source reports net outflows of $5,780.1 million from 2 to 27 November by Farside's table. A BlockBeats item citing Farside reports a net outflow of $6.2036 billion in November. A KuCoin headline gives $620.36 million, which conflicts with its own body text and looks like an error.\n- Context: total net assets across the spot Bitcoin ETF complex stood near $72 billion after the 25 Nov session. Bitcoin was around $61,000 at the time of the reports.\n- I did not verify the Farside 1 Dec row or any figure after 30 Nov.\n\n**2. Scheduled events before the close**\n- I found no confirmed calendar item for 10 Dec 2026 specifically. One source mentions November Payrolls Land on Friday at 08:30 AM (this would be 4 Dec), but I did not verify the wider macro calendar, the FOMC schedule, or any ETF-specific events.\n- 10 Dec 2026 is a Thursday, so it should be a normal US trading session. I did not confirm any market holiday.\n\n**3. Base rates**\n- In November 2026, flows were negative on 17 of the 19 trading days up to 27 Nov. Based on the figures above, roughly four sessions in November exceeded $400M (19, 20, 25 and 30 Nov). That is a high-outflow month, not a typical one.\n- Records conflict. One source says the 19 Nov IBIT outflow was a record $541.1 million outflow for that fund. For the whole complex, one article cites a $672 million day after the FOMC meeting, eclipsing the previous record of nearly $564 million set on May 1. That article's date is unclear and may be from an earlier year. Another source cites $1.01 billion as the largest single day, but its date is also unclear. I could not confirm a clean history of how often days above $400M occurred in 2024\u20132026 outside November.\n\n**4. Resolution mechanics**\n- The question depends on one row: the Farside Total for 10 Dec 2026. If Farside has no Total or the page is unavailable, the SoSoValue daily total is used instead. The two sources are not averaged.\n- If nothing changes, the outcome depends on whether the recent pattern of heavy daily outflows continues into 10 Dec. The late-November data show outflows above $400M on several days, but also several days below that level (for example, $231.4M and $389M). I did not find any data after 30 Nov, so I cannot say whether the streak has ended.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Corrections to the first rundown**\n- The streak was nine sessions, not ten. U.S. spot bitcoin ETFs lost $423.5 million on Monday, their ninth straight session of outflows.\n- The first rundown's count of 17 of 19 negative days doesn't match the 18 of 20 cited by Coinreporter (16-5).\n- The record November figure is about $6.2B from SoSoValue, not Farside. SoSoValue data shows that around $6.2 billion worth of funds have exited the bitcoin ETFs in the past month.\n\n**1. Base rate**\nI found about five non-November days above $400M in 2026: 29 Jan (about $1.1B, per 10-8), 13 May ($635M, 10-1), 25 Jun ($691.7M, 17-5), 22 Oct ($635.6M, 15-1), and 15 Sep ($450.33M, 14-1). November had at least five (19, 20, 23, 25 and 30 Nov). I could not find a full count for 2024\u20132026. Sources also conflict on the all-time record: one says $1.1B on 25 Feb 2025 (12-2), while another dates a $1.1B day to 29 Jan.\n\n**2. Primary source**\nThe Farside page snapshot I could retrieve shows a 01 Dec 2026 row with blank fund cells and a Total of 0.0 (2-1), so it was not yet populated. Its bottom \"Total\" row is cumulative (50,844), not daily. The 10 Dec row is the one to read. The latest daily value I could confirm is 30 Nov: Farside Investors shows net outflows of $423.5 million on November 30, led by BlackRock's iShares Bitcoin Trust (IBIT) with $410 million. I did not see that row on Farside directly.\n\n**3. Strongest evidence against a Yes**\n- Outflows are concentrated in one fund. On 30 Nov, ARK 21Shares Bitcoin ETF (ARKB) followed with $13.5 million in withdrawals, while the remaining funds, including Fidelity's FBTC and Grayscale's GBTC, recorded no net flows. A single IBIT swing can move the total either way.\n- Streaks end. Bitcoin rebounded on 1 Dec, up 2.6% since midnight UTC at around $61,100.\n- Some heavy-outflow days fell short of $400M. 27 Nov was $389M (13-9), and the first rundown's 24 Nov figure of $231.4M is unverified.\n- Nothing appears decided. 10 Dec is a single future session. The Fed meeting is 8\u20139 Dec (6-6), so a reaction could land on 10 Dec in either direction.\n\n**Could not find:** Farside or SoSoValue rows for 1 Dec or later; a full daily history for 2024\u20132026; any 10 Dec-specific event.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T14:21:02.941567+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:00:00+00:00",
+ "status": "forecast",
+ "title": "Will US spot bitcoin ETFs record more than $400 million in net outflows on 10 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46888"
+}
