@@ -1,0 +1,138 @@
+{
+ "accessed_at": "2026-12-01T23:43:10.102696+00:00",
+ "close_time": "2026-12-02T02:28:41+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.066025,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000988,
+   "in": 2893,
+   "out": 1398,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.038008,
+   "in": 9654,
+   "out": 1870,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 6,
+   "cost": 0.001275,
+   "in": 9620,
+   "out": 625,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025074,
+   "in": 37015,
+   "out": 2746,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00068,
+   "in": 1407,
+   "out": 1079,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-02T02:28:41+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T23:43:53.323491+00:00",
+ "num_forecasters": 204,
+ "open_time": "2026-12-01T23:28:41+00:00",
+ "post_id": 46899,
+ "prediction": 0.10999999999999999,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": false,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "usual_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "lean"
+ },
+ "question_id": 47157,
+ "rationales": [
+  {
+   "member": "usual_3",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.09,
+   "question_id": 47157,
+   "reasoning": "(a) About 10 days remain, until the session's last sitting day on December 11, 2026.\n\n(b) The status quo is NO. No oath bill has been reported or announced. The Court of Appeal suspended the Superior Court order on Nov 30, so MNAs can sit without the King oath while the appeal proceeds, with a hearing in January. The government is relying on litigation, not legislation.\n\n(c) No scenario: the intensive session runs on the stay. The government focuses on other business such as the budget, the economy, and the lieutenant-governor and monarchy issues. Any oath bill is deferred until after the January hearing. The opposition parties (Liberal, Conservative) do not table a bill, and neither does QS. The session ends December 11 with no oath bill presented.\n\n(d) Possible YES scenarios:\n- The PQ government tables a symbolic bill that invokes the notwithstanding clause on Bill 4, or reaffirms it, as a political gesture. Sovereigntists might favor this, even if it is legally futile.\n- A bill on cutting ties with the monarchy, such as the lieutenant-governor's role, might include oath provisions among its principal objects.\n- An opposition member such as QS or a PQ backbencher tables a private member's bill on the oath.\n- A bill validating the acts of members who have not sworn the oath.\n\nBecause the stay removes the urgency, a government bill is less likely. The PQ also wants to avoid a futile notwithstanding bill, since section 128 can't be overridden. An intensive session of 8 sitting days also tends to focus on a few government priorities. Still, the PQ is politically inclined toward confrontation, and a bill that is symbolic or part of a monarchy-severing package is possible. A private member's bill is also possible but unlikely in an intensive session. I estimate about 10%.\n\nProbability: 9%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.12,
+   "question_id": 47157,
+   "reasoning": "(a) About 10 days remain, until December 11, 2026, the last scheduled sitting day of the intensive session.\n\n(b) The status quo is NO. On Nov. 30 the Court of Appeal suspended the Superior Court order, so MNAs can sit without the King's oath while the appeal proceeds. The government's stated route is litigation and sitting as planned, with no bill announced.\n\n(c) No scenario: the Assembly sits under the stay, and the intensive session focuses on other business (the budget update, other priorities). The government avoids an oath bill because it would be legally futile, since section 33 cannot shield section 128, and it could weaken the appeal. The Court of Appeal hearing is set for January, so no deadline forces action before December 11. Opposition parties either don't table anything or the Liberals and Conservatives don't bother. The session ends December 11 with no oath bill, and the question resolves NO.\n\n(d) The PQ government, which is sovereigntist, decides a political gesture is worthwhile and tables a bill to remove or neutralize the oath requirement, perhaps invoking the notwithstanding clause. Alternatively, Qu\u00e9bec solidaire or the PQ tables a symbolic bill early in the session, as QS did in 2022. Another path is a bill, such as one on cutting ties with the monarchy or the lieutenant-governor, whose explanatory notes also address the oath. A bill could also come if the stay were somehow undone. Intensive sessions usually allow few private member bills, but introducing one is easy. A government bill on the monarchy is plausible, but the oath being a principal object is less certain.\n\nThe stay removes the main forcing mechanism. Still, the PQ is politically motivated, the introduction bar is low (a first reading takes only a notice), and the research assistant's report that a bill on severing ties with the monarchy is being considered adds some tail risk. The assistant also says that report is unconfirmed as to oath content. I estimate about 12%.\n\nProbability: 12%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.11,
+   "question_id": 47157,
+   "reasoning": "(a) About 10 days remain, until December 11, 2026, the last scheduled sitting day of the intensive session.\n\n(b) The status quo is NO. The Court of Appeal suspended the Superior Court order on Nov. 30, so MNAs can sit without the King oath while the appeal proceeds, with a hearing in January. The government is relying on litigation, and I found no reported bill or notice of one.\n\n(c) No scenario: the intensive session is spent on other business, such as the budget, the lieutenant-governor and monarchy-related matters, and the opening speech. The government keeps defending Bill 4 in court and sits without the oath. The opposition Liberals and Conservatives, who say they would not sit without the oath, do not table a bill, since they have little incentive to. A bill that touches the monarchy more broadly, for example on the lieutenant-governor, would not count unless the oath is a principal object.\n\n(d) Yes scenario: the government or Qu\u00e9bec solidaire tables a symbolic bill. It might invoke the notwithstanding clause preemptively, abolish the oath requirement in the Quebec statute, or validate the laws passed by unsworn members. The aim would be to make a political point or pre-empt the validity concerns Justice Demers raised. A PQ government that wants to stress sovereignty might do this even if the bill is legally futile. A private member's bill from an opposition MNA is another route. A bill on cutting ties with the monarchy could also include oath provisions.\n\nThe stay lowers the urgency, and a ten-day window is short. Legislating on the oath would also look like conceding that Bill 4 is flawed, which cuts against the litigation strategy. The PQ has shown interest in \"all political options,\" though, and the precedent in 2022 was fast tabling. Any MNA can introduce a bill, so the bar is low. I estimate about 12%.\n\nProbability: 11%",
+   "research": "first",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Quebec bill on the oath to the King, 1st Session, 44th Legislature (as of Dec 1, 2026)**\n\n**Current state**\n- The 2022 law was Bill 4, which passed unanimously and made the oath optional. December 9, 2022: Bill 4 passed unanimously, allowing MNAs to swear an oath to the people of Quebec instead.\n- On Nov. 23, 2026, Superior Court Justice Ian Demers suspended that law. Demers held that the oath required by section 128 of the Constitution Act, 1867 applies, so members must swear allegiance to the King to take their seats.\n- After the October 5, 2026 election, all 127 MNAs swore only the oath to the people of Quebec. The Premier has refused the King oath: \"I do not, and I cannot, take an oath to the King of England,\" he said in a press conference at Montreal City Hall on Monday.\n- On Nov. 30, 2026, Justice Lori Ren\u00e9e Weitzman of the Court of Appeal suspended the Superior Court order pending appeal. That means they can sit in the provincial legislature without swearing fealty to the Crown while the appeal is under way. One source gives a hearing date in January, but the text is truncated, so I could not confirm the date.\n- I found no report, as of Dec 1, of the government or any opposition party tabling or announcing a new bill in the 44th Legislature on the oath. The government's stated route is litigation and sitting without the oath, not legislation. St-Pierre Plamondon said the court decision doesn't explicitly order lawmakers to swear allegiance to the King. He has also said he was seeking legal advice on how to further cut ties with the monarchy, including stripping the lieutenant-governor of her roles and funding. That is not an oath bill, and it is not clearly within the question's criteria.\n\n**Scheduled before Dec 11**\n- The Assembly was scheduled to reopen on Dec. 1, 2026. The National Assembly is scheduled to open. No bill on the oath is listed in any source I found.\n- I found no scheduled date for a bill introduction, and no notice of intent. The Court of Appeal's appeal hearing is in January, per one truncated source, so no court deadline falls before Dec 11.\n\n**Base rates and precedent**\n- In 2022, the same issue moved fast. Quebec Solidaire tabled its own bill last week before the government's bill. On the government side, the Premier said in late November 2022 that \"Next week, we will table a bill to do that\", and the CAQ tabled Bill 4 on Dec. 6, 2022 (The Coalition Avenir Qu\u00e9bec government tabled a bill on Tuesday). So a stated plan was followed by tabling within about a week.\n- That precedent involved a government that wanted the oath made optional. The current government is the one that opposes the oath, and it has so far relied on the courts and on sitting without the oath, so the precedent is only partly comparable.\n- Other opposition parties have also been on record. The Liberal and Conservative leaders said they would not sit without the oath (The Quebec Liberal and Conservative leaders had both said they would not agree to defy the Superior Court ruling by sitting in the legislature without taking the oath.). I found no sign that either plans a bill.\n\n**Resolution if nothing changes**\n- Under the question's criteria, the answer is NO unless a bill with the listed subject is presented (first reading) on or before Dec 11, 2026. Under the status quo, the Assembly sits without the oath under the Court of Appeal's stay, and the government has no reported bill in the pipeline. The question closes in about 10 days.\n- I could not access the Assembly's registry directly, so I have not confirmed the presentation dates it shows for the 44th Legislature. The status-quo reading depends on news reporting, not the registry.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_time": "2026-12-01T23:43:24.721929+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:59:00+00:00",
+ "status": "forecast",
+ "title": "Will a bill on the oath to the King be introduced in Quebec's National Assembly on or before December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46899"
+}
