@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-01T03:55:04.459937+00:00",
+ "close_time": "2026-12-01T06:54:24+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.155263,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000789,
+   "in": 3523,
+   "out": 874,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013012,
+   "in": 2796,
+   "out": 742,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.027984,
+   "in": 7262,
+   "out": 1346,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001691,
+   "in": 13624,
+   "out": 659,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038259,
+   "in": 68228,
+   "out": 2873,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037376,
+   "in": 58676,
+   "out": 3016,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.035184,
+   "in": 3631,
+   "out": 1033,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000968,
+   "in": 2205,
+   "out": 1494,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T06:54:24+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T03:56:08.686576+00:00",
+ "num_forecasters": 1,
+ "open_time": "2026-12-01T03:54:24+00:00",
+ "post_id": 46869,
+ "prediction": 0.44999999999999996,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47127,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.45,
+   "question_id": 47127,
+   "reasoning": "(a) About 10 days until the 11 December 2026 close is known (today is 1 December). The IPO opens on 2 December, listing is on 9 December, and the target close is two sessions after listing.\n\n(b) The status quo is that no price exists yet. If the IPO lists as expected, the GMP of \u20b91\u20132 implies a listing price near \u20b9112\u2013113. That is essentially flat against the \u20b9111 threshold, so the status quo is close to a coin flip, with a slight tilt to NO because ties and falls resolve NO.\n\n(c) NO scenario: the subscription is lukewarm, the GMP fades to zero, and the stock lists at or slightly above \u20b9111. Post-listing selling follows, driven by an OFS-heavy issue, margin concerns, 80% customer concentration and a full valuation. After weak QIB follow-through, the stock closes at or below \u20b9111 on 11 December, for example \u20b9108\u2013110. The final issue price could also be set below \u20b9111, which makes a close above \u20b9111 harder.\n\n(d) YES scenario: late QIB demand and strong retail and NII subscription lift the GMP in the final bidding days. The stock lists at \u20b9115 or higher, helped by FirstCry's backing, and holds above \u20b9111 through the second session. Stabilisation support after listing and a buoyant small-cap IPO market also help.\n\nWeighing the two: the GMP of +1% to +1.4% is a weak signal and has been falling. Listing-day gains in 2026 have averaged well above that, and most mainboard IPOs list at a premium, which supports YES. Against that, the GMP trend is downward, and the stock needs to close above, not at, the top of the band. Aftermarket retention is also poor, with a median of \u22121.9% after listing in one study. Subscription figures could shift this considerably. A marginally positive listing premium with a fading tail points to a probability slightly below 50%.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.46,
+   "question_id": 47127,
+   "reasoning": "(a) About 10 days remain until the 11 December 2026 close is known (today is 1 December).\n\n(b) Status quo: the IPO has not yet listed, and the GMP is a roughly flat \u20b91\u20132 (+1% to +1.4%). If nothing changed, the stock would list at about \u20b9112\u2013113. Two sessions later it would be close to \u20b9111, with a slight lean above or below depending on how the listing goes.\n\n(c) No scenario: subscription is weak, especially from QIBs and retail investors. The GMP keeps sliding to zero or below. The stock lists flat or at a discount and drifts below \u20b9111. Alternatively, it lists slightly higher and then sells off as allottees book profits and the market weakens. Post-listing retention is poor, and the median gain falls to negative by late observation. Weak small-cap sentiment would add to this.\n\n(d) Yes scenario: strong subscription, especially from QIBs and NIIs, which lifts the GMP in the final bidding days. The stock lists at \u20b9115\u2013125. FirstCry backing and a leading contract-manufacturer position support demand, and the shares hold above \u20b9111 through 11 December. Even a modest listing premium of 5% or more would probably leave it above \u20b9111 two days later.\n\nRationale: the threshold sits at the upper band, so this is essentially asking whether the stock holds a listing gain two sessions in. The GMP of \u20b91\u20132 is weak and has been falling from \u20b97, which signals a muted debut. Still, GMP often rises or falls with subscription. Mainboard IPOs in 2026 have listed at a premium roughly 68\u201370% of the time, but a flat GMP suggests this one is in the marginal group. Market makers and stabilization (the greenshoe) often support prices near the issue price, but the support is typically at the issue price, which may be set at \u20b9111 or lower. The stock also needs to close strictly above \u20b9111, and a close at or below \u20b9111 resolves NO.\n\nListing at around \u20b9112\u2013113 with volatility of about 5% per day gives a probability near 50%, and the downward drift after listing tilts it slightly lower. Uncertainty about subscription pushes the estimate up or down, but the center is about 45\u201348%.\n\nProbability: 46%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.49,
+   "question_id": 47127,
+   "reasoning": "(a) Time left: about 10 days, from 1 Dec to the 11 Dec 2026 close. Bidding runs 2\u20134 Dec and listing is 9 Dec.\n\n(b) Status quo: there is no trading price yet. The implied listing price is about \u20b9112\u2013113 from a GMP of \u20b91\u20132, so the stock sits right at the threshold. The GMP has also been drifting down, from \u20b97 to \u20b91\u20132. If nothing changed, the stock would list roughly flat to slightly above \u20b9111 and then drift. That makes the outcome close to a coin flip, with a slight lean to NO because of post-listing fade.\n\n(c) NO scenario: Subscription is lukewarm, especially in the QIB and NII categories, and the GMP falls to zero. The stock lists near \u20b9108\u2013112 and drifts lower over two sessions as flippers sell. Weak small-cap sentiment, a high valuation (33\u201348x P/E), margin compression and customer concentration all add to that pressure. JM Financial's price stabilisation is limited, so the stock closes at or below \u20b9111.\n\n(d) YES scenario: Strong QIB demand and an oversubscribed retail book lift the GMP back to \u20b95\u201310. The stock lists at \u20b9115\u2013120 and holds above \u20b9111 through 11 Dec. The FirstCry backing and strong revenue growth support this, and 2026 mainboard listings have mostly been at a premium (about 68\u201370%).\n\nWeighing the two: the threshold equals the top of the band, and the GMP implies only about +1\u20132% at listing. The standard deviation of a two-day move is roughly 8\u201310%, and the GMP is a weak signal. Listing gains in 2026 have averaged well above the GMP-implied level, and the GMP often rises during bidding, but the downward trend is a negative. Stocks listing near \u20b9112 have about a 50% chance of closing above \u20b9111 two days later. Small-cap fade and the possibility of a lower final issue price both lean slightly toward NO. Because the final price band is likely to be set at \u20b9111 and 2026 listings skew positive, I estimate about 50%.\n\nProbability: 49%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.41,
+   "question_id": 47127,
+   "reasoning": "**(a) Time left:** About 10 days. The outcome is known at the NSE close on Friday, 11 December 2026, the second full session after the scheduled 9 December listing.\n\n**(b) Status quo:** The grey market premium is about \u20b91\u20132, which implies a listing near \u20b9112\u2013113. That is barely above the \u20b9111 threshold. If nothing changes, the stock trades in a narrow band around \u20b9111\u2013113. This leans very slightly toward YES, but within noise.\n\n**(c) NO scenario:** The GMP keeps sliding from \u20b97 toward zero or below. Subscription is moderate, with weak non-institutional demand. The stock lists flat to slightly negative, around \u20b9108\u2013111. Then valuation concerns weigh on it over the next two sessions: about 34x FY26 profit, rising to roughly 48x on annualised June-quarter profit, alongside shrinking margins and heavy customer concentration. Allottees selling pushes the 11 December close below \u20b9111. Separately, if the issue is priced below the upper band, that signals weak demand and makes clearing \u20b9111 harder.\n\n**(d) YES scenario:** The anchor book is strong and QIBs subscribe heavily, and the FirstCry backing and market leadership in contract diaper manufacturing attract institutional buying. The GMP rebounds to \u20b95\u201310. The stock lists at about \u20b9115\u2013120 and holds above \u20b9111 through Friday, helped by a firm small-cap market.\n\n**Rationale:**\n- **Base rates favour a premium listing.** About 69% of 2026 mainboard IPOs listed above issue price, with an average gain of about 14%.\n- **This issue's signals are weaker than that base.** The GMP has decayed from \u20b97 to \u20b91\u20132, which typically indicates soft demand.\n- **Flat-GMP debuts tend to drift.** IPOs with near-flat GMP often list flat or slightly negative and then drift lower in the first sessions as allottees exit.\n- **The threshold sits at the expected listing price.** Two-day volatility of roughly \u00b15\u20138% makes the outcome close to a coin flip, with a modest downward bias.\n- **Sentiment is cautious.** Advisory views are \"wait and watch\" or neutral, and the valuation is rich.\n\nWeighting the status quo, which is a roughly flat price with a slight negative drift, I put the probability a bit below even.\n\nProbability: 41%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Swara Baby Products (NSE: SWARA): pre-listing rundown for the 11 Dec 2026 close above \u20b9111**\n\n**Current state (as of 1 Dec 2026)**\n- The IPO has not opened yet. As of 30 November 2026, the Swara Baby Products IPO has not opened for public subscription. Subscription data is not available, and I found no day-1 figures.\n- Price band is \u20b9105\u2013\u20b9111. The issue is a book-built mainboard public issue of up to \u20b9800 crore. The final issue price is not yet set. The fixed \u20b9111 threshold stays regardless.\n- Grey market signals conflict. One source reports a GMP of \u20b93 as of 27 Nov, which implies about \u20b9114. Another says no recorded Grey Market Premium (GMP) quote is currently available. A third lists an unlisted price of \u20b9112.5 (+1.4%). GMP is unofficial and I would not treat it as a reliable indicator.\n- The company profile: according to the TKC Report, it was India's largest contract manufacturer of baby and adult diapers by value in FY2025, with market shares of 37% and 36%, respectively. One source puts the post-issue valuation at the upper band at \u20b93,211.56 crore. Its P/E is quoted as 48.35 post-IPO in one source, and sources differ on the exact issue size.\n\n**Scheduled events before the close**\n- Bidding: 2\u20134 Dec 2026. Anchor bidding was set for 1 Dec.\n- Allotment: 7 Dec 2026. Refunds and share credit: about 8 Dec.\n- Listing: lists on 9 December 2026 on NSE; trading starts at 10:00 am IST after the pre-open session. The listing price is set in the pre-open session.\n- Target date: 11 Dec 2026 (a Friday), which is the second trading session after listing. I did not verify the NSE holiday calendar for that week, so the resolution rules' fallback (next NSE session, then BSE) may apply if it is closed.\n\n**Base rates**\n- Mainboard listings in 2026 have mostly listed at a premium. One tally shows Mainboard IPOs averaged a 13.56% gain and 68.52% listing above issue price. Another, as of 10 Nov, reports that mainboard issues had a higher premium-listing rate of 69.6%.\n- Recent momentum is strong. Twelve of the last 13 mainboard IPOs opened above their issue price. The \u20b9500\u20131,000 crore band, closest to this issue's size, had a median listing gain of 15.63% in one dataset.\n- Not all listings succeed. Of 46 large 2026 mainboard IPOs, 14 IPOs opened below issue price; 10 of them have since climbed above it.\n- I found no data on how stocks trade in the first two sessions after listing, so the base rate for the 11 Dec close specifically is unknown to me.\n\n**How it resolves if nothing changes**\n- The stock lists on NSE on 9 Dec. The question resolves on the official NSE close for 11 Dec. YES if the close is above \u20b9111.00; NO if it is \u20b9111.00 or below. If there is no NSE close that day, the BSE close is used.\n- The question is annulled only if the shares fail to list on either exchange by 11 Dec. The schedule currently shows listing on 9 Dec. The main risk is a postponed listing or a withdrawn issue, and I found no reports of either.\n\n**Gaps I could not fill**\n- Subscription levels, final issue price, and a reliable current GMP.\n- Any post-listing price data (none exists yet).\n- Confirmation of the NSE trading calendar for 9\u201311 Dec 2026.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Not yet decided.** Nothing has listed, so no NSE or BSE close exists. Bidding is still scheduled for 2\u20134 Dec.\n\n**1. Base rate (partial).** I could not find a 2026 count of how often a new listing was above its issue price two sessions later, so I cannot give that rate. The older evidence points toward fading. A study of 92 Indian IPOs from 2002\u20132006 found underpricing of 46.55 per cent on the listing day, but investors who bought on the listing day earned negative returns up to 12 months. A separate NSE-listings study found a small fall in the IPO returns after the third trading day. Both are old, and neither covers the exact 9\u201311 Dec window.\n\n**2. Primary source and calendar.** The NSE quote page for SWARA does not exist yet, and I could not reach NSE directly. I did not verify the 9 Dec listing date. Dates from other sites: the issue opens from 02-12-2026 to 04-12-2026. The NSE holiday lists I found show no closure between 9 and 11 Dec. The only December closure is Christmas on Friday, 25 December 2026. So the BSE fallback is unlikely to be needed. Some sources differ on the holiday count, but none list a closure in that week.\n\n**3. Strongest evidence against YES.**\n- Valuation: at \u20b9111, the post-issue market capitalisation implies 33.6 times FY26 PAT. Using annualised June-quarter PAT as a sensitivity check, the multiple rises to about 48.3 times.\n- Margins: EBITDA margin declined to 12.69% in Q1 FY27 from 15.90% in FY26, while PAT margin fell to 5.14% from 8.21%.\n- Concentration: the top 10 customers generating 80.31% of revenue from operations in Fiscal 2026, including 22.64% from corporate promoter Brainbees Solutions Limited.\n- Advisory views are cautious. Chanakya's view is \"Wait and Watch\", given the upper-band valuation and softer June-quarter margins. Another review calls the IPO neutral.\n- Threshold: the \u20b9111 bar is the top of the band. If the final price is set at \u20b9105, a close above \u20b9111 requires a gain of about 5.7% from issue, on top of any listing move.\n\n**Could not find:** a 2026 two-session post-listing base rate, NSE's own listing notice, and any subscription or GMP data after 30 Nov.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-01T03:55:36.791174+00:00",
+ "scheduled_resolution_time": "2026-12-11T14:30:00+00:00",
+ "status": "forecast",
+ "title": "Will Swara Baby Products close above \u20b9111 per share on the NSE on December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46869"
+}

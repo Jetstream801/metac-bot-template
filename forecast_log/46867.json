@@ -1,0 +1,538 @@
+{
+ "accessed_at": "2026-12-01T03:55:04.460231+00:00",
+ "close_time": "2026-12-01T06:45:56+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.130624,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001126,
+   "in": 3758,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012822,
+   "in": 3076,
+   "out": 667,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02973,
+   "in": 8010,
+   "out": 1371,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024099,
+   "in": 29672,
+   "out": 2263,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024783,
+   "in": 24907,
+   "out": 4584,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03698,
+   "in": 4005,
+   "out": 1048,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001084,
+   "in": 2306,
+   "out": 1706,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T06:45:56+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T03:56:43.428002+00:00",
+ "num_forecasters": 137,
+ "open_time": "2026-12-01T03:45:56+00:00",
+ "post_id": 46867,
+ "prediction": {
+  "cdf_size": 12,
+  "declared_percentiles": [
+   {
+    "percentile": 0.014173333333333335,
+    "value": -0.45
+   },
+   {
+    "percentile": 0.028255757566666668,
+    "value": -0.35
+   },
+   {
+    "percentile": 0.062098181800000006,
+    "value": -0.25
+   },
+   {
+    "percentile": 0.12558060603333335,
+    "value": -0.15000000000000002
+   },
+   {
+    "percentile": 0.23516969693333334,
+    "value": -0.04999999999999999
+   },
+   {
+    "percentile": 0.38757212116666667,
+    "value": 0.04999999999999999
+   },
+   {
+    "percentile": 0.5729078788333334,
+    "value": 0.14999999999999997
+   },
+   {
+    "percentile": 0.7450703030666667,
+    "value": 0.25000000000000006
+   },
+   {
+    "percentile": 0.8612460606333334,
+    "value": 0.35000000000000003
+   },
+   {
+    "percentile": 0.9313151515333332,
+    "value": 0.4500000000000001
+   },
+   {
+    "percentile": 0.9651575757666667,
+    "value": 0.55
+   },
+   {
+    "percentile": 0.9858266666666666,
+    "value": 0.6500000000000001
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.45,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 0.65,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.015003,
+  0.029826,
+  0.064171,
+  0.127801,
+  0.236984,
+  0.388467,
+  0.572488,
+  0.743493,
+  0.859184,
+  0.929321,
+  0.963667,
+  0.984997
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47125,
+ "rationales": [
+  {
+   "cdf": [
+    0.01088,
+    0.021669,
+    0.052218,
+    0.112407,
+    0.221996,
+    0.380985,
+    0.579495,
+    0.758244,
+    0.867833,
+    0.937902,
+    0.968451,
+    0.98912
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": -0.45
+     },
+     {
+      "percentile": 0.02,
+      "value": -0.35
+     },
+     {
+      "percentile": 0.05,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.11,
+      "value": -0.14999999999999997
+     },
+     {
+      "percentile": 0.22,
+      "value": -0.04999999999999999
+     },
+     {
+      "percentile": 0.38,
+      "value": 0.04999999999999999
+     },
+     {
+      "percentile": 0.5800000000000001,
+      "value": 0.15000000000000008
+     },
+     {
+      "percentile": 0.76,
+      "value": 0.25000000000000006
+     },
+     {
+      "percentile": 0.87,
+      "value": 0.35000000000000003
+     },
+     {
+      "percentile": 0.94,
+      "value": 0.45
+     },
+     {
+      "percentile": 0.97,
+      "value": 0.55
+     },
+     {
+      "percentile": 0.99,
+      "value": 0.6500000000000001
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.65,
+    "zero_point": null
+   },
+   "question_id": 47125,
+   "reasoning": "(a) About 10 days until the release on 11 December 2026.\n\n(b) If nothing changed, the outcome would be about 0.0% to 0.2%. September was 0.2%, and the trend is positive.\n\n(c) If the current trend continued, October would be about 0.1% to 0.2%. Q3 growth was strong, and the PMI is at 52.3, which is consistent with about 0.6% quarterly growth. After a 0.7% Q3, a monthly rise of 0.1% to 0.2% in October would be typical, but some mean reversion is plausible.\n\n(d) Experts and markets: I found no confirmed consensus. Trading Economics lists 0.2%, but it is unconfirmed. The likely consensus is around 0.1%. Cr\u00e9dit Agricole expects Q4 at 0.1%, and the OBR expects slower growth.\n\n(e) Low scenario: the energy shock and the rate hike drag on services, and production and construction fall after September's rise. A payback after the strong summer would give -0.2% to -0.3%.\n\n(f) High scenario: strong services, a rebound in production and a pickup in construction would give 0.5% or more.\n\nThe 2025 first estimates were often negative, which shows monthly volatility. The 2026 pattern has been more positive. My distribution is centred around 0.1%, with a standard deviation of about 0.25.\n\nOutcome below -0.4: 1%\nOutcome -0.4: 1%\nOutcome -0.3: 3%\nOutcome -0.2: 6%\nOutcome -0.1: 11%\nOutcome 0: 16%\nOutcome 0.1: 20%\nOutcome 0.2: 18%\nOutcome 0.3: 11%\nOutcome 0.4: 7%\nOutcome 0.5: 3%\nOutcome 0.6: 2%\nOutcome above 0.6: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.021669,
+    0.052218,
+    0.112407,
+    0.221996,
+    0.390865,
+    0.589375,
+    0.768124,
+    0.877713,
+    0.937902,
+    0.968451,
+    0.98912
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": -0.45
+     },
+     {
+      "percentile": 0.02,
+      "value": -0.35
+     },
+     {
+      "percentile": 0.05,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.11,
+      "value": -0.14999999999999997
+     },
+     {
+      "percentile": 0.22,
+      "value": -0.04999999999999999
+     },
+     {
+      "percentile": 0.39,
+      "value": 0.04999999999999999
+     },
+     {
+      "percentile": 0.5900000000000001,
+      "value": 0.15000000000000008
+     },
+     {
+      "percentile": 0.77,
+      "value": 0.25000000000000006
+     },
+     {
+      "percentile": 0.88,
+      "value": 0.35000000000000003
+     },
+     {
+      "percentile": 0.94,
+      "value": 0.45
+     },
+     {
+      "percentile": 0.97,
+      "value": 0.55
+     },
+     {
+      "percentile": 0.99,
+      "value": 0.6500000000000001
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.65,
+    "zero_point": null
+   },
+   "question_id": 47125,
+   "reasoning": "(a) About 10 days remain until the release on 11 December 2026.\n\n(b) If nothing changed, October would look like September, at +0.2%. A flat 0.0% is also plausible.\n\n(c) Recent monthly prints are 0.4, 0.0 and 0.2, and Q3 grew 0.7%. After that much strength, some mean reversion is likely, and monthly growth should drift back toward a trend of about 0.1\u20130.2%. The PMI at 52.3 points to continued modest growth. Q4 quarterly growth of around 0.1\u20130.6% implies monthly prints of roughly 0.0\u20130.2%.\n\n(d) Experts and markets: I found no confirmed consensus. A Trading Economics entry shows 0.2%, but it may not be a forecast. A typical consensus would be 0.1% or 0.2%. The Q4 slowdown views (Cr\u00e9dit Agricole has Q4 at 0.1%) favour about 0.1%. Rates have risen, and the energy shock is a drag.\n\n(e) Low scenario: a payback in services or production, such as a fall in North Sea output, or weakness in retail and construction, gives -0.3% or lower. Energy shock effects and the rate hike could also weigh on activity.\n\n(f) High scenario: strong services and a rebound in production give +0.5% or more.\n\nThe central estimate is about 0.1%, with a standard deviation of about 0.25 for first prints. Probabilities sit mostly on 0.0 to 0.2, with wide tails.\n\nOutcome below -0.4: 1%\nOutcome -0.4: 1%\nOutcome -0.3: 3%\nOutcome -0.2: 6%\nOutcome -0.1: 11%\nOutcome 0: 17%\nOutcome 0.1: 20%\nOutcome 0.2: 18%\nOutcome 0.3: 11%\nOutcome 0.4: 6%\nOutcome 0.5: 3%\nOutcome 0.6: 2%\nOutcome above 0.6: 1%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.021669,
+    0.052218,
+    0.122287,
+    0.241756,
+    0.400745,
+    0.589375,
+    0.758244,
+    0.867833,
+    0.937902,
+    0.968451,
+    0.98912
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.009999999999999998,
+      "value": -0.45
+     },
+     {
+      "percentile": 0.019999999999999997,
+      "value": -0.35
+     },
+     {
+      "percentile": 0.04999999999999999,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.11999999999999998,
+      "value": -0.14999999999999997
+     },
+     {
+      "percentile": 0.23999999999999994,
+      "value": -0.04999999999999999
+     },
+     {
+      "percentile": 0.3999999999999999,
+      "value": 0.04999999999999999
+     },
+     {
+      "percentile": 0.5899999999999999,
+      "value": 0.15000000000000008
+     },
+     {
+      "percentile": 0.7599999999999998,
+      "value": 0.25000000000000006
+     },
+     {
+      "percentile": 0.8699999999999998,
+      "value": 0.35000000000000003
+     },
+     {
+      "percentile": 0.9399999999999997,
+      "value": 0.45
+     },
+     {
+      "percentile": 0.9699999999999998,
+      "value": 0.55
+     },
+     {
+      "percentile": 0.9899999999999998,
+      "value": 0.6500000000000001
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.65,
+    "zero_point": null
+   },
+   "question_id": 47125,
+   "reasoning": "(a) The outcome becomes known on 11 December 2026, 10 days after today (1 December).\n\n(b) If nothing changed, the answer would be around 0.0% to 0.2%. September was +0.2%, and the Trading Economics entry shows 0.2%, but I can't confirm it is a forecast.\n\n(c) If the current trend continued, October would come in at about +0.1% to +0.2%. The three-month trend is strong at 0.7% for Q3, but monthly growth has been uneven (0.4, 0.0, 0.2). The PMI at 52.3 to 52.9 suggests modest growth.\n\n(d) Experts and markets:\n- There is no confirmed consensus for October.\n- The PMI is consistent with about 0.6% quarterly growth.\n- Cr\u00e9dit Agricole sees Q4 at 0.1% (unverified), and the OBR expects a slowdown.\n- A typical consensus would probably be around 0.1%, given payback after a strong Q3 and the energy shock.\n- The rate hike and energy prices are a drag.\n\n(e) Low scenario: a payback month with a production fall (for example, a drop in energy-sensitive manufacturing or oil and gas output), weak services and a construction reversal. That gives -0.2% to -0.3%. In 2025 the first estimates were negative about 45% of the time.\n\n(f) High scenario: services surge, for example through strong retail, health or IT output and a production rebound, giving +0.4% to +0.5%.\n\nMy central estimate is about 0.1%, with a standard deviation of roughly 0.25 around it. Mean reversion after a strong Q3 and the weaker H2 outlook argue for a slightly lower central estimate than 0.2%. Monthly first prints have an SD of about 0.25 to 0.3.\n\nOutcome below -0.4: 1%\nOutcome -0.4: 1%\nOutcome -0.3: 3%\nOutcome -0.2: 7%\nOutcome -0.1: 12%\nOutcome 0: 16%\nOutcome 0.1: 19%\nOutcome 0.2: 17%\nOutcome 0.3: 11%\nOutcome 0.4: 7%\nOutcome 0.5: 3%\nOutcome 0.6: 2%\nOutcome above 0.6: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.02076,
+    0.041429,
+    0.081858,
+    0.142047,
+    0.241756,
+    0.380985,
+    0.549855,
+    0.718724,
+    0.848073,
+    0.918142,
+    0.958571,
+    0.97924
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.019999999999999997,
+      "value": -0.45
+     },
+     {
+      "percentile": 0.039999999999999994,
+      "value": -0.35
+     },
+     {
+      "percentile": 0.07999999999999999,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.13999999999999996,
+      "value": -0.14999999999999997
+     },
+     {
+      "percentile": 0.23999999999999994,
+      "value": -0.04999999999999999
+     },
+     {
+      "percentile": 0.3799999999999999,
+      "value": 0.04999999999999999
+     },
+     {
+      "percentile": 0.5499999999999998,
+      "value": 0.15000000000000008
+     },
+     {
+      "percentile": 0.7199999999999998,
+      "value": 0.25000000000000006
+     },
+     {
+      "percentile": 0.8499999999999998,
+      "value": 0.35000000000000003
+     },
+     {
+      "percentile": 0.9199999999999997,
+      "value": 0.45
+     },
+     {
+      "percentile": 0.9599999999999997,
+      "value": 0.55
+     },
+     {
+      "percentile": 0.9799999999999998,
+      "value": 0.6500000000000001
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 0.65,
+    "zero_point": null
+   },
+   "question_id": 47125,
+   "reasoning": "**(a) Time left:** The ONS publishes the October 2026 estimate on 11 December 2026 at 07:00, about 10 days from now.\n\n**(b) If nothing changed:** The latest monthly print was +0.2% (September). A naive carry-forward gives 0.2%.\n\n**(c) If the current trend continued:**\n- The three-month average is about 0.2% a month (July 0.4, August 0.0, September 0.2).\n- The October PMI of 52.9 is consistent with Q4 growth of roughly 0.5\u20130.6%. That implies monthly growth of about 0.1\u20130.2%.\n- So the trend points to 0.1\u20130.2%.\n\n**(d) Experts and markets:**\n- There is no confirmed consensus for October.\n- Trading Economics shows 0.2%, but that is unconfirmed.\n- Some forecasters expect Q4 to slow (Cr\u00e9dit Agricole has Q4 at 0.1%). The OBR expects higher energy prices to weigh on demand in the second half of the year.\n- The Bank of England's rate hike and the energy shock argue for some mean reversion after a strong Q3.\n- Monthly first estimates are noisy. In 2025, five of 11 first estimates were negative, so the standard deviation is about 0.25\u20130.3 percentage points.\n\n**(e) Low scenario:** October payback after September's construction and production gains, plus energy-intensive manufacturing cutbacks and weaker consumer services as energy bills bite. This would give \u22120.2% to \u22120.4%.\n\n**(f) High scenario:** Strong services output (health, IT, a retail rebound) plus a production bounce. With PMI near 53, this could give +0.4% to +0.6%.\n\nMy central estimate is about 0.1\u20130.2%, with a wide spread to reflect how volatile monthly first estimates are.\n\nOutcome below -0.4: 2%\nOutcome -0.4: 2%\nOutcome -0.3: 4%\nOutcome -0.2: 6%\nOutcome -0.1: 10%\nOutcome 0: 14%\nOutcome 0.1: 17%\nOutcome 0.2: 17%\nOutcome 0.3: 13%\nOutcome 0.4: 7%\nOutcome 0.5: 4%\nOutcome 0.6: 2%\nOutcome above 0.6: 2%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: ONS first estimate of UK month-on-month GDP growth for October 2026**\n\n**Current state (as of 1 Dec 2026)**\n\n- **Latest release:** The September 2026 monthly estimate came out on 12 November 2026. Monthly real GDP rose 0.2% in September, after August was revised down to no growth (from an earlier 0.1%). July stayed at 0.4%. Monthly real GDP is estimated to have grown by 0.2% in September 2026, following no growth in August 2026 (revised down from a 0.1% growth in our previous publication), and an unrevised growth of 0.4% in July 2026.\n- **Market reaction:** The September figure beat expectations. UK September monthly GDP +0.2% vs 0.0% m/m expected, with August revised to 0.0%.\n- **Year-on-year and quarterly:** Compared with the same month a year ago, GDP is estimated to be 2.1% higher in September 2026. For the three months to September, Real gross domestic product (GDP) grew by 0.7%, following a growth of 0.6% in the three months to August 2026.\n- **Recent pattern of first estimates:** July 0.4%, August first estimated at 0.1% then revised to 0.0%, September 0.2%. Earlier months were not checked.\n- **Official forecasts:** The OBR's October 2026 outlook expects real GDP growth of around 1\u00bc per cent this year and slows from around 1\u00bc per cent in 2026 to 1 per cent in 2027. Cr\u00e9dit Agricole's October scenario still expect a slowdown in Q4 2026, with its quarterly GDP path showing Q4 at 0.1%. These are annual or quarterly views, not October monthly forecasts.\n- **Consensus for October:** I did not find a specific economists' consensus for the October monthly figure. A Trading Economics calendar entry lists an October GDP MoM value of 0.2% for the 11 December release, but the page does not clearly label it as a forecast, so treat it as unconfirmed.\n\n**Scheduled before the question closes**\n\n- **Release date:** The ONS release for October 2026 is listed for 11 December 2026 at 7:00am. Trading Economics shows the same date and time. I did not find a postponement notice.\n- **Release cadence:** The ONS previous-releases page shows June data on 13 August, July on 11 September, August on 15 October, and September on 12 November. This points to the October release on 11 December, consistent with the question.\n- **Other data:** I did not check the October indicators (such as the monthly services or production surveys that feed into the estimate) or any other releases due before 11 December.\n\n**Base rates and revisions**\n\n- I did not find a historical distribution of ONS first estimates. From the recent releases above, first estimates have ranged roughly from 0.0% to 0.4%, and the most recent month was revised down, which suggests a downward revision bias is possible.\n- Revisions matter for the question's rules only in that the first published October figure is what counts. The ONS publishes revision triangles, but I did not retrieve their contents.\n\n**How the question resolves if nothing changes**\n\n- The ONS publishes the October 2026 monthly estimate on 11 December 2026 at 7:00am. The headline figure in the \"Main points\" section becomes the answer, rounded to one decimal place as usual.\n- If the bulletin says \"flat\", \"unchanged\", or \"no growth\", the answer is 0.0.\n- If the release is postponed, the question resolves on the first publication of the October figure, whenever that happens.\n\n**Gaps I could not fill**\n\n- No consensus forecast specifically for October 2026 monthly GDP.\n- No historical first-estimate distribution to form a base rate.\n- No October-specific indicators checked.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Caveat:** My searches did not retrieve any 2026 ONS monthly bulletin. The September 2026 figures below are the first rundown's, unverified by me.\n\n**1. Base rate (my count, 2025 first estimates)**\nI could find 11 first estimates for 2025 months. Six were positive: February 2025 at 0.5% (per the February bulletin), March at 0.2% (later revised up to 0.4%), June at 0.4% (June 2025 estimate), August at 0.1% (August 2025 estimate), November at 0.3% (November 2025 estimate), and December at 0.1% (December 2025 estimate). Five were negative: April (an unrevised fall of 0.3%), May (-0.1%), July (a fall of 0.1%), September (fallen by 0.1%), and October (-0.1%). None was exactly 0.0. The rundown's \"0.0 to 0.4\" range therefore understates how often first estimates were negative. I found no 2024 or 2026 first-estimate history, so this is a short sample.\n\n**Revisions:** The direction is mixed, not clearly downward. September 2025 was revised up from an initial fall of 0.1% to growth of 0.1%, while November 2025 was revised down from 0.3% to 0.2%. The rundown's downward-bias point is weakly supported.\n\n**2. Primary source**\nThe October 2026 bulletin is not yet published. The most recent ONS monthly bulletin I retrieved is December 2025, so the September 2026 figure of 0.2% is unconfirmed by me. I did not check the ONS release calendar for a postponement notice.\n\n**3. Strongest evidence against the rundown's implied ~0.2%**\n- The OBR's October 2026 outlook says it expects higher energy prices to weigh on aggregate demand more than supply in the second half of this year, which argues for weaker H2 momentum.\n- The OBR also expects real GDP growth to slow from around 1\u00bc per cent in 2026 to 1 per cent in 2027. That is annual, so it is weak evidence for a single month.\n- The \"0.2%\" for October on Trading Economics is unconfirmed, and I found no October consensus. The Cr\u00e9dit Agricole Q4 0.1% figure is from the rundown and I could not verify it.\n\n**Already decided?** No. The release is 10 days away and nothing I found shows the outcome is settled. Note that the OBR's forecast does not incorporate the stronger-than-expected GDP growth for July and August, which shows recent monthly data have surprised upward.\n\n**Could not find:** 2026 ONS bulletins, a consensus for October monthly GDP, October-specific indicators (services, production, construction surveys), and any 2024 or 2026 first-estimate history.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T03:56:09.341644+00:00",
+ "scheduled_resolution_time": "2026-12-11T09:00:00+00:00",
+ "status": "forecast",
+ "title": "What will the ONS's first estimate of month-on-month UK GDP growth be for October 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46867"
+}
