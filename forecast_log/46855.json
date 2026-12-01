@@ -1,0 +1,2662 @@
+{
+ "accessed_at": "2026-12-01T01:37:02.772598+00:00",
+ "close_time": "2026-12-01T04:29:46+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.223707,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.08094,
+   "in": 9910,
+   "out": 2065,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001175,
+   "in": 4247,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013234,
+   "in": 3912,
+   "out": 541,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.03299,
+   "in": 9910,
+   "out": 1317,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.00394,
+   "in": 27446,
+   "out": 2388,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025843,
+   "in": 34823,
+   "out": 4721,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024988,
+   "in": 25311,
+   "out": 4914,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03972,
+   "in": 4955,
+   "out": 995,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000877,
+   "in": 2723,
+   "out": 1209,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T04:29:46+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T01:38:22.727240+00:00",
+ "num_forecasters": 184,
+ "open_time": "2026-12-01T01:29:46+00:00",
+ "post_id": 46855,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 1.0
+   },
+   {
+    "percentile": 0.051888669,
+    "value": 1.035
+   },
+   {
+    "percentile": 0.05337733795999999,
+    "value": 1.07
+   },
+   {
+    "percentile": 0.054866006960000005,
+    "value": 1.105
+   },
+   {
+    "percentile": 0.05635467594,
+    "value": 1.1400000000000001
+   },
+   {
+    "percentile": 0.05784334492,
+    "value": 1.175
+   },
+   {
+    "percentile": 0.05933201392,
+    "value": 1.21
+   },
+   {
+    "percentile": 0.0608206829,
+    "value": 1.245
+   },
+   {
+    "percentile": 0.062309351879999995,
+    "value": 1.28
+   },
+   {
+    "percentile": 0.06379802086,
+    "value": 1.315
+   },
+   {
+    "percentile": 0.06528668986,
+    "value": 1.35
+   },
+   {
+    "percentile": 0.06677535884,
+    "value": 1.385
+   },
+   {
+    "percentile": 0.06826402782,
+    "value": 1.42
+   },
+   {
+    "percentile": 0.06975269682,
+    "value": 1.455
+   },
+   {
+    "percentile": 0.0712413658,
+    "value": 1.49
+   },
+   {
+    "percentile": 0.07273003478,
+    "value": 1.525
+   },
+   {
+    "percentile": 0.07421870377999999,
+    "value": 1.56
+   },
+   {
+    "percentile": 0.07570737273999999,
+    "value": 1.5950000000000002
+   },
+   {
+    "percentile": 0.07719604174000001,
+    "value": 1.63
+   },
+   {
+    "percentile": 0.07868471074000001,
+    "value": 1.665
+   },
+   {
+    "percentile": 0.0801733797,
+    "value": 1.7000000000000002
+   },
+   {
+    "percentile": 0.0816620487,
+    "value": 1.7349999999999999
+   },
+   {
+    "percentile": 0.08315071768,
+    "value": 1.77
+   },
+   {
+    "percentile": 0.08463938666,
+    "value": 1.8050000000000002
+   },
+   {
+    "percentile": 0.08612805566,
+    "value": 1.8399999999999999
+   },
+   {
+    "percentile": 0.08761672463999999,
+    "value": 1.875
+   },
+   {
+    "percentile": 0.08910539362,
+    "value": 1.9100000000000001
+   },
+   {
+    "percentile": 0.09059406260000001,
+    "value": 1.945
+   },
+   {
+    "percentile": 0.0920827316,
+    "value": 1.98
+   },
+   {
+    "percentile": 0.09357140057999999,
+    "value": 2.0149999999999997
+   },
+   {
+    "percentile": 0.09506006955999999,
+    "value": 2.05
+   },
+   {
+    "percentile": 0.09898580522,
+    "value": 2.085
+   },
+   {
+    "percentile": 0.10291154085999998,
+    "value": 2.12
+   },
+   {
+    "percentile": 0.10716024592,
+    "value": 2.1550000000000002
+   },
+   {
+    "percentile": 0.1133467674,
+    "value": 2.1900000000000004
+   },
+   {
+    "percentile": 0.11953328887999999,
+    "value": 2.2249999999999996
+   },
+   {
+    "percentile": 0.12629943704,
+    "value": 2.26
+   },
+   {
+    "percentile": 0.13451465186000003,
+    "value": 2.295
+   },
+   {
+    "percentile": 0.14681866668000002,
+    "value": 2.33
+   },
+   {
+    "percentile": 0.15980414816000002,
+    "value": 2.365
+   },
+   {
+    "percentile": 0.17278962962000002,
+    "value": 2.4000000000000004
+   },
+   {
+    "percentile": 0.18623733333999998,
+    "value": 2.4349999999999996
+   },
+   {
+    "percentile": 0.20030133334000003,
+    "value": 2.4699999999999998
+   },
+   {
+    "percentile": 0.21436533332000002,
+    "value": 2.505
+   },
+   {
+    "percentile": 0.22842933333999998,
+    "value": 2.54
+   },
+   {
+    "percentile": 0.2431443411,
+    "value": 2.575
+   },
+   {
+    "percentile": 0.2587784186,
+    "value": 2.6100000000000003
+   },
+   {
+    "percentile": 0.2760591628,
+    "value": 2.645
+   },
+   {
+    "percentile": 0.29333990698,
+    "value": 2.6799999999999997
+   },
+   {
+    "percentile": 0.31083236544,
+    "value": 2.715
+   },
+   {
+    "percentile": 0.32860710961999995,
+    "value": 2.75
+   },
+   {
+    "percentile": 0.34638185382,
+    "value": 2.785
+   },
+   {
+    "percentile": 0.36489945514,
+    "value": 2.8200000000000003
+   },
+   {
+    "percentile": 0.38397419932,
+    "value": 2.855
+   },
+   {
+    "percentile": 0.40304894352,
+    "value": 2.89
+   },
+   {
+    "percentile": 0.42212368769999997,
+    "value": 2.9250000000000003
+   },
+   {
+    "percentile": 0.44119843188,
+    "value": 2.96
+   },
+   {
+    "percentile": 0.46049673358,
+    "value": 2.995
+   },
+   {
+    "percentile": 0.48051654054000004,
+    "value": 3.03
+   },
+   {
+    "percentile": 0.50009880464,
+    "value": 3.065
+   },
+   {
+    "percentile": 0.51806263064,
+    "value": 3.1
+   },
+   {
+    "percentile": 0.5353207423599999,
+    "value": 3.135
+   },
+   {
+    "percentile": 0.55257885406,
+    "value": 3.17
+   },
+   {
+    "percentile": 0.56983696578,
+    "value": 3.205
+   },
+   {
+    "percentile": 0.5870950775000001,
+    "value": 3.24
+   },
+   {
+    "percentile": 0.60435318918,
+    "value": 3.275
+   },
+   {
+    "percentile": 0.6216113008999999,
+    "value": 3.31
+   },
+   {
+    "percentile": 0.6388694126200001,
+    "value": 3.345
+   },
+   {
+    "percentile": 0.65384704414,
+    "value": 3.3800000000000003
+   },
+   {
+    "percentile": 0.66804041386,
+    "value": 3.415
+   },
+   {
+    "percentile": 0.68169487446,
+    "value": 3.4499999999999997
+   },
+   {
+    "percentile": 0.6953493350600001,
+    "value": 3.485
+   },
+   {
+    "percentile": 0.7082510337600001,
+    "value": 3.52
+   },
+   {
+    "percentile": 0.7204125166,
+    "value": 3.5549999999999997
+   },
+   {
+    "percentile": 0.73152013274,
+    "value": 3.59
+   },
+   {
+    "percentile": 0.74262774892,
+    "value": 3.625
+   },
+   {
+    "percentile": 0.7537353651,
+    "value": 3.66
+   },
+   {
+    "percentile": 0.7648429812399999,
+    "value": 3.6950000000000003
+   },
+   {
+    "percentile": 0.7759505974199999,
+    "value": 3.73
+   },
+   {
+    "percentile": 0.78705821356,
+    "value": 3.765
+   },
+   {
+    "percentile": 0.79816582974,
+    "value": 3.8000000000000003
+   },
+   {
+    "percentile": 0.8092734458799999,
+    "value": 3.835
+   },
+   {
+    "percentile": 0.81929953366,
+    "value": 3.8699999999999997
+   },
+   {
+    "percentile": 0.82814023268,
+    "value": 3.905
+   },
+   {
+    "percentile": 0.83473547718,
+    "value": 3.94
+   },
+   {
+    "percentile": 0.8404325398600001,
+    "value": 3.975
+   },
+   {
+    "percentile": 0.8453559186799999,
+    "value": 4.01
+   },
+   {
+    "percentile": 0.84924326974,
+    "value": 4.045
+   },
+   {
+    "percentile": 0.85313062082,
+    "value": 4.08
+   },
+   {
+    "percentile": 0.8570179718600001,
+    "value": 4.115
+   },
+   {
+    "percentile": 0.8609053229200001,
+    "value": 4.15
+   },
+   {
+    "percentile": 0.8647926739799999,
+    "value": 4.1850000000000005
+   },
+   {
+    "percentile": 0.8686800250400001,
+    "value": 4.220000000000001
+   },
+   {
+    "percentile": 0.8725673761199999,
+    "value": 4.255000000000001
+   },
+   {
+    "percentile": 0.87645472716,
+    "value": 4.29
+   },
+   {
+    "percentile": 0.88034207822,
+    "value": 4.324999999999999
+   },
+   {
+    "percentile": 0.8842294292999998,
+    "value": 4.359999999999999
+   },
+   {
+    "percentile": 0.8881167803400001,
+    "value": 4.395
+   },
+   {
+    "percentile": 0.89200413138,
+    "value": 4.43
+   },
+   {
+    "percentile": 0.8953943198600001,
+    "value": 4.465
+   },
+   {
+    "percentile": 0.8981216247999999,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.89863640856,
+    "value": 4.535
+   },
+   {
+    "percentile": 0.8991511923200001,
+    "value": 4.57
+   },
+   {
+    "percentile": 0.89966597606,
+    "value": 4.605
+   },
+   {
+    "percentile": 0.9001807598199999,
+    "value": 4.640000000000001
+   },
+   {
+    "percentile": 0.90069554356,
+    "value": 4.675000000000001
+   },
+   {
+    "percentile": 0.9012103273200001,
+    "value": 4.71
+   },
+   {
+    "percentile": 0.90172511106,
+    "value": 4.745
+   },
+   {
+    "percentile": 0.9022398948199999,
+    "value": 4.78
+   },
+   {
+    "percentile": 0.90275467858,
+    "value": 4.815
+   },
+   {
+    "percentile": 0.9032694623399999,
+    "value": 4.8500000000000005
+   },
+   {
+    "percentile": 0.9037842460799999,
+    "value": 4.885
+   },
+   {
+    "percentile": 0.90429902984,
+    "value": 4.92
+   },
+   {
+    "percentile": 0.9048138135799999,
+    "value": 4.955
+   },
+   {
+    "percentile": 0.9053285973399999,
+    "value": 4.99
+   },
+   {
+    "percentile": 0.9058433811000001,
+    "value": 5.0249999999999995
+   },
+   {
+    "percentile": 0.90635816484,
+    "value": 5.06
+   },
+   {
+    "percentile": 0.9068729486,
+    "value": 5.095
+   },
+   {
+    "percentile": 0.9073877323400001,
+    "value": 5.13
+   },
+   {
+    "percentile": 0.9079025161000001,
+    "value": 5.165
+   },
+   {
+    "percentile": 0.9084172998400002,
+    "value": 5.2
+   },
+   {
+    "percentile": 0.9089320836000001,
+    "value": 5.234999999999999
+   },
+   {
+    "percentile": 0.90944686734,
+    "value": 5.27
+   },
+   {
+    "percentile": 0.9099616510999999,
+    "value": 5.305
+   },
+   {
+    "percentile": 0.91047643484,
+    "value": 5.34
+   },
+   {
+    "percentile": 0.9109912186000001,
+    "value": 5.375
+   },
+   {
+    "percentile": 0.91150600236,
+    "value": 5.41
+   },
+   {
+    "percentile": 0.91202078612,
+    "value": 5.445
+   },
+   {
+    "percentile": 0.91253556986,
+    "value": 5.48
+   },
+   {
+    "percentile": 0.9130503536199999,
+    "value": 5.515000000000001
+   },
+   {
+    "percentile": 0.91356513738,
+    "value": 5.55
+   },
+   {
+    "percentile": 0.9140799211200001,
+    "value": 5.585
+   },
+   {
+    "percentile": 0.91459470488,
+    "value": 5.62
+   },
+   {
+    "percentile": 0.9151094886200001,
+    "value": 5.655
+   },
+   {
+    "percentile": 0.91562427238,
+    "value": 5.69
+   },
+   {
+    "percentile": 0.9161390561200001,
+    "value": 5.7250000000000005
+   },
+   {
+    "percentile": 0.91665383988,
+    "value": 5.760000000000001
+   },
+   {
+    "percentile": 0.91716862362,
+    "value": 5.795
+   },
+   {
+    "percentile": 0.91768340738,
+    "value": 5.83
+   },
+   {
+    "percentile": 0.9181981911199999,
+    "value": 5.864999999999999
+   },
+   {
+    "percentile": 0.91871297488,
+    "value": 5.8999999999999995
+   },
+   {
+    "percentile": 0.91922775862,
+    "value": 5.935
+   },
+   {
+    "percentile": 0.9197425423999999,
+    "value": 5.97
+   },
+   {
+    "percentile": 0.92025732614,
+    "value": 6.005
+   },
+   {
+    "percentile": 0.9207721099,
+    "value": 6.04
+   },
+   {
+    "percentile": 0.9212868936599999,
+    "value": 6.075
+   },
+   {
+    "percentile": 0.9218016774000001,
+    "value": 6.109999999999999
+   },
+   {
+    "percentile": 0.92231646116,
+    "value": 6.145
+   },
+   {
+    "percentile": 0.9228312449,
+    "value": 6.18
+   },
+   {
+    "percentile": 0.9233460286599999,
+    "value": 6.215
+   },
+   {
+    "percentile": 0.9238608124000001,
+    "value": 6.25
+   },
+   {
+    "percentile": 0.92437559616,
+    "value": 6.285
+   },
+   {
+    "percentile": 0.9248903798999999,
+    "value": 6.32
+   },
+   {
+    "percentile": 0.92540516366,
+    "value": 6.355
+   },
+   {
+    "percentile": 0.9259199474,
+    "value": 6.390000000000001
+   },
+   {
+    "percentile": 0.92643473116,
+    "value": 6.425
+   },
+   {
+    "percentile": 0.9269495149000001,
+    "value": 6.46
+   },
+   {
+    "percentile": 0.92746429866,
+    "value": 6.495
+   },
+   {
+    "percentile": 0.9279790824199999,
+    "value": 6.53
+   },
+   {
+    "percentile": 0.92849386618,
+    "value": 6.565
+   },
+   {
+    "percentile": 0.9290086499399999,
+    "value": 6.6000000000000005
+   },
+   {
+    "percentile": 0.92952343368,
+    "value": 6.635000000000001
+   },
+   {
+    "percentile": 0.9300382174399999,
+    "value": 6.67
+   },
+   {
+    "percentile": 0.9305530011800001,
+    "value": 6.705
+   },
+   {
+    "percentile": 0.9310677849400001,
+    "value": 6.739999999999999
+   },
+   {
+    "percentile": 0.93158256868,
+    "value": 6.7749999999999995
+   },
+   {
+    "percentile": 0.9320973524399999,
+    "value": 6.81
+   },
+   {
+    "percentile": 0.93261213618,
+    "value": 6.845
+   },
+   {
+    "percentile": 0.93312691994,
+    "value": 6.88
+   },
+   {
+    "percentile": 0.93364170368,
+    "value": 6.915
+   },
+   {
+    "percentile": 0.9341564874399999,
+    "value": 6.95
+   },
+   {
+    "percentile": 0.93467127118,
+    "value": 6.984999999999999
+   },
+   {
+    "percentile": 0.93518605494,
+    "value": 7.02
+   },
+   {
+    "percentile": 0.9357008386999999,
+    "value": 7.055
+   },
+   {
+    "percentile": 0.93621562244,
+    "value": 7.09
+   },
+   {
+    "percentile": 0.9367304062,
+    "value": 7.125
+   },
+   {
+    "percentile": 0.9372451899600002,
+    "value": 7.16
+   },
+   {
+    "percentile": 0.9377599737200001,
+    "value": 7.195
+   },
+   {
+    "percentile": 0.93827475746,
+    "value": 7.23
+   },
+   {
+    "percentile": 0.93878954122,
+    "value": 7.265000000000001
+   },
+   {
+    "percentile": 0.9393043249599999,
+    "value": 7.3
+   },
+   {
+    "percentile": 0.9398191087200001,
+    "value": 7.335
+   },
+   {
+    "percentile": 0.94033389246,
+    "value": 7.37
+   },
+   {
+    "percentile": 0.9408486762200001,
+    "value": 7.405
+   },
+   {
+    "percentile": 0.94136345996,
+    "value": 7.44
+   },
+   {
+    "percentile": 0.9418782437200001,
+    "value": 7.4750000000000005
+   },
+   {
+    "percentile": 0.94239302748,
+    "value": 7.510000000000001
+   },
+   {
+    "percentile": 0.9429078112200001,
+    "value": 7.545
+   },
+   {
+    "percentile": 0.94342259498,
+    "value": 7.58
+   },
+   {
+    "percentile": 0.94393737872,
+    "value": 7.614999999999999
+   },
+   {
+    "percentile": 0.94445216248,
+    "value": 7.6499999999999995
+   },
+   {
+    "percentile": 0.9449669462199999,
+    "value": 7.685
+   },
+   {
+    "percentile": 0.94548173,
+    "value": 7.72
+   },
+   {
+    "percentile": 0.9459965137400002,
+    "value": 7.755
+   },
+   {
+    "percentile": 0.9465112975000001,
+    "value": 7.79
+   },
+   {
+    "percentile": 0.9470260812400001,
+    "value": 7.825
+   },
+   {
+    "percentile": 0.947540865,
+    "value": 7.859999999999999
+   },
+   {
+    "percentile": 0.9480556487399999,
+    "value": 7.895
+   },
+   {
+    "percentile": 0.9485704325000001,
+    "value": 7.93
+   },
+   {
+    "percentile": 0.9490852162400001,
+    "value": 7.965
+   },
+   {
+    "percentile": 0.9496,
+    "value": 8.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 1.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 8.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.052316,
+  0.053837,
+  0.055358,
+  0.056878,
+  0.058399,
+  0.05992,
+  0.061441,
+  0.062962,
+  0.064482,
+  0.066003,
+  0.067524,
+  0.069045,
+  0.070566,
+  0.072086,
+  0.073607,
+  0.075128,
+  0.076649,
+  0.07817,
+  0.07969,
+  0.081211,
+  0.082732,
+  0.084253,
+  0.085774,
+  0.087295,
+  0.088815,
+  0.090336,
+  0.091857,
+  0.093378,
+  0.094899,
+  0.096419,
+  0.100348,
+  0.104277,
+  0.108524,
+  0.114687,
+  0.120849,
+  0.127584,
+  0.13575,
+  0.147957,
+  0.160836,
+  0.173716,
+  0.187052,
+  0.200998,
+  0.214943,
+  0.228888,
+  0.243477,
+  0.258973,
+  0.276096,
+  0.29322,
+  0.310552,
+  0.328164,
+  0.345775,
+  0.364121,
+  0.383017,
+  0.401912,
+  0.420808,
+  0.439704,
+  0.458821,
+  0.47865,
+  0.498048,
+  0.515846,
+  0.532947,
+  0.550048,
+  0.567149,
+  0.58425,
+  0.601351,
+  0.618452,
+  0.635553,
+  0.650401,
+  0.664474,
+  0.678015,
+  0.691555,
+  0.704352,
+  0.716418,
+  0.727442,
+  0.738466,
+  0.749491,
+  0.760515,
+  0.771539,
+  0.782564,
+  0.793588,
+  0.804612,
+  0.814568,
+  0.823353,
+  0.829919,
+  0.835597,
+  0.840512,
+  0.844402,
+  0.848293,
+  0.852184,
+  0.856074,
+  0.859965,
+  0.863856,
+  0.867747,
+  0.871637,
+  0.875528,
+  0.879419,
+  0.883309,
+  0.8872,
+  0.8906,
+  0.893344,
+  0.893903,
+  0.894461,
+  0.89502,
+  0.895579,
+  0.896137,
+  0.896696,
+  0.897254,
+  0.897813,
+  0.898372,
+  0.89893,
+  0.899489,
+  0.900047,
+  0.900606,
+  0.901165,
+  0.901723,
+  0.902282,
+  0.90284,
+  0.903399,
+  0.903958,
+  0.904516,
+  0.905075,
+  0.905634,
+  0.906192,
+  0.906751,
+  0.907309,
+  0.907868,
+  0.908427,
+  0.908985,
+  0.909544,
+  0.910102,
+  0.910661,
+  0.91122,
+  0.911778,
+  0.912337,
+  0.912895,
+  0.913454,
+  0.914013,
+  0.914571,
+  0.91513,
+  0.915688,
+  0.916247,
+  0.916806,
+  0.917364,
+  0.917923,
+  0.918481,
+  0.91904,
+  0.919599,
+  0.920157,
+  0.920716,
+  0.921274,
+  0.921833,
+  0.922392,
+  0.92295,
+  0.923509,
+  0.924068,
+  0.924626,
+  0.925185,
+  0.925743,
+  0.926302,
+  0.926861,
+  0.927419,
+  0.927978,
+  0.928536,
+  0.929095,
+  0.929654,
+  0.930212,
+  0.930771,
+  0.931329,
+  0.931888,
+  0.932447,
+  0.933005,
+  0.933564,
+  0.934122,
+  0.934681,
+  0.93524,
+  0.935798,
+  0.936357,
+  0.936915,
+  0.937474,
+  0.938033,
+  0.938591,
+  0.93915,
+  0.939708,
+  0.940267,
+  0.940826,
+  0.941384,
+  0.941943,
+  0.942502,
+  0.94306,
+  0.943619,
+  0.944177,
+  0.944736,
+  0.945295,
+  0.945853,
+  0.946412,
+  0.94697,
+  0.947529,
+  0.948088,
+  0.948646,
+  0.949205
+ ],
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47113,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.051953,
+    0.053507,
+    0.05506,
+    0.056614,
+    0.058167,
+    0.059721,
+    0.061274,
+    0.062828,
+    0.064381,
+    0.065935,
+    0.067488,
+    0.069042,
+    0.070595,
+    0.072149,
+    0.073702,
+    0.075256,
+    0.076809,
+    0.078363,
+    0.079916,
+    0.08147,
+    0.083023,
+    0.084577,
+    0.08613,
+    0.087683,
+    0.089237,
+    0.09079,
+    0.092344,
+    0.093897,
+    0.095451,
+    0.097004,
+    0.098558,
+    0.100111,
+    0.10328,
+    0.116137,
+    0.128994,
+    0.141852,
+    0.154709,
+    0.167567,
+    0.180424,
+    0.193281,
+    0.20845,
+    0.2267,
+    0.24495,
+    0.2632,
+    0.28145,
+    0.2997,
+    0.31795,
+    0.3362,
+    0.35445,
+    0.3727,
+    0.39095,
+    0.412914,
+    0.437664,
+    0.462414,
+    0.487164,
+    0.511914,
+    0.536664,
+    0.561414,
+    0.586164,
+    0.60621,
+    0.622726,
+    0.639243,
+    0.65576,
+    0.672276,
+    0.688793,
+    0.70531,
+    0.721826,
+    0.738343,
+    0.75486,
+    0.771376,
+    0.787893,
+    0.800646,
+    0.810576,
+    0.820506,
+    0.830436,
+    0.840366,
+    0.850296,
+    0.860226,
+    0.870156,
+    0.880086,
+    0.890016,
+    0.894538,
+    0.895005,
+    0.895471,
+    0.895938,
+    0.896405,
+    0.896871,
+    0.897338,
+    0.897804,
+    0.898271,
+    0.898738,
+    0.899204,
+    0.899671,
+    0.900138,
+    0.900604,
+    0.901071,
+    0.901537,
+    0.902004,
+    0.902471,
+    0.902937,
+    0.903404,
+    0.903871,
+    0.904337,
+    0.904804,
+    0.90527,
+    0.905737,
+    0.906204,
+    0.90667,
+    0.907137,
+    0.907604,
+    0.90807,
+    0.908537,
+    0.909003,
+    0.90947,
+    0.909937,
+    0.910403,
+    0.91087,
+    0.911337,
+    0.911803,
+    0.91227,
+    0.912737,
+    0.913203,
+    0.91367,
+    0.914136,
+    0.914603,
+    0.91507,
+    0.915536,
+    0.916003,
+    0.91647,
+    0.916936,
+    0.917403,
+    0.917869,
+    0.918336,
+    0.918803,
+    0.919269,
+    0.919736,
+    0.920203,
+    0.920669,
+    0.921136,
+    0.921602,
+    0.922069,
+    0.922536,
+    0.923002,
+    0.923469,
+    0.923936,
+    0.924402,
+    0.924869,
+    0.925335,
+    0.925802,
+    0.926269,
+    0.926735,
+    0.927202,
+    0.927669,
+    0.928135,
+    0.928602,
+    0.929068,
+    0.929535,
+    0.930002,
+    0.930468,
+    0.930935,
+    0.931402,
+    0.931868,
+    0.932335,
+    0.932801,
+    0.933268,
+    0.933735,
+    0.934201,
+    0.934668,
+    0.935135,
+    0.935601,
+    0.936068,
+    0.936534,
+    0.937001,
+    0.937468,
+    0.937934,
+    0.938401,
+    0.938868,
+    0.939334,
+    0.939801,
+    0.940267,
+    0.940734,
+    0.941201,
+    0.941667,
+    0.942134,
+    0.942601,
+    0.943067,
+    0.943534,
+    0.944,
+    0.944467,
+    0.944934,
+    0.9454,
+    0.945867,
+    0.946334,
+    0.9468,
+    0.947267,
+    0.947733,
+    0.9482,
+    0.948667,
+    0.949133,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 2.15
+     },
+     {
+      "percentile": 0.2,
+      "value": 2.42
+     },
+     {
+      "percentile": 0.4,
+      "value": 2.8
+     },
+     {
+      "percentile": 0.6,
+      "value": 3.08
+     },
+     {
+      "percentile": 0.8,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 3.85
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.0,
+    "zero_point": null
+   },
+   "question_id": 47113,
+   "reasoning": "(a) The 10 December 2026 report is about 9 days away. The week 49 data cover 30 November to 6 December.\n\n(b) If nothing changed, the figure would be 2.96 per 100,000, the week 47 value.\n\n(c) If the trend continued, the rate would rise further. The week 47 jump was +29%, but earlier weeks fluctuated, with one dip in early November. Weeks 48 and 49 could plausibly reach around 3.2 to 3.6. Hospital positivity is only slightly up (7.1% vs 6.7%), and the case count is flat (2,020 vs 1,990). That suggests the 2.96 jump may partly reflect noise or reporting, and some mean reversion toward about 2.5 to 2.8 is plausible. Flu is rising sharply, which could pull down testing or capacity for COVID. The older age group is rising (85+ at 28.88 from 22.16), which supports a continued rise.\n\n(d) I found no expert or market forecasts. In past seasons, early-December weeks were up, flat and up. The central expectation is about 3.0, with a wide range.\n\n(e) Low scenario: the week 47 value was a spike. Admissions revert to about 2.2 to 2.4, as in weeks 44 to 46. Flu pressure and testing changes reduce COVID detection, giving a figure near 2.0.\n\n(f) High scenario: a faster-growing lineage such as PJ.2.1 or TK.1 drives a sharp rise. Admissions reach 4 to 4.5 by week 49, with older-age admissions accelerating.\n\nPercentile 10: 2.15\nPercentile 20: 2.42\nPercentile 40: 2.80\nPercentile 60: 3.08\nPercentile 80: 3.50\nPercentile 90: 3.85",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052022,
+    0.053644,
+    0.055265,
+    0.056887,
+    0.058509,
+    0.060131,
+    0.061753,
+    0.063375,
+    0.064996,
+    0.066618,
+    0.06824,
+    0.069862,
+    0.071484,
+    0.073105,
+    0.074727,
+    0.076349,
+    0.077971,
+    0.079593,
+    0.081215,
+    0.082836,
+    0.084458,
+    0.08608,
+    0.087702,
+    0.089324,
+    0.090945,
+    0.092567,
+    0.094189,
+    0.095811,
+    0.097433,
+    0.099055,
+    0.100676,
+    0.107987,
+    0.119563,
+    0.13114,
+    0.142717,
+    0.154293,
+    0.16587,
+    0.177447,
+    0.189023,
+    0.2006,
+    0.216019,
+    0.231438,
+    0.246857,
+    0.262276,
+    0.277694,
+    0.293113,
+    0.308532,
+    0.323951,
+    0.33937,
+    0.354789,
+    0.370208,
+    0.385627,
+    0.401673,
+    0.421483,
+    0.441293,
+    0.461103,
+    0.480913,
+    0.500723,
+    0.520533,
+    0.540343,
+    0.560153,
+    0.579963,
+    0.598926,
+    0.612808,
+    0.62669,
+    0.640572,
+    0.654454,
+    0.668336,
+    0.682218,
+    0.6961,
+    0.709982,
+    0.723864,
+    0.737746,
+    0.751628,
+    0.76551,
+    0.779392,
+    0.793274,
+    0.801228,
+    0.808194,
+    0.81516,
+    0.822126,
+    0.829092,
+    0.836058,
+    0.843024,
+    0.84999,
+    0.856956,
+    0.863922,
+    0.870888,
+    0.877854,
+    0.88482,
+    0.891786,
+    0.89506,
+    0.895565,
+    0.89607,
+    0.896575,
+    0.89708,
+    0.897585,
+    0.89809,
+    0.898595,
+    0.8991,
+    0.899605,
+    0.90011,
+    0.900615,
+    0.90112,
+    0.901625,
+    0.90213,
+    0.902635,
+    0.90314,
+    0.903645,
+    0.90415,
+    0.904655,
+    0.90516,
+    0.905665,
+    0.90617,
+    0.906675,
+    0.90718,
+    0.907685,
+    0.90819,
+    0.908695,
+    0.9092,
+    0.909705,
+    0.91021,
+    0.910715,
+    0.91122,
+    0.911725,
+    0.91223,
+    0.912735,
+    0.91324,
+    0.913745,
+    0.91425,
+    0.914755,
+    0.91526,
+    0.915765,
+    0.91627,
+    0.916775,
+    0.91728,
+    0.917785,
+    0.91829,
+    0.918795,
+    0.9193,
+    0.919805,
+    0.92031,
+    0.920815,
+    0.92132,
+    0.921825,
+    0.92233,
+    0.922835,
+    0.92334,
+    0.923845,
+    0.92435,
+    0.924855,
+    0.92536,
+    0.925865,
+    0.92637,
+    0.926875,
+    0.92738,
+    0.927885,
+    0.92839,
+    0.928895,
+    0.9294,
+    0.929905,
+    0.93041,
+    0.930915,
+    0.93142,
+    0.931925,
+    0.93243,
+    0.932935,
+    0.93344,
+    0.933945,
+    0.93445,
+    0.934955,
+    0.93546,
+    0.935965,
+    0.93647,
+    0.936975,
+    0.93748,
+    0.937985,
+    0.93849,
+    0.938995,
+    0.9395,
+    0.940005,
+    0.94051,
+    0.941015,
+    0.94152,
+    0.942025,
+    0.94253,
+    0.943035,
+    0.94354,
+    0.944045,
+    0.94455,
+    0.945055,
+    0.94556,
+    0.946065,
+    0.94657,
+    0.947075,
+    0.94758,
+    0.948085,
+    0.94859,
+    0.949095,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 2.1
+     },
+     {
+      "percentile": 0.2,
+      "value": 2.4
+     },
+     {
+      "percentile": 0.4,
+      "value": 2.85
+     },
+     {
+      "percentile": 0.6,
+      "value": 3.2
+     },
+     {
+      "percentile": 0.8,
+      "value": 3.7
+     },
+     {
+      "percentile": 0.9,
+      "value": 4.2
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.0,
+    "zero_point": null
+   },
+   "question_id": 47113,
+   "reasoning": "(a) Today is 1 December 2026 and the outcome is known on 10 December, so there are about 9 days left. The week 48 value will appear in the 3 December report.\n\n(b) If nothing changed, the figure would stay at the last published value of 2.96 per 100,000.\n\n(c) If the trend continued, week 48 would be around 3.3 and week 49 around 3.6. The recent series runs 2.58, 2.23, about 2.2, 2.29 and 2.96, so weekly moves are noisy. The 2.96 jump may partly reflect noise or a reporting artifact. Hospital positivity rose only slightly, from 6.7% to 7.1%, and cases were flat at 2,020 against 1,990. That suggests the underlying rise is more modest than 29%, and some mean reversion is plausible. A central estimate for week 49 is about 3.1.\n\n(d) I found no external expert or market forecasts. The question creator's bounds are 1.0 to 8.0.\n\n(e) Low scenario: the week 47 jump was noise, and the early autumn wave is fading as influenza crowds out hospital capacity and testing. Admissions then fall back to about 2.0 to 2.3.\n\n(f) High scenario: a fast-growing lineage such as PJ.2.1 or TK.1 drives a December surge, with weekly growth of 15% to 20%. Week 49 would then reach about 4.5 to 5.\n\nPercentile 10: 2.1\nPercentile 20: 2.4\nPercentile 40: 2.85\nPercentile 60: 3.2\nPercentile 80: 3.7\nPercentile 90: 4.2",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052097,
+    0.053793,
+    0.05549,
+    0.057187,
+    0.058883,
+    0.06058,
+    0.062277,
+    0.063973,
+    0.06567,
+    0.067367,
+    0.069063,
+    0.07076,
+    0.072457,
+    0.074153,
+    0.07585,
+    0.077547,
+    0.079243,
+    0.08094,
+    0.082637,
+    0.084333,
+    0.08603,
+    0.087727,
+    0.089423,
+    0.09112,
+    0.092817,
+    0.094513,
+    0.09621,
+    0.097907,
+    0.099603,
+    0.1013,
+    0.115182,
+    0.129064,
+    0.142946,
+    0.156828,
+    0.17071,
+    0.184592,
+    0.198474,
+    0.21532,
+    0.23266,
+    0.25,
+    0.26734,
+    0.28468,
+    0.30202,
+    0.31936,
+    0.3367,
+    0.35404,
+    0.37138,
+    0.38872,
+    0.407119,
+    0.426929,
+    0.446739,
+    0.466549,
+    0.486359,
+    0.506169,
+    0.525979,
+    0.545789,
+    0.565599,
+    0.585409,
+    0.602678,
+    0.61656,
+    0.630442,
+    0.644324,
+    0.658206,
+    0.672088,
+    0.68597,
+    0.699852,
+    0.713734,
+    0.727616,
+    0.741498,
+    0.75538,
+    0.769262,
+    0.783144,
+    0.796148,
+    0.803882,
+    0.811617,
+    0.819351,
+    0.827086,
+    0.83482,
+    0.842554,
+    0.850289,
+    0.858023,
+    0.865758,
+    0.873492,
+    0.881227,
+    0.888961,
+    0.894624,
+    0.895106,
+    0.895588,
+    0.89607,
+    0.896552,
+    0.897035,
+    0.897517,
+    0.897999,
+    0.898482,
+    0.898964,
+    0.899446,
+    0.899928,
+    0.900411,
+    0.900893,
+    0.901375,
+    0.901857,
+    0.902339,
+    0.902822,
+    0.903304,
+    0.903786,
+    0.904269,
+    0.904751,
+    0.905233,
+    0.905715,
+    0.906197,
+    0.90668,
+    0.907162,
+    0.907644,
+    0.908126,
+    0.908609,
+    0.909091,
+    0.909573,
+    0.910056,
+    0.910538,
+    0.91102,
+    0.911502,
+    0.911984,
+    0.912467,
+    0.912949,
+    0.913431,
+    0.913914,
+    0.914396,
+    0.914878,
+    0.91536,
+    0.915843,
+    0.916325,
+    0.916807,
+    0.917289,
+    0.917771,
+    0.918254,
+    0.918736,
+    0.919218,
+    0.919701,
+    0.920183,
+    0.920665,
+    0.921147,
+    0.921629,
+    0.922112,
+    0.922594,
+    0.923076,
+    0.923558,
+    0.924041,
+    0.924523,
+    0.925005,
+    0.925488,
+    0.92597,
+    0.926452,
+    0.926934,
+    0.927416,
+    0.927899,
+    0.928381,
+    0.928863,
+    0.929346,
+    0.929828,
+    0.93031,
+    0.930792,
+    0.931275,
+    0.931757,
+    0.932239,
+    0.932721,
+    0.933203,
+    0.933686,
+    0.934168,
+    0.93465,
+    0.935133,
+    0.935615,
+    0.936097,
+    0.936579,
+    0.937061,
+    0.937544,
+    0.938026,
+    0.938508,
+    0.93899,
+    0.939473,
+    0.939955,
+    0.940437,
+    0.94092,
+    0.941402,
+    0.941884,
+    0.942366,
+    0.942848,
+    0.943331,
+    0.943813,
+    0.944295,
+    0.944778,
+    0.94526,
+    0.945742,
+    0.946224,
+    0.946707,
+    0.947189,
+    0.947671,
+    0.948153,
+    0.948635,
+    0.949118,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 2.05
+     },
+     {
+      "percentile": 0.2,
+      "value": 2.3
+     },
+     {
+      "percentile": 0.4,
+      "value": 2.7
+     },
+     {
+      "percentile": 0.6,
+      "value": 3.05
+     },
+     {
+      "percentile": 0.8,
+      "value": 3.55
+     },
+     {
+      "percentile": 0.9,
+      "value": 4.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.0,
+    "zero_point": null
+   },
+   "question_id": 47113,
+   "reasoning": "(a) The 10 December 2026 report is about 9 days away. The week 49 data (30 Nov to 6 Dec) is not yet complete.\n\n(b) If nothing changed, the rate would stay at 2.96 per 100,000, the week 47 value.\n\n(c) If the trend continued, the week 47 jump of 29% would carry into weeks 48 and 49. That would give roughly 3.3 to 3.8. The series is noisy, though. It rose from 1.2 to 2.58 between weeks 38 and 43, dipped to about 2.2, then rose again. Hospital positivity is only flat to slightly up (7.1% against 6.7%), and the count of cases in hospital settings is flat (2,020 against 1,990). That suggests the 2.96 figure may be partly a jump that reverts, possibly pushed up by backfill or by the number of reporting trusts. The week 46 value of 2.29 may therefore be the better baseline, with week 47 an overshoot.\n\nFlat case counts and positivity together imply that admissions per 100,000 should be around 2.5 to 3.0. Prior early-December moves were up, flat and up. Influenza is surging and could crowd out hospital testing, or conversely raise the number of admissions with incidental COVID.\n\nMy median is about 3.0, with a skew to the upside because the rise is ongoing and new lineages are growing.\n\n(d) I found no expert or market forecasts. The question creator's bounds are 1.0 to 8.0, which are very wide.\n\n(e) Low scenario: the week 47 value was an outlier. The wave fades as the autumn wave peaked early, and the rate falls back to about 2.0 to 2.2, or lower if influenza displaces testing.\n\n(f) High scenario: a fast-growing lineage such as PJ.2.1 or TK.1 drives a steep rise. Combined with the usual December increase and lower vaccine uptake among over-75s, the rate reaches 4.5 to 5.\n\nPercentile 10: 2.05\nPercentile 20: 2.3\nPercentile 40: 2.7\nPercentile 60: 3.05\nPercentile 80: 3.55\nPercentile 90: 4.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05178,
+    0.05316,
+    0.05454,
+    0.05592,
+    0.0573,
+    0.05868,
+    0.06006,
+    0.06144,
+    0.06282,
+    0.0642,
+    0.06558,
+    0.06696,
+    0.06834,
+    0.06972,
+    0.0711,
+    0.07248,
+    0.07386,
+    0.07524,
+    0.07662,
+    0.078,
+    0.07938,
+    0.08076,
+    0.08214,
+    0.08352,
+    0.0849,
+    0.08628,
+    0.08766,
+    0.08904,
+    0.09042,
+    0.0918,
+    0.09318,
+    0.09456,
+    0.09594,
+    0.09732,
+    0.0987,
+    0.10008,
+    0.10146,
+    0.11158,
+    0.123157,
+    0.134733,
+    0.14631,
+    0.157887,
+    0.169463,
+    0.18104,
+    0.192617,
+    0.20584,
+    0.22318,
+    0.24052,
+    0.25786,
+    0.2752,
+    0.29254,
+    0.30988,
+    0.32722,
+    0.34456,
+    0.3619,
+    0.37924,
+    0.39658,
+    0.41392,
+    0.43126,
+    0.4486,
+    0.46594,
+    0.48328,
+    0.50062,
+    0.51796,
+    0.5353,
+    0.55264,
+    0.56998,
+    0.58732,
+    0.602639,
+    0.615264,
+    0.627888,
+    0.640513,
+    0.653137,
+    0.665762,
+    0.678386,
+    0.691011,
+    0.703635,
+    0.71626,
+    0.728885,
+    0.741509,
+    0.754134,
+    0.766758,
+    0.779383,
+    0.792007,
+    0.800141,
+    0.806478,
+    0.812815,
+    0.819153,
+    0.82549,
+    0.831827,
+    0.838165,
+    0.844502,
+    0.850839,
+    0.857176,
+    0.863514,
+    0.869851,
+    0.876188,
+    0.882525,
+    0.888863,
+    0.8952,
+    0.895744,
+    0.896288,
+    0.896832,
+    0.897376,
+    0.89792,
+    0.898464,
+    0.899008,
+    0.899552,
+    0.900096,
+    0.90064,
+    0.901184,
+    0.901728,
+    0.902272,
+    0.902816,
+    0.90336,
+    0.903904,
+    0.904448,
+    0.904992,
+    0.905536,
+    0.90608,
+    0.906624,
+    0.907168,
+    0.907712,
+    0.908256,
+    0.9088,
+    0.909344,
+    0.909888,
+    0.910432,
+    0.910976,
+    0.91152,
+    0.912064,
+    0.912608,
+    0.913152,
+    0.913696,
+    0.91424,
+    0.914784,
+    0.915328,
+    0.915872,
+    0.916416,
+    0.91696,
+    0.917504,
+    0.918048,
+    0.918592,
+    0.919136,
+    0.91968,
+    0.920224,
+    0.920768,
+    0.921312,
+    0.921856,
+    0.9224,
+    0.922944,
+    0.923488,
+    0.924032,
+    0.924576,
+    0.92512,
+    0.925664,
+    0.926208,
+    0.926752,
+    0.927296,
+    0.92784,
+    0.928384,
+    0.928928,
+    0.929472,
+    0.930016,
+    0.93056,
+    0.931104,
+    0.931648,
+    0.932192,
+    0.932736,
+    0.93328,
+    0.933824,
+    0.934368,
+    0.934912,
+    0.935456,
+    0.936,
+    0.936544,
+    0.937088,
+    0.937632,
+    0.938176,
+    0.93872,
+    0.939264,
+    0.939808,
+    0.940352,
+    0.940896,
+    0.94144,
+    0.941984,
+    0.942528,
+    0.943072,
+    0.943616,
+    0.94416,
+    0.944704,
+    0.945248,
+    0.945792,
+    0.946336,
+    0.94688,
+    0.947424,
+    0.947968,
+    0.948512,
+    0.949056,
+    0.9496
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 2.3
+     },
+     {
+      "percentile": 0.2,
+      "value": 2.6
+     },
+     {
+      "percentile": 0.4,
+      "value": 3.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 3.4
+     },
+     {
+      "percentile": 0.8,
+      "value": 3.95
+     },
+     {
+      "percentile": 0.9,
+      "value": 4.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.0,
+    "zero_point": null
+   },
+   "question_id": 47113,
+   "reasoning": "(a) **Time left:** The outcome will be known on Thursday 10 December 2026, about 9 days from now. Week 48 data should appear in the 3 December report. The target week 49 runs 30 November to 6 December, so the forecast is two data-weeks ahead of the last observed value.\n\n(b) **If nothing changed:** about 2.96 per 100k.\n\n(c) **If the current trend continued:** compounding the week 46\u219247 jump of +29% gives roughly 3.8 in week 48 and 4.9 in week 49. That jump is probably overstated:\n- Hospital case counts were essentially flat (2,020 vs 1,990).\n- Hospital positivity moved only from 6.7% to 7.1% and is roughly flat since early November.\n- Sharp flu-driven admissions and testing may be inflating detected COVID admissions.\n\nA more modest trend of +5\u201312% per week gives about 3.3\u20133.7.\n\n(d) **Experts and markets:** UKHSA rates the level \"low\" and the trend \"increasing\". In prior seasons, early-December changes were up (2023: 2.96\u21923.80), flat (2024) and up (2025), with declines usually starting in mid to late December. The growing variants TK.1 and PJ.2.1 point toward a further rise. There are no markets on this question.\n\n(e) **Low scenario:** The week 47 spike was noise or a batch of reporting. The autumn wave, which already peaked once in October, continues to plateau or decline. Lower first-published completeness during heavy flu pressure pulls week 49 down to around 2.0\u20132.4.\n\n(f) **High scenario:** TK.1 or PJ.2.1 drives a fresh, steeper winter wave on top of lower vaccine uptake in the over-75s. Heavy flu-driven testing also catches more COVID among admitted patients. Weekly growth of 25\u201335% pushes week 49 to about 4.5\u20135.5.\n\nMy median is about 3.25, with a wide interval and a right skew.\n\nPercentile 10: 2.3\nPercentile 20: 2.6\nPercentile 40: 3.0\nPercentile 60: 3.4\nPercentile 80: 3.95\nPercentile 90: 4.5",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051833,
+    0.053266,
+    0.0547,
+    0.056133,
+    0.057566,
+    0.058999,
+    0.060432,
+    0.061866,
+    0.063299,
+    0.064732,
+    0.066165,
+    0.067598,
+    0.069032,
+    0.070465,
+    0.071898,
+    0.073331,
+    0.074764,
+    0.076198,
+    0.077631,
+    0.079064,
+    0.080497,
+    0.08193,
+    0.083364,
+    0.084797,
+    0.08623,
+    0.087663,
+    0.089096,
+    0.09053,
+    0.091963,
+    0.093396,
+    0.094829,
+    0.096262,
+    0.097696,
+    0.099129,
+    0.100562,
+    0.104893,
+    0.11647,
+    0.128047,
+    0.139623,
+    0.1512,
+    0.162777,
+    0.174353,
+    0.18593,
+    0.197507,
+    0.212338,
+    0.228472,
+    0.244606,
+    0.26074,
+    0.276873,
+    0.293007,
+    0.309141,
+    0.325274,
+    0.341408,
+    0.357542,
+    0.373676,
+    0.389809,
+    0.407061,
+    0.425803,
+    0.444545,
+    0.463286,
+    0.482028,
+    0.50077,
+    0.519512,
+    0.538254,
+    0.556996,
+    0.575738,
+    0.59448,
+    0.607978,
+    0.620603,
+    0.633227,
+    0.645852,
+    0.658476,
+    0.671101,
+    0.683725,
+    0.69635,
+    0.708975,
+    0.721599,
+    0.734224,
+    0.746848,
+    0.759473,
+    0.772097,
+    0.784722,
+    0.796448,
+    0.802785,
+    0.809123,
+    0.81546,
+    0.821797,
+    0.828135,
+    0.834472,
+    0.840809,
+    0.847146,
+    0.853484,
+    0.859821,
+    0.866158,
+    0.872495,
+    0.878833,
+    0.88517,
+    0.891507,
+    0.895359,
+    0.895896,
+    0.896433,
+    0.89697,
+    0.897507,
+    0.898044,
+    0.898581,
+    0.899118,
+    0.899655,
+    0.900192,
+    0.900729,
+    0.901266,
+    0.901803,
+    0.90234,
+    0.902877,
+    0.903414,
+    0.903951,
+    0.904488,
+    0.905025,
+    0.905563,
+    0.9061,
+    0.906637,
+    0.907174,
+    0.907711,
+    0.908248,
+    0.908785,
+    0.909322,
+    0.909859,
+    0.910396,
+    0.910933,
+    0.91147,
+    0.912007,
+    0.912544,
+    0.913081,
+    0.913618,
+    0.914155,
+    0.914692,
+    0.915229,
+    0.915766,
+    0.916303,
+    0.91684,
+    0.917377,
+    0.917915,
+    0.918452,
+    0.918989,
+    0.919526,
+    0.920063,
+    0.9206,
+    0.921137,
+    0.921674,
+    0.922211,
+    0.922748,
+    0.923285,
+    0.923822,
+    0.924359,
+    0.924896,
+    0.925433,
+    0.92597,
+    0.926507,
+    0.927044,
+    0.927581,
+    0.928118,
+    0.928655,
+    0.929192,
+    0.929729,
+    0.930266,
+    0.930804,
+    0.931341,
+    0.931878,
+    0.932415,
+    0.932952,
+    0.933489,
+    0.934026,
+    0.934563,
+    0.9351,
+    0.935637,
+    0.936174,
+    0.936711,
+    0.937248,
+    0.937785,
+    0.938322,
+    0.938859,
+    0.939396,
+    0.939933,
+    0.94047,
+    0.941007,
+    0.941544,
+    0.942081,
+    0.942618,
+    0.943155,
+    0.943693,
+    0.94423,
+    0.944767,
+    0.945304,
+    0.945841,
+    0.946378,
+    0.946915,
+    0.947452,
+    0.947989,
+    0.948526,
+    0.949063,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.2,
+      "value": 2.55
+     },
+     {
+      "percentile": 0.4,
+      "value": 2.98
+     },
+     {
+      "percentile": 0.6,
+      "value": 3.35
+     },
+     {
+      "percentile": 0.8,
+      "value": 3.9
+     },
+     {
+      "percentile": 0.9,
+      "value": 4.45
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.0,
+    "zero_point": null
+   },
+   "question_id": 47113,
+   "reasoning": "(a) **Time until the outcome is known:** about 9 days. The 10 December 2026 report will carry the week 49 figure (30 November to 6 December). That is two data-weeks beyond the last known value, and the week 48 value is not yet published.\n\n(b) **Outcome if nothing changed:** about 2.96 per 100k.\n\n(c) **Outcome if the current trend continued:** the last jump was +29% week-on-week. Two more weeks at that pace gives roughly 4.9. Taking the gentler average from week 38 to week 47 gives about 3.3\u20133.6.\n\n(d) **Expert and market expectations:** I found no market. UKHSA rates the trend as \"increasing\" at a \"low\" level. Several signals point to a modest rise rather than a surge:\n- Hospital PCR positivity is only slightly up (6.7% to 7.1%) and has been roughly flat since early November.\n- Cases identified in hospital were stable (1,990 to 2,020).\n- In earlier seasons, early-December changes were mildly up or flat.\n\nThe week-47 jump may be partly noise, or a reporting-completeness effect, among about 92 trusts. First-published values also tend to be slightly low because the most recent week is incomplete.\n\n(e) **Unexpected low scenario:** the week-47 spike reverses, as the early-November dip did. Influenza pressure also reduces COVID testing, and incomplete trust reporting lowers the first-published value. The rate falls back to about 2.0\u20132.3.\n\n(f) **Unexpected high scenario:** TK.1 or PJ.2.1 growth drives a steep December wave on top of lower vaccine uptake. Increases of 25\u201335% per week continue, giving 4.5\u20135.5 or more.\n\nI centre the forecast slightly above the status quo, with a median of about 3.2, and keep the tails wide.\n\nPercentile 10: 2.25\nPercentile 20: 2.55\nPercentile 40: 2.98\nPercentile 60: 3.35\nPercentile 80: 3.9\nPercentile 90: 4.45",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05178,
+    0.05316,
+    0.05454,
+    0.05592,
+    0.0573,
+    0.05868,
+    0.06006,
+    0.06144,
+    0.06282,
+    0.0642,
+    0.06558,
+    0.06696,
+    0.06834,
+    0.06972,
+    0.0711,
+    0.07248,
+    0.07386,
+    0.07524,
+    0.07662,
+    0.078,
+    0.07938,
+    0.08076,
+    0.08214,
+    0.08352,
+    0.0849,
+    0.08628,
+    0.08766,
+    0.08904,
+    0.09042,
+    0.0918,
+    0.09318,
+    0.09456,
+    0.09594,
+    0.09732,
+    0.0987,
+    0.10008,
+    0.10146,
+    0.11158,
+    0.123157,
+    0.134733,
+    0.14631,
+    0.157887,
+    0.169463,
+    0.18104,
+    0.192617,
+    0.20584,
+    0.22318,
+    0.24052,
+    0.25786,
+    0.2752,
+    0.29254,
+    0.30988,
+    0.32722,
+    0.34456,
+    0.3619,
+    0.37924,
+    0.39658,
+    0.416037,
+    0.435847,
+    0.455657,
+    0.475467,
+    0.495277,
+    0.515087,
+    0.534897,
+    0.554707,
+    0.574517,
+    0.594327,
+    0.607978,
+    0.620603,
+    0.633227,
+    0.645852,
+    0.658476,
+    0.671101,
+    0.683725,
+    0.69635,
+    0.708975,
+    0.721599,
+    0.734224,
+    0.746848,
+    0.759473,
+    0.772097,
+    0.784722,
+    0.796373,
+    0.802187,
+    0.808,
+    0.813813,
+    0.819627,
+    0.82544,
+    0.831253,
+    0.837067,
+    0.84288,
+    0.848693,
+    0.854507,
+    0.86032,
+    0.866133,
+    0.871947,
+    0.87776,
+    0.883573,
+    0.889387,
+    0.8952,
+    0.895744,
+    0.896288,
+    0.896832,
+    0.897376,
+    0.89792,
+    0.898464,
+    0.899008,
+    0.899552,
+    0.900096,
+    0.90064,
+    0.901184,
+    0.901728,
+    0.902272,
+    0.902816,
+    0.90336,
+    0.903904,
+    0.904448,
+    0.904992,
+    0.905536,
+    0.90608,
+    0.906624,
+    0.907168,
+    0.907712,
+    0.908256,
+    0.9088,
+    0.909344,
+    0.909888,
+    0.910432,
+    0.910976,
+    0.91152,
+    0.912064,
+    0.912608,
+    0.913152,
+    0.913696,
+    0.91424,
+    0.914784,
+    0.915328,
+    0.915872,
+    0.916416,
+    0.91696,
+    0.917504,
+    0.918048,
+    0.918592,
+    0.919136,
+    0.91968,
+    0.920224,
+    0.920768,
+    0.921312,
+    0.921856,
+    0.9224,
+    0.922944,
+    0.923488,
+    0.924032,
+    0.924576,
+    0.92512,
+    0.925664,
+    0.926208,
+    0.926752,
+    0.927296,
+    0.92784,
+    0.928384,
+    0.928928,
+    0.929472,
+    0.930016,
+    0.93056,
+    0.931104,
+    0.931648,
+    0.932192,
+    0.932736,
+    0.93328,
+    0.933824,
+    0.934368,
+    0.934912,
+    0.935456,
+    0.936,
+    0.936544,
+    0.937088,
+    0.937632,
+    0.938176,
+    0.93872,
+    0.939264,
+    0.939808,
+    0.940352,
+    0.940896,
+    0.94144,
+    0.941984,
+    0.942528,
+    0.943072,
+    0.943616,
+    0.94416,
+    0.944704,
+    0.945248,
+    0.945792,
+    0.946336,
+    0.94688,
+    0.947424,
+    0.947968,
+    0.948512,
+    0.949056,
+    0.9496
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 2.3
+     },
+     {
+      "percentile": 0.2,
+      "value": 2.6
+     },
+     {
+      "percentile": 0.4,
+      "value": 3.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 3.35
+     },
+     {
+      "percentile": 0.8,
+      "value": 3.9
+     },
+     {
+      "percentile": 0.9,
+      "value": 4.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.0,
+    "zero_point": null
+   },
+   "question_id": 47113,
+   "reasoning": "(a) **Time left:** The outcome will be known on Thursday 10 December 2026, about 9 days from now. The target is week 49 data, two data-weeks past the latest published value (week 47). Week 48 will appear on 3 December.\n\n(b) **If nothing changed:** about 2.96 per 100k.\n\n(c) **If the current trend continued:** compounding the latest +29% weekly jump gives roughly 3.8\u20134.9. That jump looks partly noisy, though. Hospital cases were flat (2,020 vs 1,990) and positivity rose only modestly (7.1% vs 6.7%). A trend of +5\u201310% per week gives about 3.3\u20133.6.\n\n(d) **Experts and markets:** UKHSA describes admissions as \"increasing\" at a \"low\" level. There are no markets. Past early-December changes were up in 2023 (+28%), flat in 2024 and up in 2025. Later in December the rate fell in both 2024 and 2025.\n\nSome factors push the rate up:\n- Several faster-growing lineages are spreading (TK.1, PJ.2.1).\n- Vaccine uptake among people aged 75 and over is lower than last year.\n- The surge in flu admissions brings more testing, and with it more incidental COVID detections.\n\nOther factors push it down:\n- Positivity has been flat since early November.\n- The week 47 jump may be noise.\n- First-published figures for the latest week tend to be incomplete.\n\n(e) **Low scenario:** The week 47 jump was a blip or reflects reporting artefacts. Positivity eases, and pressure from flu leads to less COVID testing or slower reporting from trusts. The rate falls back to about 2.2\u20132.4.\n\n(f) **High scenario:** TK.1 or PJ.2.1 drives an early winter wave on top of the autumn base, with growth of 20\u201330% a week for two more weeks. The rate reaches 4.5\u20135+.\n\nMy median is about 3.2, with a wide spread to allow for unknowns.\n\nPercentile 10: 2.3\nPercentile 20: 2.6\nPercentile 40: 3.0\nPercentile 60: 3.35\nPercentile 80: 3.9\nPercentile 90: 4.5",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: UKHSA weekly COVID-19 hospital admission rate, England, week 49 of 2026 (report of 10 December 2026)**\n\n**Current state**\n\n- The most recent report I found is the 26 November 2026 report, which covers data up to week 47 (16\u201322 November). The overall weekly hospital admission rate for COVID-19 increased to 2.96 per 100,000 compared with 2.29 per 100,000 in the previous week. The report labels this week 48, but the figure is the week 47 data, which matches the question's example.\n- The 26 November report notes that as of 24 November 2026, there were a total of 2,020 COVID-19 cases identified in hospital settings in week 47, remaining stable compared with 1,990 cases in the previous week.\n- Hospital rates are highest among the oldest group. The highest hospital admission rate for COVID-19 was in those aged 85 years and over (increasing to 28.88 per 100,000 compared with 22.16 in the previous week). This is not the figure the question resolves on.\n- The 26 November report describes COVID-19 hospital admissions as increasing at a Low level.\n\n**Recent trajectory (national overall rate, per 100,000, by data week)**\n\n- Data week 36 (10 Sep report): 0.50, stable from 0.49. The overall weekly hospital admission rate for COVID-19 was stable at 0.50 per 100,000 compared with 0.49 per 100,000 in the previous week.\n- Data week 38 (24 Sep report): 1.20, up from 0.81.\n- Data week 40 (8 Oct report): 2.04, up from 1.75.\n- Data week 43 (5 Nov report): 2.58 in the prior week. The 5 November report showed a decrease: the overall weekly hospital admission rate for COVID-19 decreased to 2.23 per 100,000 compared with 2.58 per 100,000 in the previous week. I read that 2.23 as data week 44, though the report's own labelling is ambiguous. Week 45 was not found.\n- Data week 46: 2.29. Data week 47: 2.96.\n\nSo the rate rose roughly sixfold from late August/September to late November, with one dip in early November. Week-on-week moves have ranged from about \u221214% to about +48%.\n\n**Drivers and context**\n\n- A variant called TA.1 is rising. By October and November 2026, it expanded to account for roughly 25% to 30% of all sequenced COVID-19 cases in the UK. TA.1 is a descendant of XFG. In UKHSA's national flu and COVID-19 surveillance report published on 5 November 2026, TA.1 accounted for 30.2% of sequenced COVID-19 cases in England between 28 September and 11 October 2026.\n- Hospital positivity was falling in early November. SARS-CoV-2 (COVID-19) PCR positivity in hospital settings decreased slightly in week 44, with a rolling 7-day positivity rate of 7.6% up to Sunday, November 1, 2026 compared with 8.1% for the same period on the previous Sunday. I did not find the positivity figure for the most recent weeks.\n- The UKHSA data dashboard shows community case rates per 100,000 (7-day rolling) around 3.4\u20134.5 through November, with a figure of 3.39 for 25 November. That series is partial and not directly comparable with hospital admissions.\n\n**Scheduled before the question closes**\n\n- Reports appear to be published weekly on Thursdays. The question names 10 December 2026 as the report for week 49 data, and the 26 November report was on schedule. I did not confirm the 10 December date on GOV.UK, nor the date of any 3 December report, which would show week 48 data.\n\n**Base rates**\n\n- I did not find a systematic historical base rate for week-on-week changes in December. Within this 2026\u201327 season, rises have clearly dominated, with one reversal in early November. For the previous season, the week 1\u20132 2026 figures were 0.77 and 0.87, which is much lower than the current level.\n\n**Resolution if nothing changes**\n\n- The question resolves on the week 49 figure in the 10 December report, not on a fixed value. If the rate stayed at the last published level, the figure would be about 2.96. The question's fallback rules apply if the report is delayed or lacks a week 49 figure: the week 49 figure from the next report that contains it, or the report's data tables or a credible source.\n- The question specifies that figures are used as first published, so later revisions do not count. The 5 November and 26 November reports show that prior-week numbers can differ from earlier publications, so the comparison baseline may not match exactly.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (early-December weeks, prior seasons)**\n- 2023: the week 49 rate rose to 3.80 from 2.96 (In week 49 (ending 10 December 2023), the overall weekly hospital admission rate for COVID-19 increased slightly to 3.80 per 100,000).\n- 2024: the week 49 rate was essentially flat at 1.85 against 1.82 (remained stable at 1.85 per 100,000 compared with 1.82 per 100,000 in the previous week). The next report fell to 1.71 (slightly decreased to 1.71 (compared with 1.84 per 100,000 in the previous week)).\n- 2025: the 4 December report showed 1.03, up from 0.88 (increased to 1.03 (compared with 0.88 per 100,000 in the previous week)). The 11 December report showed 1.27, up from 1.08 (increasing at 1.27 per 100,000 compared with 1.08 per 100,000 in the previous week). By the 24 December report the rate was 0.91, down from 1.09 (decreasing at 0.91 per 100,000 compared with 1.09 per 100,000 in the previous week).\n\nSo three prior early-December changes were up, flat-to-up and up. Late December then fell in both recent seasons. Current 2.96 is roughly 2\u20133 times the 2025 early-December level. That is a small sample, so I would not treat it as a firm rule.\n\n**Primary source**\nThe latest report is 26 November 2026 (data for week 47, 16\u201322 November). The rate was 2.96 per 100,000 compared with 2.29 per 100,000 in the previous week. The series page was last updated on 26 November and Added week 48 report. I found no 3 December report yet (today is 1 December). I could not confirm the 10 December date on GOV.UK. One third-party note says UKHSA moved to publishing the Flu and Covid surveillance reports fortnightly over the summer, so publication cadence is worth checking.\n\n**Strongest evidence against a further rise**\n- Positivity is not clearly climbing. Hospital PCR positivity was 7.1% up to Sunday 22 November 2026 compared with 6.7% the week before, but was 7.6% in week 44 and 7% compared with 7.2% on the previous week in week 46. Positivity has been roughly flat-to-down since early November.\n- Wales also reported test positivity fell slightly to 8.5% in hospitals and GP practices for week ending Nov 22, 2026 from 8.8%.\n- The 2.96 figure is a single-week jump. The first rundown noted an earlier fall in early November, and the 2025 and 2024 patterns both show reversals in mid-December.\n\n**Already decided?**\nNothing I found suggests the outcome is settled. The 10 December report has not been published, and no week 49 figure exists yet.\n\n**Could not find**\n- Confirmation of the 10 December publication date on GOV.UK.\n- Any week 48 data, including the 3 December report or its positivity.\n- A systematic historical base rate beyond the three prior seasons above.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T01:37:48.034307+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:00:00+00:00",
+ "status": "forecast",
+ "title": "What will the UKHSA weekly COVID-19 hospital admission rate for England be in the surveillance report published 10 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46855"
+}
