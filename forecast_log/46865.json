@@ -1,0 +1,438 @@
+{
+ "accessed_at": "2026-12-01T03:39:53.808382+00:00",
+ "close_time": "2026-12-01T06:33:34+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.161907,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001157,
+   "in": 4069,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015364,
+   "in": 3917,
+   "out": 753,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.031888,
+   "in": 9374,
+   "out": 1314,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03808,
+   "in": 63707,
+   "out": 3418,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037664,
+   "in": 58487,
+   "out": 3630,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.036968,
+   "in": 4687,
+   "out": 911,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000786,
+   "in": 2469,
+   "out": 1079,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T06:33:34+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T03:41:05.256833+00:00",
+ "num_forecasters": 65,
+ "open_time": "2026-12-01T03:33:34+00:00",
+ "post_id": 46865,
+ "prediction": {
+  "cdf_size": 8,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.18604190473333335,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.48417047623333326,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.7361457143,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.8859242856999999,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.9532861904333333,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.9810880952666666,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.9943846666666666,
+    "value": 6.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 6.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.185424,
+  0.481702,
+  0.732334,
+  0.881893,
+  0.949943,
+  0.978868,
+  0.993446
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47123,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.179449,
+    0.477577,
+    0.726256,
+    0.876034,
+    0.946693,
+    0.977791,
+    0.994055
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.18,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.48,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.73,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.88,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.95,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 6.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.5,
+    "zero_point": null
+   },
+   "question_id": 47123,
+   "reasoning": "(a) The window closes at 12:00 UTC on 11 December, and the table is read at 23:59 UTC that day. That is about 10 days until the window opens and 11 days until the outcome is known.\n\n(b) If nothing changed, the Long March 12 at about 07:00 UTC on 10 December would be the only dated launch, so the count would be 1. Starlink and Chinese launches are usually added only 1\u20132 weeks ahead, so the real count is likely higher.\n\n(c) The 2026 pace is about 283 launches in 334 days, or 0.85 per day. The recent pace is about 1.3 per day. Over 1.5 days that gives an expected count of 1.3 to 1.9. I take about 1.6, since late-year cadence tends to rise and December often has a push in Chinese launches. Launches are overdispersed relative to Poisson.\n\n(d) I have no market data. The question creator's note that the count is likely not above 6 is consistent with a mean of around 1.5 to 2.\n\n(e) Low outcome: a stretch with few launches, with the Long March 12 slipping out of the window and SpaceX pausing after an anomaly or grounding. That gives 0.\n\n(f) High outcome: several Starlink launches from Florida and California, plus multiple Chinese launches and a Rocket Lab or Russian launch, all inside the 36 hours. That gives 5 or more.\n\nPoisson with a mean of about 1.6 gives roughly 0: 20%, 1: 32%, 2: 26%, 3: 14%, 4: 6%, 5: 2%. I widen the tails slightly for overdispersion.\n\nOutcome 0: 18%\nOutcome 1: 30%\nOutcome 2: 25%\nOutcome 3: 15%\nOutcome 4: 7%\nOutcome 5: 3%\nOutcome 6: 1.5%\nOutcome above 6: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.159669,
+    0.438017,
+    0.696586,
+    0.866144,
+    0.946693,
+    0.977791,
+    0.994055
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.16,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.44000000000000006,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.7000000000000001,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.8700000000000001,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9500000000000001,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9950000000000001,
+      "value": 6.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.5,
+    "zero_point": null
+   },
+   "question_id": 47123,
+   "reasoning": "(a) The window closes at 12:00 UTC on 11 December, so about 10.5 days from now (1 December). The count is fully known shortly after that.\n\n(b) If nothing changed, the Long March 12 flies at about 07:00 UTC on 10 December, which gives a count of 1. Unlisted launches would add to that.\n\n(c) If the current trend continued, the pace is about 0.85 to 1.3 launches per day. Over 36 hours that is 1.3 to 2 launches, so the expected count is about 1.8. The 2026 pace is about 0.86 per day, and the recent pace is faster. In 2025, Starlink and Chinese launches made up a large share. The window is 1.5 days, so the mean is about 1.3 to 1.9. I'll take roughly 1.7, with overdispersion.\n\n(d) I found no market data. Experts would estimate around 1 to 2 launches, and the question creator says the count is likely no higher than 6.\n\n(e) A low outcome could come from a SpaceX stand-down, for example a Falcon 9 anomaly grounding the fleet, combined with the Long March 12 slipping and a quiet Chinese schedule. That would give 0.\n\n(f) A high outcome could come from several Starlink launches, multiple Chinese launches (cadence is rising toward 140 a year), plus Rocket Lab, Russian and Indian launches all landing in the window. That could give 5 or more.\n\nThe distribution is Poisson-like with a mean near 1.7, with extra dispersion. With a mean of 1.7, Poisson gives P(0) = 0.18, P(1) = 0.31, P(2) = 0.26, P(3) = 0.15, P(4) = 0.06, P(5) = 0.02. Widening for overdispersion gives these probabilities.\n\nOutcome 0: 16%\nOutcome 1: 28%\nOutcome 2: 26%\nOutcome 3: 17%\nOutcome 4: 8%\nOutcome 5: 3%\nOutcome 6: 1.5%\nOutcome above 6: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.159669,
+    0.447907,
+    0.706476,
+    0.866144,
+    0.946693,
+    0.977791,
+    0.994055
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.16,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.44999999999999996,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.71,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.87,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.95,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 6.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.5,
+    "zero_point": null
+   },
+   "question_id": 47123,
+   "reasoning": "(a) The window closes at 12:00 UTC on 11 December, and the table is read at 23:59 UTC that day, so the outcome is known about 10.5 days from now (today is 1 December).\n\n(b) If nothing changed, only the Long March 12 (about 07:00 UTC on 10 December, unconfirmed) is scheduled in the window, so the count would be 1. That is almost certainly an undercount, because Starlink and Chinese launches are added late.\n\n(c) The recent pace is about 1.0 to 1.3 launches per day. Over 36 hours (1.5 days) that is about 1.5 to 2. The annual average of 0.85 per day gives about 1.3. The Dec 2025 pace was high. SpaceX flies about 0.4 per day, which is roughly 0.6 in the window. China flies about 0.25 per day, roughly 0.4. Other providers add about 0.3. The mean is about 1.5 launches, with 1.6 as an upper-middle estimate once the late additions are counted. Launches cluster, so dispersion is somewhat above Poisson.\n\n(d) No markets exist for this. The experts' manifest shows 1 known launch, and the question creator thinks the count is unlikely to exceed 6.\n\n(e) Low scenario: a Falcon 9 stand-down or weather delays on the US coasts, the Long March 12 slips past 11 December, and few Chinese launches are added. The count is 0.\n\n(f) High scenario: several Starlink launches from Florida and California, 2 to 3 Chinese launches, plus Rocket Lab, a Russian military launch or an Indian launch. The count reaches 5 to 6 or more.\n\nPoisson with mean 1.6 gives: P(0) 20%, P(1) 32%, P(2) 26%, P(3) 14%, P(4) 6%, P(5) 2%, with the rest above that. Allowing for overdispersion and a mean closer to 1.7, I'll shift slightly toward the tails.\n\nOutcome 0: 16%\nOutcome 1: 29%\nOutcome 2: 26%\nOutcome 3: 16%\nOutcome 4: 8%\nOutcome 5: 3%\nOutcome 6: 1.5%\nOutcome above 6: 0.5%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.219009,
+    0.536917,
+    0.785596,
+    0.915594,
+    0.966473,
+    0.987681,
+    0.995044
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.22,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.54,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.79,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.92,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9700000000000001,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9960000000000001,
+      "value": 6.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.5,
+    "zero_point": null
+   },
+   "question_id": 47123,
+   "reasoning": "**(a) Time left:** About 10.5 days. The window closes at 12:00 UTC on 11 December 2026. The Wikipedia table is read at 23:59 UTC that day.\n\n**(b) If nothing changed:** The only dated mission in the window is the Long March 12 (SatNet LEO Group), listed for 10 December at about 07:00 UTC. If it flies as listed, the count is 1.\n\n**(c) If the current trend continued:** The recent pace is about 1.0\u20131.3 launches per day, and December is usually busy. That gives a mean of roughly 1.5 launches in 36 hours. The components are:\n- **Starlink and other SpaceX launches:** about 0.55 expected.\n- **Long March 12:** about 0.35. It has already slipped once and is marked \"to be confirmed\", but it could slip about 29 hours and still count.\n- **Other Chinese launches:** about 0.4.\n- **Everyone else, including possible unannounced Russian military launches:** about 0.2.\n\n**(d) Experts and markets:** No market exists. Manifests show one dated launch in the window. A simple Poisson base rate gives about 1.25\u20131.5 expected launches, with clustering making the real distribution more spread out.\n\n**(e) Low-outcome scenario:** The Long March 12 slips beyond 11 December. SpaceX has a weather or range lull, or a Falcon 9 anomaly grounds the fleet. China flies nothing else in the window. The count is 0.\n\n**(f) High-outcome scenario:** The Long March 12 flies, and SpaceX launches two Starlink batches from both coasts. China adds another Long March or a commercial rocket such as Kinetica or Zhuque, and a Russian Plesetsk military launch appears unannounced. The count reaches 4\u20135.\n\nOutcome 0: 22%\nOutcome 1: 32%\nOutcome 2: 25%\nOutcome 3: 13%\nOutcome 4: 5%\nOutcome 5: 2%\nOutcome 6: 0.6%\nOutcome above 6: 0.4%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: orbital launch attempts, 00:00 UTC 10 Dec to 12:00 UTC 11 Dec 2026 (36-hour window)**\n\n**Current state of things**\n\n- **Year-to-date totals conflict across sources.** One tracker shows 282 launches so far in 2026, updated daily, with 2025 at 330. A Wikipedia summary lists 276 total, 268 successes, 8 failures for 2026, with the last launch on 26 November. An earlier snapshot had 245 orbital launch attempts in 2026 as of 17 October 2026. The sources use different criteria; I could not reconcile them.\n- **Recent pace.** Using the Wikipedia figure (276 launches over roughly 330 days), the average is about 0.84 launches per day. Over a 36-hour window that is about 1.25 launches. This is my own arithmetic, not a forecast. The 2025 total of 324 launches gives a similar figure.\n- **Provider mix.** SpaceX flew 120 of them (49%); by country, the United States launched 146 and China 72. The Chinese cadence is rising: CNSA targeted 140 launches for the year after a national record of 92 in 2025.\n- **Wikipedia table.** The Q4 2026 list exists, but the portions I could retrieve only showed October entries. I could not verify its December rows, so I cannot confirm what it currently lists for the window.\n\n**Scheduled before the window closes**\n\n- **Long March 12, 10 Dec 2026, Wenchang.** A launch-schedule tracker lists it for 10 Dec 2026 from Wenchang's commercial LC-2 pad. No UTC time was given, so whether it falls inside the window (depending on time of day) is unknown.\n- **Falcon 9 launches nearby but outside the window.** The same tracker lists a Vandenberg Falcon 9 on 2 Dec 2026, 20:30 UTC and a Cape Canaveral Falcon 9 on 4 Dec 2026, 12:55 UTC. Neither is in the window.\n- **Undated December missions.** Next Spaceflight lists several missions only as NET December, 2026, including a Vega C (METOP-SG B1), a Falcon 9 (CHORUS), and a Falcon 9 (Globalstar 2-R Mission 2). Some Falcon 9 missions also show as \"December 2026\" with no day. I could not confirm which, if any, fall on 10 or 11 December.\n- **Ariane 62.** The tracker lists 18 Dec 2026, 00:36 UTC, which is outside the window. Next Spaceflight gives a different NET date (NET December 17, 2026), so the sources disagree.\n- **Vulcan.** Vulcan had a failure on November 15, 2026, which may affect any Vulcan launch in December. I did not find information on its return-to-flight schedule.\n- **Amazon Leo.** The Falcon 9 batch is listed for December 2026 with no specific date.\n\n**Base rate and how often this happens**\n\n- Over a 36-hour window, the Poisson-style rough benchmark is about 1.2\u20131.3 expected launches. That implies roughly a quarter to a third chance of zero launches and a similar chance of exactly one. This is arithmetic from the annual rate, not a forecast.\n- Launches cluster, so the real distribution is more dispersed than Poisson. Chinese launches are often announced only shortly before liftoff.\n- **Counting differences.** Other trackers give different totals for the same period (for example, one source says BryceTech's Year in Review counts 325 for 2025, versus 324 elsewhere). The question's GCAT tie-breaker avoids this for disputed times, but not for the choice of which launches count.\n\n**How it resolves if nothing changes**\n\n- Count the Wikipedia \"Orbital launches\" rows with liftoff from 00:00 UTC 10 Dec to before 12:00 UTC 11 Dec, as read at 23:59 UTC 11 Dec.\n- Known candidate: the Long March 12 on 10 Dec, if its UTC liftoff time falls in the window. The undated Falcon 9 and Vega C missions could add to the count if they fly on those dates.\n- Launches missing from the table are supplemented from the GCAT log. Some launches have been listed with dates that changed, so the count may shift before the window closes.\n\n**Gaps I could not fill**\n\n- Verified December entries and times from the Wikipedia table.\n- A confirmed UTC time for the Long March 12 launch.\n- Confirmed dates for the undated December missions.\n- Any GCAT data for this period.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate.** I could not find a historical count of launches in comparable 36-hour windows. The best proxy is annual pace: 2025's roughly 324 launches (first rundown) is about 0.89 per day, or about 1.3 per 36 hours. The 2026 pace is similar. I have no distribution of counts, so the zero-to-two spread is unverified.\n\n**Primary source.** The Wikipedia Q4 2026 page I retrieved shows only October rows, so I still have no first-hand December entries from the \"Orbital launches\" table. Its Long March 12 article lists a 10 December 2026 07:00 launch from Wenchang Commercial, LC-2 for Huliangwang \u00d7 9 (SatNet LEO Group ? with the status Planned. That 07:00 UTC time falls inside the window, which also means the launch could slip about 29 hours and still count.\n\n**Timing corroboration.** Rocketlaunch.org gives the same slot as 10 Dec, 7:00am UTC, and Next Spaceflight shows December 10, 07:00, but labels it NROL-132. The payload conflict does not necessarily change the time. Recent Long March 12 flights were about monthly: 8 November 2026, 20:24 (Y11), following 9 October and 17 September. A 10 December date fits that cadence.\n\n**Evidence against the first rundown's implied count.**\n- The Long March 12 date is a single planned entry, and Chinese schedules are often revised.\n- The Vulcan/Amazon Leo entry on Visit Space Coast is stale. It shows November 12, 2026, which is before the window, so it cannot be counted as a December launch.\n- The other December items are undated. One tracker lists Projected To Launch December, 2026 for several missions, and another shows NET Dec 2026 (est.) for Amazon Leo. Neither gives a day, so neither can be placed in the window.\n- Ariane 62 is outside the window on either source's date.\n\n**Already decided?** No. The window is more than a week away and no launch in it has occurred yet.\n\n**What I could not find:**\n- Historical counts of 36-hour windows.\n- Verified December rows from the Wikipedia table.\n- The GCAT log for this period.\n- A confirmed date for any undated December mission.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-01T03:40:36.493134+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:59:00+00:00",
+ "status": "forecast",
+ "title": "How many orbital launch attempts will lift off worldwide between 00:00 UTC on 10 December and 12:00 UTC on 11 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46865"
+}
