@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-01T08:00:04.013000+00:00",
+ "close_time": "2026-12-01T10:49:52+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.128334,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001045,
+   "in": 2950,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.010786,
+   "in": 2488,
+   "out": 581,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.023258,
+   "in": 6414,
+   "out": 1043,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 9,
+   "cost": 0.002436,
+   "in": 13817,
+   "out": 2110,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024532,
+   "in": 33230,
+   "out": 2417,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037067,
+   "in": 52584,
+   "out": 3617,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.028528,
+   "in": 3207,
+   "out": 785,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000682,
+   "in": 1727,
+   "out": 1018,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T10:49:52+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T08:01:14.019878+00:00",
+ "num_forecasters": 173,
+ "open_time": "2026-12-01T07:49:52+00:00",
+ "post_id": 46879,
+ "prediction": 0.9499999999999998,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47137,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.93,
+   "question_id": 47137,
+   "reasoning": "(a) About 10 days remain until the deadline of 23:59 UTC on December 11, 2026.\n\n(b) The status quo is that the Browns have announced surgery on Watson's left knee for Monday, November 30. That surgery would fall inside the window. Reports of the operation will probably appear, since the team has issued post-surgery statements for Watson before. If those reports exist, the question resolves YES.\n\n(c) A NO scenario: the Nov 30 surgery was postponed. For example, swelling or a complication could push it back, or the team might say only that a staged procedure is planned. The initial surgery could also be delayed past Dec 10, and no credible report of surgery would then appear by the deadline. A smaller risk is that the resolver reads the \"is undergoing\" reports as insufficient and finds no completion report. That seems unlikely, because the team will almost certainly confirm the operation or mention it in a roster move such as the injured reserve placement.\n\n(d) A YES scenario: the Browns post \"Watson underwent successful surgery\" on Nov 30 or Dec 1, or the IR announcement and coach press conferences confirm the surgery occurred. The operation falls on or before Dec 10, so the question resolves YES.\n\nI'm somewhat cautious about the research assistant's account. The question background said only an ACL tear was feared and no surgery was scheduled as of Nov 30. The assistant describes a team announcement of a tibial plateau fracture and a Monday surgery. This is plausibly a later update, since it names specific surgeons and a staged second surgery. Its details look specific and credible, and the question creator's uncertainty could simply predate the announcement. The main risk is that the assistant's information is inaccurate. If it is accurate, YES is very likely.\n\nProbability: 93%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.95,
+   "question_id": 47137,
+   "reasoning": "(a) About 10 days remain until the deadline (report by 23:59 UTC on Dec 11, 2026), and today is Dec 1.\n\n(b) Status quo: surgery was scheduled for Monday, Nov 30, and the Browns announced it. Secondary reports say he underwent surgery Monday. If nothing changes, the question resolves YES, because a report that surgery occurred counts without a stated date, and surgery on Nov 30 falls before the Dec 10 cutoff.\n\n(c) A NO scenario: the Monday operation was postponed, for example because of swelling or a complication. Alternatively, no completion report appears by the deadline and a strict resolver refuses to treat \"undergoing today\" reports as confirmation. A third possibility is that the Nov 30 procedure was only a preliminary or non-operative one, with the real surgery pushed back. All of these look unlikely given the team's explicit statement of a fractured tibial plateau and lateral ligament repair by named surgeons.\n\n(d) A YES scenario: the Browns or credible outlets (AP, ESPN, NFL Network) report that Watson underwent surgery on Nov 30 at University Hospitals. The Browns would likely also post a completion note, as they did for his earlier surgeries. Reports in the following days, such as the IR placement and coach comments that he \"had surgery,\" would also suffice.\n\nThe main uncertainty is the resolver's strictness and a small chance of delay. Both are small, and the team publicly scheduled the surgery for the same day.\n\nProbability: 95%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.9,
+   "question_id": 47137,
+   "reasoning": "(a) **Time left:** About 10 days. The surgery must happen by December 10, and reporting counts if published by 23:59 UTC on December 11, 2026.\n\n(b) **Status quo:** Leans YES. My research assistant found a Browns announcement that Watson would have surgery on Monday, November 30, at University Hospitals, with named surgeons, to repair a fractured left tibial plateau and lateral ligaments. Secondary reports, including one attributed to AP, say he \"underwent surgery Monday.\" Under the criteria, a report that surgery occurred counts as YES unless a credible report dates it after December 10.\n\n(c) **Path to NO:** The research is wrong or misread. The question background says that as of November 30 nothing had been scheduled, and the injury was described as a feared ACL tear, not a tibial plateau fracture. That conflict is the main reason not to go higher. If no surgery happened yet, the team might wait for swelling to subside, especially with ligament damage, and operate after December 10. The NO scenario also requires that no credible completion report appears before the deadline.\n\n(d) **Path to YES:** The November 30 operation went ahead as the team announced. Fractures with ligament damage are typically fixed promptly, unlike isolated ACL tears that wait for swelling to settle. Reports that Watson underwent surgery are already circulating or will appear soon. A Browns completion statement is likely, since the team posted same-day completion notices for both of his earlier operations.\n\n**Rationale:** The specific, team-sourced announcement of a November 30 operation, plus secondary completion reports, makes YES very likely. The criteria explicitly accept an undated report of completed surgery. I discount somewhat for two risks: the research may be unreliable given its conflict with the background, and a strict resolver might demand a team completion statement.\n\nProbability: 90%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.96,
+   "question_id": 47137,
+   "reasoning": "(a) About 10 days remain until the question closes (December 11, 2026 at 23:59 UTC), and today is December 1.\n\n(b) The status quo is that the Browns announced surgery for Monday, November 30, and secondary reports say it was performed. Left as is, this resolves YES, since a report that surgery occurred without a stated date counts, and no credible report places it after December 10.\n\n(c) A NO scenario would need the Monday surgery to have been postponed, for example because of swelling or a medical complication, with the operation moving past December 10 and no credible report of an earlier operation. Another path is a strict resolver who treats the November 30 reports as future-tense or in-progress and finds no completion report. That is unlikely, because the Browns normally post a \"successful surgery\" update and a beat reporter would almost certainly confirm it.\n\n(d) A YES scenario is the Browns or ESPN/NFL Network confirming that Watson underwent surgery at University Hospitals on November 30 with Dr. Voos. This appears to have already happened, per the AP-sourced reports. The team's own statement named the surgeons and a same-day date, which makes a late postponement unlikely.\n\nOne discrepancy: the question background says the injury was a feared ACL tear, while the research says the team announced a tibial plateau fracture and lateral ligament repair. Either way it is surgery on the left knee, and a fracture and ligament repair is an operative procedure. A second surgery later does not affect the outcome.\n\nThe team announced a specific date inside the window, the research found no sign of postponement, and secondary reports say it occurred. I put the probability very high.\n\nProbability: 96%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Bottom line:** The surgery was scheduled for Monday, November 30, 2026, which is inside the window. I found no post-operative confirmation that it took place, so the answer depends on whether that confirmation appears.\n\n**Current state (as of Dec 1, 2026)**\n- Watson was hurt in the Browns' 16-13 loss to the Raiders on Sunday night, November 29. The Browns announced that he will undergo surgery to repair a fractured left tibial plateau and lateral ligaments, which will end his 2026 season.\n- The team said he remained at University Hospitals overnight and will undergo surgery there on Monday. Dr. James Voos and Dr. John Sontich were named as the surgeons.\n- Other outlets described the timing differently. One said the Browns announced that QB Deshaun Watson is undergoing knee surgery today, and another reported he is undergoing surgery at University Hospitals today. Both reflect the same Monday procedure, but they are reports of an in-progress operation, not confirmation that it was completed.\n- A second surgery for the remaining injuries is expected in the coming months, the team said. The team did not give a recovery timeline.\n\n**Scheduled before the deadline**\n- The first surgery was set for November 30, which is before the December 10 cutoff.\n- The second surgery has no date. It is \"in the coming months,\" so it is unlikely to matter for this question unless the first operation were delayed.\n\n**Gaps**\n- I found no Browns statement or credible report saying the November 30 operation was completed or describing its outcome. My searches could not confirm that it happened as planned.\n- I found no report that places the operation on a different date.\n\n**Base rate and precedent**\n- The Browns have issued post-surgery statements for Watson before. For his 2024 Achilles repair, the team reported that QB Deshaun Watson underwent successful surgery today to repair his ruptured right Achilles tendon. For his 2024 shoulder surgery, the team released the following statement saying he had undergone surgery that day. This suggests a completion statement is likely, though I found none for the 2026 knee operation.\n\n**Resolution if nothing changes**\n- A Browns or credible report published by December 11 confirming the November 30 surgery was performed would resolve the question YES. The criteria accept a report that surgery occurred without a stated date, unless a credible report places it after December 10.\n- Reports saying he \"is undergoing\" surgery on November 30 are ambiguous. They might be read as confirmation, but a strict reading would require a completion report.\n- Without any report of the surgery by the deadline, the question resolves NO. The planned Monday surgery alone does not count.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (small sample):** In my results, Watson's two earlier operations both had same-day completion notices from the Browns. For the November 2023 shoulder surgery, the team posted an update following that day's successful shoulder surgery. For the 2024 Achilles repair, the team reported the surgery as successful on the day it was performed. That is 2 of 2 for Watson, with no wider NFL count. I could not find how often scheduled NFL surgeries get a completion report.\n\n**Primary source (Browns news page):** The team's Nov. 30 post is still future tense. It says Watson will undergo surgery there on Monday to repair the fracture and lateral ligaments. I found no Browns completion statement. A Yahoo version of the team statement quoted it as will undergo surgery there today, so the team's own wording varies. Some reports describe the operation in progress: the Browns announced that Watson is undergoing knee surgery today. Others report completion. Particle says he underwent surgery Monday, and an AP-sourced piece says the team said Watson underwent surgery on Monday. I could not verify the AP attribution against the team's own page.\n\n**Strongest evidence against YES / possible prior decision:**\n- The operation was scheduled for Nov. 30, which is before the Dec. 10 cutoff. The question's own rules say a report that surgery occurred, with no date, counts as YES. Reports dated Nov. 30 that say he underwent surgery Monday therefore appear to meet the criteria already. This makes the question close to decided YES.\n- The case against is narrow. The only team document I found is future tense, and the \"undergoing\u2026 today\" wording describes an operation in progress. A strict resolver could want a completion report, and the one I found is secondary (AP-attributed).\n- I found no sign of postponement. Nothing I saw suggests the Monday operation was moved.\n\n**Could not find:**\n- A Browns completion statement for the Nov. 30 operation.\n- Any description of the outcome or the surgical details.\n- A date or timeline for the second operation, which the team left open.\n- A base rate across NFL teams for scheduled-surgery completion reports.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T08:00:39.928541+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:59:00+00:00",
+ "status": "forecast",
+ "title": "Will Deshaun Watson have undergone surgery on his injured left knee before December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46879"
+}
