@@ -1,0 +1,209 @@
+{
+ "accessed_at": "2026-12-01T00:36:05.850244+00:00",
+ "close_time": "2026-12-01T03:22:40+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.178106,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.065192,
+   "in": 7648,
+   "out": 1730,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00096,
+   "in": 3631,
+   "out": 1193,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.010844,
+   "in": 2657,
+   "out": 553,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.027206,
+   "in": 7648,
+   "out": 1191,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.002393,
+   "in": 19594,
+   "out": 868,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012577,
+   "in": 13618,
+   "out": 2430,
+   "searches": 1,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023976,
+   "in": 24895,
+   "out": 2973,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.033996,
+   "in": 3824,
+   "out": 935,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000962,
+   "in": 2438,
+   "out": 1437,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T03:22:40+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T00:37:08.709526+00:00",
+ "num_forecasters": 194,
+ "open_time": "2026-12-01T00:22:40+00:00",
+ "post_id": 46854,
+ "prediction": 0.59,
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47112,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.59,
+   "question_id": 47112,
+   "reasoning": "(a) Time left: about 9 days, until the game on Thursday, December 10, 2026, with the result known that night.\n\n(b) Status quo: the game is played as scheduled in Foxborough. Vikings (8-3) at Patriots (6-5), with DeVito starting for New England and Cousins for Minnesota. The question has no status quo outcome as such, so the market line is the best anchor. The line makes the Patriots 4.5\u20135.5 point favorites, roughly a 65\u201368% win probability.\n\n(c) No scenario: Minnesota's pass rush (41 sacks) pressures DeVito into turnovers on a short week after the Bills game. Their defense holds the Patriots under 20 points, and the low-scoring game is decided late. A tie, which is rare, would also resolve No. Another route is DeVito regressing after one good game against a 1-10 Chargers team.\n\n(d) Yes scenario: New England's home field and its better offense by the numbers (14th in scoring against Minnesota's 26th) carry the game. Cousins and the Vikings' weak offense struggle in a cold-weather game, and Vrabel's team wins a close one. The Patriots might also sign Daniel Jones or get Maye back, which would raise their odds.\n\nConsiderations: the market line looks somewhat odd. A 5-point favorite for a 6-5 team with a backup QB against an 8-3 team suggests the market trusts Patriots ratings and Minnesota's weak offense is discounted. Power models say roughly even. The two sources also disagree on the line itself, since the research assistant couldn't find one. Taking the market as informative but shading toward the models gives about 58\u201360%. The Patriots also have a short week, and the line may move if Maye or Jones news changes.\n\nI'll blend the market's roughly 66% with the models' roughly 52% and land at about 59%.\n\nProbability: 59%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.61,
+   "question_id": 47112,
+   "reasoning": "(a) The game is on December 10, 2026, and today is December 1, so there are 9 days left.\n\n(b) There is no real status quo, since the game hasn't been played. If nothing changes, the game is played as scheduled and the favorite is the home team. The market has the Patriots as 4.5 to 5.5 point favorites, which implies about a 65% win chance.\n\n(c) A No scenario: Minnesota's pass rush (41 sacks) pressures DeVito, who is a backup-level quarterback. The Patriots turn the ball over, the Vikings' defense holds them to about 17 points, and Minnesota wins a low-scoring game on a short week for New England. Or the game ends in a tie, which is rare.\n\n(d) A Yes scenario: DeVito keeps playing efficiently, or Maye or a newly signed veteran like Daniel Jones plays. The Patriots' balanced offense (14th in scoring) beats Minnesota's 26th-ranked offense under Cousins at home. Minnesota's weak offense and the Patriots' home field then decide it.\n\nThe research assistant's information conflicts with the question background. It gives records of 5-5 and 7-3 and mentions a Carolina game for Minnesota, versus 6-5 and 8-3 in the background. The assistant's search was unreliable and found no lines, so I'll rely on the background's market numbers.\n\nThe market line implies about 65%. A power-rating model that rates the teams as even pulls that down a bit. Minnesota's record is better than its point differential suggests, and the Patriots' quarterback situation is uncertain, with DeVito being a small sample. A blend gives roughly 60%.\n\nProbability: 61%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.6,
+   "question_id": 47112,
+   "reasoning": "(a) About 9 days remain until the game on December 10, 2026. The result will be known that night.\n\n(b) The status quo is that the game is played as scheduled in Foxborough. Patriots are about a 4.5\u20135.5 point home favorite, with Tommy DeVito at quarterback, Maye still out, and Cousins starting for Minnesota. The status quo points to a modest Patriots edge, about 60\u201365%.\n\n(c) No scenario: The Patriots run into a short week after the Buffalo game, and DeVito regresses against a Vikings defense that leads the league in sacks. The Vikings win a low-scoring game on defense and turnovers, and Minnesota's 8-3 record shows it wins close games. A tie also resolves No, but that is only about 0.5% likely.\n\n(d) Yes scenario: The Patriots' balanced offense (14th in scoring) faces a Vikings offense ranked 26th in scoring and 29th in yards, with home-field advantage. DeVito stays efficient, or the Patriots sign Daniel Jones or Maye returns. New England's defense contains Cousins and wins by a touchdown or so.\n\nThe market line implies about 65%, but the market's favorite status seems somewhat questionable given the records. Minnesota's 8-3 record with a poor offense suggests some luck, and its point differential is positive but modest. The Patriots' point differential is likely around even, and DeVito is a weak quarterback. The market has information on injuries and ratings that I lack, though, and the question background says the line was set after the DeVito news, so I defer to it mostly. There is also uncertainty over what happens in the Bills and Panthers games and over injuries. I shade a little toward the models, at about 60%.\n\nProbability: 60%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.58,
+   "question_id": 47112,
+   "reasoning": "(a) The game kicks off Thursday, December 10, 2026 at 8:15 p.m. ET, about 9\u201310 days from now. The result will be known that night.\n\n(b) There is no result yet, so the status quo is the current pricing. The background describes New England as a 4.5\u20135.5 point home favorite (about 65\u201367% implied), while at least one power-rating model has the teams even.\n\n(c) **No scenario:** Minnesota's league-leading pass rush (41 sacks) overwhelms Tommy DeVito on a short week. DeVito is in his second or third New England start, and the Bills will have just beaten up the Patriots on Sunday. Kirk Cousins manages a low-scoring game and the Vikings win something like 20\u201316. A tie would also resolve No.\n\n(d) **Yes scenario:** DeVito keeps building on his efficient debut against the weak Chargers. The Patriots' top-15 offense moves the ball against a Vikings team whose offense ranks 26th in scoring and 29th in yards. Minnesota has to travel east on a short week. New England wins at home, something like 24\u201317. A Daniel Jones signing or a surprise Drake Maye return would strengthen this further.\n\n**Rationale:**\n- **Market price:** A home favorite of about 5 points usually wins around 65\u201368% of the time. However, my research assistant could not find any posted line, so this figure comes only from the question background.\n- **Model disagreement:** The power-rating model has the game even, which pulls my estimate down.\n- **Generic base rate:** Home teams have won only about 54% of games recently.\n- **Points against New England:** The Patriots are relying on a backup quarterback, their schedule is tough (Bills, Vikings, Chiefs), and Minnesota has the better record.\n- **Points for New England:** Minnesota's offense is weak, and its 8-3 record looks inflated relative to its underlying numbers. That may explain why the market favors the Patriots.\n- **Rest:** Both teams play Sunday, so the short week is roughly symmetric, though Minnesota has to travel.\n\nBlending the market, the model and the base rate, I land modestly above even, below the market price.\n\nProbability: 58%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.59,
+   "question_id": 47112,
+   "reasoning": "(a) About 9 days. Today is December 1, 2026, and the game kicks off December 10 at 8:15 p.m. ET, so the result will be known that night.\n\n(b) The game hasn't been played, so there is no default result. The current state favors New England: they are at home, and the background cites 4.5\u20135.5 point lines implying about a 65% win chance. My research assistant could not find a posted line, so treat that market figure with some caution.\n\n(c) No scenario: Minnesota's league-leading pass rush (41 sacks) overwhelms Tommy DeVito on a short week. Cousins manages a low-scoring game, and the Vikings win something like 20-16. The Patriots may also be worn down physically by the Bills game four days earlier.\n\n(d) Yes scenario: Minnesota's weak offense (26th in scoring, 29th in yards) stalls on the road. Its Sunday game in Carolina followed by travel to Foxborough adds to the strain. DeVito plays efficiently, as he did against the Chargers, and New England wins by a field goal or more.\n\n**Rationale**\n- **Case for New England:**\n  - Betting markets reportedly make them a home favorite of about 5 points.\n  - Their offense is clearly better on paper (14th vs. 26th in scoring).\n  - Minnesota's 8-3 record looks inflated relative to its yardage and scoring numbers, and it lost three of four after a 6-0 start.\n  - Both teams play on Sunday, December 6, so the short week is roughly neutral. Minnesota bears the extra travel.\n  - Home-field advantage has shrunk to about 54%, but it is still positive.\n- **Case against:**\n  - New England has lost its starting quarterback.\n  - DeVito's good performance came against a 1-10 Chargers team.\n  - At least one power-rating model calls the game even.\n  - I couldn't verify the betting line myself.\n- **Blend:** I weight the market more heavily but shade toward the model. That puts New England at roughly 58\u201360%.\n\nProbability: 59%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.59,
+   "question_id": 47112,
+   "reasoning": "(a) **Time left:** The game kicks off Thursday, December 10, 2026, at 8:15 p.m. ET. That is about nine days from today (December 1), and the result will be known that night.\n\n(b) **Status quo:** Markets reportedly favor New England by 4.5\u20135.5 points at home. If nothing changes, the Patriots are modest favorites to win. A status-quo \"outcome\" here is just the favorite's win probability, not a certainty.\n\n(c) **No scenario:** Minnesota's league-leading pass rush (41 sacks) overwhelms Tommy DeVito on a short week. The Patriots' banged-up roster comes off a physical game against 10-1 Buffalo four days earlier. Cousins does enough in a low-scoring game, and the Vikings win something like 20-16.\n\n(d) **Yes scenario:** DeVito keeps playing efficiently, as he did against the Chargers. New England's clearly better offense (14th vs. 26th in scoring, 12th vs. 29th in yards) moves the ball against a Vikings team that has lost three of its last five. Home field and a Thursday-night trip for Minnesota help, and the Patriots win by a field goal or more.\n\n**Rationale:**\n- **The case for New England:**\n  - The stated market spread implies roughly 65\u201367% for the Patriots.\n  - Points scored and allowed favor them more than the records do. Minnesota's 8-3 looks inflated: its offense averages 278 yards per game, and it opened 6-0 before slowing down.\n  - Home teams win about 54% of games in the current era.\n- **Reasons to shade toward even:**\n  - My research assistant could not verify any posted line, so the background's figures are unconfirmed.\n  - At least one power-rating model calls the game even.\n  - DeVito has only one start for New England, and it came against a 1-10 team.\n  - Minnesota's elite pass rush is a bad matchup for a backup quarterback.\n  - Both teams play Sunday before this game, so the short week is roughly neutral for both, though New England's opponent is far tougher.\n- **Wildcards:** Maye's status is uncertain because he is still on the active roster, and a Daniel Jones signing is possible. Either would mostly push the odds upward.\n\nBlending the market (about 66%) with the model (about 50%), and leaning toward the market, I land in the high 50s.\n\nProbability: 59%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Vikings at Patriots, Week 14 (Thu, Dec 10, 2026, 8:15 PM ET, Gillette Stadium)**\n\n**Current state**\n- **Schedule is confirmed by several sources.** The NFL's Week 14 page lists it as the Thursday Night Football game, Vikings at Patriots, Thursday, December 10th, 8:15 PM. The Patriots' and Vikings' own schedule pages show the same date, and the Patriots list PRIME VIDEO / WCVB & WMUR as broadcasters. The Vikings' page lists the kickoff as 7:15 PM CST, which is the same moment.\n- **Patriots are the home team.** The game is at Gillette Stadium, per the NFL page and the Patriots' schedule.\n- **Records are unclear.** One prediction site lists the Patriots at 5-5 and the Vikings at 7-3 (5-5 W L W L L for NE; 7-3 W L L W L for MIN). I could not confirm these against an official standings source, so treat them as unverified.\n- **Recent form is mixed.** The same site shows Minnesota with a 10-35 loss at Detroit and a 27-45 loss to Green Bay, but I could not reliably parse the full last-five results for either team. The Patriots' Week 1 result was a 13-10 loss to the Seahawks.\n- **Injuries and rosters.** Rotowire's injury reports for both teams did not load in the results, so I have no confirmed current injury status.\n- **Betting market.** I could not find a posted spread, moneyline, or total. Rotowire's page for the game showed no lines, and eDraft reports No line movement recorded yet. Without a market price, I cannot give the implied win probability.\n\n**Scheduled before the question closes**\n- Both teams play earlier in the week: The Vikings have a game against the Carolina Panthers on December 6, while the Patriots will play the Buffalo Bills on the same day.\n- Injury reports, lineup news, and betting line movement will develop in the days before the Thursday game. I found no other scheduled events affecting the game itself.\n- Source conflict: the NFL's Week 14 page includes a \"Teams on Bye\" list that names the Patriots, which contradicts their scheduled game. This looks like a scraping or template error, since the Patriots are clearly on the schedule elsewhere. I did not resolve this with a second search.\n\n**Base rate**\n- I did not find a sourced historical base rate. From general knowledge (not from these searches), NFL home teams win somewhat more than half of regular-season games, roughly 55\u201358% in recent decades. That is a general pattern, not a specific figure for this matchup.\n- Head-to-head history is thin: one prior meeting in the source data (MIN 33 2022 26 NE, Minnesota win), plus an older 2018 game. Small samples like this carry little predictive weight.\n\n**Resolution if nothing changes**\n- The game is set for Thursday, December 10, 2026, at 8:15 PM ET. If it is played as scheduled, the question resolves Yes if New England wins and No if Minnesota wins. Overtime counts toward the result, and a tie resolves No.\n- If the game is postponed, the question resolves on the rescheduled game. If it is cancelled and never played, the question is annulled.\n- The official result will appear on the NFL game page linked in the question.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Corrections first.** The first rundown's records are stale. After Week 12, the Patriots are 6-5 after a 35-10 win over the Chargers, and the Vikings are 8-3 ([Yahoo Sports](https://sports.yahoo.com/nfl/articles/where-patriots-stand-afc-playoff-002256302.html), [CBS Sports](https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-bills-49ers-10-wins-rams-patriots-wild-card/)). The 5-5 and 7-3 figures should be dropped.\n\n**1. Base rate**\n- Home teams won 56.0% of NFL regular-season games from 1999 to 2025 (3,905 of 6,967), but only 53.9% from 2021 to 2025 ([GitHub/nflverse](https://github.com/1110shivampatel/nfl-home-advantage)).\n- Another analysis puts 2019\u20132025 at 53.6% and reports 2024 and 2025 both at 53.6% ([NFL Analytic](https://nflanalytic.com/explainer-home-field-advantage.html)). The two sources disagree slightly on the averages, but both show a shrinking edge.\n- Since 2017, the Patriots have won 50 of 84 home games (59.5%) ([TeamRankings](https://betiq.teamrankings.com/nfl/betting-trends/win-loss-records-at-home/?season=since-2017)). That is a small sample and may not reflect current form.\n\n**2. Primary source.** I did not retrieve the NFL game page, so I cannot confirm its current status or any score. The \"Teams on Bye\" conflict remains unresolved. I found no betting line or injury report.\n\n**3. Evidence against a Patriots win**\n- Their record is worse. Minnesota is 8-3 and New England is 6-5 and only just in the playoff picture ([NFL.com](https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games)).\n- Quarterback Drake Maye is out, and the Patriots' offense is led by Tommy DeVito, a backup ([CBS Sports](https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-bills-49ers-10-wins-rams-patriots-wild-card/)). Commentators say it is hard to see them making the playoffs without Maye ([NBC Sports](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-12)).\n- Their Week 12 win came against a 1-10 Chargers team, so it says little about strength. Their next three games are against the Bills (10-1), the Vikings and the Chiefs (8-3) ([NFL.com](https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games)).\n\n**Already decided?** Nothing I found suggests this. The game has not been played, and no postponement or cancellation appeared in my sources.\n\n**Could not find:** Maye's current injury status, Minnesota's injury report, any betting line, and a verified Patriots\u2013Vikings head-to-head history. I also could not confirm the first rundown's Week 1 result or last-five form for either team.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 1,
+ "research_second": true,
+ "research_time": "2026-12-01T00:36:35.129960+00:00",
+ "scheduled_resolution_time": "2026-12-11T06:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the New England Patriots beat the Minnesota Vikings in their Week 14 game on December 10, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46854"
+}
