@@ -1,0 +1,138 @@
+{
+ "accessed_at": "2026-12-01T16:22:25.670085+00:00",
+ "close_time": "2026-12-01T19:18:54+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.080481,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000763,
+   "in": 2780,
+   "out": 971,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.039152,
+   "in": 8451,
+   "out": 2225,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 6,
+   "cost": 0.001309,
+   "in": 10330,
+   "out": 551,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038575,
+   "in": 68342,
+   "out": 3482,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000682,
+   "in": 1490,
+   "out": 1067,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T19:18:54+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T16:23:20.004407+00:00",
+ "num_forecasters": 33,
+ "open_time": "2026-12-01T16:18:54+00:00",
+ "post_id": 46894,
+ "prediction": 0.17000000000000004,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": false,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "usual_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "lean"
+ },
+ "question_id": 47152,
+ "rationales": [
+  {
+   "member": "usual_3",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.14,
+   "question_id": 47152,
+   "reasoning": "(a) Time left: about 10 days, from Dec 1 to Dec 11, 2026 at 4 p.m. ET.\n\n(b) Status quo: Watson has a serious knee injury with a season-ending diagnosis. The Browns have said he is out for the season, and an IR move is expected. Once he is on IR, the active roster has three QBs (Sanders, Gabriel, Green). Reports say the team is not pursuing a veteran. The status quo is therefore No, unless Watson stays on the 53.\n\n(c) No scenario: Watson is placed on IR, which is very likely and may have already happened or will happen within days. The Browns stay with Sanders, Gabriel and Green and sign no one. That leaves three QBs.\n\n(d) Yes scenarios:\n- The Browns sign a veteran such as Rodgers, Jones, Tua or Garoppolo, or add another QB, after Watson goes to IR. Rodgers and Tua are attractive options, but the reports say the team is committed to Sanders.\n- The Browns sign a QB from another team's practice squad.\n- The Browns promote a practice-squad QB to the 53 for depth. They may want a fourth QB for emergencies, though teams usually carry the extra QB on the practice squad.\n- Watson stays on the active roster for some reason. This is unlikely given the season-ending injury, though teams sometimes delay IR moves. The IR move would almost certainly come well before Dec 11.\n\nA wrinkle is that the Browns carried four QBs before this, which suggests they are comfortable with a deep room. They might keep a fourth on the practice squad instead. Browns QBs on the practice squad could be elevated, but elevation is only for game days and does not count as a 53-man addition.\n\nOverall, the chance of a Yes is about 15%.\n\nProbability: 14%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.24,
+   "question_id": 47152,
+   "reasoning": "(a) Time left: about 10 days, from Dec 1 to Dec 11, 2026 at 4 pm ET.\n\n(b) Status quo: Watson is out for the season with a serious knee injury, and the team is expected to place him on IR. That leaves three active QBs (Sanders, Gabriel, Green), so the question resolves No. The team has said it plans to stay with Sanders rather than sign a veteran.\n\n(c) No scenario: Watson goes on IR, which is standard for a season-ending injury and frees a roster spot. The Browns stay with three QBs, or they sign a veteran and later release or move another QB, leaving the count at three on Dec 11.\n\n(d) Yes scenario: Watson stays on the 53 for some reason, for example because the team delays the IR move. Or the Browns place him on IR and sign a veteran such as Rodgers, Jones, Tua or Garoppolo, keeping four QBs. This would be likely if Sanders struggles or gets hurt, or if the team wants a veteran backup. Cleveland has shown interest in depth before, as with Zappe in 2024.\n\nConsiderations:\n- Watson was injured Nov 29. By Dec 11 the team will almost certainly have made an IR decision, since it needs a roster spot and the injury is season-ending. Some teams delay, but 12 days is long. The research assistant found no confirmed IR move as of Dec 1, but one is likely coming. Watson's contract and the injury-guarantee situation might matter, but IR placement doesn't affect that.\n- The probability of signing a fourth QB is modest. The Browns have said they're sticking with Sanders, and with Gabriel and Green in the room they may prefer a veteran only if Sanders is bad. Even so, a team in the playoff hunt might add a veteran like Rodgers as insurance, but the reporting says no. I'd put that at about 20%.\n- Chance that Watson stays on the active roster: about 5%.\n- Some chance the team signs a QB to the active roster from the practice squad, such as a practice-squad QB elevated or promoted. The practice squad may hold a QB, and promoting him to fill Watson's spot is plausible, perhaps 7%.\n\nOverall, about 25%.\n\nProbability: 24%",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.17,
+   "question_id": 47152,
+   "reasoning": "(a) Time left: about 10 days, from Dec 1 to Dec 11, 2026 at 4 p.m. ET.\n\n(b) Status quo: Watson has a season-ending knee injury and is likely to be placed on IR. Active QBs would then be Sanders, Gabriel and Green, which is three, so the answer is No. If Watson is not moved to IR and stays on the 53, the count stays at four and the answer is Yes.\n\nA key uncertainty is whether Watson is moved to IR at all. The Browns might keep him on the active roster for a while, because a team often waits to place a player on IR until it needs the spot. Watson has a large contract and a history of injuries. Placing him on IR is costless in roster terms, since it frees a spot. A team with a 53-man roster of mostly set players could still delay the move, but the IR move is typically done within days of a confirmed season-ending injury. The Browns confirmed he's out for the season, and the injury was Nov 29, so by Dec 11 the IR move is very likely (about 90%). The question was written Dec 1, and the research notes say \"heading to season-ending IR.\"\n\nAnother route to Yes is signing a veteran quarterback. ESPN reports they lean toward sticking with Sanders, and they had no interest in Jones. Even so, they might add a QB to the active roster as a No. 3 or No. 4, or elevate or sign Green-type depth from the practice squad. Gabriel and Green are already on the roster, so a fourth QB would be an extra. If Watson goes on IR, the Browns have three QBs, which is a normal count. Adding a fourth to the active roster would be less likely, maybe 10\u201315%. Some teams sign a practice-squad QB to the active roster as an emergency option, but that is uncommon. Rodgers, Tua and Daniel Jones are available, though, and the Browns are in the playoff race at 6-5. A bad Week 13 performance by Sanders could prompt a signing. Overall, perhaps 15%.\n\nCombining: P(Watson stays active) \u2248 8%, plus P(IR and a QB is added) \u2248 0.92 \u00d7 0.13 \u2248 12%. The total is about 20%.\n\n(c) No scenario: Watson goes on IR in the first week of December, the Browns stay with Sanders, Gabriel and Green, and the active list shows three QBs on Dec 11.\n\n(d) Yes scenario: Sanders struggles or gets hurt, and the Browns sign a veteran such as Rodgers, Tua or Jones. Alternatively, they delay Watson's IR placement, or sign or promote another QB to the 53.\n\nProbability: 17%",
+   "research": "first",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Browns carrying four quarterbacks on the 53-man active roster on Dec. 11, 2026**\n\n**Current state (as of Dec. 1, 2026)**\n\n- **Watson's injury:** Deshaun Watson was hurt in the Week 12 loss to the Raiders. The Browns have confirmed that Deshaun Watson will miss the rest of the 2026 season. The team described a fractured left tibial plateau and ligament damage to his knee, and he needs another surgery. The Browns were 6-5 and remain in the hunt for an AFC playoff spot before the Week 13 game.\n- **Watson's roster status:** I did not find an official transaction placing him on Injured Reserve. One outlet says that with Watson heading to season-ending injured reserve, they'll have a top three of Sanders, Dillon Gabriel, and Taylen Green. That describes an expected move, not a confirmed one.\n- **Remaining quarterbacks:** Shedeur Sanders is the starter. Monken confirmed that Shedeur Sanders will be the starting quarterback for the Browns. Dillon Gabriel and Taylen Green are also on the roster, per the Browns also have quarterbacks Dillon Gabriel and Taylen Green on the 53-player roster.\n- **Pre-injury roster count:** A roster page last updated Nov. 27 lists four quarterbacks: Dillon Gabriel, Taylen Green, Shedeur Sanders, and Deshaun Watson. That is a third-party site, so its active/inactive labels are not authoritative.\n- **Official roster page:** The Browns' official roster page in my search results showed a stale snapshot (apparently from 2025, with Watson listed as active). I could not confirm the live page's current Active section.\n- **Reported plans:** ESPN's Jeremy Fowler reported that the early sense is Cleveland will stick with Shedeur Sanders rather than sign a veteran starter. Coach Todd Monken reportedly explained why the Cleveland Browns won't pursue a veteran quarterback after Deshaun Watson's injury. I found no confirmed signing of a fourth quarterback after Nov. 30.\n\n**Scheduled before the question closes**\n\n- I did not verify the Browns' Week 14 date or any other scheduled game. The question's Dec. 11 cutoff is a Friday, so the Week 14 game is likely after it.\n- Waiver claims, practice-squad elevations, and IR moves can happen at any time, so no fixed roster date falls before the cutoff.\n\n**Base rates and precedent**\n\n- In 2025, the Browns opened with Quarterbacks (3): Joe Flacco, Dillon Gabriel, Shedeur Sanders, with Watson on Reserve/PUP. That is a three-quarterback count, not four.\n- When Watson was hurt in 2024, the team moved him to IR and promptly replaced him: the Browns officially announced the previously-reported signing of quarterback Bailey Zappe to take his place on the active roster. That is a precedent for signing a replacement the same week.\n- One outlet says the Browns have been carrying four quarterbacks on their active roster for the bulk of the season. I could not confirm this from an official source.\n\n**How the question resolves if nothing changes**\n\n- If Watson is moved to Injured Reserve, the Active section would show three quarterbacks (Sanders, Gabriel, Green), and the question resolves **No**. The question excludes Reserve/Injured players.\n- If Watson stays on the Active list, or the Browns add a fourth quarterback who is active by Dec. 11, the question resolves **Yes**.\n- The outcome therefore depends mainly on whether and when Watson is placed on IR, and whether a new quarterback is added.\n\n**What I could not find**\n\n- An official Browns transaction for Watson's IR placement.\n- The live Active section of the official roster page.\n- Any confirmed signing or claim of a fourth quarterback after Nov. 30.\n- The Browns' Week 14 game date.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_time": "2026-12-01T16:22:50.695977+00:00",
+ "scheduled_resolution_time": "2026-12-11T21:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the Cleveland Browns have at least four quarterbacks on their 53-man active roster on December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46894"
+}
