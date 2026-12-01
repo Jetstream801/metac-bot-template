@@ -1,0 +1,2158 @@
+{
+ "accessed_at": "2026-12-01T07:29:12.146928+00:00",
+ "close_time": "2026-12-01T10:18:34+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.132398,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001135,
+   "in": 3854,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013222,
+   "in": 3491,
+   "out": 624,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.029492,
+   "in": 8726,
+   "out": 1204,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.002355,
+   "in": 17940,
+   "out": 1122,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025239,
+   "in": 39108,
+   "out": 2657,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025579,
+   "in": 30026,
+   "out": 5152,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.034572,
+   "in": 4363,
+   "out": 856,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000804,
+   "in": 2421,
+   "out": 1123,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T10:18:34+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T07:30:23.422175+00:00",
+ "num_forecasters": 153,
+ "open_time": "2026-12-01T07:18:34+00:00",
+ "post_id": 46877,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 1550.0
+   },
+   {
+    "percentile": 0.05243708333333333,
+    "value": 1551.75
+   },
+   {
+    "percentile": 0.05447416666666668,
+    "value": 1553.5
+   },
+   {
+    "percentile": 0.056511250000000006,
+    "value": 1555.25
+   },
+   {
+    "percentile": 0.058548333333333334,
+    "value": 1557.0
+   },
+   {
+    "percentile": 0.06058541666666666,
+    "value": 1558.75
+   },
+   {
+    "percentile": 0.06262250000000001,
+    "value": 1560.5
+   },
+   {
+    "percentile": 0.06465958333333334,
+    "value": 1562.25
+   },
+   {
+    "percentile": 0.06669666666666667,
+    "value": 1564.0
+   },
+   {
+    "percentile": 0.06873375,
+    "value": 1565.75
+   },
+   {
+    "percentile": 0.07077083333333332,
+    "value": 1567.5
+   },
+   {
+    "percentile": 0.07280791666666667,
+    "value": 1569.25
+   },
+   {
+    "percentile": 0.07484500000000001,
+    "value": 1571.0
+   },
+   {
+    "percentile": 0.07688208333333334,
+    "value": 1572.75
+   },
+   {
+    "percentile": 0.07891916666666667,
+    "value": 1574.5
+   },
+   {
+    "percentile": 0.08095625,
+    "value": 1576.25
+   },
+   {
+    "percentile": 0.08299333333333332,
+    "value": 1578.0
+   },
+   {
+    "percentile": 0.08503041666666666,
+    "value": 1579.75
+   },
+   {
+    "percentile": 0.0870675,
+    "value": 1581.5
+   },
+   {
+    "percentile": 0.08910458333333333,
+    "value": 1583.25
+   },
+   {
+    "percentile": 0.09114166666666668,
+    "value": 1585.0
+   },
+   {
+    "percentile": 0.09379625000000001,
+    "value": 1586.75
+   },
+   {
+    "percentile": 0.09645083333333333,
+    "value": 1588.5
+   },
+   {
+    "percentile": 0.09923773810000001,
+    "value": 1590.25
+   },
+   {
+    "percentile": 0.10281857143333334,
+    "value": 1592.0
+   },
+   {
+    "percentile": 0.10639940476666665,
+    "value": 1593.75
+   },
+   {
+    "percentile": 0.10998023810000002,
+    "value": 1595.5
+   },
+   {
+    "percentile": 0.11356107143333334,
+    "value": 1597.25
+   },
+   {
+    "percentile": 0.11714190476666668,
+    "value": 1599.0
+   },
+   {
+    "percentile": 0.1207227381,
+    "value": 1600.75
+   },
+   {
+    "percentile": 0.12430357143333333,
+    "value": 1602.5
+   },
+   {
+    "percentile": 0.12788440476666665,
+    "value": 1604.25
+   },
+   {
+    "percentile": 0.1314652381,
+    "value": 1606.0
+   },
+   {
+    "percentile": 0.13504607143333333,
+    "value": 1607.75
+   },
+   {
+    "percentile": 0.13862690476666667,
+    "value": 1609.5
+   },
+   {
+    "percentile": 0.1422077381,
+    "value": 1611.25
+   },
+   {
+    "percentile": 0.14578857143333332,
+    "value": 1613.0
+   },
+   {
+    "percentile": 0.14936940476666669,
+    "value": 1614.75
+   },
+   {
+    "percentile": 0.15421690476666666,
+    "value": 1616.5
+   },
+   {
+    "percentile": 0.1592755158666667,
+    "value": 1618.25
+   },
+   {
+    "percentile": 0.16433412699999997,
+    "value": 1620.0
+   },
+   {
+    "percentile": 0.1693927381,
+    "value": 1621.75
+   },
+   {
+    "percentile": 0.17445134920000002,
+    "value": 1623.5
+   },
+   {
+    "percentile": 0.17981776056666665,
+    "value": 1625.25
+   },
+   {
+    "percentile": 0.1870309733,
+    "value": 1627.0
+   },
+   {
+    "percentile": 0.19424418603333335,
+    "value": 1628.75
+   },
+   {
+    "percentile": 0.2014573988,
+    "value": 1630.5
+   },
+   {
+    "percentile": 0.20867061156666666,
+    "value": 1632.25
+   },
+   {
+    "percentile": 0.21588382426666666,
+    "value": 1634.0
+   },
+   {
+    "percentile": 0.2230970370333333,
+    "value": 1635.75
+   },
+   {
+    "percentile": 0.2303102498,
+    "value": 1637.5
+   },
+   {
+    "percentile": 0.2375234625,
+    "value": 1639.25
+   },
+   {
+    "percentile": 0.2447366753,
+    "value": 1641.0
+   },
+   {
+    "percentile": 0.25194988803333335,
+    "value": 1642.75
+   },
+   {
+    "percentile": 0.25916310076666665,
+    "value": 1644.5
+   },
+   {
+    "percentile": 0.26735647226666664,
+    "value": 1646.25
+   },
+   {
+    "percentile": 0.2759419072666667,
+    "value": 1648.0
+   },
+   {
+    "percentile": 0.28452734220000003,
+    "value": 1649.75
+   },
+   {
+    "percentile": 0.29311277716666667,
+    "value": 1651.5
+   },
+   {
+    "percentile": 0.3016982121666667,
+    "value": 1653.25
+   },
+   {
+    "percentile": 0.31028364709999995,
+    "value": 1655.0
+   },
+   {
+    "percentile": 0.3188690821,
+    "value": 1656.75
+   },
+   {
+    "percentile": 0.32745451703333334,
+    "value": 1658.5
+   },
+   {
+    "percentile": 0.3360399520333333,
+    "value": 1660.25
+   },
+   {
+    "percentile": 0.344625387,
+    "value": 1662.0
+   },
+   {
+    "percentile": 0.3532108219666667,
+    "value": 1663.75
+   },
+   {
+    "percentile": 0.36179625693333334,
+    "value": 1665.5
+   },
+   {
+    "percentile": 0.37038169190000003,
+    "value": 1667.25
+   },
+   {
+    "percentile": 0.37949367726666666,
+    "value": 1669.0
+   },
+   {
+    "percentile": 0.3895494643,
+    "value": 1670.75
+   },
+   {
+    "percentile": 0.40033710320000004,
+    "value": 1672.5
+   },
+   {
+    "percentile": 0.41112474206666666,
+    "value": 1674.25
+   },
+   {
+    "percentile": 0.42191238096666667,
+    "value": 1676.0
+   },
+   {
+    "percentile": 0.4327000198666667,
+    "value": 1677.75
+   },
+   {
+    "percentile": 0.44348765873333335,
+    "value": 1679.5
+   },
+   {
+    "percentile": 0.45521625000000004,
+    "value": 1681.25
+   },
+   {
+    "percentile": 0.46732122223333333,
+    "value": 1683.0
+   },
+   {
+    "percentile": 0.47942619443333334,
+    "value": 1684.75
+   },
+   {
+    "percentile": 0.4915311666666667,
+    "value": 1686.5
+   },
+   {
+    "percentile": 0.5036361389,
+    "value": 1688.25
+   },
+   {
+    "percentile": 0.5157411111,
+    "value": 1690.0
+   },
+   {
+    "percentile": 0.5278460833333334,
+    "value": 1691.75
+   },
+   {
+    "percentile": 0.5399510555666667,
+    "value": 1693.5
+   },
+   {
+    "percentile": 0.5520560277666666,
+    "value": 1695.25
+   },
+   {
+    "percentile": 0.564161,
+    "value": 1697.0
+   },
+   {
+    "percentile": 0.5762659722333333,
+    "value": 1698.75
+   },
+   {
+    "percentile": 0.5877077037333334,
+    "value": 1700.5
+   },
+   {
+    "percentile": 0.5974913333333333,
+    "value": 1702.25
+   },
+   {
+    "percentile": 0.6072749629333334,
+    "value": 1704.0
+   },
+   {
+    "percentile": 0.6163175926000001,
+    "value": 1705.75
+   },
+   {
+    "percentile": 0.6243722222,
+    "value": 1707.5
+   },
+   {
+    "percentile": 0.6324268518666667,
+    "value": 1709.25
+   },
+   {
+    "percentile": 0.6404814814666667,
+    "value": 1711.0
+   },
+   {
+    "percentile": 0.6485361111333333,
+    "value": 1712.75
+   },
+   {
+    "percentile": 0.6565907407333333,
+    "value": 1714.5
+   },
+   {
+    "percentile": 0.6646453704,
+    "value": 1716.25
+   },
+   {
+    "percentile": 0.6727,
+    "value": 1718.0
+   },
+   {
+    "percentile": 0.6807546296,
+    "value": 1719.75
+   },
+   {
+    "percentile": 0.6888092592666667,
+    "value": 1721.5
+   },
+   {
+    "percentile": 0.6968638888666666,
+    "value": 1723.25
+   },
+   {
+    "percentile": 0.7049185185333333,
+    "value": 1725.0
+   },
+   {
+    "percentile": 0.7129731481333333,
+    "value": 1726.75
+   },
+   {
+    "percentile": 0.7210277777999999,
+    "value": 1728.5
+   },
+   {
+    "percentile": 0.7290824074,
+    "value": 1730.25
+   },
+   {
+    "percentile": 0.7371370370666668,
+    "value": 1732.0
+   },
+   {
+    "percentile": 0.7451916666666666,
+    "value": 1733.75
+   },
+   {
+    "percentile": 0.7532462962666667,
+    "value": 1735.5
+   },
+   {
+    "percentile": 0.7613009259333333,
+    "value": 1737.25
+   },
+   {
+    "percentile": 0.7693555555333332,
+    "value": 1739.0
+   },
+   {
+    "percentile": 0.7774101851999999,
+    "value": 1740.75
+   },
+   {
+    "percentile": 0.7854648148,
+    "value": 1742.5
+   },
+   {
+    "percentile": 0.7935194444666666,
+    "value": 1744.25
+   },
+   {
+    "percentile": 0.7992870370666667,
+    "value": 1746.0
+   },
+   {
+    "percentile": 0.8033393518666667,
+    "value": 1747.75
+   },
+   {
+    "percentile": 0.8073916666666667,
+    "value": 1749.5
+   },
+   {
+    "percentile": 0.8114439814666667,
+    "value": 1751.25
+   },
+   {
+    "percentile": 0.8154962962666666,
+    "value": 1753.0
+   },
+   {
+    "percentile": 0.8195486111333334,
+    "value": 1754.75
+   },
+   {
+    "percentile": 0.8236009259333333,
+    "value": 1756.5
+   },
+   {
+    "percentile": 0.8276532407333334,
+    "value": 1758.25
+   },
+   {
+    "percentile": 0.8317055555333334,
+    "value": 1760.0
+   },
+   {
+    "percentile": 0.8357578704,
+    "value": 1761.75
+   },
+   {
+    "percentile": 0.8398101852000001,
+    "value": 1763.5
+   },
+   {
+    "percentile": 0.8438625000000001,
+    "value": 1765.25
+   },
+   {
+    "percentile": 0.8479148148000001,
+    "value": 1767.0
+   },
+   {
+    "percentile": 0.8519671295999999,
+    "value": 1768.75
+   },
+   {
+    "percentile": 0.8560194444666668,
+    "value": 1770.5
+   },
+   {
+    "percentile": 0.8600717592666666,
+    "value": 1772.25
+   },
+   {
+    "percentile": 0.8641240740666666,
+    "value": 1774.0
+   },
+   {
+    "percentile": 0.8681763888666666,
+    "value": 1775.75
+   },
+   {
+    "percentile": 0.8722287037333333,
+    "value": 1777.5
+   },
+   {
+    "percentile": 0.8762810185333333,
+    "value": 1779.25
+   },
+   {
+    "percentile": 0.8803333333333333,
+    "value": 1781.0
+   },
+   {
+    "percentile": 0.8843856481333333,
+    "value": 1782.75
+   },
+   {
+    "percentile": 0.8884379629333333,
+    "value": 1784.5
+   },
+   {
+    "percentile": 0.8916400966333334,
+    "value": 1786.25
+   },
+   {
+    "percentile": 0.8945021578333333,
+    "value": 1788.0
+   },
+   {
+    "percentile": 0.897364219,
+    "value": 1789.75
+   },
+   {
+    "percentile": 0.8984798155666667,
+    "value": 1791.5
+   },
+   {
+    "percentile": 0.8993043346666667,
+    "value": 1793.25
+   },
+   {
+    "percentile": 0.9001288537333334,
+    "value": 1795.0
+   },
+   {
+    "percentile": 0.9009533728333333,
+    "value": 1796.75
+   },
+   {
+    "percentile": 0.9017778919333334,
+    "value": 1798.5
+   },
+   {
+    "percentile": 0.9026024110666667,
+    "value": 1800.25
+   },
+   {
+    "percentile": 0.9034269301666668,
+    "value": 1802.0
+   },
+   {
+    "percentile": 0.9042514492666666,
+    "value": 1803.75
+   },
+   {
+    "percentile": 0.9050759683999999,
+    "value": 1805.5
+   },
+   {
+    "percentile": 0.9059004875,
+    "value": 1807.25
+   },
+   {
+    "percentile": 0.9067250066,
+    "value": 1809.0
+   },
+   {
+    "percentile": 0.9075495257,
+    "value": 1810.75
+   },
+   {
+    "percentile": 0.9083740448333333,
+    "value": 1812.5
+   },
+   {
+    "percentile": 0.9091985638666666,
+    "value": 1814.25
+   },
+   {
+    "percentile": 0.9100230829666667,
+    "value": 1816.0
+   },
+   {
+    "percentile": 0.9108476021,
+    "value": 1817.75
+   },
+   {
+    "percentile": 0.9116721212,
+    "value": 1819.5
+   },
+   {
+    "percentile": 0.9124966403,
+    "value": 1821.25
+   },
+   {
+    "percentile": 0.9133211594333334,
+    "value": 1823.0
+   },
+   {
+    "percentile": 0.9141456785333334,
+    "value": 1824.75
+   },
+   {
+    "percentile": 0.9149701976333334,
+    "value": 1826.5
+   },
+   {
+    "percentile": 0.9157947167666668,
+    "value": 1828.25
+   },
+   {
+    "percentile": 0.9166192358666666,
+    "value": 1830.0
+   },
+   {
+    "percentile": 0.9174437549666666,
+    "value": 1831.75
+   },
+   {
+    "percentile": 0.918268274,
+    "value": 1833.5
+   },
+   {
+    "percentile": 0.9190927931333333,
+    "value": 1835.25
+   },
+   {
+    "percentile": 0.9199173122333333,
+    "value": 1837.0
+   },
+   {
+    "percentile": 0.9207418313333333,
+    "value": 1838.75
+   },
+   {
+    "percentile": 0.9215663504666667,
+    "value": 1840.5
+   },
+   {
+    "percentile": 0.9223908695666667,
+    "value": 1842.25
+   },
+   {
+    "percentile": 0.9232153886666667,
+    "value": 1844.0
+   },
+   {
+    "percentile": 0.9240399078,
+    "value": 1845.75
+   },
+   {
+    "percentile": 0.9248644269,
+    "value": 1847.5
+   },
+   {
+    "percentile": 0.9256889460000001,
+    "value": 1849.25
+   },
+   {
+    "percentile": 0.9265134651000001,
+    "value": 1851.0
+   },
+   {
+    "percentile": 0.9273379841666666,
+    "value": 1852.75
+   },
+   {
+    "percentile": 0.9281625032666666,
+    "value": 1854.5
+   },
+   {
+    "percentile": 0.9289870223666666,
+    "value": 1856.25
+   },
+   {
+    "percentile": 0.9298115415,
+    "value": 1858.0
+   },
+   {
+    "percentile": 0.9306360606,
+    "value": 1859.75
+   },
+   {
+    "percentile": 0.9314605797,
+    "value": 1861.5
+   },
+   {
+    "percentile": 0.9322850988333333,
+    "value": 1863.25
+   },
+   {
+    "percentile": 0.9331096179333334,
+    "value": 1865.0
+   },
+   {
+    "percentile": 0.9339341370333334,
+    "value": 1866.75
+   },
+   {
+    "percentile": 0.9347586561666666,
+    "value": 1868.5
+   },
+   {
+    "percentile": 0.9355831752666667,
+    "value": 1870.25
+   },
+   {
+    "percentile": 0.9364076943,
+    "value": 1872.0
+   },
+   {
+    "percentile": 0.9372322134000001,
+    "value": 1873.75
+   },
+   {
+    "percentile": 0.9380567325333334,
+    "value": 1875.5
+   },
+   {
+    "percentile": 0.9388812516333332,
+    "value": 1877.25
+   },
+   {
+    "percentile": 0.9397057707333333,
+    "value": 1879.0
+   },
+   {
+    "percentile": 0.9405302898666666,
+    "value": 1880.75
+   },
+   {
+    "percentile": 0.9413548089666667,
+    "value": 1882.5
+   },
+   {
+    "percentile": 0.9421793280666666,
+    "value": 1884.25
+   },
+   {
+    "percentile": 0.9430038472,
+    "value": 1886.0
+   },
+   {
+    "percentile": 0.9438283663,
+    "value": 1887.75
+   },
+   {
+    "percentile": 0.9446528854,
+    "value": 1889.5
+   },
+   {
+    "percentile": 0.9454774044333334,
+    "value": 1891.25
+   },
+   {
+    "percentile": 0.9463019235666666,
+    "value": 1893.0
+   },
+   {
+    "percentile": 0.9471264426666667,
+    "value": 1894.75
+   },
+   {
+    "percentile": 0.9479509617666667,
+    "value": 1896.5
+   },
+   {
+    "percentile": 0.9487754809000001,
+    "value": 1898.25
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": 1900.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 1550.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 1900.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.052858,
+  0.05492,
+  0.056983,
+  0.059046,
+  0.061108,
+  0.063171,
+  0.065234,
+  0.067296,
+  0.069359,
+  0.071422,
+  0.073484,
+  0.075547,
+  0.077609,
+  0.079672,
+  0.081735,
+  0.083797,
+  0.08586,
+  0.087923,
+  0.089985,
+  0.092048,
+  0.094721,
+  0.097393,
+  0.100197,
+  0.103785,
+  0.107373,
+  0.11096,
+  0.114548,
+  0.118136,
+  0.121724,
+  0.125312,
+  0.1289,
+  0.132488,
+  0.136076,
+  0.139663,
+  0.143251,
+  0.146839,
+  0.150427,
+  0.155266,
+  0.160314,
+  0.165362,
+  0.17041,
+  0.175458,
+  0.18081,
+  0.187987,
+  0.195163,
+  0.20234,
+  0.209517,
+  0.216693,
+  0.22387,
+  0.231047,
+  0.238223,
+  0.2454,
+  0.252576,
+  0.259753,
+  0.267898,
+  0.276431,
+  0.284963,
+  0.293495,
+  0.302028,
+  0.31056,
+  0.319093,
+  0.327625,
+  0.336157,
+  0.34469,
+  0.353222,
+  0.361755,
+  0.370287,
+  0.37934,
+  0.389325,
+  0.400033,
+  0.410741,
+  0.421449,
+  0.432158,
+  0.442866,
+  0.454504,
+  0.466513,
+  0.478523,
+  0.490533,
+  0.502543,
+  0.514552,
+  0.526562,
+  0.538572,
+  0.550581,
+  0.562591,
+  0.574601,
+  0.585955,
+  0.595671,
+  0.605388,
+  0.614372,
+  0.62238,
+  0.630388,
+  0.638396,
+  0.646404,
+  0.654412,
+  0.66242,
+  0.670428,
+  0.678436,
+  0.686444,
+  0.694452,
+  0.702459,
+  0.710467,
+  0.718475,
+  0.726483,
+  0.734491,
+  0.742499,
+  0.750507,
+  0.758515,
+  0.766523,
+  0.774531,
+  0.782539,
+  0.790547,
+  0.796296,
+  0.800349,
+  0.804403,
+  0.808457,
+  0.81251,
+  0.816564,
+  0.820618,
+  0.824671,
+  0.828725,
+  0.832779,
+  0.836832,
+  0.840886,
+  0.84494,
+  0.848994,
+  0.853047,
+  0.857101,
+  0.861155,
+  0.865208,
+  0.869262,
+  0.873316,
+  0.877369,
+  0.881423,
+  0.885477,
+  0.88869,
+  0.891568,
+  0.894446,
+  0.895598,
+  0.896463,
+  0.897327,
+  0.898192,
+  0.899057,
+  0.899921,
+  0.900786,
+  0.90165,
+  0.902515,
+  0.90338,
+  0.904244,
+  0.905109,
+  0.905974,
+  0.906838,
+  0.907703,
+  0.908567,
+  0.909432,
+  0.910297,
+  0.911161,
+  0.912026,
+  0.912891,
+  0.913755,
+  0.91462,
+  0.915484,
+  0.916349,
+  0.917214,
+  0.918078,
+  0.918943,
+  0.919808,
+  0.920672,
+  0.921537,
+  0.922401,
+  0.923266,
+  0.924131,
+  0.924995,
+  0.92586,
+  0.926725,
+  0.927589,
+  0.928454,
+  0.929318,
+  0.930183,
+  0.931048,
+  0.931912,
+  0.932777,
+  0.933642,
+  0.934506,
+  0.935371,
+  0.936235,
+  0.9371,
+  0.937965,
+  0.938829,
+  0.939694,
+  0.940559,
+  0.941423,
+  0.942288,
+  0.943152,
+  0.944017,
+  0.944882,
+  0.945746,
+  0.946611,
+  0.947476,
+  0.94834,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "DATE",
+    "why": "The forecaster says about 8 trading days remain because 8 December is a holiday, but 8 weekdays (2\u20134, 7\u201311 December) minus the holiday leaves 7 trading"
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47135,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.052611,
+    0.054823,
+    0.057034,
+    0.059245,
+    0.061456,
+    0.063668,
+    0.065879,
+    0.06809,
+    0.070301,
+    0.072512,
+    0.074724,
+    0.076935,
+    0.079146,
+    0.081357,
+    0.083569,
+    0.08578,
+    0.087991,
+    0.090203,
+    0.092414,
+    0.094625,
+    0.096836,
+    0.099047,
+    0.101656,
+    0.106646,
+    0.111636,
+    0.116626,
+    0.121616,
+    0.126606,
+    0.131596,
+    0.136586,
+    0.141576,
+    0.146566,
+    0.151556,
+    0.156546,
+    0.161536,
+    0.166526,
+    0.171516,
+    0.176506,
+    0.181496,
+    0.186486,
+    0.191476,
+    0.196466,
+    0.201899,
+    0.209991,
+    0.218083,
+    0.226174,
+    0.234266,
+    0.242358,
+    0.25045,
+    0.258542,
+    0.266634,
+    0.274726,
+    0.282817,
+    0.290909,
+    0.299001,
+    0.307093,
+    0.315185,
+    0.323277,
+    0.331369,
+    0.33946,
+    0.347552,
+    0.355644,
+    0.363736,
+    0.371828,
+    0.37992,
+    0.388012,
+    0.396103,
+    0.405775,
+    0.416631,
+    0.427488,
+    0.438344,
+    0.4492,
+    0.460056,
+    0.470913,
+    0.481769,
+    0.492625,
+    0.503481,
+    0.514338,
+    0.525194,
+    0.53605,
+    0.546906,
+    0.557763,
+    0.568619,
+    0.579475,
+    0.590331,
+    0.600296,
+    0.60803,
+    0.615764,
+    0.623499,
+    0.631233,
+    0.638968,
+    0.646702,
+    0.654437,
+    0.662171,
+    0.669906,
+    0.67764,
+    0.685374,
+    0.693109,
+    0.700843,
+    0.708578,
+    0.716312,
+    0.724047,
+    0.731781,
+    0.739516,
+    0.74725,
+    0.754984,
+    0.762719,
+    0.770453,
+    0.778188,
+    0.785922,
+    0.793657,
+    0.799196,
+    0.803088,
+    0.80698,
+    0.810872,
+    0.814764,
+    0.818657,
+    0.822549,
+    0.826441,
+    0.830333,
+    0.834226,
+    0.838118,
+    0.84201,
+    0.845902,
+    0.849794,
+    0.853687,
+    0.857579,
+    0.861471,
+    0.865363,
+    0.869256,
+    0.873148,
+    0.87704,
+    0.880932,
+    0.884824,
+    0.888717,
+    0.892609,
+    0.896501,
+    0.897774,
+    0.89861,
+    0.899445,
+    0.900281,
+    0.901117,
+    0.901953,
+    0.902789,
+    0.903625,
+    0.904461,
+    0.905297,
+    0.906133,
+    0.906969,
+    0.907805,
+    0.90864,
+    0.909476,
+    0.910312,
+    0.911148,
+    0.911984,
+    0.91282,
+    0.913656,
+    0.914492,
+    0.915328,
+    0.916164,
+    0.917,
+    0.917835,
+    0.918671,
+    0.919507,
+    0.920343,
+    0.921179,
+    0.922015,
+    0.922851,
+    0.923687,
+    0.924523,
+    0.925359,
+    0.926195,
+    0.92703,
+    0.927866,
+    0.928702,
+    0.929538,
+    0.930374,
+    0.93121,
+    0.932046,
+    0.932882,
+    0.933718,
+    0.934554,
+    0.93539,
+    0.936225,
+    0.937061,
+    0.937897,
+    0.938733,
+    0.939569,
+    0.940405,
+    0.941241,
+    0.942077,
+    0.942913,
+    0.943749,
+    0.944585,
+    0.94542,
+    0.946256,
+    0.947092,
+    0.947928,
+    0.948764,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1590.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 1625.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 1668.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 1700.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 1745.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 1790.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1550.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1900.0,
+    "zero_point": null
+   },
+   "question_id": 47135,
+   "reasoning": "(a) About 10 days remain, until 11 December 2026 (roughly 8 trading days, since 8 December is a holiday).\n\n(b) If nothing changed, the blue would stay around 1,680\u20131,695. Rava's close on 30 November is probably 1,680\u20131,695, and the sources disagree slightly.\n\n(c) If the trend continued, the November momentum would push the blue toward 1,720\u20131,780. However, the rally stalled after the 25 November peak and has been drifting down slightly, so the more likely path is sideways. Past rallies in 2026 also reversed or flattened.\n\n(d) Experts are split. Some think the peso is overvalued and needs gradual depreciation, and others expect a devaluation or lifting of controls before the 2027 election cycle. December aguinaldo demand supports the blue. Country risk is high at about 1,100 bp, but financing has been closed and the IMF disbursement is likely in early December, which is a stabilizing factor. The market (MEP at 1,658, CCL at about 1,755) suggests the blue is roughly in line with financial rates. I expect a median near 1,690.\n\n(e) Low scenario: the IMF board approves the review, country risk falls and the central bank keeps buying. The blue retraces toward 1,580\u20131,620, as it did after previous spikes.\n\n(f) High scenario: the government loosens controls or accelerates depreciation, or a political or financing shock hits. The blue jumps to 1,800\u20131,900.\n\nThe 10-day volatility is about 3\u20134% standard deviation, with fat tails.\n\nPercentile 10: 1590\nPercentile 20: 1625\nPercentile 40: 1668\nPercentile 60: 1700\nPercentile 80: 1745\nPercentile 90: 1790",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05292,
+    0.05544,
+    0.05796,
+    0.06048,
+    0.063,
+    0.06552,
+    0.06804,
+    0.07056,
+    0.07308,
+    0.0756,
+    0.07812,
+    0.08064,
+    0.08316,
+    0.08568,
+    0.0882,
+    0.09072,
+    0.09324,
+    0.09576,
+    0.09828,
+    0.1008,
+    0.105173,
+    0.109545,
+    0.113918,
+    0.11829,
+    0.122662,
+    0.127035,
+    0.131408,
+    0.13578,
+    0.140153,
+    0.144525,
+    0.148897,
+    0.15327,
+    0.157642,
+    0.162015,
+    0.166387,
+    0.17076,
+    0.175132,
+    0.179505,
+    0.183877,
+    0.18825,
+    0.192623,
+    0.196995,
+    0.201848,
+    0.209582,
+    0.217317,
+    0.225051,
+    0.232786,
+    0.24052,
+    0.248254,
+    0.255989,
+    0.263723,
+    0.271458,
+    0.279192,
+    0.286927,
+    0.294661,
+    0.302396,
+    0.31013,
+    0.317864,
+    0.325599,
+    0.333333,
+    0.341068,
+    0.348802,
+    0.356537,
+    0.364271,
+    0.372006,
+    0.37974,
+    0.387474,
+    0.395209,
+    0.40459,
+    0.416167,
+    0.427743,
+    0.43932,
+    0.450897,
+    0.462473,
+    0.47405,
+    0.485627,
+    0.497203,
+    0.50878,
+    0.520357,
+    0.531933,
+    0.54351,
+    0.555087,
+    0.566663,
+    0.57824,
+    0.589817,
+    0.600296,
+    0.60803,
+    0.615764,
+    0.623499,
+    0.631233,
+    0.638968,
+    0.646702,
+    0.654437,
+    0.662171,
+    0.669906,
+    0.67764,
+    0.685374,
+    0.693109,
+    0.700843,
+    0.708578,
+    0.716312,
+    0.724047,
+    0.731781,
+    0.739516,
+    0.74725,
+    0.754984,
+    0.762719,
+    0.770453,
+    0.778188,
+    0.785922,
+    0.793657,
+    0.799196,
+    0.803088,
+    0.80698,
+    0.810872,
+    0.814764,
+    0.818657,
+    0.822549,
+    0.826441,
+    0.830333,
+    0.834226,
+    0.838118,
+    0.84201,
+    0.845902,
+    0.849794,
+    0.853687,
+    0.857579,
+    0.861471,
+    0.865363,
+    0.869256,
+    0.873148,
+    0.87704,
+    0.880932,
+    0.884824,
+    0.888717,
+    0.892609,
+    0.896501,
+    0.897774,
+    0.89861,
+    0.899445,
+    0.900281,
+    0.901117,
+    0.901953,
+    0.902789,
+    0.903625,
+    0.904461,
+    0.905297,
+    0.906133,
+    0.906969,
+    0.907805,
+    0.90864,
+    0.909476,
+    0.910312,
+    0.911148,
+    0.911984,
+    0.91282,
+    0.913656,
+    0.914492,
+    0.915328,
+    0.916164,
+    0.917,
+    0.917835,
+    0.918671,
+    0.919507,
+    0.920343,
+    0.921179,
+    0.922015,
+    0.922851,
+    0.923687,
+    0.924523,
+    0.925359,
+    0.926195,
+    0.92703,
+    0.927866,
+    0.928702,
+    0.929538,
+    0.930374,
+    0.93121,
+    0.932046,
+    0.932882,
+    0.933718,
+    0.934554,
+    0.93539,
+    0.936225,
+    0.937061,
+    0.937897,
+    0.938733,
+    0.939569,
+    0.940405,
+    0.941241,
+    0.942077,
+    0.942913,
+    0.943749,
+    0.944585,
+    0.94542,
+    0.946256,
+    0.947092,
+    0.947928,
+    0.948764,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1585.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 1625.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 1670.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 1700.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 1745.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 1790.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1550.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1900.0,
+    "zero_point": null
+   },
+   "question_id": 47135,
+   "reasoning": "(a) About 10 days remain until the outcome is known (1 December to 11 December 2026).\n\n(b) If nothing changed, the blue would sit around 1,680\u20131,695. Rava's 26 November close was 1,700, and the end-of-day trackers showed 1,680 on 30 November.\n\n(c) If the trend continued, the November rally pushed the blue to 1,710 with a peak of 1,740, but it has since stalled and eased slightly. Continuation would mean 1,720\u20131,780. December seasonal peso demand from aguinaldo and holidays supports the blue a little, though the blue often falls back when peso demand rises.\n\n(d) Experts are split. Some think the peso was overvalued and the blue may need to rise further. Others think the FX scheme is unsustainable and a faster devaluation is coming before 2027. Country risk is high, but the IMF review is expected to release about US$900 million, which would be a calming factor. There is no explicit market forecast for the blue. The band ceiling is far away at about 1,989.\n\n(e) Low scenario: the IMF board approves the review and new financing calms markets, country risk falls, and the aguinaldo peso demand pulls the blue back to about 1,580\u20131,620, a full reversal of the November spike as happened after earlier rallies.\n\n(f) High scenario: the IMF review is delayed, country risk keeps rising, and there are rumors of controls being lifted or a devaluation. The blue jumps to 1,800\u20131,880.\n\nThe 10-day volatility is about 3\u20134% (roughly 55\u201365 pesos), with fat tails. The median is near 1,690, with a slight downward lean from the stall, offset by the seasonal and upward drift.\n\n\"\nPercentile 10: 1585\nPercentile 20: 1625\nPercentile 40: 1670\nPercentile 60: 1700\nPercentile 80: 1745\nPercentile 90: 1790\n\"",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052022,
+    0.053644,
+    0.055265,
+    0.056887,
+    0.058509,
+    0.060131,
+    0.061753,
+    0.063375,
+    0.064996,
+    0.066618,
+    0.06824,
+    0.069862,
+    0.071484,
+    0.073105,
+    0.074727,
+    0.076349,
+    0.077971,
+    0.079593,
+    0.081215,
+    0.082836,
+    0.084458,
+    0.08608,
+    0.087702,
+    0.089324,
+    0.090945,
+    0.092567,
+    0.094189,
+    0.095811,
+    0.097433,
+    0.099055,
+    0.100676,
+    0.104693,
+    0.110507,
+    0.11632,
+    0.122133,
+    0.127947,
+    0.13376,
+    0.139573,
+    0.145387,
+    0.1512,
+    0.157013,
+    0.162827,
+    0.16864,
+    0.174453,
+    0.180267,
+    0.18608,
+    0.191893,
+    0.197707,
+    0.204755,
+    0.21345,
+    0.222145,
+    0.23084,
+    0.239535,
+    0.24823,
+    0.256925,
+    0.26562,
+    0.274315,
+    0.28301,
+    0.291705,
+    0.3004,
+    0.309095,
+    0.31779,
+    0.326485,
+    0.33518,
+    0.343875,
+    0.35257,
+    0.361265,
+    0.36996,
+    0.378655,
+    0.38735,
+    0.396045,
+    0.407704,
+    0.421586,
+    0.435468,
+    0.44935,
+    0.463232,
+    0.477114,
+    0.490996,
+    0.504878,
+    0.51876,
+    0.532642,
+    0.546524,
+    0.560406,
+    0.574288,
+    0.58817,
+    0.60057,
+    0.609265,
+    0.61796,
+    0.626655,
+    0.63535,
+    0.644045,
+    0.65274,
+    0.661435,
+    0.67013,
+    0.678825,
+    0.68752,
+    0.696215,
+    0.70491,
+    0.713605,
+    0.7223,
+    0.730995,
+    0.73969,
+    0.748385,
+    0.75708,
+    0.765775,
+    0.77447,
+    0.783165,
+    0.79186,
+    0.798967,
+    0.803957,
+    0.808947,
+    0.813937,
+    0.818927,
+    0.823917,
+    0.828907,
+    0.833897,
+    0.838887,
+    0.843877,
+    0.848867,
+    0.853857,
+    0.858847,
+    0.863837,
+    0.868827,
+    0.873817,
+    0.878807,
+    0.883797,
+    0.888787,
+    0.893777,
+    0.896946,
+    0.897688,
+    0.89843,
+    0.899171,
+    0.899913,
+    0.900654,
+    0.901396,
+    0.902138,
+    0.902879,
+    0.903621,
+    0.904362,
+    0.905104,
+    0.905846,
+    0.906587,
+    0.907329,
+    0.90807,
+    0.908812,
+    0.909554,
+    0.910295,
+    0.911037,
+    0.911778,
+    0.91252,
+    0.913262,
+    0.914003,
+    0.914745,
+    0.915486,
+    0.916228,
+    0.91697,
+    0.917711,
+    0.918453,
+    0.919194,
+    0.919936,
+    0.920678,
+    0.921419,
+    0.922161,
+    0.922902,
+    0.923644,
+    0.924386,
+    0.925127,
+    0.925869,
+    0.92661,
+    0.927352,
+    0.928094,
+    0.928835,
+    0.929577,
+    0.930318,
+    0.93106,
+    0.931802,
+    0.932543,
+    0.933285,
+    0.934026,
+    0.934768,
+    0.93551,
+    0.936251,
+    0.936993,
+    0.937734,
+    0.938476,
+    0.939218,
+    0.939959,
+    0.940701,
+    0.941442,
+    0.942184,
+    0.942926,
+    0.943667,
+    0.944409,
+    0.94515,
+    0.945892,
+    0.946634,
+    0.947375,
+    0.948117,
+    0.948858,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1605.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 1635.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 1675.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 1700.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 1740.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 1775.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1550.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1900.0,
+    "zero_point": null
+   },
+   "question_id": 47135,
+   "reasoning": "(a) There are about 10 days until the outcome is known, with 11 December 2026 as the resolution date. That leaves roughly 8 trading sessions.\n\n(b) If nothing changed, the blue would stay around 1,680\u20131,695. Rava's close for 30 November was probably 1,680 or 1,695, which gives a central value of about 1,685.\n\n(c) If the November trend continued, the rate would rise to about 1,750\u20131,800. The run stalled after 25 November, though, and the peak of 1,740 was followed by a pullback. Some mean reversion is more likely than continuation.\n\n(d) Experts are split between gradual peso depreciation and an overvalued-peso view. Country risk is elevated, but the IMF disbursement should be supportive. December seasonal peso demand (aguinaldo) tends to support the peso, which holds the blue down. The official rate is about 1,625 and the blue premium is about 4%. The market is likely to price the blue near 1,650\u20131,720 in ten days.\n\n(e) A low outcome of about 1,570\u20131,600 could come from an IMF board approval, falling country risk, and strong inflows, which would reverse the November spike. The central bank could also intervene, or the aguinaldo could boost peso demand.\n\n(f) A high outcome of about 1,800\u20131,900 could come from a delayed IMF approval, a further jump in country risk, a policy shock such as a change to the band regime, or a loosening of controls that triggers a devaluation.\n\nDaily volatility is about 0.7\u20131%, so over 8 sessions the standard deviation is about 3% (roughly 50 pesos). I widen this for fat tails. The median is about 1,690, with a slight upward skew.\n\nPercentile 10: 1605\nPercentile 20: 1635\nPercentile 40: 1675\nPercentile 60: 1700\nPercentile 80: 1740\nPercentile 90: 1775",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05178,
+    0.05316,
+    0.05454,
+    0.05592,
+    0.0573,
+    0.05868,
+    0.06006,
+    0.06144,
+    0.06282,
+    0.0642,
+    0.06558,
+    0.06696,
+    0.06834,
+    0.06972,
+    0.0711,
+    0.07248,
+    0.07386,
+    0.07524,
+    0.07662,
+    0.078,
+    0.07938,
+    0.08076,
+    0.08214,
+    0.08352,
+    0.0849,
+    0.08628,
+    0.08766,
+    0.08904,
+    0.09042,
+    0.0918,
+    0.09318,
+    0.09456,
+    0.09594,
+    0.09732,
+    0.0987,
+    0.10008,
+    0.10146,
+    0.10664,
+    0.112453,
+    0.118267,
+    0.12408,
+    0.129893,
+    0.135707,
+    0.14152,
+    0.147333,
+    0.153147,
+    0.15896,
+    0.164773,
+    0.170587,
+    0.1764,
+    0.182213,
+    0.188027,
+    0.19384,
+    0.199653,
+    0.208407,
+    0.218337,
+    0.228267,
+    0.238197,
+    0.248127,
+    0.258057,
+    0.267987,
+    0.277917,
+    0.287847,
+    0.297777,
+    0.307707,
+    0.317637,
+    0.327567,
+    0.337497,
+    0.347427,
+    0.357357,
+    0.367287,
+    0.377217,
+    0.387147,
+    0.397077,
+    0.40983,
+    0.423712,
+    0.437594,
+    0.451476,
+    0.465358,
+    0.47924,
+    0.493122,
+    0.507004,
+    0.520886,
+    0.534768,
+    0.54865,
+    0.562532,
+    0.576414,
+    0.590296,
+    0.601955,
+    0.61065,
+    0.619345,
+    0.62804,
+    0.636735,
+    0.64543,
+    0.654125,
+    0.66282,
+    0.671515,
+    0.68021,
+    0.688905,
+    0.6976,
+    0.706295,
+    0.71499,
+    0.723685,
+    0.73238,
+    0.741075,
+    0.74977,
+    0.758465,
+    0.76716,
+    0.775855,
+    0.78455,
+    0.793245,
+    0.79947,
+    0.803843,
+    0.808215,
+    0.812588,
+    0.81696,
+    0.821333,
+    0.825705,
+    0.830078,
+    0.83445,
+    0.838823,
+    0.843195,
+    0.847568,
+    0.85194,
+    0.856313,
+    0.860685,
+    0.865058,
+    0.86943,
+    0.873803,
+    0.878175,
+    0.882548,
+    0.88692,
+    0.891293,
+    0.895665,
+    0.897487,
+    0.898289,
+    0.89909,
+    0.899892,
+    0.900694,
+    0.901496,
+    0.902297,
+    0.903099,
+    0.903901,
+    0.904703,
+    0.905504,
+    0.906306,
+    0.907108,
+    0.90791,
+    0.908711,
+    0.909513,
+    0.910315,
+    0.911117,
+    0.911918,
+    0.91272,
+    0.913522,
+    0.914323,
+    0.915125,
+    0.915927,
+    0.916729,
+    0.91753,
+    0.918332,
+    0.919134,
+    0.919936,
+    0.920737,
+    0.921539,
+    0.922341,
+    0.923143,
+    0.923944,
+    0.924746,
+    0.925548,
+    0.92635,
+    0.927151,
+    0.927953,
+    0.928755,
+    0.929557,
+    0.930358,
+    0.93116,
+    0.931962,
+    0.932763,
+    0.933565,
+    0.934367,
+    0.935169,
+    0.93597,
+    0.936772,
+    0.937574,
+    0.938376,
+    0.939177,
+    0.939979,
+    0.940781,
+    0.941583,
+    0.942384,
+    0.943186,
+    0.943988,
+    0.94479,
+    0.945591,
+    0.946393,
+    0.947195,
+    0.947997,
+    0.948798,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 1615.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 1645.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 1680.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 1705.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 1745.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 1785.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1550.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1900.0,
+    "zero_point": null
+   },
+   "question_id": 47135,
+   "reasoning": "**(a) Time left:** About 10 calendar days, or roughly 8 trading sessions (1\u201311 December, with 8 December a holiday). The outcome will be known at the close on Friday 11 December 2026.\n\n**(b) If nothing changed:** The blue sell rate is about ARS 1,680\u20131,695. Rava's last confirmed close was 1,700 on 26 November, and the trackers since then show 1,680\u20131,695. The resolution value would be around 1,690.\n\n**(c) If the trend continued:** November's +8.3% pace is roughly 0.4% per trading day. Over about 8 sessions that would put the rate near 1,740\u20131,760. The nine-day run has stalled since 25 November, though, so momentum is currently weak.\n\n**(d) Experts and markets:**\n- The MEP is about 1,658 and the CCL about 1,755\u20131,761. The crypto dollar is about 1,729. These financial rates bracket the blue and point to mild upward pressure.\n- December seasonality cuts both ways. Holidays and the year-end bonus raise peso demand, which tends to support the blue.\n- A likely IMF board approval in early December, releasing about US$900 million, could calm the market.\n- Economists are split between a gradual further rise and a sharper adjustment.\n- Overall, I expect a roughly flat to modestly higher rate.\n\n**(e) Low scenario:** The IMF approves quickly, country risk falls back below 900 basis points, and the central bank intervenes. The blue retreats toward the MEP and the October range, to about 1,600 or below.\n\n**(f) High scenario:** The IMF review is delayed, or the government signals a faster crawl or loosening of the official band. Country risk spikes, and the blue jumps toward the CCL, to about 1,780\u20131,850 or more.\n\nTypical daily volatility is about 1%, so over 8 sessions one standard deviation is about 3%, and the tails are fat. I centre the distribution near 1,695 with a slight upward skew.\n\nPercentile 10: 1615\nPercentile 20: 1645\nPercentile 40: 1680\nPercentile 60: 1705\nPercentile 80: 1745\nPercentile 90: 1785",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Argentina d\u00f3lar blue sell rate, resolving 11 December 2026**\n\n**Current state (as of 1 Dec 2026)**\n- Sources disagree on the latest level. \u00c1mbito's 1 December update put the blue at $1.675 para la compra y a $1.695 para la venta. Cronista's 1 December figure was $ 1660 para la compra y $ 1680 para la venta. For the close of 30 November, \u00c1mbito's city survey showed $1.660 para la compra y a $1.680 para la venta, while Canal26 reported the blue closing at $1.695. The gap seems to reflect different reference times or methodologies, so the starting point is roughly 1,680\u20131,695.\n- The official wholesale rate closed November at $1.610. The Banco Naci\u00f3n retail rate was $1.630 para la venta on 30 November.\n- The blue has risen sharply this year. On a monthly basis, el blue acumul\u00f3 una suba de $130, equivalente al 8,31%, respecto de los $1.565 registrados al cierre de octubre. Year to date, en el a\u00f1o acumula una suba de $150 (9,80%), desde los $1530 del primer d\u00eda h\u00e1bil de enero.\n- Within November, the path was uneven. El Monterizo reports that el 25 de noviembre marc\u00f3 su m\u00e1ximo en $1710. Rava's November table, by contrast, shows a range of entre $1.555 y $1.675, and its snippet covers only the first 23 days. This is a discrepancy to check against the exact Rava page.\n- Typical daily moves in Rava's November table were small, mostly 0% to about \u00b12%. Several days were unchanged (for example, a run of 21/11/2026 $1.675 0,0%). Some stretches saw the blue move only a few pesos at a time.\n- Macro backdrop: inflation is running well ahead of the official rate. En lo que va de 2026, el tipo de cambio avanz\u00f3 m\u00e1s del 10 %, frente a una inflaci\u00f3n acumulada que ronda el 28 %. Country risk neared 1,000 points at month-end. Reports also mention se\u00f1ales de una posible intervenci\u00f3n oficial, which could influence the parallel market.\n\n**Scheduled events before 11 December**\n- I did not find a confirmed calendar of specific events between 1 and 11 December (such as data releases or policy decisions) that would clearly move the blue.\n- The official band is mechanically updated. Los l\u00edmites de la banda se actualizan por la inflaci\u00f3n con un rezago de dos meses. The band ceiling was $1989,12 for the current period. This affects the official market more directly than the blue.\n- Other items were referenced but without dates in my results, including a a\u00f1o electoral ahead and privatization delays. I could not confirm timing for any of these.\n\n**Base rates / how often this kind of move happens**\n- The most relevant comparison is the recent monthly move. November's +8.3% was the largest move in the period I have data for, while the official wholesale rate's +5% was described as la m\u00e1s alta desde junio. This suggests large monthly moves are not rare in 2026, but they are episodic.\n- I did not find a historical distribution of 10-day changes for the blue. Using the November data as a rough guide, a 10-day window would typically move by a few percent, with occasional larger jumps tied to news.\n\n**Resolution if nothing changes**\n- If the blue stays at its recent level (around 1,680\u20131,695), the Rava 'Cierre' for 11 December would probably sit close to that range. Both sources in the question's criteria (Rava and dolarhistorico) report the 'venta' figure, so the main risk is that different trackers publish different values for the same day, as seen on 30 November.\n- If Rava publishes no value for 11 December (the informal market does not quote every day), the question falls back to the latest published value for 10 or 11 December.\n- Trend note: the blue has risen about 9.8% year to date and about 8.3% in November alone. If that momentum continued, the value would be higher than the current level, but I did not find a forecast of the rate to support that.\n\n**Gaps I could not fill**\n- I did not load the Rava Q4 2026 page itself, so I cannot confirm its current entries or how it reconciles with the November discrepancy.\n- I did not find any confirmed scheduled events for 1\u201311 December.\n- I did not find a statistical base rate for 10-day changes in the blue.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (Rava), checked directly.** Rava's index page lists its last entry as 26/11/2026 | $1.700 | -0,6% | $1.710 | $1.700. Its 25 November row shows a close of $1.710 | +0,6% | $1.740 | $1.700. I could not load Rava rows for 27 November to 1 December, so the first rundown's 1,680\u20131,695 starting point is not confirmed by the primary source. Its November range of 1,555\u20131,675 is also stale, since Rava now shows 1,700 and 1,710 for 24\u201325 November. Ignore cotizacionya.ar's 2026 series: it shows $1.211,02 and $1.510,00, which conflicts with Rava.\n\n**Base rate.** Monthly blue moves in 2026, per indicadores.ar: January $1.470 (-3.9%), February -3.1%, March -1.1%, April -0.7%, May +2.1%, June +5.9%, July +3.0%, August -0.3%, September +0.3%, October -0.6%; December 2025 was +6.6%. Dolarhistorico gives January as -4,08%, so monthly figures vary by source. Over the last 12 months, moves of 5% or more happened in three months: December 2025, June 2026, and November 2026. November was roughly +8%, from $1.565 at the end of October.\n\nFor 10-day windows, Rava's November rows show $1.555 on 10 November and $1.675 on 20 November (+7.7%). From $1.565 on 12 November to $1.710 on 25 November is +9.3%. The first rundown's \"a few percent\" for 10-day moves therefore understates recent episodes. Flat days are still common, though.\n\n**Strongest evidence against the upward path:**\n- Rallies have reversed before. Jan\u2013Apr 2026 fell in every month, and the blue traded between $1.540 and $1.575 in October. After June's +5.9%, July gained only 3.0% and August to October were flat to slightly down.\n- The most recent Rava reading (26 November, $1.700) was already below the 25 November peak of $1.710.\n- If the 1 December trackers really show 1,680\u20131,695, that would be a second pullback. This is unverified.\n\n**Already decided?** No. The 11 December value does not yet exist, and nothing I found fixes it. The fallback to 10 or 11 December applies only if neither source publishes a value.\n\n**Not found:** Rava rows after 26 November; the dolarhistorico November\u2013December table; a formal distribution of 10-day changes; any confirmed December calendar of events.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T07:29:52.129316+00:00",
+ "scheduled_resolution_time": "2026-12-12T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What will Argentina's d\u00f3lar blue sell rate be on December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46877"
+}
