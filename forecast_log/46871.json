@@ -1,0 +1,1442 @@
+{
+ "accessed_at": "2026-12-01T04:25:30.959057+00:00",
+ "close_time": "2026-12-01T07:12:10+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.134113,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000985,
+   "in": 3918,
+   "out": 1187,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012536,
+   "in": 3258,
+   "out": 602,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.030054,
+   "in": 8322,
+   "out": 1341,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.002683,
+   "in": 18394,
+   "out": 1689,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024619,
+   "in": 33340,
+   "out": 2570,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024307,
+   "in": 25617,
+   "out": 3491,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038064,
+   "in": 4161,
+   "out": 1071,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000865,
+   "in": 2322,
+   "out": 1266,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T07:12:10+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T04:26:37.960463+00:00",
+ "num_forecasters": 181,
+ "open_time": "2026-12-01T04:12:10+00:00",
+ "post_id": 46871,
+ "prediction": {
+  "cdf_size": 122,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 7.995
+   },
+   {
+    "percentile": 0.05323835233333333,
+    "value": 8.005
+   },
+   {
+    "percentile": 0.0560767047,
+    "value": 8.015
+   },
+   {
+    "percentile": 0.05891505703333333,
+    "value": 8.025
+   },
+   {
+    "percentile": 0.06175340936666667,
+    "value": 8.035
+   },
+   {
+    "percentile": 0.06459176170000001,
+    "value": 8.045
+   },
+   {
+    "percentile": 0.06743011406666667,
+    "value": 8.055
+   },
+   {
+    "percentile": 0.07026846640000001,
+    "value": 8.065
+   },
+   {
+    "percentile": 0.07310681873333334,
+    "value": 8.075
+   },
+   {
+    "percentile": 0.07594517106666666,
+    "value": 8.085
+   },
+   {
+    "percentile": 0.07878352343333332,
+    "value": 8.095
+   },
+   {
+    "percentile": 0.08162187576666667,
+    "value": 8.105
+   },
+   {
+    "percentile": 0.08446022809999999,
+    "value": 8.115
+   },
+   {
+    "percentile": 0.08729858043333334,
+    "value": 8.125
+   },
+   {
+    "percentile": 0.09013693280000001,
+    "value": 8.135
+   },
+   {
+    "percentile": 0.09297528513333332,
+    "value": 8.145
+   },
+   {
+    "percentile": 0.09625108213333333,
+    "value": 8.155
+   },
+   {
+    "percentile": 0.09996432376666668,
+    "value": 8.165000000000001
+   },
+   {
+    "percentile": 0.10367756546666666,
+    "value": 8.175
+   },
+   {
+    "percentile": 0.10812195253333334,
+    "value": 8.185
+   },
+   {
+    "percentile": 0.11329748499999999,
+    "value": 8.195
+   },
+   {
+    "percentile": 0.11889472486666668,
+    "value": 8.205
+   },
+   {
+    "percentile": 0.12491367199999999,
+    "value": 8.215
+   },
+   {
+    "percentile": 0.13093261913333332,
+    "value": 8.225
+   },
+   {
+    "percentile": 0.1369515663333333,
+    "value": 8.235
+   },
+   {
+    "percentile": 0.14297051346666667,
+    "value": 8.245000000000001
+   },
+   {
+    "percentile": 0.14898946059999998,
+    "value": 8.255
+   },
+   {
+    "percentile": 0.15500840776666666,
+    "value": 8.265
+   },
+   {
+    "percentile": 0.1610273549,
+    "value": 8.275
+   },
+   {
+    "percentile": 0.16704630203333334,
+    "value": 8.285
+   },
+   {
+    "percentile": 0.1730652492,
+    "value": 8.295
+   },
+   {
+    "percentile": 0.1790841963666667,
+    "value": 8.305
+   },
+   {
+    "percentile": 0.1851031435,
+    "value": 8.315
+   },
+   {
+    "percentile": 0.1930024579,
+    "value": 8.325
+   },
+   {
+    "percentile": 0.20278213960000002,
+    "value": 8.335
+   },
+   {
+    "percentile": 0.21256182123333334,
+    "value": 8.345
+   },
+   {
+    "percentile": 0.2223415029,
+    "value": 8.355
+   },
+   {
+    "percentile": 0.23212118453333333,
+    "value": 8.365
+   },
+   {
+    "percentile": 0.24190086623333337,
+    "value": 8.375
+   },
+   {
+    "percentile": 0.25168054793333333,
+    "value": 8.385
+   },
+   {
+    "percentile": 0.26146022956666665,
+    "value": 8.395
+   },
+   {
+    "percentile": 0.2724749112666667,
+    "value": 8.405
+   },
+   {
+    "percentile": 0.2847245929,
+    "value": 8.415000000000001
+   },
+   {
+    "percentile": 0.29697427456666664,
+    "value": 8.425
+   },
+   {
+    "percentile": 0.3092239562333334,
+    "value": 8.435
+   },
+   {
+    "percentile": 0.3214736379,
+    "value": 8.445
+   },
+   {
+    "percentile": 0.3337233195666667,
+    "value": 8.455
+   },
+   {
+    "percentile": 0.3459730012333333,
+    "value": 8.465
+   },
+   {
+    "percentile": 0.3590210667,
+    "value": 8.475
+   },
+   {
+    "percentile": 0.3728675160666666,
+    "value": 8.485
+   },
+   {
+    "percentile": 0.3867139654,
+    "value": 8.495000000000001
+   },
+   {
+    "percentile": 0.40147522956666665,
+    "value": 8.505
+   },
+   {
+    "percentile": 0.41715130856666666,
+    "value": 8.515
+   },
+   {
+    "percentile": 0.43282738753333333,
+    "value": 8.525
+   },
+   {
+    "percentile": 0.4485034665,
+    "value": 8.535
+   },
+   {
+    "percentile": 0.4641795454333333,
+    "value": 8.545
+   },
+   {
+    "percentile": 0.47985562443333335,
+    "value": 8.555
+   },
+   {
+    "percentile": 0.4964673094666667,
+    "value": 8.565
+   },
+   {
+    "percentile": 0.5140146005333334,
+    "value": 8.575
+   },
+   {
+    "percentile": 0.5311012856,
+    "value": 8.585
+   },
+   {
+    "percentile": 0.5477273645666666,
+    "value": 8.595
+   },
+   {
+    "percentile": 0.5643534435333334,
+    "value": 8.605
+   },
+   {
+    "percentile": 0.5809795224666666,
+    "value": 8.615
+   },
+   {
+    "percentile": 0.5972135379666668,
+    "value": 8.625
+   },
+   {
+    "percentile": 0.6130554899666667,
+    "value": 8.635
+   },
+   {
+    "percentile": 0.6288974419333334,
+    "value": 8.645
+   },
+   {
+    "percentile": 0.6447393939666667,
+    "value": 8.655
+   },
+   {
+    "percentile": 0.6605813459333333,
+    "value": 8.665000000000001
+   },
+   {
+    "percentile": 0.6759626918333334,
+    "value": 8.675
+   },
+   {
+    "percentile": 0.6908834317,
+    "value": 8.685
+   },
+   {
+    "percentile": 0.7058041716000001,
+    "value": 8.695
+   },
+   {
+    "percentile": 0.7207249114666666,
+    "value": 8.705
+   },
+   {
+    "percentile": 0.7346092876666667,
+    "value": 8.715
+   },
+   {
+    "percentile": 0.7474573002999999,
+    "value": 8.725
+   },
+   {
+    "percentile": 0.7603053128666666,
+    "value": 8.735
+   },
+   {
+    "percentile": 0.7731533254333334,
+    "value": 8.745000000000001
+   },
+   {
+    "percentile": 0.7860013380666667,
+    "value": 8.755
+   },
+   {
+    "percentile": 0.7978691919333333,
+    "value": 8.765
+   },
+   {
+    "percentile": 0.8087568870666666,
+    "value": 8.775
+   },
+   {
+    "percentile": 0.8196445822,
+    "value": 8.785
+   },
+   {
+    "percentile": 0.8305322773,
+    "value": 8.795
+   },
+   {
+    "percentile": 0.8402588613333334,
+    "value": 8.805
+   },
+   {
+    "percentile": 0.8488243342333334,
+    "value": 8.815
+   },
+   {
+    "percentile": 0.8561066903,
+    "value": 8.825
+   },
+   {
+    "percentile": 0.8621059294333334,
+    "value": 8.835
+   },
+   {
+    "percentile": 0.8681051685666666,
+    "value": 8.845
+   },
+   {
+    "percentile": 0.8741044077,
+    "value": 8.855
+   },
+   {
+    "percentile": 0.8801036468333333,
+    "value": 8.865
+   },
+   {
+    "percentile": 0.8861028860000001,
+    "value": 8.875
+   },
+   {
+    "percentile": 0.8909832362333333,
+    "value": 8.885
+   },
+   {
+    "percentile": 0.8947446976333332,
+    "value": 8.895
+   },
+   {
+    "percentile": 0.8985061590333333,
+    "value": 8.905
+   },
+   {
+    "percentile": 0.9022676203666666,
+    "value": 8.915000000000001
+   },
+   {
+    "percentile": 0.9049457484,
+    "value": 8.925
+   },
+   {
+    "percentile": 0.9065405430666665,
+    "value": 8.935
+   },
+   {
+    "percentile": 0.9081353378,
+    "value": 8.945
+   },
+   {
+    "percentile": 0.9097301325,
+    "value": 8.955
+   },
+   {
+    "percentile": 0.9113249271666666,
+    "value": 8.965
+   },
+   {
+    "percentile": 0.9129197219000001,
+    "value": 8.975
+   },
+   {
+    "percentile": 0.9145145166,
+    "value": 8.985
+   },
+   {
+    "percentile": 0.9161093113,
+    "value": 8.995000000000001
+   },
+   {
+    "percentile": 0.917704106,
+    "value": 9.005
+   },
+   {
+    "percentile": 0.9192989007,
+    "value": 9.015
+   },
+   {
+    "percentile": 0.9208936954000001,
+    "value": 9.025
+   },
+   {
+    "percentile": 0.9224884901,
+    "value": 9.035
+   },
+   {
+    "percentile": 0.9240832848,
+    "value": 9.045
+   },
+   {
+    "percentile": 0.9256780794999999,
+    "value": 9.055
+   },
+   {
+    "percentile": 0.9272728741666666,
+    "value": 9.065
+   },
+   {
+    "percentile": 0.9288676689,
+    "value": 9.075
+   },
+   {
+    "percentile": 0.9304624636333334,
+    "value": 9.085
+   },
+   {
+    "percentile": 0.9320572583,
+    "value": 9.095
+   },
+   {
+    "percentile": 0.933652053,
+    "value": 9.105
+   },
+   {
+    "percentile": 0.9352468476666665,
+    "value": 9.115
+   },
+   {
+    "percentile": 0.9368416424,
+    "value": 9.125
+   },
+   {
+    "percentile": 0.9384364371,
+    "value": 9.135
+   },
+   {
+    "percentile": 0.9400312317666666,
+    "value": 9.145
+   },
+   {
+    "percentile": 0.9416260264999999,
+    "value": 9.155
+   },
+   {
+    "percentile": 0.9432208212333334,
+    "value": 9.165
+   },
+   {
+    "percentile": 0.9448156159,
+    "value": 9.175
+   },
+   {
+    "percentile": 0.9464104106000001,
+    "value": 9.185
+   },
+   {
+    "percentile": 0.9480052053,
+    "value": 9.195
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": 9.205
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 7.995,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 9.205,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.053682,
+  0.056569,
+  0.059456,
+  0.062343,
+  0.06523,
+  0.068117,
+  0.071004,
+  0.073891,
+  0.076778,
+  0.079665,
+  0.082552,
+  0.085438,
+  0.088325,
+  0.091212,
+  0.094099,
+  0.097418,
+  0.10117,
+  0.104921,
+  0.109395,
+  0.114591,
+  0.120204,
+  0.126233,
+  0.132262,
+  0.138292,
+  0.144321,
+  0.15035,
+  0.15638,
+  0.162409,
+  0.168438,
+  0.174468,
+  0.180497,
+  0.186527,
+  0.194414,
+  0.204159,
+  0.213904,
+  0.223649,
+  0.233394,
+  0.243139,
+  0.252884,
+  0.262628,
+  0.273594,
+  0.285779,
+  0.297964,
+  0.31015,
+  0.322335,
+  0.33452,
+  0.346706,
+  0.35968,
+  0.373443,
+  0.387206,
+  0.401872,
+  0.417443,
+  0.433014,
+  0.448584,
+  0.464155,
+  0.479725,
+  0.49622,
+  0.51364,
+  0.530604,
+  0.547113,
+  0.563623,
+  0.580132,
+  0.596254,
+  0.611988,
+  0.627723,
+  0.643457,
+  0.659192,
+  0.674471,
+  0.689295,
+  0.70412,
+  0.718944,
+  0.732744,
+  0.745521,
+  0.758297,
+  0.771074,
+  0.78385,
+  0.795658,
+  0.806498,
+  0.817338,
+  0.828177,
+  0.83787,
+  0.846415,
+  0.853693,
+  0.859703,
+  0.865713,
+  0.871723,
+  0.877732,
+  0.883742,
+  0.888647,
+  0.892446,
+  0.896245,
+  0.900044,
+  0.902772,
+  0.904431,
+  0.906089,
+  0.907747,
+  0.909406,
+  0.911064,
+  0.912722,
+  0.91438,
+  0.916039,
+  0.917697,
+  0.919355,
+  0.921014,
+  0.922672,
+  0.92433,
+  0.925989,
+  0.927647,
+  0.929305,
+  0.930963,
+  0.932622,
+  0.93428,
+  0.935938,
+  0.937597,
+  0.939255,
+  0.940913,
+  0.942572,
+  0.94423,
+  0.945888,
+  0.947546,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47129,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.052216,
+    0.054032,
+    0.055848,
+    0.057664,
+    0.05948,
+    0.061296,
+    0.063112,
+    0.064928,
+    0.066744,
+    0.06856,
+    0.070376,
+    0.072192,
+    0.074008,
+    0.075824,
+    0.07764,
+    0.079456,
+    0.081272,
+    0.083088,
+    0.084904,
+    0.08672,
+    0.088536,
+    0.090352,
+    0.092167,
+    0.093983,
+    0.095799,
+    0.097615,
+    0.099431,
+    0.101247,
+    0.105725,
+    0.112865,
+    0.120005,
+    0.127145,
+    0.134284,
+    0.141424,
+    0.148564,
+    0.155704,
+    0.162844,
+    0.169983,
+    0.177123,
+    0.184263,
+    0.191403,
+    0.198543,
+    0.208329,
+    0.220761,
+    0.233194,
+    0.245627,
+    0.258059,
+    0.270492,
+    0.282925,
+    0.295357,
+    0.30779,
+    0.320223,
+    0.332655,
+    0.345088,
+    0.35752,
+    0.369953,
+    0.382386,
+    0.394818,
+    0.410956,
+    0.430799,
+    0.450641,
+    0.470484,
+    0.490327,
+    0.510169,
+    0.530012,
+    0.549855,
+    0.569697,
+    0.58954,
+    0.608484,
+    0.626531,
+    0.644577,
+    0.662623,
+    0.680669,
+    0.698716,
+    0.716762,
+    0.734808,
+    0.752855,
+    0.770901,
+    0.788947,
+    0.802502,
+    0.811567,
+    0.820631,
+    0.829696,
+    0.83876,
+    0.847825,
+    0.856889,
+    0.865954,
+    0.875018,
+    0.884083,
+    0.893147,
+    0.89853,
+    0.900233,
+    0.901935,
+    0.903637,
+    0.90534,
+    0.907042,
+    0.908744,
+    0.910447,
+    0.912149,
+    0.913851,
+    0.915554,
+    0.917256,
+    0.918958,
+    0.920661,
+    0.922363,
+    0.924065,
+    0.925768,
+    0.92747,
+    0.929172,
+    0.930875,
+    0.932577,
+    0.934279,
+    0.935981,
+    0.937684,
+    0.939386,
+    0.941088,
+    0.942791,
+    0.944493,
+    0.946195,
+    0.947898,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 122,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.28
+     },
+     {
+      "percentile": 0.2,
+      "value": 8.42
+     },
+     {
+      "percentile": 0.4,
+      "value": 8.58
+     },
+     {
+      "percentile": 0.6,
+      "value": 8.68
+     },
+     {
+      "percentile": 0.8,
+      "value": 8.79
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.9
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 7.995,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.205,
+    "zero_point": null
+   },
+   "question_id": 47129,
+   "reasoning": "(a) The December OMR is due 11 December 2026, about 10 days from today (1 December).\n\n(b) If nothing changed, the November figure would be 8.73 mb/d, the same as October. The IEA may also revise October when it publishes the new report.\n\n(c) The trend is mixed. The October rebound from 8.52 to 8.73 mb/d suggests recovery. Refinery runs have since collapsed to 2.6-2.7 mb/d, which pushes production down. Seaborne crude exports are high at 3.9 mb/d, which offsets part of that. Refinery runs fell by roughly 0.5-0.8 mb/d from their earlier level, and exports rose by perhaps 0.3-0.5 mb/d. The net effect on crude production is therefore probably a small decline, with storage filling and some shut-ins. A November estimate of around 8.55-8.7 mb/d looks most plausible.\n\n(d) UBS and Energy Aspects expect the October rebound may not last. The IEA's 2026 average of 8.7 mb/d is consistent with output staying around 8.5-8.7. The IEA often tracks export data and the official data it sees closely, and export strength could keep its estimate near 8.7.\n\n(e) Low scenario: the drone campaign forces significant shut-ins as storage fills and ports are disrupted by weather and attacks. The IEA then cuts the estimate to about 8.2-8.3 mb/d.\n\n(f) High scenario: crude is diverted to exports at a high rate, and the IEA revises October up and estimates November at about 8.9-9.0 mb/d.\n\nPercentile 10: 8.28\nPercentile 20: 8.42\nPercentile 40: 8.58\nPercentile 60: 8.68\nPercentile 80: 8.79\nPercentile 90: 8.90",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052892,
+    0.055385,
+    0.057877,
+    0.06037,
+    0.062862,
+    0.065354,
+    0.067847,
+    0.070339,
+    0.072832,
+    0.075324,
+    0.077816,
+    0.080309,
+    0.082801,
+    0.085294,
+    0.087786,
+    0.090278,
+    0.092771,
+    0.095263,
+    0.097756,
+    0.100248,
+    0.104006,
+    0.109028,
+    0.114051,
+    0.119073,
+    0.124096,
+    0.129119,
+    0.134141,
+    0.139164,
+    0.144187,
+    0.149209,
+    0.154232,
+    0.159255,
+    0.164277,
+    0.1693,
+    0.174323,
+    0.179345,
+    0.184368,
+    0.18939,
+    0.194413,
+    0.199436,
+    0.208163,
+    0.220596,
+    0.233029,
+    0.245461,
+    0.257894,
+    0.270327,
+    0.282759,
+    0.295192,
+    0.307625,
+    0.320057,
+    0.33249,
+    0.344923,
+    0.357355,
+    0.369788,
+    0.38222,
+    0.394653,
+    0.409893,
+    0.427939,
+    0.445985,
+    0.464031,
+    0.482078,
+    0.500124,
+    0.51817,
+    0.536217,
+    0.554263,
+    0.572309,
+    0.590355,
+    0.60702,
+    0.622302,
+    0.637585,
+    0.652868,
+    0.66815,
+    0.683433,
+    0.698716,
+    0.713998,
+    0.729281,
+    0.744564,
+    0.759846,
+    0.775129,
+    0.790412,
+    0.802211,
+    0.810527,
+    0.818843,
+    0.827159,
+    0.835475,
+    0.843791,
+    0.852107,
+    0.860423,
+    0.868739,
+    0.877055,
+    0.885371,
+    0.893687,
+    0.898753,
+    0.900569,
+    0.902385,
+    0.904201,
+    0.906017,
+    0.907833,
+    0.909648,
+    0.911464,
+    0.91328,
+    0.915096,
+    0.916912,
+    0.918728,
+    0.920544,
+    0.92236,
+    0.924176,
+    0.925992,
+    0.927808,
+    0.929624,
+    0.93144,
+    0.933256,
+    0.935072,
+    0.936888,
+    0.938704,
+    0.94052,
+    0.942336,
+    0.944152,
+    0.945968,
+    0.947784,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 122,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.2
+     },
+     {
+      "percentile": 0.2,
+      "value": 8.4
+     },
+     {
+      "percentile": 0.4,
+      "value": 8.56
+     },
+     {
+      "percentile": 0.6,
+      "value": 8.67
+     },
+     {
+      "percentile": 0.8,
+      "value": 8.8
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.92
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 7.995,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.205,
+    "zero_point": null
+   },
+   "question_id": 47129,
+   "reasoning": "(a) About 10 days remain until the December OMR on 11 December 2026.\n\n(b) If nothing changed, the November figure would match October's 8.73 mb/d. October itself could be revised in the December report, and the revision could go either way.\n\n(c) The trend is mixed. October rose 210 kb/d after a spring and summer decline. In November, refinery runs fell sharply, to roughly 2.6-2.7 mb/d, which cuts upstream offtake. Crude exports were strong at about 3.9 mb/d, and that offsets part of the loss. Storage is limited, so the net effect is probably a modest decline in output, perhaps 8.5-8.7 mb/d. Weather and drone delays at ports add downside risk. Russia has also been producing far below its OPEC+ target, so there is no quota incentive to cut further.\n\n(d) Analysts at UBS and Energy Aspects expect the October rebound to fade. The IEA has cut its Russia outlook several times, and its 2026 forecast of 8.7 mb/d is consistent with output near the current level. The IEA also tends to cite seaborne exports and refinery runs as its main indicators. With exports strong, it may keep output close to 8.7 and attribute the refinery loss to stock builds or lower product output. The 8.73 figure for October may be revised to around 8.65-8.8.\n\n(e) Low scenario: refinery runs collapse further, storage fills, and port disruptions cut exports. The IEA then estimates output down 400-600 kb/d to about 8.2 mb/d.\n\n(f) High scenario: exports stay near 4 mb/d, October is revised up, and the IEA estimates November at 8.9-9.0 mb/d.\n\nMy median is about 8.62, with a slight downward skew and wide tails.\n\n\"\nPercentile 10: 8.2\nPercentile 20: 8.4\nPercentile 40: 8.56\nPercentile 60: 8.67\nPercentile 80: 8.8\nPercentile 90: 8.92\n\"",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05367,
+    0.056939,
+    0.060209,
+    0.063479,
+    0.066749,
+    0.070018,
+    0.073288,
+    0.076558,
+    0.079828,
+    0.083097,
+    0.086367,
+    0.089637,
+    0.092907,
+    0.096176,
+    0.099446,
+    0.104028,
+    0.109923,
+    0.115817,
+    0.121711,
+    0.127606,
+    0.1335,
+    0.139395,
+    0.145289,
+    0.151183,
+    0.157078,
+    0.162972,
+    0.168867,
+    0.174761,
+    0.180656,
+    0.18655,
+    0.192444,
+    0.198339,
+    0.206816,
+    0.217877,
+    0.228937,
+    0.239997,
+    0.251058,
+    0.262118,
+    0.273179,
+    0.284239,
+    0.2953,
+    0.30636,
+    0.31742,
+    0.328481,
+    0.339541,
+    0.350602,
+    0.361662,
+    0.372722,
+    0.383783,
+    0.394843,
+    0.408648,
+    0.425198,
+    0.441747,
+    0.458296,
+    0.474845,
+    0.491395,
+    0.507944,
+    0.524493,
+    0.541043,
+    0.557592,
+    0.574141,
+    0.590691,
+    0.606064,
+    0.620261,
+    0.634458,
+    0.648655,
+    0.662851,
+    0.677048,
+    0.691245,
+    0.705442,
+    0.719639,
+    0.733836,
+    0.748033,
+    0.76223,
+    0.776427,
+    0.790624,
+    0.80188,
+    0.810196,
+    0.818512,
+    0.826828,
+    0.835144,
+    0.84346,
+    0.851776,
+    0.860092,
+    0.868408,
+    0.876724,
+    0.88504,
+    0.893356,
+    0.898315,
+    0.899918,
+    0.901521,
+    0.903123,
+    0.904726,
+    0.906329,
+    0.907931,
+    0.909534,
+    0.911137,
+    0.912739,
+    0.914342,
+    0.915944,
+    0.917547,
+    0.91915,
+    0.920752,
+    0.922355,
+    0.923958,
+    0.92556,
+    0.927163,
+    0.928766,
+    0.930368,
+    0.931971,
+    0.933574,
+    0.935176,
+    0.936779,
+    0.938381,
+    0.939984,
+    0.941587,
+    0.943189,
+    0.944792,
+    0.946395,
+    0.947997,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 122,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.15
+     },
+     {
+      "percentile": 0.2,
+      "value": 8.32
+     },
+     {
+      "percentile": 0.4,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 8.62
+     },
+     {
+      "percentile": 0.8,
+      "value": 8.76
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.88
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 7.995,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.205,
+    "zero_point": null
+   },
+   "question_id": 47129,
+   "reasoning": "(a) The December OMR is due 11 December 2026, which is 10 days from today (1 December).\n\n(b) If nothing changed, November would equal October's 8.73 mb/d. October itself could be revised in the December report.\n\n(c) If the trend continued, October's rebound would carry on and push November slightly higher, to about 8.8 mb/d. The refinery attacks pull the other way. Refinery runs fell to 2.6-2.7 mb/d, but crude exports rose to about 3.9 mb/d. Crude output is roughly runs plus exports plus stock changes. Runs fell by perhaps 0.5-0.7 mb/d from earlier levels, while exports rose by perhaps 0.3-0.4 mb/d, so there is net downward pressure on output. Storage can absorb some of the gap, but the IEA likely estimates a decline of about 100-300 kb/d. Weather and drone delays at ports could also force storage builds or shut-ins.\n\n(d) Experts (UBS, Energy Aspects) expect the October rebound to fade. The IEA has been revising Russia down repeatedly. The IEA's 2026 average forecast of about 8.7 mb/d is consistent with output of about 8.5-8.7 in the remaining months. OPEC secondary sources had October at 8.67. My central estimate for November is about 8.55 mb/d. The IEA's monthly changes have been large, from 100 to 700 kb/d.\n\n(e) Low scenario: the refinery attacks force wide shut-ins and the port disruptions bite, so output falls 500-700 kb/d to about 8.1 mb/d. Alternatively, October is revised down and November falls further.\n\n(f) High scenario: the IEA sees crude diverted to exports at record levels and revises October up, so November reaches 9.0 mb/d or more.\n\nPercentile 10: 8.15\nPercentile 20: 8.32\nPercentile 40: 8.5\nPercentile 60: 8.62\nPercentile 80: 8.76\nPercentile 90: 8.88",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053153,
+    0.055906,
+    0.058659,
+    0.061412,
+    0.064165,
+    0.066917,
+    0.06967,
+    0.072423,
+    0.075176,
+    0.077929,
+    0.080682,
+    0.083435,
+    0.086188,
+    0.088941,
+    0.091694,
+    0.094447,
+    0.0972,
+    0.099952,
+    0.104899,
+    0.112039,
+    0.119178,
+    0.126318,
+    0.133458,
+    0.140598,
+    0.147738,
+    0.154877,
+    0.162017,
+    0.169157,
+    0.176297,
+    0.183436,
+    0.190576,
+    0.197716,
+    0.207914,
+    0.22117,
+    0.234426,
+    0.247682,
+    0.260938,
+    0.274194,
+    0.28745,
+    0.300706,
+    0.313962,
+    0.327218,
+    0.340474,
+    0.35373,
+    0.366986,
+    0.380242,
+    0.393498,
+    0.409149,
+    0.427195,
+    0.445241,
+    0.463288,
+    0.481334,
+    0.49938,
+    0.517426,
+    0.535473,
+    0.553519,
+    0.571565,
+    0.589612,
+    0.606276,
+    0.621559,
+    0.636841,
+    0.652124,
+    0.667407,
+    0.682689,
+    0.697972,
+    0.713255,
+    0.728537,
+    0.74382,
+    0.759102,
+    0.774385,
+    0.789668,
+    0.801841,
+    0.810906,
+    0.81997,
+    0.829035,
+    0.838099,
+    0.847164,
+    0.856228,
+    0.865293,
+    0.874357,
+    0.883421,
+    0.892486,
+    0.897701,
+    0.899067,
+    0.900433,
+    0.901798,
+    0.903164,
+    0.90453,
+    0.905896,
+    0.907261,
+    0.908627,
+    0.909993,
+    0.911359,
+    0.912724,
+    0.91409,
+    0.915456,
+    0.916822,
+    0.918187,
+    0.919553,
+    0.920919,
+    0.922285,
+    0.923651,
+    0.925016,
+    0.926382,
+    0.927748,
+    0.929114,
+    0.930479,
+    0.931845,
+    0.933211,
+    0.934577,
+    0.935942,
+    0.937308,
+    0.938674,
+    0.94004,
+    0.941405,
+    0.942771,
+    0.944137,
+    0.945503,
+    0.946868,
+    0.948234,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 122,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.18
+     },
+     {
+      "percentile": 0.2,
+      "value": 8.32
+     },
+     {
+      "percentile": 0.4,
+      "value": 8.47
+     },
+     {
+      "percentile": 0.6,
+      "value": 8.58
+     },
+     {
+      "percentile": 0.8,
+      "value": 8.71
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.82
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 7.995,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.205,
+    "zero_point": null
+   },
+   "question_id": 47129,
+   "reasoning": "(a) **Time left:** The December OMR is due on 11 December 2026, about 10 days from today.\n\n(b) **If nothing changed:** The figure would stay flat at October's 8.73 mb/d.\n\n(c) **If the current trend continued:** Output most likely falls.\n- Refinery runs have dropped by roughly 2 mb/d. They fell 45% since late October to about 2.6\u20132.7 mb/d.\n- Seaborne exports rose by only about 0.3 mb/d (3.65 year-to-date average to 3.92), and Baltic and Black Sea loadings were disrupted.\n- That leaves a large gap in crude offtake. Storage and pipeline flows can absorb only part of it, so production cuts are likely.\n- The IEA typically shows such a hit with some lag and moderation. A decline of 150\u2013300 kb/d to about 8.45\u20138.6 mb/d looks like the central case.\n\n(d) **Experts and markets:**\n- UBS and Energy Aspects expect the October rebound not to last.\n- Reuters-cited analysts warn the refinery attacks could force fresh upstream cuts.\n- The IEA's full-year 2026 average of about 8.7 mb/d implies a weak end to the year.\n- OPEC secondary sources had October at 8.67 mb/d, slightly below the IEA's 8.73.\n\n(e) **Low scenario:** Storage fills and Baltic and Black Sea export disruptions stack on the refinery collapse. Port and pipeline strikes force shut-ins. The IEA then prints about 8.1\u20138.2 mb/d, roughly back to or below the August low of 8.36. It could also revise October down at the same time.\n\n(f) **High scenario:** Redirected exports, including surging ESPO and seaborne volumes, fully absorb the lost refinery runs. Russia keeps wells flowing and stores the excess. The IEA keeps output flat or nudges it up to about 8.8\u20138.9 mb/d.\n\nRecent IEA monthly moves have often exceeded 200 kb/d and sometimes 300 kb/d, so I keep the interval wide around a median of about 8.53 mb/d.\n\nPercentile 10: 8.18\nPercentile 20: 8.32\nPercentile 40: 8.47\nPercentile 60: 8.58\nPercentile 80: 8.71\nPercentile 90: 8.82",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: IEA estimate for Russia's November 2026 crude output (December 2026 OMR)**\n\n**Current state**\n- The latest IEA figure is for October. The November OMR, published Friday 13 November, put Russian crude output up 210,000 barrels a day to 8.73 million barrels a day in October. That is the same 8.73 figure the question uses as its example, so it is the October number, not a November estimate.\n- Earlier IEA figures: the July OMR reported June output rising 120,000 barrels a day to 8.86 million, and about 900,000 barrels a day below the OPEC+ target. The September OMR put August output at roughly 8.36 million barrels a day, a drop of 200,000 bpd from the previous month. The July figure is therefore about 8.56 million, and September is about 8.52 million (my derivation from the October change of +210,000).\n- The IEA's 2026 full-year forecast is 8.7 million bpd, and for 2027 it is 8.6 million bpd. Both were set in earlier reports, and I did not find a newer revision.\n- Other indicators point in different directions:\n  - Reuters reported that Ukrainian drone attacks have slashed Russian refineries' combined crude-processing volumes by 45% since late October. Analysts warned that the combined effect could ultimately force fresh production cuts.\n  - Energy Aspects said a brief lull in Ukrainian refinery attacks in October was too short to deliver a meaningful recovery in upstream output.\n  - Crude exports rose: 3.9 million barrels a day in the four weeks to Nov. 15, and 3.92 million barrels a day in the four weeks through Nov. 22. Bloomberg's report notes that this is a surge in Ukrainian attacks on oil-processing plants forcing crude into export streams. Higher exports can mean output is holding up, even though refinery runs are down.\n  - On the government side, Deputy PM Novak said around 494 mln [metric tons] for 2026, below the ministry's baseline. The report does not say whether this includes condensate, so it can't be compared directly with the IEA's crude series.\n\n**Scheduled before the question closes**\n- The question sets the December OMR for 11 December 2026. I did not confirm this date against an IEA release calendar, so treat it as the question's assumption.\n- The OPEC+ context may matter, but I did not find a specific scheduled decision in the sources I retrieved.\n\n**Base rate**\n- Month-to-month moves in the IEA Russia series recently have been on the order of 100,000 to 200,000 barrels a day: +120k (June), roughly -200k (August), and +210k (October). The available data are sparse, so I cannot give a reliable frequency. A move of more than about 200,000 barrels a day appears to be uncommon in these reports, but I did not find a systematic count.\n- The IEA has revised its Russia outlook down several times in 2026. Recent reports cut the 2026 forecast by 85,000 barrels a day in July and by 125,000 in September.\n\n**Resolution if nothing changes**\n- If October's 8.73 million barrels a day held, the November figure would be about 8.73. Continuing the trend would require a further rise, and the IEA's 2026 average of about 8.7 would be consistent with that. The refinery-driven pressure pulls the other way.\n- The resolution is based on the November value in the December OMR, not on the October figure. The IEA can also revise October in the December report, so the October number is not a reliable anchor for the November figure.\n\n**What I could not find**\n- Any direct November 2026 estimate for Russian crude output, whether from the IEA, OPEC secondary sources, or Reuters/Bloomberg production surveys. The Energy Aspects figure is for crude plus condensate, not the IEA crude series.\n- A confirmed IEA release calendar for the December 2026 OMR.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (IEA Russia crude series, 2026 OMRs)**\n- Monthly moves have been large. The January OMR showed a jump of 550 kb/d m-o-m to 9.6 mb/d in December. The February OMR showed a fall of 710 kb/d to 8.6 mb/d in February. In the May OMR, Russian crude supply declined 140 kb/d m-o-m to 8.8 mb/d in April.\n- Among the moves I could verify (Dec, Jan, Feb, Apr, Jun, Jul, Aug), three exceeded 300 kb/d. Moves of 200 kb/d or more are therefore not rare, which contradicts the first rundown's reading.\n- Revisions also move the series. The August OMR put July at 8.76 mb/d, and the September OMR put July at 8.56. Aug 2026 Supply was 8.36, so the prior month was cut by about 200 kb/d. October's 8.73 could be revised in the December report, which affects the baseline.\n- I could not verify the October +210 kb/d figure or the 8.73 value from a first-hand IEA page.\n\n**Primary source status**\n- The December OMR page is not yet published, so no November estimate exists. The most recent first-hand IEA table I found is the September OMR, which shows Russia at 8.36 (Aug) with a -1.53 gap to target.\n- The question's example value, 8.73, matches the October figure in the first rundown. If the IEA leaves October unchanged, the November figure may simply repeat it. This does not mean the question is decided, but it is worth checking which month the 8.73 example refers to.\n\n**Evidence against the rundown's implied outcome (a flat or rising November)**\n- The IEA has cut its Russia outlook repeatedly. Its September report reduced the 2026 Russia crude forecast by 125,000 barrels per day to 8.7 million bpd.\n- The IEA's August report said that continued Middle East product export disruptions and attacks on Russian refineries reduced 3Q26 runs estimates by a further 370 kb/d.\n- Domestic policy figures are not comparable. Novak's around 494mn [tonnes] is an energy ministry figure. A Reuters draft put the government's base case at 9.88 million barrels per day, far above the IEA's ~8.7, so definitions differ.\n\n**What I could not find**\n- Any November 2026 Russian output estimate from the IEA, OPEC secondary sources, or production surveys.\n- A confirmed release date for the December OMR, and a first-hand check of the October 8.73 figure.\n- A systematic count of monthly moves beyond the 2026 reports I could see.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T04:26:04.501081+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:00:00+00:00",
+ "status": "forecast",
+ "title": "What will the IEA's December 2026 Oil Market Report estimate for Russia's November 2026 crude oil production be?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46871"
+}
