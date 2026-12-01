@@ -1,0 +1,183 @@
+{
+ "accessed_at": "2026-12-01T12:03:51.448619+00:00",
+ "close_time": "2026-12-01T15:00:49+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.162333,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001058,
+   "in": 4313,
+   "out": 1254,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015842,
+   "in": 4126,
+   "out": 759,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.035482,
+   "in": 9966,
+   "out": 1555,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001772,
+   "in": 14290,
+   "out": 685,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038014,
+   "in": 63221,
+   "out": 3384,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02399,
+   "in": 26593,
+   "out": 2661,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.045312,
+   "in": 4983,
+   "out": 1269,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000863,
+   "in": 2713,
+   "out": 1183,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T15:00:49+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T12:05:35.253078+00:00",
+ "num_forecasters": 36,
+ "open_time": "2026-12-01T12:00:49+00:00",
+ "post_id": 46885,
+ "prediction": 0.6,
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "CRITERIA",
+    "why": "The reasoning says \"the question says consent would ease but not eliminate the need for a court order,\" but the question says no such thing; that point comes from the term sheet, and the question only says non-court routes would not satisfy it."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47143,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.62,
+   "question_id": 47143,
+   "reasoning": "(a) Time left: about 10 days, from Dec 1 to 11:59 p.m. ET on Dec 11, 2026. The hearing is Dec 9, with Dec 10 held in reserve.\n\n(b) Status quo: no priming order is on the docket as of Nov 27, so the status quo is NO. That outcome holds unless an order is actually entered by Dec 11.\n\n(c) NO scenario: the noteholders object and the judge takes the matter under advisement or continues it past Dec 11. Alternatively, the judge rules from the bench but the revised form of order, with the committee's comments, is lodged and entered after Dec 11. A third route is that consent comes through an extraordinary resolution of the bondholders, which would bypass the court order. A fourth is that the court denies the motion, though that seems least likely.\n\n(d) YES scenario: the Dec 3\u20134 consent solicitation gets a good response, which weakens the objectors. The Dec 9 hearing then goes ahead, the judge rules from the bench or the next day, and the order is entered by Dec 10\u201311. The cash cliff in early-to-mid December puts heavy pressure on the court to act fast. SDNY judges handle these emergencies quickly when liquidation is the alternative.\n\nConsiderations:\n- The case for YES is strong. Liquidation recovery on the notes' collateral is \u20ac28.5\u201356.1m against roughly \u20ac251m of going-concern value, so adequate protection is easy to show. The committee supports the order, and the judge already approved the DIP structure.\n- The hearing was already delayed once, from Nov 17\u201318 to Dec 9. Cash runs out in the first half of December, so the judge has strong reasons to rule right away and enter the order the same day or the next.\n- The risks are the objecting holders, possible evidentiary complexity, and the revised order's timing. The debtors may also file a continuance request if the consent solicitation succeeds, which would make a court order unnecessary or less urgent.\n- If consent from holders of 75% or more of the notes arrives, the debtors might use the extraordinary resolution route. The question says consent would ease but not eliminate the need for a court order, so a court order is probably still needed.\n- Further hearing slippage is possible, but the cash cliff makes an order by Dec 11 likely, if the hearing goes ahead on Dec 9.\n\nI put the probability at about 62%.\n\nProbability: 62%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.62,
+   "question_id": 47143,
+   "reasoning": "(a) Time left: about 10 days until 11:59 p.m. ET on Dec 11. The hearing is Dec 9, with Dec 10 held in reserve, so the court has roughly 2\u20133 days after the hearing to enter an order.\n\n(b) Status quo: no priming order is on the docket as of Dec 1 (319 entries as of Nov 27). Tranches 2 and 3 stay locked. If nothing changes, the question resolves NO. But the status quo here includes a scheduled hearing and an imminent cash-out. The pressure to rule by about Dec 9\u201311 is therefore unusually strong.\n\n(c) NO scenario: the hearing runs over or is adjourned, for example because of a witness dispute or the noteholder objections. The judge takes the matter under advisement and issues a written opinion after Dec 11. Or she rules from the bench but the revised order, with the committee's comments, is not entered until Dec 12 or later. Or the court denies the motion, or requires more adequate protection. Another possibility is that the hearing is moved again, as it was once already, from Nov 17\u201318 to Dec 9.\n\n(d) YES scenario: the noteholder consent solicitation (closing Dec 3) and the Dec 4 meeting yield enough consents, or a settlement with the ad hoc group, to narrow the objections. The Dec 9 hearing is then short and the judge approves priming. The debtors lodge the agreed form of order, and it is entered Dec 9\u201311. Cash is running out in early December, so the judge has a strong incentive to rule quickly. SDNY judges often enter orders on the day of the hearing or the next day when liquidity is critical. The committee supports the motion, and the debtors have offered replacement collateral worth \u20ac255m against a liquidation recovery on the notes' collateral of only \u20ac28.5\u201356.1m. That makes adequate protection plausible.\n\nAssessment: the hearing has already been postponed once. A contested priming fight in a real cash crunch usually ends either in a consensual resolution or a quick ruling, because the alternative is liquidation. The risk is timing, since the order has to be entered by Dec 11. Given the urgency, I estimate about a 60% chance that an order is entered by then. Partial or interim authorization also counts, which helps YES.\n\nProbability: 62%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.5,
+   "question_id": 47143,
+   "reasoning": "(a) Time left: about 10 days, from Dec 1 to 11:59 p.m. ET on Dec 11, 2026. The hearing is Dec 9, with Dec 10 in reserve.\n\n(b) Status quo: no priming order is on the docket (319 entries as of Nov 27), so the question resolves NO unless the court acts.\n\n(c) NO scenario: The hearing is contested by the ad hoc noteholders, so the judge could take the motion under advisement or ask for post-hearing briefing. The committee's comments could delay lodging a revised form of order. The hearing could be adjourned again, as it already was once from Nov 17\u201318. The consent solicitation could pass by extraordinary resolution, which would avoid the court route. A bench ruling could be followed by an order entered after Dec 11, or the motion could be denied.\n\n(d) YES scenario: The Dec 3\u20134 consent solicitation gets enough support, or the objectors settle. The Dec 9 hearing proceeds, and Judge Beckerman rules from the bench. The order is entered Dec 9\u201311. The case is a liquidity emergency (cash runs out in early to mid December), and the committee supports the motion. Bankruptcy judges in a cash crunch typically enter orders within a day or two, since the airline would otherwise stop flying and liquidate, and liquidation recovery on the notes' collateral is only \u20ac28.5\u201356.1 million against about \u20ac251 million of going-concern value. The court may also grant partial or interim relief, which counts.\n\nThe urgency is strong, which pushes toward a fast order. Against that, contested priming is rarely granted, the hearing has already slipped once, and the window after the hearing is only 2 days. The Dec 9 date was itself chosen with the cash runway in mind, so the judge likely knows an order is needed right away. If the judge is inclined to grant, an order by Dec 11 is likely, perhaps 75% of the time, given the committee's comments and the need to lodge a revised form. The chance the judge grants at all on this timeline is perhaps 65\u201370%. The chance the hearing proceeds as scheduled is about 85%. Combined, that comes to about 0.85 \u00d7 0.68 \u00d7 0.78 \u2248 0.45, plus some chance of a consensual order, which gives roughly 50%.\n\nProbability: 50%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.6,
+   "question_id": 47143,
+   "reasoning": "**(a) Time left:** About 10 days. The outcome will be known by 11:59 p.m. ET on December 11, 2026. The decisive events are the December 3\u20134 bondholder consent vote and the December 9\u201310 hearing.\n\n**(b) Status quo:** No priming order is on the docket. If nothing changes, the question resolves NO. But the status quo here includes a scheduled hearing designed to produce exactly this order, with a hard liquidity deadline behind it.\n\n**(c) NO scenario:** Any of these would produce NO:\n- The hearing is adjourned again. It has already slipped once, from November 17\u201318 to December 9, perhaps because talks with bondholders are progressing or a bridge from the DIP lenders or the Latvian state buys time.\n- Judge Beckerman takes the contested adequate-protection question under advisement after an evidentiary hearing.\n- She rules from the bench, but the revised order reflecting the committee's comments is not lodged and entered until after December 11.\n- The bondholders approve by extraordinary resolution, which removes the urgency for a court order.\n\n**(d) YES scenario:** The bondholder consent solicitation draws substantial support, or at least narrows the objectors to a small group. At the December 9 hearing, the debtors show that:\n- liquidation would leave the noteholders' collateral worth only \u20ac28.5\u201356.1 million, against about \u20ac251 million as a going concern;\n- the replacement collateral (eight A220s, seven spare engines and a simulator, valued at about \u20ac255 million) gives adequate protection;\n- without Tranche 2, cash runs out within days.\n\nThe committee supports the order, the judge rules from the bench, and the agreed form of order is entered on December 9 or 10.\n\n**Rationale:** Priming over a secured lender's objection is uncommon. Here, though, the facts strongly favor the debtors:\n- The liquidation-versus-going-concern gap is large.\n- Additional collateral has been offered.\n- The creditors' committee supports the order.\n- The airline genuinely runs out of cash in early December.\n- The objectors argue mostly procedural grounds: standing, disclosure and solicitation.\n\nWhen liquidity is this urgent, SDNY bankruptcy judges typically enter orders on the day of the hearing or the next day. Counsel usually have a revised order ready to submit right away.\n\nThe main risks are further adjournment, a ruling taken under advisement, or the consent route making a court order unnecessary. The court route seems likely to be pursued anyway: the debtors said they would seek court approval, and the term sheet's aircraft-collateral carve-out suggests an order is needed regardless. Paperwork lag of one to two days is also a real risk. Weighing these, I put the probability modestly above even.\n\nProbability: 60%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: airBaltic Tranche 2/3 priming order (In re Air Baltic Corporation AS, No. 26-12188, Bankr. S.D.N.Y.), as of Dec 1, 2026**\n\n**Current state**\n- The DIP facility is up to \u20ac350 million. The approved financing mechanism provides for a first tranche of EUR 175 million, a second tranche of up to EUR 125 million, and a third tranche of up to EUR 50 million. The court approved this structure on October 19, and the court's final order was signed on October 20.\n- Tranches 2 and 3 are blocked by a priming requirement. Until the debtors can deliver priming liens over all collateral listed on schedule 3(b) of the term sheet, tranche 2 and tranche 3 remain unavailable. The DIP lenders want priority over the 14.5% bonds due 2029. All of the potential lenders required their loans to rank ahead of the security already pledged to holders of the airline's 380 million euro bonds due in 2029.\n- Liquidity is tight. airBaltic says cash runs out in early December without more DIP money. Its adviser has told the court that airBaltic would have to stop flying and be wound up if the funding stalled.\n- Bondholders object. Several bondholders oppose the proposed priority of security interests, while the bond trustee and security agent, U.S. Bank Trustees Limited, has filed a notice reserving its rights. airBaltic offered compensation: secondary claims over additional assets comprising eight A220-300s, seven spare engines, and a full-flight simulator, together valued at EUR255 million euros. Bondholders keep replacement security over the assets already pledged to them.\n- Latvia's government is backing a guarantee: Latvia's guarantee is intended specifically to satisfy conditions attached to that second tranche. That guarantee still requires approval from the parliament and the European Commission.\n- Separate condition: the airline must, by December 4 or the day before the second tranche of DIP financing is requested, whichever comes first, submit to the court an application for termination of aircraft lease agreements. This is a lease-termination filing, not the priming order.\n\n**Scheduled before the question closes (Dec 11)**\n- Bondholder vote: sources differ on the date. One says bondholders have also been asked to vote on the change, with a deadline of 3 December. Another says the carrier has called an electronic bondholder meeting for December 4.\n- Priming hearing: the court hearing is scheduled for the 9th of December at 10 a.m. New York time. A further hearing scheduled for December 10 if necessary. This hearing was moved from November 17\u201318. Its date changed after a November 16, 2026, filing.\n- Whether the court rules from the bench or enters a written order, and how fast, is not reported. The question needs a signed order entered on the docket by Dec 11. That leaves about one to two days after the December 9\u201310 hearing, assuming the court rules on those days.\n\n**Base rates and precedent**\n- Priming liens are not often approved over the objection of the pre-petition secured lender, but it does happen sometimes. That is a general practitioner view, not a count.\n- A relevant example: at an interim DIP hearing, a court held that the proposed adequate protection was temporarily sufficient \"for purposes of today.\" The same commentary notes that the case settled before the final hearing, so the interim ruling was never tested on a final basis.\n- I did not find a systematic dataset on how often contested priming motions are granted in full, in part, or on an interim basis. That base rate is unconfirmed.\n\n**Key facts for the forecast**\n- The debtors argue priming is achievable without consent but prefer a negotiated outcome. Their bondholder-meeting notice said airBaltic intends to seek US court approval at a hearing scheduled for December 9. The airline believes it can obtain priming without bondholder consent, but considers a negotiated approval more efficient.\n- Opponents include the Ad Hoc Group and an aviation advisor. One report says Aviation Advisor Oleg Evdokimov wants bondholders to reject the priming.\n- Lender and bondholder positions suggest the approach may be contested. The court also needs to find adequate protection. The court will have to decide whether the protection offered to the bondholders is adequate and whether the DIP lenders may be placed ahead of them.\n\n**Resolution if nothing changes**\n- With no change, the December 9 hearing (and possibly December 10) goes ahead. If the court grants priming in whole or part and an order is entered on the docket by 11:59 p.m. ET on December 11, the question resolves YES. If the court rules without entering an order by then, or continues the matter, or denies it, it resolves NO.\n- A consensual deal reached at or before the hearing could also produce a quick order.\n\n**Gaps**\n- I did not view the PACER Monitor docket directly. The status of any Dec 4 bondholder vote result, any settlement, or any ruling after Dec 1 is unknown.\n- The sources conflict on whether the bondholder deadline is Dec 3 or Dec 4.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (gap 1): no count found.** Practitioner sources say contested priming is uncommon but not unheard of. One ABI article says priming liens are not often approved over the objection of the pre-petition secured lender, but it does happen sometimes. A 2024 Cleary review notes that when DIP financing is provided by pre-petition secured lenders, this priming is generally consensual. A law-review piece says priming an existing secured creditor without consent is rarely approved by courts. None of these gives counts or years, so I could not produce a historical frequency. The only examples found are isolated cases, such as a mezzanine lender's priming DIP that was approved after the court found the senior lenders adequately protected.\n\n**Primary source (gap 2): not verified.** I could not view the PACER Monitor docket or the Epiq site, so I have no docket entry, and I found no report of a priming order. The most recent item I found is a Dec 1 report on Latvia's guarantee, which does not address the court. The term sheet adds a wrinkle: priming liens reach bond collateral only once the court enters a priming order or the bondholders approve by extraordinary resolution. That creates a non-court route that would not satisfy this question. The same term sheet says that proviso does not apply to the aircraft collateral, which makes the scope of the condition unclear. I could not confirm the hearing date. An October column expected the priming hearing on 17 and 18 November, and the first rundown says it moved to Dec 9.\n\n**Strongest evidence against YES (gap 3):**\n- Priming over objection is rarely granted, per the sources above. The court must find adequate protection for the bondholders, who object and whose trustee has reserved rights.\n- The timeline is tight. A Dec 9 hearing, a possible Dec 10 continuation, and an entered order by Dec 11 leave one or two days. A bench ruling alone does not count.\n- Even a priming order would not guarantee Tranche 2. The Latvian guarantee still needs parliament and European Commission approval, and the lease-termination filing is due Dec 4 (by 4 December, or the day before requesting the second DIP financing tranche).\n- A consensual deal could yield an order, but it could also run through an extraordinary resolution, which does not count.\n\n**Already decided?** Nothing I found suggests an order has been entered. The Dec 4 lease filing is not a priming order.\n\n**Could not find:** any docket entries after the final DIP order, the Dec 4 or Dec 3 vote result, a hearing transcript, or any base-rate counts.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-01T12:04:58.735046+00:00",
+ "scheduled_resolution_time": "2026-12-12T04:59:00+00:00",
+ "status": "forecast",
+ "title": "Will the SDNY bankruptcy court have entered an order authorizing airBaltic's Tranche 2 or Tranche 3 DIP borrowing by 11:59 p.m. ET on December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46885"
+}

@@ -1,0 +1,588 @@
+{
+ "accessed_at": "2026-12-01T12:03:51.448230+00:00",
+ "close_time": "2026-12-01T15:03:38+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.140671,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001121,
+   "in": 3711,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.019764,
+   "in": 3207,
+   "out": 1335,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.033592,
+   "in": 7986,
+   "out": 1762,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024447,
+   "in": 34002,
+   "out": 2093,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024357,
+   "in": 25462,
+   "out": 3622,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.036572,
+   "in": 3993,
+   "out": 1030,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000818,
+   "in": 1914,
+   "out": 1253,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T15:03:38+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T12:04:53.875954+00:00",
+ "num_forecasters": 0,
+ "open_time": "2026-12-01T12:03:38+00:00",
+ "post_id": 46886,
+ "prediction": {
+  "cdf_size": 14,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.0067032308,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.020659128166666665,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.05439502563333334,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.12439425643333334,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.2537334871333334,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.4391160512666667,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.6442786153999999,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.7901011795333334,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.8831770769,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.9333963077000001,
+    "value": 9.5
+   },
+   {
+    "percentile": 0.9638355385,
+    "value": 10.5
+   },
+   {
+    "percentile": 0.9810881025333335,
+    "value": 11.5
+   },
+   {
+    "percentile": 0.990099,
+    "value": 12.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 12.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.007399,
+  0.02197,
+  0.056104,
+  0.126103,
+  0.254789,
+  0.438901,
+  0.642576,
+  0.787564,
+  0.880385,
+  0.930821,
+  0.961695,
+  0.979527,
+  0.989208
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47144,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.003736,
+    0.014395,
+    0.044835,
+    0.104944,
+    0.224393,
+    0.403182,
+    0.611642,
+    0.760761,
+    0.86043,
+    0.920539,
+    0.955924,
+    0.976473,
+    0.987132
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.003,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.013000000000000001,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.043,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.103,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.22299999999999998,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.40299999999999997,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.613,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.763,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.863,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.923,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9580000000000001,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9780000000000001,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9880000000000001,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47144,
+   "reasoning": "(a) The December 11, 2026 announcement is about 10 days away, as of December 1, 2026.\n\n(b) If nothing changed, the outcome would be the base rate, with a median of about 6 removals. Over 2021\u20132025 the counts were 6, 7, 6, 3, 6.\n\n(c) If the current trend continued, the reported at-risk names would be removed. These are Alnylam, CoreWeave, and possibly Nebius, plus Microchip, DexCom, Charter, and Old Dominion if they sit outside the top 100 and outside the buffer. Strategy sits inside the top 125 and is likely retained.\n\nUnder the buffer rule, only members ranked below 125 are removed automatically. Members ranked 101\u2013125 stay if they were in the top 100 in the previous December or were added since. Alnylam, CoreWeave, and Nebius were all added after that reconstitution, so they would be protected if ranked 101\u2013125. Members ranked 101\u2013125 that were not in the top 100 last December are the ones at risk.\n\nTwo reports conflict on Nebius. One says it narrowly avoids deletion, and the other says CoreWeave is set to be removed. A reasonable estimate is Alnylam out, CoreWeave out, and Nebius probably staying, plus a few more names such as Microchip, DexCom, Charter, and Old Dominion.\n\nThe first report said several names were outside the top 125, which implies at least 3 to 4 automatic removals. The others add roughly 1 to 4 more, so the central estimate is 5 to 7.\n\n(d) Experts and press estimates point to roughly 4\u20138 removals. No markets are available.\n\n(e) A low outcome of 3 or fewer would follow if the late-November rally lifted most at-risk names back into the top 125 or top 100. A rule change under which quarterly reviews absorb removals would also lower the count.\n\n(f) A high outcome of 9 or more would follow if many names cluster just below the cutoffs, since the Anthropic and GM additions push others out. New large IPOs such as SpaceX or OpenAI-style listings could also displace more members.\n\nOutcome 0: 0.3%\nOutcome 1: 1%\nOutcome 2: 3%\nOutcome 3: 6%\nOutcome 4: 12%\nOutcome 5: 18%\nOutcome 6: 21%\nOutcome 7: 15%\nOutcome 8: 10%\nOutcome 9: 6%\nOutcome 10: 3.5%\nOutcome 11: 2%\nOutcome 12: 1%\nOutcome above 12: 1.2%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.005714,
+    0.016373,
+    0.046813,
+    0.106922,
+    0.216481,
+    0.38538,
+    0.59384,
+    0.752849,
+    0.862408,
+    0.922517,
+    0.957902,
+    0.978451,
+    0.98911
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.005,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.015,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.045,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.105,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.215,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.385,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.595,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.755,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.865,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.925,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9600000000000001,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47144,
+   "reasoning": "(a) The outcome becomes known when Nasdaq publishes its release after the close on December 11, 2026, about 10 days from now (today is December 1).\n\n(b) If nothing changed, the outcome would follow the Nov 30 rankings. Reports name these as likely removals:\n- Alnylam\n- CoreWeave\n- Nebius (conflicting reports say it narrowly avoids deletion)\n- Microchip, DexCom, Charter and Old Dominion (each at risk if outside the top 100)\n\nThat points to roughly 4-8 removals.\n\n(c) If the current trend continued, the base rate for 2021-2025 is 6, 7, 6, 3, 6, which supports a central estimate of about 6. The late-November market-cap clustering and the reports of several names outside the top 125 argue for 5-7.\n\n(d) Press reports suggest CoreWeave is out, Nebius is borderline or narrowly stays, and Alnylam is possibly out. Microchip, DexCom, Charter and Old Dominion are the at-risk group.\n\nThere is also a complication in the numbers. The background says Alnylam, CoreWeave and Nebius are outside the top 125. Strategy is outside the top 100 but inside the top 125, so it stays. Fewer than 100 clean additions are available, and removals equal additions.\n\nLikely additions are Anthropic, GM, and others. Many non-members rank in the top 75 only if they are huge, so the number of additions depends on how many members fall below rank 100. Names like Anthropic and GM entering would need slots. If 4 members fall out of the top 125, and any members ranked 101-125 without the prior-year top-100 status also drop, the count could reach 6-8.\n\n(e) A low outcome of 2-3 could occur if Nebius survives, Alnylam is retained, and the at-risk members climb back inside the top 125. Retention rules would then protect most of them. Rule changes could also shift removals to quarterly reviews.\n\n(f) A high outcome of 9-11 could occur if many members ranked 101-125 lack prior top-100 status, since the buffer requires that status. Newly added members from 2026 and the tight clustering near the cutoffs could together push out many names.\n\nProbabilities reflect a central estimate of about 6, with a wide spread.\n\nOutcome 0: 0.5%\nOutcome 1: 1%\nOutcome 2: 3%\nOutcome 3: 6%\nOutcome 4: 11%\nOutcome 5: 17%\nOutcome 6: 21%\nOutcome 7: 16%\nOutcome 8: 11%\nOutcome 9: 6%\nOutcome 10: 3.5%\nOutcome 11: 2%\nOutcome 12: 1%\nOutcome above 12: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.005714,
+    0.016373,
+    0.046813,
+    0.116812,
+    0.256041,
+    0.45461,
+    0.67296,
+    0.831969,
+    0.921748,
+    0.962077,
+    0.982627,
+    0.990319,
+    0.995044
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.005,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.015,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.045,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.115,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.255,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.455,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.675,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.8350000000000001,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.925,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9650000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9920000000000001,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9960000000000001,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47144,
+   "reasoning": "(a) The outcome is known when Nasdaq publishes its release, expected after the close on December 11, 2026. That is about 10 days from now, on December 1, 2026.\n\n(b) If nothing changed, the three members reported to rank outside the top 125 (Alnylam, CoreWeave, Nebius) would be removed automatically. That gives at least 3 removals. Microchip, DexCom, Charter and Old Dominion are at risk if they stay outside the top 100, since the buffer likely no longer protects them. Strategy is outside the top 100 but inside the top 125, so it likely stays.\n\n(c) If the current trend continued, most of the four at-risk names would be pushed out along with the three automatic removals. Expected additions include Anthropic, GM and others, and removals must match additions one for one. That points to about 5\u20137 removals.\n\n(d) Nasdaq says December has typically seen about six additions and deletions over the past decade. Recent years show 3 (2024) and 6 (2025). Press estimates suggest 4\u20138 removals.\n\n(e) A low outcome would come if the cutoff market caps are lower than reported, so that CoreWeave and Nebius sit just inside the top 125 and are retained. Several at-risk names could also rally back into the top 100. Together that could give about 2\u20133 removals.\n\n(f) A high outcome would come if all four at-risk names fall out, the three automatic removals go, and Strategy is also dropped or other members slip below the top 125. A rule change could also widen the turnover. That could give 9\u201310 or more removals.\n\nOutcome 0: 0.5%\nOutcome 1: 1%\nOutcome 2: 3%\nOutcome 3: 7%\nOutcome 4: 14%\nOutcome 5: 20%\nOutcome 6: 22%\nOutcome 7: 16%\nOutcome 8: 9%\nOutcome 9: 4%\nOutcome 10: 2%\nOutcome 11: 0.7%\nOutcome 12: 0.4%\nOutcome above 12: 0.4%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.010659,
+    0.031208,
+    0.071538,
+    0.161317,
+    0.320326,
+    0.528785,
+    0.727355,
+    0.856694,
+    0.926693,
+    0.957132,
+    0.977682,
+    0.988341,
+    0.994055
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.01,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.03,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.07,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.16,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.32,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.53,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.73,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.86,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9299999999999999,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.96,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.99,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47144,
+   "reasoning": "(a) **Time left:** About 10 days. Nasdaq's release is expected after the close on December 11, 2026. The November 30 ranking is already fixed but not yet published.\n\n(b) **Outcome if nothing changed:** Based on reported late-November rankings, likely removals are:\n- Alnylam, reported outside the top 125.\n- CoreWeave, reported outside the top 125; most reports say it is being cut.\n- Two or three of the at-risk group (Microchip, DexCom, Charter, Old Dominion), depending on the cutoffs.\n- Nebius, which reportedly narrowly avoided deletion.\n\nStrategy should be retained by the buffer. That points to about 4\u20136 removals.\n\n(c) **Outcome if the current trend continued:** Removals must match additions. Anthropic and GM are near-certain entrants, and several other large non-members (recent IPOs, AI and semiconductor names) probably clear the top 75 or the open slots. The 2021\u20132025 history (6, 7, 6, 3, 6) suggests about 5\u20136. The possible new quarterly reshuffle may have already cleared some weak names earlier in the year, which pushes slightly lower.\n\n(d) **Expectations of experts and markets:** Press reports point to roughly 4\u20138 removals, centered on about 5\u20136. Nasdaq says December has typically seen about six changes.\n\n(e) **Low-outcome scenario:** A late-November rally lifts most at-risk members back inside the top 100, Nebius and CoreWeave both survive, and quarterly reviews earlier in 2026 had already absorbed most of the turnover. Only 2\u20133 names are removed.\n\n(f) **High-outcome scenario:** A cluster of large 2026 IPOs plus GM and Anthropic all rank in the top 75. That forces out every buffer-zone member, including all four at-risk names, Nebius, CoreWeave and Alnylam, for 8\u201310 removals.\n\nOutcome 0: 1%\nOutcome 1: 2%\nOutcome 2: 4%\nOutcome 3: 9%\nOutcome 4: 16%\nOutcome 5: 21%\nOutcome 6: 20%\nOutcome 7: 13%\nOutcome 8: 7%\nOutcome 9: 3%\nOutcome 10: 2%\nOutcome 11: 1%\nOutcome 12: 0.5%\nOutcome above 12: 0.5%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Nasdaq-100 December 2026 annual reconstitution (removal count)**\n\n**Current state**\n- The 2025 edition, announced Dec 12, 2025 and effective before the open on Dec 22, 2025, listed six removals: Biogen, CDW, GlobalFoundries, Lululemon, ON Semiconductor, and The Trade Desk. It also added six companies.\n- Nebius and CoreWeave were added on June 22, 2026. Reporting from Nov 29, 2026 says they may be removed in the December reconstitution, and that their stocks have declined significantly since joining the index. That article gives late-November market caps of roughly $26 billion for Nebius and roughly $24.5 billion for CoreWeave. I could not find the cutoff market cap for the 2026 ranking, so I cannot say whether either company falls outside the retention band. This is one news article's speculation, not a Nasdaq statement.\n- Ranking rule: the index removes members ranked below the top 125 eligible companies by market capitalization. A secondary guide describes the process as keeping the top 75 and protecting current members down to 125th. The Nasdaq methodology PDF I found is about 925 days old and describes the process differently: it ranks all eligible companies and retains current members ranked in the top 100. I could not confirm which version is current, so treat the exact buffer rule as unverified.\n- A methodology change effective May 1, 2026 reportedly allows membership to change at the quarterly reviews, rather than only at the annual reconstitution. This is from a secondary source. It matters because the question counts only removals listed in the December reconstitution release.\n\n**Scheduled before the question closes**\n- Reference date: the last trading day of November, which is Nov 30, 2026 (per the methodology and secondary guides).\n- Announcement: expected after the close on Dec 11, 2026, per a secondary guide. The question also allows for a later announcement.\n- Effective date: before the open on Monday, Dec 21, 2026. That follows the third-Friday expiration on Dec 18, per the rebalance schedule.\n\n**Base rate**\n- 2024 edition (announced Dec 13, 2024): three companies were removed: Illumina, Super Micro Computer, and Moderna. Three were added.\n- 2025 edition: six removed (above).\n- So the two editions I could verify show 3 and 6 removals. I did not find removal counts for 2021\u20132023, so the base rate rests on only two data points.\n\n**Resolution if nothing changes**\n- Nasdaq's Dec 11, 2026 release (or a later one) would list the removals. The question resolves to the count of companies on that list, excluding any removal Nasdaq attributes to a separate merger or acquisition. Share classes count once.\n- Nothing I found indicates a change to the schedule or to the removal process beyond the May 2026 methodology note above. I did not find the 2026 announcement itself, since it has not been published as of today (Dec 1, 2026).\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (Nasdaq's annual release counts)**\n- 2021: six removed (CDW, Fox, Cerner, Check Point, Trip.com, Incyte). The release says six companies will be removed from the Index.\n- 2022: seven removed. The seven were VeriSign, Skyworks, Splunk, Baidu, Match, DocuSign and NetEase.\n- 2023: six in the December 8 release. A December 12 update added a separate removal, Seagen, tied to Pfizer's acquisition. Under your criteria that merger-linked removal would not count. Seagen's removal followed Pfizer's pending acquisition, and Take-Two was added as part of the annual reconstitution.\n- 2024: three. A secondary tracker lists three removals for the 2024 reconstitution. I did not re-verify the names.\n- 2025: six, per the first rundown and a Yahoo article citing Nasdaq.\n\nAcross 2021\u20132025 the counts are 6, 7, 6, 3, 6: median 6, range 3\u20137. Five editions now, not two.\n\n**Primary source**\nI found no 2026 Nasdaq release. The December 11 announcement has not been published as of today, so I could not check Nasdaq's page directly.\n\n**Strongest evidence against the first rundown's implied outcome**\n- Sources conflict on Nebius. One report from December 1 says Nebius is expected to avoid removal on the back of a surge in its share price. Another says CoreWeave is set to be kicked out of the Nasdaq-100 after its Monday rally fell short, while fellow AI cloud company Nebius narrowly avoids deletion. These are press reports, not Nasdaq data.\n- Quarterly reshuffling may shift some removals out of the December list. One report says the index is now reshuffled every quarter starting this year. I could not confirm this from Nasdaq.\n\n**Has it effectively been decided?**\nThe November 30 reference close has passed, so the ranking is fixed but unpublished. The outcome is not yet public. I could not find the 125th-place market-cap cutoff, so I cannot check either name against it.\n\n**Could not find**\n- The 2026 Nasdaq announcement or its official cutoff.\n- A verified current methodology document for the buffer rule.\n- Confirmation of the 2024 removal names.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T12:04:20.610381+00:00",
+ "scheduled_resolution_time": "2026-12-12T12:00:00+00:00",
+ "status": "forecast",
+ "title": "How many companies will be removed from the Nasdaq-100 Index in the December 2026 annual reconstitution?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46886"
+}
