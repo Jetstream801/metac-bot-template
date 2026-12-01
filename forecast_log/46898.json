@@ -1,0 +1,214 @@
+{
+ "accessed_at": "2026-12-01T23:13:55.404310+00:00",
+ "close_time": "2026-12-02T02:03:45+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.07042,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001076,
+   "in": 3262,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.041418,
+   "in": 10869,
+   "out": 1968,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 6,
+   "cost": 0.002716,
+   "in": 11856,
+   "out": 3061,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024541,
+   "in": 34007,
+   "out": 2280,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000669,
+   "in": 1374,
+   "out": 1063,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-02T02:03:45+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T23:14:39.693062+00:00",
+ "num_forecasters": 162,
+ "open_time": "2026-12-01T23:03:45+00:00",
+ "post_id": 46898,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law)",
+    "probability": 0.07666666666666669
+   },
+   {
+    "option_name": "The House has passed FY2027 NDAA compromise text, but the Senate has not",
+    "probability": 0.20333333333333337
+   },
+   {
+    "option_name": "The Senate has passed FY2027 NDAA compromise text, but the House has not",
+    "probability": 0.020000000000000004
+   },
+   {
+    "option_name": "Neither chamber has passed FY2027 NDAA compromise text",
+    "probability": 0.7
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": false,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "usual_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "lean"
+ },
+ "question_id": 47156,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law)",
+      "probability": 0.08
+     },
+     {
+      "option_name": "The House has passed FY2027 NDAA compromise text, but the Senate has not",
+      "probability": 0.22
+     },
+     {
+      "option_name": "The Senate has passed FY2027 NDAA compromise text, but the House has not",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Neither chamber has passed FY2027 NDAA compromise text",
+      "probability": 0.6799999999999999
+     }
+    ]
+   },
+   "question_id": 47156,
+   "reasoning": "(a) Time left: 10 days, from December 1 to December 11, 2026.\n\n(b) Status quo: neither chamber has passed compromise text. No text had been released as of November 25. Negotiators still had roughly two dozen open issues, including the topline, Iran-related language and several policy riders.\n\n(c) Unexpected scenario: the four leaders release text in the first week of December and the House votes on it around December \u7b46 3\u201310. The Senate then clears it by unanimous consent or a quick cloture vote before the funding fight consumes the floor. A less likely scenario is that the Senate acts first, as it did in FY2024. In either case the outcome would no longer be \"neither.\"\n\nBase rates: the House passed the final NDAA on Dec 7, 2021, Dec 8, 2022, Dec 14, 2023 and Dec 11, 2024. The FY2026 House vote was around Dec 10, 2025. So the House often acts by about December 11, but only when text is out by roughly December 1\u20135. Here text was not out as of Nov 25, and the open issues are substantial. Rogers said the House should be ready after Thanksgiving, which suggests the text could be close. The House is in session Dec 8\u201311, and the Senate usually follows the House by days to a week. Both chambers clearing by Dec 11 is therefore unlikely. That would need the House to vote around Dec 9\u201310 and the Senate to move immediately, while funding dominates the week. The Senate passed the FY2026 bill on Dec 17, and in recent years it has typically passed the NDAA after the House, often 1\u20138 days later.\n\nMy rough estimates:\n- The House passes by Dec 11: about 30%.\n- Both chambers pass by Dec 11: about 8%.\n- Senate only: about 2%.\n- House only: about 22%.\n- Neither: about 68%.\n\nOption_A: 0.08\nOption_B: 0.22\nOption_C: 0.02\nOption_D: 0.68",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law)",
+      "probability": 0.08
+     },
+     {
+      "option_name": "The House has passed FY2027 NDAA compromise text, but the Senate has not",
+      "probability": 0.21
+     },
+     {
+      "option_name": "The Senate has passed FY2027 NDAA compromise text, but the House has not",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Neither chamber has passed FY2027 NDAA compromise text",
+      "probability": 0.69
+     }
+    ]
+   },
+   "question_id": 47156,
+   "reasoning": "(a) Time left: 10 days, from December 1 to December 11, 2026.\n\n(b) Status quo: neither chamber has passed compromise text. As of November 25 no text had been released, and passage by December 11 requires text to appear and a floor vote to follow within about a week and a half.\n\n(c) Unexpected scenario: Rogers' signal holds, text is released around December 2\u20134, and the House votes the week of December 7\u201311 under a rule or suspension. The Senate takes it up by unanimous consent or a time agreement before the funding fight consumes the week. Alternatively, the Senate acts first on a shell bill, as in FY2024, and the House follows.\n\nAssessment:\n- Base rates: House passage dates in recent cycles were Dec 7, 8, 14 and 11, and the FY2026 House vote was Dec 10. That gives roughly 3 of 5 cycles with House passage by Dec 11.\n- This cycle's problems: the Senate never took up its bill, and about two dozen issues were still open as of Nov 19, including the topline and Iran. A Punchbowl piece says agreement is exceedingly difficult. No text had been released as of Nov 25.\n- House timing: Rogers said the House should be ready on the floor after Thanksgiving, but that is an optimistic signal. The House needs text released and the 72-hour rule satisfied, so a vote by Dec 10\u201311 means text by about Dec 7\u20138. That is plausible but uncertain. The House's narrow 216\u2013212 margin and the contested topline add risk. Funding dominates the week of Dec 7\u201311.\n- Senate timing: the Senate usually follows the House by days. Passage by Dec 11 would need the House to act early, around Dec 3\u20139, plus a fast Senate vote. That is less likely, since the Senate is scheduled through Dec 18 and will probably take it up the following week.\n\nRough probabilities: House passes by Dec 11 about 30%. Given House passage, the Senate also passes by Dec 11 about 25%. The Senate-only option is about 2%. That gives both \u2248 8%, House only \u2248 22%, Senate only \u2248 2%, and neither \u2248 68%.\n\nOption_A: 0.08\nOption_B: 0.21\nOption_C: 0.02\nOption_D: 0.69",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_3",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law)",
+      "probability": 0.07
+     },
+     {
+      "option_name": "The House has passed FY2027 NDAA compromise text, but the Senate has not",
+      "probability": 0.18
+     },
+     {
+      "option_name": "The Senate has passed FY2027 NDAA compromise text, but the House has not",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Neither chamber has passed FY2027 NDAA compromise text",
+      "probability": 0.73
+     }
+    ]
+   },
+   "question_id": 47156,
+   "reasoning": "(a) The outcome is known on December 11, 2026, which is 10 days from today (December 1).\n\n(b) If nothing changed, neither chamber would have passed compromise text by December 11. No text has been released, and the funding deadline will take up floor time.\n\n(c) An unexpected outcome would look like this: the four leaders release text around December 3\u20135, and the House votes the week of December 8. The Senate then passes it by unanimous consent or a quick vote, possibly attached to the stopgap or cleared before the funding fight. A different path is the FY2024 pattern, where the Senate acts first.\n\n**Timing.** In recent cycles the House passed the final text on December 7, 8, 14, and 11, and last year's FY2026 House vote was around December 10. So the House is often finished by about December 11, but only when text is released in the first week of December. Here the text is not yet out as of November 25, and there are about two dozen open issues, including the topline and Iran-related language. Rogers said the House could be ready after Thanksgiving, but that is optimistic. Negotiations that began in earnest around November 16 could plausibly produce text by about December 8, with a House vote the following week (December 14\u201317). The House is in session December 8\u201311, but the funding fight will dominate that week.\n\n**Probabilities.**\n- The House passing by December 11 is perhaps 25%.\n- The Senate also passing by December 11 is perhaps 7%. Senate passage typically follows days later and needs floor time, but unanimous consent or a fast vote is possible.\n- The Senate passing first is about 2%.\n- Neither chamber passing is about 66%.\n\nOption_A: 0.07\nOption_B: 0.18\nOption_C: 0.02\nOption_D: 0.73",
+   "research": "first",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: FY2027 NDAA compromise, status as of December 1, 2026**\n\n**Current state**\n- The House passed H.R. 8800 on July 22, 2026, by 216\u2013212. The bill carried a $1.15 trillion topline.\n- The Senate has not passed S. 4784. Cloture failed on July 14, 2026, 50\u201346, with no further floor action. The Senate adjourned September 30 and deferred the bill to the lame-duck session.\n- No compromise text has been released as of the most recent reporting I found. The four Armed Services leaders began final talks the week of November 16, and House Armed Services Chair Mike Rogers said on November 19 that the House could vote on a compromise as soon as lawmakers return from Thanksgiving. As of the latest reporting (November 25), no compromise text had been released.\n- Negotiators are still working through disputes. Per POLITICO Pro (November 19), they would meet again to address \"a couple dozen\" outstanding issues. Iran-related language and the topline are the main sticking points. One undated Punchbowl piece (which the tool labeled as current) reports that the $1.15 trillion topline and the ongoing Iran war are making it exceedingly difficult to reach agreement. Its date is unclear, so I would not rely on it for timing.\n- I found no reporting from November 26 through December 1 confirming release of text or a scheduled vote.\n\n**Scheduled events before December 11**\n- Thanksgiving recess ran November 23\u201327. Government funding expires December 11, which competes for lame-duck floor time.\n- Nothing in the Senate tentative schedule or the status file assigns a calendar date for releasing the compromise. \"Expected December\" is a stage label, not a scheduled vote.\n- I found no confirmed House or Senate floor date for the NDAA compromise.\n\n**Structure of the compromise path (relevant to resolution)**\n- Reporting describes a leaders' compromise, a text negotiated by the four Armed Services committee leaders, which wouldn't require the Senate to pass S. 4784 on the floor first. If that path is used, the Senate's passage of the compromise would still need to be recorded on Congress.gov. Under the question's criteria, a \"public release of compromise text\" or an announced agreement does not count.\n- The vehicle could be H.R. 8800, S. 4784, or another measure. I have not confirmed which one will carry the text.\n\n**Base rate (from my knowledge plus one search result)**\n- The FY2026 NDAA is the closest precedent. The House and Senate Armed Services Committees released final negotiated text on December 8, 2025. The Senate passed the FY2026 NDAA by a vote of 77-20 on December 17, 2025. I did not verify the House's FY2026 passage date in this session. From memory it was about December 10, 2025, so please check Congress.gov.\n- Earlier cycles (FY2024, FY2025) also reached final passage in mid-to-late December, based on my recollection rather than the searches here. That pattern suggests final votes often come after December 11 when text emerges late.\n\n**Resolution if nothing changes**\n- As of December 1, neither chamber has recorded agreement to compromise text. Unless one chamber acts on or before December 11, the answer would be \"neither chamber.\"\n- The House is the more likely first mover, since Rogers signaled a possible House vote soon after Thanksgiving. The Senate's floor time is tighter, with the government funding deadline on December 11 and a recess December 21\u201331.\n- Two things I could not confirm: whether compromise text was released after November 25, and whether any chamber has a scheduled vote. Checking Congress.gov's H.R. 8800 and S. 4784 action pages for December 1\u201311 would settle both points.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_time": "2026-12-01T23:14:07.634013+00:00",
+ "scheduled_resolution_time": "2026-12-12T04:59:00+00:00",
+ "status": "forecast",
+ "title": "Which chambers will have passed the FY2027 NDAA compromise by December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46898"
+}
