@@ -1,0 +1,183 @@
+{
+ "accessed_at": "2026-12-01T11:33:07.418044+00:00",
+ "close_time": "2026-12-01T14:32:58+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.170442,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000985,
+   "in": 4133,
+   "out": 1144,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014092,
+   "in": 3541,
+   "out": 701,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.032978,
+   "in": 8944,
+   "out": 1509,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001652,
+   "in": 13630,
+   "out": 577,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03838,
+   "in": 63579,
+   "out": 4045,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037804,
+   "in": 59493,
+   "out": 3710,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.043608,
+   "in": 4472,
+   "out": 1286,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000943,
+   "in": 2618,
+   "out": 1362,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T14:32:58+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T11:34:27.605832+00:00",
+ "num_forecasters": 0,
+ "open_time": "2026-12-01T11:32:58+00:00",
+ "post_id": 46884,
+ "prediction": 0.6,
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "DATE",
+    "why": "The forecast says \"Four sitting days are reserved,\" but the agenda in the research lists only two days (Tuesday 8 December and Friday 11 December), and the forecast treats 8 December as settled even though the second pass found that the Assembly's textes inscrits page does not show the bill on that "
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47142,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.55,
+   "question_id": 47142,
+   "reasoning": "(a) Time left: about 10 days, until the end of the 11 December sitting, which may run past midnight into 12 December.\n\n(b) Status quo: the text is on the agenda from 8 to 11 December, but the vote on the whole has not been scheduled. If nothing changes, the sittings run as listed and the outcome depends on whether the debate finishes. The question starts from \"not yet adopted\", so No is the default unless the vote is actually taken in time.\n\n(c) No scenario: the PLFSS new reading and other business crowd the agenda. Debate on Article 1 (the r\u00e9f\u00e9r\u00e9, with free-speech concerns) is long, and the far left and far right file many amendments or obstruct. The text is not finished by Friday night, or the vote on the whole is set as a scrutin public solennel in the following week (15 or 16 December), or the text is pushed back entirely. The agenda already reserves 15 and 16 December as overflow days.\n\n(d) Yes scenario: the commission examines the text on 2 December and the floor debate starts on 8 December. Only about 58 amendments were tabled by 30 November, and the final number may be a few hundred. With the Senate's consensus, the debate goes quickly and the Assembly adopts the text on 10 or 11 December, possibly in a single vote at the end of the Friday sitting.\n\nAssessment: the whole of Friday is reserved for the \"suite de la discussion\", which signals that the organizers expect the debate to run through Friday. The low amendment count, the cross-party Senate vote and the pre-election urgency favour finishing. However, in this hung legislature the Assembly's schedule often slips, and the vote on the whole could be set as a solemn ballot on a later Tuesday. Solemn votes are usually reserved for major texts, and this one could plausibly get one. Government bills in the Assembly are often voted at the end of the debate, but a solemn vote on the following Tuesday (15 December) is a real risk. The Friday evening sitting also tends to be sparsely attended, and a long debate on an article touching speech could drag on. I put the chance of finishing and voting by 11 December at around 55%.\n\nProbability: 55%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.6,
+   "question_id": 47142,
+   "reasoning": "(a) Time left: about 10 days, until the sitting of 11 December (and any overrun past midnight into 12 December).\n\n(b) Status quo outcome: the text is still in first reading and has not been adopted. This resolves No unless the Assembly completes the vote within the scheduled window. The status quo here is a schedule that, as published, puts the bill on the floor from 8 to 11 December.\n\n(c) No scenario: the PLFSS new reading and other business eat floor time, so the bill is only partly examined by Friday night. Or the vote on the whole is set as a scrutin public solennel on a later date, such as the following Tuesday. Or the agenda is reshuffled and the bill moves to the week of 15 December, where 15 and 16 December are already listed as sitting days. Obstruction by LFI or RN amendments could also slow it, although only 58 amendments were tabled as of 30 November.\n\n(d) Yes scenario: the commission examines the text on 2 December and the floor debate starts on 8 December. The text is consensual, since the Senate voted 340 to 0. It has few amendments, with a deadline of 4 December. The Assembly finishes on 10 or 11 December and votes on the whole right after the last article. The Friday sitting is given over entirely to it, which suggests the government planned to finish.\n\nAssessment: with 58 amendments, even after the commission stage perhaps 100 to 200 for the floor, a bill of this size usually takes 1 to 2 days. Four sitting days are reserved, so there is a large buffer. The main risks are the agenda slipping and a deferred solemn vote. Solemn votes are usually reserved for major texts, and for a government bill under the accelerated procedure with a presidential-election deadline the vote would most likely be taken immediately. However, the Assembly often takes a scrutin public solennel on Tuesday afternoon for important bills, and the absence of a published vote date is a risk. The Assembly's late-year agenda is also volatile, and the PLFSS new reading may take priority. The research assistant's conflicting sources are likely stale. The question background is more detailed and recent.\n\nI estimate about 60%.\n\nProbability: 60%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.62,
+   "question_id": 47142,
+   "reasoning": "(a) Time left: about 10 days. The deadline is the end of the 11 December sitting, including any part after midnight.\n\n(b) Status quo: the bill is still at first reading in the Assembly with no vote on the whole. Scheduling is ambiguous. Resolution only happens if the vote is actually taken by 11 December, so the default outcome is No unless the scheduled floor debate finishes.\n\n(c) No scenario: the PLFSS new reading and other business overrun, so the bill only starts on 9 or 10 December and is not finished by Friday night. Or the vote on the whole is set as a scrutin public solennel in the following week, for example 15 or 16 December. Or obstruction from LFI or RN amendments slows the debate. Amendments on a foreign-interference bill touching freedom of expression could be numerous, though only 58 were tabled as of 30 November. Or the agenda is reshuffled and the bill moves to a later week.\n\n(d) Yes scenario: the commission examines the text on 2 December, the floor debate begins on 8 December as scheduled, and the Assembly finishes by 10 or 11 December. With all Friday sittings reserved for the \"suite de la discussion\" and a consensual text, the vote on the whole is taken on 11 December or earlier, and the dossier shows \"Adopt\u00e9\".\n\nAssessment: the agenda reserves the whole of Friday 11 December for the continuation, which signals the Conference of Presidents expects the text to finish that week. A consensual text with few amendments, 58 so far, is likely to move fast, and the Senate's unanimous vote reduces the obstruction risk. The risks are these:\n- A solemn vote could be scheduled for a later date. Solemn votes are usually on Tuesdays after questions to the Government, so one on 15 December is plausible. This is a real risk. Government bills in the Assembly often have the vote on the whole taken right at the end of the discussion, but important ones are sometimes given a solemn vote.\n- Prior sittings (PLFSS) could eat the time.\n- The research assistant's sources conflict, but the question text, which is more detailed, confirms the 8 December start.\n\nOverall I put the probability at about 60%. Friday sittings after a busy week often see the discussion finish, and a short bill with a few articles and 58 amendments should take at most one or two days. Fragmentary scheduling and the possible solemn vote hold it down.\n\nProbability: 62%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.45,
+   "question_id": 47142,
+   "reasoning": "**(a) Time left:** About 10 days. The outcome will be known at the end of the sitting convened for Friday 11 December 2026, including any part that runs past midnight.\n\n**(b) Status quo:** The text has not yet been adopted by the Assembly. If nothing happens by the deadline, the question resolves No. The scheduled path, though, points toward completion within 8\u201311 December.\n\n**(c) No scenario:** The volume of amendments swells by the 4 December deadline. RN and LFI could frame the r\u00e9f\u00e9r\u00e9 as censorship, and the Senate's narrowing to foreign-only interference could be reopened. Floor time on Tuesday and Wednesday is squeezed by other business. The debate is unfinished on Friday night and carries over to 15\u201316 December. Alternatively, the Conference of Presidents schedules a scrutin public solennel for Tuesday 15 December after questions to the Government. That is a common practice for notable government bills.\n\n**(d) Yes scenario:** The amendment count stays moderate, at a few hundred at most. The commission finishes on 2 December. The floor works through the articles on 8\u201311 December and votes on the whole at the end of the discussion on Friday 11 December, possibly after midnight. The broad consensus shown in the Senate and pre-election urgency help.\n\n**Rationale:**\n- **For Yes:**\n  - About three and a half days of floor time are allotted.\n  - Only 58 amendments had been tabled as of 30 November.\n  - The Senate vote was essentially unanimous, so outright rejection is unlikely.\n- **For No:**\n  - Hung-legislature schedules often slip.\n  - December floor time is contested by the PLFSS new reading and other texts.\n  - 15 and 16 December are explicitly reserved for continuation.\n  - A deferred solemn vote is a real possibility.\n- **Mixed evidence:** The week-of-14-December calendar extract shows no item for this bill. That weakly suggests the vote is not formally planned for then, but the extract may be partial.\n\nBalancing these, I put it near a coin flip, slightly below.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: French anti-foreign-interference bill (texte n\u00b0 3388) at the Assembl\u00e9e nationale, for the 11 December 2026 deadline**\n\n**Current state**\n- The government filed the bill in the Senate on 22 July 2026 under the accelerated procedure (proc\u00e9dure acc\u00e9l\u00e9r\u00e9e). Proc\u00e9dure acc\u00e9l\u00e9r\u00e9e engag\u00e9e par le Gouvernement le 22 juillet 2026\n- The Senate committees adopted it with amendments on 14 October. Rapport de la commission Mercredi 14 octobre 2026\n- The Senate passed it on 20 October. Mardi 20 octobre 2026, le S\u00e9nat a adopt\u00e9 avec modifications le projet de loi Sources differ on the vote. One reports unanimity Le S\u00e9nat a adopt\u00e9 le projet de loi \u00e0 l'unanimit\u00e9 le 20 octobre. Another lists the vote as Adopt\u00e9 340 pour \u00b7 3 abs \u00b7 0 contre \u00b7 5 non-votants, and dates it 19 October. The Senate's own page gives 20 October.\n- The text was transmitted to the Assembl\u00e9e as n\u00b0 3388 on 21 October. Projet de loi, adopt\u00e9 par le S\u00e9nat, apr\u00e8s engagement de la proc\u00e9dure acc\u00e9l\u00e9r\u00e9e, relatif \u00e0 la lutte contre les ing\u00e9rences \u00e9trang\u00e8res dans la vie d\u00e9mocratique, n\u00b0 3388, d\u00e9pos\u00e9 le mercredi 21 octobre 2026.\n- Substantive content: the bill creates an urgent-court procedure (r\u00e9f\u00e9r\u00e9) to have false online information removed, and the Senate narrowed it to content diffus\u00e9es par ou pour le compte d'une puissance \u00e9trang\u00e8re. The Senate also raised penalties. The government's bill covered domestic interference too, and the Senate disagreed on that scope (le S\u00e9nat a souhait\u00e9 resserrer le dispositif aux seuls cas de diffusions effectu\u00e9es r\u00e9ellement pour le compte de puissances ou d'organisations \u00e9trang\u00e8res).\n- Political context: the presidential election is in spring 2027, and Viginum reportedly a d\u00e9j\u00e0 d\u00e9tect\u00e9 plus d'une centaine d'op\u00e9rations num\u00e9riques \u00e9trang\u00e8res autour de ce scrutin. That gives the government a reason to push the bill before the election.\n\n**Scheduled before the question closes**\n- The Assembly's agenda page lists the text for plenary on Tuesday 8 December. Discussion en s\u00e9ance publique Mardi 8 d\u00e9cembre 2026\n- The Assembly's agenda lists sittings on the text for Tuesday 8 December at 15:00 and 21:30, and for Friday 11 December at 09:00, 15:00 and 21:30. R\u00e9union - Vendredi 11 d\u00e9cembre 2026 \u00e0 21h30 The 21:30 sitting on 11 December is the last one before the deadline.\n- An agenda sheet (feuille verte) dated about two weeks ago shows the text continuing (\"Suite\") on Friday 11 December at 09:00. This suggests the examination was planned to run across several sittings, ending on 11 December.\n- The Tuesday 8 December agenda also includes the 2027 social security financing bill (PLFSS) and a communes bill. Projet de loi de financement de la s\u00e9curit\u00e9 sociale pour 2027 That could squeeze time for this text, and the agenda can be reshuffled.\n- The vote on the whole text is not confirmed to be scheduled at a particular time. The Assembly's dossier page does not show a committee report for the Assembly stage in the material I found, so I could not confirm that the Assembly's committee (commission des lois) has finished its examination.\n\n**How often this kind of thing has happened**\n- I found no data on how often scheduled first-reading examinations finish within the planned sittings. From general knowledge rather than my searches: Assembly plenary schedules often slip, especially in late autumn when the budget and social security bills compete for time. Texts scheduled for a Friday often run late or get pushed back. Accelerated-procedure texts are less likely to be delayed, though not immune.\n\n**How it resolves if nothing changes**\n- If the Assembly holds the scheduled sittings and completes the vote on the whole text on 8 to 11 December, the dossier page should show it as adopted at first reading, and the question resolves Yes. A vote after midnight into 12 December still counts.\n- If the examination is not finished by the end of the 11 December sitting, or the vote on the whole is deferred, the question resolves No.\n\n**What I could not find**\n- Whether the Assembly's committee examined and adopted the text, and when.\n- The Assembly's running order for the text, with the planned time of the vote on the whole.\n- Any news from late November or early December 2026 on the text's progress or on possible obstruction.\n- A reliable base rate for on-schedule completion of Assembly plenary examinations.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate:** I found no counts or year-by-year data on how often Assembly plenary examinations finish within their scheduled sittings, so I cannot give a base rate.\n\n**Primary source (dossier DLR5L17N54703):** I could not retrieve the dossier page, so I have no first-hand latest status or date.\n- The Assembly's conference of presidents on 24 November set the next meeting for 1 December. Its calendar for the week of 14 December lists other texts, and my extract shows no item for this bill there. Ordre du jour de la semaine du 14 d\u00e9cembre 2026 ... jeudi 17 d\u00e9cembre ... suite du projet de loi, adopt\u00e9 par le S\u00e9nat, relatif \u00e0 la r\u00e9gulation de l'enseignement sup\u00e9rieur priv\u00e9.\n- The Assembly's \"textes inscrits\" page lists Mardi 8 d\u00e9cembre 2026 ... Proposition de loi visant \u00e0 faciliter la cr\u00e9ation et le fonctionnement des communes nouvelles, with no ing\u00e9rences item. That page's snapshot is about 139 days old, so it may be stale. But it contradicts the first rundown's claim that the bill is on 8 December, and I could not reconcile the two.\n\n**Evidence against the outcome the first rundown points to:**\n- Budget pressure: the Senate's agenda describes the 2027 finance bill as consid\u00e9r\u00e9 comme rejet\u00e9 par l'Assembl\u00e9e nationale, and schedules it in the Senate on 7 December. This suggests the Assembly's late-autumn calendar is crowded, though I did not verify how this affects the Assembly's agenda.\n- Scope disagreement: the Senate narrowed the bill, and its rapporteurs said they ont pr\u00e9cis\u00e9 le champ de cette nouvelle proc\u00e9dure pour qu'elle ne s'applique qu'aux cas d'ing\u00e9rences \u00e9manant r\u00e9ellement de l'\u00e9tranger. The Assembly could revisit this, which could extend debate.\n- The committee stage is unconfirmed. I found no Assembly committee report or adoption for this text.\n\n**Already decided?** Nothing I found shows the Assembly has adopted the text or that the question is settled. The Senate's first-reading vote is not in dispute: a CB News item says the Senate was to examine the text in plenary on mardi 20 octobre, which supports the first rundown's date.\n\n**What I could not find:**\n- The dossier page itself, and any Assembly committee report or vote on the text.\n- The running order and the time of the vote on the whole text.\n- Any news from late November or early December 2026 about the bill's progress or obstruction.\n- Any historical base rate for on-schedule completion of Assembly plenary examinations.\n- Confirmation of whether the text is on the 8 or 11 December agenda. The two Assembly sources I found conflict with each other and with the first rundown on this point.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-01T11:33:51.999145+00:00",
+ "scheduled_resolution_time": "2026-12-11T23:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the Assembl\u00e9e nationale adopt the anti-foreign-interference bill at first reading by the end of its sitting of 11 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46884"
+}
