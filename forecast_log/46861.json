@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-01T02:38:24.933493+00:00",
+ "close_time": "2026-12-01T05:35:05+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.123285,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000962,
+   "in": 3638,
+   "out": 1196,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011538,
+   "in": 3209,
+   "out": 512,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.025772,
+   "in": 8226,
+   "out": 932,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001505,
+   "in": 11900,
+   "out": 631,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025251,
+   "in": 37537,
+   "out": 2995,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025288,
+   "in": 29835,
+   "out": 4610,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.032332,
+   "in": 4113,
+   "out": 794,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000637,
+   "in": 2393,
+   "out": 796,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T05:35:05+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T02:39:33.653067+00:00",
+ "num_forecasters": 17,
+ "open_time": "2026-12-01T02:35:05+00:00",
+ "post_id": 46861,
+ "prediction": 0.22000000000000003,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47119,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.25,
+   "question_id": 47119,
+   "reasoning": "(a) Time left: about 10 days. Fieldwork runs December 8-10 and the report comes out December 11.\n\n(b) Status quo: approval stays in the 39-41% band, most likely 40-41%, so the question resolves No.\n\n(c) No scenario: the impeachment fight and the budget dispute leave approval flat or slightly lower. Gallup shows 39, 40 or 41%, with Lee's diplomacy bump fading. Polls also show more opposition than support for impeaching Cho, which could cost Lee a little. This is the most likely outcome.\n\n(d) Yes scenario: ordinary sampling noise, plus perhaps a small boost from the budget passing or from diplomacy, lifts the reading to 42% or more. A rally among Democratic Party supporters over the martial law anniversary on December 3 could also help. A 42% reading is about 1 point above the current level and about 2 points above the recent average of 40%.\n\nEstimate: the underlying level is about 40.5% and the weekly standard deviation of the reported figure is about 1.3 points. The chance of a reading of 41.5 or higher is then about 25%. Gallup's weekly changes are autocorrelated and sticky, and the series has not hit 42% for three months, so I lean slightly lower. Some upside remains because the latest reading was the highest of the band and was trending up (39, 40, 41).\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.19,
+   "question_id": 47119,
+   "reasoning": "(a) About 10 days remain until the December 11, 2026 report is published. Its fieldwork runs December 8-10.\n\n(b) The status quo is 41%, the most recent reading, which resolves No. Approval has stayed in the 39-41% band for seven weeks, and the last reading at 42% or higher was in late August.\n\n(c) A No scenario is the most likely one. Approval stays at 39-41% as the impeachment fight and the budget dispute leave opinion unchanged. Polls show more opposition than support for impeaching Cho, so a vote in the December 9 plenary could cost Lee a little support among moderates. Sampling noise could also pull a reading down to 39-40%.\n\n(d) A Yes scenario needs a gain of one point or more. It could come from sampling noise alone, since the margin of error is \u00b13.1 points, or from a rally among Democratic supporters during the confrontation with the judiciary. A diplomatic or economic piece of good news could also lift the figure to 42%.\n\nThe weekly readings of 39, 41, 39, 40 and 41 look like noise around a true level of about 40%. With a true mean near 40.2% and a standard deviation near 1.3-1.5 points after rounding, the chance of a reading of 42 or above (an unrounded value of at least 41.5) is roughly 15-20%. The impeachment fight might nudge approval slightly either way. It could mobilize the base, but it might also draw criticism of overreach. The window has been tight for seven weeks, so I put the probability a little under 20%.\n\nProbability: 19%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.19,
+   "question_id": 47119,
+   "reasoning": "(a) Time left: about 10 days. Fieldwork runs December 8-10 and the report is published December 11.\n\n(b) Status quo: approval stays in the 39-41% band, most likely 40-41%, which resolves No.\n\n(c) No scenario: The impeachment fight and budget dispute leave opinion unchanged, or they cost Lee a point or two. Sampling noise puts the reading at 39-41%. Gallup has now described approval as hovering around 40% for seven weeks.\n\n(d) Yes scenario: A sampling upswing combined with a small rally on diplomacy, or a backlash against the opposition's boycott, lifts approval to 42%. The latest reading is 41%, so one extra point is enough.\n\nProbability estimate: the underlying level is about 40.3%. Each weekly reading is that level plus noise with a standard deviation of about 1.5 points from sampling, though the recent series has moved less than that. Rounded, P(\u226542) means the raw value must reach 41.5 or more. That is about 1.2 points above the mean, so roughly 0.8 standard deviations, which gives about 20%. No 42%+ reading has appeared in about 14 weeks, which is consistent with a probability of roughly 15-20% per week. The impeachment push has more opposition than support among the public, so it slightly favors a decline. The diplomacy-driven bump is modest. I put the probability at about 19%.\n\nProbability: 19%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.22,
+   "question_id": 47119,
+   "reasoning": "**(a) Time left:** The report comes out Friday, December 11, 2026, with fieldwork December 8\u201310. That is about 10 days from today.\n\n**(b) Status quo:** Approval sits at 41%, the top of a 39\u201341% band that has held for about seven weeks. Repeating 41%, or slipping back to 39\u201340%, resolves **No**.\n\n**(c) No scenario:** The Cho impeachment push and the budget standoff dominate the news. Polls already show more opposition than support for impeaching Cho (42% vs 35%). Swing voters and the \"no party\" group stay unmoved or sour slightly, so approval prints 39\u201341%.\n\n**(d) Yes scenario:** Approval needs only a one-point uptick, which ordinary sampling noise can supply. Several things could help:\n- The martial-law anniversary on December 3 refocuses attention on the insurrection, which 57% call an insurrection.\n- Diplomacy coverage stays favourable.\n- The budget passes smoothly.\n\nAny of these could rally Democratic leaners, and approval prints 42%+. The small upward drift (39 \u2192 40 \u2192 41) is consistent with this.\n\n**Rationale:**\n- Gallup's standard error is about 1.5 points. If the underlying level is around 40.3\u201340.7%, the chance of a rounded reading of 42% or more (a raw value of at least 41.5%) is roughly 20\u201328%.\n- The series has not reached 42% since late August, about three months.\n- The dominant issue in the fieldwork week, Cho's impeachment, is net-unpopular. That tilts slightly against a rise, though a polarizing fight can also firm up partisan approval.\n- Weighting the status quo, I land a bit under the pure-noise estimate.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Gallup Korea positive rating for President Lee Jae-myung, December 11, 2026 poll**\n\n**Current state**\n- The latest Gallup Korea reading is 41% (fieldwork November 24\u201326). The survey, conducted by Gallup Korea from Tuesday through Thursday on 1,000 people aged 18 and older, showed that positive assessments of Lee's performance gained 1 percentage point from the previous week.\n- Recent weekly series, as reported by Gallup Korea:\n  - Late October (released October 30): 39%. The November 6 release says it climbed 2 percentage points from the survey for the fifth week of October released on October 30.\n  - November 3\u20135 (released November 6): 41%. Gallup assessed that Lee's approval rating has remained \"largely unchanged\" over the past three weeks despite the latest increase.\n  - November 10\u201312 (released November 13): 39%. Those who disapproved of Lee's handling of state affairs remained unchanged from the previous week at 50 percent.\n  - November 17\u201319 (released November 20): 40%. Positive assessments increased 1 percentage point from the previous week, while disapproval edged down to 49 percent.\n  - November 24\u201326 (released November 27): 41%, with disapproval at 50%. Lee's approval rating fluctuated between 39 and 41 percent for seven weeks beginning in mid-October.\n- Longer history: Lee's approval rating last topped 40 percent in the last week of August, when it stood at 42 percent. Another article notes the rating reached 44 percent in the second week of August.\n- Drivers: among positive respondents, 29 percent cited diplomacy, 10 percent cited economic and livelihood issues, and 5 percent cited communication. Among negative respondents, economic and livelihood concerns were the most frequently cited reason by those who disapproved of Lee's performance, at 22 percent.\n- Undecided share in the November 17\u201319 poll was about 10%. I did not find the undecided figure for the November 24\u201326 poll.\n\n**Scheduled before the question closes**\n- The December 11 poll should use fieldwork on roughly Tuesday\u2013Thursday, December 8\u201310, the usual pattern. The Friday release date matches the November pattern. I did not confirm the Gallup schedule directly.\n- Lee's diplomacy calendar: the G20 summit in Miami is listed for 14\u201315 December, which falls after the fieldwork window.\n- A possible North Korea\u2013China summit is unconfirmed. Reports say Kim may visit several Chinese cities and meet Xi in early December. Neither Beijing nor Pyongyang has publicly confirmed a summit date. Lee has said the meeting is difficult to predict whether North Korea and China would hold a summit, although such a meeting would be desirable.\n- I found no domestic events scheduled for the fieldwork window. I did not search for them specifically.\n\n**Base rates**\n- Week-to-week moves in the recent series have been 0, \u00b11, or \u00b12 points. In the recent run, the rating has stayed between 39% and 41%.\n- A reading of 42% or higher has not appeared in Gallup Korea's series since the last week of August, roughly three months. The most recent Gallup reading at 42% or above was in that late-August period, and the rating was 44% in mid-August.\n- I did not compute a formal historical frequency of one-week moves of +1 or more beyond this recent series.\n\n**Resolution if nothing changes**\n- If the rating stays at 41%, the question resolves No, because the threshold is 42% or higher.\n- A one-point rise to 42% would resolve Yes. Any reading of 41% or lower resolves No.\n- The question is annulled if no Gallup Korea daily opinion report is published between December 10 and 12, or if the report has no presidential approval item.\n\n**Not found**\n- I could not access Gallup Korea's own report list or the December poll itself.\n- I did not find any December Gallup reading, because the poll has not yet been published.\n- I did not verify the Gallup undecided share for the latest poll.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (verified first-hand):** Gallup Korea's \ub370\uc77c\ub9ac \uc624\ud53c\ub2c8\uc5b8 684\ud638 (2026\ub144 11\uc6d4 4\uc8fc) was released November 27, with fieldwork November 24\u201326. Lee's positive rating was 41% and negative 50%, with 9% undecided. Gallup's standard error is 1.5 points, so the 95% interval is 38\u201344%. I could not open the gallup.co.kr report list itself, so this comes from press coverage of the report.\n\n**Base rate:**\n- Since the Gallup series fell to a record low of 42 percent on August 28, 2026, I found no verified weekly reading at or above 42%. The prior week was 45%, so the series has moved down since late August.\n- Since September 4, the series has been 41% or lower. The readings I could verify are 40% (Sept 4), 37% (Sept 18), 39% (Oct 16), 39% (Nov 13), 40% (Nov 20) and 41% (Nov 27).\n- Recent weekly moves: a 2-point rise to 39% in mid-October, a 2-point rise to 41% on November 6, a 2-point fall on November 13, then two 1-point rises. The largest verified move in this stretch is 2 points. The sample is small, so treat this as indicative only.\n- Monthly pooled figures: 3\u20134\u6708 66%\uc5d0\uc11c 9\u201310\uc6d4 38%, 11\uc6d4 40%. November's pooled 40% is well below 42%.\n\n**Strongest evidence against Yes:**\n- Gallup itself describes a de facto seven-week sideways trend. Readings have stayed in a 39\u201341 band, and 41% is its top.\n- Disapproval has held near 50% (49% on Nov 20, 50% on Nov 27), so the rise is not coming from fewer negative views.\n- The positive side is narrow. Diplomacy was the top reason for approval at 29%, and that share rose from 24% the prior week. A reversal in diplomacy coverage could undo it. Economic and livelihood concerns remain the top reason for disapproval at 22%.\n- Gallup's own weekly poll has a \u00b13.1-point margin of error. A 42% reading would need only ordinary sampling noise on top of a stable underlying level near 40.\n\n**Already decided?** Nothing I found suggests this. The December 11 report had not been published as of December 1.\n\n**Not found:**\n- The Gallup report list, the December fieldwork dates, and the undecided share for the November 24\u201326 poll were not confirmed directly.\n- Coverage conflicts on the length of the 39\u201341 band: Korea Times says seven weeks, The Report says six.\n- I did not verify the G20 or North Korea\u2013China dates from the first rundown.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T02:39:04.048535+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Will President Lee Jae-myung's job approval rating be 42% or higher in Gallup Korea's December 11, 2026 poll?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46861"
+}

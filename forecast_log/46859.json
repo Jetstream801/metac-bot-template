@@ -1,0 +1,2153 @@
+{
+ "accessed_at": "2026-12-01T02:38:24.933851+00:00",
+ "close_time": "2026-12-01T05:30:46+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.138886,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001131,
+   "in": 3806,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011894,
+   "in": 3252,
+   "out": 539,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.027642,
+   "in": 8496,
+   "out": 1065,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.00248,
+   "in": 17304,
+   "out": 1497,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024784,
+   "in": 34612,
+   "out": 2646,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037224,
+   "in": 49606,
+   "out": 4527,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.032912,
+   "in": 4248,
+   "out": 796,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000819,
+   "in": 2285,
+   "out": 1180,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T05:30:46+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T02:40:16.999926+00:00",
+ "num_forecasters": 87,
+ "open_time": "2026-12-01T02:30:46+00:00",
+ "post_id": 46859,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": 0.0
+   },
+   {
+    "percentile": 0.004397252733333333,
+    "value": 3.0
+   },
+   {
+    "percentile": 0.008794505533333332,
+    "value": 6.0
+   },
+   {
+    "percentile": 0.013191758266666668,
+    "value": 9.0
+   },
+   {
+    "percentile": 0.017589010966666666,
+    "value": 12.0
+   },
+   {
+    "percentile": 0.021986263699999998,
+    "value": 15.0
+   },
+   {
+    "percentile": 0.0263835165,
+    "value": 18.0
+   },
+   {
+    "percentile": 0.030780769233333335,
+    "value": 21.000000000000004
+   },
+   {
+    "percentile": 0.03517802196666667,
+    "value": 24.0
+   },
+   {
+    "percentile": 0.03957527476666667,
+    "value": 27.0
+   },
+   {
+    "percentile": 0.04397252746666667,
+    "value": 30.0
+   },
+   {
+    "percentile": 0.0483697802,
+    "value": 33.0
+   },
+   {
+    "percentile": 0.05276703293333334,
+    "value": 36.0
+   },
+   {
+    "percentile": 0.05716428573333334,
+    "value": 39.0
+   },
+   {
+    "percentile": 0.06156153846666667,
+    "value": 42.00000000000001
+   },
+   {
+    "percentile": 0.0659587912,
+    "value": 45.0
+   },
+   {
+    "percentile": 0.07035604399999999,
+    "value": 48.0
+   },
+   {
+    "percentile": 0.07475329669999999,
+    "value": 51.00000000000001
+   },
+   {
+    "percentile": 0.07915054943333334,
+    "value": 54.0
+   },
+   {
+    "percentile": 0.08354780216666667,
+    "value": 57.0
+   },
+   {
+    "percentile": 0.08794505496666667,
+    "value": 60.0
+   },
+   {
+    "percentile": 0.0923423077,
+    "value": 63.0
+   },
+   {
+    "percentile": 0.09733126983333333,
+    "value": 66.0
+   },
+   {
+    "percentile": 0.10350365083333334,
+    "value": 69.0
+   },
+   {
+    "percentile": 0.11198797980000001,
+    "value": 72.0
+   },
+   {
+    "percentile": 0.12162828283333334,
+    "value": 75.0
+   },
+   {
+    "percentile": 0.13126858586666668,
+    "value": 78.0
+   },
+   {
+    "percentile": 0.1409088889,
+    "value": 81.0
+   },
+   {
+    "percentile": 0.15054919193333333,
+    "value": 84.00000000000001
+   },
+   {
+    "percentile": 0.16018949493333334,
+    "value": 87.0
+   },
+   {
+    "percentile": 0.16982979796666664,
+    "value": 90.0
+   },
+   {
+    "percentile": 0.17947010100000002,
+    "value": 93.0
+   },
+   {
+    "percentile": 0.1897934971,
+    "value": 96.0
+   },
+   {
+    "percentile": 0.20148307943333332,
+    "value": 99.0
+   },
+   {
+    "percentile": 0.21474250299999997,
+    "value": 102.00000000000001
+   },
+   {
+    "percentile": 0.23055648650000002,
+    "value": 105.0
+   },
+   {
+    "percentile": 0.24725528959999998,
+    "value": 108.0
+   },
+   {
+    "percentile": 0.26395409266666664,
+    "value": 111.0
+   },
+   {
+    "percentile": 0.2806528957666667,
+    "value": 114.0
+   },
+   {
+    "percentile": 0.29735169883333334,
+    "value": 117.0
+   },
+   {
+    "percentile": 0.3140505019,
+    "value": 120.0
+   },
+   {
+    "percentile": 0.330749305,
+    "value": 122.99999999999999
+   },
+   {
+    "percentile": 0.34744810810000004,
+    "value": 126.0
+   },
+   {
+    "percentile": 0.3641469112333333,
+    "value": 129.0
+   },
+   {
+    "percentile": 0.38084571429999997,
+    "value": 132.0
+   },
+   {
+    "percentile": 0.39879190476666665,
+    "value": 135.0
+   },
+   {
+    "percentile": 0.41768,
+    "value": 138.0
+   },
+   {
+    "percentile": 0.43751,
+    "value": 141.0
+   },
+   {
+    "percentile": 0.45734,
+    "value": 144.0
+   },
+   {
+    "percentile": 0.47717000000000004,
+    "value": 147.0
+   },
+   {
+    "percentile": 0.49700000000000005,
+    "value": 150.0
+   },
+   {
+    "percentile": 0.51683,
+    "value": 153.0
+   },
+   {
+    "percentile": 0.53666,
+    "value": 156.0
+   },
+   {
+    "percentile": 0.55649,
+    "value": 159.0
+   },
+   {
+    "percentile": 0.5763199999999999,
+    "value": 162.0
+   },
+   {
+    "percentile": 0.5922662556999999,
+    "value": 165.0
+   },
+   {
+    "percentile": 0.6039462369,
+    "value": 168.00000000000003
+   },
+   {
+    "percentile": 0.6114450799,
+    "value": 170.99999999999997
+   },
+   {
+    "percentile": 0.6189439228666667,
+    "value": 174.0
+   },
+   {
+    "percentile": 0.6264427658666667,
+    "value": 177.0
+   },
+   {
+    "percentile": 0.6339416088666666,
+    "value": 180.0
+   },
+   {
+    "percentile": 0.6414404518333333,
+    "value": 183.0
+   },
+   {
+    "percentile": 0.6489392948333333,
+    "value": 186.0
+   },
+   {
+    "percentile": 0.6564381378333334,
+    "value": 189.0
+   },
+   {
+    "percentile": 0.6639369807666666,
+    "value": 192.0
+   },
+   {
+    "percentile": 0.6714358238,
+    "value": 195.0
+   },
+   {
+    "percentile": 0.6789346668,
+    "value": 198.0
+   },
+   {
+    "percentile": 0.6864335097333334,
+    "value": 201.0
+   },
+   {
+    "percentile": 0.6939323527333334,
+    "value": 204.00000000000003
+   },
+   {
+    "percentile": 0.7014311957333333,
+    "value": 206.99999999999997
+   },
+   {
+    "percentile": 0.7089300387333334,
+    "value": 210.0
+   },
+   {
+    "percentile": 0.7164288817000001,
+    "value": 213.0
+   },
+   {
+    "percentile": 0.7239277246999999,
+    "value": 216.0
+   },
+   {
+    "percentile": 0.7314265676666668,
+    "value": 219.0
+   },
+   {
+    "percentile": 0.7389254106666666,
+    "value": 222.0
+   },
+   {
+    "percentile": 0.7464242536666666,
+    "value": 225.0
+   },
+   {
+    "percentile": 0.7539230966333333,
+    "value": 228.0
+   },
+   {
+    "percentile": 0.7614219396333333,
+    "value": 231.0
+   },
+   {
+    "percentile": 0.7689207826,
+    "value": 234.0
+   },
+   {
+    "percentile": 0.7750128288666667,
+    "value": 237.0
+   },
+   {
+    "percentile": 0.7804014767666666,
+    "value": 240.0
+   },
+   {
+    "percentile": 0.7857901246000001,
+    "value": 243.00000000000003
+   },
+   {
+    "percentile": 0.7911787725,
+    "value": 245.99999999999997
+   },
+   {
+    "percentile": 0.7965674204333334,
+    "value": 249.0
+   },
+   {
+    "percentile": 0.7998109246666667,
+    "value": 252.0
+   },
+   {
+    "percentile": 0.8019818570666666,
+    "value": 255.0
+   },
+   {
+    "percentile": 0.8041527893999999,
+    "value": 258.0
+   },
+   {
+    "percentile": 0.8063237218,
+    "value": 261.0
+   },
+   {
+    "percentile": 0.8084946542,
+    "value": 264.0
+   },
+   {
+    "percentile": 0.8106655866333333,
+    "value": 267.0
+   },
+   {
+    "percentile": 0.8128365190333334,
+    "value": 270.0
+   },
+   {
+    "percentile": 0.8150074514333334,
+    "value": 273.0
+   },
+   {
+    "percentile": 0.8171783838333333,
+    "value": 276.0
+   },
+   {
+    "percentile": 0.8193493162333333,
+    "value": 279.0
+   },
+   {
+    "percentile": 0.8215202486666667,
+    "value": 282.0
+   },
+   {
+    "percentile": 0.8236911810666667,
+    "value": 285.0
+   },
+   {
+    "percentile": 0.8258621134666667,
+    "value": 288.0
+   },
+   {
+    "percentile": 0.8280330458666668,
+    "value": 291.0
+   },
+   {
+    "percentile": 0.8302039782666667,
+    "value": 294.0
+   },
+   {
+    "percentile": 0.8323749106,
+    "value": 297.0
+   },
+   {
+    "percentile": 0.8345458430333333,
+    "value": 300.0
+   },
+   {
+    "percentile": 0.8367167754333332,
+    "value": 303.0
+   },
+   {
+    "percentile": 0.8388877078333333,
+    "value": 306.0
+   },
+   {
+    "percentile": 0.8410586402333333,
+    "value": 309.0
+   },
+   {
+    "percentile": 0.8432295726333333,
+    "value": 312.0
+   },
+   {
+    "percentile": 0.8454005050666668,
+    "value": 315.0
+   },
+   {
+    "percentile": 0.8475714374666667,
+    "value": 318.0
+   },
+   {
+    "percentile": 0.8497423698666666,
+    "value": 321.0
+   },
+   {
+    "percentile": 0.8519133022666666,
+    "value": 324.0
+   },
+   {
+    "percentile": 0.8540842346666667,
+    "value": 327.0
+   },
+   {
+    "percentile": 0.8562551670666667,
+    "value": 330.0
+   },
+   {
+    "percentile": 0.8584260994999999,
+    "value": 333.00000000000006
+   },
+   {
+    "percentile": 0.8605970318333332,
+    "value": 336.00000000000006
+   },
+   {
+    "percentile": 0.8627679642333334,
+    "value": 338.99999999999994
+   },
+   {
+    "percentile": 0.8649388966333333,
+    "value": 341.99999999999994
+   },
+   {
+    "percentile": 0.8671098290333333,
+    "value": 345.0
+   },
+   {
+    "percentile": 0.8692807614666668,
+    "value": 348.0
+   },
+   {
+    "percentile": 0.8714516938666667,
+    "value": 351.0
+   },
+   {
+    "percentile": 0.8736226262666666,
+    "value": 354.0
+   },
+   {
+    "percentile": 0.8757935586666666,
+    "value": 357.0
+   },
+   {
+    "percentile": 0.8779644910666665,
+    "value": 360.0
+   },
+   {
+    "percentile": 0.8801354234666666,
+    "value": 363.0
+   },
+   {
+    "percentile": 0.8823063559,
+    "value": 366.0
+   },
+   {
+    "percentile": 0.8844772882999999,
+    "value": 369.0
+   },
+   {
+    "percentile": 0.8866482207,
+    "value": 372.0
+   },
+   {
+    "percentile": 0.8888191530333334,
+    "value": 375.0
+   },
+   {
+    "percentile": 0.8909900854333334,
+    "value": 378.0
+   },
+   {
+    "percentile": 0.8928036868666666,
+    "value": 381.0
+   },
+   {
+    "percentile": 0.8939026262666667,
+    "value": 384.0
+   },
+   {
+    "percentile": 0.8950015656666667,
+    "value": 387.0
+   },
+   {
+    "percentile": 0.8961005050666667,
+    "value": 390.0
+   },
+   {
+    "percentile": 0.8971994444666667,
+    "value": 393.0
+   },
+   {
+    "percentile": 0.8982983837999999,
+    "value": 396.0
+   },
+   {
+    "percentile": 0.8993973232333333,
+    "value": 399.0
+   },
+   {
+    "percentile": 0.9002615,
+    "value": 402.0
+   },
+   {
+    "percentile": 0.9010082954666666,
+    "value": 405.0
+   },
+   {
+    "percentile": 0.9017550909333334,
+    "value": 408.00000000000006
+   },
+   {
+    "percentile": 0.9025018863333334,
+    "value": 411.00000000000006
+   },
+   {
+    "percentile": 0.9032486818000001,
+    "value": 413.99999999999994
+   },
+   {
+    "percentile": 0.9039954772666667,
+    "value": 416.99999999999994
+   },
+   {
+    "percentile": 0.9047422727333334,
+    "value": 420.0
+   },
+   {
+    "percentile": 0.9054890682,
+    "value": 423.0
+   },
+   {
+    "percentile": 0.9062358636666668,
+    "value": 426.0
+   },
+   {
+    "percentile": 0.9069826590666666,
+    "value": 429.0
+   },
+   {
+    "percentile": 0.9077294545333333,
+    "value": 432.0
+   },
+   {
+    "percentile": 0.90847625,
+    "value": 435.0
+   },
+   {
+    "percentile": 0.9092230454666667,
+    "value": 438.0
+   },
+   {
+    "percentile": 0.9099698409333333,
+    "value": 441.0
+   },
+   {
+    "percentile": 0.9107166363333334,
+    "value": 444.0
+   },
+   {
+    "percentile": 0.9114634318,
+    "value": 447.0
+   },
+   {
+    "percentile": 0.9122102272666667,
+    "value": 450.0
+   },
+   {
+    "percentile": 0.9129570227333333,
+    "value": 453.0
+   },
+   {
+    "percentile": 0.9137038182,
+    "value": 456.0
+   },
+   {
+    "percentile": 0.9144506136666667,
+    "value": 459.0
+   },
+   {
+    "percentile": 0.9151974090666667,
+    "value": 462.0
+   },
+   {
+    "percentile": 0.9159442045333334,
+    "value": 465.0
+   },
+   {
+    "percentile": 0.916691,
+    "value": 468.0
+   },
+   {
+    "percentile": 0.9174377954666667,
+    "value": 471.0
+   },
+   {
+    "percentile": 0.9181845909333334,
+    "value": 474.0
+   },
+   {
+    "percentile": 0.9189313863333334,
+    "value": 477.0
+   },
+   {
+    "percentile": 0.9196781818,
+    "value": 480.0
+   },
+   {
+    "percentile": 0.9204249772666667,
+    "value": 483.00000000000006
+   },
+   {
+    "percentile": 0.9211717727333334,
+    "value": 486.00000000000006
+   },
+   {
+    "percentile": 0.9219185682000001,
+    "value": 488.99999999999994
+   },
+   {
+    "percentile": 0.9226653636666665,
+    "value": 491.99999999999994
+   },
+   {
+    "percentile": 0.9234121590666667,
+    "value": 495.0
+   },
+   {
+    "percentile": 0.9241589545333334,
+    "value": 498.0
+   },
+   {
+    "percentile": 0.9249057500000001,
+    "value": 501.0
+   },
+   {
+    "percentile": 0.9256525454666668,
+    "value": 504.0
+   },
+   {
+    "percentile": 0.9263993409333334,
+    "value": 507.0
+   },
+   {
+    "percentile": 0.9271461363333332,
+    "value": 510.0
+   },
+   {
+    "percentile": 0.9278929318000001,
+    "value": 513.0
+   },
+   {
+    "percentile": 0.9286397272666665,
+    "value": 516.0
+   },
+   {
+    "percentile": 0.9293865227333332,
+    "value": 519.0
+   },
+   {
+    "percentile": 0.9301333181999999,
+    "value": 522.0
+   },
+   {
+    "percentile": 0.9308801136666666,
+    "value": 525.0
+   },
+   {
+    "percentile": 0.9316269090666668,
+    "value": 528.0
+   },
+   {
+    "percentile": 0.9323737045333335,
+    "value": 531.0
+   },
+   {
+    "percentile": 0.9331204999999999,
+    "value": 534.0
+   },
+   {
+    "percentile": 0.9338672954666668,
+    "value": 537.0
+   },
+   {
+    "percentile": 0.9346140909333333,
+    "value": 540.0
+   },
+   {
+    "percentile": 0.9353608863333333,
+    "value": 543.0
+   },
+   {
+    "percentile": 0.9361076817999999,
+    "value": 546.0
+   },
+   {
+    "percentile": 0.9368544772666666,
+    "value": 549.0
+   },
+   {
+    "percentile": 0.9376012727333333,
+    "value": 552.0
+   },
+   {
+    "percentile": 0.9383480681999999,
+    "value": 555.0
+   },
+   {
+    "percentile": 0.9390948636666666,
+    "value": 558.0
+   },
+   {
+    "percentile": 0.9398416590666666,
+    "value": 561.0
+   },
+   {
+    "percentile": 0.9405884545333333,
+    "value": 564.0
+   },
+   {
+    "percentile": 0.94133525,
+    "value": 567.0
+   },
+   {
+    "percentile": 0.9420820454666666,
+    "value": 570.0
+   },
+   {
+    "percentile": 0.9428288409333333,
+    "value": 573.0
+   },
+   {
+    "percentile": 0.9435756363333333,
+    "value": 576.0
+   },
+   {
+    "percentile": 0.9443224318,
+    "value": 579.0
+   },
+   {
+    "percentile": 0.9450692272666666,
+    "value": 582.0
+   },
+   {
+    "percentile": 0.9458160227333333,
+    "value": 585.0
+   },
+   {
+    "percentile": 0.9465628182,
+    "value": 588.0
+   },
+   {
+    "percentile": 0.9473096136666667,
+    "value": 591.0
+   },
+   {
+    "percentile": 0.9480564090666667,
+    "value": 594.0
+   },
+   {
+    "percentile": 0.9488032045333333,
+    "value": 597.0
+   },
+   {
+    "percentile": 0.94955,
+    "value": 600.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 0.0,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 600.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.004399,
+  0.008798,
+  0.013197,
+  0.017596,
+  0.021994,
+  0.026393,
+  0.030792,
+  0.035191,
+  0.03959,
+  0.043989,
+  0.048388,
+  0.052787,
+  0.057185,
+  0.061584,
+  0.065983,
+  0.070382,
+  0.074781,
+  0.07918,
+  0.083579,
+  0.087978,
+  0.092377,
+  0.097361,
+  0.103515,
+  0.111956,
+  0.12154,
+  0.131125,
+  0.140709,
+  0.150293,
+  0.159877,
+  0.169462,
+  0.179046,
+  0.189306,
+  0.200917,
+  0.21408,
+  0.22977,
+  0.246335,
+  0.262901,
+  0.279466,
+  0.296031,
+  0.312596,
+  0.329161,
+  0.345726,
+  0.362291,
+  0.378856,
+  0.396655,
+  0.415386,
+  0.435047,
+  0.454709,
+  0.474371,
+  0.494033,
+  0.513695,
+  0.533357,
+  0.553019,
+  0.57268,
+  0.588501,
+  0.600103,
+  0.607569,
+  0.615036,
+  0.622502,
+  0.629968,
+  0.637435,
+  0.644901,
+  0.652367,
+  0.659834,
+  0.6673,
+  0.674766,
+  0.682233,
+  0.689699,
+  0.697165,
+  0.704632,
+  0.712098,
+  0.719565,
+  0.727031,
+  0.734497,
+  0.741964,
+  0.74943,
+  0.756896,
+  0.764363,
+  0.770438,
+  0.775817,
+  0.781196,
+  0.786576,
+  0.791955,
+  0.795213,
+  0.79741,
+  0.799607,
+  0.801804,
+  0.804001,
+  0.806198,
+  0.808395,
+  0.810592,
+  0.812789,
+  0.814986,
+  0.817184,
+  0.819381,
+  0.821578,
+  0.823775,
+  0.825972,
+  0.828169,
+  0.830366,
+  0.832563,
+  0.83476,
+  0.836957,
+  0.839154,
+  0.841351,
+  0.843548,
+  0.845745,
+  0.847942,
+  0.850139,
+  0.852336,
+  0.854533,
+  0.85673,
+  0.858928,
+  0.861125,
+  0.863322,
+  0.865519,
+  0.867716,
+  0.869913,
+  0.87211,
+  0.874307,
+  0.876504,
+  0.878701,
+  0.880898,
+  0.883095,
+  0.885292,
+  0.887489,
+  0.889333,
+  0.89047,
+  0.891607,
+  0.892743,
+  0.89388,
+  0.895017,
+  0.896154,
+  0.897059,
+  0.897847,
+  0.898636,
+  0.899424,
+  0.900213,
+  0.901002,
+  0.90179,
+  0.902579,
+  0.903367,
+  0.904156,
+  0.904944,
+  0.905733,
+  0.906522,
+  0.90731,
+  0.908099,
+  0.908887,
+  0.909676,
+  0.910464,
+  0.911253,
+  0.912042,
+  0.91283,
+  0.913619,
+  0.914407,
+  0.915196,
+  0.915985,
+  0.916773,
+  0.917562,
+  0.91835,
+  0.919139,
+  0.919927,
+  0.920716,
+  0.921505,
+  0.922293,
+  0.923082,
+  0.92387,
+  0.924659,
+  0.925448,
+  0.926236,
+  0.927025,
+  0.927813,
+  0.928602,
+  0.92939,
+  0.930179,
+  0.930968,
+  0.931756,
+  0.932545,
+  0.933333,
+  0.934122,
+  0.93491,
+  0.935699,
+  0.936488,
+  0.937276,
+  0.938065,
+  0.938853,
+  0.939642,
+  0.940431,
+  0.941219,
+  0.942008,
+  0.942796,
+  0.943585,
+  0.944373,
+  0.945162,
+  0.945951,
+  0.946739,
+  0.947528,
+  0.948316,
+  0.949105
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47117,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.004289,
+    0.008577,
+    0.012866,
+    0.017154,
+    0.021443,
+    0.025731,
+    0.03002,
+    0.034309,
+    0.038597,
+    0.042886,
+    0.047174,
+    0.051463,
+    0.055751,
+    0.06004,
+    0.064329,
+    0.068617,
+    0.072906,
+    0.077194,
+    0.081483,
+    0.085771,
+    0.09006,
+    0.094349,
+    0.098637,
+    0.106094,
+    0.115135,
+    0.124176,
+    0.133217,
+    0.142258,
+    0.151298,
+    0.160339,
+    0.16938,
+    0.178421,
+    0.187462,
+    0.196503,
+    0.210853,
+    0.227857,
+    0.244861,
+    0.261866,
+    0.27887,
+    0.295874,
+    0.312879,
+    0.329883,
+    0.346887,
+    0.363891,
+    0.380896,
+    0.3979,
+    0.41773,
+    0.43756,
+    0.45739,
+    0.47722,
+    0.49705,
+    0.51688,
+    0.53671,
+    0.55654,
+    0.57637,
+    0.5962,
+    0.603487,
+    0.610773,
+    0.61806,
+    0.625346,
+    0.632633,
+    0.63992,
+    0.647206,
+    0.654493,
+    0.661779,
+    0.669066,
+    0.676352,
+    0.683639,
+    0.690926,
+    0.698212,
+    0.705499,
+    0.712785,
+    0.720072,
+    0.727359,
+    0.734645,
+    0.741932,
+    0.749218,
+    0.756505,
+    0.763791,
+    0.771078,
+    0.778365,
+    0.785651,
+    0.792938,
+    0.796922,
+    0.799254,
+    0.801586,
+    0.803918,
+    0.806251,
+    0.808583,
+    0.810915,
+    0.813248,
+    0.81558,
+    0.817912,
+    0.820245,
+    0.822577,
+    0.824909,
+    0.827242,
+    0.829574,
+    0.831906,
+    0.834238,
+    0.836571,
+    0.838903,
+    0.841235,
+    0.843568,
+    0.8459,
+    0.848232,
+    0.850565,
+    0.852897,
+    0.855229,
+    0.857562,
+    0.859894,
+    0.862226,
+    0.864558,
+    0.866891,
+    0.869223,
+    0.871555,
+    0.873888,
+    0.87622,
+    0.878552,
+    0.880885,
+    0.883217,
+    0.885549,
+    0.887882,
+    0.890214,
+    0.892546,
+    0.894878,
+    0.896675,
+    0.897399,
+    0.898123,
+    0.898848,
+    0.899572,
+    0.900296,
+    0.901021,
+    0.901745,
+    0.902469,
+    0.903194,
+    0.903918,
+    0.904642,
+    0.905367,
+    0.906091,
+    0.906815,
+    0.90754,
+    0.908264,
+    0.908988,
+    0.909713,
+    0.910437,
+    0.911161,
+    0.911885,
+    0.91261,
+    0.913334,
+    0.914058,
+    0.914783,
+    0.915507,
+    0.916231,
+    0.916956,
+    0.91768,
+    0.918404,
+    0.919129,
+    0.919853,
+    0.920577,
+    0.921302,
+    0.922026,
+    0.92275,
+    0.923475,
+    0.924199,
+    0.924923,
+    0.925647,
+    0.926372,
+    0.927096,
+    0.92782,
+    0.928545,
+    0.929269,
+    0.929993,
+    0.930718,
+    0.931442,
+    0.932166,
+    0.932891,
+    0.933615,
+    0.934339,
+    0.935064,
+    0.935788,
+    0.936512,
+    0.937237,
+    0.937961,
+    0.938685,
+    0.93941,
+    0.940134,
+    0.940858,
+    0.941582,
+    0.942307,
+    0.943031,
+    0.943755,
+    0.94448,
+    0.945204,
+    0.945928,
+    0.946653,
+    0.947377,
+    0.948101,
+    0.948826,
+    0.94955
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 70.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 103.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 138.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 168.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 250.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 380.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 600.0,
+    "zero_point": null
+   },
+   "question_id": 47117,
+   "reasoning": "(a) About 10 days remain until the night of 10\u201311 December 2026, with the figure published on the morning of 11 December.\n\n(b) If nothing changed, the figure would be about 140, in line with the recent nightly median of 113\u2013162.\n\n(c) If the current trend continued, the figure would be roughly 110\u2013200. The weekly average of about 273 per day is pulled up by mass-strike nights. Routine nights run at 110\u2013165, and mass strikes of 400\u2013700 come roughly every 1\u20132 weeks. Any given night has about a 15\u201320% chance of being a mass strike. Nights right after a mass strike are often lower. Nights between 165 and 300 are also common, for example 193 and 227.\n\n(d) I have no market data for this specific night. The background suggests a median of about 140, with a wide spread. A ceasefire is unlikely: an energy ceasefire by the end of December was priced at about 17.5% in mid-November, and a full air truce is less likely than that.\n\n(e) Low scenario: a ceasefire or air truce takes effect, or bad weather or a pause in launches while Russia accumulates drones for a big strike. That could give 0\u201360 drones.\n\n(f) High scenario: a mass combined strike on energy infrastructure, with 400\u2013700 drones plus missiles. Such strikes recur, and 10\u201311 December could be one.\n\nMy distribution is right-skewed, with a median of about 150\u2013160.\n\nPercentile 10: 70\nPercentile 20: 103\nPercentile 40: 138\nPercentile 60: 168\nPercentile 80: 250\nPercentile 90: 380",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.004289,
+    0.008577,
+    0.012866,
+    0.017154,
+    0.021443,
+    0.025731,
+    0.03002,
+    0.034309,
+    0.038597,
+    0.042886,
+    0.047174,
+    0.051463,
+    0.055751,
+    0.06004,
+    0.064329,
+    0.068617,
+    0.072906,
+    0.077194,
+    0.081483,
+    0.085771,
+    0.09006,
+    0.094349,
+    0.098637,
+    0.106693,
+    0.116633,
+    0.126573,
+    0.136513,
+    0.146453,
+    0.156393,
+    0.166333,
+    0.176273,
+    0.186213,
+    0.196153,
+    0.210803,
+    0.227807,
+    0.244811,
+    0.261816,
+    0.27882,
+    0.295824,
+    0.312829,
+    0.329833,
+    0.346837,
+    0.363841,
+    0.380846,
+    0.39785,
+    0.41768,
+    0.43751,
+    0.45734,
+    0.47717,
+    0.497,
+    0.51683,
+    0.53666,
+    0.55649,
+    0.57632,
+    0.59615,
+    0.603181,
+    0.610212,
+    0.617244,
+    0.624275,
+    0.631306,
+    0.638337,
+    0.645368,
+    0.652399,
+    0.659431,
+    0.666462,
+    0.673493,
+    0.680524,
+    0.687555,
+    0.694586,
+    0.701618,
+    0.708649,
+    0.71568,
+    0.722711,
+    0.729742,
+    0.736774,
+    0.743805,
+    0.750836,
+    0.757867,
+    0.764898,
+    0.771929,
+    0.778961,
+    0.785992,
+    0.793023,
+    0.796922,
+    0.799254,
+    0.801586,
+    0.803918,
+    0.806251,
+    0.808583,
+    0.810915,
+    0.813248,
+    0.81558,
+    0.817912,
+    0.820245,
+    0.822577,
+    0.824909,
+    0.827242,
+    0.829574,
+    0.831906,
+    0.834238,
+    0.836571,
+    0.838903,
+    0.841235,
+    0.843568,
+    0.8459,
+    0.848232,
+    0.850565,
+    0.852897,
+    0.855229,
+    0.857562,
+    0.859894,
+    0.862226,
+    0.864558,
+    0.866891,
+    0.869223,
+    0.871555,
+    0.873888,
+    0.87622,
+    0.878552,
+    0.880885,
+    0.883217,
+    0.885549,
+    0.887882,
+    0.890214,
+    0.892546,
+    0.894878,
+    0.896675,
+    0.897399,
+    0.898123,
+    0.898848,
+    0.899572,
+    0.900296,
+    0.901021,
+    0.901745,
+    0.902469,
+    0.903194,
+    0.903918,
+    0.904642,
+    0.905367,
+    0.906091,
+    0.906815,
+    0.90754,
+    0.908264,
+    0.908988,
+    0.909713,
+    0.910437,
+    0.911161,
+    0.911885,
+    0.91261,
+    0.913334,
+    0.914058,
+    0.914783,
+    0.915507,
+    0.916231,
+    0.916956,
+    0.91768,
+    0.918404,
+    0.919129,
+    0.919853,
+    0.920577,
+    0.921302,
+    0.922026,
+    0.92275,
+    0.923475,
+    0.924199,
+    0.924923,
+    0.925647,
+    0.926372,
+    0.927096,
+    0.92782,
+    0.928545,
+    0.929269,
+    0.929993,
+    0.930718,
+    0.931442,
+    0.932166,
+    0.932891,
+    0.933615,
+    0.934339,
+    0.935064,
+    0.935788,
+    0.936512,
+    0.937237,
+    0.937961,
+    0.938685,
+    0.93941,
+    0.940134,
+    0.940858,
+    0.941582,
+    0.942307,
+    0.943031,
+    0.943755,
+    0.94448,
+    0.945204,
+    0.945928,
+    0.946653,
+    0.947377,
+    0.948101,
+    0.948826,
+    0.94955
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 70.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 100.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 135.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 165.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 250.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 380.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 600.0,
+    "zero_point": null
+   },
+   "question_id": 47117,
+   "reasoning": "(a) About 10 days remain until the night of 10\u201311 December 2026, with the figure published on the morning of 11 December.\n\n(b) If nothing changed, the night would look like the recent ones, at about 140 drones.\n\n(c) If the current trend continued, the total would be roughly 110\u2013230. The weekly average is about 270 a day, which includes mass-strike nights. Routine nights run 110\u2013165, and mass strikes run 400 or more. A typical night is therefore about 150, and the distribution is right-skewed. A mass strike happens on perhaps 15\u201320% of nights, and about 10 days out the chance that the night falls in a mass-strike window is similar.\n\n(d) No markets exist for this specific night. Experts expect continued intense winter strikes on energy infrastructure. A ceasefire by 10 December looks unlikely, at about 3\u20135%.\n\n(e) Low scenario: an energy or air ceasefire, or a pause caused by weather or diplomacy, brings the figure to under 50 or even 0. Another possibility is that Russia accumulates drones between mass strikes and launches only 60\u2013100 on a quiet night.\n\n(f) High scenario: a mass combined strike of 400\u2013700 drones plus missiles on energy infrastructure, as on 1 November (433) and 19 November (404). Russia could also escalate further, since jet-powered drone production is increasing.\n\nI put the median slightly above the recent median to reflect the skew from mass-strike nights, and I keep wide tails.\n\nPercentile 10: 70\nPercentile 20: 100\nPercentile 40: 135\nPercentile 60: 165\nPercentile 80: 250\nPercentile 90: 380",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.004289,
+    0.008577,
+    0.012866,
+    0.017154,
+    0.021443,
+    0.025731,
+    0.03002,
+    0.034309,
+    0.038597,
+    0.042886,
+    0.047174,
+    0.051463,
+    0.055751,
+    0.06004,
+    0.064329,
+    0.068617,
+    0.072906,
+    0.077194,
+    0.081483,
+    0.085771,
+    0.09006,
+    0.094349,
+    0.098637,
+    0.107164,
+    0.117811,
+    0.128457,
+    0.139104,
+    0.14975,
+    0.160396,
+    0.171043,
+    0.181689,
+    0.192336,
+    0.205631,
+    0.224225,
+    0.242819,
+    0.261412,
+    0.280006,
+    0.2986,
+    0.317194,
+    0.335788,
+    0.354381,
+    0.372975,
+    0.391569,
+    0.410987,
+    0.430817,
+    0.450647,
+    0.470477,
+    0.490307,
+    0.510137,
+    0.529967,
+    0.549797,
+    0.569627,
+    0.589457,
+    0.600496,
+    0.607139,
+    0.613782,
+    0.620426,
+    0.627069,
+    0.633712,
+    0.640356,
+    0.646999,
+    0.653642,
+    0.660286,
+    0.666929,
+    0.673572,
+    0.680216,
+    0.686859,
+    0.693502,
+    0.700146,
+    0.706789,
+    0.713432,
+    0.720076,
+    0.726719,
+    0.733362,
+    0.740006,
+    0.746649,
+    0.753292,
+    0.759936,
+    0.766579,
+    0.773222,
+    0.779866,
+    0.786509,
+    0.793152,
+    0.796922,
+    0.799254,
+    0.801586,
+    0.803918,
+    0.806251,
+    0.808583,
+    0.810915,
+    0.813248,
+    0.81558,
+    0.817912,
+    0.820245,
+    0.822577,
+    0.824909,
+    0.827242,
+    0.829574,
+    0.831906,
+    0.834238,
+    0.836571,
+    0.838903,
+    0.841235,
+    0.843568,
+    0.8459,
+    0.848232,
+    0.850565,
+    0.852897,
+    0.855229,
+    0.857562,
+    0.859894,
+    0.862226,
+    0.864558,
+    0.866891,
+    0.869223,
+    0.871555,
+    0.873888,
+    0.87622,
+    0.878552,
+    0.880885,
+    0.883217,
+    0.885549,
+    0.887882,
+    0.890214,
+    0.892546,
+    0.894878,
+    0.896675,
+    0.897399,
+    0.898123,
+    0.898848,
+    0.899572,
+    0.900296,
+    0.901021,
+    0.901745,
+    0.902469,
+    0.903194,
+    0.903918,
+    0.904642,
+    0.905367,
+    0.906091,
+    0.906815,
+    0.90754,
+    0.908264,
+    0.908988,
+    0.909713,
+    0.910437,
+    0.911161,
+    0.911885,
+    0.91261,
+    0.913334,
+    0.914058,
+    0.914783,
+    0.915507,
+    0.916231,
+    0.916956,
+    0.91768,
+    0.918404,
+    0.919129,
+    0.919853,
+    0.920577,
+    0.921302,
+    0.922026,
+    0.92275,
+    0.923475,
+    0.924199,
+    0.924923,
+    0.925647,
+    0.926372,
+    0.927096,
+    0.92782,
+    0.928545,
+    0.929269,
+    0.929993,
+    0.930718,
+    0.931442,
+    0.932166,
+    0.932891,
+    0.933615,
+    0.934339,
+    0.935064,
+    0.935788,
+    0.936512,
+    0.937237,
+    0.937961,
+    0.938685,
+    0.93941,
+    0.940134,
+    0.940858,
+    0.941582,
+    0.942307,
+    0.943031,
+    0.943755,
+    0.94448,
+    0.945204,
+    0.945928,
+    0.946653,
+    0.947377,
+    0.948101,
+    0.948826,
+    0.94955
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 70.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 98.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 130.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 160.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 250.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 380.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 600.0,
+    "zero_point": null
+   },
+   "question_id": 47117,
+   "reasoning": "(a) About 10 days remain until the outcome is known (today is 1 December 2026, and the Air Force summary appears on the morning of 11 December).\n\n(b) If nothing changed, the figure would be about 140 drones, in line with the recent routine nights of 113\u2013162.\n\n(c) If the current trend continued, most nights would fall between 100 and 180. Roughly one night in four to five would be a mass strike of 300\u2013700. The monthly total of about 6,300 works out to roughly 200 per night on average, so the distribution is right-skewed. The median is probably around 150, with the mean near 200.\n\n(d) I have no market data. The background suggests a median of about 140 and a range from below 100 to above 400. The question creator expects the figure to stay under 600.\n\n(e) Low scenario: a ceasefire or energy-strike moratorium takes effect, or bad weather or a lull in launches (Russia sometimes accumulates drones before a big strike) cuts the figure to 0\u201380. A lull night before a large strike could plausibly be 50\u201390.\n\n(f) High scenario: a mass combined strike on energy infrastructure, with 450\u2013700 drones plus missiles. This could follow a failed diplomatic round, or Russia may simply be massing drones for a big strike after several quieter nights.\n\nPercentile reasoning: I put about 10% on figures under 80, including ceasefire and lull outcomes. The central mass sits at 110\u2013180. I put about 20% on figures above 300.\n\nPercentile 10: 70\nPercentile 20: 98\nPercentile 40: 130\nPercentile 60: 160\nPercentile 80: 250\nPercentile 90: 380",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.004615,
+    0.009229,
+    0.013844,
+    0.018458,
+    0.023073,
+    0.027688,
+    0.032302,
+    0.036917,
+    0.041532,
+    0.046146,
+    0.050761,
+    0.055375,
+    0.05999,
+    0.064605,
+    0.069219,
+    0.073834,
+    0.078448,
+    0.083063,
+    0.087678,
+    0.092292,
+    0.096907,
+    0.103297,
+    0.113237,
+    0.123177,
+    0.133117,
+    0.143057,
+    0.152997,
+    0.162937,
+    0.172877,
+    0.182817,
+    0.192757,
+    0.204746,
+    0.220834,
+    0.236922,
+    0.253009,
+    0.269097,
+    0.285185,
+    0.301273,
+    0.317361,
+    0.333449,
+    0.349536,
+    0.365624,
+    0.381712,
+    0.3978,
+    0.41763,
+    0.43746,
+    0.45729,
+    0.47712,
+    0.49695,
+    0.51678,
+    0.53661,
+    0.55644,
+    0.57627,
+    0.5961,
+    0.604279,
+    0.612458,
+    0.620636,
+    0.628815,
+    0.636994,
+    0.645173,
+    0.653351,
+    0.66153,
+    0.669709,
+    0.677888,
+    0.686066,
+    0.694245,
+    0.702424,
+    0.710603,
+    0.718782,
+    0.72696,
+    0.735139,
+    0.743318,
+    0.751497,
+    0.759675,
+    0.767854,
+    0.776033,
+    0.784212,
+    0.79239,
+    0.796349,
+    0.798197,
+    0.800045,
+    0.801893,
+    0.803742,
+    0.80559,
+    0.807438,
+    0.809286,
+    0.811134,
+    0.812982,
+    0.814831,
+    0.816679,
+    0.818527,
+    0.820375,
+    0.822223,
+    0.824072,
+    0.82592,
+    0.827768,
+    0.829616,
+    0.831464,
+    0.833312,
+    0.835161,
+    0.837009,
+    0.838857,
+    0.840705,
+    0.842553,
+    0.844402,
+    0.84625,
+    0.848098,
+    0.849946,
+    0.851794,
+    0.853642,
+    0.855491,
+    0.857339,
+    0.859187,
+    0.861035,
+    0.862883,
+    0.864732,
+    0.86658,
+    0.868428,
+    0.870276,
+    0.872124,
+    0.873972,
+    0.875821,
+    0.877669,
+    0.879517,
+    0.881365,
+    0.883213,
+    0.885062,
+    0.88691,
+    0.888758,
+    0.890606,
+    0.892454,
+    0.894302,
+    0.896151,
+    0.897294,
+    0.898086,
+    0.898878,
+    0.89967,
+    0.900462,
+    0.901253,
+    0.902045,
+    0.902837,
+    0.903628,
+    0.90442,
+    0.905212,
+    0.906004,
+    0.906795,
+    0.907587,
+    0.908379,
+    0.909171,
+    0.909963,
+    0.910754,
+    0.911546,
+    0.912338,
+    0.91313,
+    0.913921,
+    0.914713,
+    0.915505,
+    0.916296,
+    0.917088,
+    0.91788,
+    0.918672,
+    0.919463,
+    0.920255,
+    0.921047,
+    0.921839,
+    0.922631,
+    0.923422,
+    0.924214,
+    0.925006,
+    0.925798,
+    0.926589,
+    0.927381,
+    0.928173,
+    0.928964,
+    0.929756,
+    0.930548,
+    0.93134,
+    0.932132,
+    0.932923,
+    0.933715,
+    0.934507,
+    0.935299,
+    0.93609,
+    0.936882,
+    0.937674,
+    0.938465,
+    0.939257,
+    0.940049,
+    0.940841,
+    0.941632,
+    0.942424,
+    0.943216,
+    0.944008,
+    0.9448,
+    0.945591,
+    0.946383,
+    0.947175,
+    0.947967,
+    0.948758,
+    0.94955
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 65.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 95.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 132.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 162.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 235.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 400.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 0.0,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 600.0,
+    "zero_point": null
+   },
+   "question_id": 47117,
+   "reasoning": "**(a) Time left:** About 10 days. The Air Force's morning summary on 11 December 2026 (around 08:00\u201309:00 Kyiv time) settles the question.\n\n**(b) Outcome if nothing changed:** A routine night at the recent median of about 140 drones (the late-November nightly range was 112\u2013162).\n\n**(c) Outcome if the current trend continued:** Monthly totals are about 6,300\u20136,500, or roughly 210 a day. The late-November weekly average was about 273 a day, inflated by mass-strike nights. Winter energy strikes and a rising share of jet-powered drones point to a typical night of 140\u2013180. Roughly one night in seven or ten is a mass strike of 350\u2013700 drones.\n\n**(d) Experts and markets:** No air truce has been announced. Polymarket put an energy ceasefire by 31 December at about 17.5% in mid-November, so a pause in force by 10 December looks below 5%. Analysts expect the winter energy campaign to continue.\n\n**(e) Unexpected low scenario:** A US-brokered ceasefire or energy/air truce takes effect before 10 December. Alternatively, Russia holds back drones for several nights to stockpile them, giving a quiet night of about 30\u201370 or even zero.\n\n**(f) Unexpected high scenario:** 10\u201311 December is a massive combined strike on the energy grid, with 450\u2013750 drones plus missiles, possibly a record night.\n\nThese scenarios give a distribution centred near 150, with a fat right tail for a possible mass strike and a small left tail for a quiet night or truce.\n\nPercentile 10: 65\nPercentile 20: 95\nPercentile 40: 132\nPercentile 60: 162\nPercentile 80: 235\nPercentile 90: 400",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Russian drone launches at Ukraine, night of 10\u201311 December 2026**\n\n**Current state (late November 2026)**\n- Recent nightly Air Force figures for launched drones: 155 on the night of 27 November, beginning at 18:00 on November 27, the Air Force reported 162 drones (the next morning's summary, 28 November), 140 drones (including 93 jet-powered) overnight on November 28 to 29, and 139 drones, 78% of which were jet-powered on the night of 29\u201330 November.\n- The Air Force's largest recent night in my results was 433 drones, including 64 jet-powered, on the night of 1 November, within a wider wave of 735 drones reported across three Air Force reports from the evening of 30 October.\n- Weekly context from Zelensky: a total of 1,960 attack drones, 1,600 guided aerial bombs, and eight missiles were used against Ukraine over the week to 29 November. That averages roughly 280 attack drones per day, though it is a weekly aggregate that includes peak nights and is not a nightly figure.\n- Other late-November nights were lower in the partial figures I found. For example, since the evening of November 25, Russian forces have attacked Ukraine with ballistic missiles and 113 strike drones of various types, but that figure was reported before the attack finished.\n- Interception context: the 27\u201328 November night saw 141 drones destroyed or suppressed as of 08:00. Interception does not affect the launch count, which is what this question uses.\n\n**Scheduled before the question closes**\n- I did not search for scheduled events (talks, ceasefire deadlines, holidays or announced escalations) and found nothing on them. The question window is one night, so the relevant check is whether any ceasefire or pause is announced before 10 December. I could not confirm whether one exists.\n\n**Base rate and history**\n- In the recent results, the typical night of 2026 launches falls in the roughly 110\u2013165 range, with occasional much larger nights such as the 433 on 1 November. Several undated Breaking the News items in my results showed figures from 80 to 295, but I could not confirm their dates, so I have not used them as a baseline.\n- A 2025 benchmark: Moscow launched 5,636 drones and 187 missiles, averaging nearly 188 drones and over six missiles per day in September 2025. That is a different period and is included only for context.\n- I did not find a count of nights with zero launched drones in 2026, so I cannot state how often zero occurs. The recent pattern in my results shows no zero nights.\n\n**How the question resolves if nothing changes**\n- The Air Force's morning summary on 11 December, covering the night starting at 18:00 on 10 December, would be the figure used. The total is the sum of Shahed-type, Gerbera and Parodiya-type drones it lists as launched. Shoot-downs are excluded, as are missiles and the daytime update on 11 December.\n- The Air Force's figures are preliminary at 08:00 and can be revised for the same night. A revised figure for that night would apply.\n- If the summary says zero, or no launch report is published and credible sources report no drone attacks, the question resolves to 0. If launch numbers are unclear and never published, it is annulled.\n\n**Gaps I could not fill**\n- No information about 10\u201311 December itself, which is still in the future.\n- No confirmed 2026 count of zero-launch nights.\n- No schedule of talks or ceasefire events for early December 2026.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**1. Base rate (ad hoc sample, not a systematic count)**\n- Nightly Air Force figures I found for late Oct to late Nov 2026: 193 (1\u20132 Nov), 227 (6 Nov), 112 (24\u201325 Nov) and 162 (27\u201328 Nov). Russia launched 193 drones against Ukraine overnight on 1\u20132 November, and on the night of November 6, Russian occupiers launched 227 drones. On the night of November 24\u201325, Russia attacked Ukraine with 112 drones.\n- Monthly: the General Staff (not the Air Force) reported 6,473 long-range Shahed/Geran-type attack drones for October 2026, about 209 a day. No official Air Force/MoD launch aggregate was published for that month, per ISIS.\n- Weekly: Between November 22 and 28, Russian forces launched more than 1,900 Shahed-type attack UAVs, Gerbera drones and Parodiya decoy drones, an average of about 273 a day.\n- Movement: the sample shows swings of roughly 50 to 115 between consecutive nights, and I found no 2026 zero-launch night.\n\n**2. Primary source (latest first-hand)**\n- Ukrinform, 30 Nov at 08:27: Ukraine's air defense forces neutralized 104 of the 139 drones launched by Russian forces against the country since the evening of November 29.\n- Censor.NET labels 140 drones, including 93 jet-powered, as the night of 29 November. The two reports disagree on the figure and its night label, so check the Telegram original.\n- I did not access the Telegram channels directly. I found no 1 December summary.\n\n**3. Strongest evidence against the rundown's 110\u2013165 band**\n- Three of the four November nights above exceeded 165 (193, 227, and the 433 figure the first rundown cites, whose date I could not confirm). The November weekly average of about 273 a day sits above that band.\n- Jet-powered share is rising: jet drones already make up approximately 40% of the drones Russia launches in mid-October, and the Air Force expects up to 80%.\n- Evidence the other way: the two most recent nights (112 and 162) are lower, so the late-November trend leans toward the band.\n\n**4. Has it been decided already?**\nNo. The night has not occurred. A Rosatom-proposed local ceasefire from 5 December would cover repairs to a Zaporizhzhia power line, and Ukraine had not yet responded to the proposal. It does not cover air attacks. A Polymarket market had an energy ceasefire by 31 December at 17.5% as of mid-November. I found no announced air truce for 10\u201311 December.\n\n**5. Not found**\n- Any 2026 count of zero-launch nights.\n- An official Air Force monthly launch total.\n- Figures for 1 December or later.\n- Telegram verification of the 139 versus 140 discrepancy, or the date of the 433 figure.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T02:39:44.515575+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:00:00+00:00",
+ "status": "forecast",
+ "title": "How many attack drones will Russia launch at Ukraine during the night of 10\u201311 December 2026, according to Ukraine's Air Force?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46859"
+}

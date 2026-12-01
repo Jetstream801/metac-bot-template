@@ -1,0 +1,2153 @@
+{
+ "accessed_at": "2026-12-01T02:38:24.934081+00:00",
+ "close_time": "2026-12-01T05:24:11+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.143775,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001129,
+   "in": 3790,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012598,
+   "in": 3134,
+   "out": 633,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02877,
+   "in": 8160,
+   "out": 1245,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.002532,
+   "in": 18292,
+   "out": 1403,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025544,
+   "in": 37645,
+   "out": 3558,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03753,
+   "in": 59167,
+   "out": 3227,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03492,
+   "in": 4080,
+   "out": 930,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000752,
+   "in": 2355,
+   "out": 1033,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T05:24:11+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T02:41:03.354887+00:00",
+ "num_forecasters": 289,
+ "open_time": "2026-12-01T02:24:11+00:00",
+ "post_id": 46857,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 650.0
+   },
+   {
+    "percentile": 0.05156248013333334,
+    "value": 652.75
+   },
+   {
+    "percentile": 0.05272496033333333,
+    "value": 655.5
+   },
+   {
+    "percentile": 0.053887440466666665,
+    "value": 658.25
+   },
+   {
+    "percentile": 0.05504992063333333,
+    "value": 661.0
+   },
+   {
+    "percentile": 0.0562124008,
+    "value": 663.75
+   },
+   {
+    "percentile": 0.05737488096666667,
+    "value": 666.5
+   },
+   {
+    "percentile": 0.0585373611,
+    "value": 669.25
+   },
+   {
+    "percentile": 0.059699841266666664,
+    "value": 672.0
+   },
+   {
+    "percentile": 0.06086232143333333,
+    "value": 674.75
+   },
+   {
+    "percentile": 0.06202480156666667,
+    "value": 677.5
+   },
+   {
+    "percentile": 0.06318728176666666,
+    "value": 680.25
+   },
+   {
+    "percentile": 0.0643497619,
+    "value": 683.0
+   },
+   {
+    "percentile": 0.06551224206666667,
+    "value": 685.75
+   },
+   {
+    "percentile": 0.06667472223333333,
+    "value": 688.5
+   },
+   {
+    "percentile": 0.06783720236666667,
+    "value": 691.25
+   },
+   {
+    "percentile": 0.06899968253333333,
+    "value": 694.0
+   },
+   {
+    "percentile": 0.07016216269999999,
+    "value": 696.75
+   },
+   {
+    "percentile": 0.07132464286666666,
+    "value": 699.5
+   },
+   {
+    "percentile": 0.072487123,
+    "value": 702.25
+   },
+   {
+    "percentile": 0.07364960320000001,
+    "value": 705.0
+   },
+   {
+    "percentile": 0.07481208333333333,
+    "value": 707.75
+   },
+   {
+    "percentile": 0.07597456346666667,
+    "value": 710.5
+   },
+   {
+    "percentile": 0.07713704366666667,
+    "value": 713.25
+   },
+   {
+    "percentile": 0.0782995238,
+    "value": 716.0
+   },
+   {
+    "percentile": 0.07946200396666665,
+    "value": 718.75
+   },
+   {
+    "percentile": 0.08062448413333334,
+    "value": 721.5
+   },
+   {
+    "percentile": 0.0817869643,
+    "value": 724.25
+   },
+   {
+    "percentile": 0.08294944443333334,
+    "value": 727.0
+   },
+   {
+    "percentile": 0.0841119246,
+    "value": 729.75
+   },
+   {
+    "percentile": 0.08527440476666666,
+    "value": 732.5
+   },
+   {
+    "percentile": 0.0864368849,
+    "value": 735.25
+   },
+   {
+    "percentile": 0.08759936509999999,
+    "value": 738.0
+   },
+   {
+    "percentile": 0.08876184523333334,
+    "value": 740.75
+   },
+   {
+    "percentile": 0.0899243254,
+    "value": 743.5
+   },
+   {
+    "percentile": 0.09108680556666666,
+    "value": 746.25
+   },
+   {
+    "percentile": 0.0922492857,
+    "value": 749.0
+   },
+   {
+    "percentile": 0.09341176586666666,
+    "value": 751.75
+   },
+   {
+    "percentile": 0.09457424603333332,
+    "value": 754.5
+   },
+   {
+    "percentile": 0.0957367262,
+    "value": 757.25
+   },
+   {
+    "percentile": 0.09689920633333333,
+    "value": 760.0
+   },
+   {
+    "percentile": 0.0990433532,
+    "value": 762.75
+   },
+   {
+    "percentile": 0.10118749999999999,
+    "value": 765.5
+   },
+   {
+    "percentile": 0.1033316468,
+    "value": 768.25
+   },
+   {
+    "percentile": 0.10593735929999999,
+    "value": 771.0
+   },
+   {
+    "percentile": 0.10935081166666666,
+    "value": 773.75
+   },
+   {
+    "percentile": 0.11276426406666666,
+    "value": 776.5
+   },
+   {
+    "percentile": 0.11617771643333334,
+    "value": 779.25
+   },
+   {
+    "percentile": 0.11959116883333333,
+    "value": 782.0
+   },
+   {
+    "percentile": 0.1230046212,
+    "value": 784.75
+   },
+   {
+    "percentile": 0.12641807356666665,
+    "value": 787.5
+   },
+   {
+    "percentile": 0.12993934343333333,
+    "value": 790.25
+   },
+   {
+    "percentile": 0.13453878786666665,
+    "value": 793.0
+   },
+   {
+    "percentile": 0.1391382323,
+    "value": 795.75
+   },
+   {
+    "percentile": 0.14373767676666668,
+    "value": 798.5
+   },
+   {
+    "percentile": 0.1483371212,
+    "value": 801.25
+   },
+   {
+    "percentile": 0.15293656563333333,
+    "value": 804.0
+   },
+   {
+    "percentile": 0.15753601009999998,
+    "value": 806.75
+   },
+   {
+    "percentile": 0.16213545453333333,
+    "value": 809.5
+   },
+   {
+    "percentile": 0.16673489896666668,
+    "value": 812.25
+   },
+   {
+    "percentile": 0.17133434343333334,
+    "value": 815.0
+   },
+   {
+    "percentile": 0.1759337878666667,
+    "value": 817.75
+   },
+   {
+    "percentile": 0.18053323230000004,
+    "value": 820.5
+   },
+   {
+    "percentile": 0.18513267676666667,
+    "value": 823.25
+   },
+   {
+    "percentile": 0.19027333333333332,
+    "value": 826.0
+   },
+   {
+    "percentile": 0.1963611111,
+    "value": 828.75
+   },
+   {
+    "percentile": 0.2024488889,
+    "value": 831.5
+   },
+   {
+    "percentile": 0.20853666666666668,
+    "value": 834.25
+   },
+   {
+    "percentile": 0.2146244444333333,
+    "value": 837.0
+   },
+   {
+    "percentile": 0.2207122222333333,
+    "value": 839.75
+   },
+   {
+    "percentile": 0.2268,
+    "value": 842.5
+   },
+   {
+    "percentile": 0.23288777776666666,
+    "value": 845.25
+   },
+   {
+    "percentile": 0.2389755555666667,
+    "value": 848.0
+   },
+   {
+    "percentile": 0.24531033333333332,
+    "value": 850.75
+   },
+   {
+    "percentile": 0.2523037777666667,
+    "value": 853.5
+   },
+   {
+    "percentile": 0.25929722223333335,
+    "value": 856.25
+   },
+   {
+    "percentile": 0.2662906666666667,
+    "value": 859.0
+   },
+   {
+    "percentile": 0.2732841111,
+    "value": 861.75
+   },
+   {
+    "percentile": 0.2802775555666667,
+    "value": 864.5
+   },
+   {
+    "percentile": 0.287271,
+    "value": 867.25
+   },
+   {
+    "percentile": 0.2942644444333333,
+    "value": 870.0
+   },
+   {
+    "percentile": 0.3012578889,
+    "value": 872.75
+   },
+   {
+    "percentile": 0.3082513333333333,
+    "value": 875.5
+   },
+   {
+    "percentile": 0.31524477776666665,
+    "value": 878.25
+   },
+   {
+    "percentile": 0.3222382222333333,
+    "value": 881.0
+   },
+   {
+    "percentile": 0.32923166666666664,
+    "value": 883.75
+   },
+   {
+    "percentile": 0.33622511110000003,
+    "value": 886.5
+   },
+   {
+    "percentile": 0.3432185555666667,
+    "value": 889.25
+   },
+   {
+    "percentile": 0.35021199999999997,
+    "value": 892.0
+   },
+   {
+    "percentile": 0.3572054444333333,
+    "value": 894.75
+   },
+   {
+    "percentile": 0.3641988889,
+    "value": 897.5
+   },
+   {
+    "percentile": 0.37119233333333335,
+    "value": 900.25
+   },
+   {
+    "percentile": 0.3781857777666667,
+    "value": 903.0
+   },
+   {
+    "percentile": 0.3855908889,
+    "value": 905.75
+   },
+   {
+    "percentile": 0.3940937778,
+    "value": 908.5
+   },
+   {
+    "percentile": 0.4025966666333333,
+    "value": 911.25
+   },
+   {
+    "percentile": 0.4110995555666667,
+    "value": 914.0
+   },
+   {
+    "percentile": 0.41960244446666667,
+    "value": 916.75
+   },
+   {
+    "percentile": 0.4281053333,
+    "value": 919.5
+   },
+   {
+    "percentile": 0.43660822223333334,
+    "value": 922.25
+   },
+   {
+    "percentile": 0.4451111111333333,
+    "value": 925.0
+   },
+   {
+    "percentile": 0.45421777776666666,
+    "value": 927.75
+   },
+   {
+    "percentile": 0.4633244444333333,
+    "value": 930.5
+   },
+   {
+    "percentile": 0.4724311111333333,
+    "value": 933.25
+   },
+   {
+    "percentile": 0.4815377777666667,
+    "value": 936.0
+   },
+   {
+    "percentile": 0.4906444444333333,
+    "value": 938.75
+   },
+   {
+    "percentile": 0.4997511111333333,
+    "value": 941.5
+   },
+   {
+    "percentile": 0.5088577777666666,
+    "value": 944.25
+   },
+   {
+    "percentile": 0.5179644444333333,
+    "value": 947.0
+   },
+   {
+    "percentile": 0.5270711111333334,
+    "value": 949.75
+   },
+   {
+    "percentile": 0.5361777777666666,
+    "value": 952.5
+   },
+   {
+    "percentile": 0.5452844444333333,
+    "value": 955.25
+   },
+   {
+    "percentile": 0.5543911111333334,
+    "value": 958.0
+   },
+   {
+    "percentile": 0.5634977777666667,
+    "value": 960.75
+   },
+   {
+    "percentile": 0.5726044444333334,
+    "value": 963.5
+   },
+   {
+    "percentile": 0.5810936111,
+    "value": 966.25
+   },
+   {
+    "percentile": 0.5888417778,
+    "value": 969.0
+   },
+   {
+    "percentile": 0.5965899444333335,
+    "value": 971.75
+   },
+   {
+    "percentile": 0.6043381111,
+    "value": 974.5
+   },
+   {
+    "percentile": 0.6120862778,
+    "value": 977.25
+   },
+   {
+    "percentile": 0.6198344444333334,
+    "value": 980.0
+   },
+   {
+    "percentile": 0.6275826110999999,
+    "value": 982.75
+   },
+   {
+    "percentile": 0.6351935555666667,
+    "value": 985.5
+   },
+   {
+    "percentile": 0.642187,
+    "value": 988.25
+   },
+   {
+    "percentile": 0.6491804444333332,
+    "value": 991.0
+   },
+   {
+    "percentile": 0.6561738889000001,
+    "value": 993.75
+   },
+   {
+    "percentile": 0.6631673333333333,
+    "value": 996.5
+   },
+   {
+    "percentile": 0.6701607777666666,
+    "value": 999.25
+   },
+   {
+    "percentile": 0.6771542222333334,
+    "value": 1002.0
+   },
+   {
+    "percentile": 0.6841476666666667,
+    "value": 1004.75
+   },
+   {
+    "percentile": 0.6911411111,
+    "value": 1007.5
+   },
+   {
+    "percentile": 0.6981345555666666,
+    "value": 1010.25
+   },
+   {
+    "percentile": 0.7051280000000001,
+    "value": 1013.0
+   },
+   {
+    "percentile": 0.7121214444333334,
+    "value": 1015.75
+   },
+   {
+    "percentile": 0.7191148889,
+    "value": 1018.5
+   },
+   {
+    "percentile": 0.7261083333333334,
+    "value": 1021.25
+   },
+   {
+    "percentile": 0.7331017777666666,
+    "value": 1024.0
+   },
+   {
+    "percentile": 0.7400952222333333,
+    "value": 1026.75
+   },
+   {
+    "percentile": 0.7470886666666666,
+    "value": 1029.5
+   },
+   {
+    "percentile": 0.7540821110999999,
+    "value": 1032.25
+   },
+   {
+    "percentile": 0.7610755555666667,
+    "value": 1035.0
+   },
+   {
+    "percentile": 0.768069,
+    "value": 1037.75
+   },
+   {
+    "percentile": 0.7748766666666667,
+    "value": 1040.5
+   },
+   {
+    "percentile": 0.7808483333333333,
+    "value": 1043.25
+   },
+   {
+    "percentile": 0.7865033333333332,
+    "value": 1046.0
+   },
+   {
+    "percentile": 0.7916041666666667,
+    "value": 1048.75
+   },
+   {
+    "percentile": 0.7967049999999999,
+    "value": 1051.5
+   },
+   {
+    "percentile": 0.8018058333333333,
+    "value": 1054.25
+   },
+   {
+    "percentile": 0.8069066666666668,
+    "value": 1057.0
+   },
+   {
+    "percentile": 0.8120075,
+    "value": 1059.75
+   },
+   {
+    "percentile": 0.8171083333333332,
+    "value": 1062.5
+   },
+   {
+    "percentile": 0.82213,
+    "value": 1065.25
+   },
+   {
+    "percentile": 0.8263600000000001,
+    "value": 1068.0
+   },
+   {
+    "percentile": 0.8305899999999999,
+    "value": 1070.75
+   },
+   {
+    "percentile": 0.83482,
+    "value": 1073.5
+   },
+   {
+    "percentile": 0.83905,
+    "value": 1076.25
+   },
+   {
+    "percentile": 0.84328,
+    "value": 1079.0
+   },
+   {
+    "percentile": 0.8475100000000001,
+    "value": 1081.75
+   },
+   {
+    "percentile": 0.85174,
+    "value": 1084.5
+   },
+   {
+    "percentile": 0.85597,
+    "value": 1087.25
+   },
+   {
+    "percentile": 0.8602,
+    "value": 1090.0
+   },
+   {
+    "percentile": 0.86443,
+    "value": 1092.75
+   },
+   {
+    "percentile": 0.8686600000000001,
+    "value": 1095.5
+   },
+   {
+    "percentile": 0.8728899999999999,
+    "value": 1098.25
+   },
+   {
+    "percentile": 0.87712,
+    "value": 1101.0
+   },
+   {
+    "percentile": 0.88135,
+    "value": 1103.75
+   },
+   {
+    "percentile": 0.88508,
+    "value": 1106.5
+   },
+   {
+    "percentile": 0.8883933333333333,
+    "value": 1109.25
+   },
+   {
+    "percentile": 0.8910592592666667,
+    "value": 1112.0
+   },
+   {
+    "percentile": 0.8934824074,
+    "value": 1114.75
+   },
+   {
+    "percentile": 0.8959055555666667,
+    "value": 1117.5
+   },
+   {
+    "percentile": 0.8983287037,
+    "value": 1120.25
+   },
+   {
+    "percentile": 0.9007518518666666,
+    "value": 1123.0
+   },
+   {
+    "percentile": 0.9031750000000001,
+    "value": 1125.75
+   },
+   {
+    "percentile": 0.9055981481333334,
+    "value": 1128.5
+   },
+   {
+    "percentile": 0.9076820106,
+    "value": 1131.25
+   },
+   {
+    "percentile": 0.9093587301333333,
+    "value": 1134.0
+   },
+   {
+    "percentile": 0.9110354497333333,
+    "value": 1136.75
+   },
+   {
+    "percentile": 0.9127121692999999,
+    "value": 1139.5
+   },
+   {
+    "percentile": 0.9143888889,
+    "value": 1142.25
+   },
+   {
+    "percentile": 0.9160656084666666,
+    "value": 1145.0
+   },
+   {
+    "percentile": 0.9177423280666667,
+    "value": 1147.75
+   },
+   {
+    "percentile": 0.9194190476333333,
+    "value": 1150.5
+   },
+   {
+    "percentile": 0.9210957671666667,
+    "value": 1153.25
+   },
+   {
+    "percentile": 0.9227724867666666,
+    "value": 1156.0
+   },
+   {
+    "percentile": 0.9244492063333333,
+    "value": 1158.75
+   },
+   {
+    "percentile": 0.9261259259333334,
+    "value": 1161.5
+   },
+   {
+    "percentile": 0.9278026454999999,
+    "value": 1164.25
+   },
+   {
+    "percentile": 0.9294793651000001,
+    "value": 1167.0
+   },
+   {
+    "percentile": 0.9311560846666667,
+    "value": 1169.75
+   },
+   {
+    "percentile": 0.9328328042333333,
+    "value": 1172.5
+   },
+   {
+    "percentile": 0.9345095238000001,
+    "value": 1175.25
+   },
+   {
+    "percentile": 0.9361862433666667,
+    "value": 1178.0
+   },
+   {
+    "percentile": 0.9378629629666667,
+    "value": 1180.75
+   },
+   {
+    "percentile": 0.9395396825333333,
+    "value": 1183.5
+   },
+   {
+    "percentile": 0.9412164021333335,
+    "value": 1186.25
+   },
+   {
+    "percentile": 0.9428931217,
+    "value": 1189.0
+   },
+   {
+    "percentile": 0.9445698412666667,
+    "value": 1191.75
+   },
+   {
+    "percentile": 0.9462465608333334,
+    "value": 1194.5
+   },
+   {
+    "percentile": 0.9479232804333333,
+    "value": 1197.25
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": 1200.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 650.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 1200.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.051994,
+  0.053192,
+  0.054391,
+  0.055589,
+  0.056788,
+  0.057986,
+  0.059185,
+  0.060383,
+  0.061582,
+  0.062781,
+  0.063979,
+  0.065178,
+  0.066376,
+  0.067575,
+  0.068773,
+  0.069972,
+  0.07117,
+  0.072369,
+  0.073567,
+  0.074766,
+  0.075964,
+  0.077163,
+  0.078361,
+  0.07956,
+  0.080758,
+  0.081957,
+  0.083156,
+  0.084354,
+  0.085553,
+  0.086751,
+  0.08795,
+  0.089148,
+  0.090347,
+  0.091545,
+  0.092744,
+  0.093942,
+  0.095141,
+  0.096339,
+  0.097538,
+  0.098736,
+  0.100905,
+  0.103073,
+  0.105242,
+  0.107866,
+  0.111289,
+  0.114711,
+  0.118134,
+  0.121556,
+  0.124979,
+  0.128401,
+  0.13193,
+  0.136524,
+  0.141119,
+  0.145713,
+  0.150307,
+  0.154901,
+  0.159496,
+  0.16409,
+  0.168684,
+  0.173278,
+  0.177873,
+  0.182467,
+  0.187061,
+  0.19219,
+  0.198255,
+  0.20432,
+  0.210384,
+  0.216449,
+  0.222514,
+  0.228578,
+  0.234643,
+  0.240708,
+  0.247017,
+  0.253976,
+  0.260936,
+  0.267895,
+  0.274855,
+  0.281814,
+  0.288774,
+  0.295733,
+  0.302693,
+  0.309652,
+  0.316612,
+  0.323571,
+  0.330531,
+  0.33749,
+  0.34445,
+  0.351409,
+  0.358369,
+  0.365329,
+  0.372288,
+  0.379248,
+  0.386614,
+  0.395065,
+  0.403516,
+  0.411966,
+  0.420417,
+  0.428868,
+  0.437319,
+  0.44577,
+  0.454817,
+  0.463865,
+  0.472912,
+  0.481959,
+  0.491007,
+  0.500054,
+  0.509101,
+  0.518149,
+  0.527196,
+  0.536244,
+  0.545291,
+  0.554338,
+  0.563386,
+  0.572433,
+  0.58087,
+  0.588576,
+  0.596281,
+  0.603986,
+  0.611691,
+  0.619396,
+  0.627102,
+  0.634671,
+  0.641631,
+  0.64859,
+  0.65555,
+  0.662509,
+  0.669469,
+  0.676428,
+  0.683388,
+  0.690347,
+  0.697307,
+  0.704266,
+  0.711226,
+  0.718186,
+  0.725145,
+  0.732105,
+  0.739064,
+  0.746024,
+  0.752983,
+  0.759943,
+  0.766902,
+  0.773678,
+  0.779628,
+  0.785265,
+  0.790355,
+  0.795445,
+  0.800534,
+  0.805624,
+  0.810713,
+  0.815803,
+  0.820814,
+  0.825044,
+  0.829273,
+  0.833502,
+  0.837731,
+  0.841961,
+  0.84619,
+  0.850419,
+  0.854648,
+  0.858878,
+  0.863107,
+  0.867336,
+  0.871565,
+  0.875795,
+  0.880024,
+  0.883759,
+  0.887083,
+  0.889767,
+  0.892211,
+  0.894655,
+  0.897099,
+  0.899543,
+  0.901987,
+  0.904431,
+  0.90654,
+  0.908246,
+  0.909953,
+  0.91166,
+  0.913366,
+  0.915073,
+  0.916779,
+  0.918486,
+  0.920193,
+  0.921899,
+  0.923606,
+  0.925312,
+  0.927019,
+  0.928726,
+  0.930432,
+  0.932139,
+  0.933845,
+  0.935552,
+  0.937259,
+  0.938965,
+  0.940672,
+  0.942378,
+  0.944085,
+  0.945792,
+  0.947498,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47115,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.051582,
+    0.052764,
+    0.053946,
+    0.055128,
+    0.05631,
+    0.057493,
+    0.058675,
+    0.059857,
+    0.061039,
+    0.062221,
+    0.063403,
+    0.064585,
+    0.065767,
+    0.066949,
+    0.068131,
+    0.069313,
+    0.070495,
+    0.071678,
+    0.07286,
+    0.074042,
+    0.075224,
+    0.076406,
+    0.077588,
+    0.07877,
+    0.079952,
+    0.081134,
+    0.082316,
+    0.083498,
+    0.08468,
+    0.085862,
+    0.087045,
+    0.088227,
+    0.089409,
+    0.090591,
+    0.091773,
+    0.092955,
+    0.094137,
+    0.095319,
+    0.096501,
+    0.097683,
+    0.098865,
+    0.100047,
+    0.10123,
+    0.103796,
+    0.108786,
+    0.113776,
+    0.118766,
+    0.123756,
+    0.128746,
+    0.133736,
+    0.138726,
+    0.143716,
+    0.148706,
+    0.153696,
+    0.158686,
+    0.163676,
+    0.168666,
+    0.173656,
+    0.178646,
+    0.183636,
+    0.188626,
+    0.193616,
+    0.198606,
+    0.20427,
+    0.211113,
+    0.217955,
+    0.224798,
+    0.23164,
+    0.238482,
+    0.245325,
+    0.252167,
+    0.25901,
+    0.265852,
+    0.272695,
+    0.279537,
+    0.28638,
+    0.293222,
+    0.300065,
+    0.306907,
+    0.31375,
+    0.320593,
+    0.327435,
+    0.334278,
+    0.34112,
+    0.347963,
+    0.354805,
+    0.361648,
+    0.36849,
+    0.375333,
+    0.382175,
+    0.389018,
+    0.39586,
+    0.40332,
+    0.412427,
+    0.421533,
+    0.43064,
+    0.439747,
+    0.448853,
+    0.45796,
+    0.467067,
+    0.476173,
+    0.48528,
+    0.494387,
+    0.503493,
+    0.5126,
+    0.521707,
+    0.530813,
+    0.53992,
+    0.549027,
+    0.558133,
+    0.56724,
+    0.576347,
+    0.585453,
+    0.59456,
+    0.602843,
+    0.610139,
+    0.617434,
+    0.624729,
+    0.632025,
+    0.63932,
+    0.646615,
+    0.653911,
+    0.661206,
+    0.668501,
+    0.675797,
+    0.683092,
+    0.690387,
+    0.697683,
+    0.704978,
+    0.712273,
+    0.719569,
+    0.726864,
+    0.734159,
+    0.741455,
+    0.74875,
+    0.756045,
+    0.763341,
+    0.770636,
+    0.777931,
+    0.785227,
+    0.792522,
+    0.79926,
+    0.80349,
+    0.80772,
+    0.81195,
+    0.81618,
+    0.82041,
+    0.82464,
+    0.82887,
+    0.8331,
+    0.83733,
+    0.84156,
+    0.84579,
+    0.85002,
+    0.85425,
+    0.85848,
+    0.86271,
+    0.86694,
+    0.87117,
+    0.8754,
+    0.87963,
+    0.88386,
+    0.88809,
+    0.89232,
+    0.89655,
+    0.89928,
+    0.90076,
+    0.90224,
+    0.90372,
+    0.9052,
+    0.90668,
+    0.90816,
+    0.90964,
+    0.91112,
+    0.9126,
+    0.91408,
+    0.91556,
+    0.91704,
+    0.91852,
+    0.92,
+    0.92148,
+    0.92296,
+    0.92444,
+    0.92592,
+    0.9274,
+    0.92888,
+    0.93036,
+    0.93184,
+    0.93332,
+    0.9348,
+    0.93628,
+    0.93776,
+    0.93924,
+    0.94072,
+    0.9422,
+    0.94368,
+    0.94516,
+    0.94664,
+    0.94812,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 770.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 825.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 905.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 965.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 1040.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 1105.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 650.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1200.0,
+    "zero_point": null
+   },
+   "question_id": 47115,
+   "reasoning": "(a) The outcome is known on 11 December 2026, which is about 10 days (7 trading days) after today, 1 December.\n\n(b) If nothing changed, the close would be about 985 bps, the 30 Nov close reported by outlets other than Rava. Rava's own figure may differ by a few points.\n\n(c) The recent trend has been mixed. The spread fell from the 1,134 peak on 25 Nov to 960 on 27 Nov, then bounced to about 985 on 30 Nov. Over November as a whole it rose sharply. Extrapolating the post-peak decline gives 850\u2013950. Extrapolating the November widening gives 1,050 or more.\n\n(d) Experts and markets give a range. Lazzati sees a return to 1,100\u20131,200 if pressure builds. Mills Capital says a trend change needs a sustained move below 780\u2013790. An IMF Board approval, with about US$900m, and Caputo's backstop for the January maturities are modest positives. Risk-off conditions, the technical recession, and above-consensus inflation are negatives. Spreads after a spike like this often mean-revert partially, but the process is noisy. Daily volatility is about 3%, so over 7 days the standard deviation is about 8\u201310%, or roughly 90 bps. Adding regime uncertainty makes it wider. I put the median slightly below the current level, at about 940.\n\n(e) Low scenario: the IMF Board approves the review, the China swap is confirmed as a backstop for January, and global risk appetite returns. The spread compresses to 750\u2013800.\n\n(f) High scenario: global risk-off deepens, doubts grow about the January refinancing, and the IMF vote is delayed or turns contentious. The spread retests 1,100\u20131,250.\n\nPercentile 10: 770\nPercentile 20: 825\nPercentile 40: 905\nPercentile 60: 965\nPercentile 80: 1040\nPercentile 90: 1105",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051685,
+    0.05297,
+    0.054255,
+    0.05554,
+    0.056825,
+    0.05811,
+    0.059395,
+    0.06068,
+    0.061965,
+    0.06325,
+    0.064535,
+    0.06582,
+    0.067105,
+    0.06839,
+    0.069675,
+    0.07096,
+    0.072245,
+    0.07353,
+    0.074815,
+    0.0761,
+    0.077385,
+    0.07867,
+    0.079955,
+    0.08124,
+    0.082525,
+    0.08381,
+    0.085095,
+    0.08638,
+    0.087665,
+    0.08895,
+    0.090235,
+    0.09152,
+    0.092805,
+    0.09409,
+    0.095375,
+    0.09666,
+    0.097945,
+    0.09923,
+    0.100515,
+    0.1018,
+    0.10603,
+    0.11026,
+    0.11449,
+    0.11872,
+    0.12295,
+    0.12718,
+    0.13141,
+    0.13564,
+    0.13987,
+    0.1441,
+    0.14833,
+    0.15256,
+    0.15679,
+    0.16102,
+    0.16525,
+    0.16948,
+    0.17371,
+    0.17794,
+    0.18217,
+    0.1864,
+    0.19063,
+    0.19486,
+    0.19909,
+    0.20427,
+    0.211113,
+    0.217955,
+    0.224798,
+    0.23164,
+    0.238482,
+    0.245325,
+    0.252167,
+    0.25901,
+    0.265852,
+    0.272695,
+    0.279537,
+    0.28638,
+    0.293222,
+    0.300065,
+    0.306907,
+    0.31375,
+    0.320593,
+    0.327435,
+    0.334278,
+    0.34112,
+    0.347963,
+    0.354805,
+    0.361648,
+    0.36849,
+    0.375333,
+    0.382175,
+    0.389018,
+    0.39586,
+    0.40332,
+    0.412427,
+    0.421533,
+    0.43064,
+    0.439747,
+    0.448853,
+    0.45796,
+    0.467067,
+    0.476173,
+    0.48528,
+    0.494387,
+    0.503493,
+    0.5126,
+    0.521707,
+    0.530813,
+    0.53992,
+    0.549027,
+    0.558133,
+    0.56724,
+    0.576347,
+    0.585453,
+    0.59456,
+    0.602638,
+    0.60948,
+    0.616322,
+    0.623165,
+    0.630008,
+    0.63685,
+    0.643693,
+    0.650535,
+    0.657377,
+    0.66422,
+    0.671063,
+    0.677905,
+    0.684747,
+    0.69159,
+    0.698433,
+    0.705275,
+    0.712117,
+    0.71896,
+    0.725803,
+    0.732645,
+    0.739487,
+    0.74633,
+    0.753173,
+    0.760015,
+    0.766857,
+    0.7737,
+    0.780543,
+    0.787385,
+    0.794227,
+    0.80012,
+    0.80435,
+    0.80858,
+    0.81281,
+    0.81704,
+    0.82127,
+    0.8255,
+    0.82973,
+    0.83396,
+    0.83819,
+    0.84242,
+    0.84665,
+    0.85088,
+    0.85511,
+    0.85934,
+    0.86357,
+    0.8678,
+    0.87203,
+    0.87626,
+    0.88049,
+    0.88472,
+    0.88895,
+    0.89318,
+    0.89741,
+    0.899698,
+    0.901257,
+    0.902817,
+    0.904376,
+    0.905936,
+    0.907495,
+    0.909054,
+    0.910614,
+    0.912173,
+    0.913733,
+    0.915292,
+    0.916852,
+    0.918411,
+    0.919971,
+    0.92153,
+    0.923089,
+    0.924649,
+    0.926208,
+    0.927768,
+    0.929327,
+    0.930887,
+    0.932446,
+    0.934006,
+    0.935565,
+    0.937124,
+    0.938684,
+    0.940243,
+    0.941803,
+    0.943362,
+    0.944922,
+    0.946481,
+    0.948041,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 760.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 825.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 905.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 965.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 1045.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 1110.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 650.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1200.0,
+    "zero_point": null
+   },
+   "question_id": 47115,
+   "reasoning": "(a) About 10 days remain (today is 1 Dec, the outcome is known on 11 Dec), which is roughly 8 trading sessions after 1 Dec.\n\n(b) If nothing changed, the close would be near the 30 Nov level of about 985 (press reports). Rava's own figure may differ by a few points. The question text said the intraday level was around 904 on 30 Nov, while the research assistant reports a close of 985. These conflict, so there is real uncertainty about the starting level, probably 900\u2013990.\n\n(c) If the trend continued, it is mixed. The spread rose in November from 787 to about 985, but it has fallen from the 1,134 peak. A continued rise would reach 1,050\u20131,150, while mean reversion after the IMF approval would bring it to 850\u2013900.\n\n(d) Analysts such as Lazzati see 1,100\u20131,200 if pressure on the January maturities intensifies. Mills Capital says a trend change needs a move below 780\u2013790. The IMF disbursement and the China swap backstop are supportive. Markets are volatile, with daily moves of 2\u201310%.\n\n(e) Low scenario: the IMF board approves, Caputo announces a January refinancing or repo, and global risk-on follows. The spread compresses to 750\u2013800.\n\n(f) High scenario: global risk-off continues, the IMF vote is delayed, and doubts about the January payments and the recession grow. The spread goes above 1,150\u20131,250.\n\nVolatility over 8 sessions is roughly 12\u201315%, which is about 120\u2013150 bp. I set the median slightly below the current level, around 950, because of some mean reversion and the positive catalysts, but keep wide tails.\n\nPercentile 10: 760\nPercentile 20: 825\nPercentile 40: 905\nPercentile 60: 965\nPercentile 80: 1045\nPercentile 90: 1110",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052048,
+    0.053696,
+    0.055345,
+    0.056993,
+    0.058641,
+    0.060289,
+    0.061938,
+    0.063586,
+    0.065234,
+    0.066882,
+    0.068531,
+    0.070179,
+    0.071827,
+    0.073475,
+    0.075124,
+    0.076772,
+    0.07842,
+    0.080068,
+    0.081716,
+    0.083365,
+    0.085013,
+    0.086661,
+    0.088309,
+    0.089958,
+    0.091606,
+    0.093254,
+    0.094902,
+    0.096551,
+    0.098199,
+    0.099847,
+    0.101799,
+    0.106789,
+    0.111779,
+    0.116769,
+    0.121759,
+    0.126749,
+    0.131739,
+    0.136729,
+    0.141719,
+    0.146709,
+    0.151699,
+    0.156689,
+    0.161679,
+    0.166669,
+    0.171659,
+    0.176649,
+    0.181639,
+    0.186629,
+    0.191619,
+    0.196609,
+    0.201659,
+    0.207311,
+    0.212963,
+    0.218615,
+    0.224268,
+    0.22992,
+    0.235572,
+    0.241224,
+    0.246876,
+    0.252528,
+    0.25818,
+    0.263832,
+    0.269484,
+    0.275136,
+    0.280788,
+    0.28644,
+    0.292092,
+    0.297744,
+    0.303396,
+    0.309048,
+    0.314701,
+    0.320353,
+    0.326005,
+    0.331657,
+    0.337309,
+    0.342961,
+    0.348613,
+    0.354265,
+    0.359917,
+    0.365569,
+    0.371221,
+    0.376873,
+    0.382525,
+    0.388177,
+    0.393829,
+    0.399481,
+    0.407607,
+    0.416283,
+    0.424958,
+    0.433633,
+    0.442309,
+    0.450984,
+    0.45966,
+    0.468335,
+    0.47701,
+    0.485686,
+    0.494361,
+    0.503037,
+    0.511712,
+    0.520387,
+    0.529063,
+    0.537738,
+    0.546413,
+    0.555089,
+    0.563764,
+    0.57244,
+    0.581115,
+    0.58979,
+    0.598466,
+    0.605475,
+    0.612317,
+    0.61916,
+    0.626003,
+    0.632845,
+    0.639687,
+    0.64653,
+    0.653373,
+    0.660215,
+    0.667057,
+    0.6739,
+    0.680743,
+    0.687585,
+    0.694427,
+    0.70127,
+    0.708113,
+    0.714955,
+    0.721797,
+    0.72864,
+    0.735483,
+    0.742325,
+    0.749167,
+    0.75601,
+    0.762853,
+    0.769695,
+    0.776537,
+    0.78338,
+    0.790223,
+    0.797065,
+    0.801526,
+    0.805457,
+    0.809389,
+    0.81332,
+    0.817251,
+    0.821183,
+    0.825114,
+    0.829046,
+    0.832977,
+    0.836909,
+    0.84084,
+    0.844771,
+    0.848703,
+    0.852634,
+    0.856566,
+    0.860497,
+    0.864429,
+    0.86836,
+    0.872291,
+    0.876223,
+    0.880154,
+    0.884086,
+    0.888017,
+    0.891949,
+    0.89588,
+    0.898894,
+    0.900303,
+    0.901711,
+    0.903119,
+    0.904528,
+    0.905937,
+    0.907345,
+    0.908753,
+    0.910162,
+    0.91157,
+    0.912979,
+    0.914388,
+    0.915796,
+    0.917204,
+    0.918613,
+    0.920022,
+    0.92143,
+    0.922839,
+    0.924247,
+    0.925655,
+    0.927064,
+    0.928473,
+    0.929881,
+    0.931289,
+    0.932698,
+    0.934106,
+    0.935515,
+    0.936924,
+    0.938332,
+    0.93974,
+    0.941149,
+    0.942558,
+    0.943966,
+    0.945375,
+    0.946783,
+    0.948191,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 735.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 790.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 887.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 950.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 1030.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 1100.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 650.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1200.0,
+    "zero_point": null
+   },
+   "question_id": 47115,
+   "reasoning": "(a) About 10 days remain, or roughly 8 trading days from 1 December to 11 December 2026.\n\n(b) If nothing changed, the close would be near the 30 November level. Press reports put that at 985 to 993, though Rava's own figure is unverified and could be a bit lower, around 960 to 985.\n\n(c) If the trend continued, the picture is mixed. The spread rose through November, then retraced from its 1,134 peak. A continued rise would put it at 1,050 to 1,150. Mean reversion after a spike, helped by an IMF board approval and a plan for the January payments, would put it at 800 to 900.\n\n(d) Analysts such as Lazzati see 1,100 to 1,200 if pressure persists. Mills Capital says a trend change needs a move below 780 to 790. The market is pricing worry about the January maturities. The IMF disbursement and the China swap backstop are positives, and a financing announcement could compress the spread sharply. Volatility is very high, with daily moves of 2 to 10%. Over 8 trading days the standard deviation is perhaps 12 to 15%, or about 120 to 150 bp.\n\n(e) Low scenario: the IMF board approves the review, Caputo announces a clean refinancing of the January maturities (a repo or a bank guarantee), and global risk-on returns. The spread drops to 700 to 750.\n\n(f) High scenario: renewed global risk-off, doubts about the January payment, a political or inflation shock, or a delayed IMF vote. The spread goes above 1,150 to 1,250.\n\nI center the median near 950, slightly below the last print, because spikes tend to retrace and the IMF and refinancing news are likely positives. I keep the tails wide.\n\n\"\nPercentile 10: 735\nPercentile 20: 790\nPercentile 40: 887\nPercentile 60: 950\nPercentile 80: 1030\nPercentile 90: 1100\n\"",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05142,
+    0.052441,
+    0.053461,
+    0.054481,
+    0.055502,
+    0.056522,
+    0.057543,
+    0.058563,
+    0.059583,
+    0.060604,
+    0.061624,
+    0.062644,
+    0.063665,
+    0.064685,
+    0.065705,
+    0.066726,
+    0.067746,
+    0.068766,
+    0.069787,
+    0.070807,
+    0.071828,
+    0.072848,
+    0.073868,
+    0.074889,
+    0.075909,
+    0.076929,
+    0.07795,
+    0.07897,
+    0.07999,
+    0.081011,
+    0.082031,
+    0.083051,
+    0.084072,
+    0.085092,
+    0.086112,
+    0.087133,
+    0.088153,
+    0.089174,
+    0.090194,
+    0.091214,
+    0.092235,
+    0.093255,
+    0.094275,
+    0.095296,
+    0.096316,
+    0.097336,
+    0.098357,
+    0.099377,
+    0.100398,
+    0.101418,
+    0.102762,
+    0.10734,
+    0.111918,
+    0.116497,
+    0.121075,
+    0.125653,
+    0.130232,
+    0.13481,
+    0.139388,
+    0.143967,
+    0.148545,
+    0.153123,
+    0.157702,
+    0.16228,
+    0.166858,
+    0.171437,
+    0.176015,
+    0.180593,
+    0.185172,
+    0.18975,
+    0.194328,
+    0.198907,
+    0.204226,
+    0.211521,
+    0.218817,
+    0.226112,
+    0.233407,
+    0.240703,
+    0.247998,
+    0.255293,
+    0.262589,
+    0.269884,
+    0.277179,
+    0.284475,
+    0.29177,
+    0.299065,
+    0.306361,
+    0.313656,
+    0.320951,
+    0.328247,
+    0.335542,
+    0.342837,
+    0.350133,
+    0.357428,
+    0.364723,
+    0.372019,
+    0.379314,
+    0.386609,
+    0.393905,
+    0.4012,
+    0.410307,
+    0.419413,
+    0.42852,
+    0.437627,
+    0.446733,
+    0.45584,
+    0.464947,
+    0.474053,
+    0.48316,
+    0.492267,
+    0.501373,
+    0.51048,
+    0.519587,
+    0.528693,
+    0.5378,
+    0.546907,
+    0.556013,
+    0.56512,
+    0.574227,
+    0.583333,
+    0.59244,
+    0.601135,
+    0.607977,
+    0.61482,
+    0.621663,
+    0.628505,
+    0.635347,
+    0.64219,
+    0.649033,
+    0.655875,
+    0.662717,
+    0.66956,
+    0.676403,
+    0.683245,
+    0.690087,
+    0.69693,
+    0.703773,
+    0.710615,
+    0.717457,
+    0.7243,
+    0.731143,
+    0.737985,
+    0.744827,
+    0.75167,
+    0.758513,
+    0.765355,
+    0.772197,
+    0.77904,
+    0.785883,
+    0.792725,
+    0.79933,
+    0.80356,
+    0.80779,
+    0.81202,
+    0.81625,
+    0.82048,
+    0.82471,
+    0.82894,
+    0.83317,
+    0.8374,
+    0.84163,
+    0.84586,
+    0.85009,
+    0.85432,
+    0.85855,
+    0.86278,
+    0.86701,
+    0.87124,
+    0.87547,
+    0.8797,
+    0.88393,
+    0.88816,
+    0.89239,
+    0.89662,
+    0.899832,
+    0.901823,
+    0.903814,
+    0.905804,
+    0.907795,
+    0.909786,
+    0.911776,
+    0.913767,
+    0.915758,
+    0.917749,
+    0.919739,
+    0.92173,
+    0.923721,
+    0.925711,
+    0.927702,
+    0.929693,
+    0.931684,
+    0.933674,
+    0.935665,
+    0.937656,
+    0.939646,
+    0.941637,
+    0.943628,
+    0.945619,
+    0.947609,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 790.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 850.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 925.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 985.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 1065.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 1130.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 650.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1200.0,
+    "zero_point": null
+   },
+   "question_id": 47115,
+   "reasoning": "(a) **Time left:** The outcome is known at the 11 December 2026 close, read on 12 December. That is about 10 days, or roughly 7\u20138 BYMA sessions from today (1 December).\n\n(b) **Outcome if nothing changed:** About 985 bp. This is the 30 Nov close reported by several outlets, but Rava's own close for that day is unverified and could differ by about \u00b110.\n\n(c) **Outcome if the current trend continued:** Two trends point in opposite directions, so this does not give a single number.\n- The month-long trend is widening: +200 bp in November, which would imply 1,050\u20131,100+.\n- The very short-term pattern is a pullback from the 1,094\u20131,134 peak toward roughly 900\u20131,000, with choppy two-way moves (\u2212121 on 27 Nov, +25 on 30 Nov).\n\n(d) **Expectations of experts and markets:**\n- Analysts see risk of a return to 1,100\u20131,200 if doubts about the January maturities and external pressure persist.\n- A trend reversal would need sustained compression below about 780\u2013790.\n- IMF Board approval of the third review (about US$900m) and the China swap backstop for the January Bonares are the likely positive catalysts in early December.\n- The Fed decision and global risk appetite are the external swing factors.\n\n(e) **Low-outcome scenario:** The IMF Board approves the review quickly, and Caputo announces a credible January refinancing (repo or swap). Global risk-on lifts emerging-market debt, and the spread compresses toward about 750\u2013800.\n\n(f) **High-outcome scenario:** The IMF Board is delayed or pushes for harsher conditions, and the global risk-off move resumes. Recession data plus inflation surprises trigger a sell-off, sending the spread to new highs at or above about 1,150\u20131,250.\n\n**How I set the distribution:** Recent daily volatility is about 3\u20135%, so over 8 sessions a log standard deviation of about 11\u201313% is plausible. I centre the median slightly below the current 985, at about 960, to reflect mild mean reversion and the likely IMF approval. I keep the tails wide to allow for unknown shocks in either direction.\n\nPercentile 10: 790\nPercentile 20: 850\nPercentile 40: 925\nPercentile 60: 985\nPercentile 80: 1065\nPercentile 90: 1130",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Argentina riesgo pa\u00eds on Rava, closing value for 11 Dec 2026**\n\n**Caveat on the source:** I could not open Rava's pages, so I have no Rava-specific figures. Everything below comes from press reports, which may differ from Rava's closes.\n\n**Current state (latest data, as of 1 Dec 2026)**\n- Monday 30 Nov close: the spread closed at 985 basis points, an increase of 25 units (+2.60%) from Friday's close of 960, according to Beloud.\n- Conflicting figure: Diario Panorama reports that the JP Morgan indicator closed at 993 and that November as a whole accumulated an increase of 25.2%. \u00c1mbito puts the monthly rise at 198 basis points, equivalent to a rise of 25%. The 985 and 993 figures are about 8 points apart, so one may be a different time-of-day or data-source print. I could not resolve this. Rava's own 30 Nov close is unverified.\n- Intraday on 30 Nov, one outlet had the spread around 971 basis points, so intraday prints ran lower than the close.\n- Recent peak: the JP Morgan indicator rose 39 units to 1,071 basis points in the week of about 20 Nov, and a later report says it exceeded 1,100 basis points on a Wednesday, though it fell back within the same session. The exact date of that Wednesday is not clear from the search results.\n- Longer trend: in July the spread reached 402 basis points, its lowest level in eight years. It then rose to above 1,000 by around 20 Nov, the highest level in 13 months.\n\n**Scheduled or known events before 11 Dec**\n- IMF: a technical agreement on the third review was reached, and the Fund said the review would go to its Board in early December. Press reports said the disbursement (roughly US$900 million) would arrive in December. I did not confirm the Board date.\n- Fed: analysts flagged Federal Reserve decisions as a December focus. I did not find the exact meeting date.\n- Argentine bond payments: the large Globales and Bonares maturities (about US$4.5 billion, per one estimate) fall in January 2027, after the question closes. Analysts say the market's worry about that payment is a driver.\n- Public holiday: 8 Dec 2026 (Inmaculada Concepci\u00f3n) is a Tuesday, from general calendar knowledge, not a search result. 11 Dec is a Friday, so a normal BYMA session is expected, but I did not confirm this. If there is no session, the fallback rule applies.\n\n**Base rate and volatility**\n- Daily moves of 2\u20133% are common in the recent sample: the 30 Nov move was +2.6%, and one day in the week of 20 Nov saw bonds fall about 3%.\n- The spread moved roughly +200 bps in one month (November), and about +600 bps from July to late November.\n- Analyst scenarios: Lazzati saw the spread returning to 1,100\u20131,200 points if external pressure and doubts about January maturities intensified. Mills Capital said a trend change would require sustained compression below the 780\u2013790 basis point zone.\n- I found no historical study of how often the spread moves this much over 11 trading days. The rough recent picture is a range of about 950\u20131,100 over November.\n\n**How it resolves if nothing changes**\n- The question resolves to Rava's \"Cierre\" for 11/12/2026. If Rava shows no close that day, the 10/12/2026 close governs. If neither date has a close, the question is annulled.\n- The last confirmed close I found is 985 (30 Nov, per press). The 993 figure from another outlet is the main alternative. The status-quo anchor is therefore about 985\u2013993, but I have not checked Rava's own close, and the window is about 7 trading days after 30 Nov.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Anchor and source check**\n- Rava's page was not retrieved, so every figure below comes from other outlets. Datoshoy's series puts 30 Nov at 985 pts, +2.6%, which matches the Beloud and Cadena 3 reports of 985 against Friday's 960. That supports 985 as the best-sourced close, not Rava's own.\n- The 993 figure from the first rundown does not appear in any result I saw, so I would drop it as a live alternative.\n- \u00c1mbito's historical table has different dates from Datoshoy for late November (for example, \u00c1mbito lists 1,067 on 25 Nov). Date alignment across outlets is unreliable.\n\n**Base rate (recent sample only)**\n- Daily moves are large. Datoshoy lists +14.9% on 20 Nov and -10% on 27 Nov, but other outlets give different magnitudes for the same days, so treat these as approximate.\n- Monthly moves are also large. One source says November rose 198 puntos, un 25,1%, and Dolarito's monthly table shows a range of 741 to 1,070 in November.\n- Episodes above 1,000 are rare this year. Press reports agree that 20 Nov was the first time in 2026 above 1,000, the highest level in 13 months. The previous comparable episode was in October 2025, though outlets disagree on whether that was 21 or 24 October.\n- I found no study of how often the spread moves this much over about 7 trading days after 30 Nov.\n\n**Evidence against the upward path the first rundown emphasises**\n- The spread has already fallen from its peak. On 24 November it reached 1,094 bps, and by 27 Nov it was at 960.\n- The IMF is due to consider the third review in early December, with about US$900 million at stake. In the first days of December, the Fund's Board is expected to take up the third review. A Board approval would be a positive catalyst before 11 Dec, though the 2 April precedent shows that an IMF approval did not always lower the spread.\n- Analyst commentary cuts both ways. One source reports that the announcement of Trabuco's appointment pushed long-term futures rates down by about 90 bps (IAE). Caputo's reported 2027 buffer of US$4.5 billion may also ease the January maturities concern.\n\n**Already decided?**\n- Nothing I found suggests the outcome is settled. The 11 Dec close is still open. 8 Dec (Tuesday) is a holiday, but it does not affect 11 Dec (Friday), which is a normal session. I did not verify the BYMA calendar.\n\n**What I could not find**\n- Rava's own 30 Nov close and any Rava December figures.\n- The exact IMF Board date and the Fed meeting date.\n- A historical study of multi-week changes in the series.\n- A source for the 993 figure.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-01T02:40:31.448987+00:00",
+ "scheduled_resolution_time": "2026-12-12T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What will Argentina's riesgo pa\u00eds (JP Morgan EMBI spread) close at on December 11, 2026, according to Rava Burs\u00e1til?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46857"
+}
