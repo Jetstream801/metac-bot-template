@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-01T06:58:12.160653+00:00",
+ "close_time": "2026-12-01T09:45:43+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.168292,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001128,
+   "in": 3784,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02037,
+   "in": 3495,
+   "out": 1338,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.041406,
+   "in": 8618,
+   "out": 2417,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001673,
+   "in": 13238,
+   "out": 697,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038428,
+   "in": 65888,
+   "out": 3678,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024194,
+   "in": 26994,
+   "out": 2989,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.040356,
+   "in": 4309,
+   "out": 1156,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000737,
+   "in": 2325,
+   "out": 1010,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-01T09:45:43+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-01T06:59:23.553379+00:00",
+ "num_forecasters": 164,
+ "open_time": "2026-12-01T06:45:43+00:00",
+ "post_id": 46875,
+ "prediction": 0.33000000000000007,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47133,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.33,
+   "question_id": 47133,
+   "reasoning": "**(a) Time left:** The outcome is known after the close on Friday 11 December 2026, about 10 days from today (1 Dec), or 9 trading days after 2 Dec.\n\n**(b) Status quo:** The last firm close I can anchor on is NOK 0.0237 on 30 Nov, which is above the 0.020 threshold. That close followed 0.0106 on 27 Nov and an intraday low of about 0.0121. The research assistant cited a report of trading near 0.01 on 30 Nov, which could be that intraday low. The assistant also cites a report that the parent decided on 30 Nov to file for bankruptcy. The question background, in contrast, says the parent was not part of the petition. If nothing changes, the shares are a distressed, Recovery Box stub with no reported rescue deal. Such stubs usually drift down as the news flow stays negative, and a close below 0.020 is slightly more likely than not. The status quo therefore leans NO, but only weakly, because the 30 Nov close was above the threshold.\n\n**(c) NO scenario:** No rescue or takeover emerges. The parent files for bankruptcy, or the UK subsidiary fails to find financing. Speculative interest fades and the price slides to around 0.005\u20130.015, as the reported 0.01 level suggests. Alternatively, trading is suspended after a low close and resolution uses that last close.\n\n**(d) YES scenario:** There are reports of a UK-based restart, or of investor or takeover talks that include some value for equity. Retail speculation then keeps the shares around 0.02\u20130.03 or higher on 11 Dec. Another path is that the price simply holds near the 30 Nov close of 0.0237. A suspension right after a close above 0.020 would also resolve YES.\n\n**Weighing:** The price is only about 16% above the threshold. Daily swings of 50\u2013100% mean the outcome is close to a coin flip on volatility alone. The negative drift for bankrupt equity and the conflicting reports of a parent filing tilt it toward NO.\n\nProbability: 33%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.35,
+   "question_id": 47133,
+   "reasoning": "(a) Time left: about 10 days, or 9 trading days, until the 11 December 2026 close.\n\n(b) Status quo: the latest close in the question background is NOK 0.0237 on 30 November, which is just above the 0.020 threshold. The research assistant's \"one \u00f8re\" figure was probably an early-session print. Its claim that the parent decided to file for bankruptcy on 30 November conflicts with the question background, which says the parent and the UK subsidiary were explicitly left out of the petition and that a solution is still being sought. If I take the 30 November close at face value, the status quo is marginally YES. That margin is only about 15%, against daily swings of 50\u2013100%, so it gives little protection.\n\n(c) NO scenario: no rescue emerges. The UK subsidiary stops trading or is sold without value reaching the parent. The parent files or signals insolvency, or any takeover plan wipes out equity. The share then drifts back toward 0.010 or lower, which is where it closed on 27 November. Equity in a grounded airline with its leases terminated and its operating subsidiary bankrupt is worth very little. Trading in the Recovery Box with a likely delisting also pushes the price down. Closing below 0.020 needs only a modest further decline, such as a roughly 16% fall from 0.0237.\n\n(d) YES scenario: retail speculation, or reports of a bidder or financing for the UK operations, keep the price at or above 0.020. Penny stocks in distress often hold up on lottery-ticket demand. Alternatively, trading is suspended or the shares are delisted after a day when the close was at or above 0.020, and the last close then counts.\n\nThe path of closes (0.032, 0.028, 0.0106, 0.0237) shows large noise around a downward trend. Fundamentals and the lack of a catalyst point lower, and time decay on the \"solution\" hope also points lower. The current level sits only slightly above the threshold. I put the probability somewhat below even.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.3,
+   "question_id": 47133,
+   "reasoning": "**(a) Time left:** about 10 days, from 1 Dec to the close on Friday 11 Dec 2026.\n\n**(b) Status quo:** The last verified close was NOK 0.0237 on 30 Nov, with a day range of 0.0121\u20130.0271. That is only slightly above the 0.020 threshold. The status quo path is a parent in terminal distress with no rescue financing, so equity value should keep bleeding. The price fell from 0.032 to 0.028 to 0.0106 before the 30 Nov bounce to 0.0237, and a bounce like that tends to fade. The research assistant's \"NOK 0.01 on 30 Nov\" figure likely reflects an intraday trade or a stale snapshot. The 0.0237 close fits the Yahoo data and the question background, so I rely on that.\n\nOne report, which I cannot verify, says the parent decided on 30 Nov to file for bankruptcy. If true, the shares would probably fall toward 0.005\u20130.01. Even without that, no event is scheduled for 10\u201312 Dec, and the default drift is downward.\n\n**(c) No scenario:** The parent files for bankruptcy, or no financing emerges. The UK subsidiary stays grounded and the lessors repossess the aircraft. Retail lottery-ticket buying fades and the stock drifts to around NOK 0.005\u20130.015. It closes on 11 Dec below 0.020. A trading suspension at a low price would also resolve NO.\n\n**(d) Yes scenario:** A takeover or financing deal is announced that preserves some equity value, for example a rescue of the UK AOC business with the parent kept alive. Alternatively, speculative retail trading keeps the shares near 0.02\u20130.03 through 11 Dec even without news. Given 50\u2013100% daily swings, a close at or above 0.020 is quite possible even without fundamentals.\n\nThe price sits just above the threshold, but volatility is extreme and the drift is negative. Bankruptcy-related news probably pushes it lower. A modest tilt toward NO is warranted.\n\nProbability: 30%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.27,
+   "question_id": 47133,
+   "reasoning": "(a) **Time left:** About 9 trading sessions. The outcome is known at the close on Friday, 11 December 2026, roughly 10 days from today (1 December).\n\n(b) **Status quo:** The last close given in the question is NOK 0.0237 on 30 November. That figure matches Yahoo's quote, which shows a previous close of 0.0106, so I don't think it is stale. Frozen at that level, the question would resolve YES by a thin margin, about 18% above the threshold. But \"nothing changes\" for a distressed equity does not mean a flat price. With no rescue, the typical drift is down. The stock moves 50\u2013100% in a day, so the threshold is well inside one day's noise.\n\n(c) **NO scenario:** No financing or takeover is found. Possibly the parent itself files for bankruptcy, as one report from the research assistant claims, though that contradicts the question's own framing. The UK subsidiary stays grounded, the lessors' termination notices stand, and equity is treated as worthless. The price drifts back to around 0.005\u20130.012, as it did on 27 November. Alternatively, trading is suspended after a weak close below 0.020.\n\n(d) **YES scenario:** Takeover or financing talks produce an announced deal that leaves some value for shareholders, such as a UK relaunch on the UK operating certificate. Or speculative retail buying simply holds the price above 0.02, as on the 30 November rebound.\n\n**Rationale:**\n- The parent's equity sits beneath a bankrupt operating subsidiary, bonds secured on that subsidiary, and a fleet whose leases have been terminated.\n- Rescues that leave meaningful equity value are rare in this situation.\n- One report says the parent board has already resolved to file for bankruptcy. If that is true, it is strongly bearish and could trigger a suspension at a low price.\n- Against that, the latest close is above the threshold, and recovery-box penny stocks often keep speculative bids.\n- On balance, I put NO as more likely, but not overwhelmingly so.\n\nProbability: 27%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Norse Atlantic ASA (OSE: NORSE), closing price on 11 Dec 2026 vs NOK 0.020**\n\n**Current state (as of 1 Dec 2026)**\n\n- The company is in terminal distress. On 25 November it said its financial situation was critical, and its continued operations depend on securing financing to meet its short-term liquidity needs.\n- The Norwegian operating subsidiary, Norse Atlantic Airways AS, filed for bankruptcy on 27 November. Leasing companies terminated agreements for all 12 Boeing 787 Dreamliners, grounding the fleet, and the airline suspended flight operations on 26 November.\n- On 30 November the parent, Norse Atlantic ASA, decided to file for bankruptcy after weekend rescue talks failed. Per one report, the UK subsidiary, Norse Atlantic UK, has not filed, and each remaining subsidiary must assess whether it can keep trading.\n- Price history: shares fell nearly 69 percent on the Oslo Stock Exchange on Friday (27 Nov), leaving them down 99.86 percent this year. The share price fell 85 percent on Oslo B\u00f8rs on 25 November. On Monday 30 November, shares traded at one \u00f8re, which is NOK 0.01, per Finansavisen.\n- Background: the June 2026 rights issue was priced at NOK 0.50 per share. Norse said it expected share capital of up to 2.958 billion shares after all issues.\n\n**Conflicting or unreliable price data**\n\n- Yahoo Finance shows NOK 0.0237 with a day range of 0.0121\u20130.0271 and a previous close of 0.0106. Its date is unclear, and the page's valuation section is labelled \"As of 11/20/2026\". This figure likely predates the 27 and 30 November falls, so I treat it as stale.\n- TradingView shows 0.0485 NOK and Investing.com showed 0.31 and 0.22 at various dates. These are old snapshots with no clear dates, so I did not rely on them.\n- The best recent anchor is the one-\u00f8re (NOK 0.01) trading reported for 30 November. I could not confirm the closing price for 30 November or 1 December.\n\n**Scheduled events before 11 December**\n\n- The Agder District Court still has to formally open bankruptcy proceedings for the operating subsidiary and appoint a trustee. One report says the appointment and initial reports of the bankruptcy trustee are expected in coming weeks. I found no confirmed dates for these steps, nor for the parent's proceedings.\n- Norse said it would keep exploring restructuring options, including possible use of its UK operating certificate, to relaunch limited services. I found no confirmed timetable for this.\n- I found no confirmed information on any Oslo B\u00f8rs trading suspension or delisting. Yahoo's estimated earnings date of 1 Dec 2026 is unverified and probably not meaningful now.\n\n**Base rates**\n\n- I could not find a base rate for listed airline parents trading near zero after a bankruptcy filing. The comparable evidence here is the company's own trajectory: a more than 99% fall this year, with successive sharp drops in late November.\n\n**How it resolves if nothing changes**\n\n- Trading was last reported at about NOK 0.01, roughly half the NOK 0.020 threshold. With a parent in bankruptcy and no reported rescue financing, the default path is a close below 0.020, which resolves NO.\n- A YES would require the price to roughly double from the last reported level, with no reported catalyst to drive that.\n- If trading is suspended, the question resolves on the last close before the stop. Given the reported NOK 0.01 level, that would also resolve NO.\n- Resolution also allows Yahoo Finance as a fallback if the Euronext page is inaccessible. Yahoo's data for this stock has been inconsistent, which adds some resolution risk.\n- Note on tick size and rounding: Oslo quotes at this price level are in very small increments, so the 0.020 threshold sits well above the reported level and rounding should not matter.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (not found).** Neither search turned up a count of listed airline parents trading near zero after a bankruptcy filing, so I have no historical frequency to offer. The only comparable is the company's own path: Norse Atlantic's share price has declined by more than 99% this year.\n\n**Primary source (partly checked).** I could not access the Euronext page or find its 11 December row. The latest first-hand price table is MarketScreener's, which lists a 0.0280 NOK close on 26 Nov (-13.04%) and 0.0322 NOK on 25 Nov (-85.02%), after 0.2150 on 24 Nov. It predates the 27 Nov fall. My arithmetic, assuming the 26 Nov close as the base, puts 27 Nov near NOK 0.009, which fits the reported NOK 0.01 on 30 Nov. That is my inference, not a sourced close.\n\n**Strongest evidence against a NO.**\n- The Yahoo figure the first rundown calls stale (NOK 0.0237, range 0.0121\u20130.0271, previous close 0.0106) would, if dated after 27 Nov, show a bounce above the threshold. I could not confirm its date, so it cannot be dismissed.\n- Volatility is extreme. The stock fell from 0.2150 to 0.0322 in one session, so a doubling within nine trading days is not implausible on price action alone, though I found no catalyst.\n- I found no reverse split, which would change the threshold.\n\n**Has it been decided?** Not formally. I found no trading suspension, halt or delisting notice for NORSE. The parent's board has resolved to file for bankruptcy, and the Norwegian subsidiary's filing is already public. The subsidiary's filing is reported as not part of the parent's filing, but the parent's own resolution is the main equity-relevant event. Markets appear to have priced most of this in, which is consistent with the NOK 0.01 level. The 99.86% year-to-date decline is reported by Al Jazeera, citing Reuters.\n\n**Could not find:**\n- Any Euronext closing price after 26 Nov, or the 30 Nov and 1 Dec closes.\n- A confirmed date for the Agder court to open proceedings or appoint a trustee.\n- Any statement on whether trading continues during bankruptcy or on Oslo B\u00f8rs delisting procedures.\n- A base rate for comparable cases.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-01T06:58:49.897551+00:00",
+ "scheduled_resolution_time": "2026-12-12T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Norse Atlantic ASA's (OSE: NORSE) closing share price on 11 December 2026 be at or above NOK 0.020?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46875"
+}
