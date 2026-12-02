@@ -1,0 +1,262 @@
+{
+ "accessed_at": "2026-12-02T18:14:45.065574+00:00",
+ "close_time": "2026-12-02T21:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.127241,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001037,
+   "in": 2871,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.085898,
+   "in": 6189,
+   "out": 7352,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 6,
+   "cost": 0.002182,
+   "in": 11698,
+   "out": 2026,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037488,
+   "in": 60245,
+   "out": 2927,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000636,
+   "in": 1503,
+   "out": 971,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-02T21:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-02T18:15:47.647813+00:00",
+ "num_forecasters": 258,
+ "open_time": "2026-12-02T18:00:00+00:00",
+ "post_id": 46813,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "0",
+    "probability": 0.0076336633663366335
+   },
+   {
+    "option_name": "1",
+    "probability": 0.024933993399339938
+   },
+   {
+    "option_name": "2",
+    "probability": 0.18943894389438945
+   },
+   {
+    "option_name": "3",
+    "probability": 0.43518151815181516
+   },
+   {
+    "option_name": "4",
+    "probability": 0.2823432343234324
+   },
+   {
+    "option_name": "5",
+    "probability": 0.04983498349834983
+   },
+   {
+    "option_name": "6",
+    "probability": 0.010633663366336634
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": false,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "usual_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "lean"
+ },
+ "question_id": 47071,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "0",
+      "probability": 0.009900990099009901
+     },
+     {
+      "option_name": "1",
+      "probability": 0.019801980198019802
+     },
+     {
+      "option_name": "2",
+      "probability": 0.16831683168316833
+     },
+     {
+      "option_name": "3",
+      "probability": 0.4455445544554455
+     },
+     {
+      "option_name": "4",
+      "probability": 0.297029702970297
+     },
+     {
+      "option_name": "5",
+      "probability": 0.04950495049504951
+     },
+     {
+      "option_name": "6",
+      "probability": 0.009900990099009901
+     }
+    ]
+   },
+   "question_id": 47071,
+   "reasoning": "(a) The outcome is known on the evening of December 7, 2026, about 5 days from now.\n\n(b) The status quo is the Liberals holding Laurier\u2014Sainte-Marie and Scarborough North, which they held in 2025 with 52% and 63%. They would also likely win Brantford\u2014Brant South, where most sources favour them despite the Conservative hold in 2025. That gives about 3 wins. The Liberals have won six of the seven by-elections in this Parliament, so their momentum is strong.\n\n(c) The unexpected outcome is a lower count. The Conservatives could hold Brantford, since the Polling Forecast projection and the Abacus flag point that way, and the independent Carrol could also split the vote. Yorkton\u2014Melville is safe Conservative, so it adds almost nothing. A Liberal upset in Rosemont\u2014La Petite-Patrie, which I'm treating as the most plausible Liberal pickup, would also change the count. The Bloc would likely hold Saint-Hyacinthe\u2014Bagot\u2014Acton, but I'd put the Liberals at about 15% there. A higher count would need the Liberals to take both Rosemont and Saint-Hyacinthe, which would be a large Quebec swing.\n\nMy rough per-riding Liberal chances are:\n\n| Riding | Liberal chance |\n|---|---|\n| Laurier\u2014Sainte-Marie | 95% |\n| Scarborough North | 95% |\n| Brantford\u2014Brant South | 72% |\n| Rosemont\u2014La Petite-Patrie | 40% |\n| Saint-Hyacinthe\u2014Bagot\u2014Acton | 15% |\n| Yorkton\u2014Melville | 3% |\n\nThese give an expected count of about 3.2. The Rosemont and Saint-Hyacinthe figures are guesses, since the research found no polls or models for those two ridings.\n\nOption_A: 0.01\nOption_B: 0.02\nOption_C: 0.17\nOption_D: 0.45\nOption_E: 0.30\nOption_F: 0.05\nOption_G: 0.01",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_3",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "0",
+      "probability": 0.003
+     },
+     {
+      "option_name": "1",
+      "probability": 0.025
+     },
+     {
+      "option_name": "2",
+      "probability": 0.18
+     },
+     {
+      "option_name": "3",
+      "probability": 0.41999999999999993
+     },
+     {
+      "option_name": "4",
+      "probability": 0.3
+     },
+     {
+      "option_name": "5",
+      "probability": 0.06
+     },
+     {
+      "option_name": "6",
+      "probability": 0.012
+     }
+    ]
+   },
+   "question_id": 47071,
+   "reasoning": "**(a) Time left:** The by-elections are on December 7, 2026, five days from now. Results should be known that night, and the question closes January 1, 2027.\n\n**(b) Status quo outcome:** Liberals hold Laurier\u2014Sainte-Marie and Scarborough North, which is 2 wins. Liberals have won six of the seven by-elections held since the 2025 election, and Carney's government is riding a post-majority tailwind. Brantford\u2014Brant South is the likeliest extra win, which would make 3. Most sources favour the Liberals there, though one projection has the Conservatives ahead.\n\n**(c) Unexpected outcome:** A Liberal sweep of 5 or 6 would need the Bloc seat Saint-Hyacinthe\u2014Bagot\u2014Acton to flip, which looks unlikely. A low outcome of 1 or 2 would need the Conservatives to hold Brantford (a Conservative-held seat the Liberals are favoured to take in most sources) and Rosemont to go to the Bloc or NDP. That could happen if the Brantford independent splits the vote less than expected, or if Quebec voters punish the Liberals. A surprise loss of Laurier\u2014Sainte-Marie to the Bloc is a smaller tail risk.\n\n**Estimates by riding** (Liberal win probability, my own judgment):\n\n| Riding | Probability |\n|---|---|\n| Scarborough North | about 97% |\n| Laurier\u2014Sainte-Marie | about 90% |\n| Brantford\u2014Brant South | about 70% |\n| Rosemont\u2014La Petite-Patrie | about 45% |\n| Saint-Hyacinthe\u2014Bagot\u2014Acton | about 15% |\n| Yorkton\u2014Melville | about 3% |\n\nThese sum to an expected 3.2 wins. Combining them gives roughly 3 as the mode, then 4 and 2, with thin tails. I widened the tails slightly for model error.\n\nOption_A: 0.003\nOption_B: 0.025\nOption_C: 0.18\nOption_D: 0.42\nOption_E: 0.495\nOption_F: 0.06\nOption_G: 0.004\n\nThose figures do not sum to one, so I rescale them:\n\nOption_A: 0.003\nOption_B: 0.025\nOption_C: 0.18\nOption_D: 0.42\nOption_E: 0.30\nOption_F: 0.06\nOption_G: 0.012",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "0",
+      "probability": 0.01
+     },
+     {
+      "option_name": "1",
+      "probability": 0.03
+     },
+     {
+      "option_name": "2",
+      "probability": 0.22
+     },
+     {
+      "option_name": "3",
+      "probability": 0.43999999999999995
+     },
+     {
+      "option_name": "4",
+      "probability": 0.25
+     },
+     {
+      "option_name": "5",
+      "probability": 0.04
+     },
+     {
+      "option_name": "6",
+      "probability": 0.01
+     }
+    ]
+   },
+   "question_id": 47071,
+   "reasoning": "(a) The outcome is known on the evening of December 7, 2026, five days from now. Results should come in that night.\n\n(b) The status quo outcome is 3 Liberal wins. The Liberals hold Laurier\u2014Sainte-Marie and Scarborough North, and both look very safe, with projections above 99% for each. Brantford\u2014Brant South is a Conservative-held seat that most sources favour the Liberals to take, helped by an independent splitting the right. That gives about 3. Rosemont (NDP-held), Saint-Hyacinthe (Bloc-held) and Yorkton\u2014Melville (Conservative-held) are less likely Liberal wins.\n\n(c) Unexpected outcomes could go either way:\n- **Fewer than 3:** The Conservatives hold Brantford, because the Polling Forecast projection (Conservative 57%) is right and the independent's effect is smaller than expected. A Bloc or NDP surge in Montreal also costs the Liberals Laurier\u2014Sainte-Marie. That would leave 1 or 2 wins.\n- **More than 3:** The Liberals ride a strong post-majority wave and win Rosemont or Saint-Hyacinthe, giving 4 or 5.\n\nMy rough per-riding Liberal probabilities are:\n\n| Riding | Liberal win probability |\n|---|---|\n| Scarborough North | about 0.97 |\n| Laurier\u2014Sainte-Marie | about 0.9 |\n| Brantford\u2014Brant South | about 0.65 |\n| Rosemont\u2014La Petite-Patrie | about 0.35 |\n| Saint-Hyacinthe\u2014Bagot\u2014Acton | about 0.12 |\n| Yorkton\u2014Melville | about 0.04 |\n\nTreating the ridings as independent, 3 is the most likely count and 2 and 4 are each plausible. I widened the tails a little because the ridings are correlated through the national mood.\n\nOption_A: 0.01\nOption_B: 0.03\nOption_C: 0.22\nOption_D: 0.44\nOption_E: 0.25\nOption_F: 0.04\nOption_G: 0.01",
+   "research": "first",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Liberal wins in the six December 7, 2026 federal by-elections**\n\n**Current state (as of Dec 2, 2026)**\n\n- **Schedule:** Prime Minister Carney announced on November 1 that by-elections will be held on December 7, 2026. Advance polling ran November 27 to 30 (Friday, November 27; Saturday, November 28; Sunday, November 29; and Monday, November 30). No results are in yet.\n- **Vacancies and previous holders:**\n  - Brantford\u2014Brant South: Conservative Larry Brock resigned. The Conservatives won it in 2025 by about 11 points.\n  - Laurier\u2014Sainte-Marie: Liberal Steven Guilbeault resigned. He won it in 2025 with 52.1 per cent.\n  - Scarborough North: Liberal Shaun Chen resigned, and he held the seat in 2025 with 63 per cent.\n  - Rosemont\u2014La Petite-Patrie: NDP seat (per the 2025 result listed in the Wikipedia calendar).\n  - Saint-Hyacinthe\u2014Bagot\u2014Acton: Bloc Qu\u00e9b\u00e9cois seat.\n  - Yorkton\u2014Melville: Conservative MP Cathay Wagantall resigned.\n- **Liberal candidates:** Joy O'Donnell (Brantford\u2014Brant South), Guy Cormier (Laurier\u2014Sainte-Marie), James Li (Scarborough North). I did not confirm Liberal candidates for Rosemont, Saint-Hyacinthe, or Yorkton\u2014Melville.\n\n**Forecast signals (sources conflict on Brantford)**\n\n- **Brantford\u2014Brant South:**\n  - Vote-Scope gives the Liberals a 93% chance, with an independent, Dave Carrol, drawing about 8 points, mostly from the Conservatives.\n  - A Kalshi market showed Liberal 86%. That page is about 36 days old, so it may be stale.\n  - Polling Forecast (4 days old) shows the Conservatives at 57% and the Liberals at 43%. It is a projection that does not account for the Carrol candidacy.\n  - Briev reports an Abacus Data survey flags Brantford as the most likely of the six to flip.\n  - A community poll (BrantPoll, 123 responses) is unscientific and is not a reliable guide.\n- **Laurier\u2014Sainte-Marie and Scarborough North:** RidingWatch projects the Liberals with over 99% probability in each. Its projections are model outputs, not polls.\n- **Rosemont, Saint-Hyacinthe, Yorkton\u2014Melville:** I found no riding polls or model probabilities for the Liberals. I could not find any direct evidence on these three.\n- **Turnout:** Advance turnout was about 14% in Rosemont, 13% in Laurier\u2014Sainte-Marie, 5% in Scarborough North, and 13% in Brantford. One source says Brantford had the highest turnout among the six ridings.\n\n**Base rates**\n\n- Since the 2025 election, 13 MPs have resigned, and seven by-elections have been held. Liberals have won six of those seven contests.\n- The Liberals gained a majority after three by-elections on April 13, 2026, per Wikipedia.\n- Polling Forecast notes Conservative candidates have lost every by-election in this Parliament except the one Poilievre ran in, and their vote share fell in each loss. This is a secondary commentary.\n\n**Scheduled before close**\n\n- Election day is Monday, December 7, 2026. Results should come that evening.\n- The question closes January 1, 2027. A delay is unlikely based on current reporting, which shows the vote firmly scheduled.\n\n**Resolution if nothing changes**\n\n- The count is the number of the six ridings won by the Liberals on December 7. A by-election that is not held before January 1, 2027 counts as a non-Liberal win.\n- Based on current information, Laurier\u2014Sainte-Marie and Scarborough North are Liberal-favoured, Brantford\u2014Brant South is contested with the Liberals favoured in most sources, and the other three are uncertain to me.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_time": "2026-12-02T18:15:03.124636+00:00",
+ "scheduled_resolution_time": "2026-12-09T00:00:00+00:00",
+ "status": "forecast",
+ "title": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46813"
+}
