@@ -1,0 +1,922 @@
+{
+ "accessed_at": "2026-12-02T15:12:41.021708+00:00",
+ "close_time": "2026-12-02T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.060521,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001031,
+   "in": 2814,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.031896,
+   "in": 7308,
+   "out": 1728,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 6,
+   "cost": 0.001937,
+   "in": 13014,
+   "out": 1273,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024977,
+   "in": 32582,
+   "out": 3437,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00068,
+   "in": 1357,
+   "out": 1088,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-02T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-02T15:13:29.829249+00:00",
+ "num_forecasters": 245,
+ "open_time": "2026-12-02T15:00:00+00:00",
+ "post_id": 46275,
+ "prediction": {
+  "cdf_size": 82,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.05
+   },
+   {
+    "percentile": 0.12088532396666667,
+    "value": 0.05
+   },
+   {
+    "percentile": 0.19607725823333333,
+    "value": 0.15000000000000002
+   },
+   {
+    "percentile": 0.22426898146666666,
+    "value": 0.25000000000000006
+   },
+   {
+    "percentile": 0.24545447533333334,
+    "value": 0.35000000000000003
+   },
+   {
+    "percentile": 0.26663996916666666,
+    "value": 0.4500000000000001
+   },
+   {
+    "percentile": 0.2878254629333333,
+    "value": 0.55
+   },
+   {
+    "percentile": 0.3090109567666666,
+    "value": 0.65
+   },
+   {
+    "percentile": 0.3301964506333333,
+    "value": 0.75
+   },
+   {
+    "percentile": 0.3513819444333333,
+    "value": 0.8500000000000001
+   },
+   {
+    "percentile": 0.37080136683333337,
+    "value": 0.9500000000000002
+   },
+   {
+    "percentile": 0.3871465167333333,
+    "value": 1.05
+   },
+   {
+    "percentile": 0.4021834656,
+    "value": 1.1500000000000001
+   },
+   {
+    "percentile": 0.4172204144666667,
+    "value": 1.2500000000000002
+   },
+   {
+    "percentile": 0.43225736333333337,
+    "value": 1.35
+   },
+   {
+    "percentile": 0.4466075066333333,
+    "value": 1.4500000000000002
+   },
+   {
+    "percentile": 0.46027084433333326,
+    "value": 1.55
+   },
+   {
+    "percentile": 0.4739341820666667,
+    "value": 1.6500000000000001
+   },
+   {
+    "percentile": 0.4875975198333333,
+    "value": 1.7500000000000002
+   },
+   {
+    "percentile": 0.5012608576,
+    "value": 1.85
+   },
+   {
+    "percentile": 0.5149241953333333,
+    "value": 1.9500000000000004
+   },
+   {
+    "percentile": 0.5285875330666667,
+    "value": 2.0500000000000003
+   },
+   {
+    "percentile": 0.5422508707999999,
+    "value": 2.1500000000000004
+   },
+   {
+    "percentile": 0.5559142085666666,
+    "value": 2.2500000000000004
+   },
+   {
+    "percentile": 0.5684437720333334,
+    "value": 2.3500000000000005
+   },
+   {
+    "percentile": 0.5786621803333333,
+    "value": 2.4500000000000006
+   },
+   {
+    "percentile": 0.5877032076666665,
+    "value": 2.5500000000000007
+   },
+   {
+    "percentile": 0.596744235,
+    "value": 2.6500000000000004
+   },
+   {
+    "percentile": 0.6057852623333334,
+    "value": 2.7500000000000004
+   },
+   {
+    "percentile": 0.6148262896666666,
+    "value": 2.8500000000000005
+   },
+   {
+    "percentile": 0.623867317,
+    "value": 2.9500000000000006
+   },
+   {
+    "percentile": 0.6320253086333334,
+    "value": 3.0500000000000007
+   },
+   {
+    "percentile": 0.6393002645666667,
+    "value": 3.1500000000000004
+   },
+   {
+    "percentile": 0.6465752204666667,
+    "value": 3.2500000000000004
+   },
+   {
+    "percentile": 0.6538501763666668,
+    "value": 3.3500000000000005
+   },
+   {
+    "percentile": 0.6611251322999999,
+    "value": 3.4500000000000006
+   },
+   {
+    "percentile": 0.6684000882,
+    "value": 3.5500000000000007
+   },
+   {
+    "percentile": 0.6756750441,
+    "value": 3.650000000000001
+   },
+   {
+    "percentile": 0.6829500000333333,
+    "value": 3.7500000000000004
+   },
+   {
+    "percentile": 0.6902249559333334,
+    "value": 3.8500000000000005
+   },
+   {
+    "percentile": 0.6974999118333334,
+    "value": 3.950000000000001
+   },
+   {
+    "percentile": 0.7047748677333333,
+    "value": 4.050000000000001
+   },
+   {
+    "percentile": 0.7120498236333334,
+    "value": 4.15
+   },
+   {
+    "percentile": 0.7193247795333333,
+    "value": 4.250000000000001
+   },
+   {
+    "percentile": 0.7265997354333334,
+    "value": 4.3500000000000005
+   },
+   {
+    "percentile": 0.7338746913666667,
+    "value": 4.450000000000001
+   },
+   {
+    "percentile": 0.7411496472666667,
+    "value": 4.550000000000001
+   },
+   {
+    "percentile": 0.7484246031666667,
+    "value": 4.650000000000001
+   },
+   {
+    "percentile": 0.7556995590666666,
+    "value": 4.750000000000001
+   },
+   {
+    "percentile": 0.7629745149666666,
+    "value": 4.850000000000001
+   },
+   {
+    "percentile": 0.7702494708666666,
+    "value": 4.950000000000001
+   },
+   {
+    "percentile": 0.7768528835666667,
+    "value": 5.050000000000002
+   },
+   {
+    "percentile": 0.7827847530666667,
+    "value": 5.150000000000001
+   },
+   {
+    "percentile": 0.7881279320666666,
+    "value": 5.250000000000001
+   },
+   {
+    "percentile": 0.7928824206666668,
+    "value": 5.3500000000000005
+   },
+   {
+    "percentile": 0.7976369092,
+    "value": 5.450000000000001
+   },
+   {
+    "percentile": 0.8023913977,
+    "value": 5.550000000000001
+   },
+   {
+    "percentile": 0.8071458862666666,
+    "value": 5.650000000000001
+   },
+   {
+    "percentile": 0.8119003747666667,
+    "value": 5.750000000000001
+   },
+   {
+    "percentile": 0.8160269268333334,
+    "value": 5.850000000000001
+   },
+   {
+    "percentile": 0.8195255423000001,
+    "value": 5.950000000000001
+   },
+   {
+    "percentile": 0.8230241578666666,
+    "value": 6.050000000000002
+   },
+   {
+    "percentile": 0.8265227733666668,
+    "value": 6.150000000000001
+   },
+   {
+    "percentile": 0.8300213889,
+    "value": 6.250000000000002
+   },
+   {
+    "percentile": 0.8335200044,
+    "value": 6.3500000000000005
+   },
+   {
+    "percentile": 0.8370186199333333,
+    "value": 6.450000000000001
+   },
+   {
+    "percentile": 0.8405172354333333,
+    "value": 6.550000000000001
+   },
+   {
+    "percentile": 0.8440158509666666,
+    "value": 6.650000000000001
+   },
+   {
+    "percentile": 0.8475144665,
+    "value": 6.750000000000001
+   },
+   {
+    "percentile": 0.8510130820333334,
+    "value": 6.850000000000001
+   },
+   {
+    "percentile": 0.8545116975333333,
+    "value": 6.950000000000001
+   },
+   {
+    "percentile": 0.8580103130666666,
+    "value": 7.050000000000002
+   },
+   {
+    "percentile": 0.8615089285666667,
+    "value": 7.150000000000001
+   },
+   {
+    "percentile": 0.8650075441,
+    "value": 7.250000000000002
+   },
+   {
+    "percentile": 0.8685061596,
+    "value": 7.350000000000001
+   },
+   {
+    "percentile": 0.8720047751333334,
+    "value": 7.450000000000002
+   },
+   {
+    "percentile": 0.8755033906333334,
+    "value": 7.550000000000001
+   },
+   {
+    "percentile": 0.8790020061666667,
+    "value": 7.650000000000001
+   },
+   {
+    "percentile": 0.8825006216999999,
+    "value": 7.750000000000001
+   },
+   {
+    "percentile": 0.8859992372,
+    "value": 7.850000000000001
+   },
+   {
+    "percentile": 0.8894978527333333,
+    "value": 7.950000000000002
+   },
+   {
+    "percentile": 0.9248249999999999,
+    "value": 8.05
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.05,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 8.05,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.119679,
+  0.194167,
+  0.222172,
+  0.243248,
+  0.264324,
+  0.2854,
+  0.306476,
+  0.327552,
+  0.348628,
+  0.367957,
+  0.384246,
+  0.399241,
+  0.414236,
+  0.429231,
+  0.443547,
+  0.457183,
+  0.47082,
+  0.484456,
+  0.498093,
+  0.511729,
+  0.525366,
+  0.539002,
+  0.552639,
+  0.565154,
+  0.575383,
+  0.584448,
+  0.593513,
+  0.602578,
+  0.611643,
+  0.620708,
+  0.6289,
+  0.636219,
+  0.643537,
+  0.650855,
+  0.658174,
+  0.665492,
+  0.672811,
+  0.680129,
+  0.687447,
+  0.694766,
+  0.702084,
+  0.709402,
+  0.716721,
+  0.724039,
+  0.731358,
+  0.738676,
+  0.745994,
+  0.753313,
+  0.760631,
+  0.76795,
+  0.774604,
+  0.780594,
+  0.786002,
+  0.790827,
+  0.795653,
+  0.800479,
+  0.805304,
+  0.81013,
+  0.814335,
+  0.817918,
+  0.821502,
+  0.825085,
+  0.828669,
+  0.832253,
+  0.835836,
+  0.83942,
+  0.843003,
+  0.846587,
+  0.85017,
+  0.853754,
+  0.857338,
+  0.860921,
+  0.864505,
+  0.868088,
+  0.871672,
+  0.875256,
+  0.878839,
+  0.882423,
+  0.886006,
+  0.88959,
+  0.924652
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": false,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "usual_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "lean"
+ },
+ "question_id": 46505,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.126257,
+    0.209036,
+    0.231137,
+    0.253238,
+    0.27534,
+    0.297441,
+    0.319542,
+    0.341643,
+    0.363744,
+    0.385846,
+    0.404022,
+    0.418274,
+    0.432526,
+    0.446778,
+    0.46103,
+    0.475282,
+    0.489534,
+    0.503787,
+    0.518039,
+    0.532291,
+    0.546543,
+    0.560795,
+    0.575047,
+    0.589299,
+    0.600019,
+    0.607206,
+    0.614394,
+    0.621582,
+    0.62877,
+    0.635957,
+    0.643145,
+    0.650333,
+    0.657521,
+    0.664708,
+    0.671896,
+    0.679084,
+    0.686271,
+    0.693459,
+    0.700647,
+    0.707835,
+    0.715022,
+    0.72221,
+    0.729398,
+    0.736586,
+    0.743773,
+    0.750961,
+    0.758149,
+    0.765337,
+    0.772524,
+    0.779712,
+    0.7869,
+    0.794088,
+    0.799509,
+    0.803165,
+    0.80682,
+    0.810476,
+    0.814132,
+    0.817787,
+    0.821443,
+    0.825098,
+    0.828754,
+    0.83241,
+    0.836065,
+    0.839721,
+    0.843376,
+    0.847032,
+    0.850688,
+    0.854343,
+    0.857999,
+    0.861654,
+    0.86531,
+    0.868966,
+    0.872621,
+    0.876277,
+    0.879932,
+    0.883588,
+    0.887244,
+    0.890899,
+    0.894555,
+    0.89821,
+    0.94955
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.1
+     },
+     {
+      "percentile": 0.4,
+      "value": 1.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.4
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.2
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.05,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.05,
+    "zero_point": null
+   },
+   "question_id": 46505,
+   "reasoning": "(a) About 29 days remain until December ends, and the resolution data is available around Jan 1, 2027.\n\n(b) If nothing changed, the total would be 0 inches, since no snow has fallen so far.\n\n(c) If the current trend continued, the total would be near 0 to 2 inches. Seasonal outlooks lean mild, and the aggregator's light snow of about 1.4 to 3.6 cm on several days would add up to a few inches at most.\n\n(d) Experts lean toward below-normal snowfall. The Farmer's Almanac and AccuWeather both point that way, and NOAA tilts toward a milder winter. The normal is about 4.9 inches, but the distribution is heavily right-skewed. The median December total is probably around 2 to 3 inches, and about 20 to 25% of Decembers have under 0.5 inches. A December with 10 inches or more happens perhaps 10% of the time.\n\n(e) A low outcome: a persistent warm pattern or rain-dominated storms leave only a trace or no measurable snow, giving 0.\n\n(f) A high outcome: a nor'easter or a Dec 2010-style blizzard drops 10 to 20 inches in one event, pushing the total well above 10 inches.\n\nThe skew means the median sits below the mean. A mild lean further lowers the middle, but a wide upper tail is needed.\n\nPercentile 10: 0.0\nPercentile 20: 0.1\nPercentile 40: 1.0\nPercentile 60: 2.4\nPercentile 80: 5.2\nPercentile 90: 8.0",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.110142,
+    0.168787,
+    0.206412,
+    0.223019,
+    0.239626,
+    0.256232,
+    0.272839,
+    0.289446,
+    0.306053,
+    0.32266,
+    0.339266,
+    0.355873,
+    0.37248,
+    0.389087,
+    0.403633,
+    0.416119,
+    0.428605,
+    0.441091,
+    0.453577,
+    0.466063,
+    0.478549,
+    0.491035,
+    0.503521,
+    0.516007,
+    0.528493,
+    0.540979,
+    0.553465,
+    0.565951,
+    0.578436,
+    0.590922,
+    0.600759,
+    0.607947,
+    0.615135,
+    0.622323,
+    0.62951,
+    0.636698,
+    0.643886,
+    0.651074,
+    0.658261,
+    0.665449,
+    0.672637,
+    0.679824,
+    0.687012,
+    0.6942,
+    0.701388,
+    0.708575,
+    0.715763,
+    0.722951,
+    0.730139,
+    0.737326,
+    0.744514,
+    0.751702,
+    0.75889,
+    0.766077,
+    0.773265,
+    0.780453,
+    0.787641,
+    0.794828,
+    0.800132,
+    0.803552,
+    0.806973,
+    0.810393,
+    0.813813,
+    0.817233,
+    0.820653,
+    0.824073,
+    0.827493,
+    0.830913,
+    0.834334,
+    0.837754,
+    0.841174,
+    0.844594,
+    0.848014,
+    0.851434,
+    0.854854,
+    0.858274,
+    0.861695,
+    0.865115,
+    0.868535,
+    0.871955,
+    0.875375
+   ],
+   "member": "usual_3",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.2
+     },
+     {
+      "percentile": 0.4,
+      "value": 1.4
+     },
+     {
+      "percentile": 0.6,
+      "value": 3.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.8
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.8
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.05,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.05,
+    "zero_point": null
+   },
+   "question_id": 46505,
+   "reasoning": "(a) About 29 days remain until December 2026 ends, with the resolution data available around January 1, 2027.\n\n(b) If nothing changed, the total would be 0 inches, since no snow has fallen so far (a trace counts as 0).\n\n(c) If the current trend continued, the outcome would be low, roughly 0 to 3 inches. Seasonal outlooks lean mild and below average, and no snow event is confirmed.\n\n(d) The NWS normal is about 4.9 inches. The Farmer's Almanac and AccuWeather lean slightly below normal. Central Park's December snowfall distribution is heavily right-skewed. The median is around 3 inches, and roughly 25% of Decembers have under 0.5 inches. About 15% exceed 10 inches. A La Ni\u00f1a-ish or mild winter tilt shifts the distribution slightly lower.\n\n(e) Low scenario: a persistent warm pattern with storms tracking inland, giving rain or only a trace. The total would be 0.\n\n(f) High scenario: a Miller-A or nor'easter coastal storm with cold air in place, as in December 2010 or 2025, would drop 8 to 15 inches or more in a single event.\n\nPercentiles, based on my estimate of the climatological distribution:\n- The 10th percentile is about 0, since roughly 15% of Decembers give 0 or a trace.\n- The 20th percentile is about 0.3 inches.\n- The 40th percentile is about 1.5 inches.\n- The 60th percentile is about 3.2 inches.\n- The 80th percentile is about 6.0 inches.\n- The 90th percentile is about 9.0 inches.\n\nPercentile 10: 0\nPercentile 20: 0.2\nPercentile 40: 1.4\nPercentile 60: 3.0\nPercentile 80: 5.8\nPercentile 90: 8.8",
+   "research": "first",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.126257,
+    0.210409,
+    0.235258,
+    0.260106,
+    0.284955,
+    0.309803,
+    0.334652,
+    0.3595,
+    0.384349,
+    0.403899,
+    0.418151,
+    0.432403,
+    0.446655,
+    0.460907,
+    0.475159,
+    0.489411,
+    0.503663,
+    0.517915,
+    0.532167,
+    0.546419,
+    0.560671,
+    0.574923,
+    0.589175,
+    0.600026,
+    0.607475,
+    0.614925,
+    0.622374,
+    0.629823,
+    0.637273,
+    0.644722,
+    0.652172,
+    0.659621,
+    0.66707,
+    0.67452,
+    0.681969,
+    0.689419,
+    0.696868,
+    0.704317,
+    0.711767,
+    0.719216,
+    0.726665,
+    0.734115,
+    0.741564,
+    0.749014,
+    0.756463,
+    0.763912,
+    0.771362,
+    0.778811,
+    0.78626,
+    0.79371,
+    0.799145,
+    0.802565,
+    0.805985,
+    0.809405,
+    0.812825,
+    0.816245,
+    0.819665,
+    0.823085,
+    0.826506,
+    0.829926,
+    0.833346,
+    0.836766,
+    0.840186,
+    0.843606,
+    0.847026,
+    0.850446,
+    0.853867,
+    0.857287,
+    0.860707,
+    0.864127,
+    0.867547,
+    0.870967,
+    0.874387,
+    0.877807,
+    0.881228,
+    0.884648,
+    0.888068,
+    0.891488,
+    0.894908,
+    0.898328,
+    0.94955
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.1
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.9
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.3
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.05,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.05,
+    "zero_point": null
+   },
+   "question_id": 46505,
+   "reasoning": "(a) About 29 days remain until December ends, with resolution data available around January 1, 2027.\n\n(b) If nothing changed, the outcome is 0 inches, since there has been no snow so far (although Nov 26 to Dec 2 is unconfirmed).\n\n(c) If the current trend continued, with a mild, low-snow pattern, December would total roughly 0 to 2 inches.\n\n(d) Experts lean toward a milder winter with below-average snowfall. The Farmer's Almanac says slightly less than normal. The normal is 4.9 inches, but the distribution is heavily right-skewed. The median is about 2.5 to 3 inches, and roughly 20 to 25% of Decembers have 0 or a trace. Recent Decembers: 2025 had about 3 to 4 inches, 2024 about 0.4, 2023 about 0.1 (trace), 2022 about 0 (trace), 2021 about 0.4, 2020 about 10.5 (Dec 16\u201317), 2019 about 0.2, 2018 about 1.5 or so, 2017 about 7.7, 2016 about 0.4. Many small totals, with an occasional large one.\n\n(e) Low scenario: a persistently mild, rainy pattern with no measurable snow all month. This yields 0 or a trace.\n\n(f) High scenario: a major nor'easter, such as a mid-month or Christmas-week storm, drops 8 to 15 inches in a single event, pushing the total above 10 inches.\n\nDistribution: about 20% chance of 0, and a median around 1.5 inches given the mild tilt and the skew.\n\nPercentile 10: 0\nPercentile 20: 0.1\nPercentile 40: 0.9\nPercentile 60: 2.3\nPercentile 80: 5.0\nPercentile 90: 8.0",
+   "research": "first",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Central Park snowfall, December 2026 (as of Dec 2, 2026)**\n\n**Current state**\n- Snow to date is essentially zero. One source, last checked about five days ago, showed 0 inches of snow depth in New York City, Snow Depth 0 in. A separate tracker said none yet through Nov 25. I could not confirm whether any snow fell from Nov 26 to Dec 2.\n- Forecast sources conflict and are weak. A daily-forecast aggregator lists light snow of about 1.4 to 3.6 cm on several December days, including Dec 16, 17, 26 and 27, but it is a model-based site and its page may be stale. The Old Farmer's Almanac 60-day outlook calls for Dec 7-15 Snowy, then sunny; cold, but it is a low-reliability source. I found no NWS forecast for Central Park for this month.\n- Seasonal outlooks lean toward less snow. AccuWeather's winter outlook calls for below-average snowfall for New York City. A local outlet says NOAA's 2026-27 outlook tilts the odds toward a milder winter in New York. These are seasonal, not December-specific.\n\n**Scheduled before close**\n- No specific scheduled snow event is confirmed. Forecasts are not reliable beyond about a week, as one source notes: Reliable snowfall forecasts are typically made no more than a week in advance.\n- Resolution data is due around Jan 1, 2027, from the NWS NOWData page.\n\n**Base rates**\n- First measurable snow: sources disagree on the normal date. One gives Dec 9 and another gives around December 11.\n- December normal snowfall: I could not retrieve the official NWS 1991\u20132020 December figure. Secondary sites give conflicting values, roughly 4 inches (one cites 10.6 cm of snowfall during December) and 5 inches (another table lists \"December 5 in\"). Treat these as unverified.\n- Last December: the 2025\u201326 season had at least two measurable events. One outlet reports a Dec. 14-15 storm dropped about 2 inches, and another reports Central Park reported 4.3 inches of snow on the ground after the Dec. 26\u201327 storm. A tracker lists the Dec 14 event at 2.9 inches. The sources disagree, so I cannot state a reliable December 2025 total.\n- Large December events do happen but are rare. The NWS list of greatest daily snowfall includes 26.1 December 26, 1947 and 18.0 December 26, 1872.\n- Season context: one source reports that the Only 12.9\" of snow landed in the park during the prior La Ni\u00f1a winter, and that over the past 30 years, Central Park picked up an average from 29.8 inches of snow per season. I did not find a clear count of how many Decembers had snow above a given threshold.\n\n**Resolution if nothing changes**\n- The question resolves to the \"Sum\" of the \"New Snow\" column for December 2026 on the NWS NOWData page, checked around Jan 1, 2027. Trace amounts count as 0, and if no measurable snow falls, the answer is 0.\n- Based on what I found, the status quo is no snow so far, with no confirmed event on the schedule. The NWS figure would stay at 0 unless a measurable event occurs in the remaining December days.\n\n**Gaps**\n- I could not verify the official NWS December normal or any NWS December 2026 data.\n- I could not confirm snowfall between Nov 26 and Dec 2.\n- I found no official NWS or Weather Prediction Center forecast for mid-to-late December.\n- The question's linked original (Metaculus 45879) is referenced but I could not check its fine print or whether the annulment conditions apply.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_time": "2026-12-02T15:12:59.424426+00:00",
+ "scheduled_resolution_time": "2027-01-01T21:00:00+00:00",
+ "status": "forecast",
+ "title": "How many inches of snow will fall in Central Park in December 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46275"
+}
