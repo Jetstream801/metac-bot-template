@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-02T09:06:01.637509+00:00",
+ "close_time": "2026-12-02T12:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.161581,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000986,
+   "in": 3710,
+   "out": 1230,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01498,
+   "in": 2155,
+   "out": 1067,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.037518,
+   "in": 6084,
+   "out": 2535,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001634,
+   "in": 12872,
+   "out": 694,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025351,
+   "in": 36857,
+   "out": 3331,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.039335,
+   "in": 58544,
+   "out": 6962,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.040728,
+   "in": 3042,
+   "out": 1428,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001049,
+   "in": 2646,
+   "out": 1569,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-02T12:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-02T09:07:30.489915+00:00",
+ "num_forecasters": 121,
+ "open_time": "2026-12-02T09:00:00+00:00",
+ "post_id": 46769,
+ "prediction": 0.33000000000000007,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47026,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.3,
+   "question_id": 47026,
+   "reasoning": "**(a) Time left:** The FOMC meets Dec 8\u20139, and the SEP comes out Dec 9. That is about 7 days from today (Dec 2) and the only projection release before the Dec 10 cutoff.\n\n**(b) Status quo:** The September median for end-2027 was 4.1% (4.125%). If the dots stay put, the question resolves No. A median of 4.25% would print as 4.3%, which is not above 4.3%, so it would also resolve No.\n\n**(c) No scenario:** The Fed hikes 25bp on Dec 9 to 4.00\u20134.25%, as the September path already implied. Most participants then see a plateau through 2027, so the median stays at 4.125% or edges to 4.25%. The 2023 precedent supports this: hawkish dots faded once the Fed paused. A 25bp hike moves the rate to what the median 2027 dot already assumed, so it doesn't force the 2027 dot higher.\n\n**(d) Yes scenario:** Hot inflation data (core PCE 3.3%, headline 3.8%) and hawkish voices (Waller floating 50bp, Cook and Hammack dissenting for a hike) push at least two more participants to a 4.375% dot for 2027, if the reported count of eight there is right. The median then reaches 4.375%, which prints as 4.4%. The 50bp upward revision between June and September shows the committee has been moving up quickly.\n\n**Assessment:** Yes needs a full extra notch in the median, which takes roughly two more participants moving up from September (the count of eight is unverified). That is plausible given the hawkish drift and the recent revision size. But the status quo is No, and market pricing implies a rate near 4.13% after December rather than a higher path into 2027. I put the chance of a median move up at around 30%.\n\nProbability: 30%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.33,
+   "question_id": 47026,
+   "reasoning": "(a) Time left: the only qualifying release is the Dec 8\u20139 FOMC SEP, published Dec 9. That is about 7 days from today, Dec 2.\n\n(b) Status quo: the September median for end-2027 was 4.125% (printed 4.1%). If the Fed hikes 25bp in December as expected and the dots hold, the median stays at 4.125%, which resolves No. A median of 4.25% (printed 4.3%) would also resolve No. Yes needs a median of at least 4.375% (printed 4.4%), one full notch higher.\n\n(c) No scenario: the Fed hikes to 4.00\u20134.25% in December and the committee treats that as the peak. Participants keep the plateau through 2027, or only one or two shift up. The median then stays at 4.125% or moves to 4.25%. The 2023 precedent fits this: dots implying further hikes were pulled back by the next SEP.\n\n(d) Yes scenario: hot inflation (core PCE 3.3%, headline 3.8%) and hawkish talk (Waller floating a 50bp hike, Cook and Hammack dissenting for a hike) push more participants to see further tightening in 2027. If eight participants are already at 4.375% for 2027, at least two more must join them to move the median there, and that is plausible after strong data. The 50bp upward revision between June and September shows the dots can move quickly.\n\nWeighing these: the arithmetic probably needs two or more participants to shift, and a December hike was already built into the September path. Against that, the inflation momentum is hawkish and the committee is close to the threshold. I put this somewhat below even odds, leaning on the status quo.\n\nProbability: 33%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.3,
+   "question_id": 47026,
+   "reasoning": "(a) The outcome is known on Dec 9, 2026, when the December FOMC decision and Summary of Economic Projections (SEP) are released. That is 7 days from today, and it is the only SEP in the window.\n\n(b) The status quo is No. The September 2027 median was 4.125% (reported as 4.1%). A median of 4.25% would also be No, so Yes needs the median to reach 4.375%, one full notch above the status quo.\n\n(c) **No scenario:** The Fed hikes 25bp on Dec 9 to 4.00\u20134.25%, which was already priced at about 99% and embedded in the September path. The dots then show a plateau, with the median 2027 dot staying at 4.125% or rising only to 4.25%. Participants treat the inflation pickup as something this hike answers. The September plateau-through-2027 reading persists, and the eight participants at 4.375% stay short of the ten needed.\n\n(d) **Yes scenario:** Hot October core PCE (3.3%) and strong growth data push at least two more participants up to 4.375% or higher for 2027, giving ten or more at that level. This is helped by Waller-style hawkishness, by Cook and Hammack already dissenting for a hike, and by the 50bp upward revision between June and September. A larger December hike would make this more likely.\n\n**Weighing it:** Eight of 19 participants are already at 4.375% for 2027, and that figure is the most hawkish dot. The median needs two more to move up. Inflation momentum and the recent pattern of upward revisions make that plausible. The market-implied path near 4.13% after December, the dots already pricing the December hike, and the usual inertia of the median all favor No. I put the chance of Yes at somewhat under one in three.\n\nProbability: 30%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.57,
+   "question_id": 47026,
+   "reasoning": "**(a) Time left:** The only Summary of Economic Projections in the window comes out with the FOMC decision on December 9, 2026, at 2:00 PM ET. That is about 7 days away, and the question will be known that afternoon.\n\n**(b) Status quo outcome:** No. The September 2026 median for end-2027 was 4.1% (a dot of 4.125%). If the dots stay unchanged, or even rise to a 4.25% median that prints as 4.3%, the question resolves No. Yes needs a printed 4.4% or higher, meaning a median dot of 4.375%.\n\n**(c) No scenario:** The Fed hikes 25bp in December to 4.00\u20134.25%, which the September dots already anticipated. Most participants treat that as the peak, and the September \"plateau through 2027\" path holds. The 2027 median stays at 4.125%, or at most one participant moves up so it prints 4.3%. A December 2023-style drift toward pausing would also give No.\n\n**(d) Yes scenario:** Hot inflation pushes at least two more participants into the 4.375%+ group for 2027. Core PCE accelerated to 3.3% and headline PCE to 3.8% in October. Waller floated a 50bp hike, and Cook and Hammack dissented in favor of hiking in October. If eight participants were already at 4.375% in September, two shifts would make the 10th of 19 dots 4.375%, and the median would print 4.4%. A 50bp December hike would also make higher 2027 dots very likely.\n\n**Rationale:**\n- **For No (status quo):** The status quo is No, and markets imply a policy rate of roughly 4.13% after December with no clear further climb.\n- **For Yes, the distribution is close:** Eight of 19 participants were already at the higher level, so only two need to move.\n- **For Yes, the data have shifted hawkish since September:** Inflation is accelerating, there were hawkish dissents in October, and Waller, usually a dovish voice, has floated a 50bp hike.\n- **For Yes, the hiking-cycle base rate:** In 2022\u201323, next-year medians rose at five of six SEP transitions.\n- **Remaining uncertainty:** The count of eight is unverified, and the Fed may prefer to signal a peak after delivering the December hike.\n\nOn balance I put Yes modestly above even.\n\nProbability: 57%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will the Fed's median 2027 projection exceed 4.3% in a SEP published before Dec 10, 2026?**\n\n**Current state**\n\n- **Last SEP (Sept 16, 2026):** The median for end-2027 was 4.1%. Median federal funds rate projection, 2027: 4.1% 2026-09-16, prior 3.6% (2026-06-17). Econvitals lists the underlying median dot as 4.125%. 2027 \u00b7 4.125% \u00b7 4.1%. A few secondary sources say \"about 4.0%\" for 2027, which conflicts with the Fed's own figure, so use the 4.1% / 4.125% number.\n- **Threshold math:** Because the median sits at 4.125%, a 2027 median of 4.25% would still resolve No (it is not above 4.3%). Yes requires a median of at least 4.375%, which is one more 25bp step.\n- **Policy rate:** The target range is 3.75%\u20134.00% after the September hike, the first hike since 2023, and the Fed held again on Oct 28 by a 10\u20132 vote. Cook and Hammack wanted a hike at that meeting.\n- **September dot detail:** The most hawkish participant sees the policy rate at 4.375% in 2026 and 2027. By the end of 2027, eight participants project a rate of 4.375%. Eight participants at 4.375% for 2027 is the key fact here: a few more shifts up could push the median to 4.375%.\n- **Recent revision size:** The 2027 median moved from 3.6% in June to 4.1% in September, a 50bp change in one quarter (see the June \u2192 September figures above).\n\n**Market pricing for the December meeting**\n\n- The December FOMC meeting is Dec 8\u20139, with the decision on Wednesday, Dec 9 at 2:00 PM ET and the SEP released alongside it. December 8\u20139, 2026 \u00b7 decision Wednesday, December 9, 2026, 2:00 PM ET \u00b7 with economic projections (dot plot). The Dec 9 release falls inside the window before Dec 10.\n- Market pricing for a 25bp hike is very high. As of Nov 27, CME FedWatch put a 99.2% probability on a quarter-point hike at the December 8-9 meeting. Kalshi's odds show a 25bp hike 94% and a hike of more than 25bp 6%. The Kalshi page's date is not clear, so treat its figure as approximate.\n- Pricing for a larger move is small but not zero. Governor Christopher Waller said in mid-November that \"a 50-basis-point hike in the policy rate should be considered at the December meeting.\"\n- Market-implied path: Kalshi says its markets imply a fed funds rate of 4.13% after the December 2026 meeting, and 3.23% at the end of 2036. That implies a post-December rate near 4.125%, not a higher path into 2027.\n- Inflation context: US core PCE inflation accelerated to 3.3% in October, while headline PCE reached 3.8%. Some reports also describe this morning's government data on growth and inflation came in strong, which is consistent with a hawkish tilt.\n\n**Scheduled before the question closes**\n\n- Dec 8\u20139 FOMC meeting, with the Dec 9 SEP and dot plot as the only projection release in the window. The December meeting is the last scheduled FOMC of the year, an SEP meeting with a new Summary of Economic Projections and a new dot plot, and there is no November meeting in between.\n- I did not verify the exact SEP release time or any Fed-published calendar beyond the secondary-source dates above.\n\n**Base rates**\n\n- I did not find a systematic base rate for how often the median 2027 dot moves up by one notch between SEPs. Econvitals has a dataset of 59 meetings from 2012 to 2026, but I did not retrieve its summary statistics.\n- The most recent movement is informative: 2027 rose 50bp in one quarter (June \u2192 September). Earlier 2026 revisions were also upward (2026 median from 3.8% to 4.1%).\n- Some sources describe the September path as a peak plateau through 2027, not a continuing climb.\n\n**How it resolves if nothing changes**\n\n- If the Fed hikes 25bp on Dec 9 (the consensus), the target range would move to 4.00%\u20134.25%, a midpoint of 4.125%. The Dec SEP would then need to show a 2027 median at 4.375% or higher to resolve Yes.\n- Holding the September trajectory (2027 median at 4.125%) would resolve No. A 2027 median of 4.25% would also resolve No, since 4.25% is not above 4.3%.\n- A Yes outcome requires the median to move up at least one full notch. The September dots already showed eight participants at 4.375% for 2027, so this is close, but I did not find the current count or an updated distribution for December.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** I found nothing showing the question is already decided. The Dec 8\u20139 SEP is the only projection release in the window, and it has not been published as of Dec 2.\n\n**1. Base rate**\n- In the 2022\u201323 hiking cycle, the median for the following year rose at most consecutive SEPs. The 2023 median went from 2.75% (March 2022) to 3.75%, 4.625%, then 5.125% (December 2022). The table of SEP medians since 2022 lists these values.\n- The 2024 median then went 4.25% (March 2023), 4.625% (June), 5.125% (September), and fell to 4.625% in December 2023, when the Fed paused. Across these six transitions, five moved up and one moved down.\n- I did not find a count covering all SEPs since 2012. The Econvitals dataset has 59 meetings, but I did not retrieve its summary.\n- The 2027 median moved from 3.6% in June to 4.1% in September, a 50bp rise in one quarter, after the Fed's first hike since 2023.\n\n**2. Primary source**\n- I did not access the Fed page directly. Secondary copies of the Fed's table show the September 16, 2026 median at 4.1% for 2027, 3.9% for 2028, and 3.2% longer run.\n- The Fed reports medians to one decimal. A median of 4.25% would likely print as 4.3%, which is not above 4.3%. A Yes would need a printed 4.4% or higher. Confirm this on the December table.\n\n**3. Strongest evidence against Yes**\n- The 2023 precedent: in September 2023, 12 of 19 participants projected one more hike, and by December none did. In September 2023, 12 of 19 officials projected one more hike; by December 2023 none did.\n- Arithmetic (my calculation, assuming 18 dots and 8 at 4.375% for 2027, a figure from a secondary source): the median is the average of the 9th and 10th dots, both of which sit in the lower group. One dot moving to 4.375% lifts the median to about 4.31%, which prints as 4.3%. Yes therefore needs at least two participants to move up.\n- A December hike was already anticipated in the September 2026 path, so a hike alone does not necessarily raise the 2027 dot.\n\n**Could not verify**\n- The first rundown's market figures (CME 99.2%, Kalshi 94%), the Waller remark, and the October 28 vote were not checked in my searches.\n- I could not confirm the full September 2027 dot distribution, so the count of eight is unverified.\n- I found no systematic base rate covering all SEPs.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-02T09:06:52.330661+00:00",
+ "scheduled_resolution_time": "2026-12-11T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46769"
+}
