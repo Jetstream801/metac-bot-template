@@ -1,0 +1,313 @@
+{
+ "accessed_at": "2026-12-02T00:43:57.454241+00:00",
+ "close_time": "2026-12-02T03:41:09+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.151726,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001223,
+   "in": 4729,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015438,
+   "in": 3804,
+   "out": 783,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.036444,
+   "in": 9402,
+   "out": 1764,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.004742,
+   "in": 17108,
+   "out": 6062,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024842,
+   "in": 34094,
+   "out": 2866,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024206,
+   "in": 27187,
+   "out": 2975,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.043944,
+   "in": 4701,
+   "out": 1257,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000887,
+   "in": 2296,
+   "out": 1314,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-02T03:41:09+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-02T00:45:10.773486+00:00",
+ "num_forecasters": 21,
+ "open_time": "2026-12-02T00:41:09+00:00",
+ "post_id": 46900,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "December 11, 2026 \u2014 no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)",
+    "probability": 0.28
+   },
+   {
+    "option_name": "December 12\u201331, 2026",
+    "probability": 0.05666666666666667
+   },
+   {
+    "option_name": "January 2027",
+    "probability": 0.10333333333333333
+   },
+   {
+    "option_name": "February 2027",
+    "probability": 0.20333333333333334
+   },
+   {
+    "option_name": "March 2027",
+    "probability": 0.31333333333333335
+   },
+   {
+    "option_name": "April 1, 2027 or later",
+    "probability": 0.04333333333333334
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47158,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "December 11, 2026 \u2014 no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)",
+      "probability": 0.25
+     },
+     {
+      "option_name": "December 12\u201331, 2026",
+      "probability": 0.03
+     },
+     {
+      "option_name": "January 2027",
+      "probability": 0.09
+     },
+     {
+      "option_name": "February 2027",
+      "probability": 0.22
+     },
+     {
+      "option_name": "March 2027",
+      "probability": 0.37
+     },
+     {
+      "option_name": "April 1, 2027 or later",
+      "probability": 0.04
+     }
+    ]
+   },
+   "question_id": 47158,
+   "reasoning": "(a) Time left: 9 days, until 11:59 p.m. ET on December 11, 2026.\n\n(b) Status quo: no new law is enacted by the deadline, so the answer is \"December 11, 2026\" and a lapse begins December 12. A lapse is not a strong default, though. Both parties usually avoid a shutdown, and the first post-election deadline has been extended in six of six midterm lame ducks.\n\n(c) Unexpected scenarios:\n- Democrats in the Senate block a CR over Iran war restrictions, and the shutdown begins on a Saturday. This is plausible because the deadline falls on a weekend. Congress could also pass a short CR in the final days, which would resolve to \"December 12\u201331\".\n- A full-year omnibus or minibus package is enacted, which resolves to \"April 1, 2027 or later\". This is unlikely given the zero Senate markups.\n\nReasoning on the main uncertainty, the length and timing of any CR:\n- Kalshi put the shutdown odds at about 44% on November 25. That market likely asks whether a shutdown occurs at all, which is not quite the same as a lapse at the deadline, but it is close. The shutdown risk is real because the Iran war dispute, the Senate Democratic leadership fight, and the Democrats' incoming majority all add friction.\n- The Democrats' incoming majority gives Democrats an incentive to prefer a short CR, ending in February or earlier. Republicans want March or later. A compromise could land in late February or March. The White House floated March 31, and Rounds said February or March.\n- Because the Senate needs 60 votes, Democrats have leverage over the length. Senate Democrats likely need either war restrictions or a shorter CR, so a compromise date in February or early March is plausible. January is also plausible per Murray.\n- Even a lapse may be brief. A bill could be enacted within days of the deadline, but that would not change the resolution, since the question only counts laws enacted by December 11.\n- I put the probability of a lapse at about 25%, which is lower than the market's 44%. Congress usually acts at the deadline, and the 90-6 vote in August shows broad willingness to pass stopgaps, although this time the Iran dispute is a real obstacle.\n- If a CR is enacted (about 74%), I split it roughly as follows: January 12%, February 30%, March 45%, and later than March 4% (a full-year bill). The \"December 12\u201331\" option is only about 3%, since a short CR for a few days could be used to finish a deal.\n\nResulting probabilities:\n- Lapse: 0.25\n- December 12\u201331: 0.03\n- January: 0.09\n- February: 0.22\n- March: 0.37\n- April 1 or later: 0.04\n\nThese sum to 1.00.\n\nOption_A: 0.25\nOption_B: 0.03\nOption_C: 0.09\nOption_D: 0.22\nOption_E: 0.37\nOption_F: 0.04",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "December 11, 2026 \u2014 no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)",
+      "probability": 0.28
+     },
+     {
+      "option_name": "December 12\u201331, 2026",
+      "probability": 0.04
+     },
+     {
+      "option_name": "January 2027",
+      "probability": 0.12
+     },
+     {
+      "option_name": "February 2027",
+      "probability": 0.21
+     },
+     {
+      "option_name": "March 2027",
+      "probability": 0.30999999999999994
+     },
+     {
+      "option_name": "April 1, 2027 or later",
+      "probability": 0.04
+     }
+    ]
+   },
+   "question_id": 47158,
+   "reasoning": "(a) The outcome is known on December 11, 2026 at 11:59 p.m. ET, so there are 9 days left from today, December 2.\n\n(b) If nothing changes, no extension is enacted. The answer is then \"December 11, 2026\" and a lapse begins on December 12. The status quo is the current CR expiring.\n\n(c) Surprising scenarios:\n- Congress enacts a short CR, for example to December 18 or into January, as a bridge while the Iran war and defense-funding talks continue. That would resolve to \"December 12\u201331\" or \"January 2027.\"\n- Congress enacts a long CR into March. The Republicans have the White House, Senate, and House until January 3, and they would want to keep funding levels from falling to Democratic control. That is why the March 31 date is plausible.\n- Democrats win the January or February date, since they will hold both chambers after January 3 and have little reason to prolong Republican leverage.\n\nKey considerations:\n- Prediction markets put the chance of a shutdown at about 44%, which is high. Markets on shutdowns often overestimate the chance of a lapse, though this case has real friction: Senate Democrats are demanding war restrictions, there is a leadership fight, and no text exists as of December 2.\n- A CR needs 60 Senate votes. Republicans hold roughly 53, so they need at least 7 Democrats. The war-restriction bloc is only about 4 senators, which is not enough to block it, but the Senate floor is slow and any single senator can delay it. A deal still seems likely before the deadline.\n- On the December 11 deadline itself, I put the lapse chance at roughly 30%.\n\nConditional on a CR passing, the end date is uncertain:\n- The Republicans and the White House want March 31.\n- DeLauro wants February, and Murray wants January.\n- Rounds says February or March.\n- A compromise on a mid-to-late February or March date is plausible. If Republicans have the votes in the Senate, they may need Democratic votes, which pushes the date earlier. Democrats gain leverage after January 3, so they will want a date soon after that.\n\nI put a CR into March at about 30%, February at about 20%, January at about 12%, a December date at about 4%, and a full-year or omnibus act at about 4%.\n\nOption_A: 0.28\nOption_B: 0.04\nOption_C: 0.12\nOption_D: 0.21\nOption_E: 0.31\nOption_F: 0.04",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "December 11, 2026 \u2014 no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)",
+      "probability": 0.2799999999999999
+     },
+     {
+      "option_name": "December 12\u201331, 2026",
+      "probability": 0.09
+     },
+     {
+      "option_name": "January 2027",
+      "probability": 0.12
+     },
+     {
+      "option_name": "February 2027",
+      "probability": 0.2
+     },
+     {
+      "option_name": "March 2027",
+      "probability": 0.26
+     },
+     {
+      "option_name": "April 1, 2027 or later",
+      "probability": 0.05
+     }
+    ]
+   },
+   "question_id": 47158,
+   "reasoning": "(a) The outcome is known in about 9 days, at 11:59 p.m. ET on December 11, 2026.\n\n(b) The status quo is that no new law is enacted and a lapse begins on December 12. The question treats a lapse as the \"no extension\" outcome, so that is what resolves if nothing changes. Nothing has moved yet: no CR text has been released, Thune calls the talks \"very fluid,\" and the Iran war riders are unresolved. Prediction markets put shutdown odds at about 44%.\n\n(c) An unexpected outcome would be a quick bipartisan CR with a short war-funding provision, passed in the last week. That would land on a date in January, February, or March. Another surprise would be an omnibus or full-year package, which is unlikely in this window.\n\n**Reasoning on timing.** Democrats are about to take both chambers on January 3, so they gain leverage the longer the outgoing Congress waits. They would want a short CR, in the range of late January to February. Republicans and the White House want March 31 or later. A compromise could land in February or March.\n\nThe Senate needs 60 votes, so Democrats' demands carry weight. The last CR passed 90-6 in the Senate, which shows bipartisan appetite. Still, the war restrictions and the $350B defense request complicate a deal. A Senate Democratic leadership fight adds uncertainty.\n\nThe shutdown odds of about 44% as of Nov 25 may be somewhat high, because deadlines usually produce a deal. But the question's Dec 11 deadline is a Friday, and a lapse beginning Saturday gives a bit of slack. Congress might also pass a short CR of a few days to a week if the talks run long. A CR enacted through, say, Dec 18 is plausible, so Dec 12\u201331 deserves some weight.\n\nMy estimate for a lapse is about 30%. Given a CR is enacted:\n- Dec 12\u201331: 10%\n- January: 12%\n- February: 18%\n- March: 25%\n- April or later: 5%\n\nMid-to-late February is the compromise date, and March 31 is the Republican and White House ask. Republicans, who control the current Congress, are the ones who must pass it, so March is slightly more likely than February.\n\nOption_A: 0.28\nOption_B: 0.09\nOption_C: 0.12\nOption_D: 0.2\nOption_E: 0.26\nOption_F: 0.05",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "December 11, 2026 \u2014 no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)",
+      "probability": 0.30999999999999994
+     },
+     {
+      "option_name": "December 12\u201331, 2026",
+      "probability": 0.1
+     },
+     {
+      "option_name": "January 2027",
+      "probability": 0.1
+     },
+     {
+      "option_name": "February 2027",
+      "probability": 0.18
+     },
+     {
+      "option_name": "March 2027",
+      "probability": 0.26
+     },
+     {
+      "option_name": "April 1, 2027 or later",
+      "probability": 0.05
+     }
+    ]
+   },
+   "question_id": 47158,
+   "reasoning": "**(a) Time left:** The outcome will be known by 11:59 p.m. ET on December 11, 2026. That is about 9\u201310 days from today (December 2). Publication of the enacted text may lag, but what counts is the law as enacted.\n\n**(b) Status quo:** No new law has been enacted and no CR text has been released. If nothing changes, the answer is \"December 11, 2026,\" with a lapse beginning December 12.\n\n**(c) Unexpected scenario:** Senate Republicans pair a $350B defense plus-up with Kaine-style limits on offensive operations in Iran. That wins enough Democrats for cloture on a full-year omnibus or a full-year CR, and the result is \"April 1, 2027 or later.\" A second possibility is that talks stall right before the deadline and Congress passes a one-week CR to December 18. That falls in \"December 12\u201331, 2026,\" and the date could then slip again.\n\n**Rationale**\n\n*Status quo and lapse risk.*\n- With 9 days left and no text, the status quo carries real weight.\n- Kalshi priced a shutdown at about 44% on November 25.\n- Lame-duck history mostly favors extensions: the first post-election deadline was extended in all six midterm lame ducks since 2002.\n- In 2018, the 2-week extension still ended in a lapse.\n- The Iran war-powers demands and the Democratic leadership election (Schumer vs. Van Hollen) add volatility. However, the four-senator holdout bloc alone cannot block cloture if most Democrats go along.\n- Both chambers passed the last CR by huge margins, so a clean extension could move quickly once leaders agree on text.\n- I put the lapse at about 30%, a little below the market because Congress usually blinks.\n\n*Duration if a CR passes.*\n- Democrats take both chambers on January 3, so they want a short CR: DeLauro says February, Murray says January.\n- Republicans and the White House want March 31.\n- Rounds' framing of \"February or March\" looks like the likely landing zone, with March slightly favored because Republicans control the current Congress and the White House requested it.\n- A short bridge CR into late December is a common lame-duck pattern when a deal is close or text needs time.\n- A full-year package is unlikely: no Senate markups have happened and outgoing Republicans have little incentive to finish.\n\nOption_A: 0.31\nOption_B: 0.10\nOption_C: 0.10\nOption_D: 0.18\nOption_E: 0.26\nOption_F: 0.05",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: next U.S. federal funding deadline (as of Dec. 2, 2026)**\n\n**Current state**\n- The governing law is the Continuing Appropriations and Extensions Act, 2027 (H.R. 6500), now P.L. 119-103. Its stopgap provides continuing FY2027 appropriations to federal agencies through the earlier of December 11, 2026, or the enactment of the applicable appropriations act. The President signed the CR into law in early September (the White House and other sources give September 2).\n- Full-year status: No FY 2027 appropriations bill has been enacted. The House has passed three of 12. Those three are Military Construction-VA, Agriculture, and National Security-State. The Senate Appropriations Committee released draft text of all 12 bills by November 16 but had not marked up or passed any as of November 22.\n- Latest negotiation news (Dec. 1\u20132): Senate Majority Leader Thune called talks \"very fluid\" with no deal in sight. Lawmakers are weighing full-year bills against a short-term CR, and some Republicans reportedly prefer a stopgap that runs into or through March 2027. The White House sent Congress a list of funding increases it wants in any stopgap, and the bill would run through March 31. Some Democrats prefer late February or March as the new deadline.\n- Sticking points: disagreements over defense spending and the Trump administration's war in Iran are complicating talks. Some Democrats are demanding restrictions on Iran war funding.\n- Anomalies: OMB's requests for the next stopgap had not reached Congress as of November 12, and Roll Call reported that no decision had been made on the period they would cover. I did not find a more recent update on this.\n\n**Scheduled events before the cutoff**\n- December 11, 2026 (Friday): current CR expires. If Congress has not enacted the regular spending bills or another stopgap by the end of that day, a funding gap begins on December 12, a Saturday.\n- December 15: Sherrod Brown will be sworn in, reducing the Republican Senate majority.\n- January 3, 2027: Republicans lose their majorities when the new Congress begins. This is why some observers see the December window as a fight over the next Congress's power.\n- I did not find a confirmed floor schedule or vote date for a CR or minibus in either chamber.\n\n**Base rates**\n- A source tracking midterm lame-duck years reports that in six of six cases Congress passed at least one more stopgap after the first post-election deadline. It also reports that twice (2014 and 2022) the outgoing Congress finished full-year funding before it left. In four of the six cases, full-year funding arrived 70 days or more after the first deadline. I did not verify this tally against the primary records.\n- Several sources say a CR is all but inevitable or that both parties increasingly expect to punt it to next year with a stopgap bill. Those are reporting-based expectations, not votes.\n\n**How the question resolves if nothing changes**\n- If no enacted law extends all twelve acts before the cutoff, the answer is **December 11, 2026**, and a lapse starts 12:01 a.m. ET on December 12.\n- Any enacted CR covering all twelve acts would resolve to its general end date. The main candidates are a date in January 2027 (for example, January 30) or March 2027 (for example, March 31, the date the White House reportedly requested). A full-year act would resolve to April 1, 2027 or later.\n- Partial measures would not change the answer unless they cover all twelve acts. The House and Senate have passed some individual bills, but none has been enacted.\n- Note that P.L. 119-103 includes some act-specific provisions that end on other dates (for example, CJS language tied to enactment of that act). Under the question's rules, these do not change the general expiration date.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (P.L. 119-103):** I did not find the govinfo text of any newer law. As of December 1, none of the 12 regular FY2027 spending bills is law: the House has passed 3 and the Senate none. The current stopgap was approved by the House 370-48 to remain funded through December 11, 2026, and the President signed it on September 2. A December 2 report says a stopgap bill is expected to extend funding through March or later. That is reporting, not a vote.\n\n**Base rate**\n- CRS counts 15 lame-duck sessions from 1994 to 2016. Across them, 26 continuing resolutions were enacted during lame duck sessions, 36 before, and 10 after. A 2026 CRS update says in 11 of the 13 21st century lame duck sessions, Congress passed regular appropriations bills or continuing resolutions.\n- For midterm lame ducks, a gov.house tally covers six cases since 2002. It says in all six midterm lame ducks since 2002 the first deadline after the election was extended. Outcomes: 2014 and 2022 finished full-year funding before leaving; 2002, 2006 and 2010 passed stopgaps into the new year; 2018 funding lapsed when the second deadline, December 21, passed. The same source says that in four of six cases full-year funding arrived 70 or more days after the first deadline. This is a secondary tally; I did not check it against primary records.\n- The question's own mechanics apply here. In the FY2027 cycle, a lapse on December 12 would be the first after a stopgap expiration, not a shutdown already in progress.\n\n**Strongest evidence against the first rundown's outcome (a stopgap past December 11)**\n- Bipartisan appetite for stopgaps is strong. The Senate passed the last CR 90-6 in August, and the House vote came under suspension, so a clean extension could move quickly if leaders agree on text.\n- Lame-duck history favors finishing before departure in a minority of cases (two of six), so an extension by December 11 is not the base-rate default. The 2018 lapse shows deadlines can slip.\n- Sticking points are real: negotiators are debating whether the extension should run through March or later, with some Democrats demanding restrictions on Iran war funding. Those disputes could delay enactment past Friday.\n\n**Already decided?** No. No FY2027 act or new CR is enacted, so December 11 remains the operative date for now.\n\n**Could not find:** a floor schedule or vote date for any CR or minibus; whether OMB's anomaly request has been transmitted; a primary-source confirmation of the 70-day tally; and any enacted text after P.L. 119-103.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-02T00:44:26.730031+00:00",
+ "scheduled_resolution_time": "2026-12-12T04:59:00+00:00",
+ "status": "forecast",
+ "title": "What will be the next U.S. federal funding deadline set by appropriations legislation enacted by 11:59 p.m. ET on December 11, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46900"
+}
