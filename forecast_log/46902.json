@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-02T10:21:59.265025+00:00",
+ "close_time": "2026-12-02T13:08:08+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.15974,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000946,
+   "in": 4399,
+   "out": 1012,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01568,
+   "in": 3920,
+   "out": 784,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.033938,
+   "in": 9574,
+   "out": 1479,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001789,
+   "in": 14110,
+   "out": 756,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025142,
+   "in": 35488,
+   "out": 3187,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037915,
+   "in": 60806,
+   "out": 3668,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.043148,
+   "in": 4787,
+   "out": 1200,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001182,
+   "in": 2974,
+   "out": 1770,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-02T13:08:08+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-02T10:23:10.830810+00:00",
+ "num_forecasters": 184,
+ "open_time": "2026-12-02T10:08:08+00:00",
+ "post_id": 46902,
+ "prediction": 0.27,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47160,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.27,
+   "question_id": 47160,
+   "reasoning": "(a) Time left: about 10 days. Today is Dec 2, and the question resolves at noon EST on Dec 12. Funding expires at the end of Dec 11.\n\n(b) Status quo: if nothing changes, no new CR is enacted and a lapse is in effect at noon on Dec 12, so the question resolves YES. The status quo is a shutdown, but Congress has strong incentives to act, and most deadlines end in a stopgap.\n\n(c) No scenario: Democrats drop or lose the Iran funding-limit amendment, or Republicans agree to a vote on it that fails. A CR running to January through March then passes both chambers by Dec 11 or 12. The President signs before noon Saturday. Congress often passes a CR at the deadline, and the question allows a signature as late as noon Saturday.\n\n(d) Yes scenario: the Iran dispute blocks the 60 Senate votes needed, or House Republicans and Democrats disagree over CR length or the Iran language. The Senate Democratic leadership transition slows talks, and the NDAA competes for floor time. No bill is signed by noon Dec 12. Even a brief lapse over the weekend would resolve YES if it lasts past noon. This Congress has already had several lapses: Oct\u2013Nov 2025, Jan 31\u2013Feb 3 2026, and Feb 14\u2013Apr 30 2026.\n\nOther considerations:\n- Markets show about 24\u201326%.\n- No CR text had been introduced as of Dec 1. With 10 days left that is not alarming, but this Congress has shown it can fail.\n- The Iran war creates a real partisan dispute. However, Democrats have just endured long shutdowns, and the political cost of another one before the holidays is high. Democrats may offer the Iran amendment, lose the vote, and still pass the CR.\n- Timing of signature: if Congress passes it Friday night, Trump will sign it quickly, so a lapse would be only hours long. If passage slips to Saturday, the question could still resolve NO if signed before noon. That helps NO a little.\n- Recent history shows elevated shutdown propensity. I'd put the probability slightly above the markets, at about 27%.\n\nProbability: 27%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.3,
+   "question_id": 47160,
+   "reasoning": "(a) Time left: about 10 days. Today is Dec 2 and the question resolves at noon EST on Dec 12. Congress has roughly 9 days, with the Dec 7-11 session week as the main window.\n\n(b) Status quo: no new CR is enacted, a lapse begins at 12:00 a.m. on Dec 12, and the question resolves YES. The status quo here is a mechanical default. The CR expires and nothing replaces it unless Congress acts.\n\n(c) No scenario: Leaders agree on a short CR running to January through March. The Senate gets 60 votes, probably after a vote on a Democratic Iran amendment that fails, or after Democrats accept a symbolic concession. The House passes it and Trump signs it by Friday night or Saturday morning. The NDAA and the Iran dispute do not derail it. Most deadline-day outcomes look like this, and both parties say a CR is all but inevitable.\n\n(d) Yes scenario: Democrats insist on Iran war-funding limits and Republicans refuse. Or the Senate leadership transition, floor time taken by the NDAA, or the House and Senate failing to align on a CR length means no bill is signed by noon Dec 12. Even a brief lapse would count YES if it is still in effect at noon Saturday. Congress has missed several deadlines in this period: lapses in Oct 2025, Jan-Feb 2026, and Feb-Apr 2026. Democrats also have strong base pressure on Iran, and no CR text existed as of Dec 1.\n\nWeighing these: markets put the odds at about 24-26%. This Congress has an unusually high lapse rate, and the Iran dispute is real. But the Democratic base was apparently burned by the long shutdowns. A CR without Iran riders could still draw enough Democratic votes, and Republicans might permit an amendment vote. Time is also tight, because any single senator can delay passage, which makes a short lapse over the weekend plausible. A bill passed Friday night but signed after noon Saturday is unlikely, since Trump would sign quickly. A lapse starting at midnight that is resolved by Saturday morning is also unlikely, because Congress is rarely in session then. Passage within the deadline matters most, and I put that at about 70%.\n\nProbability: 30%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.3,
+   "question_id": 47160,
+   "reasoning": "(a) Time left: about 10 days until the deadline, which is 11:59 p.m. EST on December 11. The outcome is known by noon on December 12, roughly 10.5 days from now.\n\n(b) Status quo: no new CR is enacted by the deadline, so a lapse begins at 12:00 a.m. December 12 and is still in effect at noon. That would resolve YES. The status quo here is the lapse, not continued funding. Funding continues only if Congress acts, and no CR text existed as of November 30.\n\n(c) NO scenario: Congress passes a short CR running to January through March. Senate Democrats trade away the Iran amendment, or the amendment gets a failed vote, and the CR clears both chambers in the week of December 7-11. Trump signs it before the deadline. Senators in both parties expect a CR, and the deadline-forcing pressure typically produces a last-minute deal. A CR could also pass with a brief weekend lapse that ends before noon, but that is unlikely given the Saturday timing. A lapse could also be avoided if the bill is signed Friday night.\n\n(d) YES scenario: Iran war-powers fights, the Democratic leadership transition and the NDAA's competition for floor time stall a CR. Republicans reject Iran language and Democrats hold out. Alternatively, the Senate passes a CR the House can't take up in time, or the House and Senate pass different versions. Any gap at noon on Saturday resolves YES. Procedural delays in the Senate, where a single senator can slow things down, could also push passage past the deadline. This Congress has already had several lapses (Oct-Nov 2025, Jan-Feb 2026, Feb-Apr 2026), which shows a high willingness to let deadlines pass.\n\nWeighing these: markets put the odds at about 24-26% around late November. The Hill reported rising shutdown odds. Democrats have been burned by long shutdowns and may be less eager to repeat one, and Republicans likely want to avoid one before the holidays. The Iran issue is a real obstacle, but Democrats may accept a vote on the amendment and then fold. Also, no ceasefire is in place and Democratic leadership is in flux. Because the Senate needs 60 votes, Democrats have leverage. Given the repeated shutdowns this Congress, I'd go somewhat above the market, around 30%.\n\nProbability: 30%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.27,
+   "question_id": 47160,
+   "reasoning": "(a) **Time until the outcome is known:** about 10 days. Funding expires at the end of Friday, December 11, and the question is judged at noon EST on Saturday, December 12, 2026.\n\n(b) **Status quo outcome:** if nothing changes, there is a lapse and the question resolves YES. No continuing resolution (CR) text exists and none of the 12 FY2027 bills is law. Without new law, funding legally lapses at 12:00 a.m. on December 12.\n\n(c) **Scenario for NO:** the new Senate Democratic leader settles the caucus's position soon after the December 1 election. Democrats accept a short \"clean\" CR, or one with symbolic, non-binding Iran language, running into January to April 2027. They do this to avoid a holiday shutdown and to push the fight into the new Congress, where post-midterm leverage may be better. The Senate clears it with 60+ votes and the House passes it December 10 or 11. Trump signs it late Friday or Saturday morning, before noon.\n\n(d) **Scenario for YES:** Democrats insist on binding Iran combat-funding limits. Republicans refuse, saying such language cannot pass the House or survive a veto. With the NDAA competing for floor time, no compromise clears 60 votes by Friday night. A lapse begins at midnight and continues through Saturday noon. Alternatively, a deal comes too late for passage in both chambers and signature before noon.\n\n**Rationale:** The status quo technically favors YES, since affirmative action is required to avoid a lapse. Still, Congress almost always passes deadline-week CRs, and leaders of both chambers call a stopgap \"all but inevitable.\"\n\nThis Congress is unusually prone to shutdowns, which pushes the other way:\n- the 43-day lapse in late 2025;\n- the 4-day and 76-day lapses in early 2026;\n- a Democratic caucus that has shown it will withhold votes over a policy fight.\n\nSeveral factors pull the risk back down:\n- **Lame-duck incentives:** both sides may prefer to punt to the new Congress.\n- **Holiday timing:** a shutdown going into the holidays is unattractive to both parties.\n- **Cost of the fight:** Democrats have just absorbed long shutdowns.\n- **Republican openness:** Thune says Republicans are \"looking at\" the Iran language, so some compromise wording, such as Kaine's narrower version, seems workable.\n\nPrediction markets put the risk at roughly 24\u201326%. I land near that figure, adjusted slightly upward for the recent pattern of lapses and the unresolved Iran dispute.\n\nProbability: 27%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: U.S. funding lapse in effect at 12:00 p.m. EST, Saturday, December 12, 2026**\n\n**Current state (as of December 2, 2026)**\n- Government is funded now. The stopgap, the Continuing Appropriations and Extensions Act, 2027 (signed September 2, 2026), runs through December 11, 2026. Sources cite it as H.R. 6500 or P.L. 119-103, and the Section 106(3) end date appears in several places ([gov.house](https://gov.house/government-shutdown/); [congresscountdown](https://www.congresscountdown.com/info/government-shutdown)).\n- Timing detail: one source says the CR expires at 12:01 a.m. on December 11 ([bizlegalservices](https://bizlegalservices.com/2026/12/01/preparing-for-a-possible-government-shutdown-what-to-know/)). Most others say funding runs through the end of Friday, December 11, with a gap starting December 12. The question's framing matches the latter.\n- No FY2027 regular bills are law. As of December 1, the House had passed 3 of the 12 bills and the Senate none ([gov.house](https://gov.house/government-shutdown/)). The White House had signed no FY2027 appropriations act or new CR through November 23 ([governmentshutdowntracker](https://governmentshutdowntracker.com/)).\n- Negotiations: The Senate Appropriations Committee released text for all 12 FY2027 bills ([frankfortlocal/Center Square](https://frankfortlocal.com/2026/11/22/u-s-senate-inches-forward-on-govt-funding-as-shutdown-deadline-looms/page/2/)). The White House sent its stopgap \"anomalies\" list around November 23 ([governmentshutdowntracker](https://governmentshutdowntracker.com/)). Senate Democrats have been on hold pending selection of a new leader ([The Hill](https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/)). Some Democrats want limits on military action in Iran attached to funding bills, and the Defense bill is the most contested ([Center Square](https://justthenews.com/nation/states/center-square/us-senate-inches-forward-govt-funding-shutdown-deadline-looms)). Republican senators warned that a $350 billion defense push through reconciliation could raise shutdown risk ([The Hill](https://thehill.com/homenews/senate/6217691-republican-reconciliation-threatens-government-funding/)). I did not find confirmed text of a new CR or a scheduled floor vote.\n- Market odds (dated around the search, exact timestamp unclear): Polymarket showed 24% for a shutdown by December 12, and Kalshi showed 26% for a shutdown on December 12 ([Yahoo/AOL](https://www.yahoo.com/news/politics/articles/government-shutdown-december-2026-odds-164309424.html)). Treat these as snapshots, not current prices. An older think-tank forecast put a shutdown starting December 12\u201331 at 27% as of October ([TPG](https://www.thepoliticalgroup.com/forecasts/will-the-government-shut-down-in-december-2026)).\n\n**Scheduled before the question closes**\n- Funding expires at the end of December 11 (or 12:01 a.m. December 11, per one source). Any new law must be signed by 12:00 p.m. EST on December 12 to count.\n- I did not find the House or Senate floor schedule for the week of December 7\u201311, or a confirmed date for a CR vote.\n\n**Base rates**\n- Recent history is unusually shutdown-heavy. A shutdown began October 1, 2025 and ended November 12 (from my background knowledge; not confirmed in this search). In 2026, there was a four-day lapse from January 31 to February 3, and a 76-day lapse from February 14 to April 30 ([Wikipedia](https://en.wikipedia.org/wiki/2026_United_States_federal_government_shutdowns)). The Hill described the current risk as a possible third shutdown of Trump's second term ([The Hill](https://thehill.com/homenews/senate/6217691-republican-reconciliation-threatens-government-funding/)).\n- Lawmakers have repeatedly passed stopgaps near deadlines, but also repeatedly let deadlines lapse this Congress. I did not find a systematic count of how often a deadline-day lapse has been resolved within hours versus days.\n\n**Resolution if nothing changes**\n- If no new law is signed by the deadline, a lapse begins at 12:00 a.m. December 12 and remains in effect at noon that day, so the question resolves YES. A lapse that ends before noon December 12 resolves NO. Enactment requires presidential signature (or veto override) before noon; passage alone does not count.\n- Partial outcomes count: if some bills are enacted but others aren't, the question resolves YES.\n- Some sources expect a short stopgap into early 2027 ([frankfortlocal](https://frankfortlocal.com/2026/11/22/u-s-senate-inches-forward-on-govt-funding-as-shutdown-deadline-looms/page/2/)). Others said the next stopgap length (February, March 31, or mid-April) is unsettled ([governmentshutdowntracker](https://governmentshutdowntracker.com/)). Stopgap length matters only for whether a deal is signed in time, not for the resolution rule.\n\n**Gaps**\n- No confirmed text or vote schedule for a new CR as of December 2.\n- Conflicting details across sources: the CR end time (12:01 a.m. vs end of day December 11), and a reference to a \"December 4\" CR that appears to be the House's earlier version.\n- Market odds lack confirmed timestamps.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Rundown check: funding lapse at noon EST, Saturday, December 12, 2026**\n\n**1. Base rate**\n- Counts differ. One tally puts shutdowns since 1980 at 13 (resourcera), while CBS's history is titled as 15 lapses (CBS). Wikipedia says that since 1990, all funding gaps lasting more than a few hours have led to shutdowns.\n- Deadline-day CRs have usually passed. The tracker says Congress passed at least one more CR in December in five of the six years with a December deadline since 2018 . That is a December-specific count, not a count of deadline-day outcomes.\n- Recent lapses: the 43-day shutdown ran from October 1 to November 12, 2025 . The first rundown's 2026 lapses (four days, then 76 days) were not re-checked by me.\n\n**2. Primary source**\n- The tracker's funding-deadline page, last verified December 1, says the lapse begins at 12:01 a.m. Saturday, December 12, unless new funding is enacted . The criteria say 12:00 a.m. This does not change the answer, since both times fall before noon.\n- The same page says it found no new CR text in either chamber as of December 1, 2026.\n- The gov.house tracker, filed December 1, says none of the 12 regular FY2027 spending bills is law; the House has passed 3 and the Senate none.\n- I did not check Congress.gov action records directly.\n\n**3. Strongest evidence against the YES outcome**\n- Leadership signals point to a stopgap. The Hill reports that leading lawmakers in both chambers say a short-term stopgap is all but inevitable. Another report says leaders expect to move it through both chambers before midnight on Dec. 11.\n- Lapse risk is concentrated in one dispute. Duckworth, Kaine and Merkley want the stopgap to bar Iran force funding . Thune says Republicans are \"looking at it,\" and Wicker says it \"needs more work.\"\n- Any deal needs 60 Senate votes , so Democrats must bring Republicans along.\n- Timing favors NO: a bill signed any time before noon Saturday counts, so late-Friday or Saturday signing is possible.\n\n**Already decided?** No. Nothing is enacted, and no CR text or floor vote was confirmed as of December 1\u20132.\n\n**Could not find**\n- Any CR text, House or Senate floor schedule, or Congress.gov action for December 7\u201311.\n- A systematic count of how often deadline lapses ended within hours versus days.\n- Current market prices with timestamps.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-02T10:22:34.770608+00:00",
+ "scheduled_resolution_time": "2026-12-12T18:00:00+00:00",
+ "status": "forecast",
+ "title": "Will a federal funding lapse (shutdown) be in effect at 12:00 p.m. EST on December 12, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46902"
+}
