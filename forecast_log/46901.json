@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-02T06:33:44.708394+00:00",
+ "close_time": "2026-12-02T09:27:34+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.159582,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000793,
+   "in": 3907,
+   "out": 804,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015312,
+   "in": 3476,
+   "out": 836,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.030962,
+   "in": 8586,
+   "out": 1379,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001763,
+   "in": 13970,
+   "out": 732,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038329,
+   "in": 67293,
+   "out": 3200,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025008,
+   "in": 35208,
+   "out": 2975,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.046632,
+   "in": 4293,
+   "out": 1473,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000783,
+   "in": 2587,
+   "out": 1048,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-02T09:27:34+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-02T06:34:54.603834+00:00",
+ "num_forecasters": 85,
+ "open_time": "2026-12-02T06:27:34+00:00",
+ "post_id": 46901,
+ "prediction": 0.20999999999999996,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47159,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.24,
+   "question_id": 47159,
+   "reasoning": "(a) Time left: about 10.5 days, from 2 December until 00:00 KST on 13 December 2026.\n\n(b) Status quo: no motion has been filed or passed, so no case exists at the Court and no lead justice has been designated. That resolves NO.\n\n(c) NO scenario: the Democratic Party delays the vote. The party is prioritizing the budget, public opinion leans against impeachment, and the Korea Times reported a looser \"by end of December\" plan. Alternatively, the vote happens on 9 to 12 December, but the Court assigns a justice quietly and does not confirm the name. Or the vote falls on 11 or 12 December, pushing the assignment past the deadline.\n\n(d) YES scenario: the motion is filed on 3 December and reported at a plenary on 7 or 8 December. It passes on 9 December. The Court dockets the \ud5cc\ub098 case on 10 December and assigns a justice by random draw. Media then report the justice's name, citing the Court or legal circles, before 13 December.\n\n**Probability components**\n- The motion passes by 10 December: the plan is for a 9 December vote and the DP has the numbers, but timing is shaky and the budget deal could delay it. I put this at about 50%. A vote on 10 December would still leave time for a quick assignment, and a vote on 11 or 12 December likely would not.\n- The Court assigns within the window, given a 9 or 10 December vote: Yoon's case was assigned the next business day. Park's was assigned within about 0 to 2 days. I put this at about 85%.\n- The name becomes public in a way that counts, given assignment: the Court's recent practice is non-disclosure, but media usually report the name via legal circles. Whether that satisfies \"attributes the assignment to the Court\" is ambiguous. Press reports in the Yoon and Han cases did name the justice, and a lenient resolver would likely count them. I put this at about 60%.\n\nMultiplying gives roughly 0.5 \u00d7 0.85 \u00d7 0.6 \u2248 0.25.\n\nProbability: 24%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.2,
+   "question_id": 47159,
+   "reasoning": "(a) Time left: about 10.5 days, from 2 Dec to 00:00 KST on 13 Dec 2026.\n\n(b) Status quo: no motion has been filed or passed, so no lead justice has been assigned and the answer is NO.\n\n(c) NO scenario: The Democratic Party delays the vote. It could file on 3 Dec but report the motion at a later plenary or an extraordinary session, which would put the vote on 10\u201312 Dec or after. Or the vote happens on 9 or 10 Dec, but the Court assigns the case quietly and, as in the Yoon and Han cases, does not disclose the justice. Media reports might attribute the name only to \"legal circles\". A vote on 11 or 12 Dec would almost certainly push the assignment past the deadline, since 12 Dec is a Saturday.\n\n(d) YES scenario: The motion is filed on 3 Dec, reported on 7 or 8 Dec, and passed on 9 Dec. The Court receives it on 10 Dec and assigns a lead justice by random draw. Korean media then report the justice's name, citing the Court or Court officials, within the window. A lenient resolver would count that.\n\nProbabilities:\n- The motion passes by roughly 10 Dec: about 50%. The plan is fairly firm, the Democratic Party holds a majority, and the 9 Dec plenary is the last of the regular session. But the timing is unsettled, the budget is a priority, public opinion is lukewarm, and the party is also weighing an extraordinary session.\n- The Court assigns the justice by 12 Dec given a 9 Dec vote: about 80%. In the Yoon case the assignment came the next business day.\n- The name is public and attributed to the Court in a way the resolver accepts: about 55%. Media usually report the names, but the Court's official stance is non-disclosure. The question allows \"reporting by credible sources that attributes the assignment to the Court\", which is ambiguous, and reports citing legal circles would likely be accepted by a lenient resolver.\n\nCombined: 0.5 \u00d7 0.8 \u00d7 0.55 \u2248 0.22.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.28,
+   "question_id": 47159,
+   "reasoning": "(a) About 10 days remain, from 2 December to 00:00 KST on 13 December 2026.\n\n(b) The status quo is NO. No motion has been filed or passed, and no case exists at the Constitutional Court.\n\n(c) A NO scenario: The DPK delays the filing or the vote, for example by tying it to budget talks or reacting to public opinion, which is currently 50% against and 45% for. A vote on 9 December is possible, but a report on 7 or 8 December would put the vote within the window of 8 to 11 December. Alternatively, the vote could slip to 10 to 12 December, or later in December, in which case the Court's assignment might fall after 12 December. The Court might also assign a lead justice but decline to confirm it, with the media reports not clearly attributed to the Court. Even then, a lenient resolver would probably accept media reports.\n\n(d) A YES scenario: The motion is filed on 3 December and reported at a plenary on 7 or 8 December, or at the 9 December plenary. It passes on 9 or 10 December with the DPK's 170-plus seats. The resolution is served on the Court the next day, and the Court randomly assigns a lead justice within 0 to 2 days. Korean media report the name, citing the Court or legal circles, before 13 December.\n\nProbabilities:\n- The motion passes by 10 December: about 50%. The DPK's plan is a 9 December vote, but the plan has shifted. The Korea Times says \"by end of December\", and the party may use the 9 December plenary or hold an extra session. The DPK has a majority, and the party made it its official position. A report on 3 December, if the plenary schedule allows it, and a vote on 4 December are also possible, since 1 and 2 December plenaries have passed. A 9 December vote is stated as the plan. Probability of passage by 12 December is roughly 50-55%, and by 10 December about 45%.\n- Assignment within the window, given passage on 9 or 10 December: the vote on 9 December leads to assignment on 10 or 11 December, which is likely at about 85%. A vote on 10 December leads to assignment on 11 December at about 60%, and 11 December is a Friday, so that works. A vote after 10 December would likely fail.\n- Disclosure, given assignment: the Court says it does not disclose, but media reported the names in the Yoon and Han cases, citing legal circles. For resolution this is probably accepted at about 75%.\n\nOverall: 0.5 \u00d7 0.8 \u00d7 0.75 \u2248 0.30.\n\nProbability: 28%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.21,
+   "question_id": 47159,
+   "reasoning": "**(a) Time left:** About 10 days. The deadline is 00:00 KST on 13 December 2026. In practice the outcome depends on whether the Assembly votes by about 9\u201310 December.\n\n**(b) Status quo:** NO. No motion has been filed, no case exists at the Constitutional Court, and no lead justice has been named.\n\n**(c) NO scenario:** Budget talks and poor polling push the impeachment vote into an extraordinary session after 10 December, or the motion is only reported on 9 December and voted on 11 December or later. No case reaches the Court before the weekend of 12 December. Alternatively, the vote happens on 9 December, but the Court keeps the lead justice confidential under its post-2008 non-disclosure rule. Media then name no one, or name someone only after the deadline.\n\n**(d) YES scenario:** The Democratic Party files on 3 December, holds a reporting plenary on 7 or 8 December, and passes the motion on 9 December with its own majority. The Court dockets the \ud5cc\ub098 case on 10 or 11 December and assigns a lead justice electronically. Media report the name the same day, citing the Court or \"legal circles,\" which plausibly counts as attributing the assignment to the Court.\n\n**Rationale:** YES needs four things to happen in sequence.\n\n1. **A vote by about 10 December: roughly 45%.**\n   - For: the Democratic Party's stated plan (file 3 December, vote 9 December) is consistent and widely reported.\n   - Against: dates are officially undecided, the budget takes priority, polling runs against impeachment, and an extraordinary session after 10 December is being weighed.\n   - A 9 December vote also needs an extra plenary on 7 or 8 December just to report the motion.\n2. **Passage if voted: about 95%.** The Democratic Party plus its allies comfortably exceed 150 seats.\n3. **Assignment by Friday 11 December: about 80%.** In both the Park and Yoon cases, assignment came within 0\u20132 business days of the vote.\n4. **Public identification by the deadline: about 65\u201370%.** The Court's own default is non-disclosure, as in the Yoon and Han Duck-soo cases. But media identified the lead justice quickly in those high-profile cases, and such reports plausibly satisfy the \"attributes to the Court\" wording.\n\nMultiplying these gives roughly 0.45 \u00d7 0.95 \u00d7 0.8 \u00d7 0.68 \u2248 23%. Weighting toward the status quo and the many ways the schedule could slip, I settle a little below that.\n\nProbability: 21%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: lead justice (\uc8fc\uc2ec) for the Cho Hee-dae impeachment, as of 2 December 2026**\n\n**Current state**\n- No impeachment motion against Chief Justice Cho Hee-dae has been voted on yet. As of November 30, there has been no instance of an impeachment motion against Chief Justice Cho being voted on in the National Assembly. I found no confirmation that a motion has been formally filed as of today.\n- The ruling Democratic Party (DPK) has made this its official position. The DPK made pursuing Cho's impeachment its official position Friday, a day after the Supreme Court sent former Prime Minister Han Duck-soo's insurrection case back to the Seoul High Court. On 30 November, the Democratic Party of Korea and progressive opposition parties\u2014including the Rebuilding Korea Party, the Progressive Party, the Basic Income Party, and the Social Democratic Party\u2014agreed to pursue the impeachment jointly.\n- Grounds cited include Cho sending Lee's election law case back down to the lower court, his refusal to nominate a new candidate for a vacant Supreme Court seat despite a request from the president and his alleged improper use of official funds.\n- Opposition and critics: the People Power Party hit back, demanding an immediate halt to the impeachment attempt. A poll reported by the Korea Times found 50.1 percent opposed the motion and 44.6 percent supported it.\n\n**Scheduled or expected dates (none confirmed)**\n- The DPK's own timing has shifted. On 21 November a DPK spokesperson said, in a personal capacity, that the party is expected to introduce an impeachment motion against Supreme Court Chief Justice Cho Hee-dae around December 3.\n- Most recently, SBS reported that the party is strongly considering finalizing the impeachment motion, introducing it the day after tomorrow (December 3), and voting on it at a plenary session on December 9.\n- The Korea Times reported a looser plan: the party would seek a National Assembly vote by the end of December, and a DPK task force head said they would have it passed by the National Assembly before December ends.\n- Budget talks may affect timing. A Rebuilding Korea Party leader argued that the impeachment schedule should not be swayed by budget negotiations with the People Power Party, which suggests budget negotiations were a factor in the scheduling debate.\n- The Court's own calendar: the Constitutional Court Act sets a 180-day target for decisions (a non-binding guideline, per Edaily's reporting in 2023). I did not find any Court-scheduled date for this case, since no case has been filed yet.\n\n**Base rates and precedents for lead-justice disclosure**\n- Lead justices are assigned by computer random draw. The Court's stated practice is to keep them secret. In the Han Duck-soo case, the spokesperson said the lead justice was not disclosed, following the principle. For the Yoon case in December 2024, the Court's acting president said the Court cannot disclose who the lead justice is under related laws and internal rules. Media nonetheless reported the names in both cases, typically citing \"legal circles\" rather than the Court directly.\n- Earlier, for the Lee Sang-min impeachment (2023), Edaily reported that the Court assigned the case to the justice on the 9th after receiving the National Assembly's impeachment resolution, and the lead justice was named four days later, on 13 February. That is a relevant timing precedent: assignment within days of receipt, with reporting shortly after.\n- For Yoon's case in 2024, the assignment came on 16 December, the same week the motion passed (the motion passed on 14 December). Media expected disclosure because of the case's gravity, but also noted that lead justices are normally kept confidential.\n- For Cho's case, the Han Duck-soo precedent (non-disclosure) is the most recent Court practice I found. A 2016 precedent (Park Geun-hye) involved public disclosure.\n\n**Resolution if nothing changes**\n- The question needs the Assembly to pass the motion first. If the vote is held on 9 December, the Court would likely receive the motion within a day or two and could assign a lead justice quickly. Public disclosure would then depend on whether the Court confirms it or whether media report it as attributed to the Court. Recent practice favours non-disclosure by the Court, though press reports (sometimes citing \"legal circles\") have appeared in past cases. Whether such reports count as attributing the assignment to the Court would be a judgment call under the question's wording.\n- If the vote slips past 12 December, or the motion is not passed by then, the question resolves NO under the stated criteria.\n- I did not verify the Court's current number of sitting justices or any vacancies affecting the random draw. The 2025 reporting mentioned three vacancies, but I did not confirm the current composition.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate on lead-justice disclosure (counts from 2004 onward)**\n- Disclosed: Roh Moo-hyun (2004) and Park Geun-hye (2016). The Court disclosed lead justices in both the 2004 Roh and 2016 Park impeachment cases.\n- Not disclosed: Yoon (December 2024), where the Court's spokesperson said it had assigned the lead justice but decided not to disclose it. The Han Duck-soo case, per the first rundown, followed the same non-disclosure. That is 2 of 4 presidential cases disclosed, but the two most recent were not.\n- The Court has followed a non-disclosure rule since 2008: changes to its internal rule on writing decisions have meant lead justices are not disclosed, with exceptions for grave cases decided by a justices' meeting.\n\n**Primary source (Court press-release board)**\nI did not retrieve the board itself, so I have no first-hand latest value. The Yoon-era briefing is the closest official statement I found.\n\n**Timing**\n- Democratic Party plans (reported 2 December): filing on the 3rd, a report to the plenary on the 7th, and a vote on the 9th are under consideration. Still, the filing and vote dates have not been fixed.\n- Once filed, the motion must be reported and then voted within a set window: a vote within 24 to 72 hours after it is reported.\n- So a 9 December vote leaves about three days before the 12 December deadline for assignment and public reporting.\n\n**Strongest evidence against YES**\n- Vote timing is unsettled. The Democrats are also weighing a vote in an extraordinary session after the 10th, and a party source said no dates would be mentioned until the budget deal was done.\n- The Court's stated default is non-disclosure, and the Yoon and Han cases both ran that way.\n- Even with a timely vote, the Court may assign a justice without publishing the name. Media reports citing \"legal circles\" may not count as the Court attributing the assignment, which the question leaves to judgment.\n\n**Already decided?**\nNo. The motion has not been filed, and nothing indicates the assignment has occurred.\n\n**Could not find**\n- The Court's current press-release board entries.\n- Whether any motion has been filed since 2 December.\n- The current number of sitting justices, which affects the random draw.\n- Whether the Lee Sang-min (2023) timing precedent from the first rundown holds up.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-02T06:34:20.619451+00:00",
+ "scheduled_resolution_time": "2026-12-12T15:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the Constitutional Court of Korea publicly designate a lead justice (\uc8fc\uc2ec \uc7ac\ud310\uad00) for the impeachment of Supreme Court Chief Justice Cho Hee-dae by December 12, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46901"
+}
