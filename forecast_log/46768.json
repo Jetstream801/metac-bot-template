@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-02T06:03:06.946739+00:00",
+ "close_time": "2026-12-02T09:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.127207,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001013,
+   "in": 3331,
+   "out": 1360,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01065,
+   "in": 1955,
+   "out": 674,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.031124,
+   "in": 5482,
+   "out": 2016,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.001476,
+   "in": 12570,
+   "out": 438,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025206,
+   "in": 36476,
+   "out": 3116,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024236,
+   "in": 26531,
+   "out": 3165,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.032624,
+   "in": 2741,
+   "out": 1083,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000878,
+   "in": 2380,
+   "out": 1279,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-02T09:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-02T06:04:13.620801+00:00",
+ "num_forecasters": 56,
+ "open_time": "2026-12-02T06:00:00+00:00",
+ "post_id": 46768,
+ "prediction": 0.41999999999999993,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47025,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.5,
+   "question_id": 47025,
+   "reasoning": "(a) About 29 days remain, through December 31, 2026. Today is December 2, so only 1\u20132 days of December have passed.\n\n(b) The status quo is No. A notice must be newly issued in December, so existing notices issued earlier do not count. The latest new notice for a North American country was Panama malaria on Nov 17.\n\n(c) No scenario: CDC posts no new THN that includes a North American country in December. Updates to existing measles or dengue notices do not count as new. The question's own framing suggests a resolver tracking \"most recent new notice\" for such countries.\n\n(d) Yes scenario: CDC issues a new notice covering any North American country in December. Examples include a new outbreak notice (for example, a measles, dengue, Oropouche, or chikungunya notice that includes Mexico, Central America or the Caribbean), or a regional or multicountry notice. Because the question seems to count Central America and the Caribbean, with Panama treated as North American, the pool of countries is large (about 23 countries plus territories). CDC issues roughly 5\u201310 new notices per month globally, and a fair share involve the Americas. Also, an \"updated\" notice might be counted as \"newly issued\" by a lenient resolver.\n\nBase rate thinking: Over a year, CDC issues maybe 40\u201370 new or reissued notices. Those involving North American countries, broadly defined, perhaps 10\u201320 per year, so roughly one per month. A Poisson rate of about 1 per month gives a probability of about 60%. Notices like the Panama malaria one on Nov 17 show the Americas are active. Many notices get reissued, for example the dengue and measles global notices updated periodically, and the question's mention of \"new notice\" suggests that reissued notices show up as new on the page's listing. Dates on the CDC list are the \"issue\" or \"updated\" date, so a December update of a multicountry notice could count. That raises the probability.\n\nUncertainty remains, and the status quo leans No, but the high frequency of Americas notices pushes toward moderate. I estimate about 50%.\n\nProbability: 50%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.4,
+   "question_id": 47025,
+   "reasoning": "(a) About 29 days remain, until December 31, 2026. The outcome will be known at that point, or sooner if a notice appears.\n\n(b) The status quo is No. As of the December 2 snapshot, the newest \"New\" notices (Panama malaria on Nov 17, Honduras chikungunya on Nov 25) both predate the window. The existing global dengue and measles notices carry earlier dates and would show as \"Updated\" rather than \"New\" if changed.\n\n(c) No scenario: December passes with no new notice for Mexico, Canada, Central America or the Caribbean. CDC only updates existing global notices (dengue, measles) and issues new notices for other regions, such as Africa, Asia or South America. December is also a quieter month for new notices.\n\n(d) Yes scenario: CDC posts a new notice that includes a North American country. Plausible triggers are:\n- an outbreak of dengue, chikungunya, Oropouche, cholera or measles in the Caribbean or Central America, or in Mexico;\n- a new multicountry notice that lists a North American country;\n- new screwworm or measles developments, including the PAHO measles elimination review.\n\nThe question appears to count Central America and the Caribbean, since the background treats Panama as North American. Two new Central American notices in November show recent activity. I estimate roughly 8\u201310 new notices a year involving this broad region, which implies about a 40\u201350% chance of at least one in a given month. I discount that slightly for December seasonality and for the strict \"new\" requirement.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.45,
+   "question_id": 47025,
+   "reasoning": "**(a) Time left:** The window runs from December 2 to December 31, 2026, so about 29 days remain. Nothing in December has been confirmed so far.\n\n**(b) Status quo:** The newest notices for North American countries are Panama (malaria, November 17) and Honduras (chikungunya, November 25). Both are before the window. The global dengue notice was updated on November 10, and the global measles notice may list Canada and Mexico. All of these predate December and are labeled \"Updated,\" not \"New.\" If nothing new is posted, the answer is No.\n\n**(c) No scenario:** The CDC posts no new notice for Canada, Mexico, Central America or the Caribbean in December. Existing notices are only refreshed, or nothing changes during the holiday period. The recent run of Panama and Honduras notices could be a short cluster rather than a lasting rate.\n\n**(d) Yes scenario:** The CDC issues a new notice that names a North American country, which counts under the broad reading that includes Central America and the Caribbean. Examples would be a new arboviral or malaria notice (the November pattern), a measles or screwworm notice for Mexico, or a multicountry notice that includes such a country. A lenient resolver might also count a December \"Updated\" label on the global dengue or measles notice.\n\n**Base rate:** I found no full-year count, so this is a rough guess. I estimate about 6\u201310 new notices a year that cover a North American country under the broad definition. That implies roughly a 40\u201355% chance of at least one in a given month. The late-November activity is a small sign of an active period. The status quo still leans No, and I found no scheduled CDC release for December.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.42,
+   "question_id": 47025,
+   "reasoning": "**(a) Time left:** About four weeks. The window runs through December 31, 2026, and the outcome should be clear from the CDC Travel Health Notice page by early January.\n\n**(b) Status quo outcome:** No. The most recent \"New\" notices for the region are Malaria in Panama (Nov 17) and Chikungunya in Honduras (Nov 25), and both predate December. The global dengue and measles notices are older and would only show \"Updated\" dates, not \"New.\"\n\n**(c) No scenario:** December passes quietly, as holiday months often do. The CDC posts no new notice for any country from Canada through Panama or the Caribbean. Any changes are only updates to existing multicountry notices (dengue, measles), which do not count as newly issued.\n\n**(d) Yes scenario:** The CDC issues a new notice for a Central American or Caribbean country, or Mexico. Plausible triggers include:\n- chikungunya spreading in Central America or Cuba;\n- an Oropouche or dengue flare;\n- a new malaria notice;\n- a Mexico measles notice following the PAHO elimination review in November.\n\nA Yes would also come if a new multicountry notice is created that includes such a country.\n\n**Rationale:**\n- **Base rate:** The CDC issues roughly 2\u20134 new THNs per month worldwide. North America, read broadly to include Central America and the Caribbean (Panama evidently counts here), accounts for a meaningful share of them. That works out to perhaps 0.5\u20131 new regional notice per month, which implies roughly a 40\u201360% chance of at least one in a given month.\n- **Evidence for Yes:** Two new regional notices in late November suggest active disease transmission and an active issuance period. Arbovirus season in Central America and the Caribbean is ongoing.\n- **Evidence for No:** December is typically slower for the CDC, and early 2026 showed months with no North American notices. Status quo weighting pulls the estimate slightly below even.\n\nProbability: 42%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: CDC Travel Health Notices for North American countries (question window: December 2026)**\n\n**Caveat on sources:** I could not open the CDC THN page directly. Everything below comes from secondary sites, government briefings, and one news item, and some of them are low-reliability. Verify the live list at cdc.gov before relying on any single claim.\n\n**1. Current state**\n\n- **Measles (global notice, Level 1):** A Kansas health department bulletin from mid-June 2026 says the CDC has a Level 1 \"practice usual precautions\" global measles notice, and its country list includes Canada and Mexico (Level 1 \u2013 Practice Usual Precautions Travel Health Notice for global measles: Algeria, Argentina, Australia, Belgium, Bosnia and Herzegovina, Brazil, Canada, Cape Verde, Colombia, C\u00f4te d'Ivoire (Ivory Coast), with the list continuing beyond the excerpt). That bulletin is the only source I found that shows Mexico on the list, and it is a secondary source.\n- **Measles case counts:** As of June 6, 2026, Canada had a total of 5,462 probable and confirmed measles cases reported during 2025, and 1,071 during 2026. For Mexico, as of June 15, 2026, there have been a total of 6,614 confirmed measles cases and 27 deaths reported in Mexico during 2025, and 11,723 confirmed cases reported in 2026. I did not find figures later than June 2026.\n- **Dengue (global notice, Level 1):** One news item says the CDC's Travelers' Health page now lists a Level 1 Global Dengue notice, refreshed on November 10, 2026, covering countries with higher-than-expected dengue activity, including several in Latin America and the Caribbean. I could not confirm this on cdc.gov. Another site describes a Level 1 dengue notice covering 100+ countries (affecting over 100 countries across six continents), but that source is weak and its date is unclear.\n- **Mexico-specific CDC notices:** I found no evidence of a Mexico-specific CDC THN issued in 2026. The last one I found was a Level 2 notice for fungal meningitis linked to cosmetic procedures, issued on May 16 [2023] and a Health Alert Notice the subsequent day.\n- **Caribbean:** One travel site reports that the latest information from the U.S. Centers for Disease Control and Prevention shows no Caribbean\u2011wide travel health notice. This is not a CDC primary source either.\n- **New World screwworm in Mexico:** A health department bulletin lists this among its priority items. I did not confirm whether the CDC has issued a THN for it.\n\n**2. Scheduled events before the window closes**\n\n- I found no confirmed CDC release date for a new or updated THN in December 2026.\n- PAHO's measles elimination review for the Americas was postponed and will take place in November 2026 during the annual meeting of the Regional Verification Commission. I did not find its outcome. A loss of status could prompt a CDC update, but no link to a THN is established.\n- The FIFA World Cup 2026 has already happened, so it is not a December driver.\n\n**3. Base rate**\n\n- I could not find a historical record of CDC THN issuance dates for North American countries, so I cannot give a reliable frequency.\n- What I did find: Mexico had a Level 2 notice in May 2023. Measles and dengue notices covering Canada and Mexico appear in multicountry notices, and those are updated periodically. Notices are often revised or refreshed rather than newly issued, which matters for resolution.\n\n**4. Resolution if nothing changes**\n\n- The question requires a notice \"newly issued in December 2026.\" Existing notices (the global measles notice and the global dengue notice, if they cover Canada, Mexico, or Central America) were issued before December, so they would not count on their own.\n- If nothing new is posted in December, the answer would be **No**.\n- Two ambiguities could change the outcome:\n  - **Refreshed vs. newly issued:** If the resolver treats a December \"updated\" date on a multicountry notice as \"newly issued,\" the answer could be **Yes**. The CDC page lists issue and update dates, so check how each is labeled.\n  - **Geography:** \"North America\" may or may not include Caribbean islands and Central America. Notices covering only Caribbean or Central American countries would count under a broad reading, but not a narrow one.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (CDC THN page, snapshot \"last reviewed November 25, 2026\")**\n\n- Newest entries are Malaria in Panama, November 17, 2026, and Chikungunya in Honduras November 25, 2026. Both are \"New\" labels, so both fall before the window.\n- The page labels the dengue notice as Updated Global Dengue November 10, 2026. A December change to it would likely appear as \"Updated,\" not \"New,\" which matters for the resolution wording.\n- This corrects the first rundown. The dengue country list includes Cuba, Panama, and Ecuador (index 2-4), so the Caribbean and Central America are covered by a current notice. The \"no Caribbean notice\" claim is contradicted.\n- I could not open the full country list for the measles notice, so the Canada and Mexico entries remain unverified.\n\n**1. Base rate**\n\n- The visible page entries show two new notices for Central America in the last three weeks of November 2026 (Panama, Honduras).\n- Visible entries for January\u2013March 2026 include no North American country. Venezuela (March 16) and Bolivia (February 11) are South American.\n- I could not find a full-year count, so I cannot give a reliable frequency.\n- Mexico: I found no new CDC THN for Mexico in 2026. The last Mexico-specific notice I found was a Level 2 fungal meningitis notice on May 16 and a Health Alert Notice the subsequent day in 2023.\n\n**2. Strongest evidence against Yes**\n\n- Canada, Mexico, and the U.S. mainland have no new CDC notice visible in 2026. Under a narrow reading of \"North America,\" a Yes would need a new notice that I did not find.\n- Both recent Central American notices predate the window. A December Yes would need another new notice or a resolver who counts a dengue update.\n- I found no scheduled CDC release in December. The PAHO measles review outcome remains unknown.\n\n**3. Already decided?**\n\n- Nothing I found shows the question is settled. The one dated driver in the window is an existing notice (the dengue update of November 10), which does not count as newly issued.\n\n**Could not find**\n\n- A historical count of CDC THNs for North American countries.\n- The full measles country list and any Mexico-specific 2026 notice.\n- The PAHO review outcome.\n- The current dates of any December changes.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-02T06:03:39.385882+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will any North American country have a CDC travel advisory issued in December 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46768"
+}
