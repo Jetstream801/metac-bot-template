@@ -759,6 +759,7 @@ class FallTemplateBot2026(ForecastBot):
             (d) The expectations of experts and markets.
             (e) A brief description of an unexpected scenario that results in a low outcome.
             (f) A brief description of an unexpected scenario that results in a high outcome.
+            (g) If the quantity is a traded price or level (a share, index, currency, commodity or crypto): the most recent value in the research and the date it is from. Centre the forecast on that value, not on an older one. If no value from the last 7 days is in the research, say so and widen the interval instead of guessing the level.
 
             {self._get_conditional_disclaimer_if_necessary(question)}
             You remind yourself that good forecasters are humble and set wide 90/10 confidence intervals to account for unknown unknowns.
@@ -900,6 +901,7 @@ class FallTemplateBot2026(ForecastBot):
             (d) The expectations of experts and markets.
             (e) A brief description of an unexpected scenario that results in a low outcome.
             (f) A brief description of an unexpected scenario that results in a high outcome.
+            (g) If the quantity is a traded price or level (a share, index, currency, commodity or crypto): the most recent value in the research and the date it is from. Centre the forecast on that value, not on an older one. If no value from the last 7 days is in the research, say so and widen the interval instead of guessing the level.
 
             {self._get_conditional_disclaimer_if_necessary(question)}
             You remind yourself that good forecasters are humble and set wide 90/10 confidence intervals to account for unknown unknowns.
