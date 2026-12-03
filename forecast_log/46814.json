@@ -1,0 +1,293 @@
+{
+ "accessed_at": "2026-12-03T21:13:26.617026+00:00",
+ "close_time": "2026-12-04T00:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.13943,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000726,
+   "in": 3728,
+   "out": 706,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015396,
+   "in": 2213,
+   "out": 1097,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.03548,
+   "in": 6010,
+   "out": 2346,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.002592,
+   "in": 15014,
+   "out": 2180,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024954,
+   "in": 33073,
+   "out": 3294,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024294,
+   "in": 26242,
+   "out": 3339,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03464,
+   "in": 3005,
+   "out": 1131,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001348,
+   "in": 2432,
+   "out": 2210,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-04T00:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-03T21:14:37.803554+00:00",
+ "num_forecasters": 275,
+ "open_time": "2026-12-03T21:00:00+00:00",
+ "post_id": 46814,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Zero",
+    "probability": 0.41000000000000003
+   },
+   {
+    "option_name": "One",
+    "probability": 0.3066666666666667
+   },
+   {
+    "option_name": "Two",
+    "probability": 0.16
+   },
+   {
+    "option_name": "Three",
+    "probability": 0.08000000000000002
+   },
+   {
+    "option_name": "Four or more",
+    "probability": 0.043333333333333335
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47072,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Zero",
+      "probability": 0.42000000000000004
+     },
+     {
+      "option_name": "One",
+      "probability": 0.3
+     },
+     {
+      "option_name": "Two",
+      "probability": 0.15
+     },
+     {
+      "option_name": "Three",
+      "probability": 0.08
+     },
+     {
+      "option_name": "Four or more",
+      "probability": 0.05
+     }
+    ]
+   },
+   "question_id": 47072,
+   "reasoning": "**(a) Time left:** The outcome is known on December 9 at 2:00 PM ET, six days from today (Dec 3).\n\n**(b) Status quo outcome:** The committee delivers the expected 25bp hike, which about 95% of markets price in. Cook and Hammack dissented in October in favor of a hike, so a hike should satisfy them. Logan has said the committee needs at least two more quarter-point increases, and Hammack has endorsed more gradual tightening. The October minutes show almost all participants saw further tightening as appropriate. That supports a unanimous or near-unanimous vote, meaning zero or one dissent.\n\n**(c) Unexpected outcome:** Waller, who said on Nov 18 that a half-point move is probably necessary, dissents in favor of 50bp. He may be joined by one or more regional presidents (Logan, Hammack or Kashkari) who want a bigger move or tougher forward guidance. A dovish governor or president could also dissent against hiking at all. Abnamro warned that multiple hawkish dissents are likely if the statement and press conference give little guidance.\n\n**Reasoning:**\n- The 2026 base rate is 5 of 7 meetings with at least one dissent, but those dissents came mostly when the committee held while hawks wanted to hike.\n- A hike removes the main source of the hawkish dissents.\n- Waller is the main risk, since Kalshi gives him about 33% to dissent. Waller has also said he would still support 25bp, and he suggested a 25bp hike plus a signal of another move in January could be enough.\n- Dissent in either direction remains plausible, so I leave meaningful probability on one, two and three dissents.\n\nZero: 0.42\nOne: 0.30\nTwo: 0.15\nThree: 0.08\nFour or more: 0.05",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Zero",
+      "probability": 0.38
+     },
+     {
+      "option_name": "One",
+      "probability": 0.28
+     },
+     {
+      "option_name": "Two",
+      "probability": 0.17
+     },
+     {
+      "option_name": "Three",
+      "probability": 0.09
+     },
+     {
+      "option_name": "Four or more",
+      "probability": 0.08
+     }
+    ]
+   },
+   "question_id": 47072,
+   "reasoning": "**(a) Time left:** The outcome is known on December 9, 2026, at 2:00 PM ET, which is about 6 days from today (Dec 3).\n\n**(b) Status quo outcome:** The FOMC raises the target range by 25bp to 4.00\u20134.25%. Futures and Kalshi both price this at about 95%. Both October dissenters, Cook and Hammack, wanted a 25bp hike, so the likely action gives them what they asked for. September's hike passed 12\u20130, which suggests a consensus-backed hike can be unanimous. Waller said he would support 25bp even though he floated 50bp. The status quo therefore leans toward zero or one dissent.\n\n**(c) Unexpected scenario:** The November jobs report on Dec 4 comes in hot, or the statement signals little about further hikes. Hawkish presidents such as Logan, Hammack and Kashkari then dissent in favor of 50bp, and Waller might join them. Alternatively, a few doves could dissent against hiking at all. The 2026 base rate is also high: 5 of 7 meetings had at least one dissent, with counts of 2, 1, 4, 0, 3, 0, 2. That keeps a multi-dissent outcome plausible. The committee is clearly split, and the Kalshi dissent odds for Waller (33%), Logan (12%) and Bowman (9%) show some expected disagreement. Still, the hike itself removes the main driver of the recent hawkish dissents.\n\n**Rationale:** A 25bp hike is the modal outcome and matches what the October dissenters wanted, so I put the most weight on zero. The recent frequency of dissent and the committee's visible split keep one and two dissents quite likely. I leave small but real probabilities on three and on four or more, in case a 50bp faction forms or doves object.\n\nOption_A: 0.38\nOption_B: 0.28\nOption_C: 0.17\nOption_D: 0.09\nOption_E: 0.08",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Zero",
+      "probability": 0.43999999999999995
+     },
+     {
+      "option_name": "One",
+      "probability": 0.31
+     },
+     {
+      "option_name": "Two",
+      "probability": 0.15
+     },
+     {
+      "option_name": "Three",
+      "probability": 0.07
+     },
+     {
+      "option_name": "Four or more",
+      "probability": 0.03
+     }
+    ]
+   },
+   "question_id": 47072,
+   "reasoning": "**(a) Time left:** The decision is due on December 9 at 2:00 PM ET, six days from now. The vote count is public in the statement the moment it is released.\n\n**(b) Status quo:** A 25bp hike is priced at roughly 95%, and the October minutes show nearly all participants expected more tightening. The two October dissenters (Cook and Hammack) wanted a hike, so a 25bp move gives them what they asked for. September's hike passed 12\u20130. Logan and Hammack have said they accept gradual quarter-point moves. The default is therefore a hike with zero or one dissent.\n\n**(c) Unexpected outcome:** Waller, and possibly others such as Bowman or Logan, hold out for a 50bp hike. Waller's November 18 CNBC comment that a half-point move is \"probably necessary\" is the main risk. A 2\u20133 dissent result is also plausible if a dovish member objects to hiking at all, or if the statement gives weak guidance on further hikes. The research assistant's source (Abnamro) says that in that case \"multiple hawkish dissents are likely.\" Four or more would need a split on both size and direction. That is unlikely but possible, given the 4-dissent meeting in April.\n\n**Weighing the evidence:**\n- Against dissent: the hawks' demands are largely met by a hike, and Waller has also said he would accept 25bp with a signal of another move in January.\n- For dissent: 5 of 7 meetings in 2026 had at least one dissent, and the Kalshi odds that Waller dissents are about 33%.\n- The Kalshi named-member odds (Waller 33%, Logan 12%, Bowman 9%) imply an expected dissent count of under one.\n- Zero is the single most likely outcome, but not a majority-level certainty.\n\nOption_A: 0.44\nOption_B: 0.31\nOption_C: 0.15\nOption_D: 0.07\nOption_E: 0.03\n\nOption_A: 0.44\nOption_B: 0.31\nOption_C: 0.15\nOption_D: 0.07\nOption_E: 0.03",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Zero",
+      "probability": 0.3699999999999999
+     },
+     {
+      "option_name": "One",
+      "probability": 0.31000000000000005
+     },
+     {
+      "option_name": "Two",
+      "probability": 0.18000000000000002
+     },
+     {
+      "option_name": "Three",
+      "probability": 0.09000000000000001
+     },
+     {
+      "option_name": "Four or more",
+      "probability": 0.05000000000000001
+     }
+    ]
+   },
+   "question_id": 47072,
+   "reasoning": "**(a) Time left:** About 6 days. The statement comes out December 9, 2026 at 2:00 PM ET, and the vote count will be known then.\n\n**(b) Status quo outcome:** The Fed raises rates by 25bp to 4.00\u20134.25%, which markets price at about 95% or more. The most likely single result is zero or one dissent.\n- In October the hawks dissented because the committee held. A hike now gives them what they asked for. Logan and Hammack appear content with gradual quarter-point moves.\n- The September hike was unanimous (12\u20130).\n- Waller is the main exception. On November 18 he said 50bp is \"probably necessary,\" but he has also said 25bp plus a signal for January would be acceptable.\n- Kalshi puts Waller's dissent at about 33%, Logan's at 12% and Bowman's at 9%. Even allowing for overlap among these, the market implies roughly a 40\u201350% chance of at least one dissent.\n\n**(c) Unexpected scenario:** The November jobs report on December 4 comes in hot. Waller, plus one or two hawkish presidents (Logan, Kashkari), then dissent in favor of 50bp. At the same time, a dovish governor dissents in favor of a hold. That would produce three or more dissents, as happened in April and July 2026. The opposite is also possible: strong forward guidance toward a January hike satisfies everyone and the vote is unanimous.\n\n**Rationale:** The 2026 dissent base rate is high, with 5 of 7 meetings having at least one dissent. However, hiking meetings have been more consensual, and a hike removes the hawks' reason to object. Dissent could come from either side: hawks wanting 50bp, or doves objecting to any hike. Zero and one dissent are therefore close, and I leave meaningful weight on two or more.\n\nOption_A: 0.37\nOption_B: 0.31\nOption_C: 0.18\nOption_D: 0.09\nOption_E: 0.05",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: FOMC dissents at the December 8\u20139, 2026 meeting (decision due December 9, 2:00 PM ET)**\n\n**Current state (as of Dec 3, 2026)**\n- **Rate setting:** The target range is 3.75%\u20134.00%, set on 16 September 2026 and maintained on 28 October 2026.\n- **Expected action:** Fed funds futures price 96% odds of a 25 basis point hike and 4% of a 50 basis point hike as of Dec 3 (Helious). Kalshi shows a 25bp hike 95% and a hike of more than 25bp 5%. The sources agree on direction and differ only on size.\n- **Hawkish positions:** Waller said on Nov 10 that \"I believe a 50 basis point hike in the policy rate should be considered at the December meeting,\" if core CPI ran \"around 0.3 percent or even higher.\" He also said he would still support 25bp (per the same table). Abnamro expects a 25bp hike and calls it the last hike of the cycle.\n- **Recent 2026 vote history** (compiled from Cambridge Currencies, Blofin, and the Fed statements cited in those sources):\n  - Jan 28: hold, 10\u20132 (two wanted a cut)\n  - Mar 18: hold, 11\u20131 (one wanted a cut)\n  - Apr 29: hold, 8\u20134 (one wanted a cut, three objected to an easing bias)\n  - Jun 17: hold, 12\u20130\n  - Jul 29: hold, 9\u20133 (three wanted a hike)\n  - Sep 16: hike to 3.75\u20134.00%, 12\u20130\n  - Oct 28: hold, 10\u20132 (Governor Lisa Cook and Cleveland Fed President Beth Hammack voted against, preferring to raise the range by 0.25 percentage points)\n- **Dissent-count market odds:** Kalshi lists the most likely dissenters as Christopher Waller 33%, Lorie Logan 12%, Michelle Bowman 9%. I could not verify what exactly these contracts measure, so treat them as unconfirmed. The Robinhood dissent-count market displayed no usable prices in the results (it showed 0\u00a2 across the board). I found no current price for the total dissent-count contracts.\n- **Possible dissenters:** Natixis expected that the three hawkish dissenters from the July meeting (regional Fed Presidents Logan, Hammack, and Kashkari) will again dissent in favor of a 25bp point hike. That view predates the October meeting, where Kashkari did not dissent. Abnamro writes that if the statement and press conference give little guidance, we think multiple hawkish dissents are likely.\n\n**Scheduled before the question closes**\n- Dec 4: November jobs report (November jobs report).\n- Dec 8\u20139: FOMC meeting, with the statement, the SEP, and the dot plot released Dec 9 at 2:00 PM ET.\n- Dec 10: November CPI, which is released the day after the decision, so the Fed votes without it.\n- The question's window ends Dec 10, so the vote will fall inside it unless the meeting is postponed. I found no reports of postponement.\n\n**Base rate**\n- In 2026 so far, 5 of 7 meetings have had at least one dissent. Counts were 2, 1, 4, 0, 3, 0, 2 (Jan through Oct). Only June and September were unanimous.\n- Dissent direction has flipped: early-year dissents favored cuts, while the July and October dissents favored hikes.\n- Two 2026 meetings in a row with hikes or hawkish dissent (October) suggests the committee is split on the next step, though I found no 2025 or earlier dissent counts in my searches, so I cannot give a longer base rate.\n\n**Resolution if nothing changes**\n- The meeting proceeds on Dec 9 as scheduled, and the statement lists the vote and any dissents. The question resolves to the number of members voting against the action (alternates count).\n- The Dec 9 statement will be the main source. Dissents are typically stated there, and media reports will repeat the count.\n- If the meeting is not held before Dec 10, the question resolves to zero. Nothing in my results suggests that will happen.\n\n**Gaps I could not fill**\n- Current prices for the total-dissent-count markets.\n- The exact composition of the December voters beyond the Abnamro list, which says eight of the twelve have backed further tightening.\n- Whether the Kalshi dissent odds refer to a specific member or to who dissents at all.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- Since the July 2025 meeting, the FOMC has cast a total of 18 dissenting votes, split between Bank presidents (10) and Board governors (8). The 2026 counts in the first rundown (2, 1, 4, 0, 3, 0, 2) could not be checked against a separate source.\n- In 2025, dissents came at September's meeting, two in October, and three in December, so three of those meetings had 1, 2 and 3 dissents. I could not confirm the other 2025 meetings.\n- Over a longer span, since 1936, 36 percent of meetings have ended with at least one dissent. The median number of objections is one.\n\n**Primary source**\n- I did not find the December 9 statement, which is not yet released. The latest first-hand FOMC text I have is the October statement in the first rundown.\n- The October minutes, released November 18, show that almost all participants, under their baseline outlooks at the time, judged further policy tightening likely appropriate in the months ahead.\n- Pricing differs by source. The first rundown has 96% for a 25bp hike. A Yahoo piece cites roughly a 100% probability of a rate hike at the FOMC December meeting, so the direction looks settled, though the source's date is unclear.\n\n**Strongest evidence against a high dissent count**\n- Two hawks who dissented in October appear to be satisfied with a quarter-point move. Logan has said the committee needs at least two more quarter-point increases. Hammack has endorsed more gradual tightening.\n- Waller's stance is softer than the first rundown suggests. He said the Fed wouldn't necessarily have to approve a half-point hike in December if it raised rates by a quarter point and signaled another move coming in January.\n- Williams steered away from the jumbo rate hike that another voter had signaled.\n- Waller's CNBC comment of November 18 is stronger than the November 10 conditional quote in the first rundown. He said a half-point move is probably necessary at its December meeting.\n\n**Possibly already decided**\n- The direction of the policy action appears effectively priced. The size and the dissent count are not settled.\n\n**Not found**\n- Current prices for total-dissent-count markets.\n- Any primary-source statement from December.\n- Full 2025 vote history beyond the three meetings above.\n- Whether the Kalshi dissent odds refer to named members.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-03T21:14:00.470631+00:00",
+ "scheduled_resolution_time": "2026-12-10T00:00:00+00:00",
+ "status": "forecast",
+ "title": "How many FOMC members will vote against the monetary policy action announced on December 9, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46814"
+}
