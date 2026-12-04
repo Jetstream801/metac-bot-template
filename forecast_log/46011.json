@@ -1,0 +1,2651 @@
+{
+ "accessed_at": "2026-12-04T20:46:17.267869+00:00",
+ "close_time": "2026-12-07T04:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.258211,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001237,
+   "in": 4874,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015262,
+   "in": 3411,
+   "out": 844,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.036498,
+   "in": 8954,
+   "out": 1859,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.00448,
+   "in": 31384,
+   "out": 2684,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.039019,
+   "in": 63006,
+   "out": 5436,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025274,
+   "in": 26678,
+   "out": 5212,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.135464,
+   "in": 13431,
+   "out": 4087,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000977,
+   "in": 2913,
+   "out": 1372,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-04T17:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-04T20:50:24.371424+00:00",
+ "num_forecasters": 56,
+ "open_time": "2026-11-30T17:00:00+00:00",
+ "post_id": 46011,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": -5.0
+   },
+   {
+    "percentile": 0.05179477778,
+    "value": -4.95
+   },
+   {
+    "percentile": 0.053189555560000004,
+    "value": -4.9
+   },
+   {
+    "percentile": 0.05458433332,
+    "value": -4.85
+   },
+   {
+    "percentile": 0.05597911112,
+    "value": -4.8
+   },
+   {
+    "percentile": 0.0573738889,
+    "value": -4.75
+   },
+   {
+    "percentile": 0.058768666680000005,
+    "value": -4.7
+   },
+   {
+    "percentile": 0.060163444440000005,
+    "value": -4.65
+   },
+   {
+    "percentile": 0.06155822222,
+    "value": -4.6
+   },
+   {
+    "percentile": 0.062953,
+    "value": -4.55
+   },
+   {
+    "percentile": 0.06434777778,
+    "value": -4.5
+   },
+   {
+    "percentile": 0.06574255554,
+    "value": -4.45
+   },
+   {
+    "percentile": 0.06713733334000001,
+    "value": -4.4
+   },
+   {
+    "percentile": 0.06853211111999999,
+    "value": -4.35
+   },
+   {
+    "percentile": 0.06992688890000001,
+    "value": -4.3
+   },
+   {
+    "percentile": 0.07132166663999999,
+    "value": -4.25
+   },
+   {
+    "percentile": 0.07271644443999999,
+    "value": -4.2
+   },
+   {
+    "percentile": 0.07411122222,
+    "value": -4.15
+   },
+   {
+    "percentile": 0.07550600001999999,
+    "value": -4.1
+   },
+   {
+    "percentile": 0.07690077776000001,
+    "value": -4.05
+   },
+   {
+    "percentile": 0.07829555553999999,
+    "value": -4.0
+   },
+   {
+    "percentile": 0.07969033334,
+    "value": -3.95
+   },
+   {
+    "percentile": 0.08108511112000001,
+    "value": -3.9
+   },
+   {
+    "percentile": 0.08247988889999999,
+    "value": -3.8499999999999996
+   },
+   {
+    "percentile": 0.08387466664000001,
+    "value": -3.8
+   },
+   {
+    "percentile": 0.08526944446,
+    "value": -3.75
+   },
+   {
+    "percentile": 0.08666422224,
+    "value": -3.7
+   },
+   {
+    "percentile": 0.08805900002,
+    "value": -3.65
+   },
+   {
+    "percentile": 0.08945377775999999,
+    "value": -3.5999999999999996
+   },
+   {
+    "percentile": 0.0912556984,
+    "value": -3.55
+   },
+   {
+    "percentile": 0.09305761905999999,
+    "value": -3.5
+   },
+   {
+    "percentile": 0.09485953970000001,
+    "value": -3.45
+   },
+   {
+    "percentile": 0.0966614603,
+    "value": -3.4
+   },
+   {
+    "percentile": 0.09846338093999998,
+    "value": -3.3499999999999996
+   },
+   {
+    "percentile": 0.1002653016,
+    "value": -3.3
+   },
+   {
+    "percentile": 0.10206722224,
+    "value": -3.25
+   },
+   {
+    "percentile": 0.10386914284,
+    "value": -3.2
+   },
+   {
+    "percentile": 0.10621995238,
+    "value": -3.15
+   },
+   {
+    "percentile": 0.10857076189999999,
+    "value": -3.1
+   },
+   {
+    "percentile": 0.11092157143999999,
+    "value": -3.05
+   },
+   {
+    "percentile": 0.11327238094,
+    "value": -3.0
+   },
+   {
+    "percentile": 0.11619952379999998,
+    "value": -2.95
+   },
+   {
+    "percentile": 0.11912666665999998,
+    "value": -2.9
+   },
+   {
+    "percentile": 0.12346951516,
+    "value": -2.85
+   },
+   {
+    "percentile": 0.12781236364,
+    "value": -2.8
+   },
+   {
+    "percentile": 0.13215521212,
+    "value": -2.75
+   },
+   {
+    "percentile": 0.13649806062,
+    "value": -2.6999999999999997
+   },
+   {
+    "percentile": 0.1408409091,
+    "value": -2.6500000000000004
+   },
+   {
+    "percentile": 0.14518375756,
+    "value": -2.6
+   },
+   {
+    "percentile": 0.14952660606,
+    "value": -2.55
+   },
+   {
+    "percentile": 0.15386945454,
+    "value": -2.5
+   },
+   {
+    "percentile": 0.15821230302,
+    "value": -2.45
+   },
+   {
+    "percentile": 0.16255515152,
+    "value": -2.4
+   },
+   {
+    "percentile": 0.16689800000000002,
+    "value": -2.3499999999999996
+   },
+   {
+    "percentile": 0.17124084848,
+    "value": -2.3
+   },
+   {
+    "percentile": 0.17605869697999998,
+    "value": -2.25
+   },
+   {
+    "percentile": 0.18087654546,
+    "value": -2.1999999999999997
+   },
+   {
+    "percentile": 0.18569439393999998,
+    "value": -2.1500000000000004
+   },
+   {
+    "percentile": 0.19051224244,
+    "value": -2.1
+   },
+   {
+    "percentile": 0.19533009090000003,
+    "value": -2.0500000000000003
+   },
+   {
+    "percentile": 0.20014793938000003,
+    "value": -2.0
+   },
+   {
+    "percentile": 0.20545978788000002,
+    "value": -1.9500000000000002
+   },
+   {
+    "percentile": 0.21077163636,
+    "value": -1.9
+   },
+   {
+    "percentile": 0.21650691342000003,
+    "value": -1.85
+   },
+   {
+    "percentile": 0.22224219048,
+    "value": -1.7999999999999998
+   },
+   {
+    "percentile": 0.22913108466,
+    "value": -1.75
+   },
+   {
+    "percentile": 0.23601997882,
+    "value": -1.6999999999999997
+   },
+   {
+    "percentile": 0.24290887304000003,
+    "value": -1.65
+   },
+   {
+    "percentile": 0.24979776718000002,
+    "value": -1.5999999999999996
+   },
+   {
+    "percentile": 0.25668666138,
+    "value": -1.5500000000000003
+   },
+   {
+    "percentile": 0.26357555556,
+    "value": -1.5
+   },
+   {
+    "percentile": 0.27046444972,
+    "value": -1.4500000000000002
+   },
+   {
+    "percentile": 0.27735334392,
+    "value": -1.4000000000000004
+   },
+   {
+    "percentile": 0.28424223809999993,
+    "value": -1.35
+   },
+   {
+    "percentile": 0.29113113228,
+    "value": -1.2999999999999998
+   },
+   {
+    "percentile": 0.29802002644000003,
+    "value": -1.25
+   },
+   {
+    "percentile": 0.30490892064,
+    "value": -1.2000000000000002
+   },
+   {
+    "percentile": 0.3117978148,
+    "value": -1.15
+   },
+   {
+    "percentile": 0.31868670899999996,
+    "value": -1.0999999999999996
+   },
+   {
+    "percentile": 0.3255756032,
+    "value": -1.0499999999999998
+   },
+   {
+    "percentile": 0.33246449734,
+    "value": -1.0
+   },
+   {
+    "percentile": 0.33935339154,
+    "value": -0.9499999999999993
+   },
+   {
+    "percentile": 0.3462422857,
+    "value": -0.9000000000000004
+   },
+   {
+    "percentile": 0.3531311799,
+    "value": -0.8500000000000005
+   },
+   {
+    "percentile": 0.36002007408000003,
+    "value": -0.7999999999999998
+   },
+   {
+    "percentile": 0.36690896825999997,
+    "value": -0.75
+   },
+   {
+    "percentile": 0.37379786243999996,
+    "value": -0.7000000000000002
+   },
+   {
+    "percentile": 0.38097175660000004,
+    "value": -0.6500000000000004
+   },
+   {
+    "percentile": 0.38814565079999996,
+    "value": -0.5999999999999996
+   },
+   {
+    "percentile": 0.39531954496,
+    "value": -0.5499999999999998
+   },
+   {
+    "percentile": 0.40249343915999997,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.41038160172,
+    "value": -0.4500000000000002
+   },
+   {
+    "percentile": 0.41878206062000006,
+    "value": -0.39999999999999947
+   },
+   {
+    "percentile": 0.42796664646,
+    "value": -0.34999999999999964
+   },
+   {
+    "percentile": 0.4371512323199999,
+    "value": -0.3000000000000007
+   },
+   {
+    "percentile": 0.44633581818,
+    "value": -0.25
+   },
+   {
+    "percentile": 0.45552040404000005,
+    "value": -0.20000000000000018
+   },
+   {
+    "percentile": 0.4647049899,
+    "value": -0.15000000000000036
+   },
+   {
+    "percentile": 0.47388957578,
+    "value": -0.09999999999999964
+   },
+   {
+    "percentile": 0.4830741616,
+    "value": -0.04999999999999982
+   },
+   {
+    "percentile": 0.49225874746000003,
+    "value": 0.0
+   },
+   {
+    "percentile": 0.5014433333399999,
+    "value": 0.04999999999999982
+   },
+   {
+    "percentile": 0.5106279192,
+    "value": 0.09999999999999964
+   },
+   {
+    "percentile": 0.51981250506,
+    "value": 0.15000000000000036
+   },
+   {
+    "percentile": 0.5289970909000001,
+    "value": 0.20000000000000018
+   },
+   {
+    "percentile": 0.5381816767600001,
+    "value": 0.25
+   },
+   {
+    "percentile": 0.54736626262,
+    "value": 0.3000000000000007
+   },
+   {
+    "percentile": 0.5565508485,
+    "value": 0.35000000000000053
+   },
+   {
+    "percentile": 0.56573543434,
+    "value": 0.40000000000000036
+   },
+   {
+    "percentile": 0.5749200202000001,
+    "value": 0.4500000000000002
+   },
+   {
+    "percentile": 0.58410460606,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.5925050649399999,
+    "value": 0.5500000000000007
+   },
+   {
+    "percentile": 0.6003932275,
+    "value": 0.6000000000000005
+   },
+   {
+    "percentile": 0.6074350264599999,
+    "value": 0.6499999999999995
+   },
+   {
+    "percentile": 0.6144768253999999,
+    "value": 0.6999999999999993
+   },
+   {
+    "percentile": 0.62139195768,
+    "value": 0.75
+   },
+   {
+    "percentile": 0.6283070899400001,
+    "value": 0.7999999999999998
+   },
+   {
+    "percentile": 0.63522222222,
+    "value": 0.8499999999999996
+   },
+   {
+    "percentile": 0.6421373545000001,
+    "value": 0.8999999999999995
+   },
+   {
+    "percentile": 0.6490524867599999,
+    "value": 0.9499999999999993
+   },
+   {
+    "percentile": 0.65596761906,
+    "value": 1.0
+   },
+   {
+    "percentile": 0.6628827513200001,
+    "value": 1.0499999999999998
+   },
+   {
+    "percentile": 0.6697978835999999,
+    "value": 1.0999999999999996
+   },
+   {
+    "percentile": 0.6767130158600001,
+    "value": 1.1500000000000004
+   },
+   {
+    "percentile": 0.6836281481400001,
+    "value": 1.2000000000000002
+   },
+   {
+    "percentile": 0.69054328044,
+    "value": 1.25
+   },
+   {
+    "percentile": 0.6974584127,
+    "value": 1.2999999999999998
+   },
+   {
+    "percentile": 0.7043735449799999,
+    "value": 1.3499999999999996
+   },
+   {
+    "percentile": 0.71128867724,
+    "value": 1.4000000000000004
+   },
+   {
+    "percentile": 0.7182038095200001,
+    "value": 1.4500000000000002
+   },
+   {
+    "percentile": 0.7251189418,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.7320340740799999,
+    "value": 1.5500000000000007
+   },
+   {
+    "percentile": 0.73894920636,
+    "value": 1.6000000000000005
+   },
+   {
+    "percentile": 0.74586433862,
+    "value": 1.6500000000000004
+   },
+   {
+    "percentile": 0.7527794709,
+    "value": 1.7000000000000002
+   },
+   {
+    "percentile": 0.7596946031599999,
+    "value": 1.75
+   },
+   {
+    "percentile": 0.76660973546,
+    "value": 1.8000000000000007
+   },
+   {
+    "percentile": 0.77352486772,
+    "value": 1.8500000000000005
+   },
+   {
+    "percentile": 0.78044,
+    "value": 1.8999999999999995
+   },
+   {
+    "percentile": 0.7862763636400001,
+    "value": 1.9499999999999993
+   },
+   {
+    "percentile": 0.7921127272799999,
+    "value": 2.0
+   },
+   {
+    "percentile": 0.79741709092,
+    "value": 2.05
+   },
+   {
+    "percentile": 0.80272145456,
+    "value": 2.0999999999999996
+   },
+   {
+    "percentile": 0.8080258182000002,
+    "value": 2.1499999999999995
+   },
+   {
+    "percentile": 0.8133301817999999,
+    "value": 2.1999999999999993
+   },
+   {
+    "percentile": 0.81774787878,
+    "value": 2.25
+   },
+   {
+    "percentile": 0.82216557574,
+    "value": 2.3
+   },
+   {
+    "percentile": 0.82658327272,
+    "value": 2.3499999999999996
+   },
+   {
+    "percentile": 0.8310009697,
+    "value": 2.4000000000000004
+   },
+   {
+    "percentile": 0.8354186666600001,
+    "value": 2.45
+   },
+   {
+    "percentile": 0.8398363636399999,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.84425406062,
+    "value": 2.55
+   },
+   {
+    "percentile": 0.84867175758,
+    "value": 2.5999999999999996
+   },
+   {
+    "percentile": 0.8530894545599998,
+    "value": 2.6500000000000004
+   },
+   {
+    "percentile": 0.8575071515399999,
+    "value": 2.7
+   },
+   {
+    "percentile": 0.86192484846,
+    "value": 2.75
+   },
+   {
+    "percentile": 0.86634254544,
+    "value": 2.8000000000000007
+   },
+   {
+    "percentile": 0.87076024242,
+    "value": 2.8500000000000005
+   },
+   {
+    "percentile": 0.87517793938,
+    "value": 2.9000000000000004
+   },
+   {
+    "percentile": 0.8795956363599998,
+    "value": 2.95
+   },
+   {
+    "percentile": 0.8840133333400001,
+    "value": 3.0
+   },
+   {
+    "percentile": 0.8863876666599999,
+    "value": 3.0500000000000007
+   },
+   {
+    "percentile": 0.888762,
+    "value": 3.1000000000000014
+   },
+   {
+    "percentile": 0.8911363333400001,
+    "value": 3.1499999999999986
+   },
+   {
+    "percentile": 0.8935106666599999,
+    "value": 3.1999999999999993
+   },
+   {
+    "percentile": 0.895885,
+    "value": 3.25
+   },
+   {
+    "percentile": 0.8982593333400001,
+    "value": 3.299999999999999
+   },
+   {
+    "percentile": 0.9006336666599999,
+    "value": 3.3499999999999996
+   },
+   {
+    "percentile": 0.903008,
+    "value": 3.4000000000000004
+   },
+   {
+    "percentile": 0.90486775,
+    "value": 3.4499999999999993
+   },
+   {
+    "percentile": 0.9067275,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.90815658334,
+    "value": 3.5500000000000007
+   },
+   {
+    "percentile": 0.90958566666,
+    "value": 3.5999999999999996
+   },
+   {
+    "percentile": 0.91101475,
+    "value": 3.6500000000000004
+   },
+   {
+    "percentile": 0.91244383334,
+    "value": 3.6999999999999993
+   },
+   {
+    "percentile": 0.9138729166600001,
+    "value": 3.75
+   },
+   {
+    "percentile": 0.915302,
+    "value": 3.8000000000000007
+   },
+   {
+    "percentile": 0.91673108334,
+    "value": 3.8499999999999996
+   },
+   {
+    "percentile": 0.9181601666600001,
+    "value": 3.9000000000000004
+   },
+   {
+    "percentile": 0.9195892499999999,
+    "value": 3.9499999999999993
+   },
+   {
+    "percentile": 0.9210183333400002,
+    "value": 4.0
+   },
+   {
+    "percentile": 0.9224474166600001,
+    "value": 4.050000000000001
+   },
+   {
+    "percentile": 0.9238765000000001,
+    "value": 4.1
+   },
+   {
+    "percentile": 0.9253055833399999,
+    "value": 4.15
+   },
+   {
+    "percentile": 0.92673466666,
+    "value": 4.200000000000001
+   },
+   {
+    "percentile": 0.9281637499999998,
+    "value": 4.25
+   },
+   {
+    "percentile": 0.9295928333400001,
+    "value": 4.300000000000001
+   },
+   {
+    "percentile": 0.93102191666,
+    "value": 4.350000000000001
+   },
+   {
+    "percentile": 0.932451,
+    "value": 4.399999999999999
+   },
+   {
+    "percentile": 0.9338800833399998,
+    "value": 4.449999999999999
+   },
+   {
+    "percentile": 0.93530916666,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.93673825,
+    "value": 4.549999999999999
+   },
+   {
+    "percentile": 0.93816733334,
+    "value": 4.6
+   },
+   {
+    "percentile": 0.93959641666,
+    "value": 4.65
+   },
+   {
+    "percentile": 0.9410255,
+    "value": 4.699999999999999
+   },
+   {
+    "percentile": 0.94245458334,
+    "value": 4.75
+   },
+   {
+    "percentile": 0.94388366666,
+    "value": 4.800000000000001
+   },
+   {
+    "percentile": 0.94531275,
+    "value": 4.85
+   },
+   {
+    "percentile": 0.94674183334,
+    "value": 4.9
+   },
+   {
+    "percentile": 0.94817091666,
+    "value": 4.949999999999999
+   },
+   {
+    "percentile": 0.9496,
+    "value": 5.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -5.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 5.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.052223,
+  0.053651,
+  0.055079,
+  0.056507,
+  0.057935,
+  0.059363,
+  0.060791,
+  0.06222,
+  0.063648,
+  0.065076,
+  0.066504,
+  0.067932,
+  0.06936,
+  0.070788,
+  0.072216,
+  0.073644,
+  0.075072,
+  0.0765,
+  0.077928,
+  0.079356,
+  0.080784,
+  0.082212,
+  0.08364,
+  0.085068,
+  0.086496,
+  0.087924,
+  0.089352,
+  0.09078,
+  0.092611,
+  0.094441,
+  0.096271,
+  0.098102,
+  0.099932,
+  0.101762,
+  0.103592,
+  0.105423,
+  0.107795,
+  0.110168,
+  0.112541,
+  0.114913,
+  0.117855,
+  0.120797,
+  0.125138,
+  0.129479,
+  0.133819,
+  0.13816,
+  0.142501,
+  0.146842,
+  0.151182,
+  0.155523,
+  0.159864,
+  0.164204,
+  0.168545,
+  0.172886,
+  0.177696,
+  0.182506,
+  0.187316,
+  0.192126,
+  0.196936,
+  0.201746,
+  0.207044,
+  0.212342,
+  0.218059,
+  0.223775,
+  0.230632,
+  0.237488,
+  0.244344,
+  0.2512,
+  0.258056,
+  0.264913,
+  0.271769,
+  0.278625,
+  0.285481,
+  0.292338,
+  0.299194,
+  0.30605,
+  0.312906,
+  0.319762,
+  0.326619,
+  0.333475,
+  0.340331,
+  0.347187,
+  0.354044,
+  0.3609,
+  0.367756,
+  0.374612,
+  0.38175,
+  0.388888,
+  0.396026,
+  0.403164,
+  0.411007,
+  0.419357,
+  0.428481,
+  0.437605,
+  0.44673,
+  0.455854,
+  0.464979,
+  0.474103,
+  0.483227,
+  0.492352,
+  0.501476,
+  0.5106,
+  0.519725,
+  0.528849,
+  0.537973,
+  0.547098,
+  0.556222,
+  0.565347,
+  0.574471,
+  0.583595,
+  0.591945,
+  0.599789,
+  0.606796,
+  0.613803,
+  0.620685,
+  0.627567,
+  0.63445,
+  0.641332,
+  0.648214,
+  0.655096,
+  0.661978,
+  0.66886,
+  0.675742,
+  0.682625,
+  0.689507,
+  0.696389,
+  0.703271,
+  0.710153,
+  0.717035,
+  0.723918,
+  0.7308,
+  0.737682,
+  0.744564,
+  0.751446,
+  0.758328,
+  0.76521,
+  0.772093,
+  0.778975,
+  0.784791,
+  0.790607,
+  0.795898,
+  0.801189,
+  0.80648,
+  0.81177,
+  0.816185,
+  0.8206,
+  0.825014,
+  0.829429,
+  0.833844,
+  0.838258,
+  0.842673,
+  0.847088,
+  0.851502,
+  0.855917,
+  0.860332,
+  0.864746,
+  0.869161,
+  0.873576,
+  0.87799,
+  0.882405,
+  0.884801,
+  0.887197,
+  0.889593,
+  0.891989,
+  0.894384,
+  0.89678,
+  0.899176,
+  0.901572,
+  0.903459,
+  0.905347,
+  0.906809,
+  0.908271,
+  0.909733,
+  0.911195,
+  0.912656,
+  0.914118,
+  0.91558,
+  0.917042,
+  0.918504,
+  0.919966,
+  0.921428,
+  0.92289,
+  0.924352,
+  0.925814,
+  0.927276,
+  0.928738,
+  0.9302,
+  0.931662,
+  0.933124,
+  0.934585,
+  0.936047,
+  0.937509,
+  0.938971,
+  0.940433,
+  0.941895,
+  0.943357,
+  0.944819,
+  0.946281,
+  0.947743,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 46222,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.052214,
+    0.054029,
+    0.055843,
+    0.057657,
+    0.059471,
+    0.061286,
+    0.0631,
+    0.064914,
+    0.066729,
+    0.068543,
+    0.070357,
+    0.072171,
+    0.073986,
+    0.0758,
+    0.077614,
+    0.079429,
+    0.081243,
+    0.083057,
+    0.084871,
+    0.086686,
+    0.0885,
+    0.090314,
+    0.092129,
+    0.093943,
+    0.095757,
+    0.097571,
+    0.099386,
+    0.1012,
+    0.10505,
+    0.1089,
+    0.11275,
+    0.1166,
+    0.12045,
+    0.1243,
+    0.12815,
+    0.132,
+    0.13585,
+    0.1397,
+    0.14355,
+    0.1474,
+    0.15125,
+    0.1551,
+    0.15895,
+    0.1628,
+    0.16665,
+    0.1705,
+    0.17435,
+    0.1782,
+    0.18205,
+    0.1859,
+    0.18975,
+    0.1936,
+    0.19745,
+    0.2013,
+    0.207525,
+    0.21375,
+    0.219975,
+    0.2262,
+    0.232425,
+    0.23865,
+    0.244875,
+    0.2511,
+    0.257325,
+    0.26355,
+    0.269775,
+    0.276,
+    0.282225,
+    0.28845,
+    0.294675,
+    0.3009,
+    0.307125,
+    0.31335,
+    0.319575,
+    0.3258,
+    0.332025,
+    0.33825,
+    0.344475,
+    0.3507,
+    0.356925,
+    0.36315,
+    0.369375,
+    0.3756,
+    0.381825,
+    0.38805,
+    0.394275,
+    0.4005,
+    0.40815,
+    0.4158,
+    0.42345,
+    0.4311,
+    0.43875,
+    0.4464,
+    0.45405,
+    0.4617,
+    0.46935,
+    0.477,
+    0.48465,
+    0.4923,
+    0.49995,
+    0.5076,
+    0.51525,
+    0.5229,
+    0.53055,
+    0.5382,
+    0.54585,
+    0.5535,
+    0.56115,
+    0.5688,
+    0.57645,
+    0.5841,
+    0.59175,
+    0.5994,
+    0.605625,
+    0.61185,
+    0.618075,
+    0.6243,
+    0.630525,
+    0.63675,
+    0.642975,
+    0.6492,
+    0.655425,
+    0.66165,
+    0.667875,
+    0.6741,
+    0.680325,
+    0.68655,
+    0.692775,
+    0.699,
+    0.705225,
+    0.71145,
+    0.717675,
+    0.7239,
+    0.730125,
+    0.73635,
+    0.742575,
+    0.7488,
+    0.755025,
+    0.76125,
+    0.767475,
+    0.7737,
+    0.779925,
+    0.78615,
+    0.792375,
+    0.7986,
+    0.80245,
+    0.8063,
+    0.81015,
+    0.814,
+    0.81785,
+    0.8217,
+    0.82555,
+    0.8294,
+    0.83325,
+    0.8371,
+    0.84095,
+    0.8448,
+    0.84865,
+    0.8525,
+    0.85635,
+    0.8602,
+    0.86405,
+    0.8679,
+    0.87175,
+    0.8756,
+    0.87945,
+    0.8833,
+    0.88715,
+    0.891,
+    0.89485,
+    0.8987,
+    0.900397,
+    0.902093,
+    0.90379,
+    0.905487,
+    0.907183,
+    0.90888,
+    0.910577,
+    0.912273,
+    0.91397,
+    0.915667,
+    0.917363,
+    0.91906,
+    0.920757,
+    0.922453,
+    0.92415,
+    0.925847,
+    0.927543,
+    0.92924,
+    0.930937,
+    0.932633,
+    0.93433,
+    0.936027,
+    0.937723,
+    0.93942,
+    0.941117,
+    0.942813,
+    0.94451,
+    0.946207,
+    0.947903,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -3.6
+     },
+     {
+      "percentile": 0.2,
+      "value": -2.3
+     },
+     {
+      "percentile": 0.4,
+      "value": -0.7
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.6
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.2
+     },
+     {
+      "percentile": 0.9,
+      "value": 3.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -5.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 46222,
+   "reasoning": "(a) The outcome is known on Dec 18, 2026, 14 days from today (Dec 4), after 10 trading days in the window.\n\n(b) If nothing changed, NQ and ES would both finish flat from the Dec 4 close and the result would be 0 pp.\n\n(c) If the current trend continued, tech would keep underperforming. NQ has fallen well below ES since Oct 6 (-19.8% vs -11.6% to Nov 20), and Dec 4 was a sharp tech-led drop. Continued momentum would put the result slightly negative. Short-term mean reversion after a big one-day tech drop could just as easily push it positive. I treat the drift as roughly zero, with the long-run NQ tilt of about +0.1 to +0.2 pp per two weeks balanced against recent weakness.\n\n(d) Markets expect a 25 bp Fed hike on Dec 9 (92-97% priced), so the surprise risk lies in the guidance and dot plot. VXN is about 27, which implies roughly 3.8% for NQ over five sessions. The spread standard deviation over 10 days is roughly 2 pp, perhaps 2.5 pp in this elevated-volatility regime. The question creator's bounds are \u00b15 pp.\n\n(e) Low outcome: the OpenAI revenue worries spread into an AI-capex selloff, and a hawkish dot plot hits long-duration tech. Semiconductors fall another 8-10% and NQ underperforms ES by 4-5 pp or more.\n\n(f) High outcome: a sharp rebound after the Dec 4 drop, with a dovish read of the Fed and short covering in mega-cap tech. NQ outperforms by 4-5 pp. Roll or basis noise at the Dec 18 expiry could add a little extra noise.\n\n(g) The most recent values are from Dec 4, 2026 and are intraday only: NQ about 27,071.50 (-2.12%) at 10:57 CT, and ES about 7,348.50 (-0.90%). The Dec 4 close, which is P\u2080, is unknown. These are level references only. The forecast is for a spread centred near 0, and I widen the interval for the unknown P\u2080 and the roll risk.\n\nPercentile 10: -3.6\nPercentile 20: -2.3\nPercentile 40: -0.7\nPercentile 60: 0.6\nPercentile 80: 2.2\nPercentile 90: 3.5",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051573,
+    0.052745,
+    0.053918,
+    0.055091,
+    0.056264,
+    0.057436,
+    0.058609,
+    0.059782,
+    0.060955,
+    0.062127,
+    0.0633,
+    0.064473,
+    0.065645,
+    0.066818,
+    0.067991,
+    0.069164,
+    0.070336,
+    0.071509,
+    0.072682,
+    0.073855,
+    0.075027,
+    0.0762,
+    0.077373,
+    0.078545,
+    0.079718,
+    0.080891,
+    0.082064,
+    0.083236,
+    0.084409,
+    0.085582,
+    0.086755,
+    0.087927,
+    0.0891,
+    0.090273,
+    0.091445,
+    0.092618,
+    0.093791,
+    0.094964,
+    0.096136,
+    0.097309,
+    0.098482,
+    0.099655,
+    0.100827,
+    0.102,
+    0.106541,
+    0.111082,
+    0.115623,
+    0.120164,
+    0.124705,
+    0.129245,
+    0.133786,
+    0.138327,
+    0.142868,
+    0.147409,
+    0.15195,
+    0.156491,
+    0.161032,
+    0.165573,
+    0.170114,
+    0.174655,
+    0.179195,
+    0.183736,
+    0.188277,
+    0.192818,
+    0.197359,
+    0.2019,
+    0.210183,
+    0.218467,
+    0.22675,
+    0.235033,
+    0.243317,
+    0.2516,
+    0.259883,
+    0.268167,
+    0.27645,
+    0.284733,
+    0.293017,
+    0.3013,
+    0.309583,
+    0.317867,
+    0.32615,
+    0.334433,
+    0.342717,
+    0.351,
+    0.359283,
+    0.367567,
+    0.37585,
+    0.384133,
+    0.392417,
+    0.4007,
+    0.408983,
+    0.417267,
+    0.42555,
+    0.433833,
+    0.442117,
+    0.4504,
+    0.458683,
+    0.466967,
+    0.47525,
+    0.483533,
+    0.491817,
+    0.5001,
+    0.508383,
+    0.516667,
+    0.52495,
+    0.533233,
+    0.541517,
+    0.5498,
+    0.558083,
+    0.566367,
+    0.57465,
+    0.582933,
+    0.591217,
+    0.5995,
+    0.607783,
+    0.616067,
+    0.62435,
+    0.632633,
+    0.640917,
+    0.6492,
+    0.657483,
+    0.665767,
+    0.67405,
+    0.682333,
+    0.690617,
+    0.6989,
+    0.707183,
+    0.715467,
+    0.72375,
+    0.732033,
+    0.740317,
+    0.7486,
+    0.756883,
+    0.765167,
+    0.77345,
+    0.781733,
+    0.790017,
+    0.7983,
+    0.802841,
+    0.807382,
+    0.811923,
+    0.816464,
+    0.821005,
+    0.825545,
+    0.830086,
+    0.834627,
+    0.839168,
+    0.843709,
+    0.84825,
+    0.852791,
+    0.857332,
+    0.861873,
+    0.866414,
+    0.870955,
+    0.875495,
+    0.880036,
+    0.884577,
+    0.889118,
+    0.893659,
+    0.8982,
+    0.899485,
+    0.90077,
+    0.902055,
+    0.90334,
+    0.904625,
+    0.90591,
+    0.907195,
+    0.90848,
+    0.909765,
+    0.91105,
+    0.912335,
+    0.91362,
+    0.914905,
+    0.91619,
+    0.917475,
+    0.91876,
+    0.920045,
+    0.92133,
+    0.922615,
+    0.9239,
+    0.925185,
+    0.92647,
+    0.927755,
+    0.92904,
+    0.930325,
+    0.93161,
+    0.932895,
+    0.93418,
+    0.935465,
+    0.93675,
+    0.938035,
+    0.93932,
+    0.940605,
+    0.94189,
+    0.943175,
+    0.94446,
+    0.945745,
+    0.94703,
+    0.948315,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -2.8
+     },
+     {
+      "percentile": 0.2,
+      "value": -1.7
+     },
+     {
+      "percentile": 0.4,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.7
+     },
+     {
+      "percentile": 0.8,
+      "value": 1.9
+     },
+     {
+      "percentile": 0.9,
+      "value": 3.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -5.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 46222,
+   "reasoning": "(a) About 14 days remain. The period ends with the Dec 18 close, and the P\u2080 close is Dec 4, which is today.\n\n(b) If nothing changed, the outcome is 0 pp.\n\n(c) If the current trend continued, the recent regime has NQ more volatile than ES, with larger drawdowns and larger rebounds. The direction is unclear because NQ fell sharply in the Oct\u2013Nov selloff and has since bounced, so I have no clear trend to extrapolate. Dec 4 showed NQ underperforming ES intraday, but that moves P\u2080 and does not set the period's direction.\n\n(d) Experts and markets: the Fed is expected to hike on Dec 9, which is largely priced in. The VXN of about 27 implies a higher NQ volatility. Historically NQ beats ES on average by a small amount, perhaps +0.1 pp per two weeks. Spread volatility is about 2 pp per two weeks, and could be higher in this high-vol regime, since the NQ/ES vol ratio is about 2.4 on the day. If NQ has beta of about 1.2 to 1.3 relative to ES and ES moves about 2.5% over two weeks, the spread standard deviation is about 1.5 to 2.5 pp.\n\n(e) Low scenario: a hawkish dot plot or a surprise on the Fed or CPI triggers a tech selloff and an AI-stock derailment. NQ falls 6% and ES falls 3.5%, giving about -2.5 to -4 pp.\n\n(f) High scenario: a relief rally after the FOMC, with a sharp tech rebound from oversold levels, takes NQ up 5% against ES up 2.5%, giving about +2.5 to +4 pp. A roll or basis artifact in Yahoo's continuous contract on Dec 18 could add noise of a few tenths of a point.\n\n(g) The most recent values are the Dec 3 cash close of 27,610.99 for the Nasdaq-100 and 7,405.98 for the S&P 500. Dec 4 intraday had NQ about -2.09% and ES about -0.90%, which are not closes. I have no Dec 4 close, so I widen the interval slightly. I center on a small positive value of about +0.1 pp, with a standard deviation of about 2.2 pp and slightly fat tails.\n\nPercentile 10: -2.8\nPercentile 20: -1.7\nPercentile 40: -0.5\nPercentile 60: 0.7\nPercentile 80: 1.9\nPercentile 90: 3.0",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051626,
+    0.052852,
+    0.054079,
+    0.055305,
+    0.056531,
+    0.057757,
+    0.058983,
+    0.06021,
+    0.061436,
+    0.062662,
+    0.063888,
+    0.065114,
+    0.06634,
+    0.067567,
+    0.068793,
+    0.070019,
+    0.071245,
+    0.072471,
+    0.073698,
+    0.074924,
+    0.07615,
+    0.077376,
+    0.078602,
+    0.079829,
+    0.081055,
+    0.082281,
+    0.083507,
+    0.084733,
+    0.08596,
+    0.087186,
+    0.088412,
+    0.089638,
+    0.090864,
+    0.09209,
+    0.093317,
+    0.094543,
+    0.095769,
+    0.096995,
+    0.098221,
+    0.099448,
+    0.100674,
+    0.1019,
+    0.10689,
+    0.11188,
+    0.11687,
+    0.12186,
+    0.12685,
+    0.13184,
+    0.13683,
+    0.14182,
+    0.14681,
+    0.1518,
+    0.15679,
+    0.16178,
+    0.16677,
+    0.17176,
+    0.17675,
+    0.18174,
+    0.18673,
+    0.19172,
+    0.19671,
+    0.2017,
+    0.208807,
+    0.215914,
+    0.223021,
+    0.230129,
+    0.237236,
+    0.244343,
+    0.25145,
+    0.258557,
+    0.265664,
+    0.272771,
+    0.279879,
+    0.286986,
+    0.294093,
+    0.3012,
+    0.308307,
+    0.315414,
+    0.322521,
+    0.329629,
+    0.336736,
+    0.343843,
+    0.35095,
+    0.358057,
+    0.365164,
+    0.372271,
+    0.379379,
+    0.386486,
+    0.393593,
+    0.4007,
+    0.408983,
+    0.417267,
+    0.42555,
+    0.433833,
+    0.442117,
+    0.4504,
+    0.458683,
+    0.466967,
+    0.47525,
+    0.483533,
+    0.491817,
+    0.5001,
+    0.508383,
+    0.516667,
+    0.52495,
+    0.533233,
+    0.541517,
+    0.5498,
+    0.558083,
+    0.566367,
+    0.57465,
+    0.582933,
+    0.591217,
+    0.5995,
+    0.60715,
+    0.6148,
+    0.62245,
+    0.6301,
+    0.63775,
+    0.6454,
+    0.65305,
+    0.6607,
+    0.66835,
+    0.676,
+    0.68365,
+    0.6913,
+    0.69895,
+    0.7066,
+    0.71425,
+    0.7219,
+    0.72955,
+    0.7372,
+    0.74485,
+    0.7525,
+    0.76015,
+    0.7678,
+    0.77545,
+    0.7831,
+    0.79075,
+    0.7984,
+    0.80339,
+    0.80838,
+    0.81337,
+    0.81836,
+    0.82335,
+    0.82834,
+    0.83333,
+    0.83832,
+    0.84331,
+    0.8483,
+    0.85329,
+    0.85828,
+    0.86327,
+    0.86826,
+    0.87325,
+    0.87824,
+    0.88323,
+    0.88822,
+    0.89321,
+    0.8982,
+    0.899485,
+    0.90077,
+    0.902055,
+    0.90334,
+    0.904625,
+    0.90591,
+    0.907195,
+    0.90848,
+    0.909765,
+    0.91105,
+    0.912335,
+    0.91362,
+    0.914905,
+    0.91619,
+    0.917475,
+    0.91876,
+    0.920045,
+    0.92133,
+    0.922615,
+    0.9239,
+    0.925185,
+    0.92647,
+    0.927755,
+    0.92904,
+    0.930325,
+    0.93161,
+    0.932895,
+    0.93418,
+    0.935465,
+    0.93675,
+    0.938035,
+    0.93932,
+    0.940605,
+    0.94189,
+    0.943175,
+    0.94446,
+    0.945745,
+    0.94703,
+    0.948315,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -2.9
+     },
+     {
+      "percentile": 0.2,
+      "value": -1.9
+     },
+     {
+      "percentile": 0.4,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.7
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 3.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -5.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 46222,
+   "reasoning": "(a) The period closes on Dec 18, 2026, 14 days from today (Dec 4), so the outcome is known after that close.\n\n(b) If nothing changed, NQ and ES would both be flat from the Dec 4 close and the result would be 0.\n\n(c) If the current trend continued, tech would keep underperforming (NQ -2.1% vs ES -0.9% on Dec 4), but that move falls inside P\u2080 and does not count toward the period. Momentum is only weakly persistent, so I put the trend-based tilt at roughly zero or slightly negative. The long-run tilt toward NQ is about +0.1 pp per two weeks. A bounce after a sharp one-day tech selloff could favor NQ.\n\n(d) I found no explicit market or expert forecast for the spread. The Fed is expected to hike on Dec 9 (about 92-97% priced in), so the guidance and dot plot are the surprise risk. Higher rates tend to hurt tech more. The implied NQ volatility (VXN about 27) is elevated.\n\nSpread volatility: NQ implied volatility is about 27% and ES about 20%, with correlation around 0.9. The spread volatility is then about sqrt(27\u00b2 + 20\u00b2 - 2\u00d70.9\u00d727\u00d720) = sqrt(729 + 400 - 972) = sqrt(157) \u2248 12.5% annualized. Over 10 trading days that is about 12.5 \u00d7 sqrt(10/252) \u2248 2.5 pp, so one standard deviation is about 2.5 pp. Fat tails apply. Dec 18 is also expiry day, so a roll in the Yahoo continuous series could add basis noise. NQ and ES basis differences are small, about 0.2-0.4% over a quarter, and would shift the spread slightly. If the roll happens before Dec 18, P\u2081 would be the March contract and P\u2080 the December contract. NQ carry is roughly 0.3-0.5% a quarter against 0.3-0.4% for ES. The net effect is small, so it adds only modest noise.\n\n(e) Low outcome: the Fed's hawkish guidance and a dot plot showing more hikes push up yields, and the AI-spending worries around OpenAI spread to semiconductors. NQ falls 5% against 2.5% for ES, giving about -3 to -4 pp.\n\n(f) High outcome: a sharp rebound in AI and semiconductor stocks after the Dec 4 selloff, plus a dovish Fed tone, lifts NQ 4% against 1.5% for ES, giving about +3 to +4 pp.\n\n(g) The most recent values are from Dec 4, 2026. NQ was about 27,071 intraday, down 2.1% from a 27,656.50 settle. ES was about 7,348.50, down 0.9%. The official Dec 4 closes are unknown, but the level matters less here because the question is about the difference in returns after that close. I center on roughly +0.1 pp and keep the interval wide.\n\nPercentile 10: -2.9\nPercentile 20: -1.9\nPercentile 40: -0.5\nPercentile 60: 0.7\nPercentile 80: 2.0\nPercentile 90: 3.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051626,
+    0.052852,
+    0.054079,
+    0.055305,
+    0.056531,
+    0.057757,
+    0.058983,
+    0.06021,
+    0.061436,
+    0.062662,
+    0.063888,
+    0.065114,
+    0.06634,
+    0.067567,
+    0.068793,
+    0.070019,
+    0.071245,
+    0.072471,
+    0.073698,
+    0.074924,
+    0.07615,
+    0.077376,
+    0.078602,
+    0.079829,
+    0.081055,
+    0.082281,
+    0.083507,
+    0.084733,
+    0.08596,
+    0.087186,
+    0.088412,
+    0.089638,
+    0.090864,
+    0.09209,
+    0.093317,
+    0.094543,
+    0.095769,
+    0.096995,
+    0.098221,
+    0.099448,
+    0.100674,
+    0.1019,
+    0.106441,
+    0.110982,
+    0.115523,
+    0.120064,
+    0.124605,
+    0.129145,
+    0.133686,
+    0.138227,
+    0.142768,
+    0.147309,
+    0.15185,
+    0.156391,
+    0.160932,
+    0.165473,
+    0.170014,
+    0.174555,
+    0.179095,
+    0.183636,
+    0.188177,
+    0.192718,
+    0.197259,
+    0.2018,
+    0.209169,
+    0.216537,
+    0.223906,
+    0.231274,
+    0.238643,
+    0.246011,
+    0.25338,
+    0.260748,
+    0.268117,
+    0.275485,
+    0.282854,
+    0.290222,
+    0.297591,
+    0.304959,
+    0.312328,
+    0.319696,
+    0.327065,
+    0.334433,
+    0.341802,
+    0.34917,
+    0.356539,
+    0.363907,
+    0.371276,
+    0.378644,
+    0.386013,
+    0.393381,
+    0.40075,
+    0.41068,
+    0.42061,
+    0.43054,
+    0.44047,
+    0.4504,
+    0.46033,
+    0.47026,
+    0.48019,
+    0.49012,
+    0.50005,
+    0.50998,
+    0.51991,
+    0.52984,
+    0.53977,
+    0.5497,
+    0.55963,
+    0.56956,
+    0.57949,
+    0.58942,
+    0.59935,
+    0.606719,
+    0.614087,
+    0.621456,
+    0.628824,
+    0.636193,
+    0.643561,
+    0.65093,
+    0.658298,
+    0.665667,
+    0.673035,
+    0.680404,
+    0.687772,
+    0.695141,
+    0.702509,
+    0.709878,
+    0.717246,
+    0.724615,
+    0.731983,
+    0.739352,
+    0.74672,
+    0.754089,
+    0.761457,
+    0.768826,
+    0.776194,
+    0.783563,
+    0.790931,
+    0.7983,
+    0.802841,
+    0.807382,
+    0.811923,
+    0.816464,
+    0.821005,
+    0.825545,
+    0.830086,
+    0.834627,
+    0.839168,
+    0.843709,
+    0.84825,
+    0.852791,
+    0.857332,
+    0.861873,
+    0.866414,
+    0.870955,
+    0.875495,
+    0.880036,
+    0.884577,
+    0.889118,
+    0.893659,
+    0.8982,
+    0.899485,
+    0.90077,
+    0.902055,
+    0.90334,
+    0.904625,
+    0.90591,
+    0.907195,
+    0.90848,
+    0.909765,
+    0.91105,
+    0.912335,
+    0.91362,
+    0.914905,
+    0.91619,
+    0.917475,
+    0.91876,
+    0.920045,
+    0.92133,
+    0.922615,
+    0.9239,
+    0.925185,
+    0.92647,
+    0.927755,
+    0.92904,
+    0.930325,
+    0.93161,
+    0.932895,
+    0.93418,
+    0.935465,
+    0.93675,
+    0.938035,
+    0.93932,
+    0.940605,
+    0.94189,
+    0.943175,
+    0.94446,
+    0.945745,
+    0.94703,
+    0.948315,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -2.9
+     },
+     {
+      "percentile": 0.2,
+      "value": -1.8
+     },
+     {
+      "percentile": 0.4,
+      "value": -0.45
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.55
+     },
+     {
+      "percentile": 0.8,
+      "value": 1.9
+     },
+     {
+      "percentile": 0.9,
+      "value": 3.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -5.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 46222,
+   "reasoning": "(a) **Time left:** The outcome will be known at the December 18, 2026 close, about two weeks away. The P\u2080 baseline (the Dec 4 close) is still forming today.\n\n(b) **If nothing changed:** If both futures are flat from the Dec 4 close to the Dec 18 close, the result is about 0 pp. There may be a small positive bias of roughly +0.1 pp. If Yahoo rolls to the March contracts mid-period, NQ's carry premium is slightly larger than ES's, which would nudge the spread up.\n\n(c) **If the current trend continued:** Tech has been underperforming. The Nasdaq-100 fell 19.8% from its October high to the November 20 low, versus 11.6% for the S&P 500. Today, on the OpenAI revenue news, NQ is down about 2.1% while ES is down about 0.9%. If that rotation continued, the spread would be roughly -1 to -2 pp. However, today's drop falls before the window starts and is absorbed into P\u2080.\n\n(d) **Expectations of experts and markets:** No directional consensus exists. Implied volatility is elevated: VXN is about 27, and the Nasdaq-100 is implied to move roughly 3.8% per week against about 1.8% for the S&P. That implies a two-week spread standard deviation of about 2\u20132.5 pp, above the usual ~1.5 pp. The FOMC decision on Dec 9 has a hike largely priced in, so the dot plot is the key swing factor for rate-sensitive tech.\n\n(e) **Low-outcome scenario:** The FOMC issues hawkish dots and the AI/OpenAI revenue worries deepen. Semiconductors break down further, and NQ underperforms by 4\u20136 pp.\n\n(f) **High-outcome scenario:** Dovish guidance or a soft CPI print sparks a relief rally in oversold tech, with NQ still 2.7% below its 200-day average. Year-end dip buying in megacaps lets NQ outperform by 4\u20135 pp.\n\n(g) **Most recent traded value:** The latest research value is from Dec 4, 2026 (intraday). NQ Dec futures were at 27,071.50 (-2.12%) and ES at about 7,348.50 (-0.90%). Because the outcome is a spread of returns measured from the Dec 4 close, I centre the forecast near 0 rather than on any level. I widen it for the high-volatility regime and the uncertainty about when Yahoo rolls contracts.\n\nPercentile 10: -2.9\nPercentile 20: -1.8\nPercentile 40: -0.45\nPercentile 60: 0.55\nPercentile 80: 1.9\nPercentile 90: 3.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051822,
+    0.053244,
+    0.054667,
+    0.056089,
+    0.057511,
+    0.058933,
+    0.060356,
+    0.061778,
+    0.0632,
+    0.064622,
+    0.066044,
+    0.067467,
+    0.068889,
+    0.070311,
+    0.071733,
+    0.073156,
+    0.074578,
+    0.076,
+    0.077422,
+    0.078844,
+    0.080267,
+    0.081689,
+    0.083111,
+    0.084533,
+    0.085956,
+    0.087378,
+    0.0888,
+    0.090222,
+    0.091644,
+    0.093067,
+    0.094489,
+    0.095911,
+    0.097333,
+    0.098756,
+    0.100178,
+    0.1016,
+    0.105767,
+    0.109933,
+    0.1141,
+    0.118267,
+    0.122433,
+    0.1266,
+    0.130767,
+    0.134933,
+    0.1391,
+    0.143267,
+    0.147433,
+    0.1516,
+    0.155767,
+    0.159933,
+    0.1641,
+    0.168267,
+    0.172433,
+    0.1766,
+    0.180767,
+    0.184933,
+    0.1891,
+    0.193267,
+    0.197433,
+    0.2016,
+    0.208237,
+    0.214873,
+    0.22151,
+    0.228147,
+    0.234783,
+    0.24142,
+    0.248057,
+    0.254693,
+    0.26133,
+    0.267967,
+    0.274603,
+    0.28124,
+    0.287877,
+    0.294513,
+    0.30115,
+    0.307787,
+    0.314423,
+    0.32106,
+    0.327697,
+    0.334333,
+    0.34097,
+    0.347607,
+    0.354243,
+    0.36088,
+    0.367517,
+    0.374153,
+    0.38079,
+    0.387427,
+    0.394063,
+    0.4007,
+    0.409732,
+    0.418764,
+    0.427795,
+    0.436827,
+    0.445859,
+    0.454891,
+    0.463923,
+    0.472955,
+    0.481986,
+    0.491018,
+    0.50005,
+    0.509082,
+    0.518114,
+    0.527145,
+    0.536177,
+    0.545209,
+    0.554241,
+    0.563273,
+    0.572305,
+    0.581336,
+    0.590368,
+    0.5994,
+    0.605625,
+    0.61185,
+    0.618075,
+    0.6243,
+    0.630525,
+    0.63675,
+    0.642975,
+    0.6492,
+    0.655425,
+    0.66165,
+    0.667875,
+    0.6741,
+    0.680325,
+    0.68655,
+    0.692775,
+    0.699,
+    0.705225,
+    0.71145,
+    0.717675,
+    0.7239,
+    0.730125,
+    0.73635,
+    0.742575,
+    0.7488,
+    0.755025,
+    0.76125,
+    0.767475,
+    0.7737,
+    0.779925,
+    0.78615,
+    0.792375,
+    0.7986,
+    0.802767,
+    0.806933,
+    0.8111,
+    0.815267,
+    0.819433,
+    0.8236,
+    0.827767,
+    0.831933,
+    0.8361,
+    0.840267,
+    0.844433,
+    0.8486,
+    0.852767,
+    0.856933,
+    0.8611,
+    0.865267,
+    0.869433,
+    0.8736,
+    0.877767,
+    0.881933,
+    0.8861,
+    0.890267,
+    0.894433,
+    0.8986,
+    0.900194,
+    0.901787,
+    0.903381,
+    0.904975,
+    0.906569,
+    0.908162,
+    0.909756,
+    0.91135,
+    0.912944,
+    0.914538,
+    0.916131,
+    0.917725,
+    0.919319,
+    0.920913,
+    0.922506,
+    0.9241,
+    0.925694,
+    0.927288,
+    0.928881,
+    0.930475,
+    0.932069,
+    0.933662,
+    0.935256,
+    0.93685,
+    0.938444,
+    0.940037,
+    0.941631,
+    0.943225,
+    0.944819,
+    0.946412,
+    0.948006,
+    0.9496
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -3.2
+     },
+     {
+      "percentile": 0.2,
+      "value": -2.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.6
+     },
+     {
+      "percentile": 0.8,
+      "value": 2.2
+     },
+     {
+      "percentile": 0.9,
+      "value": 3.4
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -5.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 46222,
+   "reasoning": "**(a) Time left:** The window closes on Dec 18, 2026, about two weeks away. P\u2080, the Dec 4 close, is set today.\n\n**(b) If nothing changed:** If both futures stay flat from the Dec 4 close to the Dec 18 close, the result is 0 pp.\n\n**(c) If the current trend continued:** Tech is underperforming. From Oct 6 to Nov 20, NQ fell 19.8% against 11.6% for ES. Today's OpenAI- and semiconductor-led drop added another relative loss of about 1.2\u20131.7 pp. Extrapolating that trend gives roughly -1 to -2 pp over two weeks. Short-horizon relative momentum is weak, though, and a mean-reverting bounce is just as plausible.\n\n**(d) Experts and markets:** No market prices this spread directly. Implied volatilities (VXN 27 versus a much lower S&P implied vol) point to a widened spread distribution. In normal regimes the two-week standard deviation of the spread is about 1.5\u20132 pp. In this stressed, tech-specific regime it is plausibly 2.5\u20133 pp.\n\nTwo more factors give a small positive tilt:\n- If Yahoo's continuous contract rolls from December to March mid-period, NQ's carry is slightly larger because of its lower dividend yield, worth about +0.1\u20130.15 pp.\n- NQ has a long-run tendency to outperform.\n\nThe FOMC meeting on Dec 9 (a hike is priced in) and the CPI release carry rate-sensitivity risk that falls more heavily on NQ.\n\n**(e) Low scenario:** The OpenAI revenue worries spread into an AI-capex scare. A hawkish dot plot then hits long-duration tech. NQ falls 6% while ES falls 2.5%, giving about -3.5 pp or worse.\n\n**(f) High scenario:** Oversold semiconductors snap back on a dovish-hike message or strong AI news. NQ rallies 7% versus 4% for ES, giving about +3 pp or more.\n\n**(g) Latest value:** This is a spread, not a level. The latest reading is from the Dec 4 intraday session: NQ about -2.1% and ES about -0.9%. That move falls before P\u2080, so it does not count toward resolution. I centre the forecast near 0, with a slight positive tilt from the carry effect offset by negative momentum.\n\nPercentile 10: -3.2\nPercentile 20: -2.0\nPercentile 40: -0.5\nPercentile 60: 0.6\nPercentile 80: 2.2\nPercentile 90: 3.4",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051685,
+    0.05297,
+    0.054255,
+    0.05554,
+    0.056825,
+    0.05811,
+    0.059395,
+    0.06068,
+    0.061965,
+    0.06325,
+    0.064535,
+    0.06582,
+    0.067105,
+    0.06839,
+    0.069675,
+    0.07096,
+    0.072245,
+    0.07353,
+    0.074815,
+    0.0761,
+    0.077385,
+    0.07867,
+    0.079955,
+    0.08124,
+    0.082525,
+    0.08381,
+    0.085095,
+    0.08638,
+    0.087665,
+    0.08895,
+    0.090235,
+    0.09152,
+    0.092805,
+    0.09409,
+    0.095375,
+    0.09666,
+    0.097945,
+    0.09923,
+    0.100515,
+    0.1018,
+    0.105967,
+    0.110133,
+    0.1143,
+    0.118467,
+    0.122633,
+    0.1268,
+    0.130967,
+    0.135133,
+    0.1393,
+    0.143467,
+    0.147633,
+    0.1518,
+    0.155967,
+    0.160133,
+    0.1643,
+    0.168467,
+    0.172633,
+    0.1768,
+    0.180967,
+    0.185133,
+    0.1893,
+    0.193467,
+    0.197633,
+    0.2018,
+    0.208907,
+    0.216014,
+    0.223121,
+    0.230229,
+    0.237336,
+    0.244443,
+    0.25155,
+    0.258657,
+    0.265764,
+    0.272871,
+    0.279979,
+    0.287086,
+    0.294193,
+    0.3013,
+    0.308407,
+    0.315514,
+    0.322621,
+    0.329729,
+    0.336836,
+    0.343943,
+    0.35105,
+    0.358157,
+    0.365264,
+    0.372371,
+    0.379479,
+    0.386586,
+    0.393693,
+    0.4008,
+    0.411828,
+    0.422856,
+    0.433883,
+    0.444911,
+    0.455939,
+    0.466967,
+    0.477994,
+    0.489022,
+    0.50005,
+    0.511078,
+    0.522106,
+    0.533133,
+    0.544161,
+    0.555189,
+    0.566217,
+    0.577244,
+    0.588272,
+    0.5993,
+    0.606407,
+    0.613514,
+    0.620621,
+    0.627729,
+    0.634836,
+    0.641943,
+    0.64905,
+    0.656157,
+    0.663264,
+    0.670371,
+    0.677479,
+    0.684586,
+    0.691693,
+    0.6988,
+    0.705907,
+    0.713014,
+    0.720121,
+    0.727229,
+    0.734336,
+    0.741443,
+    0.74855,
+    0.755657,
+    0.762764,
+    0.769871,
+    0.776979,
+    0.784086,
+    0.791193,
+    0.7983,
+    0.802841,
+    0.807382,
+    0.811923,
+    0.816464,
+    0.821005,
+    0.825545,
+    0.830086,
+    0.834627,
+    0.839168,
+    0.843709,
+    0.84825,
+    0.852791,
+    0.857332,
+    0.861873,
+    0.866414,
+    0.870955,
+    0.875495,
+    0.880036,
+    0.884577,
+    0.889118,
+    0.893659,
+    0.8982,
+    0.899485,
+    0.90077,
+    0.902055,
+    0.90334,
+    0.904625,
+    0.90591,
+    0.907195,
+    0.90848,
+    0.909765,
+    0.91105,
+    0.912335,
+    0.91362,
+    0.914905,
+    0.91619,
+    0.917475,
+    0.91876,
+    0.920045,
+    0.92133,
+    0.922615,
+    0.9239,
+    0.925185,
+    0.92647,
+    0.927755,
+    0.92904,
+    0.930325,
+    0.93161,
+    0.932895,
+    0.93418,
+    0.935465,
+    0.93675,
+    0.938035,
+    0.93932,
+    0.940605,
+    0.94189,
+    0.943175,
+    0.94446,
+    0.945745,
+    0.94703,
+    0.948315,
+    0.9496
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -3.0
+     },
+     {
+      "percentile": 0.2,
+      "value": -1.8
+     },
+     {
+      "percentile": 0.4,
+      "value": -0.4
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.8,
+      "value": 1.9
+     },
+     {
+      "percentile": 0.9,
+      "value": 3.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -5.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 46222,
+   "reasoning": "(a) **Time left:** The period runs Dec 7\u201318, 2026. P\u2080 is the Dec 4 close, which is not settled yet. P\u2081 is the Dec 18 close. The outcome is known in about 2 weeks, on Dec 18\u201319, 2026.\n\n(b) **If nothing changed:** If both futures stay flat from the Dec 4 close to the Dec 18 close, the result is about 0 pp. Yahoo's continuous tickers will probably roll from the December to the March contract around Dec 10\u201311, before the Dec 18 expiry. The March contracts trade at a carry premium, and NQ's premium is slightly larger because its dividend yield is lower. Rough estimate: about 0.85% for NQ versus 0.7% for ES, which would add roughly +0.1 to +0.2 pp in NQ's favour.\n\n(c) **If the current trend continued:** Tech has been underperforming. The Oct 6\u2013Nov 20 drawdown was \u201319.8% for the Nasdaq-100 versus \u201311.6% for the S&P 500. On Dec 4 intraday, NQ was down about 2.1% versus about 0.9% for ES, after the WSJ report on OpenAI missing revenue targets. If that continued, the result would be around \u20131 to \u20132 pp. However, Dec 4 itself falls before the window, so it does not count.\n\n(d) **Experts and markets:** A Fed hike on Dec 9 is roughly 92\u201397% priced in, so the risk is in the dot plot and guidance. VXN is 27, implying about 1.7% per day for the Nasdaq-100, versus about 0.7% per day for the S&P. That elevated relative volatility implies a spread standard deviation of about 2\u20132.5 pp over 10 sessions. Neither markets nor experts give a clear directional signal.\n\n(e) **Low scenario:** Hawkish dots or a hot November CPI, combined with more AI-revenue fears (OpenAI, chips), could hit tech. NQ falls 6% while ES falls 2%, giving about \u20134 pp.\n\n(f) **High scenario:** A dovish hike, a soft CPI, and a sharp rebound in oversold semiconductors and megacaps could drive a short-covering rally. NQ rises 7% versus 4% for ES, giving about +3 pp.\n\n(g) **Latest values:** On Dec 4 at about 11:00 CT, the NQ December contract was about 27,071, down 2.12%, and ES was about 7,348.50, down 0.90%. The question resolves on a spread, not a level, so I centre the forecast near 0 with a slight positive tilt from the roll basis. I widen the tails because of the high-volatility regime.\n\nPercentile 10: -3.0\nPercentile 20: -1.8\nPercentile 40: -0.4\nPercentile 60: 0.5\nPercentile 80: 1.9\nPercentile 90: 3.0",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Nasdaq-100 minus S&P 500 futures total return, Dec 7\u201318, 2026**\n\n**Measurement window (my reading of the criteria)**\n- P\u2080 should be the Dec 4, 2026 close (Friday, the last session before Dec 7). I did not find that close. The latest figures I found are intraday or premarket.\n- P\u2081 is the Dec 18 close. Dec 18 is the settlement date for the December contracts (NQZ26 and ESZ26). Settlement Day: 12/18/2026, and Last Trade 18 Dec 2026 for NQ. I did not verify how Yahoo's continuous NQ=F and ES=F tickers roll. If they roll to the March contracts before Dec 18, P\u2081 would compare different contracts, which adds basis noise.\n\n**Current state (latest available, Dec 2\u20134, 2026)**\n- Dec 3 cash close: The Nasdaq-100 gained 0.89% to 27,610.99 (+243 points), and S&P 500 +0.06% (7,405.98). Investing.com's futures table shows a different Dec 3 NQ close, Dec 03, 2026 | 27,476.75, so sources disagree on levels. Check which feed resolves the question.\n- Dec 4 intraday: at 11:05 the NQ contract was -2.09% from the 27,656.50 settlement, while ES 7,348.50 (-0.90%). That gap of about 1.2 points is a same-morning reading, not the P\u2080 close.\n- Recent trend: Both indexes made their closing high on October 6 and their closing low on November 20. The S&P 500 lost 11.6% between those two closes. The Nasdaq-100 lost 19.8%. It closed Wednesday at 27368, and its own 200-day average is at 28138. It is still 2.7% under.\n- Volatility: The VXN at 27.15 is equivalent to about 1.7% per session (470 points) on the Nasdaq-100, versus an S&P implied move of 0.69% for the day. Over five sessions the Nasdaq-100 implied move is about 3.8% (same source, item 7-8). Implied moves through Dec 11 were 1.82% for the S&P (item 7-3).\n\n**Scheduled events before the period closes**\n- Nov jobs report: The November US jobs report is due on Friday, December 4. This is the day of P\u2080.\n- FOMC decision, Dec 9: December 8\u20139, 2026 \u00b7 decision Wednesday, December 9, 2026, 2:00 PM ET \u00b7 with economic projections (dot plot). Market pricing for a hike is high. Fed Funds futures showed a 92% chance of a 25 bp hike as of Dec 4, down from 99% a week earlier (item 17-7). Kalshi showed about 97% in a separate snapshot. The fed funds range is 3.75%\u20134.00%. A hike is largely priced in, so the surprise risk is the guidance and dot plot. Tech-heavy indices may react more to rate news; this is a common argument, and I did not find a quantified figure for it.\n- November CPI: the Cleveland Fed nowcast was 3.86% over 12 months (Nov 24). I did not find the release date.\n- Dec 18: contract expiry and quarterly settlement (see above).\n\n**Base rate and historical behavior**\n- Long-run tilt: the Nasdaq-100 Index has exceeded the S&P 500 in 14 out of these 18 calendar years (2007 to Sept 2026, per Nasdaq). Annualized volatility over that span was 22.8% for the Nasdaq-100 versus 19.8% for the S&P 500.\n- Two-week distribution: I did not find a sourced historical distribution of two-week NQ-minus-ES return spreads. As a rough, unsourced estimate, assuming about 0.9 correlation and the volatilities above, the annualized spread volatility is about 10%. Over 10 trading days that is roughly 2 percentage points (1 standard deviation). Treat this as an assumption to check against Yahoo data, not a fact.\n- Year-to-date context: The Nasdaq Composite remains about 10% off its recent record close and trails the S&P 500's 8.1% gain this year.\n\n**Resolution if nothing changed**\n- If both futures stay flat between the Dec 4 and Dec 18 closes, the subquestion resolves to 0. Any move resolves as NQ's percent change minus ES's percent change, in percentage points. For example, NQ +1.0% and ES +0.5% resolves to +0.5.\n- The only input that is not yet known is the Dec 4 close, which becomes the P\u2080 baseline. Given the intraday move on Dec 4, the baseline could be well below Dec 3 levels.\n\n**Gaps I could not fill**\n- The Dec 4 official close for both futures.\n- Yahoo's roll schedule for NQ=F and ES=F.\n- A sourced historical distribution of two-week NQ-minus-ES spreads.\n- The November CPI release date.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- The Nasdaq-100 Index has exceeded the S&P 500 in 14 out of these 18 calendar years (12/31/2007 \u2013 09/30/2026), per Nasdaq. That is a calendar-year count, not a two-week one.\n- From the annual table in the Curvo backtest, the Nasdaq-100 trailed in 2008, 2016, 2021 and 2022, which matches the 14-of-18 count.\n- Volatility sources conflict. Curvo gives standard deviations of 17.83% for the Nasdaq-100 and 14.26% for the S&P 500 since 2007. Nasdaq's own figures are 22.8% and 19.8% (annualized volatility). The first rundown's ~2pp spread standard deviation is an unsourced assumption. I did not find a sourced two-week spread distribution.\n\n**Primary source (Yahoo NQ=F / ES=F)**\n- I did not check Yahoo directly. CME's quote page, last updated Dec 4 at 10:57 AM CT, showed the December contract at 27071.50, down 585.00 (-2.12%), against a prior settle of 27656.50. That matches the first rundown's intraday figure.\n- Nasdaq's site shows the cash index at 26,880.34, down 2.65%, as of 3:45 PM ET. That is not an official close.\n- I found no Dec 4 ES value that is a close or a late-day print. The Dec 4 P\u2080 is therefore still unknown.\n\n**Evidence against NQ outperformance (the rundown's implied tilt)**\n- Today's drop looks tech-specific. Reports tied it to a Wall Street Journal report that OpenAI is trailing its own internal fourth-quarter revenue targets, and semiconductors led the decline (ASML was down 2.31%). Pre-market, the Nasdaq-100 futures were down about 1.8% against about 0.5% for the S&P (Swingfolio: Nasdaq 100 futures -1.63%, S&P 500 futures -0.51%).\n- Trend: The Nasdaq-100 closed Wednesday at 27368, and its own 200-day average is at 28138. It is still 2.7% under. The S&P has been back above its average since December 1.\n- Rotation: The ratio of the equal-weight S&P 500 to the Nasdaq 100 surged 22% through November 20, per Citadel, which points to a recent reversal of tech leadership.\n\n**Already decided?**\n- No. The question is open, but the P\u2080 baseline is not fixed. If the Dec 4 close lands near the afternoon print, the Nasdaq-100 would be about 2.65% below the Dec 3 cash close, so comparisons to Dec 3 levels could mislead.\n- Yahoo's roll timing for NQ=F and ES=F is unverified. Dec 18 is contract expiry, so a roll before then would add basis noise.\n\n**Could not find**\n- Official Dec 4 closes for NQ and ES.\n- Yahoo's roll schedule.\n- A sourced two-week NQ-minus-ES spread history.\n- The November CPI release date.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-04T20:49:46.630581+00:00",
+ "scheduled_resolution_time": "2026-12-18T21:00:00+00:00",
+ "status": "forecast",
+ "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+ "tournaments": [
+  "market-pulse-26q4"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46011"
+}

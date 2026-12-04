@@ -1,0 +1,2651 @@
+{
+ "accessed_at": "2026-12-04T20:46:17.249412+00:00",
+ "close_time": "2026-12-07T04:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.212737,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001129,
+   "in": 3789,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015336,
+   "in": 2423,
+   "out": 1049,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.035872,
+   "in": 6636,
+   "out": 2260,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.004255,
+   "in": 29452,
+   "out": 2621,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025237,
+   "in": 37277,
+   "out": 3019,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024582,
+   "in": 25433,
+   "out": 4078,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.105596,
+   "in": 9954,
+   "out": 3289,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00073,
+   "in": 2352,
+   "out": 989,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-04T17:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-04T20:47:28.624560+00:00",
+ "num_forecasters": 57,
+ "open_time": "2026-11-30T17:00:00+00:00",
+ "post_id": 46015,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 10.0
+   },
+   {
+    "percentile": 0.051632617680000006,
+    "value": 10.2
+   },
+   {
+    "percentile": 0.0528652354,
+    "value": 10.4
+   },
+   {
+    "percentile": 0.05409785308,
+    "value": 10.6
+   },
+   {
+    "percentile": 0.055330470799999996,
+    "value": 10.8
+   },
+   {
+    "percentile": 0.05656308848,
+    "value": 11.0
+   },
+   {
+    "percentile": 0.05779570618,
+    "value": 11.2
+   },
+   {
+    "percentile": 0.059028323859999995,
+    "value": 11.4
+   },
+   {
+    "percentile": 0.06026094157999999,
+    "value": 11.6
+   },
+   {
+    "percentile": 0.06149355926,
+    "value": 11.8
+   },
+   {
+    "percentile": 0.06272617697999999,
+    "value": 12.0
+   },
+   {
+    "percentile": 0.06395879466,
+    "value": 12.2
+   },
+   {
+    "percentile": 0.06519141234,
+    "value": 12.4
+   },
+   {
+    "percentile": 0.06642403006,
+    "value": 12.6
+   },
+   {
+    "percentile": 0.06765664773999999,
+    "value": 12.8
+   },
+   {
+    "percentile": 0.06888926546,
+    "value": 13.0
+   },
+   {
+    "percentile": 0.07012188314000001,
+    "value": 13.2
+   },
+   {
+    "percentile": 0.07135450085999999,
+    "value": 13.4
+   },
+   {
+    "percentile": 0.07258711852,
+    "value": 13.6
+   },
+   {
+    "percentile": 0.07381973624,
+    "value": 13.8
+   },
+   {
+    "percentile": 0.07505235392000001,
+    "value": 14.0
+   },
+   {
+    "percentile": 0.07628497164,
+    "value": 14.2
+   },
+   {
+    "percentile": 0.07751758932,
+    "value": 14.4
+   },
+   {
+    "percentile": 0.07875020703999999,
+    "value": 14.600000000000001
+   },
+   {
+    "percentile": 0.07998282472,
+    "value": 14.8
+   },
+   {
+    "percentile": 0.0812154424,
+    "value": 15.0
+   },
+   {
+    "percentile": 0.08244806012,
+    "value": 15.2
+   },
+   {
+    "percentile": 0.0836806778,
+    "value": 15.4
+   },
+   {
+    "percentile": 0.08491329552000002,
+    "value": 15.600000000000001
+   },
+   {
+    "percentile": 0.08614591320000001,
+    "value": 15.8
+   },
+   {
+    "percentile": 0.0873785309,
+    "value": 16.0
+   },
+   {
+    "percentile": 0.08861114858,
+    "value": 16.2
+   },
+   {
+    "percentile": 0.08984376629999999,
+    "value": 16.4
+   },
+   {
+    "percentile": 0.09107638398,
+    "value": 16.6
+   },
+   {
+    "percentile": 0.09230900169999999,
+    "value": 16.8
+   },
+   {
+    "percentile": 0.09354161938,
+    "value": 17.0
+   },
+   {
+    "percentile": 0.09477423705999999,
+    "value": 17.2
+   },
+   {
+    "percentile": 0.09902574368,
+    "value": 17.4
+   },
+   {
+    "percentile": 0.10327725023999998,
+    "value": 17.6
+   },
+   {
+    "percentile": 0.10752875684,
+    "value": 17.8
+   },
+   {
+    "percentile": 0.11178026342,
+    "value": 18.0
+   },
+   {
+    "percentile": 0.11603177,
+    "value": 18.2
+   },
+   {
+    "percentile": 0.1230852043,
+    "value": 18.4
+   },
+   {
+    "percentile": 0.13359923296,
+    "value": 18.6
+   },
+   {
+    "percentile": 0.14411326164,
+    "value": 18.8
+   },
+   {
+    "percentile": 0.15462729032,
+    "value": 19.0
+   },
+   {
+    "percentile": 0.16821509678,
+    "value": 19.200000000000003
+   },
+   {
+    "percentile": 0.1834930303,
+    "value": 19.4
+   },
+   {
+    "percentile": 0.20046109090000003,
+    "value": 19.6
+   },
+   {
+    "percentile": 0.21925315151999997,
+    "value": 19.8
+   },
+   {
+    "percentile": 0.23804521212000002,
+    "value": 20.0
+   },
+   {
+    "percentile": 0.25683727272,
+    "value": 20.2
+   },
+   {
+    "percentile": 0.27672711112,
+    "value": 20.4
+   },
+   {
+    "percentile": 0.29762333333999996,
+    "value": 20.6
+   },
+   {
+    "percentile": 0.31851955556,
+    "value": 20.8
+   },
+   {
+    "percentile": 0.3394157777799999,
+    "value": 21.0
+   },
+   {
+    "percentile": 0.360312,
+    "value": 21.200000000000003
+   },
+   {
+    "percentile": 0.38120822222000006,
+    "value": 21.4
+   },
+   {
+    "percentile": 0.40210444444000004,
+    "value": 21.6
+   },
+   {
+    "percentile": 0.42387888890000003,
+    "value": 21.799999999999997
+   },
+   {
+    "percentile": 0.44565333331999996,
+    "value": 22.0
+   },
+   {
+    "percentile": 0.46719666667999993,
+    "value": 22.2
+   },
+   {
+    "percentile": 0.48664004040000003,
+    "value": 22.4
+   },
+   {
+    "percentile": 0.5059794141599999,
+    "value": 22.6
+   },
+   {
+    "percentile": 0.5253187878600001,
+    "value": 22.8
+   },
+   {
+    "percentile": 0.5446581616199999,
+    "value": 23.0
+   },
+   {
+    "percentile": 0.5639975353400001,
+    "value": 23.200000000000003
+   },
+   {
+    "percentile": 0.5833369091,
+    "value": 23.4
+   },
+   {
+    "percentile": 0.5987684439,
+    "value": 23.6
+   },
+   {
+    "percentile": 0.61419997872,
+    "value": 23.799999999999997
+   },
+   {
+    "percentile": 0.62871386648,
+    "value": 24.0
+   },
+   {
+    "percentile": 0.64231010718,
+    "value": 24.2
+   },
+   {
+    "percentile": 0.65505949074,
+    "value": 24.4
+   },
+   {
+    "percentile": 0.66696201716,
+    "value": 24.6
+   },
+   {
+    "percentile": 0.67886454358,
+    "value": 24.8
+   },
+   {
+    "percentile": 0.6907670699999999,
+    "value": 25.0
+   },
+   {
+    "percentile": 0.7026695964,
+    "value": 25.2
+   },
+   {
+    "percentile": 0.7145721228000002,
+    "value": 25.4
+   },
+   {
+    "percentile": 0.72584164488,
+    "value": 25.6
+   },
+   {
+    "percentile": 0.73647816264,
+    "value": 25.8
+   },
+   {
+    "percentile": 0.74711468042,
+    "value": 26.0
+   },
+   {
+    "percentile": 0.75775119816,
+    "value": 26.200000000000003
+   },
+   {
+    "percentile": 0.76838771592,
+    "value": 26.4
+   },
+   {
+    "percentile": 0.7783139664000001,
+    "value": 26.599999999999998
+   },
+   {
+    "percentile": 0.7875299495799999,
+    "value": 26.8
+   },
+   {
+    "percentile": 0.79548933498,
+    "value": 27.0
+   },
+   {
+    "percentile": 0.8034487204199999,
+    "value": 27.2
+   },
+   {
+    "percentile": 0.8108632528999999,
+    "value": 27.4
+   },
+   {
+    "percentile": 0.81773293244,
+    "value": 27.6
+   },
+   {
+    "percentile": 0.82460261198,
+    "value": 27.8
+   },
+   {
+    "percentile": 0.8304490057799999,
+    "value": 28.0
+   },
+   {
+    "percentile": 0.83629539962,
+    "value": 28.2
+   },
+   {
+    "percentile": 0.8421417934200001,
+    "value": 28.400000000000002
+   },
+   {
+    "percentile": 0.84798818726,
+    "value": 28.6
+   },
+   {
+    "percentile": 0.8538345810799999,
+    "value": 28.799999999999997
+   },
+   {
+    "percentile": 0.8596809749000001,
+    "value": 29.0
+   },
+   {
+    "percentile": 0.86449232112,
+    "value": 29.2
+   },
+   {
+    "percentile": 0.8693036673,
+    "value": 29.4
+   },
+   {
+    "percentile": 0.87411501352,
+    "value": 29.6
+   },
+   {
+    "percentile": 0.8789263597200001,
+    "value": 29.8
+   },
+   {
+    "percentile": 0.88373770592,
+    "value": 30.0
+   },
+   {
+    "percentile": 0.8875187092600001,
+    "value": 30.2
+   },
+   {
+    "percentile": 0.8912997126000001,
+    "value": 30.4
+   },
+   {
+    "percentile": 0.8940304952199998,
+    "value": 30.6
+   },
+   {
+    "percentile": 0.89571105714,
+    "value": 30.8
+   },
+   {
+    "percentile": 0.8973916190600001,
+    "value": 31.0
+   },
+   {
+    "percentile": 0.89794118094,
+    "value": 31.200000000000003
+   },
+   {
+    "percentile": 0.89849074286,
+    "value": 31.400000000000002
+   },
+   {
+    "percentile": 0.8990403047800001,
+    "value": 31.6
+   },
+   {
+    "percentile": 0.8995898666600001,
+    "value": 31.8
+   },
+   {
+    "percentile": 0.90013942858,
+    "value": 32.0
+   },
+   {
+    "percentile": 0.90068899048,
+    "value": 32.2
+   },
+   {
+    "percentile": 0.9012385523600001,
+    "value": 32.400000000000006
+   },
+   {
+    "percentile": 0.90178811428,
+    "value": 32.599999999999994
+   },
+   {
+    "percentile": 0.9023376761999999,
+    "value": 32.8
+   },
+   {
+    "percentile": 0.9028872380800002,
+    "value": 33.0
+   },
+   {
+    "percentile": 0.9034368,
+    "value": 33.2
+   },
+   {
+    "percentile": 0.9039863619199998,
+    "value": 33.4
+   },
+   {
+    "percentile": 0.9045359237999999,
+    "value": 33.599999999999994
+   },
+   {
+    "percentile": 0.9050854857199999,
+    "value": 33.8
+   },
+   {
+    "percentile": 0.90563504764,
+    "value": 34.0
+   },
+   {
+    "percentile": 0.90618460952,
+    "value": 34.2
+   },
+   {
+    "percentile": 0.9067341714199999,
+    "value": 34.4
+   },
+   {
+    "percentile": 0.9072837333400001,
+    "value": 34.6
+   },
+   {
+    "percentile": 0.90783329522,
+    "value": 34.8
+   },
+   {
+    "percentile": 0.90838285714,
+    "value": 35.0
+   },
+   {
+    "percentile": 0.9089324190600001,
+    "value": 35.2
+   },
+   {
+    "percentile": 0.9094819809400001,
+    "value": 35.4
+   },
+   {
+    "percentile": 0.91003154286,
+    "value": 35.6
+   },
+   {
+    "percentile": 0.91058110478,
+    "value": 35.8
+   },
+   {
+    "percentile": 0.9111306666599999,
+    "value": 36.0
+   },
+   {
+    "percentile": 0.9116802285800001,
+    "value": 36.2
+   },
+   {
+    "percentile": 0.91222979048,
+    "value": 36.400000000000006
+   },
+   {
+    "percentile": 0.91277935236,
+    "value": 36.6
+   },
+   {
+    "percentile": 0.9133289142800001,
+    "value": 36.8
+   },
+   {
+    "percentile": 0.9138784762000001,
+    "value": 37.0
+   },
+   {
+    "percentile": 0.9144280380800002,
+    "value": 37.2
+   },
+   {
+    "percentile": 0.9149776,
+    "value": 37.400000000000006
+   },
+   {
+    "percentile": 0.9155271619199998,
+    "value": 37.599999999999994
+   },
+   {
+    "percentile": 0.9160767238,
+    "value": 37.8
+   },
+   {
+    "percentile": 0.9166262857199999,
+    "value": 38.0
+   },
+   {
+    "percentile": 0.91717584764,
+    "value": 38.2
+   },
+   {
+    "percentile": 0.91772540952,
+    "value": 38.4
+   },
+   {
+    "percentile": 0.91827497142,
+    "value": 38.599999999999994
+   },
+   {
+    "percentile": 0.9188245333400001,
+    "value": 38.8
+   },
+   {
+    "percentile": 0.91937409522,
+    "value": 39.0
+   },
+   {
+    "percentile": 0.91992365714,
+    "value": 39.2
+   },
+   {
+    "percentile": 0.92047321906,
+    "value": 39.4
+   },
+   {
+    "percentile": 0.9210227809399999,
+    "value": 39.6
+   },
+   {
+    "percentile": 0.92157234286,
+    "value": 39.8
+   },
+   {
+    "percentile": 0.92212190478,
+    "value": 40.0
+   },
+   {
+    "percentile": 0.92267146666,
+    "value": 40.2
+   },
+   {
+    "percentile": 0.9232210285799999,
+    "value": 40.4
+   },
+   {
+    "percentile": 0.92377059048,
+    "value": 40.6
+   },
+   {
+    "percentile": 0.92432015236,
+    "value": 40.8
+   },
+   {
+    "percentile": 0.9248697142800001,
+    "value": 41.0
+   },
+   {
+    "percentile": 0.9254192761999999,
+    "value": 41.2
+   },
+   {
+    "percentile": 0.92596883808,
+    "value": 41.400000000000006
+   },
+   {
+    "percentile": 0.9265184,
+    "value": 41.6
+   },
+   {
+    "percentile": 0.9270679619200001,
+    "value": 41.8
+   },
+   {
+    "percentile": 0.9276175238000001,
+    "value": 42.0
+   },
+   {
+    "percentile": 0.92816708572,
+    "value": 42.2
+   },
+   {
+    "percentile": 0.92871664764,
+    "value": 42.400000000000006
+   },
+   {
+    "percentile": 0.92926620952,
+    "value": 42.599999999999994
+   },
+   {
+    "percentile": 0.92981577142,
+    "value": 42.8
+   },
+   {
+    "percentile": 0.9303653333399999,
+    "value": 43.0
+   },
+   {
+    "percentile": 0.9309148952199999,
+    "value": 43.199999999999996
+   },
+   {
+    "percentile": 0.93146445714,
+    "value": 43.4
+   },
+   {
+    "percentile": 0.93201401906,
+    "value": 43.6
+   },
+   {
+    "percentile": 0.9325635809400001,
+    "value": 43.8
+   },
+   {
+    "percentile": 0.9331131428599999,
+    "value": 44.0
+   },
+   {
+    "percentile": 0.93366270478,
+    "value": 44.2
+   },
+   {
+    "percentile": 0.93421226666,
+    "value": 44.4
+   },
+   {
+    "percentile": 0.9347618285799999,
+    "value": 44.6
+   },
+   {
+    "percentile": 0.9353113904800001,
+    "value": 44.8
+   },
+   {
+    "percentile": 0.93586095236,
+    "value": 45.0
+   },
+   {
+    "percentile": 0.93641051428,
+    "value": 45.2
+   },
+   {
+    "percentile": 0.9369600762000001,
+    "value": 45.4
+   },
+   {
+    "percentile": 0.9375096380800001,
+    "value": 45.6
+   },
+   {
+    "percentile": 0.9380592,
+    "value": 45.8
+   },
+   {
+    "percentile": 0.93860876192,
+    "value": 46.0
+   },
+   {
+    "percentile": 0.9391583238000001,
+    "value": 46.2
+   },
+   {
+    "percentile": 0.9397078857200001,
+    "value": 46.4
+   },
+   {
+    "percentile": 0.94025744764,
+    "value": 46.6
+   },
+   {
+    "percentile": 0.94080700952,
+    "value": 46.800000000000004
+   },
+   {
+    "percentile": 0.9413565714200001,
+    "value": 47.0
+   },
+   {
+    "percentile": 0.9419061333400001,
+    "value": 47.2
+   },
+   {
+    "percentile": 0.9424556952200002,
+    "value": 47.400000000000006
+   },
+   {
+    "percentile": 0.94300525714,
+    "value": 47.599999999999994
+   },
+   {
+    "percentile": 0.94355481906,
+    "value": 47.8
+   },
+   {
+    "percentile": 0.94410438094,
+    "value": 48.0
+   },
+   {
+    "percentile": 0.9446539428599999,
+    "value": 48.199999999999996
+   },
+   {
+    "percentile": 0.94520350478,
+    "value": 48.4
+   },
+   {
+    "percentile": 0.94575306666,
+    "value": 48.6
+   },
+   {
+    "percentile": 0.94630262858,
+    "value": 48.8
+   },
+   {
+    "percentile": 0.9468521904800001,
+    "value": 49.0
+   },
+   {
+    "percentile": 0.9474017523599999,
+    "value": 49.2
+   },
+   {
+    "percentile": 0.94795131428,
+    "value": 49.4
+   },
+   {
+    "percentile": 0.9485008762,
+    "value": 49.6
+   },
+   {
+    "percentile": 0.9490504380800001,
+    "value": 49.8
+   },
+   {
+    "percentile": 0.9496,
+    "value": 50.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 10.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 50.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.052063,
+  0.053331,
+  0.054599,
+  0.055867,
+  0.057134,
+  0.058402,
+  0.05967,
+  0.060938,
+  0.062206,
+  0.063473,
+  0.064741,
+  0.066009,
+  0.067277,
+  0.068545,
+  0.069813,
+  0.07108,
+  0.072348,
+  0.073616,
+  0.074884,
+  0.076152,
+  0.07742,
+  0.078687,
+  0.079955,
+  0.081223,
+  0.082491,
+  0.083759,
+  0.085027,
+  0.086294,
+  0.087562,
+  0.08883,
+  0.090098,
+  0.091366,
+  0.092633,
+  0.093901,
+  0.095169,
+  0.096437,
+  0.100687,
+  0.104938,
+  0.109188,
+  0.113439,
+  0.117689,
+  0.124708,
+  0.135146,
+  0.145584,
+  0.156022,
+  0.169497,
+  0.184641,
+  0.201456,
+  0.220072,
+  0.238689,
+  0.257305,
+  0.277006,
+  0.297702,
+  0.318397,
+  0.339093,
+  0.359788,
+  0.380484,
+  0.401179,
+  0.422742,
+  0.444305,
+  0.46564,
+  0.4849,
+  0.504058,
+  0.523215,
+  0.542372,
+  0.56153,
+  0.580687,
+  0.595983,
+  0.61128,
+  0.625669,
+  0.639152,
+  0.651799,
+  0.663608,
+  0.675418,
+  0.687228,
+  0.699038,
+  0.710847,
+  0.722032,
+  0.73259,
+  0.743149,
+  0.753708,
+  0.764267,
+  0.774124,
+  0.78328,
+  0.791193,
+  0.799107,
+  0.806483,
+  0.81332,
+  0.820157,
+  0.825984,
+  0.83181,
+  0.837636,
+  0.843462,
+  0.849289,
+  0.855115,
+  0.859918,
+  0.864722,
+  0.869526,
+  0.874329,
+  0.879133,
+  0.882918,
+  0.886704,
+  0.889452,
+  0.891163,
+  0.892873,
+  0.893466,
+  0.894059,
+  0.894652,
+  0.895245,
+  0.895838,
+  0.896431,
+  0.897024,
+  0.897617,
+  0.89821,
+  0.898803,
+  0.899396,
+  0.899989,
+  0.900581,
+  0.901174,
+  0.901767,
+  0.90236,
+  0.902953,
+  0.903546,
+  0.904139,
+  0.904732,
+  0.905325,
+  0.905918,
+  0.906511,
+  0.907104,
+  0.907697,
+  0.90829,
+  0.908883,
+  0.909476,
+  0.910069,
+  0.910662,
+  0.911255,
+  0.911848,
+  0.912441,
+  0.913034,
+  0.913627,
+  0.91422,
+  0.914813,
+  0.915406,
+  0.915999,
+  0.916592,
+  0.917185,
+  0.917778,
+  0.918371,
+  0.918963,
+  0.919556,
+  0.920149,
+  0.920742,
+  0.921335,
+  0.921928,
+  0.922521,
+  0.923114,
+  0.923707,
+  0.9243,
+  0.924893,
+  0.925486,
+  0.926079,
+  0.926672,
+  0.927265,
+  0.927858,
+  0.928451,
+  0.929044,
+  0.929637,
+  0.93023,
+  0.930823,
+  0.931416,
+  0.932009,
+  0.932602,
+  0.933195,
+  0.933788,
+  0.934381,
+  0.934974,
+  0.935567,
+  0.93616,
+  0.936752,
+  0.937345,
+  0.937938,
+  0.938531,
+  0.939124,
+  0.939717,
+  0.94031,
+  0.940903,
+  0.941496,
+  0.942089,
+  0.942682,
+  0.943275,
+  0.943868,
+  0.944461,
+  0.945054,
+  0.945647,
+  0.94624,
+  0.946833,
+  0.947426,
+  0.948019,
+  0.948612,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 46246,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.052018,
+    0.053637,
+    0.055255,
+    0.056873,
+    0.058491,
+    0.06011,
+    0.061728,
+    0.063346,
+    0.064964,
+    0.066583,
+    0.068201,
+    0.069819,
+    0.071437,
+    0.073056,
+    0.074674,
+    0.076292,
+    0.07791,
+    0.079529,
+    0.081147,
+    0.082765,
+    0.084383,
+    0.086002,
+    0.08762,
+    0.089238,
+    0.090856,
+    0.092475,
+    0.094093,
+    0.095711,
+    0.097329,
+    0.098948,
+    0.100566,
+    0.109,
+    0.12425,
+    0.1395,
+    0.15475,
+    0.17,
+    0.18525,
+    0.2005,
+    0.22135,
+    0.2422,
+    0.26305,
+    0.2839,
+    0.30475,
+    0.3256,
+    0.34645,
+    0.3673,
+    0.38815,
+    0.41095,
+    0.4357,
+    0.46045,
+    0.4852,
+    0.50995,
+    0.5347,
+    0.55945,
+    0.5842,
+    0.602775,
+    0.615175,
+    0.627575,
+    0.639975,
+    0.652375,
+    0.664775,
+    0.677175,
+    0.689575,
+    0.701975,
+    0.714375,
+    0.726775,
+    0.739175,
+    0.751575,
+    0.763975,
+    0.776375,
+    0.788775,
+    0.798087,
+    0.804312,
+    0.810538,
+    0.816762,
+    0.822987,
+    0.829213,
+    0.835438,
+    0.841662,
+    0.847888,
+    0.854113,
+    0.860337,
+    0.866563,
+    0.872788,
+    0.879012,
+    0.885238,
+    0.891463,
+    0.89482,
+    0.895309,
+    0.895798,
+    0.896287,
+    0.896776,
+    0.897265,
+    0.897754,
+    0.898243,
+    0.898732,
+    0.899222,
+    0.899711,
+    0.9002,
+    0.900689,
+    0.901178,
+    0.901667,
+    0.902156,
+    0.902645,
+    0.903134,
+    0.903624,
+    0.904113,
+    0.904602,
+    0.905091,
+    0.90558,
+    0.906069,
+    0.906558,
+    0.907047,
+    0.907536,
+    0.908026,
+    0.908515,
+    0.909004,
+    0.909493,
+    0.909982,
+    0.910471,
+    0.91096,
+    0.911449,
+    0.911938,
+    0.912428,
+    0.912917,
+    0.913406,
+    0.913895,
+    0.914384,
+    0.914873,
+    0.915362,
+    0.915851,
+    0.91634,
+    0.91683,
+    0.917319,
+    0.917808,
+    0.918297,
+    0.918786,
+    0.919275,
+    0.919764,
+    0.920253,
+    0.920742,
+    0.921232,
+    0.921721,
+    0.92221,
+    0.922699,
+    0.923188,
+    0.923677,
+    0.924166,
+    0.924655,
+    0.925144,
+    0.925634,
+    0.926123,
+    0.926612,
+    0.927101,
+    0.92759,
+    0.928079,
+    0.928568,
+    0.929057,
+    0.929546,
+    0.930036,
+    0.930525,
+    0.931014,
+    0.931503,
+    0.931992,
+    0.932481,
+    0.93297,
+    0.933459,
+    0.933948,
+    0.934438,
+    0.934927,
+    0.935416,
+    0.935905,
+    0.936394,
+    0.936883,
+    0.937372,
+    0.937861,
+    0.93835,
+    0.93884,
+    0.939329,
+    0.939818,
+    0.940307,
+    0.940796,
+    0.941285,
+    0.941774,
+    0.942263,
+    0.942752,
+    0.943242,
+    0.943731,
+    0.94422,
+    0.944709,
+    0.945198,
+    0.945687,
+    0.946176,
+    0.946665,
+    0.947154,
+    0.947644,
+    0.948133,
+    0.948622,
+    0.949111,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 16.3
+     },
+     {
+      "percentile": 0.2,
+      "value": 17.6
+     },
+     {
+      "percentile": 0.4,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 21.1
+     },
+     {
+      "percentile": 0.8,
+      "value": 24.3
+     },
+     {
+      "percentile": 0.9,
+      "value": 27.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.0,
+    "zero_point": null
+   },
+   "question_id": 46246,
+   "reasoning": "(a) The outcome is known after the close on Friday, Dec 18, 2026, which is 14 days from now. The window covers 10 trading days with no holidays.\n\n(b) If nothing changed, VIX would sit near 18.5. Daily intraday highs run a few points above the close, so the window maximum would be about 20\u201321. On Dec 3 the high was 21.87 against an 18.46 close.\n\n(c) If the current trend continued, VIX would keep decaying after the Nov 20 spike (a 40.03 intraday high, then down about 31% in five sessions). It might drift to 15\u201317 by mid-December. The window maximum would then be set early, on Dec 7 or 8, at about 17\u201319.\n\n(d) Markets and experts expect a 25 bp hike at the Dec 9 FOMC meeting, so the event is largely priced in. The Dec 16 VIX expiration falls in the window but rarely matters much. I found no historical distribution of two-week maximum intraday VIX values.\n\n(e) Low scenario: a benign jobs report and an uneventful FOMC lead to a steady grind lower in equity volatility. VIX falls to the mid-teens, and the window maximum is only about 16\u201317.\n\n(f) High scenario: a hawkish surprise, such as a 50 bp hike, or renewed market stress after the November turmoil sends VIX back above 25\u201330 intraday. Equity selling or a geopolitical shock could do the same.\n\n(g) The most recent value is the Dec 3, 2026 close of 18.46, with an intraday high of 21.87. I found no Dec 4 reading. The jobs report on Dec 4 could shift the starting level, so I widened the interval, especially on the upside.\n\nPercentile 10: 16.3\nPercentile 20: 17.6\nPercentile 40: 19.5\nPercentile 60: 21.1\nPercentile 80: 24.3\nPercentile 90: 27.5",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051548,
+    0.052696,
+    0.053843,
+    0.054991,
+    0.056139,
+    0.057287,
+    0.058434,
+    0.059582,
+    0.06073,
+    0.061878,
+    0.063026,
+    0.064173,
+    0.065321,
+    0.066469,
+    0.067617,
+    0.068764,
+    0.069912,
+    0.07106,
+    0.072208,
+    0.073356,
+    0.074503,
+    0.075651,
+    0.076799,
+    0.077947,
+    0.079094,
+    0.080242,
+    0.08139,
+    0.082538,
+    0.083686,
+    0.084833,
+    0.085981,
+    0.087129,
+    0.088277,
+    0.089424,
+    0.090572,
+    0.09172,
+    0.092868,
+    0.094016,
+    0.095163,
+    0.096311,
+    0.097459,
+    0.098607,
+    0.099754,
+    0.100902,
+    0.10205,
+    0.118567,
+    0.135083,
+    0.1516,
+    0.168117,
+    0.184633,
+    0.20115,
+    0.223156,
+    0.245161,
+    0.267167,
+    0.289172,
+    0.311178,
+    0.333183,
+    0.355189,
+    0.377194,
+    0.3992,
+    0.42005,
+    0.4409,
+    0.46175,
+    0.4826,
+    0.50345,
+    0.5243,
+    0.54515,
+    0.566,
+    0.58685,
+    0.603112,
+    0.614785,
+    0.626459,
+    0.638132,
+    0.649806,
+    0.661479,
+    0.673153,
+    0.684826,
+    0.6965,
+    0.708174,
+    0.719847,
+    0.731521,
+    0.743194,
+    0.754868,
+    0.766541,
+    0.778215,
+    0.789888,
+    0.798837,
+    0.805063,
+    0.811288,
+    0.817512,
+    0.823738,
+    0.829963,
+    0.836187,
+    0.842413,
+    0.848638,
+    0.854862,
+    0.861088,
+    0.867313,
+    0.873537,
+    0.879763,
+    0.885988,
+    0.892212,
+    0.895603,
+    0.89616,
+    0.896717,
+    0.897273,
+    0.89783,
+    0.898387,
+    0.898943,
+    0.8995,
+    0.900057,
+    0.900613,
+    0.90117,
+    0.901727,
+    0.902283,
+    0.90284,
+    0.903397,
+    0.903953,
+    0.90451,
+    0.905067,
+    0.905623,
+    0.90618,
+    0.906737,
+    0.907293,
+    0.90785,
+    0.908407,
+    0.908963,
+    0.90952,
+    0.910077,
+    0.910633,
+    0.91119,
+    0.911747,
+    0.912303,
+    0.91286,
+    0.913417,
+    0.913973,
+    0.91453,
+    0.915087,
+    0.915643,
+    0.9162,
+    0.916757,
+    0.917313,
+    0.91787,
+    0.918427,
+    0.918983,
+    0.91954,
+    0.920097,
+    0.920653,
+    0.92121,
+    0.921767,
+    0.922323,
+    0.92288,
+    0.923437,
+    0.923993,
+    0.92455,
+    0.925107,
+    0.925663,
+    0.92622,
+    0.926777,
+    0.927333,
+    0.92789,
+    0.928447,
+    0.929003,
+    0.92956,
+    0.930117,
+    0.930673,
+    0.93123,
+    0.931787,
+    0.932343,
+    0.9329,
+    0.933457,
+    0.934013,
+    0.93457,
+    0.935127,
+    0.935683,
+    0.93624,
+    0.936797,
+    0.937353,
+    0.93791,
+    0.938467,
+    0.939023,
+    0.93958,
+    0.940137,
+    0.940693,
+    0.94125,
+    0.941807,
+    0.942363,
+    0.94292,
+    0.943477,
+    0.944033,
+    0.94459,
+    0.945147,
+    0.945703,
+    0.94626,
+    0.946817,
+    0.947373,
+    0.94793,
+    0.948487,
+    0.949043,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 19.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 20.2
+     },
+     {
+      "percentile": 0.4,
+      "value": 22.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 23.9
+     },
+     {
+      "percentile": 0.8,
+      "value": 27.3
+     },
+     {
+      "percentile": 0.9,
+      "value": 30.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.0,
+    "zero_point": null
+   },
+   "question_id": 46246,
+   "reasoning": "(a) The outcome is known after the close on Dec 18, 2026, so 14 days from now. The window has 10 trading days, Dec 7\u201311 and Dec 14\u201318.\n\n(b) If nothing changed, the VIX would stay near 18.5\u201321. The Dec 3 close was 18.46 and Dec 4 reportedly closed near 21.08. A calm window would still produce daily intraday highs above the close, so the 10-day maximum would be about 21\u201323.\n\n(c) If the current trend continued, the VIX would keep decaying from the Nov 20 spike (intraday high 40.03) toward the high teens, with Monday's open still around 19\u201321. The Dec 4 bounce of about 14% argues against a clean decay. The maximum would then be about 20\u201322.\n\n(d) Expectations and markets: the research reports an FOMC decision on Dec 9, with a 25bp hike widely expected, and a VIX expiry on Dec 16. A surprise, such as a 50bp move or hawkish guidance, is the main scheduled catalyst. The 2026 average VIX is about 18.6, and the 50-day average is about 19.8. The two spikes this year were in March and November, so the regime is volatile.\n\n(e) Low scenario: the Dec 4 bounce fades, the FOMC meets expectations, and equities rally into year-end. The VIX opens Monday around 19 and drifts to 15\u201316, so the maximum is about 19\u201320.\n\n(f) High scenario: a hawkish FOMC surprise, an AI or tech selloff, or a geopolitical or credit shock revives the November panic. The VIX spikes above 30 intraday, and a revisit of 35\u201340 is possible but unlikely.\n\n(g) The most recent values are the Dec 3 close of 18.46 (intraday high 21.87) and a Dec 4 reading of about 21.08 close, high 21.60. The Dec 4 figure may be a live snapshot, so it is unverified. The data are somewhat inconsistent, so I widen the interval, especially on the upside.\n\nPercentile 10: 19.0\nPercentile 20: 20.2\nPercentile 40: 22.0\nPercentile 60: 23.9\nPercentile 80: 27.3\nPercentile 90: 30.5",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051512,
+    0.052625,
+    0.053737,
+    0.054849,
+    0.055962,
+    0.057074,
+    0.058187,
+    0.059299,
+    0.060411,
+    0.061524,
+    0.062636,
+    0.063748,
+    0.064861,
+    0.065973,
+    0.067085,
+    0.068198,
+    0.06931,
+    0.070423,
+    0.071535,
+    0.072647,
+    0.07376,
+    0.074872,
+    0.075984,
+    0.077097,
+    0.078209,
+    0.079322,
+    0.080434,
+    0.081546,
+    0.082659,
+    0.083771,
+    0.084883,
+    0.085996,
+    0.087108,
+    0.08822,
+    0.089333,
+    0.090445,
+    0.091558,
+    0.09267,
+    0.093782,
+    0.094895,
+    0.096007,
+    0.097119,
+    0.098232,
+    0.099344,
+    0.100456,
+    0.101569,
+    0.111132,
+    0.129145,
+    0.147159,
+    0.165173,
+    0.183186,
+    0.2012,
+    0.22205,
+    0.2429,
+    0.26375,
+    0.2846,
+    0.30545,
+    0.3263,
+    0.34715,
+    0.368,
+    0.38885,
+    0.40918,
+    0.42899,
+    0.4488,
+    0.46861,
+    0.48842,
+    0.50823,
+    0.52804,
+    0.54785,
+    0.56766,
+    0.58747,
+    0.603046,
+    0.614387,
+    0.625729,
+    0.63707,
+    0.648411,
+    0.659753,
+    0.671094,
+    0.682436,
+    0.693777,
+    0.705119,
+    0.71646,
+    0.727801,
+    0.739143,
+    0.750484,
+    0.761826,
+    0.773167,
+    0.784509,
+    0.79585,
+    0.802075,
+    0.8083,
+    0.814525,
+    0.82075,
+    0.826975,
+    0.8332,
+    0.839425,
+    0.84565,
+    0.851875,
+    0.8581,
+    0.864325,
+    0.87055,
+    0.876775,
+    0.883,
+    0.889225,
+    0.89545,
+    0.89602,
+    0.89659,
+    0.89716,
+    0.89773,
+    0.8983,
+    0.89887,
+    0.89944,
+    0.90001,
+    0.90058,
+    0.90115,
+    0.90172,
+    0.90229,
+    0.90286,
+    0.90343,
+    0.904,
+    0.90457,
+    0.90514,
+    0.90571,
+    0.90628,
+    0.90685,
+    0.90742,
+    0.90799,
+    0.90856,
+    0.90913,
+    0.9097,
+    0.91027,
+    0.91084,
+    0.91141,
+    0.91198,
+    0.91255,
+    0.91312,
+    0.91369,
+    0.91426,
+    0.91483,
+    0.9154,
+    0.91597,
+    0.91654,
+    0.91711,
+    0.91768,
+    0.91825,
+    0.91882,
+    0.91939,
+    0.91996,
+    0.92053,
+    0.9211,
+    0.92167,
+    0.92224,
+    0.92281,
+    0.92338,
+    0.92395,
+    0.92452,
+    0.92509,
+    0.92566,
+    0.92623,
+    0.9268,
+    0.92737,
+    0.92794,
+    0.92851,
+    0.92908,
+    0.92965,
+    0.93022,
+    0.93079,
+    0.93136,
+    0.93193,
+    0.9325,
+    0.93307,
+    0.93364,
+    0.93421,
+    0.93478,
+    0.93535,
+    0.93592,
+    0.93649,
+    0.93706,
+    0.93763,
+    0.9382,
+    0.93877,
+    0.93934,
+    0.93991,
+    0.94048,
+    0.94105,
+    0.94162,
+    0.94219,
+    0.94276,
+    0.94333,
+    0.9439,
+    0.94447,
+    0.94504,
+    0.94561,
+    0.94618,
+    0.94675,
+    0.94732,
+    0.94789,
+    0.94846,
+    0.94903,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 19.3
+     },
+     {
+      "percentile": 0.2,
+      "value": 20.4
+     },
+     {
+      "percentile": 0.4,
+      "value": 22.3
+     },
+     {
+      "percentile": 0.6,
+      "value": 24.3
+     },
+     {
+      "percentile": 0.8,
+      "value": 27.8
+     },
+     {
+      "percentile": 0.9,
+      "value": 31.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.0,
+    "zero_point": null
+   },
+   "question_id": 46246,
+   "reasoning": "(a) The outcome is known after the close on Dec 18, 2026, which is 14 days from today (Dec 4). The window has 10 trading days.\n\n(b) If nothing changed, the VIX would stay near 18.5\u201321 and the daily intraday highs would sit 1\u20133 points above the closes. That gives a window maximum of roughly 21\u201323. Dec 3 had a close of 18.46 but a high of 21.87. Dec 4 reportedly had a close of about 21.08 and a high of 21.60.\n\n(c) If the current trend continued, the VIX would keep decaying from the Nov 20 peak (40.03 intraday, 35.89 close). The Dec 4 bounce, if real, breaks that trend. Continued decay would give a maximum near 20\u201322, set mostly in the first days of the window. The Dec 9 FOMC decision and the Dec 16 VIX expiration could add short spikes.\n\n(d) Markets and experts expect a 25bp hike on Dec 9, so the decision itself may matter little unless there is a surprise. The regime is elevated, with two spikes already this year (March and November) and a 50-day average near 19.8. Implied vol-of-vol is high. I found no historical distribution of two-week maximum intraday values. For a starting level around 20\u201321, the typical 10-day maximum intraday high is about 10\u201320% above that level, with a fat right tail.\n\n(e) A low outcome needs a calm FOMC and strong equities. The VIX would fall back to the 16\u201318 area, and the maximum would be the Monday open or early-window high at about 19\u201320.\n\n(f) A high outcome comes from a hawkish surprise, such as a 50bp hike, or from a renewed selloff or a geopolitical or credit shock. The VIX could then revisit 30\u201340, as it did on Nov 20.\n\n(g) The most recent values are from Dec 3 and Dec 4. Dec 3 had a close of 18.46 and a high of 21.87. Dec 4 shows a close of about 21.08 and a high of 21.60, but that may be a live snapshot rather than a final close. I center the forecast on about 21 and set a wide interval with a right skew.\n\nPercentile 10: 19.3\nPercentile 20: 20.4\nPercentile 40: 22.3\nPercentile 60: 24.3\nPercentile 80: 27.8\nPercentile 90: 31.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05164,
+    0.052881,
+    0.054121,
+    0.055361,
+    0.056602,
+    0.057842,
+    0.059083,
+    0.060323,
+    0.061563,
+    0.062804,
+    0.064044,
+    0.065284,
+    0.066525,
+    0.067765,
+    0.069005,
+    0.070246,
+    0.071486,
+    0.072727,
+    0.073967,
+    0.075207,
+    0.076448,
+    0.077688,
+    0.078928,
+    0.080169,
+    0.081409,
+    0.082649,
+    0.08389,
+    0.08513,
+    0.08637,
+    0.087611,
+    0.088851,
+    0.090092,
+    0.091332,
+    0.092572,
+    0.093813,
+    0.095053,
+    0.096293,
+    0.097534,
+    0.098774,
+    0.100014,
+    0.101255,
+    0.1095,
+    0.12475,
+    0.14,
+    0.15525,
+    0.1705,
+    0.18575,
+    0.201,
+    0.22081,
+    0.24062,
+    0.26043,
+    0.28024,
+    0.30005,
+    0.31986,
+    0.33967,
+    0.35948,
+    0.37929,
+    0.3991,
+    0.421106,
+    0.443111,
+    0.465117,
+    0.487122,
+    0.509128,
+    0.531133,
+    0.553139,
+    0.575144,
+    0.59715,
+    0.608824,
+    0.620497,
+    0.632171,
+    0.643844,
+    0.655518,
+    0.667191,
+    0.678865,
+    0.690538,
+    0.702212,
+    0.713885,
+    0.725559,
+    0.737232,
+    0.748906,
+    0.760579,
+    0.772253,
+    0.783926,
+    0.7956,
+    0.800991,
+    0.806381,
+    0.811772,
+    0.817162,
+    0.822553,
+    0.827943,
+    0.833334,
+    0.838724,
+    0.844115,
+    0.849505,
+    0.854896,
+    0.860286,
+    0.865677,
+    0.871068,
+    0.876458,
+    0.881849,
+    0.887239,
+    0.89263,
+    0.895603,
+    0.89616,
+    0.896717,
+    0.897273,
+    0.89783,
+    0.898387,
+    0.898943,
+    0.8995,
+    0.900057,
+    0.900613,
+    0.90117,
+    0.901727,
+    0.902283,
+    0.90284,
+    0.903397,
+    0.903953,
+    0.90451,
+    0.905067,
+    0.905623,
+    0.90618,
+    0.906737,
+    0.907293,
+    0.90785,
+    0.908407,
+    0.908963,
+    0.90952,
+    0.910077,
+    0.910633,
+    0.91119,
+    0.911747,
+    0.912303,
+    0.91286,
+    0.913417,
+    0.913973,
+    0.91453,
+    0.915087,
+    0.915643,
+    0.9162,
+    0.916757,
+    0.917313,
+    0.91787,
+    0.918427,
+    0.918983,
+    0.91954,
+    0.920097,
+    0.920653,
+    0.92121,
+    0.921767,
+    0.922323,
+    0.92288,
+    0.923437,
+    0.923993,
+    0.92455,
+    0.925107,
+    0.925663,
+    0.92622,
+    0.926777,
+    0.927333,
+    0.92789,
+    0.928447,
+    0.929003,
+    0.92956,
+    0.930117,
+    0.930673,
+    0.93123,
+    0.931787,
+    0.932343,
+    0.9329,
+    0.933457,
+    0.934013,
+    0.93457,
+    0.935127,
+    0.935683,
+    0.93624,
+    0.936797,
+    0.937353,
+    0.93791,
+    0.938467,
+    0.939023,
+    0.93958,
+    0.940137,
+    0.940693,
+    0.94125,
+    0.941807,
+    0.942363,
+    0.94292,
+    0.943477,
+    0.944033,
+    0.94459,
+    0.945147,
+    0.945703,
+    0.94626,
+    0.946817,
+    0.947373,
+    0.94793,
+    0.948487,
+    0.949043,
+    0.9496
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 18.3
+     },
+     {
+      "percentile": 0.2,
+      "value": 19.6
+     },
+     {
+      "percentile": 0.4,
+      "value": 21.6
+     },
+     {
+      "percentile": 0.6,
+      "value": 23.4
+     },
+     {
+      "percentile": 0.8,
+      "value": 26.8
+     },
+     {
+      "percentile": 0.9,
+      "value": 30.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.0,
+    "zero_point": null
+   },
+   "question_id": 46246,
+   "reasoning": "(a) **Time left:** The window opens Monday, Dec 7 and closes Friday, Dec 18, 2026. That is about 2 weeks, or 10 trading days with no holidays. The outcome will be known at the close on Dec 18.\n\n(b) **If nothing changed:** The VIX would sit around 18.5\u201321, given the Dec 3 close of 18.46 and a possible Dec 4 close of about 21. Normal intraday wicks over 10 sessions would put the maximum high near 21\u201323. Recent sessions have shown large wicks; Dec 3 had a high of 21.87 against a close of 18.46.\n\n(c) **If the current trend continued:** The post-spike decay from the Nov 20 intraday high of 40 had been steep, falling 35% in a week. If that continued, the VIX could drift to 16\u201317. The maximum would then likely come early in the window, around 19\u201321. However, the Dec 4 jump of about 14% suggests the decline may be stalling.\n\n(d) **Expert and market expectations:**\n- The VIX futures curve and the 50-day average of 19.8 imply a mid- to high-teens baseline.\n- The FOMC decision on Dec 9 is widely expected to be a 25bp hike, though some officials are pushing for 50bp. That makes it a potential intraday catalyst.\n- VIX expiry falls on Dec 16 and quad witching on Dec 18.\n- December seasonality is usually calm, but the vol regime is elevated after a recent spike.\n\n(e) **Low scenario:** A dovish or as-expected Fed and a soft-landing narrative lead to a pre-holiday melt-up. The VIX drops to about 15\u201316 on Monday and never exceeds about 18.\n\n(f) **High scenario:** The Fed hikes 50bp or signals more hikes, or a credit or geopolitical shock hits. With the November tremors still fresh, the VIX re-spikes intraday into the 30s.\n\n(g) **Most recent value:** The VIX closed at 18.46 on Dec 3, 2026, with a high of 21.87. A possible Dec 4 reading of 21.08 close and 21.60 high is unconfirmed and may be a live snapshot rather than a final close. I am centring the forecast on roughly 19\u201321.\n\nPercentile 10: 18.3\nPercentile 20: 19.6\nPercentile 40: 21.6\nPercentile 60: 23.4\nPercentile 80: 26.8\nPercentile 90: 30.5",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05164,
+    0.052881,
+    0.054121,
+    0.055361,
+    0.056602,
+    0.057842,
+    0.059083,
+    0.060323,
+    0.061563,
+    0.062804,
+    0.064044,
+    0.065284,
+    0.066525,
+    0.067765,
+    0.069005,
+    0.070246,
+    0.071486,
+    0.072727,
+    0.073967,
+    0.075207,
+    0.076448,
+    0.077688,
+    0.078928,
+    0.080169,
+    0.081409,
+    0.082649,
+    0.08389,
+    0.08513,
+    0.08637,
+    0.087611,
+    0.088851,
+    0.090092,
+    0.091332,
+    0.092572,
+    0.093813,
+    0.095053,
+    0.096293,
+    0.097534,
+    0.098774,
+    0.100014,
+    0.101255,
+    0.1095,
+    0.12475,
+    0.14,
+    0.15525,
+    0.1705,
+    0.18575,
+    0.201,
+    0.22081,
+    0.24062,
+    0.26043,
+    0.28024,
+    0.30005,
+    0.31986,
+    0.33967,
+    0.35948,
+    0.37929,
+    0.3991,
+    0.421106,
+    0.443111,
+    0.465117,
+    0.487122,
+    0.509128,
+    0.531133,
+    0.553139,
+    0.575144,
+    0.59715,
+    0.609948,
+    0.622747,
+    0.635545,
+    0.648344,
+    0.661142,
+    0.67394,
+    0.686739,
+    0.699537,
+    0.712335,
+    0.725134,
+    0.737932,
+    0.750731,
+    0.763529,
+    0.776327,
+    0.789126,
+    0.798373,
+    0.804069,
+    0.809764,
+    0.81546,
+    0.821156,
+    0.826851,
+    0.832547,
+    0.838243,
+    0.843939,
+    0.849634,
+    0.85533,
+    0.861026,
+    0.866721,
+    0.872417,
+    0.878113,
+    0.883809,
+    0.889504,
+    0.8952,
+    0.895744,
+    0.896288,
+    0.896832,
+    0.897376,
+    0.89792,
+    0.898464,
+    0.899008,
+    0.899552,
+    0.900096,
+    0.90064,
+    0.901184,
+    0.901728,
+    0.902272,
+    0.902816,
+    0.90336,
+    0.903904,
+    0.904448,
+    0.904992,
+    0.905536,
+    0.90608,
+    0.906624,
+    0.907168,
+    0.907712,
+    0.908256,
+    0.9088,
+    0.909344,
+    0.909888,
+    0.910432,
+    0.910976,
+    0.91152,
+    0.912064,
+    0.912608,
+    0.913152,
+    0.913696,
+    0.91424,
+    0.914784,
+    0.915328,
+    0.915872,
+    0.916416,
+    0.91696,
+    0.917504,
+    0.918048,
+    0.918592,
+    0.919136,
+    0.91968,
+    0.920224,
+    0.920768,
+    0.921312,
+    0.921856,
+    0.9224,
+    0.922944,
+    0.923488,
+    0.924032,
+    0.924576,
+    0.92512,
+    0.925664,
+    0.926208,
+    0.926752,
+    0.927296,
+    0.92784,
+    0.928384,
+    0.928928,
+    0.929472,
+    0.930016,
+    0.93056,
+    0.931104,
+    0.931648,
+    0.932192,
+    0.932736,
+    0.93328,
+    0.933824,
+    0.934368,
+    0.934912,
+    0.935456,
+    0.936,
+    0.936544,
+    0.937088,
+    0.937632,
+    0.938176,
+    0.93872,
+    0.939264,
+    0.939808,
+    0.940352,
+    0.940896,
+    0.94144,
+    0.941984,
+    0.942528,
+    0.943072,
+    0.943616,
+    0.94416,
+    0.944704,
+    0.945248,
+    0.945792,
+    0.946336,
+    0.94688,
+    0.947424,
+    0.947968,
+    0.948512,
+    0.949056,
+    0.9496
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 18.3
+     },
+     {
+      "percentile": 0.2,
+      "value": 19.6
+     },
+     {
+      "percentile": 0.4,
+      "value": 21.6
+     },
+     {
+      "percentile": 0.6,
+      "value": 23.4
+     },
+     {
+      "percentile": 0.8,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 30.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.0,
+    "zero_point": null
+   },
+   "question_id": 46246,
+   "reasoning": "**(a) Time until the outcome is known:** The window runs Dec 7\u201318, 2026, which is 10 trading days. The outcome is final at the close on Friday, Dec 18, about two weeks from today (Dec 4).\n\n**(b) Outcome if nothing changed:** The VIX was about 18.5\u201321 on Dec 3\u20134. Recent daily intraday highs have run about 3 points above the close. Ten days near that level would still likely produce a maximum around 21\u201323.\n\n**(c) Outcome if the current trend continued:** The VIX has been decaying after the Nov 20 spike (intraday 40.03, close 35.89). If that decay continued toward the 16\u201318 baseline seen in October, the maximum would likely come early in the window, around 19\u201321. However, Dec 4's possible jump to 21 (+14%, unconfirmed) suggests the decline may be stalling.\n\n**(d) Expectations of experts and markets:** The research reports that a 93-economist survey unanimously expects a 25 bp hike on Dec 9; I could not verify this. The VIX futures term structure was not found. Three in-window events could add volatility:\n- the FOMC hike, possibly larger than expected given Waller's push for 50 bp;\n- VIX expiry on Dec 16;\n- quarterly options expiration on Dec 18.\n\nHistorically, December volatility tends to fade into the holidays. The market sits near its 50-day average of about 19.8.\n\n**(e) Unexpected low scenario:** The jobs report and FOMC pass without surprises and a year-end rally takes hold. The VIX drifts to 15\u201316, and the maximum is the first Monday's high at about 17\u201318.\n\n**(f) Unexpected high scenario:** A hawkish 50 bp hike, or a renewed version of whatever caused the November shock, re-ignites selling. A market still fragile after the spike could easily take the VIX back above 30\u201335 intraday.\n\n**(g) Most recent value:** The VIX closed at 18.46 on Dec 3, 2026, with an intraday high of 21.87. A possible Dec 4 reading shows about 21.08 close and 21.60 high, but it is unconfirmed. I centre the forecast on a level of about 19\u201321.\n\nPercentile 10: 18.3\nPercentile 20: 19.6\nPercentile 40: 21.6\nPercentile 60: 23.4\nPercentile 80: 26.5\nPercentile 90: 30.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051822,
+    0.053244,
+    0.054667,
+    0.056089,
+    0.057511,
+    0.058933,
+    0.060356,
+    0.061778,
+    0.0632,
+    0.064622,
+    0.066044,
+    0.067467,
+    0.068889,
+    0.070311,
+    0.071733,
+    0.073156,
+    0.074578,
+    0.076,
+    0.077422,
+    0.078844,
+    0.080267,
+    0.081689,
+    0.083111,
+    0.084533,
+    0.085956,
+    0.087378,
+    0.0888,
+    0.090222,
+    0.091644,
+    0.093067,
+    0.094489,
+    0.095911,
+    0.097333,
+    0.098756,
+    0.100178,
+    0.1016,
+    0.118117,
+    0.134633,
+    0.15115,
+    0.167667,
+    0.184183,
+    0.2007,
+    0.22051,
+    0.24032,
+    0.26013,
+    0.27994,
+    0.29975,
+    0.31956,
+    0.33937,
+    0.35918,
+    0.37899,
+    0.3988,
+    0.420806,
+    0.442811,
+    0.464817,
+    0.486822,
+    0.508828,
+    0.530833,
+    0.552839,
+    0.574844,
+    0.59685,
+    0.608876,
+    0.620902,
+    0.632927,
+    0.644953,
+    0.656979,
+    0.669005,
+    0.68103,
+    0.693056,
+    0.705082,
+    0.717108,
+    0.729133,
+    0.741159,
+    0.753185,
+    0.765211,
+    0.777236,
+    0.789262,
+    0.798123,
+    0.803819,
+    0.809514,
+    0.81521,
+    0.820906,
+    0.826601,
+    0.832297,
+    0.837993,
+    0.843689,
+    0.849384,
+    0.85508,
+    0.860776,
+    0.866471,
+    0.872167,
+    0.877863,
+    0.883559,
+    0.889254,
+    0.89495,
+    0.89547,
+    0.895991,
+    0.896511,
+    0.897032,
+    0.897552,
+    0.898073,
+    0.898593,
+    0.899114,
+    0.899634,
+    0.900155,
+    0.900675,
+    0.901196,
+    0.901716,
+    0.902237,
+    0.902757,
+    0.903278,
+    0.903798,
+    0.904319,
+    0.904839,
+    0.90536,
+    0.90588,
+    0.9064,
+    0.906921,
+    0.907441,
+    0.907962,
+    0.908482,
+    0.909003,
+    0.909523,
+    0.910044,
+    0.910564,
+    0.911085,
+    0.911605,
+    0.912126,
+    0.912646,
+    0.913167,
+    0.913687,
+    0.914208,
+    0.914728,
+    0.915249,
+    0.915769,
+    0.91629,
+    0.91681,
+    0.91733,
+    0.917851,
+    0.918371,
+    0.918892,
+    0.919412,
+    0.919933,
+    0.920453,
+    0.920974,
+    0.921494,
+    0.922015,
+    0.922535,
+    0.923056,
+    0.923576,
+    0.924097,
+    0.924617,
+    0.925138,
+    0.925658,
+    0.926179,
+    0.926699,
+    0.92722,
+    0.92774,
+    0.92826,
+    0.928781,
+    0.929301,
+    0.929822,
+    0.930342,
+    0.930863,
+    0.931383,
+    0.931904,
+    0.932424,
+    0.932945,
+    0.933465,
+    0.933986,
+    0.934506,
+    0.935027,
+    0.935547,
+    0.936068,
+    0.936588,
+    0.937109,
+    0.937629,
+    0.93815,
+    0.93867,
+    0.93919,
+    0.939711,
+    0.940231,
+    0.940752,
+    0.941272,
+    0.941793,
+    0.942313,
+    0.942834,
+    0.943354,
+    0.943875,
+    0.944395,
+    0.944916,
+    0.945436,
+    0.945957,
+    0.946477,
+    0.946998,
+    0.947518,
+    0.948039,
+    0.948559,
+    0.94908,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 17.2
+     },
+     {
+      "percentile": 0.2,
+      "value": 18.4
+     },
+     {
+      "percentile": 0.4,
+      "value": 20.4
+     },
+     {
+      "percentile": 0.6,
+      "value": 22.2
+     },
+     {
+      "percentile": 0.8,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 29.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.0,
+    "zero_point": null
+   },
+   "question_id": 46246,
+   "reasoning": "**(a) Time until the outcome is known:** The window runs Monday Dec 7 to Friday Dec 18, 2026. The answer will be known after the close on Dec 18, about two weeks from today (Dec 4).\n\n**(b) Outcome if nothing changed:** The VIX is about 18.5\u201321. Daily intraday highs have recently run about 3 points above the close (21.87 on Dec 3, about 21.6 on Dec 4). Over 10 trading days, the highest high would land around 21\u201322.\n\n**(c) Outcome if the current trend continued:** The VIX is decaying after the Nov 20 spike to 40.03 intraday. It fell about 31\u201335% over a week, and seasonal December calm adds to the pressure. If that decay continued, the VIX would drift to about 16\u201317. The maximum would then likely come early in the window or on FOMC day, around 18\u201320.\n\n**(d) Expert and market expectations:** Consensus is a 25bp hike on Dec 9, so the event itself is largely priced. A larger 50bp move is a tail risk. December 16 is VIX expiration and Dec 18 is quarterly options expiration, both of which can move intraday prints. After a spike, the market typically holds an elevated-but-declining volatility level in the high teens to low 20s.\n\n**(e) Low-outcome scenario:** The Fed hikes as expected and the press conference reassures. A year-end rally sets in, the VIX slides to about 15\u201316, and the window's maximum is about 17, likely set on Dec 7.\n\n**(f) High-outcome scenario:** A hawkish surprise (a 50bp hike or hawkish guidance) or a credit or geopolitical shock causes the November stress to come back. The VIX retests 30\u201340.\n\n**(g) Most recent value:** The Dec 3 close was 18.46, with an intraday high of 21.87. The Dec 4 figure of about 21.08 (high 21.60) is unconfirmed and may be a live snapshot rather than a final close. I centre the forecast at about 21 to account for the intraday premium over the close, with a right skew for a possible re-spike.\n\nPercentile 10: 17.2\nPercentile 20: 18.4\nPercentile 40: 20.4\nPercentile 60: 22.2\nPercentile 80: 25.5\nPercentile 90: 29.0",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: VIX max intraday, Dec 7\u201318, 2026 (10 trading days)**\n\n**Current state (as of Dec 3\u20134, 2026)**\n- The VIX closed at 18.46 on Thursday, Dec 3, up 0.44% from the prior day, and was down about 31% over five sessions (It closed Thursday, Dec. 3 ET, at 18.46, up 0.08 points, or 0.44%, from 18.38).\n- Dec 3's intraday high was 21.87, per a market brief (VIX Volatility Index closed at 18.46, up 0.44%, intraday high 21.87). This is the most recent intraday high I found.\n- The 50-day average is about 19.79 (the VIX may stay subdued below its 50-day average of 19.79). Sources differ on the recent peak. CNBC lists a 52-week high of 40.03 on Nov 20, 2026, which is probably intraday. Other sources cite a closing high of 35.89, which is consistent with that reading. Those are my inferences, not something the sources state.\n- Recent history: the index fell in every session from 27 to Wednesday's close, a weekly drop of 35%. A Cboe page shows a VIX spot figure of 18.46 as of Dec 3 ($18.46 (as of December 3, 2026)).\n- I did not find a reading for Friday, Dec 4 (the day of the jobs report). The window starts Monday, Dec 7, so today's close does not count toward the question.\n\n**Scheduled events before/within the window**\n- Friday, Dec 4: the employment report, which could test the recent decline in expected volatility. This falls before the window.\n- FOMC meeting: December 8-9, 2026, with the decision on Wednesday, December 9, 2026 at 2:00 PM Eastern Time. This is inside the window, and the press conference follows at 2:30 PM ET.\n- Market expectations: a survey of 93 economists found unanimous expectations for a 25-basis-point increase at the upcoming meeting. The current target range is 3.75%\u20134%. Some officials, such as Governor Waller, have argued for a larger 50 basis point move, so the decision is a possible volatility catalyst.\n- VIX expiration: the VIX contract is listed with Expiry 12/16/2026, which is inside the window.\n- Other items: a Nvidia CEO Senate testimony was mentioned as upcoming (NVIDIA slid 3% ahead of its CEO's Senate testimony), but I did not confirm its date.\n\n**Base rates**\n- A Stocktwits page citing about 9,300 sessions since 1990 reports that the VIX has closed above 30 on 7.9% of days and above 40 on 2.2% of days. It also states that closes below 20 occurred on 63.1% of days. These figures are for closes, not for the maximum intraday high over a 10-day window, so they do not directly give the base rate for this question.\n- The same page says Massive VIX spikes only happen one or two times a year. In 2026 that was March and November. This is informal commentary and is not a systematic count.\n- I did not find a historical distribution of two-week maximum intraday VIX values. That is the key gap for this question, and I did not search for it.\n\n**Resolution if nothing changes**\n- The window covers Dec 7\u201311 and Dec 14\u201318, with no market holidays, so all 10 days are expected to count.\n- The resolution value is the highest intraday HIGH in the Cboe CSV across those days. A calm market near the current level would still produce daily intraday highs above the close, so the maximum would normally sit a few points above the level of about 18.5. I did not find a sourced figure for the typical gap, so the size of that premium is unverified.\n- The FOMC decision on Dec 9 is the most likely single source of an intraday spike in the window. The sources I found suggest a 25 basis point hike is widely expected, so a hike that matches expectations may matter less than a surprise.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (Cboe CSV):** I could not open the Cboe page directly. Mirror sources show Dec 3: open 18.61, high 21.87, low 18.06, close 18.46 (Dec 03, 2026 | 18.61 | 21.87 | 18.06 | 18.46). Investing.com also lists a Dec 4 row with close 21.08, high 21.60, low 18.98, +14.19%. That contradicts the first rundown's \"no Friday reading,\" but the page may be a live snapshot rather than a final close, so check the Cboe CSV before relying on it. Dec 4 is outside the window either way.\n\n**52-week high:** Investing.com gives a 52-week range of 13.38 to 40.03, which supports the first rundown's intraday reading. Macrotrends gives 35.89 (Nov 20, 2026), which is the closing high. Both are consistent with the rundown's inference.\n\n**Base rate (counts):**\n- Since 1990, one source counts 22 separate spikes with a close at or above 30, and 7.9% of all trading sessions. Another counts 35 spikes since 1990, starting in 21 different years, and notes anywhere from 10 to 50 spikes, depending on the rule. Spike definitions vary widely.\n- 2026: one source says the VIX closed at 31.05 on March 27, 2026 and calls that the only spike this year. That source predates November, so it is stale. Macrotrends shows the Nov 20 close of 35.89, so 2026 has had at least two spikes.\n- I found no distribution of two-week maximum intraday highs, which is the key number for this question.\n\n**Evidence against the rundown's implied outcome:**\n- The \"calm, a few points above 18.5\" anchor is already stale. Intraday highs were 21.87 on Dec 3 and 21.60 on Dec 4, about 3 points above the Dec 3 close. A 10-day maximum near the current close would understate the intraday premium.\n- Against a large spike: the 2026 average so far is 18.60, and the VIX was 16.9 as of 2026-10-28. Big spikes remain rare, so a max well above 30 needs a shock.\n\n**Already decided?** No. The window starts Dec 7 and no data inside it exists yet. Dec 3\u20134 intraday highs are outside the window.\n\n**Not verified by me:** the 25bp hike consensus and the Dec 8\u20139 FOMC details from the first rundown; the Nvidia testimony date; and the Dec 16 expiry.\n\n**Could not find:** the Cboe CSV itself, and a historical distribution of two-week maximum intraday VIX values.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-04T20:46:52.358986+00:00",
+ "scheduled_resolution_time": "2026-12-18T21:00:00+00:00",
+ "status": "forecast",
+ "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026? (Dec 7 - Dec 18)",
+ "tournaments": [
+  "market-pulse-26q4"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46015"
+}
