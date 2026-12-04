@@ -1,0 +1,178 @@
+{
+ "accessed_at": "2026-12-04T15:11:25.383517+00:00",
+ "close_time": "2026-12-04T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.162731,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001111,
+   "in": 3762,
+   "out": 1469,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.019618,
+   "in": 2524,
+   "out": 1457,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.03645,
+   "in": 7090,
+   "out": 2227,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.00169,
+   "in": 13830,
+   "out": 612,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025087,
+   "in": 36835,
+   "out": 2806,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037764,
+   "in": 55287,
+   "out": 4470,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.04012,
+   "in": 3545,
+   "out": 1297,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000891,
+   "in": 2580,
+   "out": 1266,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-04T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-04T15:12:37.499039+00:00",
+ "num_forecasters": 237,
+ "open_time": "2026-12-04T15:00:00+00:00",
+ "post_id": 46802,
+ "prediction": 0.6,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47063,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.6,
+   "question_id": 47063,
+   "reasoning": "(a) About 27 days until December 31, 2026. The deadline for forming a government is December 6, extendable by 14 days to about December 20.\n\n(b) The status quo is that Eisenkot holds a mandate but is not PM, and Netanyahu remains caretaker PM. If nothing changes, the question resolves No.\n\n(c) No scenario: Eisenkot's minority coalition fails to secure a confidence vote, because Bennett's faction splits, UTJ stays out, or Arab parties won't give support or abstain. He fails even with the extension, the mandate returns to the Knesset, and the process drifts toward new elections. Another No path is a sworn-in government that is not in place by December 31. A delayed vote could also run past December 31.\n\n(d) Yes scenario: Eisenkot notifies Herzog of a viable coalition by December 6 or by about December 20. He wins a simple-majority confidence vote, with Ra'am and the Joint List voting in favor or abstaining, and is sworn in the same day. The government then survives through December 31, which is easy given how soon after the vote that date falls.\n\nReasoning: The question background states that 67 MKs recommended Eisenkot, and he has reported agreements with all parties in the change bloc. Historically, the first tasked candidate usually succeeds. A confidence vote needs only more votes in favor than against, so Arab-party abstention would suffice.\n\nRisks include Bennett's objection to reliance on the Joint List, six B'Yachad MKs breaking away, and UTJ's uncertainty. The reports say Eisenkot is weighing asking for more time, which suggests the December 6 deadline is not comfortably met. Still, the 14-day extension runs to about December 20, leaving buffer before December 31. Israeli politics is fragile, and Arab-party support is politically sensitive. The seat arithmetic also conflicts: 48 versus 55. A minority government needs the Arab parties not to vote against it, and Bennett says he won't rely on the Joint List.\n\nA \"Yes\" requires the government to be sworn in, so the status quo leans No. Even so, the momentum and the mandate backing of 67 MKs make success more likely than not. I estimate about 60%.\n\nProbability: 60%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.5,
+   "question_id": 47063,
+   "reasoning": "(a) About 27 days remain until December 31. The question will probably be settled earlier, by roughly December 6\u201320, when Eisenkot either wins a Knesset confidence vote or his mandate lapses.\n\n(b) The status quo is that Netanyahu remains caretaker prime minister and Eisenkot only holds a mandate. That resolves No, so the status quo favors No unless a government is actually sworn in.\n\n(c) **No scenario:** Bennett's objection to relying on the Joint List holds. UTJ stays out and Ra'am and the Joint List decline to give open support. Eisenkot cannot assemble more votes for than against, because his core bloc has only about 47\u201348 seats against Netanyahu's 53. He misses the December 6 deadline, then misses the extended deadline of about December 20. Another candidate gets 14 days, which runs past December 31, or the Knesset heads to dissolution and new elections. Eisenkot is not prime minister on December 31.\n\n(d) **Yes scenario:** The six B'Yachad MKs who broke with Bennett, plus the other change-bloc parties, hold together. Arab parties abstain or vote in favor, so Eisenkot gets more votes for than against. He notifies Herzog by December 6, or uses the 14-day extension to about December 20, and the Knesset approves his government. He is sworn in the same day and survives to December 31. A new government is very unlikely to fall within days.\n\n**Rationale:**\n- **In his favor:** He has a 67\u201346 mandate. The past pattern is that president-tasked candidates usually succeed. He says he has coalition agreements with all bloc parties. Only a simple majority of votes cast is needed, and the extension leaves enough time before December 31.\n- **Against him:** The arithmetic depends on Arab-party support, which Bennett has publicly ruled out as a basis for government. UTJ is undecided. The Bennett split makes the vote count fragile. Reports on December 3 say Eisenkot is weighing asking for more time, a sign that the deal is not closed.\n- **Overall:** The two sides roughly balance, with a slight tilt toward the status quo.\n\nProbability: 50%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.52,
+   "question_id": 47063,
+   "reasoning": "(a) The outcome is known within about four weeks, by December 31. The key events come sooner: the initial deadline is December 6, a 14-day extension would run to about December 20, and a confidence vote would follow.\n\n(b) If nothing changed, Netanyahu would stay on as caretaker prime minister and Eisenkot would only hold a mandate. That resolves No. The status quo therefore favors No, but only mildly, because the process is moving toward a vote.\n\n(c) **No scenario:** Bennett's objection to relying on Arab parties blocks the minority plan. The bloc holds about 48 seats against Netanyahu's 53, so it needs Ra'am and the Joint List to vote yes or stay away, and that is hard to deliver. Eisenkot then fails the vote or runs out the clock, the mandate passes to someone else or the country heads toward new elections, and he is not prime minister on December 31.\n\n(d) **Yes scenario:** Eisenkot notifies Herzog of a viable coalition by December 6, or by about December 20 with the extension. The Arab parties abstain, stay absent or vote yes, so he gets more yes votes than no votes. He is sworn in at once and the government survives to year-end, which is easy because collapse risks such as the budget come later.\n\n**Weighing it:**\n- **For Yes:** Eisenkot has coalition agreements with all the bloc parties, 67 MKs recommended him, and Netanyahu has dropped out of the running for the premiership. Reports suggest a swearing-in could come within days.\n- **Against Yes:** The seat arithmetic is tight, Bennett's friction is unresolved, and a simple-majority vote can still fail if the Arab parties do not cooperate enough.\n\nOverall this is close to a coin flip, leaning slightly toward success given the momentum.\n\nProbability: 52%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.62,
+   "question_id": 47063,
+   "reasoning": "(a) **Time left:** About 27 days. The question resolves on December 31, 2026 at 23:59 UTC. The key milestones come sooner: the mandate deadline is December 6, and with the 14-day extension it runs to about December 20.\n\n(b) **Status quo:** Netanyahu remains caretaker prime minister, and Eisenkot holds only a mandate. If nothing changed, the question resolves No.\n\n(c) **No scenario:** The coalition never comes together in time, so Eisenkot is not sworn in before year-end. Possible causes:\n- Bennett's objection to relying on the Joint List holds.\n- The six B'Yachad MKs who broke with Bennett waver.\n- UTJ declines to join.\n- Ra'am or the Joint List refuse to abstain or support.\n\nThe mandate then lapses around December 20. That triggers the 21-day stage in which any MK can try to gather 61 signatures, which would carry past December 31, or it leads to dissolution and new elections. Either way, Netanyahu stays caretaker on December 31.\n\n(d) **Yes scenario:** Eisenkot notifies Herzog of a coalition by December 6 or within the extension. The coalition would include:\n- Yashar,\n- the other change-bloc parties he has signed agreements with,\n- the breakaway B'Yachad MKs,\n- possibly UTJ.\n\nRa'am and/or the Joint List abstain or vote yes. Because a confidence vote needs only more votes for than against, the government wins and is sworn in the same day, before December 31. It then survives about two weeks, which is easy, since governments do not need 61 votes on every measure to stay in office.\n\n**Rationale:**\n- **For Yes:** Eisenkot has strong formal backing, with 67 MKs recommending him, Arab parties included. The investiture bar is low: only a simple majority, not 61. He says he has agreements with all bloc parties, and the six B'Yachad MKs splitting toward him reduces Bennett's veto power. Historically, the person tasked first almost always succeeds. The main exceptions are the 2019 deadlock and two mid-term cases (Peres in 1990, Livni in 2008).\n- **For No:** The status quo is No, and the coalition is visibly fragile. Bennett publicly objects, UTJ has not committed, and Eisenkot is reportedly weighing an extension, which signals the talks are not finished. The seat counts in reporting conflict, so the numbers themselves are uncertain. There is also timing risk: even a successful but slow process could push the swearing-in to late December or beyond.\n- **On balance:** Once someone with 67 recommendations reaches signed coalition deals, investiture usually follows within the extension window. That outweighs the friction and the status-quo weighting, though not by a wide margin.\n\nProbability: 62%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Bottom line:** As of December 4, 2026, Eisenkot has a mandate to form a government but is not yet prime minister. Whether he is serving on December 31 depends on whether the Knesset approves a government in the next few weeks.\n\n**Current state**\n- **Election and mandate:** The October 27, 2026 vote produced no clear majority. Parties in the previous government lost 11 seats, Jewish opposition parties gained two, and Arab parties gained nine. Yashar won 21 seats. President Herzog then formally gave Gadi Eisenkot 28 days to secure 61 Knesset seats and replace Netanyahu as prime minister. Some 67 lawmakers, including from Arab-led parties, endorsed Eisenkot, while only 46 backed Netanyahu.\n- **Deadline:** Eisenkot's initial four-week mandate expires on Sunday, December 6, 2026. If he doesn't announce a government by then, he can request a 14-day extension to continue coalition talks. That would push the deadline to about December 20.\n- **Coalition deal (Dec 1):** Eisenkot reached an agreement with Naftali Bennett's B'Yachad party on Tuesday, paving the way for the two \"change bloc\" factions to sign a coalition agreement, and potentially have a minority government sworn in by the end of the week. Eisenkot said \"we have reached coalition agreements with all the parties\" in the bloc.\n- **Seat arithmetic is contested:** One report puts Eisenkot and his partners at 48 of 120 Knesset seats, short of a 61-seat majority. Another says the 55-seat government would still need to rely on Arab parties Ra'am or the Joint List, which together hold 19 seats, agreeing not to vote against it. A JPost explainer says the absence of Bennett brings Eisenkot's core coalition down to 47 seats.\n- **Latest friction (Dec 3):** A political.org report says the first question is whether Eisenkot notifies Herzog of a viable coalition before Sunday, December 6. The second is whether the lawmakers who broke with Bennett's position hold together on a confidence vote. The headline describes Bennett's objection threatening the minority coalition plan. I could not confirm how Bennett's objection was resolved.\n- **Netanyahu:** Netanyahu remains prime minister in a caretaker role. A Netanyahu offer on November 28 to let Eisenkot serve first as prime minister, while I will serve as alternate prime minister at the beginning of the term was followed by talks that faltered on Sunday, November 29. Netanyahu is no longer in the running for the premiership under the current minority plan.\n\n**Scheduled events before December 31**\n- December 6: the initial deadline to notify the president of a viable coalition (extendable by up to 14 days).\n- Confidence vote: he would need only a simple majority, meaning more votes in favor than against. If he wins the vote, he is sworn in the same day.\n- Ongoing risk after swearing-in: another major threat is the state budget. Even without a formal collapse, the withdrawal of support by coalition partners or individual lawmakers can leave a government unable to advance its legislative agenda.\n- I did not find a confirmed date for the confidence vote or swearing-in.\n\n**Base rates**\n- I did not find a systematic historical base rate for how often a president-tasked Israeli mandate turns into a sworn-in government. The only related data point I found is that the longest ever Israeli minority government lasted until Rabin's assassination. That is a single historical example, not a rate.\n- I also did not find data on how often the 14-day extension has been used or how often mandates have failed. I did not search further for these.\n\n**If nothing changes**\n- If Eisenkot cannot get a government approved by the deadline (with or without the extension), the Knesset automatically dissolves, and early elections are triggered. Netanyahu would stay caretaker and Eisenkot would not be prime minister on December 31. The question would resolve No.\n- If the government is approved in the coming weeks, it would need to survive until December 31 to resolve Yes. The JTA notes that once a majority of lawmakers has approved a governing coalition, the government does not need the backing of 61 Knesset members on every vote that comes before the body to remain in office.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Nothing is decided yet. No confidence vote or swearing-in appears in the reporting through December 3.\n\n**1. Base rate**\n- Before 2019, no president-tasked candidate had failed within the initial time limit. Up until the current political crisis that began in 2019, no candidate tasked by the president with forming a government had ever failed to do so within the initial time limit.\n- The IDI counts two earlier failures, both mid-term rather than after elections: Peres in 1990 and Livni in 2008. In the second case, in 2008, Tzipi Livni was unable to form a coalition when she replaced Ehud Olmert as the head of the Kadima party.\n- Post-election failures came in 2019. Following the April 2019 election Netanyahu failed to do so, and a Knesset majority voted to disband and hold new elections; following the September 2019 election, both Netanyahu and then Gantz failed to form a government.\n- I found no exact count of post-election cycles, so I cannot give a rate. The IDI's view is that in almost cases the leader who got the first chance of forming a government succeeded.\n\n**2. Primary source**\nI could not reach the Knesset or the President's office directly. The latest first-hand-style statement I found is Eisenkot's December 1 post, which said \"we have reached coalition agreements with all the parties\" in the change bloc. The latest dated report is a Times of Israel liveblog for December 3, which says Eisenkot weighing asking Herzog for more time to form government \u2014 reports.\n\n**3. Strongest evidence against Yes**\n- Bennett ruled out a government that relies on the Joint List: \"A government that rests on the Joint List will fall within a short time,\" Bennett added.\n- The first rundown understated the Bennett split. Six B'Yachad MKs broke with him and announced that they would independently continue negotiations with Eisenkot's Yashar party. That cuts toward Yes, but it also means the coalition's stability is unproven.\n- UTJ is not yet in. UTJ lawmaker Yitzhak Goldknopf said his party would not give its final answer on Thursday. Without UTJ, Eisenkot's bloc would need external support from both the Joint List and the other major Arab party, Raam, to survive as a minority government.\n- Seat counts conflict. One source gives Eisenkot's alliance of centrist, right-wing secular and left-wing parties won 48. Another gives a parliamentary majority of 66 to 54 if all parties back him, which assumes Arab-party support.\n\n**Timing:** The deadline is December 6, extendable by 14 days. Failing that, any other would-be prime minister would have 14 days to come up with 61 votes in the Knesset, and if that final clock runs down, Herzog would have 90 days to schedule a new election. A Yes needs a swearing-in around December 20 at the latest, then survival to December 31.\n\n**Could not find:** a confirmed confidence-vote date, any Knesset or President's Office notice from December 4, or how often the 14-day extension has been used.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-04T15:12:01.420298+00:00",
+ "scheduled_resolution_time": "2027-01-01T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46802"
+}
