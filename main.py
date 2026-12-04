@@ -47,6 +47,7 @@ from forecasting_tools import (
 import budget
 import costs
 import forecast_log
+import market_pulse
 import quality
 
 # Every model call is recorded by stage (costs.py). The reformatting calls made by
@@ -1242,6 +1243,32 @@ if __name__ == "__main__":
                 )
                 # MiniBench only gets its paced daily share (see budget.py); the main
                 # tournament above always comes first.
+                # Market Pulse (owner said yes 2026-12-04; see market_pulse.py). Runs after the main
+                # tournament and before MiniBench, inside the same run and day limits. Any failure
+                # here is printed and skipped so it can never stop the other two.
+                pulse_reports = []
+                if market_pulse.ENABLED:
+                    try:
+                        before = meter.current_usage
+                        left_today = budget.DAILY_CAP - ledger["by_day"].get(budget.today(), 0.0) - before
+                        room = min(run_allowance - before, left_today)
+                        pulse_qs = client.get_all_open_questions_from_tournament(client.CURRENT_MARKET_PULSE_ID)
+                        done = ledger.setdefault("market_pulse_done", {})
+                        todo = market_pulse.due(pulse_qs, done)
+                        print(f"[market pulse] {len(pulse_qs)} open subquestions, {len(todo)} due, room ${room:.2f}")
+                        if todo and room >= 0.05:
+                            FallTemplateBot2026.run_budget = (meter, before + room / budget.PADDING)
+                            template_bot.skip_previously_forecasted_questions = False
+                            try:
+                                pulse_reports = asyncio.run(template_bot.forecast_questions(todo, return_exceptions=True))
+                            finally:
+                                template_bot.skip_previously_forecasted_questions = True
+                                FallTemplateBot2026.run_budget = (meter, run_allowance)
+                            ok = [q.id_of_question for q, r in zip(todo, pulse_reports) if not isinstance(r, BaseException)]
+                            market_pulse.mark(done, ok)
+                            print(f"[market pulse] forecast {len(ok)} of {len(todo)}: {ok}")
+                    except Exception as e:
+                        print(f"[market pulse] skipped this run: {type(e).__name__}: {str(e)[:300]}")
                 main_usage = meter.current_usage
                 mb_room = budget.minibench_room(ledger)
                 minibench_reports = []
@@ -1255,7 +1282,7 @@ if __name__ == "__main__":
                 else:
                     print("MiniBench skipped this run: its paced share for today is used (see budget.py).")
                 minibench_usage = meter.current_usage - main_usage
-                forecast_reports = seasonal_tournament_reports + minibench_reports
+                forecast_reports = seasonal_tournament_reports + list(pulse_reports) + minibench_reports
             elif run_mode == "metaculus_cup":
                 # The Metaculus Cup may be uninitialized near the start of a season
                 # (Jan/May/Sep). MetaculusClient.ACX_2025_TOURNAMENT = 32564 and
