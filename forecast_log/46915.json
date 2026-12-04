@@ -1,0 +1,2153 @@
+{
+ "accessed_at": "2026-12-04T11:09:17.597229+00:00",
+ "close_time": "2026-12-04T14:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.140817,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001206,
+   "in": 4556,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013414,
+   "in": 3202,
+   "out": 701,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.030098,
+   "in": 8414,
+   "out": 1327,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.002512,
+   "in": 18716,
+   "out": 1280,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025661,
+   "in": 38971,
+   "out": 3527,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025593,
+   "in": 28468,
+   "out": 5492,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.041368,
+   "in": 4207,
+   "out": 1227,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000965,
+   "in": 2603,
+   "out": 1410,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-04T14:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-04T11:11:10.743395+00:00",
+ "num_forecasters": 181,
+ "open_time": "2026-12-04T11:00:00+00:00",
+ "post_id": 46915,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": -15.0
+   },
+   {
+    "percentile": 0.0520538961,
+    "value": -14.85
+   },
+   {
+    "percentile": 0.053707792233333336,
+    "value": -14.7
+   },
+   {
+    "percentile": 0.05536168833333333,
+    "value": -14.55
+   },
+   {
+    "percentile": 0.057015584400000006,
+    "value": -14.4
+   },
+   {
+    "percentile": 0.0586694805,
+    "value": -14.25
+   },
+   {
+    "percentile": 0.060323376633333335,
+    "value": -14.1
+   },
+   {
+    "percentile": 0.06197727273333333,
+    "value": -13.95
+   },
+   {
+    "percentile": 0.06363116883333333,
+    "value": -13.8
+   },
+   {
+    "percentile": 0.06528506490000001,
+    "value": -13.65
+   },
+   {
+    "percentile": 0.06693896106666668,
+    "value": -13.5
+   },
+   {
+    "percentile": 0.06859285713333334,
+    "value": -13.35
+   },
+   {
+    "percentile": 0.07024675323333333,
+    "value": -13.2
+   },
+   {
+    "percentile": 0.07190064936666667,
+    "value": -13.05
+   },
+   {
+    "percentile": 0.07355454546666666,
+    "value": -12.9
+   },
+   {
+    "percentile": 0.07520844156666667,
+    "value": -12.75
+   },
+   {
+    "percentile": 0.07686233763333333,
+    "value": -12.6
+   },
+   {
+    "percentile": 0.0785162338,
+    "value": -12.45
+   },
+   {
+    "percentile": 0.08017012986666666,
+    "value": -12.3
+   },
+   {
+    "percentile": 0.08182402596666667,
+    "value": -12.15
+   },
+   {
+    "percentile": 0.08347792203333333,
+    "value": -12.0
+   },
+   {
+    "percentile": 0.0851318182,
+    "value": -11.85
+   },
+   {
+    "percentile": 0.0867857143,
+    "value": -11.7
+   },
+   {
+    "percentile": 0.08843961036666666,
+    "value": -11.55
+   },
+   {
+    "percentile": 0.0903548822,
+    "value": -11.4
+   },
+   {
+    "percentile": 0.09240084176666667,
+    "value": -11.25
+   },
+   {
+    "percentile": 0.09444680133333333,
+    "value": -11.1
+   },
+   {
+    "percentile": 0.09649276093333332,
+    "value": -10.95
+   },
+   {
+    "percentile": 0.09853872056666667,
+    "value": -10.8
+   },
+   {
+    "percentile": 0.10058468013333333,
+    "value": -10.65
+   },
+   {
+    "percentile": 0.10263063973333332,
+    "value": -10.5
+   },
+   {
+    "percentile": 0.1046765993,
+    "value": -10.35
+   },
+   {
+    "percentile": 0.10672255893333334,
+    "value": -10.2
+   },
+   {
+    "percentile": 0.10876851853333332,
+    "value": -10.05
+   },
+   {
+    "percentile": 0.1108144781,
+    "value": -9.899999999999999
+   },
+   {
+    "percentile": 0.11286043773333332,
+    "value": -9.75
+   },
+   {
+    "percentile": 0.11490639733333334,
+    "value": -9.600000000000001
+   },
+   {
+    "percentile": 0.11759391536666668,
+    "value": -9.45
+   },
+   {
+    "percentile": 0.12156455026666668,
+    "value": -9.3
+   },
+   {
+    "percentile": 0.12553518519999998,
+    "value": -9.149999999999999
+   },
+   {
+    "percentile": 0.1295058201,
+    "value": -9.0
+   },
+   {
+    "percentile": 0.133476455,
+    "value": -8.850000000000001
+   },
+   {
+    "percentile": 0.13744708993333332,
+    "value": -8.7
+   },
+   {
+    "percentile": 0.1414177249,
+    "value": -8.55
+   },
+   {
+    "percentile": 0.1453883598,
+    "value": -8.4
+   },
+   {
+    "percentile": 0.14935899473333333,
+    "value": -8.25
+   },
+   {
+    "percentile": 0.15332962963333333,
+    "value": -8.1
+   },
+   {
+    "percentile": 0.15730026453333334,
+    "value": -7.95
+   },
+   {
+    "percentile": 0.16127089946666665,
+    "value": -7.800000000000001
+   },
+   {
+    "percentile": 0.16524153436666666,
+    "value": -7.65
+   },
+   {
+    "percentile": 0.16921216933333336,
+    "value": -7.5
+   },
+   {
+    "percentile": 0.17318280426666668,
+    "value": -7.35
+   },
+   {
+    "percentile": 0.17715343916666668,
+    "value": -7.199999999999999
+   },
+   {
+    "percentile": 0.18112407406666667,
+    "value": -7.05
+   },
+   {
+    "percentile": 0.18568019046666664,
+    "value": -6.899999999999999
+   },
+   {
+    "percentile": 0.1905290476,
+    "value": -6.75
+   },
+   {
+    "percentile": 0.19537790473333336,
+    "value": -6.6
+   },
+   {
+    "percentile": 0.20022676193333333,
+    "value": -6.450000000000001
+   },
+   {
+    "percentile": 0.2050756190666667,
+    "value": -6.300000000000001
+   },
+   {
+    "percentile": 0.2099244762,
+    "value": -6.15
+   },
+   {
+    "percentile": 0.21477333333333334,
+    "value": -6.0
+   },
+   {
+    "percentile": 0.22167908943333334,
+    "value": -5.85
+   },
+   {
+    "percentile": 0.22858484553333333,
+    "value": -5.699999999999999
+   },
+   {
+    "percentile": 0.23549060163333335,
+    "value": -5.550000000000001
+   },
+   {
+    "percentile": 0.24239635773333332,
+    "value": -5.4
+   },
+   {
+    "percentile": 0.24930211383333334,
+    "value": -5.25
+   },
+   {
+    "percentile": 0.25620786993333333,
+    "value": -5.1
+   },
+   {
+    "percentile": 0.263113626,
+    "value": -4.949999999999999
+   },
+   {
+    "percentile": 0.2700193821,
+    "value": -4.799999999999999
+   },
+   {
+    "percentile": 0.27692513820000003,
+    "value": -4.65
+   },
+   {
+    "percentile": 0.2838308943,
+    "value": -4.5
+   },
+   {
+    "percentile": 0.2907366504,
+    "value": -4.350000000000001
+   },
+   {
+    "percentile": 0.2976424065,
+    "value": -4.200000000000001
+   },
+   {
+    "percentile": 0.3045481626,
+    "value": -4.050000000000001
+   },
+   {
+    "percentile": 0.3114539187,
+    "value": -3.9000000000000004
+   },
+   {
+    "percentile": 0.3183596748,
+    "value": -3.75
+   },
+   {
+    "percentile": 0.3252654309,
+    "value": -3.5999999999999996
+   },
+   {
+    "percentile": 0.332171187,
+    "value": -3.4499999999999993
+   },
+   {
+    "percentile": 0.33907694310000003,
+    "value": -3.299999999999999
+   },
+   {
+    "percentile": 0.34598269919999997,
+    "value": -3.1499999999999986
+   },
+   {
+    "percentile": 0.3528884553,
+    "value": -3.0
+   },
+   {
+    "percentile": 0.3597942113666666,
+    "value": -2.8499999999999996
+   },
+   {
+    "percentile": 0.36669996746666667,
+    "value": -2.700000000000001
+   },
+   {
+    "percentile": 0.3736057235666667,
+    "value": -2.5500000000000007
+   },
+   {
+    "percentile": 0.38051147966666665,
+    "value": -2.4000000000000004
+   },
+   {
+    "percentile": 0.3874172357666666,
+    "value": -2.25
+   },
+   {
+    "percentile": 0.3943229918666667,
+    "value": -2.0999999999999996
+   },
+   {
+    "percentile": 0.40159924796666663,
+    "value": -1.9499999999999993
+   },
+   {
+    "percentile": 0.4100683333333333,
+    "value": -1.8000000000000007
+   },
+   {
+    "percentile": 0.4187633333333333,
+    "value": -1.6500000000000004
+   },
+   {
+    "percentile": 0.42745833333333333,
+    "value": -1.5
+   },
+   {
+    "percentile": 0.43615333333333334,
+    "value": -1.3499999999999996
+   },
+   {
+    "percentile": 0.44484833333333335,
+    "value": -1.1999999999999993
+   },
+   {
+    "percentile": 0.45354333333333335,
+    "value": -1.049999999999999
+   },
+   {
+    "percentile": 0.46223833333333336,
+    "value": -0.9000000000000004
+   },
+   {
+    "percentile": 0.47093333333333326,
+    "value": -0.75
+   },
+   {
+    "percentile": 0.4796283333333333,
+    "value": -0.6000000000000014
+   },
+   {
+    "percentile": 0.4883233333333333,
+    "value": -0.45000000000000107
+   },
+   {
+    "percentile": 0.49701833333333334,
+    "value": -0.3000000000000007
+   },
+   {
+    "percentile": 0.5057133333333333,
+    "value": -0.15000000000000036
+   },
+   {
+    "percentile": 0.5144083333333334,
+    "value": 0.0
+   },
+   {
+    "percentile": 0.5231033333333334,
+    "value": 0.15000000000000036
+   },
+   {
+    "percentile": 0.5317983333333333,
+    "value": 0.3000000000000007
+   },
+   {
+    "percentile": 0.5404933333333334,
+    "value": 0.45000000000000107
+   },
+   {
+    "percentile": 0.5491883333333334,
+    "value": 0.6000000000000014
+   },
+   {
+    "percentile": 0.5578833333333333,
+    "value": 0.75
+   },
+   {
+    "percentile": 0.5665783333333333,
+    "value": 0.9000000000000004
+   },
+   {
+    "percentile": 0.5752733333333334,
+    "value": 1.0500000000000007
+   },
+   {
+    "percentile": 0.5839683333333333,
+    "value": 1.2000000000000028
+   },
+   {
+    "percentile": 0.5918007936666666,
+    "value": 1.3500000000000014
+   },
+   {
+    "percentile": 0.5991431746,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.6064855555666667,
+    "value": 1.6500000000000021
+   },
+   {
+    "percentile": 0.6138279365,
+    "value": 1.8000000000000007
+   },
+   {
+    "percentile": 0.6211703174666666,
+    "value": 1.9499999999999993
+   },
+   {
+    "percentile": 0.6281833650666666,
+    "value": 2.099999999999998
+   },
+   {
+    "percentile": 0.6350317460333333,
+    "value": 2.25
+   },
+   {
+    "percentile": 0.641880127,
+    "value": 2.3999999999999986
+   },
+   {
+    "percentile": 0.6487285079333333,
+    "value": 2.549999999999997
+   },
+   {
+    "percentile": 0.6555768889,
+    "value": 2.6999999999999993
+   },
+   {
+    "percentile": 0.6624252698333333,
+    "value": 2.849999999999998
+   },
+   {
+    "percentile": 0.6692736508,
+    "value": 3.0
+   },
+   {
+    "percentile": 0.6761220317333333,
+    "value": 3.1499999999999986
+   },
+   {
+    "percentile": 0.6829704126999999,
+    "value": 3.3000000000000007
+   },
+   {
+    "percentile": 0.6898187936666668,
+    "value": 3.4499999999999993
+   },
+   {
+    "percentile": 0.6966671745999999,
+    "value": 3.6000000000000014
+   },
+   {
+    "percentile": 0.7035155555666667,
+    "value": 3.75
+   },
+   {
+    "percentile": 0.7103639365,
+    "value": 3.8999999999999986
+   },
+   {
+    "percentile": 0.7172123174666667,
+    "value": 4.050000000000001
+   },
+   {
+    "percentile": 0.7240606984000001,
+    "value": 4.199999999999999
+   },
+   {
+    "percentile": 0.7309090793666666,
+    "value": 4.350000000000001
+   },
+   {
+    "percentile": 0.7377574603333333,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.7446058412666666,
+    "value": 4.650000000000002
+   },
+   {
+    "percentile": 0.7514542222333334,
+    "value": 4.800000000000001
+   },
+   {
+    "percentile": 0.7583026031666668,
+    "value": 4.950000000000003
+   },
+   {
+    "percentile": 0.7651509841333333,
+    "value": 5.100000000000001
+   },
+   {
+    "percentile": 0.7716750216333333,
+    "value": 5.25
+   },
+   {
+    "percentile": 0.7775503722999999,
+    "value": 5.400000000000002
+   },
+   {
+    "percentile": 0.7831120721666668,
+    "value": 5.550000000000001
+   },
+   {
+    "percentile": 0.7880464704333333,
+    "value": 5.699999999999999
+   },
+   {
+    "percentile": 0.7929808687,
+    "value": 5.849999999999998
+   },
+   {
+    "percentile": 0.7979152669666667,
+    "value": 6.0
+   },
+   {
+    "percentile": 0.8028496652000001,
+    "value": 6.149999999999999
+   },
+   {
+    "percentile": 0.8077840634666668,
+    "value": 6.299999999999997
+   },
+   {
+    "percentile": 0.8127184617666666,
+    "value": 6.449999999999999
+   },
+   {
+    "percentile": 0.8176528600333334,
+    "value": 6.599999999999998
+   },
+   {
+    "percentile": 0.8225872583,
+    "value": 6.75
+   },
+   {
+    "percentile": 0.8275216565666668,
+    "value": 6.899999999999999
+   },
+   {
+    "percentile": 0.8321633141000001,
+    "value": 7.050000000000001
+   },
+   {
+    "percentile": 0.8362194901333333,
+    "value": 7.199999999999999
+   },
+   {
+    "percentile": 0.8402756661666667,
+    "value": 7.350000000000001
+   },
+   {
+    "percentile": 0.8443318422666667,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.8483880183,
+    "value": 7.649999999999999
+   },
+   {
+    "percentile": 0.8524441943,
+    "value": 7.800000000000001
+   },
+   {
+    "percentile": 0.8565003703666667,
+    "value": 7.949999999999999
+   },
+   {
+    "percentile": 0.8605565464000001,
+    "value": 8.100000000000001
+   },
+   {
+    "percentile": 0.8646127224333333,
+    "value": 8.25
+   },
+   {
+    "percentile": 0.8686688985000001,
+    "value": 8.400000000000002
+   },
+   {
+    "percentile": 0.8723527513333332,
+    "value": 8.55
+   },
+   {
+    "percentile": 0.8752919576666667,
+    "value": 8.700000000000003
+   },
+   {
+    "percentile": 0.8782311640333335,
+    "value": 8.850000000000001
+   },
+   {
+    "percentile": 0.8811703703666667,
+    "value": 9.0
+   },
+   {
+    "percentile": 0.8831098148000001,
+    "value": 9.150000000000002
+   },
+   {
+    "percentile": 0.8850492592666667,
+    "value": 9.3
+   },
+   {
+    "percentile": 0.8869887037,
+    "value": 9.45
+   },
+   {
+    "percentile": 0.8889281481333334,
+    "value": 9.599999999999998
+   },
+   {
+    "percentile": 0.8908675925999999,
+    "value": 9.75
+   },
+   {
+    "percentile": 0.8928070370333332,
+    "value": 9.899999999999999
+   },
+   {
+    "percentile": 0.8947464814666666,
+    "value": 10.049999999999997
+   },
+   {
+    "percentile": 0.8966859259333333,
+    "value": 10.2
+   },
+   {
+    "percentile": 0.8986253703666667,
+    "value": 10.349999999999998
+   },
+   {
+    "percentile": 0.9005648148000001,
+    "value": 10.5
+   },
+   {
+    "percentile": 0.9025042592666667,
+    "value": 10.649999999999999
+   },
+   {
+    "percentile": 0.9044437037,
+    "value": 10.8
+   },
+   {
+    "percentile": 0.9063831481333332,
+    "value": 10.95
+   },
+   {
+    "percentile": 0.9083225925999999,
+    "value": 11.100000000000001
+   },
+   {
+    "percentile": 0.9102620370333333,
+    "value": 11.25
+   },
+   {
+    "percentile": 0.9122014814666666,
+    "value": 11.399999999999999
+   },
+   {
+    "percentile": 0.9140102380999999,
+    "value": 11.55
+   },
+   {
+    "percentile": 0.9155576190333333,
+    "value": 11.7
+   },
+   {
+    "percentile": 0.917105,
+    "value": 11.850000000000001
+   },
+   {
+    "percentile": 0.9186523809666666,
+    "value": 12.0
+   },
+   {
+    "percentile": 0.9201997618999999,
+    "value": 12.150000000000002
+   },
+   {
+    "percentile": 0.9217471428666667,
+    "value": 12.3
+   },
+   {
+    "percentile": 0.9232945238,
+    "value": 12.450000000000003
+   },
+   {
+    "percentile": 0.9248419047666667,
+    "value": 12.600000000000001
+   },
+   {
+    "percentile": 0.9263892857,
+    "value": 12.75
+   },
+   {
+    "percentile": 0.9279366666666666,
+    "value": 12.900000000000002
+   },
+   {
+    "percentile": 0.9294840476333333,
+    "value": 13.05
+   },
+   {
+    "percentile": 0.9310314285666667,
+    "value": 13.2
+   },
+   {
+    "percentile": 0.9325788095333333,
+    "value": 13.349999999999998
+   },
+   {
+    "percentile": 0.9341261904666666,
+    "value": 13.5
+   },
+   {
+    "percentile": 0.9356735714333334,
+    "value": 13.649999999999999
+   },
+   {
+    "percentile": 0.9372209523666667,
+    "value": 13.799999999999997
+   },
+   {
+    "percentile": 0.9387683333333333,
+    "value": 13.95
+   },
+   {
+    "percentile": 0.9403157142999999,
+    "value": 14.099999999999998
+   },
+   {
+    "percentile": 0.9418630952333333,
+    "value": 14.25
+   },
+   {
+    "percentile": 0.9434104762,
+    "value": 14.399999999999999
+   },
+   {
+    "percentile": 0.9449578571333334,
+    "value": 14.55
+   },
+   {
+    "percentile": 0.9465052381,
+    "value": 14.7
+   },
+   {
+    "percentile": 0.9480526190333333,
+    "value": 14.850000000000001
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": 15.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -15.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 15.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.052479,
+  0.054163,
+  0.055847,
+  0.057531,
+  0.059215,
+  0.060899,
+  0.062584,
+  0.064268,
+  0.065952,
+  0.067636,
+  0.06932,
+  0.071004,
+  0.072688,
+  0.074372,
+  0.076056,
+  0.07774,
+  0.079424,
+  0.081108,
+  0.082792,
+  0.084476,
+  0.08616,
+  0.087844,
+  0.089528,
+  0.091471,
+  0.093542,
+  0.095613,
+  0.097685,
+  0.099756,
+  0.101828,
+  0.103899,
+  0.10597,
+  0.108042,
+  0.110113,
+  0.112185,
+  0.114256,
+  0.116328,
+  0.119033,
+  0.123006,
+  0.126979,
+  0.130952,
+  0.134925,
+  0.138898,
+  0.142871,
+  0.146844,
+  0.150817,
+  0.15479,
+  0.158763,
+  0.162736,
+  0.166709,
+  0.170682,
+  0.174655,
+  0.178628,
+  0.182601,
+  0.187152,
+  0.191993,
+  0.196833,
+  0.201674,
+  0.206515,
+  0.211355,
+  0.216196,
+  0.223069,
+  0.229942,
+  0.236815,
+  0.243688,
+  0.25056,
+  0.257433,
+  0.264306,
+  0.271179,
+  0.278052,
+  0.284925,
+  0.291798,
+  0.298671,
+  0.305544,
+  0.312416,
+  0.319289,
+  0.326162,
+  0.333035,
+  0.339908,
+  0.346781,
+  0.353654,
+  0.360527,
+  0.3674,
+  0.374272,
+  0.381145,
+  0.388018,
+  0.394891,
+  0.40213,
+  0.410548,
+  0.419188,
+  0.427829,
+  0.436469,
+  0.44511,
+  0.453751,
+  0.462391,
+  0.471032,
+  0.479673,
+  0.488313,
+  0.496954,
+  0.505595,
+  0.514235,
+  0.522876,
+  0.531517,
+  0.540157,
+  0.548798,
+  0.557439,
+  0.566079,
+  0.57472,
+  0.583361,
+  0.591149,
+  0.598453,
+  0.605758,
+  0.613062,
+  0.620366,
+  0.627345,
+  0.634161,
+  0.640978,
+  0.647794,
+  0.65461,
+  0.661426,
+  0.668242,
+  0.675059,
+  0.681875,
+  0.688691,
+  0.695507,
+  0.702323,
+  0.70914,
+  0.715956,
+  0.722772,
+  0.729588,
+  0.736404,
+  0.743221,
+  0.750037,
+  0.756853,
+  0.763669,
+  0.770165,
+  0.77602,
+  0.781565,
+  0.78649,
+  0.791415,
+  0.79634,
+  0.801265,
+  0.806191,
+  0.811116,
+  0.816041,
+  0.820966,
+  0.825891,
+  0.830527,
+  0.834585,
+  0.838642,
+  0.8427,
+  0.846757,
+  0.850815,
+  0.854872,
+  0.85893,
+  0.862987,
+  0.867045,
+  0.870735,
+  0.873688,
+  0.876642,
+  0.879596,
+  0.881562,
+  0.883529,
+  0.885495,
+  0.887461,
+  0.889427,
+  0.891393,
+  0.89336,
+  0.895326,
+  0.897292,
+  0.899258,
+  0.901224,
+  0.90319,
+  0.905157,
+  0.907123,
+  0.909089,
+  0.911055,
+  0.912892,
+  0.914471,
+  0.91605,
+  0.917629,
+  0.919207,
+  0.920786,
+  0.922365,
+  0.923944,
+  0.925523,
+  0.927101,
+  0.92868,
+  0.930259,
+  0.931838,
+  0.933417,
+  0.934995,
+  0.936574,
+  0.938153,
+  0.939732,
+  0.941311,
+  0.94289,
+  0.944468,
+  0.946047,
+  0.947626,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47169,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.051797,
+    0.053195,
+    0.054592,
+    0.055989,
+    0.057386,
+    0.058784,
+    0.060181,
+    0.061578,
+    0.062975,
+    0.064373,
+    0.06577,
+    0.067167,
+    0.068565,
+    0.069962,
+    0.071359,
+    0.072756,
+    0.074154,
+    0.075551,
+    0.076948,
+    0.078345,
+    0.079743,
+    0.08114,
+    0.082537,
+    0.083935,
+    0.085332,
+    0.086729,
+    0.088126,
+    0.089524,
+    0.090921,
+    0.092318,
+    0.093715,
+    0.095113,
+    0.09651,
+    0.097907,
+    0.099305,
+    0.100702,
+    0.103061,
+    0.107346,
+    0.11163,
+    0.115914,
+    0.120199,
+    0.124483,
+    0.128767,
+    0.133051,
+    0.137336,
+    0.14162,
+    0.145904,
+    0.150189,
+    0.154473,
+    0.158757,
+    0.163041,
+    0.167326,
+    0.17161,
+    0.175894,
+    0.180179,
+    0.184463,
+    0.188747,
+    0.193031,
+    0.197316,
+    0.2016,
+    0.20906,
+    0.21652,
+    0.22398,
+    0.23144,
+    0.2389,
+    0.24636,
+    0.25382,
+    0.26128,
+    0.26874,
+    0.2762,
+    0.28366,
+    0.29112,
+    0.29858,
+    0.30604,
+    0.3135,
+    0.32096,
+    0.32842,
+    0.33588,
+    0.34334,
+    0.3508,
+    0.35826,
+    0.36572,
+    0.37318,
+    0.38064,
+    0.3881,
+    0.39556,
+    0.403637,
+    0.41295,
+    0.422262,
+    0.431575,
+    0.440887,
+    0.4502,
+    0.459512,
+    0.468825,
+    0.478137,
+    0.48745,
+    0.496762,
+    0.506075,
+    0.515387,
+    0.5247,
+    0.534013,
+    0.543325,
+    0.552638,
+    0.56195,
+    0.571263,
+    0.580575,
+    0.589888,
+    0.5992,
+    0.60666,
+    0.61412,
+    0.62158,
+    0.62904,
+    0.6365,
+    0.64396,
+    0.65142,
+    0.65888,
+    0.66634,
+    0.6738,
+    0.68126,
+    0.68872,
+    0.69618,
+    0.70364,
+    0.7111,
+    0.71856,
+    0.72602,
+    0.73348,
+    0.74094,
+    0.7484,
+    0.75586,
+    0.76332,
+    0.77078,
+    0.77824,
+    0.7857,
+    0.79316,
+    0.799647,
+    0.804188,
+    0.808729,
+    0.81327,
+    0.817811,
+    0.822352,
+    0.826892,
+    0.831433,
+    0.835974,
+    0.840515,
+    0.845056,
+    0.849597,
+    0.854138,
+    0.858679,
+    0.86322,
+    0.867761,
+    0.872302,
+    0.876842,
+    0.881383,
+    0.885924,
+    0.890465,
+    0.895006,
+    0.89843,
+    0.89962,
+    0.90081,
+    0.902,
+    0.90319,
+    0.90438,
+    0.90557,
+    0.90676,
+    0.90795,
+    0.90914,
+    0.91033,
+    0.91152,
+    0.91271,
+    0.9139,
+    0.91509,
+    0.91628,
+    0.91747,
+    0.91866,
+    0.91985,
+    0.92104,
+    0.92223,
+    0.92342,
+    0.92461,
+    0.9258,
+    0.92699,
+    0.92818,
+    0.92937,
+    0.93056,
+    0.93175,
+    0.93294,
+    0.93413,
+    0.93532,
+    0.93651,
+    0.9377,
+    0.93889,
+    0.94008,
+    0.94127,
+    0.94246,
+    0.94365,
+    0.94484,
+    0.94603,
+    0.94722,
+    0.94841,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -9.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -6.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -2.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 1.2
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.2
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -15.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 15.0,
+    "zero_point": null
+   },
+   "question_id": 47169,
+   "reasoning": "(a) The outcome is known after the close on Dec 18, 2026, about 14 days from today (Dec 4).\n\n(b) If nothing changed, the spread would be 0 pp, because no change in either price means no difference in returns.\n\n(c) If the current trend continued, NVDA would keep underperforming, perhaps by 1\u20132 pp. Momentum over a two-week horizon is weak, so I would not lean on this much.\n\n(d) I found no market or expert forecast of the spread. Analysts are constructive on both stocks. The expected spread is near zero, with a slight NVDA risk premium of perhaps +0.3 pp.\n\n(e) Low outcome: new chip export restrictions, or doubts about AI capex, push NVDA down 12% while AAPL holds flat or rises on a defensive rotation. That gives a spread of about -13 pp.\n\n(f) High outcome: NVDA rebounds sharply after a 27% November drop, on a snap-back or good AI news, while AAPL slips after a hawkish FOMC. That gives a spread of about +12 pp.\n\n(g) The most recent values are from Dec 3, 2026: NVDA closed at 150.57 and AAPL at about 346. The Dec 4 close sets P\u2080 and is not yet known. NVDA's overnight quote suggested a lower open, but that move comes before the window. NVDA's recent volatility is extreme, including an anomalous Nov 20\u201323 swing, so I widen the interval. The 10-session spread standard deviation is about 7\u20138 pp, and I use a slightly fat-tailed distribution centred near 0.\n\nPercentile 10: -9.5\nPercentile 20: -6.0\nPercentile 40: -2.0\nPercentile 60: 1.2\nPercentile 80: 5.2\nPercentile 90: 8.5",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051797,
+    0.053195,
+    0.054592,
+    0.055989,
+    0.057386,
+    0.058784,
+    0.060181,
+    0.061578,
+    0.062975,
+    0.064373,
+    0.06577,
+    0.067167,
+    0.068565,
+    0.069962,
+    0.071359,
+    0.072756,
+    0.074154,
+    0.075551,
+    0.076948,
+    0.078345,
+    0.079743,
+    0.08114,
+    0.082537,
+    0.083935,
+    0.085332,
+    0.086729,
+    0.088126,
+    0.089524,
+    0.090921,
+    0.092318,
+    0.093715,
+    0.095113,
+    0.09651,
+    0.097907,
+    0.099305,
+    0.100702,
+    0.103061,
+    0.107346,
+    0.11163,
+    0.115914,
+    0.120199,
+    0.124483,
+    0.128767,
+    0.133051,
+    0.137336,
+    0.14162,
+    0.145904,
+    0.150189,
+    0.154473,
+    0.158757,
+    0.163041,
+    0.167326,
+    0.17161,
+    0.175894,
+    0.180179,
+    0.184463,
+    0.188747,
+    0.193031,
+    0.197316,
+    0.2016,
+    0.208707,
+    0.215814,
+    0.222921,
+    0.230029,
+    0.237136,
+    0.244243,
+    0.25135,
+    0.258457,
+    0.265564,
+    0.272671,
+    0.279779,
+    0.286886,
+    0.293993,
+    0.3011,
+    0.308207,
+    0.315314,
+    0.322421,
+    0.329529,
+    0.336636,
+    0.343743,
+    0.35085,
+    0.357957,
+    0.365064,
+    0.372171,
+    0.379279,
+    0.386386,
+    0.393493,
+    0.4006,
+    0.410211,
+    0.419823,
+    0.429434,
+    0.439045,
+    0.448656,
+    0.458268,
+    0.467879,
+    0.47749,
+    0.487102,
+    0.496713,
+    0.506324,
+    0.515935,
+    0.525547,
+    0.535158,
+    0.544769,
+    0.554381,
+    0.563992,
+    0.573603,
+    0.583215,
+    0.592826,
+    0.601602,
+    0.60871,
+    0.615817,
+    0.622924,
+    0.630031,
+    0.637138,
+    0.644245,
+    0.651352,
+    0.65846,
+    0.665567,
+    0.672674,
+    0.679781,
+    0.686888,
+    0.693995,
+    0.701102,
+    0.70821,
+    0.715317,
+    0.722424,
+    0.729531,
+    0.736638,
+    0.743745,
+    0.750852,
+    0.75796,
+    0.765067,
+    0.772174,
+    0.779281,
+    0.786388,
+    0.793495,
+    0.799747,
+    0.804288,
+    0.808829,
+    0.81337,
+    0.817911,
+    0.822452,
+    0.826992,
+    0.831533,
+    0.836074,
+    0.840615,
+    0.845156,
+    0.849697,
+    0.854238,
+    0.858779,
+    0.86332,
+    0.867861,
+    0.872402,
+    0.876942,
+    0.881483,
+    0.886024,
+    0.890565,
+    0.895106,
+    0.898548,
+    0.899794,
+    0.901039,
+    0.902284,
+    0.903529,
+    0.904774,
+    0.906019,
+    0.907265,
+    0.90851,
+    0.909755,
+    0.911,
+    0.912245,
+    0.91349,
+    0.914735,
+    0.915981,
+    0.917226,
+    0.918471,
+    0.919716,
+    0.920961,
+    0.922206,
+    0.923452,
+    0.924697,
+    0.925942,
+    0.927187,
+    0.928432,
+    0.929677,
+    0.930923,
+    0.932168,
+    0.933413,
+    0.934658,
+    0.935903,
+    0.937148,
+    0.938394,
+    0.939639,
+    0.940884,
+    0.942129,
+    0.943374,
+    0.944619,
+    0.945865,
+    0.94711,
+    0.948355,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -9.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -6.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -1.8
+     },
+     {
+      "percentile": 0.6,
+      "value": 1.3
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.8
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -15.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 15.0,
+    "zero_point": null
+   },
+   "question_id": 47169,
+   "reasoning": "(a) The outcome is known on Dec 18, 2026, 14 days from today (Dec 4). The window covers 10 trading days, measured from the Dec 4 close.\n\n(b) If nothing changed, NVDA and AAPL would both be flat from the Dec 4 close and the spread would be 0 pp.\n\n(c) If the recent trend continued, NVDA has fallen about 3% and AAPL about 1% over two weeks. That implies a spread of roughly -1 pp, but short-term momentum in the spread is weak, so I center near 0.\n\n(d) I found no expert or market forecast for this spread. The FOMC decision on Dec 9 is the main scheduled event. NVDA has no known earnings in the window. Neither stock is known to have a dividend ex-date in the window, and any dividend would be small. NVDA's two-week volatility is about 7\u20138% and AAPL's about 4%. Their correlation is about 0.5, so the spread's standard deviation is about 6\u20137 pp. The question creator's range of \u00b115 pp is consistent with that.\n\n(e) Low outcome: an AI-capex scare, export restriction news, or a hyperscaler spending cut hits NVDA by 12% while AAPL holds steady or rises. The spread would be around -14 pp.\n\n(f) High outcome: a strong AI demand signal, a China chip export approval, or a rotation back into semiconductors lifts NVDA by 12% or more while AAPL is flat or falls on regulatory or legal news. The spread would be around +14 pp.\n\n(g) The latest values are from Dec 3. NVDA closed at 150.57 and AAPL at about 345.96. The Dec 4 closes, which set P\u2080, are unknown. The spread depends only on relative moves, so the center is about 0. I use a slightly wide distribution with a small positive skew from NVDA's higher beta and a possible rebound after its recent decline.\n\nPercentile 10: -9.5\nPercentile 20: -6.0\nPercentile 40: -1.8\nPercentile 60: 1.3\nPercentile 80: 5.5\nPercentile 90: 8.8",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051797,
+    0.053195,
+    0.054592,
+    0.055989,
+    0.057386,
+    0.058784,
+    0.060181,
+    0.061578,
+    0.062975,
+    0.064373,
+    0.06577,
+    0.067167,
+    0.068565,
+    0.069962,
+    0.071359,
+    0.072756,
+    0.074154,
+    0.075551,
+    0.076948,
+    0.078345,
+    0.079743,
+    0.08114,
+    0.082537,
+    0.083935,
+    0.085332,
+    0.086729,
+    0.088126,
+    0.089524,
+    0.090921,
+    0.092318,
+    0.093715,
+    0.095113,
+    0.09651,
+    0.097907,
+    0.099305,
+    0.100702,
+    0.103061,
+    0.107346,
+    0.11163,
+    0.115914,
+    0.120199,
+    0.124483,
+    0.128767,
+    0.133051,
+    0.137336,
+    0.14162,
+    0.145904,
+    0.150189,
+    0.154473,
+    0.158757,
+    0.163041,
+    0.167326,
+    0.17161,
+    0.175894,
+    0.180179,
+    0.184463,
+    0.188747,
+    0.193031,
+    0.197316,
+    0.2016,
+    0.208879,
+    0.216159,
+    0.223438,
+    0.230717,
+    0.237996,
+    0.245276,
+    0.252555,
+    0.259834,
+    0.267113,
+    0.274393,
+    0.281672,
+    0.288951,
+    0.29623,
+    0.30351,
+    0.310789,
+    0.318068,
+    0.325348,
+    0.332627,
+    0.339906,
+    0.347185,
+    0.354465,
+    0.361744,
+    0.369023,
+    0.376302,
+    0.383582,
+    0.390861,
+    0.39814,
+    0.406775,
+    0.416087,
+    0.4254,
+    0.434713,
+    0.444025,
+    0.453338,
+    0.46265,
+    0.471963,
+    0.481275,
+    0.490588,
+    0.4999,
+    0.509212,
+    0.518525,
+    0.527837,
+    0.53715,
+    0.546462,
+    0.555775,
+    0.565087,
+    0.5744,
+    0.583712,
+    0.593025,
+    0.601602,
+    0.60871,
+    0.615817,
+    0.622924,
+    0.630031,
+    0.637138,
+    0.644245,
+    0.651352,
+    0.65846,
+    0.665567,
+    0.672674,
+    0.679781,
+    0.686888,
+    0.693995,
+    0.701102,
+    0.70821,
+    0.715317,
+    0.722424,
+    0.729531,
+    0.736638,
+    0.743745,
+    0.750852,
+    0.75796,
+    0.765067,
+    0.772174,
+    0.779281,
+    0.786388,
+    0.793495,
+    0.799661,
+    0.803946,
+    0.80823,
+    0.812514,
+    0.816799,
+    0.821083,
+    0.825367,
+    0.829651,
+    0.833936,
+    0.83822,
+    0.842504,
+    0.846789,
+    0.851073,
+    0.855357,
+    0.859641,
+    0.863926,
+    0.86821,
+    0.872494,
+    0.876779,
+    0.881063,
+    0.885347,
+    0.889631,
+    0.893916,
+    0.8982,
+    0.899485,
+    0.90077,
+    0.902055,
+    0.90334,
+    0.904625,
+    0.90591,
+    0.907195,
+    0.90848,
+    0.909765,
+    0.91105,
+    0.912335,
+    0.91362,
+    0.914905,
+    0.91619,
+    0.917475,
+    0.91876,
+    0.920045,
+    0.92133,
+    0.922615,
+    0.9239,
+    0.925185,
+    0.92647,
+    0.927755,
+    0.92904,
+    0.930325,
+    0.93161,
+    0.932895,
+    0.93418,
+    0.935465,
+    0.93675,
+    0.938035,
+    0.93932,
+    0.940605,
+    0.94189,
+    0.943175,
+    0.94446,
+    0.945745,
+    0.94703,
+    0.948315,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -9.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -6.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -1.9
+     },
+     {
+      "percentile": 0.6,
+      "value": 1.3
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 9.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -15.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 15.0,
+    "zero_point": null
+   },
+   "question_id": 47169,
+   "reasoning": "(a) The outcome is known after the close on Dec 18, 2026, which is about 14 days from today (Dec 4).\n\n(b) If nothing changed, NVDA and AAPL would both return 0% and the spread would be 0 pp. The research gives no directional edge.\n\n(c) If the recent trend continued, NVDA would underperform, since it fell about 27% in November while AAPL was steady. Short-term momentum is weak evidence, though, and snap-back is also plausible. I would center the forecast slightly below or at zero, around 0 pp.\n\n(d) Experts and markets: analysts are constructive on NVDA, and no market-implied spread is available. NVDA's implied volatility is roughly 40\u201350% annualized and AAPL's roughly 25%. Over 10 trading days, the NVDA standard deviation is about 8\u20139%, and the AAPL standard deviation is about 4.5%. With a correlation of about 0.4, the spread standard deviation is roughly 7\u20138 pp. The November turbulence, including the odd Nov 20\u201323 data swings, suggests fat tails. The FOMC decision on Dec 9 falls inside the window.\n\n(e) Low outcome: new export restrictions or an AI-capex scare could drop NVDA about 15% while AAPL holds, giving a spread near -15 pp.\n\n(f) High outcome: a sharp semiconductor rebound, for example from a China export easing or strong AI demand news, could lift NVDA about 12% while AAPL is flat or down, giving a spread near +14 pp.\n\n(g) Latest values: NVDA closed at 150.57 on Dec 3, and AAPL closed at about 346 on Dec 3. The Dec 4 close, which sets P\u2080, is unknown, and overnight quotes pointed lower for NVDA. Because the return is measured from the Dec 4 close, the level matters less than the spread. I use a median near 0 and a standard deviation of about 7.5 pp, with slightly fat tails.\n\nPercentile 10: -9.5\nPercentile 20: -6.0\nPercentile 40: -1.9\nPercentile 60: 1.3\nPercentile 80: 5.5\nPercentile 90: 9.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052567,
+    0.054734,
+    0.056901,
+    0.059069,
+    0.061236,
+    0.063403,
+    0.06557,
+    0.067737,
+    0.069904,
+    0.072071,
+    0.074239,
+    0.076406,
+    0.078573,
+    0.08074,
+    0.082907,
+    0.085074,
+    0.087241,
+    0.089409,
+    0.091576,
+    0.093743,
+    0.09591,
+    0.098077,
+    0.100244,
+    0.103196,
+    0.106539,
+    0.109882,
+    0.113226,
+    0.116569,
+    0.119912,
+    0.123256,
+    0.126599,
+    0.129942,
+    0.133286,
+    0.136629,
+    0.139972,
+    0.143316,
+    0.146659,
+    0.150002,
+    0.153346,
+    0.156689,
+    0.160032,
+    0.163376,
+    0.166719,
+    0.170062,
+    0.173406,
+    0.176749,
+    0.180092,
+    0.183436,
+    0.186779,
+    0.190122,
+    0.193466,
+    0.196809,
+    0.200152,
+    0.205252,
+    0.21123,
+    0.217208,
+    0.223186,
+    0.229164,
+    0.235142,
+    0.24112,
+    0.247098,
+    0.253076,
+    0.259054,
+    0.265032,
+    0.27101,
+    0.276988,
+    0.282966,
+    0.288944,
+    0.294922,
+    0.3009,
+    0.306878,
+    0.312856,
+    0.318834,
+    0.324812,
+    0.33079,
+    0.336768,
+    0.342746,
+    0.348724,
+    0.354702,
+    0.36068,
+    0.366658,
+    0.372636,
+    0.378614,
+    0.384592,
+    0.39057,
+    0.396548,
+    0.40302,
+    0.41048,
+    0.41794,
+    0.4254,
+    0.43286,
+    0.44032,
+    0.44778,
+    0.45524,
+    0.4627,
+    0.47016,
+    0.47762,
+    0.48508,
+    0.49254,
+    0.5,
+    0.50746,
+    0.51492,
+    0.52238,
+    0.52984,
+    0.5373,
+    0.54476,
+    0.55222,
+    0.55968,
+    0.56714,
+    0.5746,
+    0.58206,
+    0.58952,
+    0.59698,
+    0.603452,
+    0.60943,
+    0.615408,
+    0.621386,
+    0.627364,
+    0.633342,
+    0.63932,
+    0.645298,
+    0.651276,
+    0.657254,
+    0.663232,
+    0.66921,
+    0.675188,
+    0.681166,
+    0.687144,
+    0.693122,
+    0.6991,
+    0.705078,
+    0.711056,
+    0.717034,
+    0.723012,
+    0.72899,
+    0.734968,
+    0.740946,
+    0.746924,
+    0.752902,
+    0.75888,
+    0.764858,
+    0.770836,
+    0.776814,
+    0.782792,
+    0.78877,
+    0.794748,
+    0.799848,
+    0.803191,
+    0.806534,
+    0.809878,
+    0.813221,
+    0.816564,
+    0.819908,
+    0.823251,
+    0.826594,
+    0.829938,
+    0.833281,
+    0.836624,
+    0.839968,
+    0.843311,
+    0.846654,
+    0.849998,
+    0.853341,
+    0.856684,
+    0.860028,
+    0.863371,
+    0.866714,
+    0.870058,
+    0.873401,
+    0.876744,
+    0.880088,
+    0.883431,
+    0.886774,
+    0.890118,
+    0.893461,
+    0.896804,
+    0.899756,
+    0.901923,
+    0.90409,
+    0.906257,
+    0.908424,
+    0.910591,
+    0.912759,
+    0.914926,
+    0.917093,
+    0.91926,
+    0.921427,
+    0.923594,
+    0.925761,
+    0.927929,
+    0.930096,
+    0.932263,
+    0.93443,
+    0.936597,
+    0.938764,
+    0.940931,
+    0.943099,
+    0.945266,
+    0.947433,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -11.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -7.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -2.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 2.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 7.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 11.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -15.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 15.0,
+    "zero_point": null
+   },
+   "question_id": 47169,
+   "reasoning": "(a) **Time left:** The window runs Dec 7\u201318, 2026, and the outcome will be known at the Dec 18 close, about two weeks from today (Dec 4). The base price P\u2080 is the Dec 4 close, which is not yet known. Movement on Dec 4 does not count toward the measured return.\n\n(b) **If nothing changed:** Flat prices for both stocks give a spread of about 0 pp.\n\n(c) **If the current trend continued:** NVDA has been falling. It dropped about 27% in November and about 3% from Nov 17 to Dec 3, while AAPL fell about 1% over the same span. Extending that relative weakness would give roughly -2 to -4 pp. Short-horizon momentum in single-stock spreads is weak, though, and NVDA has shown sharp snap-backs (+31% on Nov 23).\n\n(d) **Experts and markets:** No source in the research gives a directional view on the two-week spread. Analysts remain broadly constructive on both stocks. The FOMC decision on Dec 9 (with a hike possible) and quad witching on Dec 18 both fall inside the window. No earnings for either company are confirmed in the window. Implied volatility points to a wide spread distribution.\n- NVDA's realized volatility looks high, around 50% or more annualized.\n- AAPL's is around 23\u201325%.\n- With a correlation of about 0.4, the one-sigma two-week spread is roughly 8\u201311 pp.\n\n(e) **Low-outcome scenario:** New chip export restrictions or another AI-capex scare, plus a hawkish Fed hike, hit NVDA hard while AAPL holds up. NVDA falls about 15% against AAPL roughly flat, giving about -15 pp.\n\n(f) **High-outcome scenario:** NVDA rebounds sharply from its oversold November, for example on a China sales approval or strong hyperscaler capex news. NVDA rises 15\u201320% while AAPL drifts, giving about +15 pp.\n\n(g) **Latest prices:** NVDA closed at 150.57 on Dec 3, 2026, with an overnight indication near 146.5. AAPL closed at about 346 on Dec 3, 2026. The question resolves on the return spread rather than a price level, so I centre the forecast near 0 with a wide, fat-tailed spread.\n\nPercentile 10: -11.5\nPercentile 20: -7\nPercentile 40: -2\nPercentile 60: 2\nPercentile 80: 7\nPercentile 90: 11.5",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: NVDA minus AAPL returns, Dec 7\u201318, 2026**\n\n**Current state (latest data I found, through Dec 3, 2026)**\n- **NVDA:** 150.57 at close on December 3, down from 151.72 on December 2. Yahoo's close for Dec 1 was 156.67 with an adjusted close of 156.42, because of a 0.25 dividend with a Dec 2 ex-date. That ex-date is before the window, so it should not affect the Dec 4 base price. The stock's 52-week range is $124.50\u2013$243.37. The NVDA price history on Nvidia's investor page shows a Nov 20 close of 125.53, between neighbors near 146 and 165. That looks like a data anomaly, but I could not verify it.\n- **AAPL:** Investing.com's table lists a Dec 3 close of about 345.96, with a day change of -1.42%. The same page's ticker widget shows 346.04 (-1.40%), so the exact close is slightly uncertain. Late-November closes were about 351\u2013359 (for example, Nov 27 at +0.83% and Nov 30 at 352.11 low/359.44 high range). Apple has been comparatively steady over the past few weeks, while NVDA has been falling.\n- **Recent trend (my arithmetic from the figures above):** NVDA went from about 155 on Nov 17 to about 150.6 on Dec 3 (roughly -3%). AAPL went from about 350 to about 346 over the same span (roughly -1%). Analyst and prediction-market commentary is mixed. One Polymarket-style page cites a 92% chance that NVDA stays above $112 through December, which is a different question from this one.\n\n**Price anchors for resolution**\n- P\u2080 should be the Dec 4, 2026 close, since Dec 4 is the last trading day before the Dec 7 start. That close was not available to me.\n- P\u2081 is the Dec 18, 2026 close. Neither the Dec 4 nor the Dec 18 close is known yet.\n- Yahoo's Adj Close can differ from Close. Any dividend ex-date inside Dec 7\u201318 would affect the adjusted prices. I did not check the ex-dividend dates for either stock in that window, so this remains unverified.\n\n**Scheduled events before the question closes**\n- **FOMC meeting, Dec 8\u20139, 2026.** The Federal Reserve announces its interest rate decision on Wednesday, December 9, 2026 at 2:00 PM Eastern Time. The meeting includes a Summary of Economic Projections. The current target range is 3.75%\u20134.00%. Sources note that the press conference follows at 2:30 p.m. ET with Chair Kevin Warsh. Some coverage discusses a possible hike, and one source says the Fed raised the range by a quarter percentage point on September 16. Rate-sensitive megacaps could react to this, though the direction is not predictable from what I found.\n- **Minutes from the December meeting** are scheduled for December 30, which is after the window.\n- **Nvidia earnings:** I did not find a date. Its most recent quarter appears to have been reported earlier. Nothing in my results confirms an NVDA earnings release inside Dec 7\u201318.\n- **Apple events:** I did not search for Apple product events, dividend dates, or legal/regulatory decisions in this window. I cannot confirm whether any are scheduled.\n\n**Base rate**\n- I did not find a historical base rate for the NVDA\u2013AAPL two-week return spread. Based on general knowledge rather than a source, NVDA has typically been several times more volatile than AAPL, so the spread over two-week windows is usually several percentage points in either direction. Treat this as an unsourced assumption and check it against Yahoo data before relying on it.\n\n**How the question resolves if nothing changes**\n- With no new information, the subquestion resolves to 100 \u00d7 (NVDA P\u2081 \u2212 NVDA P\u2080)/P\u2080 minus 100 \u00d7 (AAPL P\u2081 \u2212 AAPL P\u2080)/P\u2080, using Adj Close for P\u2080 and Close for P\u2081 as described in the criteria. The outcome depends entirely on price moves from the Dec 4 close to the Dec 18 close, which I could not observe. Nothing I found establishes a directional tilt for NVDA relative to AAPL over this window.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Nothing I found shows the Dec 7\u201318 window is already decided. Its base price is the Dec 4 close, which I could not observe.\n\n**1. Base rate (gap not closed)**\nI found no historical count of NVDA\u2013AAPL two-week spreads, so I cannot give counts or years. The closest proxy is volatility, which is my arithmetic. Sources disagree: one puts 1-year volatility at NVDA 50.2%, AAPL 25.1%, while another gives a volatility of 27.18% as of Nov. 27, 2026 for NVDA and 22.71% as of Nov. 01, 2026 for AAPL. Correlation is also contested: a daily correlation of only 0.09 versus a 0.42 correlation. Over the 10 sessions in the window, the one-sigma spread is roughly 5\u201311 pp, depending on which inputs are used. The first rundown's \"several points\" is at the low end.\n\n**2. Primary source (Yahoo)**\nYahoo's NVDA history shows a Dec 3, 2026 close of 150.57, which matches Nvidia's investor page and other sources. The first rundown's \"Nov 20 anomaly\" is real: Investing.com records a -14.01% day on Nov 20 and +31.48% on Nov 23. That resolves the question the first rundown flagged.\nAAPL is inconsistent: one page shows Apple 346.85 (-1.17%), against the first rundown's ~346. I did not retrieve Yahoo's AAPL page.\nPre-window signals suggest Dec 4 may open lower. Yahoo's overnight NVDA quote was 146.55 (-2.67%), and a euro-listed quote was 4.50 percent below the Xetra close. Dec 4 movement sits before the window, so it changes P\u2080 but is not part of the return being measured.\n\n**3. Strongest evidence against the first rundown's implied neutrality**\n- *Against an NVDA-positive spread:* Nvidia shares dropped about 27% in November, the stock's worst drop since April 2022. On Dec 3, the SMH chip fund rose 3.0% while NVDA fell 0.8%. Export-rule risk is also cited: after past export-rule days, the stock's worst fall over the next three months was 30.6%.\n- *Against an AAPL-positive spread:* Analysts remain constructive, with a 12-month target of $239.11, an increase of 58.80%. The Nov 20\u201323 swing shows snap-back potential.\n- *Tail risk:* Across 25 public CEO appearances before Congress since 2010, no hearing-day move was bigger than 4.5% either way. The FOMC decision (Dec 9) is also in the window; I did not re-verify the first rundown's rate details.\n\n**Could not find:** a historical spread base rate, Yahoo's Dec 4 close, the AAPL Yahoo page, and any ex-dividend or earnings dates inside the window.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-04T11:10:34.156858+00:00",
+ "scheduled_resolution_time": "2026-12-18T21:00:00+00:00",
+ "status": "forecast",
+ "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46915"
+}
