@@ -1,0 +1,2651 @@
+{
+ "accessed_at": "2026-12-04T21:01:19.659172+00:00",
+ "close_time": "2026-12-07T04:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.242367,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001185,
+   "in": 4346,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.019658,
+   "in": 3169,
+   "out": 1332,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.031244,
+   "in": 8132,
+   "out": 1498,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.004333,
+   "in": 30436,
+   "out": 2576,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.026807,
+   "in": 40578,
+   "out": 5498,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024299,
+   "in": 26858,
+   "out": 3227,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.133992,
+   "in": 12198,
+   "out": 4260,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000849,
+   "in": 2504,
+   "out": 1198,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-04T17:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-04T21:02:43.070996+00:00",
+ "num_forecasters": 57,
+ "open_time": "2026-11-30T17:00:00+00:00",
+ "post_id": 46008,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": -10.0
+   },
+   {
+    "percentile": 0.05227882424,
+    "value": -9.9
+   },
+   {
+    "percentile": 0.05415764848,
+    "value": -9.8
+   },
+   {
+    "percentile": 0.05603647272000001,
+    "value": -9.7
+   },
+   {
+    "percentile": 0.057915296979999996,
+    "value": -9.6
+   },
+   {
+    "percentile": 0.05979412120000001,
+    "value": -9.5
+   },
+   {
+    "percentile": 0.061672945459999996,
+    "value": -9.4
+   },
+   {
+    "percentile": 0.06355176970000001,
+    "value": -9.3
+   },
+   {
+    "percentile": 0.06543059393999999,
+    "value": -9.2
+   },
+   {
+    "percentile": 0.06730941818,
+    "value": -9.1
+   },
+   {
+    "percentile": 0.06918824244,
+    "value": -9.0
+   },
+   {
+    "percentile": 0.07106706666,
+    "value": -8.9
+   },
+   {
+    "percentile": 0.0729458909,
+    "value": -8.8
+   },
+   {
+    "percentile": 0.07482471516000001,
+    "value": -8.7
+   },
+   {
+    "percentile": 0.07670353938,
+    "value": -8.6
+   },
+   {
+    "percentile": 0.07858236364,
+    "value": -8.5
+   },
+   {
+    "percentile": 0.08046118787999999,
+    "value": -8.4
+   },
+   {
+    "percentile": 0.08234001212,
+    "value": -8.3
+   },
+   {
+    "percentile": 0.08421883636000001,
+    "value": -8.2
+   },
+   {
+    "percentile": 0.08609766062,
+    "value": -8.1
+   },
+   {
+    "percentile": 0.08797648484000001,
+    "value": -8.0
+   },
+   {
+    "percentile": 0.08985530909999999,
+    "value": -7.9
+   },
+   {
+    "percentile": 0.09173413334,
+    "value": -7.8
+   },
+   {
+    "percentile": 0.09386958094,
+    "value": -7.699999999999999
+   },
+   {
+    "percentile": 0.09600502858,
+    "value": -7.6
+   },
+   {
+    "percentile": 0.0981404762,
+    "value": -7.5
+   },
+   {
+    "percentile": 0.10089875498,
+    "value": -7.4
+   },
+   {
+    "percentile": 0.10365703373999999,
+    "value": -7.3
+   },
+   {
+    "percentile": 0.10641531255999999,
+    "value": -7.199999999999999
+   },
+   {
+    "percentile": 0.10917359130000001,
+    "value": -7.1
+   },
+   {
+    "percentile": 0.11193187010000001,
+    "value": -7.0
+   },
+   {
+    "percentile": 0.11515121555999999,
+    "value": -6.9
+   },
+   {
+    "percentile": 0.11837056100000001,
+    "value": -6.8
+   },
+   {
+    "percentile": 0.12158990644,
+    "value": -6.699999999999999
+   },
+   {
+    "percentile": 0.12480925188,
+    "value": -6.6
+   },
+   {
+    "percentile": 0.12802859734,
+    "value": -6.5
+   },
+   {
+    "percentile": 0.13124794280000002,
+    "value": -6.4
+   },
+   {
+    "percentile": 0.13446728822000004,
+    "value": -6.3
+   },
+   {
+    "percentile": 0.1376866337,
+    "value": -6.2
+   },
+   {
+    "percentile": 0.14150510956,
+    "value": -6.1
+   },
+   {
+    "percentile": 0.14532358543999999,
+    "value": -6.0
+   },
+   {
+    "percentile": 0.14914206130000002,
+    "value": -5.9
+   },
+   {
+    "percentile": 0.15296053721999997,
+    "value": -5.8
+   },
+   {
+    "percentile": 0.1567790131,
+    "value": -5.7
+   },
+   {
+    "percentile": 0.16059748895999998,
+    "value": -5.6
+   },
+   {
+    "percentile": 0.16441596486,
+    "value": -5.5
+   },
+   {
+    "percentile": 0.16823444074,
+    "value": -5.3999999999999995
+   },
+   {
+    "percentile": 0.17205291662,
+    "value": -5.300000000000001
+   },
+   {
+    "percentile": 0.1758713925,
+    "value": -5.2
+   },
+   {
+    "percentile": 0.17968986837999998,
+    "value": -5.1
+   },
+   {
+    "percentile": 0.18350834428,
+    "value": -5.0
+   },
+   {
+    "percentile": 0.18781868161999998,
+    "value": -4.9
+   },
+   {
+    "percentile": 0.19212901897999998,
+    "value": -4.8
+   },
+   {
+    "percentile": 0.19702483782,
+    "value": -4.699999999999999
+   },
+   {
+    "percentile": 0.20192065665999998,
+    "value": -4.6
+   },
+   {
+    "percentile": 0.20745242952000004,
+    "value": -4.5
+   },
+   {
+    "percentile": 0.21355656098,
+    "value": -4.3999999999999995
+   },
+   {
+    "percentile": 0.21966069245999997,
+    "value": -4.300000000000001
+   },
+   {
+    "percentile": 0.22576482396,
+    "value": -4.2
+   },
+   {
+    "percentile": 0.23186895544000002,
+    "value": -4.1000000000000005
+   },
+   {
+    "percentile": 0.2379730869,
+    "value": -4.0
+   },
+   {
+    "percentile": 0.24407721840000002,
+    "value": -3.9000000000000004
+   },
+   {
+    "percentile": 0.25073364802,
+    "value": -3.8
+   },
+   {
+    "percentile": 0.2573900776,
+    "value": -3.7
+   },
+   {
+    "percentile": 0.26404650724,
+    "value": -3.5999999999999996
+   },
+   {
+    "percentile": 0.27070293683999996,
+    "value": -3.5
+   },
+   {
+    "percentile": 0.27735936646000003,
+    "value": -3.3999999999999995
+   },
+   {
+    "percentile": 0.28401579608,
+    "value": -3.3
+   },
+   {
+    "percentile": 0.2906722257,
+    "value": -3.1999999999999993
+   },
+   {
+    "percentile": 0.29732865532,
+    "value": -3.1000000000000005
+   },
+   {
+    "percentile": 0.30398508496,
+    "value": -3.0
+   },
+   {
+    "percentile": 0.31064151456,
+    "value": -2.9000000000000004
+   },
+   {
+    "percentile": 0.31729794416,
+    "value": -2.8000000000000007
+   },
+   {
+    "percentile": 0.32395437380000003,
+    "value": -2.7
+   },
+   {
+    "percentile": 0.33061080340000004,
+    "value": -2.5999999999999996
+   },
+   {
+    "percentile": 0.33726723302,
+    "value": -2.5
+   },
+   {
+    "percentile": 0.34392366265999996,
+    "value": -2.4000000000000004
+   },
+   {
+    "percentile": 0.35058009226000003,
+    "value": -2.3
+   },
+   {
+    "percentile": 0.35723652188,
+    "value": -2.1999999999999993
+   },
+   {
+    "percentile": 0.36389295148,
+    "value": -2.0999999999999996
+   },
+   {
+    "percentile": 0.37054938109999996,
+    "value": -2.0
+   },
+   {
+    "percentile": 0.3772058107,
+    "value": -1.8999999999999986
+   },
+   {
+    "percentile": 0.38386224034,
+    "value": -1.8000000000000007
+   },
+   {
+    "percentile": 0.39084800328,
+    "value": -1.700000000000001
+   },
+   {
+    "percentile": 0.39821699048000003,
+    "value": -1.5999999999999996
+   },
+   {
+    "percentile": 0.40601625608,
+    "value": -1.5
+   },
+   {
+    "percentile": 0.41381552167999996,
+    "value": -1.4000000000000004
+   },
+   {
+    "percentile": 0.4216147873200001,
+    "value": -1.3000000000000007
+   },
+   {
+    "percentile": 0.4294140529,
+    "value": -1.1999999999999993
+   },
+   {
+    "percentile": 0.43721331852,
+    "value": -1.0999999999999996
+   },
+   {
+    "percentile": 0.44579671112,
+    "value": -1.0
+   },
+   {
+    "percentile": 0.4543801037,
+    "value": -0.9000000000000004
+   },
+   {
+    "percentile": 0.4629634962800001,
+    "value": -0.7999999999999989
+   },
+   {
+    "percentile": 0.47154688889999996,
+    "value": -0.6999999999999993
+   },
+   {
+    "percentile": 0.48013028148,
+    "value": -0.6000000000000014
+   },
+   {
+    "percentile": 0.4887136740800001,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.49729706666,
+    "value": -0.40000000000000036
+   },
+   {
+    "percentile": 0.5058804592399999,
+    "value": -0.3000000000000007
+   },
+   {
+    "percentile": 0.5144638518600001,
+    "value": -0.1999999999999993
+   },
+   {
+    "percentile": 0.5230472444600001,
+    "value": -0.09999999999999964
+   },
+   {
+    "percentile": 0.5316306370399999,
+    "value": 0.0
+   },
+   {
+    "percentile": 0.5402140296200001,
+    "value": 0.09999999999999964
+   },
+   {
+    "percentile": 0.54879742222,
+    "value": 0.1999999999999993
+   },
+   {
+    "percentile": 0.55738081482,
+    "value": 0.3000000000000007
+   },
+   {
+    "percentile": 0.5659642074200001,
+    "value": 0.40000000000000036
+   },
+   {
+    "percentile": 0.5745476,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.58313099258,
+    "value": 0.6000000000000014
+   },
+   {
+    "percentile": 0.5913850518599999,
+    "value": 0.7000000000000011
+   },
+   {
+    "percentile": 0.59890725924,
+    "value": 0.8000000000000007
+   },
+   {
+    "percentile": 0.60575433334,
+    "value": 0.9000000000000004
+   },
+   {
+    "percentile": 0.6126014074199999,
+    "value": 1.0
+   },
+   {
+    "percentile": 0.6194484814800001,
+    "value": 1.1000000000000014
+   },
+   {
+    "percentile": 0.62610669056,
+    "value": 1.200000000000001
+   },
+   {
+    "percentile": 0.6327648996399999,
+    "value": 1.299999999999999
+   },
+   {
+    "percentile": 0.6394231087,
+    "value": 1.3999999999999986
+   },
+   {
+    "percentile": 0.6460813178,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.65273952688,
+    "value": 1.5999999999999996
+   },
+   {
+    "percentile": 0.6593977359600001,
+    "value": 1.6999999999999993
+   },
+   {
+    "percentile": 0.66605594504,
+    "value": 1.799999999999999
+   },
+   {
+    "percentile": 0.67271415412,
+    "value": 1.8999999999999986
+   },
+   {
+    "percentile": 0.67937236318,
+    "value": 2.0
+   },
+   {
+    "percentile": 0.6860305723,
+    "value": 2.0999999999999996
+   },
+   {
+    "percentile": 0.69268878136,
+    "value": 2.1999999999999993
+   },
+   {
+    "percentile": 0.69934699044,
+    "value": 2.3000000000000007
+   },
+   {
+    "percentile": 0.7060051995200001,
+    "value": 2.4000000000000004
+   },
+   {
+    "percentile": 0.7126634086,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.71932161768,
+    "value": 2.5999999999999996
+   },
+   {
+    "percentile": 0.72597982678,
+    "value": 2.6999999999999993
+   },
+   {
+    "percentile": 0.7326380358400001,
+    "value": 2.8000000000000007
+   },
+   {
+    "percentile": 0.73929624492,
+    "value": 2.9000000000000004
+   },
+   {
+    "percentile": 0.745954454,
+    "value": 3.0
+   },
+   {
+    "percentile": 0.7526126630800001,
+    "value": 3.1000000000000014
+   },
+   {
+    "percentile": 0.7592708721600001,
+    "value": 3.200000000000001
+   },
+   {
+    "percentile": 0.76592908126,
+    "value": 3.3000000000000007
+   },
+   {
+    "percentile": 0.7725872903200001,
+    "value": 3.4000000000000004
+   },
+   {
+    "percentile": 0.77864092614,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.78469456194,
+    "value": 3.6000000000000014
+   },
+   {
+    "percentile": 0.7902541977599999,
+    "value": 3.700000000000001
+   },
+   {
+    "percentile": 0.79581383356,
+    "value": 3.799999999999999
+   },
+   {
+    "percentile": 0.8008465360599999,
+    "value": 3.8999999999999986
+   },
+   {
+    "percentile": 0.80587923852,
+    "value": 4.0
+   },
+   {
+    "percentile": 0.81038265528,
+    "value": 4.1
+   },
+   {
+    "percentile": 0.81488607206,
+    "value": 4.199999999999999
+   },
+   {
+    "percentile": 0.8188203644,
+    "value": 4.299999999999999
+   },
+   {
+    "percentile": 0.8227546567199999,
+    "value": 4.399999999999999
+   },
+   {
+    "percentile": 0.82668894906,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.83062324142,
+    "value": 4.6
+   },
+   {
+    "percentile": 0.83455753374,
+    "value": 4.699999999999999
+   },
+   {
+    "percentile": 0.83849182608,
+    "value": 4.800000000000001
+   },
+   {
+    "percentile": 0.84242611844,
+    "value": 4.9
+   },
+   {
+    "percentile": 0.8463604107599998,
+    "value": 5.0
+   },
+   {
+    "percentile": 0.85029470312,
+    "value": 5.1
+   },
+   {
+    "percentile": 0.85422899544,
+    "value": 5.199999999999999
+   },
+   {
+    "percentile": 0.8581632877800001,
+    "value": 5.300000000000001
+   },
+   {
+    "percentile": 0.86209758012,
+    "value": 5.4
+   },
+   {
+    "percentile": 0.86603187248,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.8699661647999999,
+    "value": 5.600000000000001
+   },
+   {
+    "percentile": 0.8739004571399999,
+    "value": 5.700000000000001
+   },
+   {
+    "percentile": 0.8772053865,
+    "value": 5.800000000000001
+   },
+   {
+    "percentile": 0.88051031582,
+    "value": 5.9
+   },
+   {
+    "percentile": 0.8838152451799999,
+    "value": 6.0
+   },
+   {
+    "percentile": 0.88654384118,
+    "value": 6.100000000000001
+   },
+   {
+    "percentile": 0.8892724372,
+    "value": 6.200000000000003
+   },
+   {
+    "percentile": 0.8920010332399999,
+    "value": 6.299999999999997
+   },
+   {
+    "percentile": 0.89420625626,
+    "value": 6.399999999999999
+   },
+   {
+    "percentile": 0.89641147932,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.89861670234,
+    "value": 6.599999999999998
+   },
+   {
+    "percentile": 0.9008219253799998,
+    "value": 6.699999999999999
+   },
+   {
+    "percentile": 0.90302714842,
+    "value": 6.800000000000001
+   },
+   {
+    "percentile": 0.90483540718,
+    "value": 6.899999999999999
+   },
+   {
+    "percentile": 0.9066436659199999,
+    "value": 7.0
+   },
+   {
+    "percentile": 0.9080755437400001,
+    "value": 7.100000000000001
+   },
+   {
+    "percentile": 0.9095074215200001,
+    "value": 7.199999999999999
+   },
+   {
+    "percentile": 0.9109392993400001,
+    "value": 7.300000000000001
+   },
+   {
+    "percentile": 0.91237117716,
+    "value": 7.399999999999999
+   },
+   {
+    "percentile": 0.91380305494,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.91523493276,
+    "value": 7.600000000000001
+   },
+   {
+    "percentile": 0.91666681056,
+    "value": 7.699999999999999
+   },
+   {
+    "percentile": 0.91809868834,
+    "value": 7.800000000000001
+   },
+   {
+    "percentile": 0.91953056616,
+    "value": 7.899999999999999
+   },
+   {
+    "percentile": 0.92096244396,
+    "value": 8.0
+   },
+   {
+    "percentile": 0.92239432174,
+    "value": 8.100000000000001
+   },
+   {
+    "percentile": 0.92382619956,
+    "value": 8.2
+   },
+   {
+    "percentile": 0.92525807736,
+    "value": 8.3
+   },
+   {
+    "percentile": 0.92668995516,
+    "value": 8.400000000000002
+   },
+   {
+    "percentile": 0.92812183298,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.9295537107799999,
+    "value": 8.600000000000001
+   },
+   {
+    "percentile": 0.9309855885600001,
+    "value": 8.700000000000003
+   },
+   {
+    "percentile": 0.9324174663800001,
+    "value": 8.799999999999997
+   },
+   {
+    "percentile": 0.9338493441800001,
+    "value": 8.899999999999999
+   },
+   {
+    "percentile": 0.9352812219600001,
+    "value": 9.0
+   },
+   {
+    "percentile": 0.9367130997800001,
+    "value": 9.099999999999998
+   },
+   {
+    "percentile": 0.93814497758,
+    "value": 9.2
+   },
+   {
+    "percentile": 0.93957685538,
+    "value": 9.3
+   },
+   {
+    "percentile": 0.94100873318,
+    "value": 9.399999999999999
+   },
+   {
+    "percentile": 0.942440611,
+    "value": 9.5
+   },
+   {
+    "percentile": 0.9438724888,
+    "value": 9.600000000000001
+   },
+   {
+    "percentile": 0.9453043666,
+    "value": 9.7
+   },
+   {
+    "percentile": 0.9467362444,
+    "value": 9.8
+   },
+   {
+    "percentile": 0.9481681222,
+    "value": 9.899999999999999
+   },
+   {
+    "percentile": 0.9496,
+    "value": 10.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -10.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 10.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.052701,
+  0.054608,
+  0.056514,
+  0.05842,
+  0.060327,
+  0.062233,
+  0.064139,
+  0.066045,
+  0.067952,
+  0.069858,
+  0.071764,
+  0.073671,
+  0.075577,
+  0.077483,
+  0.079389,
+  0.081296,
+  0.083202,
+  0.085108,
+  0.087014,
+  0.088921,
+  0.090827,
+  0.092733,
+  0.094893,
+  0.097053,
+  0.099213,
+  0.101988,
+  0.104763,
+  0.107538,
+  0.110314,
+  0.113089,
+  0.116319,
+  0.11955,
+  0.122781,
+  0.126012,
+  0.129242,
+  0.132473,
+  0.135704,
+  0.138934,
+  0.142757,
+  0.14658,
+  0.150402,
+  0.154225,
+  0.158048,
+  0.16187,
+  0.165693,
+  0.169516,
+  0.173338,
+  0.177161,
+  0.180984,
+  0.184806,
+  0.189115,
+  0.193423,
+  0.198311,
+  0.203198,
+  0.208713,
+  0.214794,
+  0.220875,
+  0.226956,
+  0.233037,
+  0.239117,
+  0.245198,
+  0.251825,
+  0.258451,
+  0.265078,
+  0.271705,
+  0.278331,
+  0.284958,
+  0.291584,
+  0.298211,
+  0.304837,
+  0.311464,
+  0.31809,
+  0.324717,
+  0.331343,
+  0.33797,
+  0.344597,
+  0.351223,
+  0.35785,
+  0.364476,
+  0.371103,
+  0.377729,
+  0.384356,
+  0.391308,
+  0.398638,
+  0.406394,
+  0.41415,
+  0.421905,
+  0.429661,
+  0.437417,
+  0.445947,
+  0.454478,
+  0.463008,
+  0.471538,
+  0.480069,
+  0.488599,
+  0.49713,
+  0.50566,
+  0.51419,
+  0.522721,
+  0.531251,
+  0.539781,
+  0.548312,
+  0.556842,
+  0.565373,
+  0.573903,
+  0.582433,
+  0.590638,
+  0.59812,
+  0.604935,
+  0.61175,
+  0.618565,
+  0.625193,
+  0.631822,
+  0.63845,
+  0.645078,
+  0.651707,
+  0.658335,
+  0.664963,
+  0.671592,
+  0.67822,
+  0.684848,
+  0.691477,
+  0.698105,
+  0.704733,
+  0.711361,
+  0.71799,
+  0.724618,
+  0.731246,
+  0.737875,
+  0.744503,
+  0.751131,
+  0.75776,
+  0.764388,
+  0.771016,
+  0.777047,
+  0.783078,
+  0.788621,
+  0.794164,
+  0.799186,
+  0.804209,
+  0.808708,
+  0.813207,
+  0.817145,
+  0.821082,
+  0.825019,
+  0.828956,
+  0.832893,
+  0.83683,
+  0.840767,
+  0.844704,
+  0.848641,
+  0.852578,
+  0.856515,
+  0.860452,
+  0.864389,
+  0.868327,
+  0.872264,
+  0.875579,
+  0.878894,
+  0.882209,
+  0.884955,
+  0.887701,
+  0.890447,
+  0.892676,
+  0.894905,
+  0.897133,
+  0.899362,
+  0.901591,
+  0.903427,
+  0.905264,
+  0.906729,
+  0.908193,
+  0.909658,
+  0.911123,
+  0.912587,
+  0.914052,
+  0.915517,
+  0.916982,
+  0.918446,
+  0.919911,
+  0.921376,
+  0.92284,
+  0.924305,
+  0.92577,
+  0.927234,
+  0.928699,
+  0.930164,
+  0.931628,
+  0.933093,
+  0.934558,
+  0.936023,
+  0.937487,
+  0.938952,
+  0.940417,
+  0.941881,
+  0.943346,
+  0.944811,
+  0.946275,
+  0.94774,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 46210,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.052097,
+    0.053793,
+    0.05549,
+    0.057187,
+    0.058883,
+    0.06058,
+    0.062277,
+    0.063973,
+    0.06567,
+    0.067367,
+    0.069063,
+    0.07076,
+    0.072457,
+    0.074153,
+    0.07585,
+    0.077547,
+    0.079243,
+    0.08094,
+    0.082637,
+    0.084333,
+    0.08603,
+    0.087727,
+    0.089423,
+    0.09112,
+    0.092817,
+    0.094513,
+    0.09621,
+    0.097907,
+    0.099603,
+    0.1013,
+    0.105302,
+    0.109304,
+    0.113306,
+    0.117308,
+    0.12131,
+    0.125312,
+    0.129314,
+    0.133316,
+    0.137318,
+    0.14132,
+    0.145322,
+    0.149324,
+    0.153326,
+    0.157328,
+    0.16133,
+    0.165332,
+    0.169334,
+    0.173336,
+    0.177338,
+    0.18134,
+    0.185342,
+    0.189344,
+    0.193346,
+    0.197348,
+    0.20135,
+    0.208214,
+    0.215078,
+    0.221941,
+    0.228805,
+    0.235669,
+    0.242533,
+    0.249397,
+    0.25626,
+    0.263124,
+    0.269988,
+    0.276852,
+    0.283716,
+    0.290579,
+    0.297443,
+    0.304307,
+    0.311171,
+    0.318034,
+    0.324898,
+    0.331762,
+    0.338626,
+    0.34549,
+    0.352353,
+    0.359217,
+    0.366081,
+    0.372945,
+    0.379809,
+    0.386672,
+    0.393536,
+    0.4004,
+    0.408683,
+    0.416967,
+    0.42525,
+    0.433533,
+    0.441817,
+    0.4501,
+    0.458383,
+    0.466667,
+    0.47495,
+    0.483233,
+    0.491517,
+    0.4998,
+    0.508083,
+    0.516367,
+    0.52465,
+    0.532933,
+    0.541217,
+    0.5495,
+    0.557783,
+    0.566067,
+    0.57435,
+    0.582633,
+    0.590917,
+    0.5992,
+    0.605837,
+    0.612473,
+    0.61911,
+    0.625747,
+    0.632383,
+    0.63902,
+    0.645657,
+    0.652293,
+    0.65893,
+    0.665567,
+    0.672203,
+    0.67884,
+    0.685477,
+    0.692113,
+    0.69875,
+    0.705387,
+    0.712023,
+    0.71866,
+    0.725297,
+    0.731933,
+    0.73857,
+    0.745207,
+    0.751843,
+    0.75848,
+    0.765117,
+    0.771753,
+    0.77839,
+    0.785027,
+    0.791663,
+    0.7983,
+    0.802302,
+    0.806304,
+    0.810306,
+    0.814308,
+    0.81831,
+    0.822312,
+    0.826314,
+    0.830316,
+    0.834318,
+    0.83832,
+    0.842322,
+    0.846324,
+    0.850326,
+    0.854328,
+    0.85833,
+    0.862332,
+    0.866334,
+    0.870336,
+    0.874338,
+    0.87834,
+    0.882342,
+    0.886344,
+    0.890346,
+    0.894348,
+    0.89835,
+    0.899735,
+    0.90112,
+    0.902505,
+    0.903891,
+    0.905276,
+    0.906661,
+    0.908046,
+    0.909431,
+    0.910816,
+    0.912201,
+    0.913586,
+    0.914972,
+    0.916357,
+    0.917742,
+    0.919127,
+    0.920512,
+    0.921897,
+    0.923282,
+    0.924668,
+    0.926053,
+    0.927438,
+    0.928823,
+    0.930208,
+    0.931593,
+    0.932978,
+    0.934364,
+    0.935749,
+    0.937134,
+    0.938519,
+    0.939904,
+    0.941289,
+    0.942674,
+    0.944059,
+    0.945445,
+    0.94683,
+    0.948215,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -7.0
+     },
+     {
+      "percentile": 0.2,
+      "value": -4.5
+     },
+     {
+      "percentile": 0.4,
+      "value": -1.6
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.8
+     },
+     {
+      "percentile": 0.8,
+      "value": 3.8
+     },
+     {
+      "percentile": 0.9,
+      "value": 6.3
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.0,
+    "zero_point": null
+   },
+   "question_id": 46210,
+   "reasoning": "(a) The window runs Dec 7 to Dec 18, 2026. The outcome is known after the Dec 18 close, about 14 days from today (Dec 4).\n\n(b) If nothing changed, the spread would be about 0. The exceptions are roll artifacts. Yahoo's ES=F may switch to the March contract before Dec 18, which would add roughly +1% to the ES return and push the spread down by about 1 pp. A gold roll effect is unknown.\n\n(c) If the current trend continued, gold has been volatile and is down for the year, so there is no clear direction. The trend gives no useful lean.\n\n(d) I found no expert or market forecasts for the spread. Gold's daily volatility is about 1.5\u20132.6% in this regime, so its two-week volatility is roughly 5\u20137%. ES's two-week volatility is about 2\u20133%. The two are weakly correlated. The spread's standard deviation is therefore about 6%.\n\n(e) Low outcome: a hawkish Fed hike on Dec 9 and a hot CPI print on Dec 10 send the dollar and yields higher and gold down 6\u20138%. Equities rally, or the ES roll adds about 1 pp to ES, giving a spread near -8 to -10 pp.\n\n(f) High outcome: weak payrolls (-6K) and stagflation fears, or a geopolitical shock, trigger a risk-off move. Gold rallies 6\u20138% while equities fall 3%, giving a spread of +8 to +10 pp.\n\n(g) The most recent values are intraday figures from Dec 4. Gold was about $3,689\u20133,764 and the March ES contract was about 7,373.75. Neither is a confirmed settlement. The baseline is uncertain, so I center the forecast near 0, shifted slightly negative (about -0.3) for the possible ES roll artifact. I widen the interval to reflect gold's high volatility.\n\nPercentile 10: -7.0\nPercentile 20: -4.5\nPercentile 40: -1.6\nPercentile 60: 0.8\nPercentile 80: 3.8\nPercentile 90: 6.3",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052426,
+    0.054452,
+    0.056478,
+    0.058504,
+    0.06053,
+    0.062556,
+    0.064582,
+    0.066608,
+    0.068634,
+    0.07066,
+    0.072686,
+    0.074712,
+    0.076738,
+    0.078764,
+    0.08079,
+    0.082816,
+    0.084842,
+    0.086868,
+    0.088894,
+    0.09092,
+    0.092946,
+    0.094972,
+    0.096998,
+    0.099024,
+    0.10105,
+    0.104507,
+    0.107964,
+    0.111421,
+    0.114878,
+    0.118334,
+    0.121791,
+    0.125248,
+    0.128705,
+    0.132162,
+    0.135619,
+    0.139076,
+    0.142533,
+    0.14599,
+    0.149447,
+    0.152903,
+    0.15636,
+    0.159817,
+    0.163274,
+    0.166731,
+    0.170188,
+    0.173645,
+    0.177102,
+    0.180559,
+    0.184016,
+    0.187472,
+    0.190929,
+    0.194386,
+    0.197843,
+    0.2013,
+    0.207937,
+    0.214573,
+    0.22121,
+    0.227847,
+    0.234483,
+    0.24112,
+    0.247757,
+    0.254393,
+    0.26103,
+    0.267667,
+    0.274303,
+    0.28094,
+    0.287577,
+    0.294213,
+    0.30085,
+    0.307487,
+    0.314123,
+    0.32076,
+    0.327397,
+    0.334033,
+    0.34067,
+    0.347307,
+    0.353943,
+    0.36058,
+    0.367217,
+    0.373853,
+    0.38049,
+    0.387127,
+    0.393763,
+    0.4004,
+    0.407769,
+    0.415137,
+    0.422506,
+    0.429874,
+    0.437243,
+    0.444611,
+    0.45198,
+    0.459348,
+    0.466717,
+    0.474085,
+    0.481454,
+    0.488822,
+    0.496191,
+    0.503559,
+    0.510928,
+    0.518296,
+    0.525665,
+    0.533033,
+    0.540402,
+    0.54777,
+    0.555139,
+    0.562507,
+    0.569876,
+    0.577244,
+    0.584613,
+    0.591981,
+    0.59935,
+    0.605774,
+    0.612198,
+    0.618623,
+    0.625047,
+    0.631471,
+    0.637895,
+    0.644319,
+    0.650744,
+    0.657168,
+    0.663592,
+    0.670016,
+    0.67644,
+    0.682865,
+    0.689289,
+    0.695713,
+    0.702137,
+    0.708561,
+    0.714985,
+    0.72141,
+    0.727834,
+    0.734258,
+    0.740682,
+    0.747106,
+    0.753531,
+    0.759955,
+    0.766379,
+    0.772803,
+    0.779227,
+    0.785652,
+    0.792076,
+    0.7985,
+    0.802079,
+    0.805657,
+    0.809236,
+    0.812814,
+    0.816393,
+    0.819971,
+    0.82355,
+    0.827129,
+    0.830707,
+    0.834286,
+    0.837864,
+    0.841443,
+    0.845021,
+    0.8486,
+    0.852179,
+    0.855757,
+    0.859336,
+    0.862914,
+    0.866493,
+    0.870071,
+    0.87365,
+    0.877229,
+    0.880807,
+    0.884386,
+    0.887964,
+    0.891543,
+    0.895121,
+    0.8987,
+    0.900397,
+    0.902093,
+    0.90379,
+    0.905487,
+    0.907183,
+    0.90888,
+    0.910577,
+    0.912273,
+    0.91397,
+    0.915667,
+    0.917363,
+    0.91906,
+    0.920757,
+    0.922453,
+    0.92415,
+    0.925847,
+    0.927543,
+    0.92924,
+    0.930937,
+    0.932633,
+    0.93433,
+    0.936027,
+    0.937723,
+    0.93942,
+    0.941117,
+    0.942813,
+    0.94451,
+    0.946207,
+    0.947903,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -7.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -4.6
+     },
+     {
+      "percentile": 0.4,
+      "value": -1.6
+     },
+     {
+      "percentile": 0.6,
+      "value": 1.1
+     },
+     {
+      "percentile": 0.8,
+      "value": 4.2
+     },
+     {
+      "percentile": 0.9,
+      "value": 7.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.0,
+    "zero_point": null
+   },
+   "question_id": 46210,
+   "reasoning": "(a) The outcome is known on Dec 18, 2026, 14 days from today (Dec 4).\n\n(b) If nothing changed, the spread would be near zero. The main nonzero effect would come from roll artifacts in Yahoo's continuous series. ES rolling to March would add roughly 1% to the ES return, which pushes GC minus ES down by about 1 pp. A gold roll from December to February would add a small contango, perhaps 0.5\u20131%, which pushes the spread up. The two effects partly offset.\n\n(c) If the current trend continued, there is no clear direction. Gold is down for the year (about -16.6% YTD) but very volatile. Weekly direction is close to a coin flip.\n\n(d) Markets expect a Fed hike on Dec 9 at about 91\u201395% odds, so it is largely priced in. No expert consensus exists on the two-week spread.\n\n(e) Low scenario: the Fed turns hawkish, the dollar and real yields jump, and gold falls 6\u20138% while equities rally, or Yahoo's ES rolls early. The spread could reach -8 to -10.\n\n(f) High scenario: weak payrolls (-6K) feed a growth scare, equities sell off 4\u20135%, and gold rallies as a safe haven, or inflation surprises push gold up sharply. The spread could reach +8 to +10.\n\n(g) The most recent values are from Dec 3\u20134 and are intraday only. COMEX gold settled at $3,743.80 on Dec 3, and Dec 4 intraday readings ran from about $3,689 to $3,764. The ES March contract was near 7,373.75 on Dec 4. Neither Dec 4 close is confirmed, so I widen the interval.\n\nGold's daily volatility is about 2%, so two-week volatility is roughly 6\u20137%. ES two-week volatility is about 2.5\u20133%. The gold-minus-ES correlation is near zero, so the spread's standard deviation is about 6.5\u20137 pp. Gold's volatility looks extremely elevated, with 2.5\u20133% daily moves. I use a standard deviation of about 5.5 pp with a slightly fat-tailed shape, centred near -0.2 given the roll effects.\n\nPercentile 10: -7.5\nPercentile 20: -4.6\nPercentile 40: -1.6\nPercentile 60: 1.1\nPercentile 80: 4.2\nPercentile 90: 7.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051785,
+    0.05317,
+    0.054555,
+    0.055941,
+    0.057326,
+    0.058711,
+    0.060096,
+    0.061481,
+    0.062866,
+    0.064251,
+    0.065636,
+    0.067022,
+    0.068407,
+    0.069792,
+    0.071177,
+    0.072562,
+    0.073947,
+    0.075332,
+    0.076718,
+    0.078103,
+    0.079488,
+    0.080873,
+    0.082258,
+    0.083643,
+    0.085028,
+    0.086414,
+    0.087799,
+    0.089184,
+    0.090569,
+    0.091954,
+    0.093339,
+    0.094724,
+    0.096109,
+    0.097495,
+    0.09888,
+    0.100265,
+    0.10165,
+    0.105996,
+    0.110341,
+    0.114687,
+    0.119033,
+    0.123378,
+    0.127724,
+    0.13207,
+    0.136415,
+    0.140761,
+    0.145107,
+    0.149452,
+    0.153798,
+    0.158143,
+    0.162489,
+    0.166835,
+    0.17118,
+    0.175526,
+    0.179872,
+    0.184217,
+    0.188563,
+    0.192909,
+    0.197254,
+    0.2016,
+    0.20925,
+    0.2169,
+    0.22455,
+    0.2322,
+    0.23985,
+    0.2475,
+    0.25515,
+    0.2628,
+    0.27045,
+    0.2781,
+    0.28575,
+    0.2934,
+    0.30105,
+    0.3087,
+    0.31635,
+    0.324,
+    0.33165,
+    0.3393,
+    0.34695,
+    0.3546,
+    0.36225,
+    0.3699,
+    0.37755,
+    0.3852,
+    0.39285,
+    0.4005,
+    0.41043,
+    0.42036,
+    0.43029,
+    0.44022,
+    0.45015,
+    0.46008,
+    0.47001,
+    0.47994,
+    0.48987,
+    0.4998,
+    0.50973,
+    0.51966,
+    0.52959,
+    0.53952,
+    0.54945,
+    0.55938,
+    0.56931,
+    0.57924,
+    0.58917,
+    0.5991,
+    0.607054,
+    0.615008,
+    0.622962,
+    0.630916,
+    0.63887,
+    0.646824,
+    0.654778,
+    0.662732,
+    0.670686,
+    0.67864,
+    0.686594,
+    0.694548,
+    0.702502,
+    0.710456,
+    0.71841,
+    0.726364,
+    0.734318,
+    0.742272,
+    0.750226,
+    0.75818,
+    0.766134,
+    0.774088,
+    0.782042,
+    0.789996,
+    0.79795,
+    0.8032,
+    0.80845,
+    0.8137,
+    0.81895,
+    0.8242,
+    0.82945,
+    0.8347,
+    0.83995,
+    0.8452,
+    0.85045,
+    0.8557,
+    0.86095,
+    0.8662,
+    0.87145,
+    0.8767,
+    0.88195,
+    0.8872,
+    0.89245,
+    0.8977,
+    0.898738,
+    0.899776,
+    0.900814,
+    0.901852,
+    0.90289,
+    0.903928,
+    0.904966,
+    0.906004,
+    0.907042,
+    0.90808,
+    0.909118,
+    0.910156,
+    0.911194,
+    0.912232,
+    0.91327,
+    0.914308,
+    0.915346,
+    0.916384,
+    0.917422,
+    0.91846,
+    0.919498,
+    0.920536,
+    0.921574,
+    0.922612,
+    0.92365,
+    0.924688,
+    0.925726,
+    0.926764,
+    0.927802,
+    0.92884,
+    0.929878,
+    0.930916,
+    0.931954,
+    0.932992,
+    0.93403,
+    0.935068,
+    0.936106,
+    0.937144,
+    0.938182,
+    0.93922,
+    0.940258,
+    0.941296,
+    0.942334,
+    0.943372,
+    0.94441,
+    0.945448,
+    0.946486,
+    0.947524,
+    0.948562,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -6.3
+     },
+     {
+      "percentile": 0.2,
+      "value": -4.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -1.4
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.6
+     },
+     {
+      "percentile": 0.8,
+      "value": 3.1
+     },
+     {
+      "percentile": 0.9,
+      "value": 5.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.0,
+    "zero_point": null
+   },
+   "question_id": 46210,
+   "reasoning": "(a) Time left: about 2 weeks. P\u2081 is the Dec 18 close, and the period starts after the Dec 4 close.\n\n(b) Nothing changes: the spread is near zero. Roll artifacts could shift it. If Yahoo's ES=F switches from December to March by Dec 18, ES gains about 1%, which lowers GC minus ES. A gold Feb-vs-Dec roll effect would partly offset that.\n\n(c) Current trend: there is no stable trend to extrapolate. Gold swung up over 3% on Dec 3 and down about 2.9% on Dec 4, and it is down sharply for the year. ES is weak after a payrolls miss (-6K versus +90K expected). A continued gold downtrend would give a mildly negative spread, but the recent whipsaw gives no reliable direction.\n\n(d) Experts and markets: the CME FedWatch tool shows about 91\u201395% odds of a 25 bp hike on Dec 9. There is no forecast of relative performance. Gold's two-week volatility is roughly 4\u20135% and ES's roughly 2\u20132.5%. With low correlation, the spread has a standard deviation of about 4.5\u20135pp, so the median should sit near zero.\n\n(e) Low scenario: a hawkish Fed and strong CPI lift the dollar and real yields, and gold falls 6\u20138%. Equities rally, or the ES roll adds another 1%.\n\n(f) High scenario: a risk-off shock or a dovish surprise sends gold up 6\u20138% while equities fall 3\u20135%. This could happen after the weak jobs data feeds through to growth fears.\n\n(g) Latest values: spot gold was about $3,689 on Dec 4, with the Feb COMEX contract around $3,712. The March ES was about 7,373.75 on Dec 4. These are intraday snapshots, not confirmed closes, so I am centering on a spread of roughly zero and keeping the interval wide.\n\nPercentile 10: -6.3\nPercentile 20: -4.0\nPercentile 40: -1.4\nPercentile 60: 0.6\nPercentile 80: 3.1\nPercentile 90: 5.0",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05175,
+    0.0531,
+    0.05445,
+    0.0558,
+    0.05715,
+    0.0585,
+    0.05985,
+    0.0612,
+    0.06255,
+    0.0639,
+    0.06525,
+    0.0666,
+    0.06795,
+    0.0693,
+    0.07065,
+    0.072,
+    0.07335,
+    0.0747,
+    0.07605,
+    0.0774,
+    0.07875,
+    0.0801,
+    0.08145,
+    0.0828,
+    0.08415,
+    0.0855,
+    0.08685,
+    0.0882,
+    0.08955,
+    0.0909,
+    0.09225,
+    0.0936,
+    0.09495,
+    0.0963,
+    0.09765,
+    0.099,
+    0.10035,
+    0.1017,
+    0.106046,
+    0.110391,
+    0.114737,
+    0.119083,
+    0.123428,
+    0.127774,
+    0.13212,
+    0.136465,
+    0.140811,
+    0.145157,
+    0.149502,
+    0.153848,
+    0.158193,
+    0.162539,
+    0.166885,
+    0.17123,
+    0.175576,
+    0.179922,
+    0.184267,
+    0.188613,
+    0.192959,
+    0.197304,
+    0.20165,
+    0.208757,
+    0.215864,
+    0.222971,
+    0.230079,
+    0.237186,
+    0.244293,
+    0.2514,
+    0.258507,
+    0.265614,
+    0.272721,
+    0.279829,
+    0.286936,
+    0.294043,
+    0.30115,
+    0.308257,
+    0.315364,
+    0.322471,
+    0.329579,
+    0.336686,
+    0.343793,
+    0.3509,
+    0.358007,
+    0.365114,
+    0.372221,
+    0.379329,
+    0.386436,
+    0.393543,
+    0.40065,
+    0.411678,
+    0.422706,
+    0.433733,
+    0.444761,
+    0.455789,
+    0.466817,
+    0.477844,
+    0.488872,
+    0.4999,
+    0.510928,
+    0.521956,
+    0.532983,
+    0.544011,
+    0.555039,
+    0.566067,
+    0.577094,
+    0.588122,
+    0.59915,
+    0.606519,
+    0.613887,
+    0.621256,
+    0.628624,
+    0.635993,
+    0.643361,
+    0.65073,
+    0.658098,
+    0.665467,
+    0.672835,
+    0.680204,
+    0.687572,
+    0.694941,
+    0.702309,
+    0.709678,
+    0.717046,
+    0.724415,
+    0.731783,
+    0.739152,
+    0.74652,
+    0.753889,
+    0.761257,
+    0.768626,
+    0.775994,
+    0.783363,
+    0.790731,
+    0.7981,
+    0.802446,
+    0.806791,
+    0.811137,
+    0.815483,
+    0.819828,
+    0.824174,
+    0.82852,
+    0.832865,
+    0.837211,
+    0.841557,
+    0.845902,
+    0.850248,
+    0.854593,
+    0.858939,
+    0.863285,
+    0.86763,
+    0.871976,
+    0.876322,
+    0.880667,
+    0.885013,
+    0.889359,
+    0.893704,
+    0.89805,
+    0.899249,
+    0.900448,
+    0.901647,
+    0.902845,
+    0.904044,
+    0.905243,
+    0.906442,
+    0.907641,
+    0.90884,
+    0.910038,
+    0.911237,
+    0.912436,
+    0.913635,
+    0.914834,
+    0.916033,
+    0.917231,
+    0.91843,
+    0.919629,
+    0.920828,
+    0.922027,
+    0.923226,
+    0.924424,
+    0.925623,
+    0.926822,
+    0.928021,
+    0.92922,
+    0.930419,
+    0.931617,
+    0.932816,
+    0.934015,
+    0.935214,
+    0.936413,
+    0.937612,
+    0.93881,
+    0.940009,
+    0.941208,
+    0.942407,
+    0.943606,
+    0.944805,
+    0.946003,
+    0.947202,
+    0.948401,
+    0.9496
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -6.2
+     },
+     {
+      "percentile": 0.2,
+      "value": -3.9
+     },
+     {
+      "percentile": 0.4,
+      "value": -1.1
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.7
+     },
+     {
+      "percentile": 0.8,
+      "value": 3.4
+     },
+     {
+      "percentile": 0.9,
+      "value": 5.7
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.0,
+    "zero_point": null
+   },
+   "question_id": 46210,
+   "reasoning": "**(a) Time left:** The window runs Dec 7\u201318, 2026, so the outcome is known at the Dec 18 close. That is about two weeks away.\n\n**(b) If nothing changed:** About 0 pp. A possible ES roll artifact could subtract up to about 1 pp if Yahoo's ES=F series switches from December to March mid-window. If the Dec 4 baseline is already on the March contract, there is no artifact. Gold's GC=F series has most likely already rolled to February, so no gold artifact is expected.\n\n**(c) If the current trend continued:** Gold is down about 17% year to date but has whipsawed recently (up 2.5% on Dec 3, volatile on Dec 4). ES has been drifting lower on weak payrolls and a priced-in rate hike. Neither gives a clean trend, so the lean is roughly 0 to slightly positive.\n\n**(d) Expert and market expectations:** A Fed hike on Dec 9 is roughly 90\u201395% priced in. CPI comes on Dec 10, and Broadcom and Adobe report on Dec 9. There is no directional consensus, and the gold\u2013equity correlation is near zero.\n\n**(e) Low-outcome scenario:** A hawkish Fed or a hot CPI sends real yields up. Gold falls 6\u20138% while equities rally on strong AI earnings from Broadcom, giving around -9 pp.\n\n**(f) High-outcome scenario:** A dovish surprise or a geopolitical shock sends gold up 6\u20138% while equities sell off on a growth scare, giving around +9 pp.\n\n**(g) Most recent values:**\n- Gold: COMEX settled at $3,743.80 on Dec 3. Intraday on Dec 4 it traded between roughly $3,630 and $3,760.\n- ES (March contract): about 7,373.75 on Dec 4, unconfirmed.\n\nSince this is a spread of returns, the forecast is centred on about 0, with a slight negative shift for the possible ES roll artifact.\n\n**Volatility:**\n- Gold's implied two-week standard deviation is about 5\u20136% (daily ATR around 2.6%).\n- ES's is about 3%.\n- With near-zero correlation, the spread's standard deviation is about 5 pp, and I allow for fat tails.\n\nPercentile 10: -6.2\nPercentile 20: -3.9\nPercentile 40: -1.1\nPercentile 60: 0.7\nPercentile 80: 3.4\nPercentile 90: 5.7",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052426,
+    0.054452,
+    0.056478,
+    0.058504,
+    0.06053,
+    0.062556,
+    0.064582,
+    0.066608,
+    0.068634,
+    0.07066,
+    0.072686,
+    0.074712,
+    0.076738,
+    0.078764,
+    0.08079,
+    0.082816,
+    0.084842,
+    0.086868,
+    0.088894,
+    0.09092,
+    0.092946,
+    0.094972,
+    0.096998,
+    0.099024,
+    0.10105,
+    0.104759,
+    0.108469,
+    0.112178,
+    0.115887,
+    0.119596,
+    0.123306,
+    0.127015,
+    0.130724,
+    0.134433,
+    0.138143,
+    0.141852,
+    0.145561,
+    0.14927,
+    0.15298,
+    0.156689,
+    0.160398,
+    0.164107,
+    0.167817,
+    0.171526,
+    0.175235,
+    0.178944,
+    0.182654,
+    0.186363,
+    0.190072,
+    0.193781,
+    0.197491,
+    0.2012,
+    0.207837,
+    0.214473,
+    0.22111,
+    0.227747,
+    0.234383,
+    0.24102,
+    0.247657,
+    0.254293,
+    0.26093,
+    0.267567,
+    0.274203,
+    0.28084,
+    0.287477,
+    0.294113,
+    0.30075,
+    0.307387,
+    0.314023,
+    0.32066,
+    0.327297,
+    0.333933,
+    0.34057,
+    0.347207,
+    0.353843,
+    0.36048,
+    0.367117,
+    0.373753,
+    0.38039,
+    0.387027,
+    0.393663,
+    0.4003,
+    0.408583,
+    0.416867,
+    0.42515,
+    0.433433,
+    0.441717,
+    0.45,
+    0.458283,
+    0.466567,
+    0.47485,
+    0.483133,
+    0.491417,
+    0.4997,
+    0.507983,
+    0.516267,
+    0.52455,
+    0.532833,
+    0.541117,
+    0.5494,
+    0.557683,
+    0.565967,
+    0.57425,
+    0.582533,
+    0.590817,
+    0.5991,
+    0.605737,
+    0.612373,
+    0.61901,
+    0.625647,
+    0.632283,
+    0.63892,
+    0.645557,
+    0.652193,
+    0.65883,
+    0.665467,
+    0.672103,
+    0.67874,
+    0.685377,
+    0.692013,
+    0.69865,
+    0.705287,
+    0.711923,
+    0.71856,
+    0.725197,
+    0.731833,
+    0.73847,
+    0.745107,
+    0.751743,
+    0.75838,
+    0.765017,
+    0.771653,
+    0.77829,
+    0.784927,
+    0.791563,
+    0.7982,
+    0.802367,
+    0.806533,
+    0.8107,
+    0.814867,
+    0.819033,
+    0.8232,
+    0.827367,
+    0.831533,
+    0.8357,
+    0.839867,
+    0.844033,
+    0.8482,
+    0.852367,
+    0.856533,
+    0.8607,
+    0.864867,
+    0.869033,
+    0.8732,
+    0.877367,
+    0.881533,
+    0.8857,
+    0.889867,
+    0.894033,
+    0.8982,
+    0.899485,
+    0.90077,
+    0.902055,
+    0.90334,
+    0.904625,
+    0.90591,
+    0.907195,
+    0.90848,
+    0.909765,
+    0.91105,
+    0.912335,
+    0.91362,
+    0.914905,
+    0.91619,
+    0.917475,
+    0.91876,
+    0.920045,
+    0.92133,
+    0.922615,
+    0.9239,
+    0.925185,
+    0.92647,
+    0.927755,
+    0.92904,
+    0.930325,
+    0.93161,
+    0.932895,
+    0.93418,
+    0.935465,
+    0.93675,
+    0.938035,
+    0.93932,
+    0.940605,
+    0.94189,
+    0.943175,
+    0.94446,
+    0.945745,
+    0.94703,
+    0.948315,
+    0.9496
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -7.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -4.8
+     },
+     {
+      "percentile": 0.4,
+      "value": -1.8
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.6
+     },
+     {
+      "percentile": 0.8,
+      "value": 3.6
+     },
+     {
+      "percentile": 0.9,
+      "value": 6.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.0,
+    "zero_point": null
+   },
+   "question_id": 46210,
+   "reasoning": "(a) **Time left:** The window is Dec 7\u201318, 2026. The baseline is the Dec 4 close and the end point is the Dec 18 close, so the outcome is known on Dec 18, about two weeks from now.\n\n(b) **Outcome if nothing changed:** If both prices stayed flat, the spread would be about 0. Mechanical roll effects could shift it:\n- Yahoo's ES=F will probably switch from the December to the March contract around Dec 10\u201314, before December expiry on Dec 18. The March contract trades roughly 1% above December. That would inflate the ES return and pull the spread to about -1 pp.\n- Gold's GC=F probably already rolled to the February contract in late November, so I expect little gold artifact.\n- Net \"nothing changes\" value: about -0.5 to -1 pp.\n\n(c) **Outcome if the current trend continued:** Gold is down sharply year-to-date (-16.6%) but rebounded strongly on Dec 3\u20134. Equities are softening on a weak payrolls report and an expected rate hike. There is no clear trend to extrapolate, so this gives roughly 0 before the roll adjustment.\n\n(d) **Expectations of experts and markets:** Markets price about a 95% chance of a 25 bp hike on Dec 9, which is largely priced in. Long-run gold\u2013S&P correlation is near zero, so the expected spread is about 0 minus any carry or roll effect.\n\n(e) **Low-outcome scenario:** A hawkish Fed with a strong dollar renews gold's selloff, with gold down 8% while ES rallies after the CPI release and Broadcom earnings. Together with the ES roll gap, the spread could reach about -10 pp.\n\n(f) **High-outcome scenario:** A dovish surprise or a geopolitical shock sends gold up 6\u20138% while equities sell off 3%. The spread could reach about +9 pp.\n\n(g) **Most recent values:**\n- Gold: COMEX settled at $3,743.80 on Dec 3. Dec 4 intraday traded roughly $3,630\u20133,764.\n- ES: March contract around 7,373.75 on Dec 4, not confirmed as a close.\n- These are within the last 7 days. The spread is centred on about -0.7 pp because of the expected ES roll.\n\n**Volatility:** Gold's realised volatility is elevated (daily ATR about 2.6%), which implies a two-week standard deviation of about 5\u20136%. ES's two-week standard deviation is about 2.5%, and the two are weakly correlated. That gives a spread standard deviation of about 5\u20136 pp, and I allow for fat tails.\n\nPercentile 10: -7.5\nPercentile 20: -4.8\nPercentile 40: -1.8\nPercentile 60: 0.6\nPercentile 80: 3.6\nPercentile 90: 6.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052695,
+    0.054991,
+    0.057286,
+    0.059582,
+    0.061877,
+    0.064173,
+    0.066468,
+    0.068764,
+    0.071059,
+    0.073355,
+    0.07565,
+    0.077945,
+    0.080241,
+    0.082536,
+    0.084832,
+    0.087127,
+    0.089423,
+    0.091718,
+    0.094014,
+    0.096309,
+    0.098605,
+    0.1009,
+    0.104479,
+    0.108057,
+    0.111636,
+    0.115214,
+    0.118793,
+    0.122371,
+    0.12595,
+    0.129529,
+    0.133107,
+    0.136686,
+    0.140264,
+    0.143843,
+    0.147421,
+    0.151,
+    0.154579,
+    0.158157,
+    0.161736,
+    0.165314,
+    0.168893,
+    0.172471,
+    0.17605,
+    0.179629,
+    0.183207,
+    0.186786,
+    0.190364,
+    0.193943,
+    0.197521,
+    0.2011,
+    0.207138,
+    0.213176,
+    0.219214,
+    0.225252,
+    0.231289,
+    0.237327,
+    0.243365,
+    0.249403,
+    0.255441,
+    0.261479,
+    0.267517,
+    0.273555,
+    0.279592,
+    0.28563,
+    0.291668,
+    0.297706,
+    0.303744,
+    0.309782,
+    0.31582,
+    0.321858,
+    0.327895,
+    0.333933,
+    0.339971,
+    0.346009,
+    0.352047,
+    0.358085,
+    0.364123,
+    0.370161,
+    0.376198,
+    0.382236,
+    0.388274,
+    0.394312,
+    0.40035,
+    0.408304,
+    0.416258,
+    0.424212,
+    0.432166,
+    0.44012,
+    0.448074,
+    0.456028,
+    0.463982,
+    0.471936,
+    0.47989,
+    0.487844,
+    0.495798,
+    0.503752,
+    0.511706,
+    0.51966,
+    0.527614,
+    0.535568,
+    0.543522,
+    0.551476,
+    0.55943,
+    0.567384,
+    0.575338,
+    0.583292,
+    0.591246,
+    0.5992,
+    0.605425,
+    0.61165,
+    0.617875,
+    0.6241,
+    0.630325,
+    0.63655,
+    0.642775,
+    0.649,
+    0.655225,
+    0.66145,
+    0.667675,
+    0.6739,
+    0.680125,
+    0.68635,
+    0.692575,
+    0.6988,
+    0.705025,
+    0.71125,
+    0.717475,
+    0.7237,
+    0.729925,
+    0.73615,
+    0.742375,
+    0.7486,
+    0.754825,
+    0.76105,
+    0.767275,
+    0.7735,
+    0.779725,
+    0.78595,
+    0.792175,
+    0.7984,
+    0.801979,
+    0.805557,
+    0.809136,
+    0.812714,
+    0.816293,
+    0.819871,
+    0.82345,
+    0.827029,
+    0.830607,
+    0.834186,
+    0.837764,
+    0.841343,
+    0.844921,
+    0.8485,
+    0.852079,
+    0.855657,
+    0.859236,
+    0.862814,
+    0.866393,
+    0.869971,
+    0.87355,
+    0.877129,
+    0.880707,
+    0.884286,
+    0.887864,
+    0.891443,
+    0.895021,
+    0.8986,
+    0.900194,
+    0.901787,
+    0.903381,
+    0.904975,
+    0.906569,
+    0.908162,
+    0.909756,
+    0.91135,
+    0.912944,
+    0.914538,
+    0.916131,
+    0.917725,
+    0.919319,
+    0.920913,
+    0.922506,
+    0.9241,
+    0.925694,
+    0.927288,
+    0.928881,
+    0.930475,
+    0.932069,
+    0.933662,
+    0.935256,
+    0.93685,
+    0.938444,
+    0.940037,
+    0.941631,
+    0.943225,
+    0.944819,
+    0.946412,
+    0.948006,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -7.8
+     },
+     {
+      "percentile": 0.2,
+      "value": -5.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -1.7
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.8
+     },
+     {
+      "percentile": 0.8,
+      "value": 4.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 6.8
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.0,
+    "zero_point": null
+   },
+   "question_id": 46210,
+   "reasoning": "**(a) Time left:** The window runs Monday Dec 7 to Friday Dec 18, 2026. The outcome will be known after the Dec 18 close, about two weeks from today (Dec 4). P\u2080 is the Dec 4 close, which was not yet settled at the time of the research.\n\n**(b) If nothing changed:** If both prices stayed flat, the spread would be about 0 pp. It would then be slightly negative only if Yahoo's ES=F rolls from the December to the March contract before Dec 18. That roll could inflate the ES return by roughly 0.5\u20131 pp.\n\n**(c) If the current trend continued:** Gold is down about 17% year to date, but it is whipsawing 2\u20133% a day (up 2.5% on Dec 3, sharply lower intraday on Dec 4). ES is drifting lower on weak payrolls (-6K) and an expected rate hike. Neither trend projects cleanly over two weeks, so there is no reliable directional lean. Continuation of gold's year-long weakness would imply a mildly negative spread.\n\n**(d) Experts and markets:** Futures imply near-zero expected drift for both assets over two weeks. Gold\u2013equity correlation is around zero. The Fed decision (about 95% priced for a 25 bp hike), CPI on Dec 10, and the Broadcom/Adobe earnings are all inside the window. A hawkish surprise would likely hurt gold more than ES.\n\n**(e) Low-outcome scenario:** The hike comes with hawkish guidance and gold breaks down another 7\u20138%. Meanwhile ES rallies on strong Broadcom earnings and a Yahoo roll gap. The spread lands at -10 pp or below.\n\n**(f) High-outcome scenario:** A dovish hike (\"one and done\") or a geopolitical shock drives a safe-haven bid, so gold rallies 6\u20138%. At the same time an AI/tech selloff after earnings sinks ES 3\u20134%. The spread exceeds +9 pp.\n\n**(g) Latest values:**\n- Gold: COMEX settled at $3,743.80 on Dec 3. Intraday on Dec 4 it traded roughly between $3,630 and $3,760.\n- ES (March contract): about 7,373.75 on Dec 4, possibly intraday.\n- The question asks for a spread, not a price level, so I centre the forecast on about 0 pp, adjusted slightly negative for the possible ES roll artifact.\n\n**Volatility and distribution:**\n- Gold's daily volatility is about 2%, giving a two-week standard deviation of about 5\u20136%.\n- ES's two-week standard deviation is about 2.5\u20133%.\n- With near-zero correlation, the spread's standard deviation is about 5.5\u20136 pp.\n- I use a median of about -0.5 pp with fat tails.\n\nPercentile 10: -7.8\nPercentile 20: -5.0\nPercentile 40: -1.7\nPercentile 60: 0.8\nPercentile 80: 4.0\nPercentile 90: 6.8",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Gold vs. S&P 500 futures, Dec 7\u201318, 2026 period**\n\n**Baseline (P\u2080).** Dec 7 is a Monday, so P\u2080 is the Friday, Dec 4 close. P\u2081 is the Dec 18 close. I did not find a settled Dec 4 close for either asset. The sources I found are intraday snapshots from the morning of Dec 4, so the baseline is still open.\n\n- **Gold:** Spot gold was down 1.1% to $3,689.02 per ounce early on Dec 4. Prices then ranged widely. One report had gold falling toward $3,630 earlier in the day and then trading above $3,700 after payrolls. The February 2027 COMEX contract was quoted at $3,712.20 in an early report. Gold's recent path: it climbed over 3% on Thursday (Dec 3), and the Dec 2 Bursa December contract shed to US$3,636.80 per troy ounce. Gold is down sharply for the year, with a punishing -16.6% year-to-date decline as of about Dec 1.\n- **S&P 500 futures:** A snapshot showed the March contract near 7,373.75 on Dec 4, after a -0.56% move. Another early-morning report had S&P 500 futures declined 0.98%. Investing.com's historical table shows the Dec 4 row at 7,373.75, but I could not confirm whether that is a final close.\n\n**Macro and jobs backdrop.** The November payrolls report, released Dec 4 before the close, showed Nonfarm Payrolls (NFP) declined by 6K in November, against economists' expectations for an increase of 90K. This is already in P\u2080, so it does not count toward the period. Markets had priced a rate hike: CME FedWatch still shows nearly 95% odds of a 25 bps hike at the December meeting. Other sources cite somewhat lower odds (about 91.5% on Dec 3), so the exact figure varies by source.\n\n**Scheduled events inside the window (Dec 5 to Dec 18):**\n- Synopsys reports after the close on December 8. Adobe and Broadcom report after the close on December 9.\n- The Fed decision is December 9.\n- US CPI is Thursday, December 10, according to one source. I did not verify this against an official BLS calendar.\n- ES contract mechanics: the December ES contract's last trading day is Friday 18 December 2026. Sources disagree on the roll start. One says the ES roll to March begins Thursday, December 10, and another says the customary roll date is Monday 14 December.\n- Gold contract mechanics: CNBC and other early-December reports cite the February 2027 COMEX contract as the active one, which suggests the front-month roll may already be done. I did not confirm this against Yahoo's GC=F series.\n\n**Roll risk (matters for resolution).** Yahoo's continuous series does not adjust for roll gaps. The one ES calendar snapshot I found showed the March 2027 contract roughly 75 points above December (about 1%). If Yahoo's ES=F has switched to March by Dec 18, the ES return would be inflated by about that spread. That would push the resolved value (GC minus ES) down by roughly one point. I found no equivalent Feb-minus-Dec spread for gold, so I cannot size any gold roll effect. Verifying how Yahoo's GC=F and ES=F series have been rolling is the main open mechanical question.\n\n**Base rate.** I did not find a historical distribution of two-week gold-minus-ES return differences, so I cannot give a frequency. What I can say from the recent data: gold has moved 2\u20133% in single sessions (up over 3% on Dec 3, down about 2.9% on Dec 4), while ES has moved roughly 0.5\u20131%. One source puts gold's daily ATR at 2.6% of the price. Gold's beta to the S&P 500 is about 0.68, so gold's own moves will likely dominate the spread.\n\n**Resolution if nothing changes.** If both prices stayed at their Dec 4 closes, the spread would be near zero. The main non-zero contributions would be (a) the ES roll artifact described above, if Yahoo's ES=F rolls before Dec 18, and (b) any gold roll artifact. Because the Dec 4 closes are not yet confirmed, the exact baseline is still uncertain.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (Yahoo GC=F / ES=F): not verified.** I could not open either Yahoo history page, so I have no first-hand Yahoo values.\n\n- **Latest gold settle I found:** COMEX gold settled at $3,743.80 per ounce, up 2.52% on Thursday, Dec 3. That corrects the first rundown's \"over 3%\" move.\n- **Dec 4 (Friday):** I found no settlement. Intraday reports ran from a 2.9% fall early on Dec 4 to Kalshi-tracked gold values of 3725.79 at 10 AM ET and 3763.66 at 1 PM ET. The P\u2080 baseline is therefore still open, and the first rundown's Dec 4 gold figure is an intraday snapshot.\n- **ES:** I found no Dec 4 settlement, so the 7,373.75 figure remains unconfirmed.\n\n**Base rate: not found.** I found no historical distribution of two-week gold-minus-ES return differences, so I cannot give counts or years for that. Proxies:\n- Monthly gold\u2013S&P correlation averaged close to zero, between 0.0 and 0.10 since 1971 (mintedmetal).\n- Annual correlation since 1971 was -0.17 (Damodaran data via investingintheweb).\n- Weekly direction is close to a coin flip: over gold's last 27 weeks to July 2, 2026, 14 up and 13 down (Keaney). This is a 2026 snapshot, not a long-run count.\n\n**Strongest evidence against the first rundown's implied lean:**\n- The rundown's main non-zero contribution is an ES roll artifact that pushes resolution negative. That depends on Yahoo rolling ES=F before Dec 18. I did not verify Yahoo's roll timing or the gold roll.\n- Gold's weekly direction is near a coin flip and its daily moves are several times ES's. Gold's own moves, not a roll effect, will likely dominate the spread. Nothing I found sets a direction.\n- The Dec 4 baseline could move. If Dec 4 closed higher than the intraday lows the first rundown cites, P\u2080 rises and the sign of the gold leg changes.\n\n**Already decided?** No. The window (Dec 7 to Dec 18) has not started, and no source I found fixes the Dec 4 close or the Dec 18 close. Note that the rundown's \"down 2.9%\" is intraday.\n\n**Could not find:** Yahoo GC=F and ES=F history values; official Dec 4 settlements for either contract; any two-week spread distribution; Yahoo's roll dates for either series.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-04T21:02:03.470369+00:00",
+ "scheduled_resolution_time": "2026-12-18T21:00:00+00:00",
+ "status": "forecast",
+ "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+ "tournaments": [
+  "market-pulse-26q4"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46008"
+}

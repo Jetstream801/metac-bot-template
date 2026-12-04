@@ -1,0 +1,2651 @@
+{
+ "accessed_at": "2026-12-04T21:01:19.661455+00:00",
+ "close_time": "2026-12-07T04:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.238888,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001178,
+   "in": 4279,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014394,
+   "in": 3067,
+   "out": 826,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.031036,
+   "in": 7778,
+   "out": 1548,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.0044,
+   "in": 30662,
+   "out": 2666,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025619,
+   "in": 33747,
+   "out": 4488,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024793,
+   "in": 27895,
+   "out": 4008,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.136648,
+   "in": 11667,
+   "out": 4499,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00082,
+   "in": 2357,
+   "out": 1168,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-04T17:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-04T21:03:28.015928+00:00",
+ "num_forecasters": 56,
+ "open_time": "2026-11-30T17:00:00+00:00",
+ "post_id": 46007,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": -25.0
+   },
+   {
+    "percentile": 0.051439829640000004,
+    "value": -24.75
+   },
+   {
+    "percentile": 0.05247965924,
+    "value": -24.5
+   },
+   {
+    "percentile": 0.05351948888,
+    "value": -24.25
+   },
+   {
+    "percentile": 0.05455931854,
+    "value": -24.0
+   },
+   {
+    "percentile": 0.05559914814,
+    "value": -23.75
+   },
+   {
+    "percentile": 0.05663897778,
+    "value": -23.5
+   },
+   {
+    "percentile": 0.05767880742,
+    "value": -23.25
+   },
+   {
+    "percentile": 0.05871863702,
+    "value": -23.0
+   },
+   {
+    "percentile": 0.05975846666000001,
+    "value": -22.75
+   },
+   {
+    "percentile": 0.0607982963,
+    "value": -22.5
+   },
+   {
+    "percentile": 0.06183812592,
+    "value": -22.25
+   },
+   {
+    "percentile": 0.06287795556,
+    "value": -22.0
+   },
+   {
+    "percentile": 0.0639177852,
+    "value": -21.75
+   },
+   {
+    "percentile": 0.0649576148,
+    "value": -21.5
+   },
+   {
+    "percentile": 0.06599744444,
+    "value": -21.25
+   },
+   {
+    "percentile": 0.06703727408,
+    "value": -21.0
+   },
+   {
+    "percentile": 0.0680771037,
+    "value": -20.75
+   },
+   {
+    "percentile": 0.06911693333999999,
+    "value": -20.5
+   },
+   {
+    "percentile": 0.07015676298,
+    "value": -20.25
+   },
+   {
+    "percentile": 0.07119659258000001,
+    "value": -20.0
+   },
+   {
+    "percentile": 0.07223642222,
+    "value": -19.75
+   },
+   {
+    "percentile": 0.07327625186,
+    "value": -19.5
+   },
+   {
+    "percentile": 0.07431608146,
+    "value": -19.25
+   },
+   {
+    "percentile": 0.07535591112000002,
+    "value": -19.0
+   },
+   {
+    "percentile": 0.07639574076,
+    "value": -18.75
+   },
+   {
+    "percentile": 0.07743557036000001,
+    "value": -18.5
+   },
+   {
+    "percentile": 0.0784754,
+    "value": -18.25
+   },
+   {
+    "percentile": 0.07951522963999999,
+    "value": -18.0
+   },
+   {
+    "percentile": 0.08055505924000002,
+    "value": -17.75
+   },
+   {
+    "percentile": 0.08159488888,
+    "value": -17.5
+   },
+   {
+    "percentile": 0.08263471854000001,
+    "value": -17.25
+   },
+   {
+    "percentile": 0.08367454814,
+    "value": -17.0
+   },
+   {
+    "percentile": 0.08471437777999999,
+    "value": -16.75
+   },
+   {
+    "percentile": 0.08575420742,
+    "value": -16.5
+   },
+   {
+    "percentile": 0.08679403701999999,
+    "value": -16.25
+   },
+   {
+    "percentile": 0.08783386666000001,
+    "value": -16.0
+   },
+   {
+    "percentile": 0.0888736963,
+    "value": -15.75
+   },
+   {
+    "percentile": 0.08991352591999999,
+    "value": -15.5
+   },
+   {
+    "percentile": 0.09095335556,
+    "value": -15.25
+   },
+   {
+    "percentile": 0.09199318520000002,
+    "value": -15.0
+   },
+   {
+    "percentile": 0.0930330148,
+    "value": -14.75
+   },
+   {
+    "percentile": 0.09407284444,
+    "value": -14.5
+   },
+   {
+    "percentile": 0.09511267408000001,
+    "value": -14.25
+   },
+   {
+    "percentile": 0.09615250369999999,
+    "value": -14.0
+   },
+   {
+    "percentile": 0.09719233334,
+    "value": -13.75
+   },
+   {
+    "percentile": 0.09823216298000001,
+    "value": -13.5
+   },
+   {
+    "percentile": 0.09927199258,
+    "value": -13.25
+   },
+   {
+    "percentile": 0.10031182221999999,
+    "value": -13.0
+   },
+   {
+    "percentile": 0.10291598518,
+    "value": -12.75
+   },
+   {
+    "percentile": 0.10552014814000002,
+    "value": -12.5
+   },
+   {
+    "percentile": 0.10981488889999999,
+    "value": -12.25
+   },
+   {
+    "percentile": 0.11410962964,
+    "value": -12.0
+   },
+   {
+    "percentile": 0.11840437038,
+    "value": -11.75
+   },
+   {
+    "percentile": 0.12269911112000001,
+    "value": -11.5
+   },
+   {
+    "percentile": 0.12790866665999998,
+    "value": -11.249999999999998
+   },
+   {
+    "percentile": 0.13311822222,
+    "value": -10.999999999999998
+   },
+   {
+    "percentile": 0.13832777778,
+    "value": -10.750000000000002
+   },
+   {
+    "percentile": 0.14353733334000002,
+    "value": -10.500000000000002
+   },
+   {
+    "percentile": 0.14874688888,
+    "value": -10.25
+   },
+   {
+    "percentile": 0.15395644444,
+    "value": -10.0
+   },
+   {
+    "percentile": 0.159166,
+    "value": -9.75
+   },
+   {
+    "percentile": 0.16437555556,
+    "value": -9.5
+   },
+   {
+    "percentile": 0.16958511112000002,
+    "value": -9.25
+   },
+   {
+    "percentile": 0.17479466666,
+    "value": -9.0
+   },
+   {
+    "percentile": 0.18000422222,
+    "value": -8.75
+   },
+   {
+    "percentile": 0.18521377777999998,
+    "value": -8.5
+   },
+   {
+    "percentile": 0.19042333334,
+    "value": -8.25
+   },
+   {
+    "percentile": 0.19563288888,
+    "value": -8.0
+   },
+   {
+    "percentile": 0.20333739393999997,
+    "value": -7.75
+   },
+   {
+    "percentile": 0.21104189900000003,
+    "value": -7.5
+   },
+   {
+    "percentile": 0.21955476765999998,
+    "value": -7.25
+   },
+   {
+    "percentile": 0.22806763636,
+    "value": -7.0
+   },
+   {
+    "percentile": 0.23767828281999998,
+    "value": -6.75
+   },
+   {
+    "percentile": 0.24728892929999996,
+    "value": -6.5
+   },
+   {
+    "percentile": 0.25689957576,
+    "value": -6.25
+   },
+   {
+    "percentile": 0.26651022224000004,
+    "value": -6.0
+   },
+   {
+    "percentile": 0.27612086868,
+    "value": -5.75
+   },
+   {
+    "percentile": 0.28573151516,
+    "value": -5.5
+   },
+   {
+    "percentile": 0.2953421616,
+    "value": -5.25
+   },
+   {
+    "percentile": 0.30495280808,
+    "value": -5.0
+   },
+   {
+    "percentile": 0.31456345455999996,
+    "value": -4.75
+   },
+   {
+    "percentile": 0.324174101,
+    "value": -4.5
+   },
+   {
+    "percentile": 0.33378474748,
+    "value": -4.25
+   },
+   {
+    "percentile": 0.34339539391999996,
+    "value": -4.0
+   },
+   {
+    "percentile": 0.35300604040000005,
+    "value": -3.75
+   },
+   {
+    "percentile": 0.36261668688000004,
+    "value": -3.5
+   },
+   {
+    "percentile": 0.37222733336,
+    "value": -3.25
+   },
+   {
+    "percentile": 0.38183797978000006,
+    "value": -3.0
+   },
+   {
+    "percentile": 0.39229548340000003,
+    "value": -2.75
+   },
+   {
+    "percentile": 0.40275298700000006,
+    "value": -2.5
+   },
+   {
+    "percentile": 0.41553792206000006,
+    "value": -2.25
+   },
+   {
+    "percentile": 0.42832285714000007,
+    "value": -2.0
+   },
+   {
+    "percentile": 0.4421342857,
+    "value": -1.75
+   },
+   {
+    "percentile": 0.4559457143,
+    "value": -1.5
+   },
+   {
+    "percentile": 0.46975714286,
+    "value": -1.25
+   },
+   {
+    "percentile": 0.48356857144000004,
+    "value": -1.0
+   },
+   {
+    "percentile": 0.49738,
+    "value": -0.75
+   },
+   {
+    "percentile": 0.5111914285599999,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.52500285714,
+    "value": -0.25
+   },
+   {
+    "percentile": 0.5388142857,
+    "value": 0.0
+   },
+   {
+    "percentile": 0.5526257143000001,
+    "value": 0.25
+   },
+   {
+    "percentile": 0.56643714286,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.5794017143000001,
+    "value": 0.75
+   },
+   {
+    "percentile": 0.59236628572,
+    "value": 1.0
+   },
+   {
+    "percentile": 0.6036770620599999,
+    "value": 1.25
+   },
+   {
+    "percentile": 0.6149878383999999,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.62459848484,
+    "value": 1.75
+   },
+   {
+    "percentile": 0.63420913132,
+    "value": 2.0
+   },
+   {
+    "percentile": 0.64381977776,
+    "value": 2.2500000000000036
+   },
+   {
+    "percentile": 0.65343042424,
+    "value": 2.5000000000000036
+   },
+   {
+    "percentile": 0.6630410707000001,
+    "value": 2.7500000000000036
+   },
+   {
+    "percentile": 0.6726517171799999,
+    "value": 3.0000000000000036
+   },
+   {
+    "percentile": 0.6822623636399999,
+    "value": 3.2499999999999964
+   },
+   {
+    "percentile": 0.6918730101199999,
+    "value": 3.4999999999999964
+   },
+   {
+    "percentile": 0.70148365656,
+    "value": 3.7499999999999964
+   },
+   {
+    "percentile": 0.71109430302,
+    "value": 3.9999999999999964
+   },
+   {
+    "percentile": 0.7207049495,
+    "value": 4.25
+   },
+   {
+    "percentile": 0.73031559596,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.7399262424399999,
+    "value": 4.75
+   },
+   {
+    "percentile": 0.74953688886,
+    "value": 5.0
+   },
+   {
+    "percentile": 0.75914753534,
+    "value": 5.25
+   },
+   {
+    "percentile": 0.76875818182,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.7763928283,
+    "value": 5.75
+   },
+   {
+    "percentile": 0.78402747476,
+    "value": 6.0
+   },
+   {
+    "percentile": 0.79166212124,
+    "value": 6.25
+   },
+   {
+    "percentile": 0.79929676768,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.80623282826,
+    "value": 6.75
+   },
+   {
+    "percentile": 0.8131688888799999,
+    "value": 7.0
+   },
+   {
+    "percentile": 0.8184882222200001,
+    "value": 7.25
+   },
+   {
+    "percentile": 0.82380755556,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.8291268888800001,
+    "value": 7.75
+   },
+   {
+    "percentile": 0.8344462222200001,
+    "value": 8.0
+   },
+   {
+    "percentile": 0.83976555556,
+    "value": 8.25
+   },
+   {
+    "percentile": 0.8450848889000001,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.8504042222399999,
+    "value": 8.75
+   },
+   {
+    "percentile": 0.8557235555399998,
+    "value": 9.0
+   },
+   {
+    "percentile": 0.8610428888800001,
+    "value": 9.25
+   },
+   {
+    "percentile": 0.86636222222,
+    "value": 9.5
+   },
+   {
+    "percentile": 0.87168155556,
+    "value": 9.75
+   },
+   {
+    "percentile": 0.8770008888799999,
+    "value": 10.0
+   },
+   {
+    "percentile": 0.88045399998,
+    "value": 10.25
+   },
+   {
+    "percentile": 0.8839071111200001,
+    "value": 10.5
+   },
+   {
+    "percentile": 0.8873602222199999,
+    "value": 10.75
+   },
+   {
+    "percentile": 0.8908133333199999,
+    "value": 11.0
+   },
+   {
+    "percentile": 0.8933450952599999,
+    "value": 11.25
+   },
+   {
+    "percentile": 0.89587685714,
+    "value": 11.5
+   },
+   {
+    "percentile": 0.8984086190400001,
+    "value": 11.75
+   },
+   {
+    "percentile": 0.9009403809600001,
+    "value": 12.0
+   },
+   {
+    "percentile": 0.90187614286,
+    "value": 12.25
+   },
+   {
+    "percentile": 0.9028119047400001,
+    "value": 12.5
+   },
+   {
+    "percentile": 0.90374766668,
+    "value": 12.75
+   },
+   {
+    "percentile": 0.9046834285800001,
+    "value": 13.0
+   },
+   {
+    "percentile": 0.9056191904600001,
+    "value": 13.25
+   },
+   {
+    "percentile": 0.9065549524,
+    "value": 13.5
+   },
+   {
+    "percentile": 0.90749071428,
+    "value": 13.75
+   },
+   {
+    "percentile": 0.90842647618,
+    "value": 14.0
+   },
+   {
+    "percentile": 0.9093622380999999,
+    "value": 14.25
+   },
+   {
+    "percentile": 0.9102979999999998,
+    "value": 14.5
+   },
+   {
+    "percentile": 0.9112337618999999,
+    "value": 14.75
+   },
+   {
+    "percentile": 0.9121695238199999,
+    "value": 15.0
+   },
+   {
+    "percentile": 0.91310528572,
+    "value": 15.25
+   },
+   {
+    "percentile": 0.9140410475999999,
+    "value": 15.5
+   },
+   {
+    "percentile": 0.91497680954,
+    "value": 15.75
+   },
+   {
+    "percentile": 0.91591257142,
+    "value": 16.0
+   },
+   {
+    "percentile": 0.9168483333199999,
+    "value": 16.25
+   },
+   {
+    "percentile": 0.91778409526,
+    "value": 16.5
+   },
+   {
+    "percentile": 0.9187198571399999,
+    "value": 16.75
+   },
+   {
+    "percentile": 0.91965561904,
+    "value": 17.0
+   },
+   {
+    "percentile": 0.92059138096,
+    "value": 17.25
+   },
+   {
+    "percentile": 0.9215271428599999,
+    "value": 17.5
+   },
+   {
+    "percentile": 0.92246290474,
+    "value": 17.75
+   },
+   {
+    "percentile": 0.92339866668,
+    "value": 18.0
+   },
+   {
+    "percentile": 0.9243344285799999,
+    "value": 18.25
+   },
+   {
+    "percentile": 0.9252701904599998,
+    "value": 18.5
+   },
+   {
+    "percentile": 0.9262059523999999,
+    "value": 18.75
+   },
+   {
+    "percentile": 0.92714171428,
+    "value": 19.0
+   },
+   {
+    "percentile": 0.92807747618,
+    "value": 19.25
+   },
+   {
+    "percentile": 0.9290132380999999,
+    "value": 19.5
+   },
+   {
+    "percentile": 0.929949,
+    "value": 19.75
+   },
+   {
+    "percentile": 0.9308847619,
+    "value": 20.0
+   },
+   {
+    "percentile": 0.9318205238199999,
+    "value": 20.25
+   },
+   {
+    "percentile": 0.93275628572,
+    "value": 20.5
+   },
+   {
+    "percentile": 0.9336920475999999,
+    "value": 20.75
+   },
+   {
+    "percentile": 0.93462780954,
+    "value": 21.0
+   },
+   {
+    "percentile": 0.93556357142,
+    "value": 21.25
+   },
+   {
+    "percentile": 0.9364993333200001,
+    "value": 21.5
+   },
+   {
+    "percentile": 0.93743509526,
+    "value": 21.75
+   },
+   {
+    "percentile": 0.93837085714,
+    "value": 22.0
+   },
+   {
+    "percentile": 0.9393066190399999,
+    "value": 22.25
+   },
+   {
+    "percentile": 0.94024238096,
+    "value": 22.5
+   },
+   {
+    "percentile": 0.9411781428599999,
+    "value": 22.75
+   },
+   {
+    "percentile": 0.9421139047399999,
+    "value": 23.0
+   },
+   {
+    "percentile": 0.94304966668,
+    "value": 23.25
+   },
+   {
+    "percentile": 0.9439854285799999,
+    "value": 23.5
+   },
+   {
+    "percentile": 0.94492119046,
+    "value": 23.75
+   },
+   {
+    "percentile": 0.9458569524,
+    "value": 24.0
+   },
+   {
+    "percentile": 0.9467927142800001,
+    "value": 24.25
+   },
+   {
+    "percentile": 0.94772847618,
+    "value": 24.5
+   },
+   {
+    "percentile": 0.9486642380999999,
+    "value": 24.75
+   },
+   {
+    "percentile": 0.9496,
+    "value": 25.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -25.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 25.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.051873,
+  0.05295,
+  0.054027,
+  0.055105,
+  0.056182,
+  0.057259,
+  0.058337,
+  0.059414,
+  0.060491,
+  0.061569,
+  0.062646,
+  0.063723,
+  0.064801,
+  0.065878,
+  0.066955,
+  0.068033,
+  0.06911,
+  0.070188,
+  0.071265,
+  0.072342,
+  0.07342,
+  0.074497,
+  0.075574,
+  0.076652,
+  0.077729,
+  0.078806,
+  0.079884,
+  0.080961,
+  0.082038,
+  0.083116,
+  0.084193,
+  0.08527,
+  0.086348,
+  0.087425,
+  0.088503,
+  0.08958,
+  0.090657,
+  0.091735,
+  0.092812,
+  0.093889,
+  0.094967,
+  0.096044,
+  0.097121,
+  0.098199,
+  0.099276,
+  0.100353,
+  0.101431,
+  0.102508,
+  0.105131,
+  0.107754,
+  0.112047,
+  0.11634,
+  0.120634,
+  0.124927,
+  0.130124,
+  0.135321,
+  0.140518,
+  0.145715,
+  0.150912,
+  0.156109,
+  0.161306,
+  0.166503,
+  0.1717,
+  0.176897,
+  0.182094,
+  0.187291,
+  0.192488,
+  0.197685,
+  0.205347,
+  0.213009,
+  0.22147,
+  0.229931,
+  0.239476,
+  0.249021,
+  0.258567,
+  0.268112,
+  0.277657,
+  0.287203,
+  0.296748,
+  0.306293,
+  0.315839,
+  0.325384,
+  0.334929,
+  0.344475,
+  0.35402,
+  0.363565,
+  0.373111,
+  0.382656,
+  0.393038,
+  0.40342,
+  0.416101,
+  0.428783,
+  0.442479,
+  0.456174,
+  0.46987,
+  0.483566,
+  0.497261,
+  0.510957,
+  0.524653,
+  0.538349,
+  0.552044,
+  0.56574,
+  0.578599,
+  0.591458,
+  0.602683,
+  0.613908,
+  0.623453,
+  0.632999,
+  0.642544,
+  0.652089,
+  0.661635,
+  0.67118,
+  0.680725,
+  0.690271,
+  0.699816,
+  0.709361,
+  0.718906,
+  0.728452,
+  0.737997,
+  0.747542,
+  0.757088,
+  0.766633,
+  0.774226,
+  0.781819,
+  0.789412,
+  0.797005,
+  0.803908,
+  0.810811,
+  0.816116,
+  0.821422,
+  0.826727,
+  0.832033,
+  0.837338,
+  0.842644,
+  0.847949,
+  0.853255,
+  0.85856,
+  0.863866,
+  0.869171,
+  0.874477,
+  0.877939,
+  0.8814,
+  0.884862,
+  0.888324,
+  0.890875,
+  0.893426,
+  0.895978,
+  0.898529,
+  0.899504,
+  0.900478,
+  0.901453,
+  0.902427,
+  0.903402,
+  0.904376,
+  0.905351,
+  0.906325,
+  0.9073,
+  0.908274,
+  0.909249,
+  0.910223,
+  0.911198,
+  0.912173,
+  0.913147,
+  0.914122,
+  0.915096,
+  0.916071,
+  0.917045,
+  0.91802,
+  0.918994,
+  0.919969,
+  0.920943,
+  0.921918,
+  0.922892,
+  0.923867,
+  0.924841,
+  0.925816,
+  0.926791,
+  0.927765,
+  0.92874,
+  0.929714,
+  0.930689,
+  0.931663,
+  0.932638,
+  0.933612,
+  0.934587,
+  0.935561,
+  0.936536,
+  0.93751,
+  0.938485,
+  0.939459,
+  0.940434,
+  0.941409,
+  0.942383,
+  0.943358,
+  0.944332,
+  0.945307,
+  0.946281,
+  0.947256,
+  0.94823,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 46204,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.051365,
+    0.05233,
+    0.053294,
+    0.054259,
+    0.055224,
+    0.056189,
+    0.057154,
+    0.058119,
+    0.059083,
+    0.060048,
+    0.061013,
+    0.061978,
+    0.062943,
+    0.063907,
+    0.064872,
+    0.065837,
+    0.066802,
+    0.067767,
+    0.068731,
+    0.069696,
+    0.070661,
+    0.071626,
+    0.072591,
+    0.073556,
+    0.07452,
+    0.075485,
+    0.07645,
+    0.077415,
+    0.07838,
+    0.079344,
+    0.080309,
+    0.081274,
+    0.082239,
+    0.083204,
+    0.084169,
+    0.085133,
+    0.086098,
+    0.087063,
+    0.088028,
+    0.088993,
+    0.089957,
+    0.090922,
+    0.091887,
+    0.092852,
+    0.093817,
+    0.094781,
+    0.095746,
+    0.096711,
+    0.097676,
+    0.098641,
+    0.099606,
+    0.10057,
+    0.101535,
+    0.1025,
+    0.108725,
+    0.11495,
+    0.121175,
+    0.1274,
+    0.133625,
+    0.13985,
+    0.146075,
+    0.1523,
+    0.158525,
+    0.16475,
+    0.170975,
+    0.1772,
+    0.183425,
+    0.18965,
+    0.195875,
+    0.2021,
+    0.212661,
+    0.223221,
+    0.233782,
+    0.244343,
+    0.254903,
+    0.265464,
+    0.276024,
+    0.286585,
+    0.297146,
+    0.307706,
+    0.318267,
+    0.328828,
+    0.339388,
+    0.349949,
+    0.36051,
+    0.37107,
+    0.381631,
+    0.392191,
+    0.403394,
+    0.417167,
+    0.430939,
+    0.444711,
+    0.458483,
+    0.472256,
+    0.486028,
+    0.4998,
+    0.513572,
+    0.527344,
+    0.541117,
+    0.554889,
+    0.568661,
+    0.582433,
+    0.596206,
+    0.607409,
+    0.617969,
+    0.62853,
+    0.63909,
+    0.649651,
+    0.660212,
+    0.670772,
+    0.681333,
+    0.691894,
+    0.702454,
+    0.713015,
+    0.723576,
+    0.734136,
+    0.744697,
+    0.755257,
+    0.765818,
+    0.776379,
+    0.786939,
+    0.7975,
+    0.803725,
+    0.80995,
+    0.816175,
+    0.8224,
+    0.828625,
+    0.83485,
+    0.841075,
+    0.8473,
+    0.853525,
+    0.85975,
+    0.865975,
+    0.8722,
+    0.878425,
+    0.88465,
+    0.890875,
+    0.8971,
+    0.897947,
+    0.898794,
+    0.89964,
+    0.900487,
+    0.901334,
+    0.902181,
+    0.903027,
+    0.903874,
+    0.904721,
+    0.905568,
+    0.906415,
+    0.907261,
+    0.908108,
+    0.908955,
+    0.909802,
+    0.910648,
+    0.911495,
+    0.912342,
+    0.913189,
+    0.914035,
+    0.914882,
+    0.915729,
+    0.916576,
+    0.917423,
+    0.918269,
+    0.919116,
+    0.919963,
+    0.92081,
+    0.921656,
+    0.922503,
+    0.92335,
+    0.924197,
+    0.925044,
+    0.92589,
+    0.926737,
+    0.927584,
+    0.928431,
+    0.929277,
+    0.930124,
+    0.930971,
+    0.931818,
+    0.932665,
+    0.933511,
+    0.934358,
+    0.935205,
+    0.936052,
+    0.936898,
+    0.937745,
+    0.938592,
+    0.939439,
+    0.940285,
+    0.941132,
+    0.941979,
+    0.942826,
+    0.943673,
+    0.944519,
+    0.945366,
+    0.946213,
+    0.94706,
+    0.947906,
+    0.948753,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -11.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -7.5
+     },
+     {
+      "percentile": 0.4,
+      "value": -2.8
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.8
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 9.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -25.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 25.0,
+    "zero_point": null
+   },
+   "question_id": 46204,
+   "reasoning": "(a) The outcome is known on Dec 18, 2026, 14 days from today (Dec 4).\n\n(b) If nothing changed, both returns are 0 and the difference is 0 pp.\n\n(c) If the current trend continued, oil has been volatile and elevated, with backwardation and a 2027 surplus priced in. ES has been weak after a negative payrolls report. There is no clear trend to extrapolate, so I center near 0, with a slight negative tilt from the CL roll.\n\n(d) Experts and markets: the research found no forecasts. Oil is pricing a 2027 surplus through the backwardated curve. Crude implied volatility is probably about 40-50% annualized, which gives a two-week standard deviation of roughly 8-10%. ES volatility is about 15-20% annualized, which gives roughly 3-4% over two weeks. Their correlation is low, so the difference has a standard deviation of roughly 9%.\n\nYahoo's continuous CL series likely rolls from January to February around Dec 11-19. In steep backwardation the spread could be $0.5-1.5, or roughly 0.6-1.8%, which biases CL_return down. The ES roll to March adds about +0.3-0.5% to ES, which biases the difference down a bit more. Together this is a bias of about -1 to -2 pp. Yahoo's CL=F actually tends to hold the January contract until near its expiry (about Dec 21), so the roll may not occur before Dec 18. I therefore use a bias of about -0.8 pp.\n\n(e) Low scenario: a de-escalation with Iran, a surplus narrative, or OPEC+ supply increases push oil down 10-15% while equities rally, giving a result of -15 to -20 pp.\n\n(f) High scenario: a major attack on Gulf energy infrastructure or a Strait of Hormuz disruption sends oil up 15-25% while equities fall, giving a result of +20 pp or more.\n\n(g) The most recent values are WTI January at $83.15 (settle Dec 4) and the S&P cash index at 7,405.98 (Dec 3). The ES close of about 7,373.75 on Dec 4 is unverified. The forecast is a difference in returns, so it is centered near 0 with a slight negative tilt and wide tails.\n\nPercentile 10: -11.5\nPercentile 20: -7.5\nPercentile 40: -2.8\nPercentile 60: 0.8\nPercentile 80: 5.5\nPercentile 90: 9.5",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051365,
+    0.05233,
+    0.053294,
+    0.054259,
+    0.055224,
+    0.056189,
+    0.057154,
+    0.058119,
+    0.059083,
+    0.060048,
+    0.061013,
+    0.061978,
+    0.062943,
+    0.063907,
+    0.064872,
+    0.065837,
+    0.066802,
+    0.067767,
+    0.068731,
+    0.069696,
+    0.070661,
+    0.071626,
+    0.072591,
+    0.073556,
+    0.07452,
+    0.075485,
+    0.07645,
+    0.077415,
+    0.07838,
+    0.079344,
+    0.080309,
+    0.081274,
+    0.082239,
+    0.083204,
+    0.084169,
+    0.085133,
+    0.086098,
+    0.087063,
+    0.088028,
+    0.088993,
+    0.089957,
+    0.090922,
+    0.091887,
+    0.092852,
+    0.093817,
+    0.094781,
+    0.095746,
+    0.096711,
+    0.097676,
+    0.098641,
+    0.099606,
+    0.10057,
+    0.101535,
+    0.1025,
+    0.108039,
+    0.113578,
+    0.119117,
+    0.124656,
+    0.130194,
+    0.135733,
+    0.141272,
+    0.146811,
+    0.15235,
+    0.157889,
+    0.163428,
+    0.168967,
+    0.174506,
+    0.180044,
+    0.185583,
+    0.191122,
+    0.196661,
+    0.2022,
+    0.213228,
+    0.224256,
+    0.235283,
+    0.246311,
+    0.257339,
+    0.268367,
+    0.279394,
+    0.290422,
+    0.30145,
+    0.312478,
+    0.323506,
+    0.334533,
+    0.345561,
+    0.356589,
+    0.367617,
+    0.378644,
+    0.389672,
+    0.4007,
+    0.414864,
+    0.429029,
+    0.443193,
+    0.457357,
+    0.471521,
+    0.485686,
+    0.49985,
+    0.514014,
+    0.528179,
+    0.542343,
+    0.556507,
+    0.570671,
+    0.584836,
+    0.599,
+    0.610028,
+    0.621056,
+    0.632083,
+    0.643111,
+    0.654139,
+    0.665167,
+    0.676194,
+    0.687222,
+    0.69825,
+    0.709278,
+    0.720306,
+    0.731333,
+    0.742361,
+    0.753389,
+    0.764417,
+    0.775444,
+    0.786472,
+    0.7975,
+    0.803039,
+    0.808578,
+    0.814117,
+    0.819656,
+    0.825194,
+    0.830733,
+    0.836272,
+    0.841811,
+    0.84735,
+    0.852889,
+    0.858428,
+    0.863967,
+    0.869506,
+    0.875044,
+    0.880583,
+    0.886122,
+    0.891661,
+    0.8972,
+    0.898073,
+    0.898947,
+    0.89982,
+    0.900693,
+    0.901567,
+    0.90244,
+    0.903313,
+    0.904187,
+    0.90506,
+    0.905933,
+    0.906807,
+    0.90768,
+    0.908553,
+    0.909427,
+    0.9103,
+    0.911173,
+    0.912047,
+    0.91292,
+    0.913793,
+    0.914667,
+    0.91554,
+    0.916413,
+    0.917287,
+    0.91816,
+    0.919033,
+    0.919907,
+    0.92078,
+    0.921653,
+    0.922527,
+    0.9234,
+    0.924273,
+    0.925147,
+    0.92602,
+    0.926893,
+    0.927767,
+    0.92864,
+    0.929513,
+    0.930387,
+    0.93126,
+    0.932133,
+    0.933007,
+    0.93388,
+    0.934753,
+    0.935627,
+    0.9365,
+    0.937373,
+    0.938247,
+    0.93912,
+    0.939993,
+    0.940867,
+    0.94174,
+    0.942613,
+    0.943487,
+    0.94436,
+    0.945233,
+    0.946107,
+    0.94698,
+    0.947853,
+    0.948727,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -11.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -7.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -2.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 1.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 10.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -25.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 25.0,
+    "zero_point": null
+   },
+   "question_id": 46204,
+   "reasoning": "(a) The outcome is known on Dec 18, 2026, which is 14 days from today (Dec 4).\n\n(b) If nothing changed, both returns are 0 and the difference is 0.0 pp.\n\n(c) If the current trend continued, oil has been volatile with recent daily moves of 1-5%. It is elevated near $83 amid geopolitical risk, and the market is pricing a 2027 surplus, so the trend gives no clear direction. The ES trend is mildly weak after a poor jobs report (payrolls -6,000). The central estimate stays near 0.\n\n(d) Experts and markets: I found no explicit forecasts. Oil's curve is backwardated, which implies an expected drift down in futures, but that is small over two weeks. Oil is in a high-volatility regime, probably 45-55% annualized. Over 2 weeks (10 trading days) that gives a standard deviation of roughly 9-10%. ES volatility is about 16-20% annualized, so about 3.5% over 2 weeks. The correlation is low. The spread's standard deviation is therefore about 9-10 pp. The question creator's bounds of \u00b125 are consistent with that.\n\n(e) Low outcome: a de-escalation with Iran, or OPEC+ supply news, a glut narrative, or a CL roll drop in Yahoo's series. Oil falls 15% while equities rally, giving about -18 pp.\n\n(f) High outcome: a major attack on Gulf infrastructure or a Hormuz disruption sends oil up 20% while equities sell off, giving about +22 pp.\n\n(g) The most recent values are WTI January at $83.15 (Dec 4 settle per Rigzone, with Trading Economics showing $82.14 on a CFD basis) and the S&P cash index at 7,405.98 (Dec 3), with ES about 7,370-7,375 unverified. The levels are recent. Roll effects add uncertainty: an early ES roll to March would add a premium of about 0.5% or more to ES_return, which lowers the spread, and a CL roll to February would lower CL_return. Both effects push the spread slightly negative. I center the forecast at about -0.5 pp with fat tails, using a standard deviation of roughly 8-9 pp.\n\n\"\nPercentile 10: -11.5\nPercentile 20: -7.0\nPercentile 40: -2.5\nPercentile 60: 1.0\nPercentile 80: 5.5\nPercentile 90: 10.0\n\"",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051438,
+    0.052476,
+    0.053514,
+    0.054552,
+    0.05559,
+    0.056628,
+    0.057666,
+    0.058704,
+    0.059742,
+    0.06078,
+    0.061818,
+    0.062856,
+    0.063894,
+    0.064932,
+    0.06597,
+    0.067008,
+    0.068046,
+    0.069084,
+    0.070122,
+    0.07116,
+    0.072198,
+    0.073236,
+    0.074274,
+    0.075312,
+    0.07635,
+    0.077388,
+    0.078426,
+    0.079464,
+    0.080502,
+    0.08154,
+    0.082578,
+    0.083616,
+    0.084654,
+    0.085692,
+    0.08673,
+    0.087768,
+    0.088806,
+    0.089844,
+    0.090882,
+    0.09192,
+    0.092958,
+    0.093996,
+    0.095034,
+    0.096072,
+    0.09711,
+    0.098148,
+    0.099186,
+    0.100224,
+    0.101262,
+    0.1023,
+    0.107839,
+    0.113378,
+    0.118917,
+    0.124456,
+    0.129994,
+    0.135533,
+    0.141072,
+    0.146611,
+    0.15215,
+    0.157689,
+    0.163228,
+    0.168767,
+    0.174306,
+    0.179844,
+    0.185383,
+    0.190922,
+    0.196461,
+    0.202,
+    0.21193,
+    0.22186,
+    0.23179,
+    0.24172,
+    0.25165,
+    0.26158,
+    0.27151,
+    0.28144,
+    0.29137,
+    0.3013,
+    0.31123,
+    0.32116,
+    0.33109,
+    0.34102,
+    0.35095,
+    0.36088,
+    0.37081,
+    0.38074,
+    0.39067,
+    0.4006,
+    0.414764,
+    0.428929,
+    0.443093,
+    0.457257,
+    0.471421,
+    0.485586,
+    0.49975,
+    0.513914,
+    0.528079,
+    0.542243,
+    0.556407,
+    0.570571,
+    0.584736,
+    0.5989,
+    0.60883,
+    0.61876,
+    0.62869,
+    0.63862,
+    0.64855,
+    0.65848,
+    0.66841,
+    0.67834,
+    0.68827,
+    0.6982,
+    0.70813,
+    0.71806,
+    0.72799,
+    0.73792,
+    0.74785,
+    0.75778,
+    0.76771,
+    0.77764,
+    0.78757,
+    0.7975,
+    0.803039,
+    0.808578,
+    0.814117,
+    0.819656,
+    0.825194,
+    0.830733,
+    0.836272,
+    0.841811,
+    0.84735,
+    0.852889,
+    0.858428,
+    0.863967,
+    0.869506,
+    0.875044,
+    0.880583,
+    0.886122,
+    0.891661,
+    0.8972,
+    0.898073,
+    0.898947,
+    0.89982,
+    0.900693,
+    0.901567,
+    0.90244,
+    0.903313,
+    0.904187,
+    0.90506,
+    0.905933,
+    0.906807,
+    0.90768,
+    0.908553,
+    0.909427,
+    0.9103,
+    0.911173,
+    0.912047,
+    0.91292,
+    0.913793,
+    0.914667,
+    0.91554,
+    0.916413,
+    0.917287,
+    0.91816,
+    0.919033,
+    0.919907,
+    0.92078,
+    0.921653,
+    0.922527,
+    0.9234,
+    0.924273,
+    0.925147,
+    0.92602,
+    0.926893,
+    0.927767,
+    0.92864,
+    0.929513,
+    0.930387,
+    0.93126,
+    0.932133,
+    0.933007,
+    0.93388,
+    0.934753,
+    0.935627,
+    0.9365,
+    0.937373,
+    0.938247,
+    0.93912,
+    0.939993,
+    0.940867,
+    0.94174,
+    0.942613,
+    0.943487,
+    0.94436,
+    0.945233,
+    0.946107,
+    0.94698,
+    0.947853,
+    0.948727,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -12.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -8.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -3.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.8,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 10.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -25.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 25.0,
+    "zero_point": null
+   },
+   "question_id": 46204,
+   "reasoning": "(a) The outcome is known on Dec 18, 2026, 14 days from today (Dec 4).\n\n(b) If nothing changed, both returns are 0 and the result is 0.0 pp.\n\n(c) If the current trend continued, oil has been volatile with a geopolitical premium, and the S&P has been soft after a weak jobs report. There is no clear drift, so the central estimate stays near 0.\n\n(d) I found no market or expert forecast for the spread. Oil futures are backwardated and the market is pricing a 2027 surplus, which tilts slightly negative for CL. The ES roll to March, if Yahoo switches early, would add roughly 0.3-0.5% to ES, which also tilts the spread slightly negative. A CL roll before Dec 18 would push CL down by perhaps 1-2% given the backwardation, but the research suggests Yahoo rolls near expiry, so that risk is limited.\n\n(e) Low outcome: Iran tensions de-escalate, the surplus narrative takes over, and oil falls 10-15% while equities rally on a Fed cut. The spread would be about -12 to -15 pp.\n\n(f) High outcome: a new attack on Gulf energy infrastructure or a Hormuz disruption sends oil up 15% or more while equities fall on a weak labor market. The spread would be +15 to +20 pp.\n\n(g) The most recent values are from Dec 4, 2026. WTI January settled at about $83.15 (Rigzone), though Trading Economics shows $82.14. ES was roughly 7,370-7,375, unverified. Both are recent, but neither close is confirmed, so I widen the interval slightly.\n\nOil's volatility looks elevated, perhaps 50% annualized. Over two weeks that gives a standard deviation of about 50% \u00d7 sqrt(10/252) \u2248 10%. ES adds about 2%, so the spread standard deviation is roughly 9-10 pp. I shade the median slightly negative and use fat tails.\n\nPercentile 10: -12.5\nPercentile 20: -8.0\nPercentile 40: -3.0\nPercentile 60: 0.5\nPercentile 80: 5.5\nPercentile 90: 10.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051479,
+    0.052558,
+    0.053637,
+    0.054717,
+    0.055796,
+    0.056875,
+    0.057954,
+    0.059033,
+    0.060112,
+    0.061192,
+    0.062271,
+    0.06335,
+    0.064429,
+    0.065508,
+    0.066587,
+    0.067667,
+    0.068746,
+    0.069825,
+    0.070904,
+    0.071983,
+    0.073063,
+    0.074142,
+    0.075221,
+    0.0763,
+    0.077379,
+    0.078458,
+    0.079537,
+    0.080617,
+    0.081696,
+    0.082775,
+    0.083854,
+    0.084933,
+    0.086013,
+    0.087092,
+    0.088171,
+    0.08925,
+    0.090329,
+    0.091408,
+    0.092488,
+    0.093567,
+    0.094646,
+    0.095725,
+    0.096804,
+    0.097883,
+    0.098962,
+    0.100042,
+    0.101121,
+    0.1022,
+    0.10719,
+    0.11218,
+    0.11717,
+    0.12216,
+    0.12715,
+    0.13214,
+    0.13713,
+    0.14212,
+    0.14711,
+    0.1521,
+    0.15709,
+    0.16208,
+    0.16707,
+    0.17206,
+    0.17705,
+    0.18204,
+    0.18703,
+    0.19202,
+    0.19701,
+    0.202,
+    0.211032,
+    0.220064,
+    0.229095,
+    0.238127,
+    0.247159,
+    0.256191,
+    0.265223,
+    0.274255,
+    0.283286,
+    0.292318,
+    0.30135,
+    0.310382,
+    0.319414,
+    0.328445,
+    0.337477,
+    0.346509,
+    0.355541,
+    0.364573,
+    0.373605,
+    0.382636,
+    0.391668,
+    0.4007,
+    0.414864,
+    0.429029,
+    0.443193,
+    0.457357,
+    0.471521,
+    0.485686,
+    0.49985,
+    0.514014,
+    0.528179,
+    0.542343,
+    0.556507,
+    0.570671,
+    0.584836,
+    0.599,
+    0.608032,
+    0.617064,
+    0.626095,
+    0.635127,
+    0.644159,
+    0.653191,
+    0.662223,
+    0.671255,
+    0.680286,
+    0.689318,
+    0.69835,
+    0.707382,
+    0.716414,
+    0.725445,
+    0.734477,
+    0.743509,
+    0.752541,
+    0.761573,
+    0.770605,
+    0.779636,
+    0.788668,
+    0.7977,
+    0.803239,
+    0.808778,
+    0.814317,
+    0.819856,
+    0.825394,
+    0.830933,
+    0.836472,
+    0.842011,
+    0.84755,
+    0.853089,
+    0.858628,
+    0.864167,
+    0.869706,
+    0.875244,
+    0.880783,
+    0.886322,
+    0.891861,
+    0.8974,
+    0.898332,
+    0.899264,
+    0.900196,
+    0.901129,
+    0.902061,
+    0.902993,
+    0.903925,
+    0.904857,
+    0.905789,
+    0.906721,
+    0.907654,
+    0.908586,
+    0.909518,
+    0.91045,
+    0.911382,
+    0.912314,
+    0.913246,
+    0.914179,
+    0.915111,
+    0.916043,
+    0.916975,
+    0.917907,
+    0.918839,
+    0.919771,
+    0.920704,
+    0.921636,
+    0.922568,
+    0.9235,
+    0.924432,
+    0.925364,
+    0.926296,
+    0.927229,
+    0.928161,
+    0.929093,
+    0.930025,
+    0.930957,
+    0.931889,
+    0.932821,
+    0.933754,
+    0.934686,
+    0.935618,
+    0.93655,
+    0.937482,
+    0.938414,
+    0.939346,
+    0.940279,
+    0.941211,
+    0.942143,
+    0.943075,
+    0.944007,
+    0.944939,
+    0.945871,
+    0.946804,
+    0.947736,
+    0.948668,
+    0.9496
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -13.0
+     },
+     {
+      "percentile": 0.2,
+      "value": -8.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -2.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 1.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 11.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -25.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 25.0,
+    "zero_point": null
+   },
+   "question_id": 46204,
+   "reasoning": "(a) **Time left:** The window runs Dec 7\u201318, 2026. P\u2080 is the Dec 4 close and P\u2081 is the Dec 18 close. The outcome will be known on Dec 18, about two weeks (10 trading days) from now.\n\n(b) **If nothing changed:** Both returns would be 0, so the result would be 0.0 pp. Contract-roll artifacts could still move it. A CL roll into a backwardated February contract would push it down. An ES roll into the March contract, which trades at a premium, would push ES_return up and the result down.\n\n(c) **If the current trend continued:** Late in the week oil was fading. WTI fell 1.4% to about $83.15 as the market priced a 2027 surplus. ES dipped but recovered after weak payrolls. Extending that gives a mildly negative result, around -2 to -3 pp.\n\n(d) **Experts and markets:**\n- Oil volatility is very high: the 52-week range is $55\u2013119 and recent daily moves reach 5%. Implied volatility of roughly 40\u201350% means a two-week oil standard deviation of about 8\u201310%.\n- ES two-week standard deviation is about 3\u20134%, and the correlation with oil is low.\n- That puts the standard deviation of the difference near 9 pp, with fat tails.\n- The expected drift is slightly negative. Backwardation implies roll-down, and a possible switch to the March ES contract would add roughly 0.8% to ES. I centre the forecast near -1 pp.\n\n(e) **Low scenario:** A ceasefire or de-escalation with Iran and the Houthis, combined with OPEC+ supply news, collapses the geopolitical premium. WTI drops 15\u201320% while equities rally on Fed cuts. The result is around -20 to -25 pp.\n\n(f) **High scenario:** Strikes on Iran or major disruption to Gulf infrastructure or shipping send WTI above $100 (+20\u201330%) while stocks sell off. The result is +25 pp or more.\n\n(g) **Latest values:** WTI January settled at about $83.15 on Dec 4, 2026, per Rigzone (Trading Economics shows a conflicting $82.14). ES is about 7,370\u20137,375 on Dec 4 (unverified). The question uses returns, so the forecast is centred on 0 adjusted for drift and roll effects. I widened the interval because the closes and roll timing are unconfirmed.\n\nPercentile 10: -13\nPercentile 20: -8\nPercentile 40: -2.5\nPercentile 60: 1\nPercentile 80: 6.5\nPercentile 90: 11",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051438,
+    0.052476,
+    0.053514,
+    0.054552,
+    0.05559,
+    0.056628,
+    0.057666,
+    0.058704,
+    0.059742,
+    0.06078,
+    0.061818,
+    0.062856,
+    0.063894,
+    0.064932,
+    0.06597,
+    0.067008,
+    0.068046,
+    0.069084,
+    0.070122,
+    0.07116,
+    0.072198,
+    0.073236,
+    0.074274,
+    0.075312,
+    0.07635,
+    0.077388,
+    0.078426,
+    0.079464,
+    0.080502,
+    0.08154,
+    0.082578,
+    0.083616,
+    0.084654,
+    0.085692,
+    0.08673,
+    0.087768,
+    0.088806,
+    0.089844,
+    0.090882,
+    0.09192,
+    0.092958,
+    0.093996,
+    0.095034,
+    0.096072,
+    0.09711,
+    0.098148,
+    0.099186,
+    0.100224,
+    0.101262,
+    0.1023,
+    0.10729,
+    0.11228,
+    0.11727,
+    0.12226,
+    0.12725,
+    0.13224,
+    0.13723,
+    0.14222,
+    0.14721,
+    0.1522,
+    0.15719,
+    0.16218,
+    0.16717,
+    0.17216,
+    0.17715,
+    0.18214,
+    0.18713,
+    0.19212,
+    0.19711,
+    0.2021,
+    0.211132,
+    0.220164,
+    0.229195,
+    0.238227,
+    0.247259,
+    0.256291,
+    0.265323,
+    0.274355,
+    0.283386,
+    0.292418,
+    0.30145,
+    0.310482,
+    0.319514,
+    0.328545,
+    0.337577,
+    0.346609,
+    0.355641,
+    0.364673,
+    0.373705,
+    0.382736,
+    0.391768,
+    0.4008,
+    0.414964,
+    0.429129,
+    0.443293,
+    0.457457,
+    0.471621,
+    0.485786,
+    0.49995,
+    0.514114,
+    0.528279,
+    0.542443,
+    0.556607,
+    0.570771,
+    0.584936,
+    0.5991,
+    0.608132,
+    0.617164,
+    0.626195,
+    0.635227,
+    0.644259,
+    0.653291,
+    0.662323,
+    0.671355,
+    0.680386,
+    0.689418,
+    0.69845,
+    0.707482,
+    0.716514,
+    0.725545,
+    0.734577,
+    0.743609,
+    0.752641,
+    0.761673,
+    0.770705,
+    0.779736,
+    0.788768,
+    0.7978,
+    0.80279,
+    0.80778,
+    0.81277,
+    0.81776,
+    0.82275,
+    0.82774,
+    0.83273,
+    0.83772,
+    0.84271,
+    0.8477,
+    0.85269,
+    0.85768,
+    0.86267,
+    0.86766,
+    0.87265,
+    0.87764,
+    0.88263,
+    0.88762,
+    0.89261,
+    0.8976,
+    0.8986,
+    0.8996,
+    0.9006,
+    0.9016,
+    0.9026,
+    0.9036,
+    0.9046,
+    0.9056,
+    0.9066,
+    0.9076,
+    0.9086,
+    0.9096,
+    0.9106,
+    0.9116,
+    0.9126,
+    0.9136,
+    0.9146,
+    0.9156,
+    0.9166,
+    0.9176,
+    0.9186,
+    0.9196,
+    0.9206,
+    0.9216,
+    0.9226,
+    0.9236,
+    0.9246,
+    0.9256,
+    0.9266,
+    0.9276,
+    0.9286,
+    0.9296,
+    0.9306,
+    0.9316,
+    0.9326,
+    0.9336,
+    0.9346,
+    0.9356,
+    0.9366,
+    0.9376,
+    0.9386,
+    0.9396,
+    0.9406,
+    0.9416,
+    0.9426,
+    0.9436,
+    0.9446,
+    0.9456,
+    0.9466,
+    0.9476,
+    0.9486,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -12.5
+     },
+     {
+      "percentile": 0.2,
+      "value": -7.5
+     },
+     {
+      "percentile": 0.4,
+      "value": -2.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.8,
+      "value": 7.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 12.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -25.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 25.0,
+    "zero_point": null
+   },
+   "question_id": 46204,
+   "reasoning": "**(a) Time left:** The period runs Dec 7\u201318, 2026. P\u2080 is the Dec 4 close and P\u2081 is the Dec 18 close, so the outcome is known on Dec 18, about two weeks from now.\n\n**(b) If nothing changed:** Both returns would be 0, so the result would be 0.0 pp.\n\n**(c) If the current trend continued:** Crude closed the week soft at $83.15, down 1.4% on Dec 4, and the market is pricing a 2027 surplus. ES dipped on a weak payrolls print. Extending these short-term drifts gives a mildly negative result, roughly \u22121 to \u22123 pp, but momentum this short is weak evidence.\n\n**(d) Expectations of experts and markets:** Futures prices are roughly martingales, so the expected spread is near zero.\n- **Oil volatility:** The geopolitical backdrop (Iran and Houthi attacks, a 52-week range of $55 to $119) suggests implied volatility of about 45\u201355%. That implies a two-week standard deviation of about 9\u201311%.\n- **ES volatility:** VIX around 20 implies a two-week ES standard deviation of about 4%.\n- **Combined spread:** The CL\u2013ES spread should have a standard deviation of roughly 10 pp, with fat tails from geopolitical risk.\n- **Roll effects:**\n  - Yahoo's CL=F appears to roll at expiry. The January contract settles around Dec 21, after the period ends, so backwardation roll-down probably won't affect the result.\n  - If ES=F switches to the March contract before Dec 18, the roll premium of about 0.7\u20131% would raise ES_return. That is a small negative bias of about \u22120.3 pp in expectation.\n\n**(e) Low scenario:** A US\u2013Iran de-escalation or ceasefire, combined with OPEC+ surplus headlines, drops WTI 15\u201320%. A dovish Fed lifts ES 3%. The result would be about \u221220 pp.\n\n**(f) High scenario:** Major strikes on Gulf energy infrastructure or a Hormuz disruption send WTI up 20%+, while equities sell off 3\u20135%. The result would be +25 pp or more.\n\n**(g) Latest levels:** WTI January settled at $83.15 on Dec 4, 2026. ES is about 7,370\u20137,375 on Dec 4, unverified; the cash S&P was 7,405.98 on Dec 3. The forecast is a return spread, so I centre it on about 0 pp with a slight negative tilt.\n\nPercentile 10: -12.5\nPercentile 20: -7.5\nPercentile 40: -2.0\nPercentile 60: 1.5\nPercentile 80: 7.0\nPercentile 90: 12.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051479,
+    0.052558,
+    0.053637,
+    0.054717,
+    0.055796,
+    0.056875,
+    0.057954,
+    0.059033,
+    0.060112,
+    0.061192,
+    0.062271,
+    0.06335,
+    0.064429,
+    0.065508,
+    0.066587,
+    0.067667,
+    0.068746,
+    0.069825,
+    0.070904,
+    0.071983,
+    0.073063,
+    0.074142,
+    0.075221,
+    0.0763,
+    0.077379,
+    0.078458,
+    0.079537,
+    0.080617,
+    0.081696,
+    0.082775,
+    0.083854,
+    0.084933,
+    0.086013,
+    0.087092,
+    0.088171,
+    0.08925,
+    0.090329,
+    0.091408,
+    0.092488,
+    0.093567,
+    0.094646,
+    0.095725,
+    0.096804,
+    0.097883,
+    0.098962,
+    0.100042,
+    0.101121,
+    0.1022,
+    0.10719,
+    0.11218,
+    0.11717,
+    0.12216,
+    0.12715,
+    0.13214,
+    0.13713,
+    0.14212,
+    0.14711,
+    0.1521,
+    0.15709,
+    0.16208,
+    0.16707,
+    0.17206,
+    0.17705,
+    0.18204,
+    0.18703,
+    0.19202,
+    0.19701,
+    0.202,
+    0.211032,
+    0.220064,
+    0.229095,
+    0.238127,
+    0.247159,
+    0.256191,
+    0.265223,
+    0.274255,
+    0.283286,
+    0.292318,
+    0.30135,
+    0.310382,
+    0.319414,
+    0.328445,
+    0.337477,
+    0.346509,
+    0.355541,
+    0.364573,
+    0.373605,
+    0.382636,
+    0.391668,
+    0.4007,
+    0.4131,
+    0.4255,
+    0.4379,
+    0.4503,
+    0.4627,
+    0.4751,
+    0.4875,
+    0.4999,
+    0.5123,
+    0.5247,
+    0.5371,
+    0.5495,
+    0.5619,
+    0.5743,
+    0.5867,
+    0.5991,
+    0.608132,
+    0.617164,
+    0.626195,
+    0.635227,
+    0.644259,
+    0.653291,
+    0.662323,
+    0.671355,
+    0.680386,
+    0.689418,
+    0.69845,
+    0.707482,
+    0.716514,
+    0.725545,
+    0.734577,
+    0.743609,
+    0.752641,
+    0.761673,
+    0.770705,
+    0.779736,
+    0.788768,
+    0.7978,
+    0.80279,
+    0.80778,
+    0.81277,
+    0.81776,
+    0.82275,
+    0.82774,
+    0.83273,
+    0.83772,
+    0.84271,
+    0.8477,
+    0.85269,
+    0.85768,
+    0.86267,
+    0.86766,
+    0.87265,
+    0.87764,
+    0.88263,
+    0.88762,
+    0.89261,
+    0.8976,
+    0.8986,
+    0.8996,
+    0.9006,
+    0.9016,
+    0.9026,
+    0.9036,
+    0.9046,
+    0.9056,
+    0.9066,
+    0.9076,
+    0.9086,
+    0.9096,
+    0.9106,
+    0.9116,
+    0.9126,
+    0.9136,
+    0.9146,
+    0.9156,
+    0.9166,
+    0.9176,
+    0.9186,
+    0.9196,
+    0.9206,
+    0.9216,
+    0.9226,
+    0.9236,
+    0.9246,
+    0.9256,
+    0.9266,
+    0.9276,
+    0.9286,
+    0.9296,
+    0.9306,
+    0.9316,
+    0.9326,
+    0.9336,
+    0.9346,
+    0.9356,
+    0.9366,
+    0.9376,
+    0.9386,
+    0.9396,
+    0.9406,
+    0.9416,
+    0.9426,
+    0.9436,
+    0.9446,
+    0.9456,
+    0.9466,
+    0.9476,
+    0.9486,
+    0.9496
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": -13.0
+     },
+     {
+      "percentile": 0.2,
+      "value": -8.0
+     },
+     {
+      "percentile": 0.4,
+      "value": -2.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.8,
+      "value": 7.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 12.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -25.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 25.0,
+    "zero_point": null
+   },
+   "question_id": 46204,
+   "reasoning": "(a) **Time left:** The period runs Dec 7 to Dec 18, 2026, so the outcome is known at the Dec 18 close, about two weeks from now.\n\n(b) **If nothing changed:** 0 pp. Prices are flat against the Dec 4 closes.\n\n(c) **If the current trend continued:**\n- Oil has been choppy, with geopolitical spikes and then fades on pricing of a 2027 surplus, so there is no clean trend. The latest move was down 1.4%.\n- ES is near highs but softened after a weak payroll report.\n- Extrapolation gives a slightly negative but near-zero result.\n\n(d) **Expert and market expectations:**\n- Futures prices are roughly martingales, so the expected spread before roll effects is about 0.\n- Oil volatility is elevated, roughly 40\u201350% annualized, judging from 1\u20135% daily moves and a 52-week range of $55\u2013119. That implies a two-week CL standard deviation of about 8\u201310%.\n- ES volatility is about 18%, which gives roughly 3.5% over two weeks. The correlation with oil is low.\n- The two-week spread therefore has a standard deviation of about 9\u201310 pp.\n\nRoll effects are another factor, and I am guessing at the probabilities:\n- Yahoo's ES=F may switch to the March contract before Dec 18. The March premium is about 0.6%, which would push ES_return up and the spread down.\n- CL=F may roll to February near the Jan contract's expiry (around Dec 18\u201321). The curve is backwardated, so that could cut about 2% from CL_return.\n- Net, I shift the median to about -1 pp.\n\n(e) **Low scenario:** A US\u2013Iran de-escalation or ceasefire, combined with an OPEC+ supply increase and the 2027 surplus narrative, could collapse the geopolitical risk premium. WTI would fall 15\u201320%, possibly worsened by a backwardation roll in the Yahoo series. Meanwhile a dovish Fed lifts ES. The result would be about -20 pp or lower.\n\n(f) **High scenario:** Escalation could involve US strikes on Iran, further tanker and infrastructure attacks, or disruption in Hormuz. WTI could spike 20% or more toward $100 while equities sell off. The result would be +20 to +30 pp.\n\n(g) **Latest values:** WTI January settled at $83.15 on Dec 4, 2026, per Rigzone. ES was about 7,374 on Dec 4, which is unverified; the cash S&P was 7,405.98 on Dec 3. The values are recent, so I centre on them with zero expected move, minus the small roll biases.\n\nPercentile 10: -13\nPercentile 20: -8\nPercentile 40: -2.5\nPercentile 60: 1.5\nPercentile 80: 7\nPercentile 90: 12",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Crude oil vs. S&P 500 futures, Dec 7\u201318, 2026**\n\n**1. Current state (as of Dec 4, 2026)**\n\n- **Crude:** WTI for January delivery slid 1.4% to settle at $83.15 a barrel in New York on Friday, Dec 4. Brent fell to about $91.63. Oil remains more than 40% higher this year, but the Rigzone report says the market is pricing a 2027 surplus. Recent daily moves were large: WTI rose 4.87% on Dec 1, then fell 1.67% on Dec 3. The 52-week WTI range is 54.98 to 119.48.\n- **Crude term structure:** The curve is in pronounced backwardation, meaning later months trade below front months. I did not find the exact January\u2013February WTI spread.\n- **S&P 500:** The cash index finished at 7,405.98 on Thursday, Dec 3. On Friday, futures were down roughly 1% early, then cut losses after a weak jobs report. The payroll data showed non-farm payrolls decreased by 6,000, and the unemployment rate stood at 4%. I did not confirm the Dec 4 futures close. One listing shows 7,373.75, but its metadata is inconsistent, so treat that figure as unverified. The VIX was about 20 in one snapshot, which is also undated.\n- **Geopolitics:** Crude rebounded midway through the week after attacks on tankers and energy infrastructure by Iran and Houthi rebels. Markets also reacted to President Donald Trump seemingly backing away from possible mass strikes on Iran after the midterms.\n\n**2. Contract mechanics (important for how Yahoo data will behave)**\n\n- **Start and end prices:** The period starts after the Dec 4 close (P\u2080) and ends on the Dec 18 close (P\u2081).\n- **ES:** The December contract (ESZ26) rolls on Monday 14 December 2026 and its last trading day is Friday 18 December. Yahoo's continuous ES=F series may switch to the March contract before Dec 18. The March contract normally trades at a premium to December, which would add an upward jump to the ES series. I did not confirm when Yahoo switches.\n- **CL:** The front month on Dec 4 is January 2027 (CLF27). The rollover schedule shows the January 2027 futures contract used from 11/14/2026 to 12/11/2026, then February 2027 (CLG27) from 12/12/2026. Because the curve is backwardated, a roll to February would likely produce a downward jump in Yahoo's continuous CL series. That would bias CL_return down, regardless of the spot move. The size of this effect is unknown because I did not find the Jan\u2013Feb spread.\n\n**3. Scheduled events before the question closes**\n\n- ES December contract roll on Dec 14 and expiry on Dec 18 (confirmed by the rollover calendar).\n- CL roll window around Dec 11\u201312 (above).\n- I did not verify the dates for the December Fed meeting, CPI release, or any OPEC+ meeting. These are the main scheduled macro and oil catalysts, so check them.\n\n**4. Base rate**\n\n- I did not find a historical distribution of two-week differences between CL and ES returns, so I cannot give a sourced base rate.\n- My own rough illustration (not sourced): with oil's recent daily moves of 1\u20135%, a two-week oil move could plausibly be several times larger than a two-week S&P move. The spread would then be driven mostly by oil. Check current oil implied volatility before relying on this.\n\n**5. Resolution if nothing changes**\n\n- If both futures finish exactly at their Dec 4 closes, both returns are 0 and the resolution is 0.0 pp.\n- Given current levels (WTI about $83.15, ES about 7,370\u20137,375), any non-zero result depends on the price moves in the period and on the roll effects described above.\n\n**Gaps:** I did not find the exact Dec 4 ES and CL settlement prices as confirmed closes, the Jan\u2013Feb crude spread, Yahoo's roll timing, or any historical base rate.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate: not found.** I found no counts or historical distribution for two-week CL-minus-ES return differences, so I can't give a sourced base rate.\n\n**Primary source: the Dec 4 close is still unconfirmed.** The Yahoo CL=F page I saw shows the Jan 2027 contract with a settlement date of 2026-12-21, but it had no Dec 4 close. Rigzone's Dec 4 report gives the WTI January settle at $83.15, down 1.4%, and was filed at 3:43 PM EST. Trading Economics shows $82.14, down 2.64%, on a CFD basis, which conflicts with Rigzone. A MarketsFN page quoting $90.86 looks stale and should be ignored. I found no confirmed Dec 4 ES=F value.\n\n**Evidence against the first rundown's roll-driven CL bias:**\n- The first rundown says Yahoo's CL series moves to February around Dec 11\u201312. Yahoo's January contract shows a settlement date of Dec 21, after the Dec 18 end date.\n- A GitHub analysis of Yahoo's continuous CL=F says it rolled on Oct 20\u219221 in 2026, which points to a roll near expiry rather than mid-month.\n- If Yahoo follows that pattern, the backwardation roll-down probably doesn't touch this window. This rests on one observed roll and Yahoo's rule is unconfirmed.\n\n**The ES roll is the live issue.** The December ES contract expires Dec 18, as the first rundown says. Whether Yahoo's ES=F switches to March before then is still unverified. If it switches early, the March premium would push ES_return up.\n\n**Already decided?** Nothing I found suggests this. The period hasn't started, and neither P\u2080 closing price is confirmed. The CL and ES closes are not yet in the data I could verify.\n\n**Other conflicts:** Trading Economics puts oil about 37% above a year ago, while the first rundown and Rigzone cite more than 40% higher this year, which is a different measure. Stonksmaster lists a Dec 3 WTI settle of $84.36, which matches Rigzone's 1.4% drop.\n\n**Not found:** a base rate, the Dec 4 ES close, Yahoo's exact roll rules for ES and CL, the Jan\u2013Feb crude spread, and dates for the Fed, CPI and OPEC+ meetings.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-04T21:02:46.468294+00:00",
+ "scheduled_resolution_time": "2026-12-18T21:00:00+00:00",
+ "status": "forecast",
+ "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+ "tournaments": [
+  "market-pulse-26q4"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46007"
+}
