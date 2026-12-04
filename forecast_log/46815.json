@@ -1,0 +1,2153 @@
+{
+ "accessed_at": "2026-12-04T00:01:21.922767+00:00",
+ "close_time": "2026-12-04T03:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.182658,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00117,
+   "in": 4198,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02089,
+   "in": 3020,
+   "out": 1485,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.043672,
+   "in": 8026,
+   "out": 2762,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 8,
+   "cost": 0.002798,
+   "in": 18710,
+   "out": 1854,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.039212,
+   "in": 67148,
+   "out": 4994,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025054,
+   "in": 26849,
+   "out": 4739,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.048772,
+   "in": 4013,
+   "out": 1636,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00109,
+   "in": 3058,
+   "out": 1569,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-04T03:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-04T00:02:49.046802+00:00",
+ "num_forecasters": 8,
+ "open_time": "2026-12-04T00:00:00+00:00",
+ "post_id": 46815,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.16017777776666667,
+    "value": 10.0
+   },
+   {
+    "percentile": 0.16461888889999998,
+    "value": 10.1
+   },
+   {
+    "percentile": 0.16906,
+    "value": 10.2
+   },
+   {
+    "percentile": 0.1735011111,
+    "value": 10.3
+   },
+   {
+    "percentile": 0.17794222223333334,
+    "value": 10.4
+   },
+   {
+    "percentile": 0.18238333333333334,
+    "value": 10.5
+   },
+   {
+    "percentile": 0.18682444443333335,
+    "value": 10.6
+   },
+   {
+    "percentile": 0.1912655555666667,
+    "value": 10.7
+   },
+   {
+    "percentile": 0.1957066666666667,
+    "value": 10.8
+   },
+   {
+    "percentile": 0.20014777776666667,
+    "value": 10.9
+   },
+   {
+    "percentile": 0.20458888890000002,
+    "value": 11.0
+   },
+   {
+    "percentile": 0.20902999999999997,
+    "value": 11.1
+   },
+   {
+    "percentile": 0.21347111109999997,
+    "value": 11.2
+   },
+   {
+    "percentile": 0.2179122222333333,
+    "value": 11.3
+   },
+   {
+    "percentile": 0.22235333333333332,
+    "value": 11.4
+   },
+   {
+    "percentile": 0.22679444443333333,
+    "value": 11.5
+   },
+   {
+    "percentile": 0.23178444446666666,
+    "value": 11.6
+   },
+   {
+    "percentile": 0.23677444443333331,
+    "value": 11.7
+   },
+   {
+    "percentile": 0.24176444443333334,
+    "value": 11.8
+   },
+   {
+    "percentile": 0.2467544444666667,
+    "value": 11.9
+   },
+   {
+    "percentile": 0.2517444444333333,
+    "value": 12.0
+   },
+   {
+    "percentile": 0.2575185714333333,
+    "value": 12.1
+   },
+   {
+    "percentile": 0.2632926984333333,
+    "value": 12.2
+   },
+   {
+    "percentile": 0.2690668254,
+    "value": 12.3
+   },
+   {
+    "percentile": 0.27484095236666667,
+    "value": 12.4
+   },
+   {
+    "percentile": 0.2806150793666667,
+    "value": 12.5
+   },
+   {
+    "percentile": 0.28638920633333337,
+    "value": 12.6
+   },
+   {
+    "percentile": 0.29216333333333333,
+    "value": 12.7
+   },
+   {
+    "percentile": 0.2979374603333333,
+    "value": 12.8
+   },
+   {
+    "percentile": 0.3037115873,
+    "value": 12.9
+   },
+   {
+    "percentile": 0.3094857143,
+    "value": 13.0
+   },
+   {
+    "percentile": 0.3156989523666667,
+    "value": 13.1
+   },
+   {
+    "percentile": 0.32191219046666664,
+    "value": 13.2
+   },
+   {
+    "percentile": 0.32812542856666665,
+    "value": 13.3
+   },
+   {
+    "percentile": 0.3343386666666666,
+    "value": 13.4
+   },
+   {
+    "percentile": 0.3405519047666667,
+    "value": 13.5
+   },
+   {
+    "percentile": 0.34676514286666665,
+    "value": 13.6
+   },
+   {
+    "percentile": 0.35297838096666667,
+    "value": 13.7
+   },
+   {
+    "percentile": 0.35919161903333335,
+    "value": 13.8
+   },
+   {
+    "percentile": 0.3654048571333333,
+    "value": 13.9
+   },
+   {
+    "percentile": 0.3716180952333333,
+    "value": 14.0
+   },
+   {
+    "percentile": 0.37783133333333335,
+    "value": 14.1
+   },
+   {
+    "percentile": 0.3840445714333333,
+    "value": 14.2
+   },
+   {
+    "percentile": 0.39025780953333333,
+    "value": 14.3
+   },
+   {
+    "percentile": 0.3964710476333333,
+    "value": 14.4
+   },
+   {
+    "percentile": 0.4026842857,
+    "value": 14.5
+   },
+   {
+    "percentile": 0.40889752380000005,
+    "value": 14.600000000000001
+   },
+   {
+    "percentile": 0.4151107619,
+    "value": 14.7
+   },
+   {
+    "percentile": 0.42132400000000003,
+    "value": 14.8
+   },
+   {
+    "percentile": 0.42753723810000005,
+    "value": 14.9
+   },
+   {
+    "percentile": 0.4337504762,
+    "value": 15.0
+   },
+   {
+    "percentile": 0.4399637143,
+    "value": 15.1
+   },
+   {
+    "percentile": 0.4461769523666666,
+    "value": 15.2
+   },
+   {
+    "percentile": 0.4523901904666667,
+    "value": 15.3
+   },
+   {
+    "percentile": 0.4586034285666667,
+    "value": 15.4
+   },
+   {
+    "percentile": 0.46481666666666666,
+    "value": 15.5
+   },
+   {
+    "percentile": 0.47090444446666674,
+    "value": 15.600000000000001
+   },
+   {
+    "percentile": 0.47699222220000004,
+    "value": 15.7
+   },
+   {
+    "percentile": 0.48308,
+    "value": 15.8
+   },
+   {
+    "percentile": 0.48916777780000004,
+    "value": 15.899999999999999
+   },
+   {
+    "percentile": 0.49525555553333334,
+    "value": 16.0
+   },
+   {
+    "percentile": 0.5013433333333333,
+    "value": 16.1
+   },
+   {
+    "percentile": 0.5074311111333334,
+    "value": 16.2
+   },
+   {
+    "percentile": 0.5135188888666666,
+    "value": 16.3
+   },
+   {
+    "percentile": 0.5196066666666667,
+    "value": 16.4
+   },
+   {
+    "percentile": 0.5256944444666666,
+    "value": 16.5
+   },
+   {
+    "percentile": 0.5317822222,
+    "value": 16.6
+   },
+   {
+    "percentile": 0.53787,
+    "value": 16.7
+   },
+   {
+    "percentile": 0.5439577778,
+    "value": 16.8
+   },
+   {
+    "percentile": 0.5500455555333333,
+    "value": 16.9
+   },
+   {
+    "percentile": 0.5561333333333333,
+    "value": 17.0
+   },
+   {
+    "percentile": 0.5622211111333333,
+    "value": 17.1
+   },
+   {
+    "percentile": 0.5683088888666666,
+    "value": 17.2
+   },
+   {
+    "percentile": 0.5743966666666667,
+    "value": 17.3
+   },
+   {
+    "percentile": 0.5804844444666667,
+    "value": 17.4
+   },
+   {
+    "percentile": 0.5865722221999999,
+    "value": 17.5
+   },
+   {
+    "percentile": 0.59266,
+    "value": 17.6
+   },
+   {
+    "percentile": 0.5987477778,
+    "value": 17.7
+   },
+   {
+    "percentile": 0.6048355555333333,
+    "value": 17.8
+   },
+   {
+    "percentile": 0.6109233333333334,
+    "value": 17.9
+   },
+   {
+    "percentile": 0.6170111111333333,
+    "value": 18.0
+   },
+   {
+    "percentile": 0.6230988888666666,
+    "value": 18.1
+   },
+   {
+    "percentile": 0.6291866666666667,
+    "value": 18.2
+   },
+   {
+    "percentile": 0.6352744444666666,
+    "value": 18.299999999999997
+   },
+   {
+    "percentile": 0.6413622222,
+    "value": 18.4
+   },
+   {
+    "percentile": 0.64745,
+    "value": 18.5
+   },
+   {
+    "percentile": 0.6520740740666667,
+    "value": 18.6
+   },
+   {
+    "percentile": 0.6566981481333333,
+    "value": 18.7
+   },
+   {
+    "percentile": 0.6613222222,
+    "value": 18.8
+   },
+   {
+    "percentile": 0.6659462962666666,
+    "value": 18.9
+   },
+   {
+    "percentile": 0.6705703704,
+    "value": 19.0
+   },
+   {
+    "percentile": 0.6751944444666668,
+    "value": 19.1
+   },
+   {
+    "percentile": 0.6798185185333333,
+    "value": 19.200000000000003
+   },
+   {
+    "percentile": 0.6844425926,
+    "value": 19.3
+   },
+   {
+    "percentile": 0.6890666666666667,
+    "value": 19.4
+   },
+   {
+    "percentile": 0.6936907407333335,
+    "value": 19.5
+   },
+   {
+    "percentile": 0.6974,
+    "value": 19.6
+   },
+   {
+    "percentile": 0.7011092592333333,
+    "value": 19.7
+   },
+   {
+    "percentile": 0.7048185185000001,
+    "value": 19.8
+   },
+   {
+    "percentile": 0.7085277778,
+    "value": 19.9
+   },
+   {
+    "percentile": 0.7122370370666666,
+    "value": 20.0
+   },
+   {
+    "percentile": 0.7159462963,
+    "value": 20.1
+   },
+   {
+    "percentile": 0.7196555555666667,
+    "value": 20.2
+   },
+   {
+    "percentile": 0.7233648148,
+    "value": 20.3
+   },
+   {
+    "percentile": 0.7270740740666667,
+    "value": 20.4
+   },
+   {
+    "percentile": 0.7307833333333332,
+    "value": 20.5
+   },
+   {
+    "percentile": 0.7344925925666667,
+    "value": 20.6
+   },
+   {
+    "percentile": 0.7382018518333333,
+    "value": 20.700000000000003
+   },
+   {
+    "percentile": 0.7419111111333333,
+    "value": 20.8
+   },
+   {
+    "percentile": 0.7456203704000001,
+    "value": 20.9
+   },
+   {
+    "percentile": 0.7493296296333334,
+    "value": 21.0
+   },
+   {
+    "percentile": 0.7530388889,
+    "value": 21.1
+   },
+   {
+    "percentile": 0.7567481481333335,
+    "value": 21.200000000000003
+   },
+   {
+    "percentile": 0.7604574074,
+    "value": 21.299999999999997
+   },
+   {
+    "percentile": 0.7641666666666667,
+    "value": 21.4
+   },
+   {
+    "percentile": 0.7678759259,
+    "value": 21.5
+   },
+   {
+    "percentile": 0.7715851851666665,
+    "value": 21.6
+   },
+   {
+    "percentile": 0.7752944444666667,
+    "value": 21.7
+   },
+   {
+    "percentile": 0.7790037037333333,
+    "value": 21.799999999999997
+   },
+   {
+    "percentile": 0.7827129629666666,
+    "value": 21.9
+   },
+   {
+    "percentile": 0.7864222222333334,
+    "value": 22.0
+   },
+   {
+    "percentile": 0.7901314814666667,
+    "value": 22.1
+   },
+   {
+    "percentile": 0.7938407407333333,
+    "value": 22.2
+   },
+   {
+    "percentile": 0.7975500000000001,
+    "value": 22.3
+   },
+   {
+    "percentile": 0.8012592592333334,
+    "value": 22.4
+   },
+   {
+    "percentile": 0.8049685185,
+    "value": 22.5
+   },
+   {
+    "percentile": 0.8086777778000002,
+    "value": 22.6
+   },
+   {
+    "percentile": 0.8123870370666667,
+    "value": 22.7
+   },
+   {
+    "percentile": 0.8160962963,
+    "value": 22.8
+   },
+   {
+    "percentile": 0.8198055555666667,
+    "value": 22.9
+   },
+   {
+    "percentile": 0.8235148147999999,
+    "value": 23.0
+   },
+   {
+    "percentile": 0.825614,
+    "value": 23.1
+   },
+   {
+    "percentile": 0.8277131852,
+    "value": 23.200000000000003
+   },
+   {
+    "percentile": 0.8298123703666667,
+    "value": 23.3
+   },
+   {
+    "percentile": 0.8319115555666667,
+    "value": 23.4
+   },
+   {
+    "percentile": 0.8340107407333334,
+    "value": 23.5
+   },
+   {
+    "percentile": 0.8361099259333332,
+    "value": 23.6
+   },
+   {
+    "percentile": 0.8382091111,
+    "value": 23.700000000000003
+   },
+   {
+    "percentile": 0.8403082963,
+    "value": 23.799999999999997
+   },
+   {
+    "percentile": 0.8424074814666667,
+    "value": 23.9
+   },
+   {
+    "percentile": 0.8445066666666667,
+    "value": 24.0
+   },
+   {
+    "percentile": 0.8461484444333333,
+    "value": 24.1
+   },
+   {
+    "percentile": 0.8477902222333333,
+    "value": 24.2
+   },
+   {
+    "percentile": 0.8494319999999999,
+    "value": 24.299999999999997
+   },
+   {
+    "percentile": 0.8510737777666667,
+    "value": 24.4
+   },
+   {
+    "percentile": 0.8527155555666667,
+    "value": 24.5
+   },
+   {
+    "percentile": 0.8543573333333333,
+    "value": 24.6
+   },
+   {
+    "percentile": 0.8559991111,
+    "value": 24.7
+   },
+   {
+    "percentile": 0.8576408889000001,
+    "value": 24.8
+   },
+   {
+    "percentile": 0.8592826666666666,
+    "value": 24.9
+   },
+   {
+    "percentile": 0.8609244444333334,
+    "value": 25.0
+   },
+   {
+    "percentile": 0.8625662222333333,
+    "value": 25.1
+   },
+   {
+    "percentile": 0.864208,
+    "value": 25.2
+   },
+   {
+    "percentile": 0.8658497777666666,
+    "value": 25.3
+   },
+   {
+    "percentile": 0.8674915555666667,
+    "value": 25.4
+   },
+   {
+    "percentile": 0.8691333333333334,
+    "value": 25.5
+   },
+   {
+    "percentile": 0.8707751111,
+    "value": 25.6
+   },
+   {
+    "percentile": 0.8724168889,
+    "value": 25.700000000000003
+   },
+   {
+    "percentile": 0.8740586666666667,
+    "value": 25.8
+   },
+   {
+    "percentile": 0.8757004444333333,
+    "value": 25.9
+   },
+   {
+    "percentile": 0.8773422222333332,
+    "value": 26.0
+   },
+   {
+    "percentile": 0.878984,
+    "value": 26.1
+   },
+   {
+    "percentile": 0.8806257777666667,
+    "value": 26.200000000000003
+   },
+   {
+    "percentile": 0.8822675555666667,
+    "value": 26.299999999999997
+   },
+   {
+    "percentile": 0.8839093333333333,
+    "value": 26.4
+   },
+   {
+    "percentile": 0.8855511111,
+    "value": 26.5
+   },
+   {
+    "percentile": 0.8871928889,
+    "value": 26.599999999999998
+   },
+   {
+    "percentile": 0.8888346666666668,
+    "value": 26.7
+   },
+   {
+    "percentile": 0.8904764444333333,
+    "value": 26.8
+   },
+   {
+    "percentile": 0.8921182222333334,
+    "value": 26.9
+   },
+   {
+    "percentile": 0.89376,
+    "value": 27.0
+   },
+   {
+    "percentile": 0.8954017777666667,
+    "value": 27.1
+   },
+   {
+    "percentile": 0.8970435555666668,
+    "value": 27.2
+   },
+   {
+    "percentile": 0.8986853333333333,
+    "value": 27.3
+   },
+   {
+    "percentile": 0.9003271111000001,
+    "value": 27.4
+   },
+   {
+    "percentile": 0.9019688888999999,
+    "value": 27.5
+   },
+   {
+    "percentile": 0.9036106666666667,
+    "value": 27.6
+   },
+   {
+    "percentile": 0.9052524444333333,
+    "value": 27.7
+   },
+   {
+    "percentile": 0.9068942222333334,
+    "value": 27.8
+   },
+   {
+    "percentile": 0.9085360000000001,
+    "value": 27.9
+   },
+   {
+    "percentile": 0.9101777777666666,
+    "value": 28.0
+   },
+   {
+    "percentile": 0.9121488889,
+    "value": 28.1
+   },
+   {
+    "percentile": 0.91412,
+    "value": 28.2
+   },
+   {
+    "percentile": 0.9160911111000001,
+    "value": 28.3
+   },
+   {
+    "percentile": 0.9180622222333333,
+    "value": 28.400000000000002
+   },
+   {
+    "percentile": 0.9200333333333334,
+    "value": 28.5
+   },
+   {
+    "percentile": 0.9220044444333334,
+    "value": 28.6
+   },
+   {
+    "percentile": 0.9239755555666668,
+    "value": 28.700000000000003
+   },
+   {
+    "percentile": 0.9259466666666666,
+    "value": 28.799999999999997
+   },
+   {
+    "percentile": 0.9279177777666666,
+    "value": 28.9
+   },
+   {
+    "percentile": 0.9298888889,
+    "value": 29.0
+   },
+   {
+    "percentile": 0.93186,
+    "value": 29.099999999999998
+   },
+   {
+    "percentile": 0.9338311110999999,
+    "value": 29.2
+   },
+   {
+    "percentile": 0.9358022222333333,
+    "value": 29.3
+   },
+   {
+    "percentile": 0.9377733333333333,
+    "value": 29.4
+   },
+   {
+    "percentile": 0.9397444444333334,
+    "value": 29.5
+   },
+   {
+    "percentile": 0.9417155555666666,
+    "value": 29.6
+   },
+   {
+    "percentile": 0.9436866666666667,
+    "value": 29.7
+   },
+   {
+    "percentile": 0.9456577777666667,
+    "value": 29.8
+   },
+   {
+    "percentile": 0.9476288889000001,
+    "value": 29.9
+   },
+   {
+    "percentile": 0.9495999999999999,
+    "value": 30.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 10.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 30.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.159256,
+  0.163693,
+  0.168131,
+  0.172569,
+  0.177007,
+  0.181445,
+  0.185883,
+  0.19032,
+  0.194758,
+  0.199196,
+  0.203634,
+  0.208072,
+  0.212509,
+  0.216947,
+  0.221385,
+  0.225823,
+  0.230803,
+  0.235783,
+  0.240763,
+  0.245743,
+  0.250724,
+  0.256478,
+  0.262233,
+  0.267988,
+  0.273743,
+  0.279498,
+  0.285253,
+  0.291007,
+  0.296762,
+  0.302517,
+  0.308272,
+  0.314461,
+  0.320649,
+  0.326838,
+  0.333027,
+  0.339215,
+  0.345404,
+  0.351593,
+  0.357781,
+  0.36397,
+  0.370159,
+  0.376347,
+  0.382536,
+  0.388725,
+  0.394913,
+  0.401102,
+  0.407291,
+  0.413479,
+  0.419668,
+  0.425857,
+  0.432045,
+  0.438234,
+  0.444423,
+  0.450612,
+  0.4568,
+  0.462989,
+  0.469054,
+  0.475118,
+  0.481183,
+  0.487248,
+  0.493312,
+  0.499377,
+  0.505442,
+  0.511507,
+  0.517571,
+  0.523636,
+  0.529701,
+  0.535766,
+  0.54183,
+  0.547895,
+  0.55396,
+  0.560024,
+  0.566089,
+  0.572154,
+  0.578219,
+  0.584283,
+  0.590348,
+  0.596413,
+  0.602478,
+  0.608542,
+  0.614607,
+  0.620672,
+  0.626736,
+  0.632801,
+  0.638866,
+  0.644931,
+  0.649549,
+  0.654168,
+  0.658786,
+  0.663405,
+  0.668024,
+  0.672642,
+  0.677261,
+  0.681879,
+  0.686498,
+  0.691116,
+  0.694831,
+  0.698546,
+  0.702261,
+  0.705975,
+  0.70969,
+  0.713405,
+  0.71712,
+  0.720834,
+  0.724549,
+  0.728264,
+  0.731979,
+  0.735693,
+  0.739408,
+  0.743123,
+  0.746838,
+  0.750552,
+  0.754267,
+  0.757982,
+  0.761697,
+  0.765411,
+  0.769126,
+  0.772841,
+  0.776556,
+  0.78027,
+  0.783985,
+  0.7877,
+  0.791415,
+  0.795129,
+  0.798844,
+  0.802559,
+  0.806274,
+  0.809988,
+  0.813703,
+  0.817418,
+  0.821133,
+  0.823257,
+  0.825381,
+  0.827505,
+  0.829629,
+  0.831753,
+  0.833877,
+  0.836001,
+  0.838125,
+  0.840249,
+  0.842373,
+  0.844045,
+  0.845717,
+  0.847389,
+  0.849061,
+  0.850733,
+  0.852405,
+  0.854077,
+  0.855749,
+  0.857421,
+  0.859093,
+  0.860765,
+  0.862438,
+  0.86411,
+  0.865782,
+  0.867454,
+  0.869126,
+  0.870798,
+  0.87247,
+  0.874142,
+  0.875814,
+  0.877486,
+  0.879158,
+  0.88083,
+  0.882502,
+  0.884174,
+  0.885847,
+  0.887519,
+  0.889191,
+  0.890863,
+  0.892535,
+  0.894207,
+  0.895879,
+  0.897551,
+  0.899223,
+  0.900895,
+  0.902567,
+  0.904239,
+  0.905911,
+  0.907584,
+  0.909256,
+  0.911253,
+  0.913251,
+  0.915248,
+  0.917245,
+  0.919243,
+  0.92124,
+  0.923238,
+  0.925235,
+  0.927233,
+  0.92923,
+  0.931228,
+  0.933225,
+  0.935223,
+  0.93722,
+  0.939218,
+  0.941215,
+  0.943212,
+  0.94521,
+  0.947207,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 1,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47073,
+ "rationales": [
+  {
+   "cdf": [
+    0.1492,
+    0.152543,
+    0.155887,
+    0.15923,
+    0.162573,
+    0.165917,
+    0.16926,
+    0.172603,
+    0.175947,
+    0.17929,
+    0.182633,
+    0.185977,
+    0.18932,
+    0.192663,
+    0.196007,
+    0.19935,
+    0.20434,
+    0.20933,
+    0.21432,
+    0.21931,
+    0.2243,
+    0.22929,
+    0.23428,
+    0.23927,
+    0.24426,
+    0.24925,
+    0.25424,
+    0.25923,
+    0.26422,
+    0.26921,
+    0.2742,
+    0.27919,
+    0.28418,
+    0.28917,
+    0.29416,
+    0.29915,
+    0.30414,
+    0.30913,
+    0.31412,
+    0.31911,
+    0.3241,
+    0.32909,
+    0.33408,
+    0.33907,
+    0.34406,
+    0.34905,
+    0.35404,
+    0.35903,
+    0.36402,
+    0.36901,
+    0.374,
+    0.37899,
+    0.38398,
+    0.38897,
+    0.39396,
+    0.39895,
+    0.405587,
+    0.412223,
+    0.41886,
+    0.425497,
+    0.432133,
+    0.43877,
+    0.445407,
+    0.452043,
+    0.45868,
+    0.465317,
+    0.471953,
+    0.47859,
+    0.485227,
+    0.491863,
+    0.4985,
+    0.505137,
+    0.511773,
+    0.51841,
+    0.525047,
+    0.531683,
+    0.53832,
+    0.544957,
+    0.551593,
+    0.55823,
+    0.564867,
+    0.571503,
+    0.57814,
+    0.584777,
+    0.591413,
+    0.59805,
+    0.602491,
+    0.606932,
+    0.611373,
+    0.615814,
+    0.620256,
+    0.624697,
+    0.629138,
+    0.633579,
+    0.63802,
+    0.642461,
+    0.646902,
+    0.651343,
+    0.655784,
+    0.660226,
+    0.664667,
+    0.669108,
+    0.673549,
+    0.67799,
+    0.682431,
+    0.686872,
+    0.691313,
+    0.695754,
+    0.700196,
+    0.704637,
+    0.709078,
+    0.713519,
+    0.71796,
+    0.722401,
+    0.726842,
+    0.731283,
+    0.735724,
+    0.740166,
+    0.744607,
+    0.749048,
+    0.753489,
+    0.75793,
+    0.762371,
+    0.766812,
+    0.771253,
+    0.775694,
+    0.780136,
+    0.784577,
+    0.789018,
+    0.793459,
+    0.7979,
+    0.799926,
+    0.801952,
+    0.803978,
+    0.806004,
+    0.80803,
+    0.810056,
+    0.812082,
+    0.814108,
+    0.816134,
+    0.81816,
+    0.820186,
+    0.822212,
+    0.824238,
+    0.826264,
+    0.82829,
+    0.830316,
+    0.832342,
+    0.834368,
+    0.836394,
+    0.83842,
+    0.840446,
+    0.842472,
+    0.844498,
+    0.846524,
+    0.84855,
+    0.850576,
+    0.852602,
+    0.854628,
+    0.856654,
+    0.85868,
+    0.860706,
+    0.862732,
+    0.864758,
+    0.866784,
+    0.86881,
+    0.870836,
+    0.872862,
+    0.874888,
+    0.876914,
+    0.87894,
+    0.880966,
+    0.882992,
+    0.885018,
+    0.887044,
+    0.88907,
+    0.891096,
+    0.893122,
+    0.895148,
+    0.897174,
+    0.8992,
+    0.90172,
+    0.90424,
+    0.90676,
+    0.90928,
+    0.9118,
+    0.91432,
+    0.91684,
+    0.91936,
+    0.92188,
+    0.9244,
+    0.92692,
+    0.92944,
+    0.93196,
+    0.93448,
+    0.937,
+    0.93952,
+    0.94204,
+    0.94456,
+    0.94708,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.2,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.4,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.8,
+      "value": 23.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 28.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 30.0,
+    "zero_point": null
+   },
+   "question_id": 47073,
+   "reasoning": "(a) About 10 days remain. Oracle is expected to report Q2 FY27 between Dec 9 and Dec 14, 2026.\n\n(b) If nothing changed, Q2 FY27 operating income would stay at the Q1 FY27 level of about $6.7B. Growth over Q2 FY26 ($4,731M) would then be about $2.0B, or $8B annualized. I estimate invested capital growth of about $45\u201355B. The Nov 2025 base is roughly $116B: equity $30.5B, debt about $105B (my estimate, since the research did not find the split), less about $19.6B of cash and securities. The ratio would be roughly 15\u201318%.\n\n(c) If the trend continued, Q2 FY27 operating income would be about $7.0\u20137.5B, so annualized growth would be about $9\u201311B. Equity is about $67B at Aug 31, plus Q2 earnings and any further at-the-market equity sales. Debt has risen with the Feb bond issuance, and cash has built up. I estimate invested capital growth of about $45\u201355B, which gives a ratio of about 17\u201323%.\n\n(d) No consensus ROIIC figure exists. Guidance covers only revenue, with growth of 30\u201334% in Q2. The question creator's range is 10\u201330%.\n\n(e) Low scenario: operating income is held back by depreciation from the capex build, so Q2 growth is only about $1.5B. Meanwhile, more debt, equity or preferred issuance and a bigger cash build push invested capital growth above $70B. The ratio would then be about 8% or less.\n\n(f) High scenario: operating income surges to about $8.5B or more, and cash held in marketable securities or new equity raises offset debt. Invested capital growth stays around $35B, and the ratio exceeds 35%.\n\n(g) This is not a traded price, so it does not apply.\n\nPercentile 10: 8.5\nPercentile 20: 11.5\nPercentile 40: 15.5\nPercentile 60: 18.5\nPercentile 80: 23\nPercentile 90: 28",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.1986,
+    0.205237,
+    0.211873,
+    0.21851,
+    0.225147,
+    0.231783,
+    0.23842,
+    0.245057,
+    0.251693,
+    0.25833,
+    0.264967,
+    0.271603,
+    0.27824,
+    0.284877,
+    0.291513,
+    0.29815,
+    0.304787,
+    0.311423,
+    0.31806,
+    0.324697,
+    0.331333,
+    0.33797,
+    0.344607,
+    0.351243,
+    0.35788,
+    0.364517,
+    0.371153,
+    0.37779,
+    0.384427,
+    0.391063,
+    0.3977,
+    0.405654,
+    0.413608,
+    0.421562,
+    0.429516,
+    0.43747,
+    0.445424,
+    0.453378,
+    0.461332,
+    0.469286,
+    0.47724,
+    0.485194,
+    0.493148,
+    0.501102,
+    0.509056,
+    0.51701,
+    0.524964,
+    0.532918,
+    0.540872,
+    0.548826,
+    0.55678,
+    0.564734,
+    0.572688,
+    0.580642,
+    0.588596,
+    0.59655,
+    0.60154,
+    0.60653,
+    0.61152,
+    0.61651,
+    0.6215,
+    0.62649,
+    0.63148,
+    0.63647,
+    0.64146,
+    0.64645,
+    0.65144,
+    0.65643,
+    0.66142,
+    0.66641,
+    0.6714,
+    0.67639,
+    0.68138,
+    0.68637,
+    0.69136,
+    0.69635,
+    0.70134,
+    0.70633,
+    0.71132,
+    0.71631,
+    0.7213,
+    0.72629,
+    0.73128,
+    0.73627,
+    0.74126,
+    0.74625,
+    0.75124,
+    0.75623,
+    0.76122,
+    0.76621,
+    0.7712,
+    0.77619,
+    0.78118,
+    0.78617,
+    0.79116,
+    0.79615,
+    0.798396,
+    0.800641,
+    0.802887,
+    0.805132,
+    0.807378,
+    0.809623,
+    0.811869,
+    0.814114,
+    0.81636,
+    0.818606,
+    0.820851,
+    0.823097,
+    0.825342,
+    0.827588,
+    0.829833,
+    0.832079,
+    0.834324,
+    0.83657,
+    0.838816,
+    0.841061,
+    0.843307,
+    0.845552,
+    0.847798,
+    0.850043,
+    0.852289,
+    0.854534,
+    0.85678,
+    0.859026,
+    0.861271,
+    0.863517,
+    0.865762,
+    0.868008,
+    0.870253,
+    0.872499,
+    0.874744,
+    0.87699,
+    0.879236,
+    0.881481,
+    0.883727,
+    0.885972,
+    0.888218,
+    0.890463,
+    0.892709,
+    0.894954,
+    0.8972,
+    0.898073,
+    0.898947,
+    0.89982,
+    0.900693,
+    0.901567,
+    0.90244,
+    0.903313,
+    0.904187,
+    0.90506,
+    0.905933,
+    0.906807,
+    0.90768,
+    0.908553,
+    0.909427,
+    0.9103,
+    0.911173,
+    0.912047,
+    0.91292,
+    0.913793,
+    0.914667,
+    0.91554,
+    0.916413,
+    0.917287,
+    0.91816,
+    0.919033,
+    0.919907,
+    0.92078,
+    0.921653,
+    0.922527,
+    0.9234,
+    0.924273,
+    0.925147,
+    0.92602,
+    0.926893,
+    0.927767,
+    0.92864,
+    0.929513,
+    0.930387,
+    0.93126,
+    0.932133,
+    0.933007,
+    0.93388,
+    0.934753,
+    0.935627,
+    0.9365,
+    0.937373,
+    0.938247,
+    0.93912,
+    0.939993,
+    0.940867,
+    0.94174,
+    0.942613,
+    0.943487,
+    0.94436,
+    0.945233,
+    0.946107,
+    0.94698,
+    0.947853,
+    0.948727,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 7.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 10.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 13.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.8,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 24.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 30.0,
+    "zero_point": null
+   },
+   "question_id": 47073,
+   "reasoning": "(a) The Q2 FY2027 results should come out around December 9\u201314, 2026, so about 5\u201310 days from now.\n\n(b) If nothing changed, the ratio would use the Q1 FY27 run-rate. The increase in operating income over Q2 FY26 ($4,731M) would be about $2.0\u20132.5B, or roughly $8\u201310B annualized. Invested capital would be about $150B at Aug 31, 2026, against roughly $100B at Nov 30, 2025. That is growth of about $50B, which gives a ratio of about 16\u201320%.\n\n(c) If the current trend continued, Q2 operating income would be about $7.0\u20137.5B, so four times the increase is about $9\u201311B. Invested capital would keep growing from capex of about $25\u201330B a quarter, funded by equity and debt, net of the cash build. Growth over the year would be about $55\u201365B, which gives a ratio of about 14\u201318%.\n\n(d) Oracle guided only on revenue (+30\u201334%), with no operating income guidance. The question creator's range is 10\u201330%. I found no published ROIIC series, so there is no base rate.\n\n(e) A low outcome would come from a large debt or equity raise that adds to invested capital, or from an operating margin squeezed by depreciation and data-center ramp costs. If Q2 operating income were only about $6B, the ratio would be roughly 8% or lower.\n\n(f) A high outcome would come from strong cloud infrastructure margins pushing operating income to $8.5B or more, or from invested capital growing less because of cash retention or lower debt. That could put the ratio at 25\u201330% or above.\n\n(g) This is not a traded price, so no level applies.\n\nBoth the numerator and the denominator are uncertain. I could not confirm total debt at either balance sheet date, so I am keeping the intervals wide.\n\n\"\nPercentile 10: 7.0\nPercentile 20: 10.0\nPercentile 40: 13.0\nPercentile 60: 15.5\nPercentile 80: 19.5\nPercentile 90: 24.0\n\"",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.116267,
+    0.11961,
+    0.122953,
+    0.126297,
+    0.12964,
+    0.132983,
+    0.136327,
+    0.13967,
+    0.143013,
+    0.146357,
+    0.1497,
+    0.153043,
+    0.156387,
+    0.15973,
+    0.163073,
+    0.166417,
+    0.16976,
+    0.173103,
+    0.176447,
+    0.17979,
+    0.183133,
+    0.186477,
+    0.18982,
+    0.193163,
+    0.196507,
+    0.19985,
+    0.205546,
+    0.211241,
+    0.216937,
+    0.222633,
+    0.228329,
+    0.234024,
+    0.23972,
+    0.245416,
+    0.251111,
+    0.256807,
+    0.262503,
+    0.268199,
+    0.273894,
+    0.27959,
+    0.285286,
+    0.290981,
+    0.296677,
+    0.302373,
+    0.308069,
+    0.313764,
+    0.31946,
+    0.325156,
+    0.330851,
+    0.336547,
+    0.342243,
+    0.347939,
+    0.353634,
+    0.35933,
+    0.365026,
+    0.370721,
+    0.376417,
+    0.382113,
+    0.387809,
+    0.393504,
+    0.3992,
+    0.406307,
+    0.413414,
+    0.420521,
+    0.427629,
+    0.434736,
+    0.441843,
+    0.44895,
+    0.456057,
+    0.463164,
+    0.470271,
+    0.477379,
+    0.484486,
+    0.491593,
+    0.4987,
+    0.505807,
+    0.512914,
+    0.520021,
+    0.527129,
+    0.534236,
+    0.541343,
+    0.54845,
+    0.555557,
+    0.562664,
+    0.569771,
+    0.576879,
+    0.583986,
+    0.591093,
+    0.5982,
+    0.603591,
+    0.608981,
+    0.614372,
+    0.619762,
+    0.625153,
+    0.630543,
+    0.635934,
+    0.641324,
+    0.646715,
+    0.652105,
+    0.657496,
+    0.662886,
+    0.668277,
+    0.673668,
+    0.679058,
+    0.684449,
+    0.689839,
+    0.69523,
+    0.70062,
+    0.706011,
+    0.711401,
+    0.716792,
+    0.722182,
+    0.727573,
+    0.732964,
+    0.738354,
+    0.743745,
+    0.749135,
+    0.754526,
+    0.759916,
+    0.765307,
+    0.770697,
+    0.776088,
+    0.781478,
+    0.786869,
+    0.792259,
+    0.79765,
+    0.80017,
+    0.80269,
+    0.80521,
+    0.80773,
+    0.81025,
+    0.81277,
+    0.81529,
+    0.81781,
+    0.82033,
+    0.82285,
+    0.82537,
+    0.82789,
+    0.83041,
+    0.83293,
+    0.83545,
+    0.83797,
+    0.84049,
+    0.84301,
+    0.84553,
+    0.84805,
+    0.85057,
+    0.85309,
+    0.85561,
+    0.85813,
+    0.86065,
+    0.86317,
+    0.86569,
+    0.86821,
+    0.87073,
+    0.87325,
+    0.87577,
+    0.87829,
+    0.88081,
+    0.88333,
+    0.88585,
+    0.88837,
+    0.89089,
+    0.89341,
+    0.89593,
+    0.89845,
+    0.899911,
+    0.901373,
+    0.902834,
+    0.904296,
+    0.905757,
+    0.907219,
+    0.90868,
+    0.910141,
+    0.911603,
+    0.913064,
+    0.914526,
+    0.915987,
+    0.917449,
+    0.91891,
+    0.920371,
+    0.921833,
+    0.923294,
+    0.924756,
+    0.926217,
+    0.927679,
+    0.92914,
+    0.930601,
+    0.932063,
+    0.933524,
+    0.934986,
+    0.936447,
+    0.937909,
+    0.93937,
+    0.940831,
+    0.942293,
+    0.943754,
+    0.945216,
+    0.946677,
+    0.948139,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.2,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.4,
+      "value": 16.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 18.8
+     },
+     {
+      "percentile": 0.8,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 26.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 30.0,
+    "zero_point": null
+   },
+   "question_id": 47073,
+   "reasoning": "(a) Oracle's Q2 FY2027 ended Nov 30, 2026. The earnings release and 10-Q are probably due in mid-December 2026, so the answer is known in about 1\u20132 weeks.\n\n(b) If nothing changed, I would use Q1 FY27 as the run rate. GAAP operating income of $6,728M against $4,731M in Q2 FY26 gives a gain of about $2.0B. Four times that is about $8B. Invested capital growth is the uncertain part, since the Nov 2025 baseline and the Aug 2026 debt figure were not found.\n\n(c) If the current trend continued, Q2 FY27 revenue would be about $21B, up roughly 32%. Operating income of about $7.0\u20137.6B would add $2.3\u20132.9B year on year, or about $9\u201311.5B annualized. My estimates for invested capital:\n- Nov 2025: roughly $31B equity plus about $108B debt, less about $20B cash and securities, so about $119B.\n- Nov 2026: roughly $70\u201375B equity plus about $130\u2013140B debt, less about $35B cash and securities, so about $170B.\n- Growth is therefore about $45\u201360B, which implies ROIIC of about 15\u201322%.\n\n(d) I found no published expert or market forecast for this metric. The question creator's range is 10\u201330%, which fits my estimate.\n\n(e) Low outcome: operating income comes in weak because of higher depreciation, data-center ramp costs or restructuring charges, giving a gain of only $1.5B (about 6B annualized). Alternatively, more debt or equity raises and a larger cash build push invested capital growth above $70B. ROIIC could then fall to about 8%.\n\n(f) High outcome: operating margins expand and operating income reaches about $8B or more (about 13B annualized). Invested capital growth stays near $40B because cash builds up and equity issuance is offset. ROIIC could then reach 30% or more. A smaller denominator from a lower Nov 2026 debt balance would have the same effect.\n\n(g) Not a traded price, so this does not apply.\n\nPercentile 10: 9.5\nPercentile 20: 12.5\nPercentile 40: 16.0\nPercentile 60: 18.8\nPercentile 80: 22.5\nPercentile 90: 26.5",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.132733,
+    0.136077,
+    0.13942,
+    0.142763,
+    0.146107,
+    0.14945,
+    0.152793,
+    0.156137,
+    0.15948,
+    0.162823,
+    0.166167,
+    0.16951,
+    0.172853,
+    0.176197,
+    0.17954,
+    0.182883,
+    0.186227,
+    0.18957,
+    0.192913,
+    0.196257,
+    0.1996,
+    0.205296,
+    0.210991,
+    0.216687,
+    0.222383,
+    0.228079,
+    0.233774,
+    0.23947,
+    0.245166,
+    0.250861,
+    0.256557,
+    0.262253,
+    0.267949,
+    0.273644,
+    0.27934,
+    0.285036,
+    0.290731,
+    0.296427,
+    0.302123,
+    0.307819,
+    0.313514,
+    0.31921,
+    0.324906,
+    0.330601,
+    0.336297,
+    0.341993,
+    0.347689,
+    0.353384,
+    0.35908,
+    0.364776,
+    0.370471,
+    0.376167,
+    0.381863,
+    0.387559,
+    0.393254,
+    0.39895,
+    0.405587,
+    0.412223,
+    0.41886,
+    0.425497,
+    0.432133,
+    0.43877,
+    0.445407,
+    0.452043,
+    0.45868,
+    0.465317,
+    0.471953,
+    0.47859,
+    0.485227,
+    0.491863,
+    0.4985,
+    0.505137,
+    0.511773,
+    0.51841,
+    0.525047,
+    0.531683,
+    0.53832,
+    0.544957,
+    0.551593,
+    0.55823,
+    0.564867,
+    0.571503,
+    0.57814,
+    0.584777,
+    0.591413,
+    0.59805,
+    0.602491,
+    0.606932,
+    0.611373,
+    0.615814,
+    0.620256,
+    0.624697,
+    0.629138,
+    0.633579,
+    0.63802,
+    0.642461,
+    0.646902,
+    0.651343,
+    0.655784,
+    0.660226,
+    0.664667,
+    0.669108,
+    0.673549,
+    0.67799,
+    0.682431,
+    0.686872,
+    0.691313,
+    0.695754,
+    0.700196,
+    0.704637,
+    0.709078,
+    0.713519,
+    0.71796,
+    0.722401,
+    0.726842,
+    0.731283,
+    0.735724,
+    0.740166,
+    0.744607,
+    0.749048,
+    0.753489,
+    0.75793,
+    0.762371,
+    0.766812,
+    0.771253,
+    0.775694,
+    0.780136,
+    0.784577,
+    0.789018,
+    0.793459,
+    0.7979,
+    0.799926,
+    0.801952,
+    0.803978,
+    0.806004,
+    0.80803,
+    0.810056,
+    0.812082,
+    0.814108,
+    0.816134,
+    0.81816,
+    0.820186,
+    0.822212,
+    0.824238,
+    0.826264,
+    0.82829,
+    0.830316,
+    0.832342,
+    0.834368,
+    0.836394,
+    0.83842,
+    0.840446,
+    0.842472,
+    0.844498,
+    0.846524,
+    0.84855,
+    0.850576,
+    0.852602,
+    0.854628,
+    0.856654,
+    0.85868,
+    0.860706,
+    0.862732,
+    0.864758,
+    0.866784,
+    0.86881,
+    0.870836,
+    0.872862,
+    0.874888,
+    0.876914,
+    0.87894,
+    0.880966,
+    0.882992,
+    0.885018,
+    0.887044,
+    0.88907,
+    0.891096,
+    0.893122,
+    0.895148,
+    0.897174,
+    0.8992,
+    0.90172,
+    0.90424,
+    0.90676,
+    0.90928,
+    0.9118,
+    0.91432,
+    0.91684,
+    0.91936,
+    0.92188,
+    0.9244,
+    0.92692,
+    0.92944,
+    0.93196,
+    0.93448,
+    0.937,
+    0.93952,
+    0.94204,
+    0.94456,
+    0.94708,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 9.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 12.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.8,
+      "value": 23.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 28.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 10.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 30.0,
+    "zero_point": null
+   },
+   "question_id": 47073,
+   "reasoning": "**(a) Time until the outcome is known.** About 1\u20132 weeks. Oracle's Q2 FY2027 results are expected around December 9\u201314, 2026, and the 10-Q should follow within a day or so.\n\n**(b) Outcome if nothing changed.**\n- **Numerator:** if Q2 operating income matched Q1 FY27's $6.73B, growth would be about $2.0B over $4.73B. Four times that is about $8B.\n- **Denominator:** I estimate invested capital at Nov 30, 2025 at about $119B. This is an estimate: debt of roughly $108B (from memory, not the research), plus $30.5B equity, minus $19.2B cash and a small amount of marketable securities.\n- At Nov 30, 2026 I estimate invested capital at about $170\u2013175B:\n  - debt of about $130\u2013135B, after the early-2026 bond raise and no further debt in calendar 2026;\n  - equity of about $70B;\n  - cash of about $30\u201336B.\n- That gives growth of about $50\u201355B and a ratio of roughly 15\u201316%.\n\n**(c) Outcome if the current trend continued.**\n- Revenue growth of 30\u201334% gives Q2 revenue of about $21B.\n- At a 32\u201335% margin, operating income would be about $6.8\u20137.3B.\n- Annualized growth would be about $8.5\u201310.5B, against $50\u201360B of invested-capital growth.\n- That gives about 15\u201320%.\n\n**(d) Expert and market expectations.** Oracle gives no operating-income guidance. Consensus implies strong margin expansion from cloud scale, offset by depreciation from heavy capex. The question creator expects 10\u201330%.\n\n**(e) Low-outcome scenario.** Depreciation and AI-infrastructure startup costs compress margins, so operating income grows only about $1B. Meanwhile extra financing (term loans, project debt booked as borrowings) or a fall in cash pushes invested-capital growth to $70B+. The result would be about 5\u20136%.\n\n**(f) High-outcome scenario.** OCI margins jump and operating income reaches about $8B+. At the same time cash stays high, so invested-capital growth is only about $40B. The result would be about 30%+.\n\n**(g) Traded price.** Not applicable; this is not a traded price.\n\nPercentile 10: 9\nPercentile 20: 12\nPercentile 40: 15.5\nPercentile 60: 18.5\nPercentile 80: 23\nPercentile 90: 28",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Oracle ROIIC, Q2 FY2027 (annualized GAAP operating income growth \u00f7 invested capital growth, Q2 FY2026 to Q2 FY2027)**\n\n**1. Current state (latest data as of Dec 4, 2026)**\n\n*Numerator (GAAP operating income):*\n- Q2 FY2026 (quarter ended Nov 30, 2025): Q2 GAAP operating income was $4.7 billion. The press release table shows $4,731M, up 12% from $4,220M a year earlier. The Q2 FY26 net income was boosted by a non-operating gain, so it does not affect the operating income figure.\n- Q1 FY2027 (quarter ended Aug 31, 2026, reported Sept 10, 2026): Oracle generated Q1 GAAP operating income of $6.7 billion, up 57%. The table shows $6,728M versus $4,277M a year earlier, which is a $2,451M year-over-year increase. For reference only, four times that increase is about $9.8B. That is the most recent quarter's run-rate, not a forecast for Q2.\n- Q2 FY2027 guidance covers only revenue and EPS. Total revenues are expected to grow between 30% and 34% in constant currency and USD. The company gave no GAAP operating income guidance that I found.\n\n*Denominator (invested capital = total debt + total stockholders' equity \u2212 cash and equivalents \u2212 marketable securities):*\n- May 31, 2026 (10-K): total stockholders' equity $43,056M; cash $31,289M; marketable securities $605M. Source: Balance Sheets as of May 31, 2026 and 2025.\n- Aug 31, 2026 (Q1 FY27 10-Q): total stockholders' equity $67,196M; cash $36,369M; marketable securities $708M. Source: the Q1 FY27 10-Q balance sheet.\n- Equity rose by about $24B in one quarter. This is consistent with the $20 billion at-the-market equity issuance during Q1.\n- Nov 30, 2025 (Q2 FY26 baseline): I could not confirm total stockholders' equity from the sources I retrieved. I found partial debt data: current notes payable and other borrowings of $8,091M, shown against $7,271M at May 31, 2025 in one source. I did not find the non-current debt figure or the total equity figure for this date. The Q2 FY26 10-Q exists, so these numbers should be readable from it.\n- Debt at Aug 31, 2026: I did not find the total debt figure. The 10-Q shows total non-current liabilities of $188,549M, but this does not isolate borrowings.\n- Debt-related context: In fiscal year 2027, Oracle expects to raise approximately $40 billion through a combination of debt and equity financing including its previously announced $20 billion at-the-market equity issuance. Oracle also said Oracle does not expect to issue additional debt in calendar year 2026.\n\n*Cash flow and capex:* Q1 FY27 operating cash flow was $23B, and capex was $28B, which produced free cash flow of about \u2212$5B. CapEx expected to reach $90 to $95 billion for the year. Capex is the main driver of invested capital growth, because it adds to property, plant and equipment and is funded by debt and equity.\n\n**2. Scheduled before the question closes**\n- The Q2 FY2027 quarter ended Nov 30, 2026. The earnings release and 10-Q have not been published as of today. I did not find a confirmed date. For reference, Oracle Corporation today announced fiscal 2026 Q2 results on Dec 10, 2025, and the Q2 FY26 10-Q was filed around Dec 11, 2025. So a mid-December 2026 release is the likely pattern, but this is inferred, not confirmed.\n\n**3. Historical pattern (base rate)**\n- Oracle's GAAP operating income growth has been volatile across recent quarters: about 12% in Q2 FY26, 20% in Q4 FY26 (GAAP operating income of $6.1 billion, up 20%), and 57% in Q1 FY27. Full-year FY26 GAAP operating income was $20.6 billion, up 17%.\n- Invested capital has grown sharply over the past year. Total stockholders' equity rose from $20,969M at May 31, 2025 to $43,056M at May 31, 2026. Net debt is also rising. The company says Net debt includes borrowings, vendor financing, and operating and finance lease liabilities, less cash and marketable securities. This definition differs from the question's, which excludes leases and vendor financing unless they are in debt.\n- I did not find a published ROIIC series for Oracle, so no direct base rate exists for this metric.\n\n**4. Resolution if nothing changes**\n- The figure resolves from the Q2 FY27 earnings release or 10-Q, probably published in mid-December 2026. The numerator is four times the change in GAAP operating income between Q2 FY26 ($4,731M) and Q2 FY27. The denominator is the change in invested capital between Nov 30, 2025 and Nov 30, 2026.\n- Key uncertainties: (a) the Nov 30, 2025 equity and total debt figures are not in my results; (b) Aug 31, 2026 total debt is not in my results; (c) the Nov 30, 2026 balance sheet is not yet published. The equity and cash figures move a lot quarter to quarter, so the denominator is sensitive to the equity raise, cash build, and new borrowings.\n- Because the denominator is a difference of two balances, a small change in invested capital growth can produce a very large or negative percentage. Check whether the Q2 FY26 denominator is positive and large enough before relying on the ratio.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Gap 1, base rate: not found.** I found no published ROIIC series for Oracle and no count of comparable periods. The only history I can offer is the first rundown's quarterly operating-income growth figures (12%, 20%, 57%), which I did not re-verify.\n\n**Gap 2, primary source and date.**\n- **Nov 30, 2025 baseline (Q2 FY26 10-Q):** Total stockholders' equity was $30,457M, against $20,969M at May 31, 2025 (Total stockholders' equity 30,457). Cash and cash equivalents were $19,241M (Cash and cash equivalents | $19,241 | | $10,786). Total non-current liabilities were $136,732M. I did not find the debt split or marketable securities for this date, so the baseline is still incomplete.\n- **Release date:** As of Dec 3, Oracle had not announced the date as of 3 December 2026; calendar trackers point to 9, 10 or 14 December, after the close. Dec 14 is the most common listed date (Oracle reports Q2 FY2027 results on 14 December), though a data vendor estimates Dec 9 (Oracle is expected to report Q2 FY2027 results on Wednesday, December 9, 2026). Results are not yet published.\n\n**Gap 3, strongest evidence against the outcome the first rundown implies.** The first rundown leans toward a high ratio, anchored on the 57% Q1 growth (about $9.8B annualized). The main counterweight is the denominator. Equity less cash and marketable securities was about $11.2B at Nov 30, 2025 (before marketable securities, which I could not find). By Aug 31, 2026 it was about $30.1B ($67,196M equity \u2212 $36,369M cash \u2212 $708M marketable securities). That is roughly $19B of growth before any change in debt, and the Q2 FY27 balance sheet is not yet out. Debt growth, which I could not measure, would push the ratio lower. Market commentary also flags debt scrutiny: Oracle faces continued scrutiny over debt-funded artificial-intelligence infrastructure, customer concentration, and negative free cash flow. Oracle guided only on revenue for Q2, not operating income (the company guided to total revenue growth of 30-34 percent for it), so the numerator is unanchored.\n\n**Is it already decided?** No. The Q2 FY26 baseline is now partly confirmed, but the Q2 FY27 numerator and denominator are unpublished, and the release falls inside the window. Two cautions for the question as written: the definition excludes leases and vendor financing unless they are booked as debt, and the denominator is a difference of two balances, so small moves can swing the result sharply.\n\n**Could not find:** a historical ROIIC series or base-rate counts; the Nov 30, 2025 debt split and marketable securities; the Q2 FY26 operating income figure in an independent source; and any confirmed release date.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-04T00:02:09.703015+00:00",
+ "scheduled_resolution_time": "2026-12-15T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What will be AI cloud infrastructure provider Oracle's return on incremental invested capital for Q2 2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46815"
+}
