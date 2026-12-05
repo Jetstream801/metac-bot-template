@@ -1,0 +1,415 @@
+{
+ "accessed_at": "2026-12-05T15:00:19.423188+00:00",
+ "close_time": "2026-12-05T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.204549,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000744,
+   "in": 3481,
+   "out": 791,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013452,
+   "in": 2006,
+   "out": 944,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.026762,
+   "in": 5616,
+   "out": 1553,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.005656,
+   "in": 24462,
+   "out": 6420,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.036162,
+   "in": 44475,
+   "out": 3429,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024815,
+   "in": 22876,
+   "out": 5055,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.095936,
+   "in": 8424,
+   "out": 3112,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001022,
+   "in": 2030,
+   "out": 1639,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-05T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-05T15:02:06.424472+00:00",
+ "num_forecasters": 0,
+ "open_time": "2026-12-05T15:00:00+00:00",
+ "post_id": 46803,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Boston Celtics",
+    "probability": 0.12957689178193654
+   },
+   {
+    "option_name": "Dallas Mavericks",
+    "probability": 0.005
+   },
+   {
+    "option_name": "Minnesota Timberwolves",
+    "probability": 0.005
+   },
+   {
+    "option_name": "Orlando Magic",
+    "probability": 0.005
+   },
+   {
+    "option_name": "Philadelphia 76ers",
+    "probability": 0.005
+   },
+   {
+    "option_name": "San Antonio Spurs",
+    "probability": 0.35484133441822624
+   },
+   {
+    "option_name": "Another team",
+    "probability": 0.49558177379983714
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47064,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Boston Celtics",
+      "probability": 0.15
+     },
+     {
+      "option_name": "Dallas Mavericks",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Minnesota Timberwolves",
+      "probability": 0.003
+     },
+     {
+      "option_name": "Orlando Magic",
+      "probability": 0.003
+     },
+     {
+      "option_name": "Philadelphia 76ers",
+      "probability": 0.005
+     },
+     {
+      "option_name": "San Antonio Spurs",
+      "probability": 0.33
+     },
+     {
+      "option_name": "Another team",
+      "probability": 0.504
+     }
+    ]
+   },
+   "question_id": 47064,
+   "reasoning": "(a) The outcome is known on Dec. 11, 2026, six days from now (Dec. 5).\n\n(b) The status quo is that the tournament is still going. The Hawks and Spurs have advanced to the semifinals. Dallas and Philadelphia are already eliminated, because the Spurs beat the Mavericks and the Hawks beat the 76ers. Minnesota and Orlando are not in the field at all. The remaining teams are the Hawks, Spurs, the Celtics/Pistons winner, and the Trail Blazers/Grizzlies winner.\n\n(c) An unexpected outcome would be a team like the Trail Blazers, Grizzlies, or Pistons winning a few single-elimination games. The Celtics could also win by beating the Pistons, which would also be a plausible surprise relative to the market.\n\nProbabilities:\n- **Spurs:** The Covers snapshot has them at 32%, and that was probably taken before the quarterfinals. They have since beaten Dallas. They are probably the best team left, so I put them around 33%.\n- **Celtics:** They led group play in point differential and net rating. They must win at Detroit, which I put at roughly 45%. They then need two more wins, so I give them about 15%.\n- **Dallas and Philadelphia:** Both are eliminated, so they get near-zero probability. I leave 0.5% each for resolution quirks.\n- **Minnesota and Orlando:** Neither is in the field, so each gets 0.3%.\n- **Another team:** This covers the Hawks, Pistons, Trail Blazers, and Grizzlies. The Hawks are about 20%, the Pistons about 14%, the Trail Blazers about 9% and the Grizzlies about 7%. That sums to about 50%, so I put \"Another team\" at about 50%.\n\nBoston Celtics: 0.15\nDallas Mavericks: 0.005\nMinnesota Timberwolves: 0.003\nOrlando Magic: 0.003\nPhiladelphia 76ers: 0.005\nSan Antonio Spurs: 0.33\nAnother team: 0.504",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Boston Celtics",
+      "probability": 0.13
+     },
+     {
+      "option_name": "Dallas Mavericks",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Minnesota Timberwolves",
+      "probability": 0.003
+     },
+     {
+      "option_name": "Orlando Magic",
+      "probability": 0.003
+     },
+     {
+      "option_name": "Philadelphia 76ers",
+      "probability": 0.005
+     },
+     {
+      "option_name": "San Antonio Spurs",
+      "probability": 0.33
+     },
+     {
+      "option_name": "Another team",
+      "probability": 0.524
+     }
+    ]
+   },
+   "question_id": 47064,
+   "reasoning": "(a) The final is on Dec 11, so 6 days remain. The semifinals are Dec 8 or 9.\n\n(b) The status quo is an unfinished knockout round. The Hawks and Spurs have each already won a quarterfinal. The Dec 5 games are Celtics at Pistons and Grizzlies at Trail Blazers. The Spurs are the market favorite at about 32%.\n\n(c) The Mavericks, Timberwolves, Orlando Magic and 76ers are all out: Dallas and Philadelphia lost their quarterfinals, and Minnesota and Orlando didn't make the field. So the question comes down to Hawks, Spurs, Celtics/Pistons and Grizzlies/Trail Blazers. An unexpected result would be the Grizzlies or Trail Blazers winning the West side, or the Pistons or Hawks winning the East. Any of these resolves to \"Another team.\"\n\nEstimating each team's chance of winning the Cup:\n- **Spurs:** They are the Polymarket favorite and have already won once. The Polymarket 32% was probably set before the quarterfinals. They are at home or on par in the semifinal against a Grizzlies/Trail Blazers winner. I estimate about 33%.\n- **Celtics:** They need to beat the Pistons on the road, which I put at roughly 45%. Then they must beat the Hawks (about 50%) and win the final (about 50%). That gives about 11\u201312%. Their strong group-play net rating nudges this up slightly, to about 13%.\n- **Another team:** This covers the Hawks, Pistons, Grizzlies and Trail Blazers. The Hawks are about 20%, the Pistons about 15%, and the two West teams about 18% combined. That is roughly 53% in total. The Spurs and Celtics shares then leave a bit of slack, so I set Another at about 52%.\n- **Dallas and Philadelphia:** Both are eliminated, so each gets about 0.5%.\n- **Minnesota and Orlando:** Both missed the field, so each gets about 0.3%.\n\nOption_A: 0.13\nOption_B: 0.005\nOption_C: 0.003\nOption_D: 0.003\nOption_E: 0.005\nOption_F: 0.33\nOption_G: 0.524\n\nBoston Celtics: 0.13\nDallas Mavericks: 0.005\nMinnesota Timberwolves: 0.003\nOrlando Magic: 0.003\nPhiladelphia 76ers: 0.005\nSan Antonio Spurs: 0.33\nAnother team: 0.524",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Boston Celtics",
+      "probability": 0.08
+     },
+     {
+      "option_name": "Dallas Mavericks",
+      "probability": 0.003
+     },
+     {
+      "option_name": "Minnesota Timberwolves",
+      "probability": 0.002
+     },
+     {
+      "option_name": "Orlando Magic",
+      "probability": 0.002
+     },
+     {
+      "option_name": "Philadelphia 76ers",
+      "probability": 0.003
+     },
+     {
+      "option_name": "San Antonio Spurs",
+      "probability": 0.29
+     },
+     {
+      "option_name": "Another team",
+      "probability": 0.62
+     }
+    ]
+   },
+   "question_id": 47064,
+   "reasoning": "(a) Time left: about 6 days, until the Dec. 11 final. The semifinals come on Dec. 8 or 9.\n\n(b) Status quo: nothing is settled yet. The remaining field is the Hawks, the Spurs, the Pistons or Celtics (decided Dec. 5), and the Trail Blazers or Grizzlies (decided Dec. 5). The Mavericks and 76ers are already out, since the Spurs beat the Mavericks and the Hawks beat the 76ers. That removes two of the listed options.\n\n(c) Unexpected outcome: the Celtics beat the Pistons, then win two more road or neutral games and take the Cup. Alternatively, the Hawks, Pistons, Trail Blazers or Grizzlies win, which falls under \"Another team.\"\n\nThe question's option list was written at the start of the tournament, so the Celtics and Spurs are the only listed teams still alive. The Spurs have Wembanyama and look strong as the West 4 seed. They have to play the Trail Blazers/Grizzlies winner in the semifinal, probably on the road, and then face an East team in the final. The Spurs are probably the favorite in the West half. The East side is the Hawks plus the Pistons/Celtics winner.\n\nThe Celtics at Pistons is close to a coin flip, perhaps with a slight edge to Detroit as the higher seed at home. I put Celtics at about 45% to win that game. If they win, they must beat the Hawks away (about 40%) and then likely face the Spurs in the final (about 40%). That gives roughly 0.45 \u00d7 0.4 \u00d7 0.42 \u2248 7.5%, so about 8%.\n\nThe Spurs are roughly 55% to win the West semifinal against Portland or Memphis, with Portland hosting if it wins. They then have about a 50% chance in the final against an East team. That is about 27\u201330%.\n\nMavericks, Timberwolves, Orlando and Philadelphia are all eliminated or were never in the field, so each gets about 0.3%. \"Another team\" (Hawks, Pistons, Trail Blazers, Grizzlies) takes the remainder, about 62%.\n\nOption_A: Boston Celtics: 0.08\nOption_B: Dallas Mavericks: 0.003\nOption_C: Minnesota Timberwolves: 0.002\nOption_D: Orlando Magic: 0.002\nOption_E: Philadelphia 76ers: 0.003\nOption_F: San Antonio Spurs: 0.29\nOption_G: Another team: 0.62\n\nBoston Celtics: 0.08\nDallas Mavericks: 0.003\nMinnesota Timberwolves: 0.002\nOrlando Magic: 0.002\nPhiladelphia 76ers: 0.003\nSan Antonio Spurs: 0.29\nAnother team: 0.62",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Boston Celtics",
+      "probability": 0.13
+     },
+     {
+      "option_name": "Dallas Mavericks",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Minnesota Timberwolves",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Orlando Magic",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Philadelphia 76ers",
+      "probability": 0.005
+     },
+     {
+      "option_name": "San Antonio Spurs",
+      "probability": 0.35
+     },
+     {
+      "option_name": "Another team",
+      "probability": 0.5
+     }
+    ]
+   },
+   "question_id": 47064,
+   "reasoning": "(a) **Time left:** The championship game is on December 11, 2026, six days from now. The two remaining quarterfinals are tonight (Dec. 5), the semifinals are Dec. 8 or 9, and the final is Dec. 11.\n\n(b) **Status quo:** The Mavericks and 76ers are already eliminated, losing to the Spurs and Hawks on Dec. 4. The Timberwolves and Magic did not make the knockout stage. The live listed options are therefore the Spurs, who are in the semifinals, and the Celtics, who play at Detroit tonight. Everyone else still alive falls under \"Another team\": the Hawks, Pistons, Trail Blazers and Grizzlies.\n\nThe Spurs look like the single most likely champion. They are last year's finalist, and the undated Polymarket snapshot had them at 32%, the highest listed. Even so, the combined field of other teams is larger.\n\n(c) **Unexpected outcome:** The Celtics led all of Group Play in point differential (+67), defensive rating and net rating. They could win in Detroit, beat Atlanta in the semifinal and upset the Spurs in Indianapolis. Alternatively, the Spurs could lose their semifinal to Portland or Memphis, opening the title to a team like the Hawks or Pistons. A resolution to the Mavericks or 76ers would only happen through some data or resolution error.\n\n**Rationale:**\n- **Spurs:** I estimate about 65% to win the semifinal and about 55% to win the final, giving roughly 36%.\n- **Celtics:** I estimate about 50% to win at Detroit, 55% to beat the Hawks and 45% to win the final, giving roughly 12\u201313%. Their strong group-play numbers argue for nudging this up slightly.\n- **Another team:** The remaining four teams take the rest, about 50%.\n- **Eliminated or non-qualifying teams:** I leave only minimal probability on these.\n\nOption_A: 0.13\nOption_B: 0.005\nOption_C: 0.005\nOption_D: 0.005\nOption_E: 0.005\nOption_F: 0.35\nOption_G: 0.50",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Boston Celtics",
+      "probability": 0.12
+     },
+     {
+      "option_name": "Dallas Mavericks",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Minnesota Timberwolves",
+      "probability": 0.003
+     },
+     {
+      "option_name": "Orlando Magic",
+      "probability": 0.003
+     },
+     {
+      "option_name": "Philadelphia 76ers",
+      "probability": 0.005
+     },
+     {
+      "option_name": "San Antonio Spurs",
+      "probability": 0.39
+     },
+     {
+      "option_name": "Another team",
+      "probability": 0.474
+     }
+    ]
+   },
+   "question_id": 47064,
+   "reasoning": "**(a) Time left:** About 6 days. The final is on December 11, 2026, and the field shrinks on December 5 and again on December 8\u20139.\n\n**(b) Status quo:** The Spurs are the strongest team still alive and the market favorite. The Covers page showed a Polymarket snapshot of about 32%, of unknown date and possibly taken before the quarterfinals. If the Spurs keep winning, they take the Cup.\n\n**(c) Unexpected scenario:** The Spurs lose their road semifinal at Portland or Memphis. The higher seed hosts, so the No. 4 Spurs travel either way. Meanwhile the Celtics, who posted the best point differential, defensive rating and net rating in group play, could win at Detroit, then at Atlanta, then in the final. Alternatively, the Hawks, Pistons, Trail Blazers or Grizzlies could win the final, which resolves to \"Another team.\"\n\n**Rationale**\n- **Eliminated teams:** The Mavericks and 76ers lost their December 4 quarterfinals. The Timberwolves and Magic did not reach the knockout stage. Each gets only a residual probability for data error.\n- **Spurs:** I estimate about 68% to win the semifinal on the road, then about 58% in the final at a neutral site. That gives roughly 39%.\n- **Celtics:** They need three straight wins, two of them on the road: about 50% at Detroit, about 50% at Atlanta, and about 45% in the final. That gives roughly 11\u201312%.\n- **Another team:** The Hawks, Pistons, Trail Blazers and Grizzlies take the remaining probability, about 48%.\n\nOption_A: 0.12\nOption_B: 0.005\nOption_C: 0.003\nOption_D: 0.003\nOption_E: 0.005\nOption_F: 0.39\nOption_G: 0.474",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Boston Celtics",
+      "probability": 0.12
+     },
+     {
+      "option_name": "Dallas Mavericks",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Minnesota Timberwolves",
+      "probability": 0.003
+     },
+     {
+      "option_name": "Orlando Magic",
+      "probability": 0.003
+     },
+     {
+      "option_name": "Philadelphia 76ers",
+      "probability": 0.005
+     },
+     {
+      "option_name": "San Antonio Spurs",
+      "probability": 0.38
+     },
+     {
+      "option_name": "Another team",
+      "probability": 0.484
+     }
+    ]
+   },
+   "question_id": 47064,
+   "reasoning": "(a) **Time left:** The championship game is on December 11, 2026, so the outcome will be known in about 6 days. Before that come the two quarterfinals tonight (Dec. 5) and the semifinals on Dec. 8 or 9.\n\n(b) **Status quo:** The 76ers and Mavericks lost their quarterfinals on Dec. 4. The Timberwolves and Magic did not make the knockout stage. Six teams are still alive:\n- Hawks and Spurs are confirmed semifinalists.\n- Pistons vs. Celtics and Trail Blazers vs. Grizzlies are still to be played tonight.\n\nThe Spurs look like the strongest remaining team. A Covers snapshot of Polymarket odds, of unknown date, had them at about 32%, probably before their quarterfinal win. Their likely path is a home semifinal against Portland or Memphis, then a neutral-site final. The Celtics led all of group play in point differential (+67) and net rating. But they must win on the road in Detroit tonight, then beat the Hawks, then win the final.\n\n(c) **Unexpected outcome:** The Spurs could be upset in the semifinal by the Trail Blazers or Grizzlies, or lose the final. Single-elimination games are close to coin flips. Then a team like the Hawks, Pistons or Grizzlies wins it, which resolves to \"Another team.\" Separately, there is a tiny chance the research is wrong about eliminations, so options already knocked out keep only minimal probability.\n\n**Rough estimates:**\n- **Spurs:** about 65% to win the semifinal \u00d7 about 58% to win the final \u2248 38%.\n- **Celtics:** about 45% to win at Detroit \u00d7 about 55% vs. the Hawks \u00d7 about 48% in the final \u2248 12%.\n- **Another team:** the remainder, covering the Hawks, Pistons, Trail Blazers and Grizzlies, \u2248 48%.\n\nOption_A: 0.12\nOption_B: 0.005\nOption_C: 0.003\nOption_D: 0.003\nOption_E: 0.005\nOption_F: 0.38\nOption_G: 0.484",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: 2026 Emirates NBA Cup winner (question closes with the Dec. 11 final)**\n\n**Current state (as of Dec. 5, 2026)**\n- **Format:** The knockout stage was a single-elimination tournament. Semifinals are played in local markets and the championship is in Indianapolis, per Wikipedia's 2026 NBA Cup page, which lists Hinkle Fieldhouse as the final venue. I found no other source confirming that venue.\n- **Eight-team field:** Eastern seeds are Pistons (No. 1), Hawks (No. 2), 76ers (No. 3), and Celtics (No. 4). Western seeds are Mavericks (No. 1), Trail Blazers (No. 2), Grizzlies (No. 3), and Spurs (No. 4). The Pistons won Group A with a plus-46 point differential, and the Celtics were the East wild card.\n- **Dec. 4 quarterfinal results:** The Hawks beat the 76ers 107-98 and advance to the Semifinals. The Spurs beat the Mavericks 129-122 to advance.\n- **Dec. 5 quarterfinals (Celtics at Pistons; Grizzlies at Trail Blazers):** I could not find results. The sources I retrieved were pre-game or game-day previews, so treat these two results as unknown.\n- **Semifinal structure:** Per the official schedule, semifinals are Tuesday, Dec. 8 or Wednesday, Dec. 9, with the higher seed hosting. Sources disagree on the date: NBC Boston says both semifinal games will be played on Tuesday, Dec. 8. Confirmed so far: the Hawks face the East winner of Pistons vs. Celtics, and the Spurs face the West winner of Trail Blazers vs. Grizzlies.\n- **Final:** The championship is scheduled for Dec. 11.\n\n**Scheduled before close**\n- Dec. 5: the two remaining quarterfinals (results not found).\n- Dec. 8 or 9: the two semifinals (exact date not fully settled across sources).\n- Dec. 11: the championship game.\n\n**Base rates**\n- Only three prior editions exist, so the base rate is thin. The 2023 champion was the Los Angeles Lakers, the 2024 champion was the Milwaukee Bucks over the Thunder 97-81, and the 2025 champion was the New York Knicks over the Spurs 124-113.\n- No franchise has yet won the NBA Cup more than once. Each of the three finals had a different champion, and the last two champions came from the East.\n- Both the Hawks and Spurs have reached the semifinals this year, and the Spurs are the only team returning from last year's knockout round. The 2025 Knicks are not in this year's field.\n- I did not look up betting odds or power ratings for the remaining teams, so I cannot give market-implied probabilities.\n\n**Resolution if nothing changes**\nThe question resolves to the winner of the Dec. 11 championship game. With the Hawks and Spurs confirmed for the semifinals, the final will include one of them unless they lose on Dec. 8/9. The other finalist will come from either the Pistons/Celtics or Trail Blazers/Grizzlies side, depending on Dec. 5 results I could not find.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Nothing I found shows the question is already decided. No semifinal or final has been played, and I could not confirm the two Dec. 5 quarterfinal results.\n\n**1. Base rate.** Only three editions exist (2023\u20132025), and each had a different champion, so there is no repeat-winner pattern to use. Any base rate here is thin.\n\n**2. Primary source.** I did not retrieve nba.com/nba-cup. The Wikipedia 2026 NBA Cup page says semifinals (December 8/9) will be played in local markets, while the championship game (December 11) will take place in Indianapolis. Covers and Squawka also name Hinkle Fieldhouse, so the venue is now corroborated. The semifinal date is still unsettled: Yahoo says Tuesday, Dec. 8, while Squawka gives Tuesday 8 or Wednesday 9 December.\n\nCovers, an undated page, lists Polymarket odds of Spurs 32% and Hawks 7%. Treat that as a snapshot of unknown date. For Dec. 5, ESPN's page still lists Boston Celtics at Detroit Pistons, 7:30 p.m. ET and Memphis Grizzlies at Portland Trail Blazers, 10 p.m. ET as upcoming. I found no scores for either game.\n\n**3. Strongest evidence against the Hawks/Spurs-in-the-final path:**\n- **Market:** The Covers snapshot's Hawks and Spurs shares sum to about 39%, so most of the title probability sits with other teams.\n- **Group-play metrics:** NBA.com says Boston's plus-67 point differential led all teams in Group Play, including the six group winners. The Celtics also led Group Play in both defensive rating (99.5) and net rating (17.5). That cuts against the Pistons, who sit in the other East quarterfinal.\n- **Parity:** Yahoo describes the Hawks and Pistons as 13-win teams, meaning this game could go either way.\n\n**What I could not find:** nba.com's official bracket page, the Dec. 5 quarterfinal scores, the date of the Polymarket snapshot, and a settled semifinal date. I also did not find a bookmaker market or a power-rating source for the remaining teams, and I did not run a base rate for favorites in NBA Cup knockouts.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-05T15:01:29.120131+00:00",
+ "scheduled_resolution_time": "2026-12-12T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Who will win the 2026 NBA Cup?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46803"
+}

@@ -1,0 +1,351 @@
+{
+ "accessed_at": "2026-12-05T15:00:19.422943+00:00",
+ "close_time": "2026-12-05T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.219013,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001109,
+   "in": 3591,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01224,
+   "in": 2335,
+   "out": 757,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.031638,
+   "in": 6334,
+   "out": 1897,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 15,
+   "cost": 0.006715,
+   "in": 28919,
+   "out": 7643,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02508,
+   "in": 34901,
+   "out": 3180,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024162,
+   "in": 27963,
+   "out": 2732,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.117424,
+   "in": 9501,
+   "out": 3971,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000645,
+   "in": 2201,
+   "out": 849,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-05T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-05T15:01:31.353782+00:00",
+ "num_forecasters": 0,
+ "open_time": "2026-12-05T15:00:00+00:00",
+ "post_id": 46804,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Less than 4",
+    "probability": 0.23199999999999998
+   },
+   {
+    "option_name": "4",
+    "probability": 0.162
+   },
+   {
+    "option_name": "5",
+    "probability": 0.188
+   },
+   {
+    "option_name": "6",
+    "probability": 0.18
+   },
+   {
+    "option_name": "7",
+    "probability": 0.136
+   },
+   {
+    "option_name": "8",
+    "probability": 0.10200000000000001
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47065,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than 4",
+      "probability": 0.45999999999999996
+     },
+     {
+      "option_name": "4",
+      "probability": 0.16
+     },
+     {
+      "option_name": "5",
+      "probability": 0.14
+     },
+     {
+      "option_name": "6",
+      "probability": 0.1
+     },
+     {
+      "option_name": "7",
+      "probability": 0.07
+     },
+     {
+      "option_name": "8",
+      "probability": 0.07
+     }
+    ]
+   },
+   "question_id": 47065,
+   "reasoning": "This is a hypothetical scenario, so I'm working from base rates rather than known results.\n\n(a) The ceremony is on December 10, 2026, so the outcome is known in about 5 days.\n\n(b) The status quo is that no winners have been announced. The nearest equivalent is that GTA VI is the most-nominated game, with 8 nominations, and a heavy favorite in several categories.\n\n(c) An unexpected outcome would be voters not having enough time with a game released a day before the eligibility cutoff. Critics' favorites such as Resident Evil Requiem or Control Resonant could then sweep craft categories, leaving GTA VI with only 2-3 wins. The opposite surprise is a near-sweep of 7-8 on the strength of record-breaking cultural dominance.\n\nReasoning on the categories:\n- Voting is 90% jury and 10% fan vote. The jury votes before or around launch, and the game earned \"universal acclaim\" with a Metacritic score reported as tying an all-time record. Jurors likely had review codes, and the question says it was nominated before launch.\n- Game of the Year: strong favorite, maybe 60%.\n- Best Action/Adventure: likely about 70%, since competition is uncertain.\n- Game Direction: about 50%.\n- Narrative: about 50%.\n- Art Direction: about 40%, facing Control Resonant.\n- Score and Music: about 45%.\n- Audio Design: about 35%, with Resident Evil Requiem as a rival.\n- Performance: about 40%, since Manni Perez is a strong candidate but faces competition.\n\nThe expected total is about 3.9 wins. The categories are correlated, because a sweep dynamic can occur, so the distribution is wide.\n\nRough distribution:\n- Less than 4: about 47%\n- 4: about 16%\n- 5: about 13%\n- 6: about 10%\n- 7: about 7%\n- 8: about 7%\n\nOption_A: 0.46\nOption_B: 0.16\nOption_C: 0.14\nOption_D: 0.10\nOption_E: 0.07\nOption_F: 0.07",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than 4",
+      "probability": 0.12
+     },
+     {
+      "option_name": "4",
+      "probability": 0.15
+     },
+     {
+      "option_name": "5",
+      "probability": 0.22
+     },
+     {
+      "option_name": "6",
+      "probability": 0.22999999999999998
+     },
+     {
+      "option_name": "7",
+      "probability": 0.17
+     },
+     {
+      "option_name": "8",
+      "probability": 0.11
+     }
+    ]
+   },
+   "question_id": 47065,
+   "reasoning": "(a) **Time left:** The ceremony is on December 10, 2026, five days from now. The result will be known that night.\n\n(b) **Status quo:** GTA VI is the most-nominated game (8 nominations). It has universal acclaim and a Metacritic score that ties the all-time record. If voters follow the consensus, it should win Game of the Year plus most of the craft and genre awards. The likely set is Game of the Year, Game Direction, Action/Adventure, Narrative and probably Audio Design or Score/Music. That gives roughly 5\u20136 wins.\n\nPrecedent supports a sweep. In 2025, Clair Obscur converted 9 of 12 or 13 nominations, which shows the jury is willing to sweep. Red Dead Redemption 2 shows Rockstar's strength in narrative, audio, score and performance, though it won only 4 of 8 in 2018 against a strong God of War.\n\n(c) **Unexpected outcome:** The main risk is jurors reacting against the late, rushed eligibility. Voters had about a day with the game. They might give Game of the Year to Resident Evil Requiem or Control Resonant, as God of War beat RDR2 in 2018. Split votes could then cost GTA VI the performance, audio and art categories, leaving it with only 2\u20133 wins. At the other extreme, the game's critical acclaim and cultural dominance could produce a clean 8-for-8 sweep.\n\n**Rationale:** The distribution is centered on 5\u20136 wins. Some categories are genuinely contested:\n- **Art Direction:** Control Resonant and Mouse: P.I. for Hire.\n- **Performance:** RE Requiem and Wolverine.\n- **Audio Design:** RE Requiem.\n\nEven so, a game with this level of acclaim tends to pull ballots across categories, so I give the tails (fewer than 4, and a full sweep of 8) moderate weight.\n\nOption_A: 0.12\nOption_B: 0.15\nOption_C: 0.22\nOption_D: 0.23\nOption_E: 0.17\nOption_F: 0.11",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than 4",
+      "probability": 0.11000000000000001
+     },
+     {
+      "option_name": "4",
+      "probability": 0.15000000000000002
+     },
+     {
+      "option_name": "5",
+      "probability": 0.22000000000000003
+     },
+     {
+      "option_name": "6",
+      "probability": 0.22999999999999998
+     },
+     {
+      "option_name": "7",
+      "probability": 0.18000000000000002
+     },
+     {
+      "option_name": "8",
+      "probability": 0.11000000000000001
+     }
+    ]
+   },
+   "question_id": 47065,
+   "reasoning": "**(a) Time left:** The ceremony is on December 10, 2026, about 5 days from now. The result will be known that night.\n\n**(b) Status quo:** GTA VI enters as the most-nominated game (8 nominations). Its reviews tie the all-time Metacritic record, and its launch was the biggest in history. The jury is roughly 90% media outlets, the same people who just gave it record scores. The 2025 Clair Obscur sweep (9 wins) shows this jury will concentrate wins on a consensus favourite.\n\nCategory by category:\n- **Strong favourite:** Game of the Year, Best Game Direction and Best Action/Adventure.\n- **Likely:** Best Narrative and Best Audio Design. RDR2 won both in 2018 with a similar profile.\n- **Toss-ups:**\n  - Best Art Direction, against Control Resonant's distinctive style.\n  - Best Performance, against Resident Evil Requiem and Wolverine performers. Rockstar's leads have won before, as Roger Clark did.\n- **Weakest:** Best Score and Music. GTA's identity rests on licensed music, and this category tends to reward original scores.\n\nMy central estimate is about 5 to 6 wins.\n\n**(c) Unexpected outcomes:**\n- **Low count:** Voters had very little time with the game and spread their votes. Resident Evil Requiem takes Audio, Performance and possibly Action/Adventure. Control Resonant takes Art Direction. Zelda or Resident Evil wins Game of the Year as a backlash against a pre-release nomination. GTA VI ends with 3 or fewer, like 2018's eight-nominee games, which won 3 and 4.\n- **High count:** A full Clair Obscur-style sweep of all 8, including Score and Music.\n\nHistorically, eight-nominee games converted only 3 to 4 wins. I still lean higher because of this game's unprecedented acclaim and the recent pattern of jury concentration.\n\nOption_A: 0.11\nOption_B: 0.15\nOption_C: 0.22\nOption_D: 0.23\nOption_E: 0.18\nOption_F: 0.11",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than 4",
+      "probability": 0.26
+     },
+     {
+      "option_name": "4",
+      "probability": 0.2
+     },
+     {
+      "option_name": "5",
+      "probability": 0.19
+     },
+     {
+      "option_name": "6",
+      "probability": 0.16
+     },
+     {
+      "option_name": "7",
+      "probability": 0.1
+     },
+     {
+      "option_name": "8",
+      "probability": 0.09
+     }
+    ]
+   },
+   "question_id": 47065,
+   "reasoning": "**(a) Time left:** The ceremony is on December 10, 2026, five days from now. The result will be known that night.\n\n**(b) Status quo outcome:** No winners exist yet, so the closest thing to a status quo is the usual pattern for the most-nominated game. That game typically wins roughly half to two-thirds of its nominations.\n- 2018: God of War and Red Dead Redemption 2 each had eight nominations and won three and four.\n- 2025: Clair Obscur won nine of about twelve or thirteen.\n- That points to about 4\u20136 wins for GTA VI. The record-tying critical acclaim and the record launch make it a strong favorite for Game of the Year, Game Direction, and probably Action/Adventure.\n\n**(c) Unexpected outcome scenarios:**\n- **Low count:** Voters had only about a day with the game before eligibility closed, though voting stays open for a while after that. GTA VI could lose the craft categories to rivals: Art Direction to Control Resonant or an indie, Audio Design to Resident Evil Requiem, Performance to Angela Sant'Albano, and Score possibly to a smaller game. Game of the Year could also go to Zelda: Ocarina of Time on nostalgia, or to another rival. That would leave GTA VI with 3 or fewer wins.\n- **High count:** Strong critical consensus and a bandwagon effect could produce a sweep of 7\u20138, as Clair Obscur's near-sweep did in 2025.\n\nMy probabilities favor 4\u20135 wins but keep substantial weight on both tails.\n\nOption_A: 0.26\nOption_B: 0.20\nOption_C: 0.19\nOption_D: 0.16\nOption_E: 0.10\nOption_F: 0.09",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than 4",
+      "probability": 0.20999999999999996
+     },
+     {
+      "option_name": "4",
+      "probability": 0.15
+     },
+     {
+      "option_name": "5",
+      "probability": 0.17
+     },
+     {
+      "option_name": "6",
+      "probability": 0.18
+     },
+     {
+      "option_name": "7",
+      "probability": 0.16
+     },
+     {
+      "option_name": "8",
+      "probability": 0.13
+     }
+    ]
+   },
+   "question_id": 47065,
+   "reasoning": "**(a) Time left:** The ceremony is on December 10, 2026, so the outcome will be known in about 5 days.\n\n**(b) Status quo:** GTA VI holds 8 nominations and is the overwhelming critical and commercial phenomenon of the year. Its Metacritic score reportedly ties the all-time record, and it set records for launch sales. The default expectation is that it wins Game of the Year, Best Game Direction and Best Action/Adventure, plus a good share of the craft categories. Recent jury behaviour leans towards sweeps: Clair Obscur won 9 of its nominations in 2025, and Baldur's Gate 3 won 6 in 2023. That points to a central estimate of roughly 5 wins.\n\n**(c) Unexpected scenario:** Jurors had very little time with the game, since it launched only a day before eligibility closed. Some might also resist rewarding the commercial juggernaut. The 2018 precedent is instructive: Red Dead Redemption 2 won 4 of 8 but lost Game of the Year to God of War.\n- **Low outcome:** Resident Evil Requiem, released early in 2026 and widely played, takes Audio Design and Performance. Control Resonant takes Art Direction. Requiem or the Zelda: Ocarina of Time title takes Game of the Year. GTA VI ends with 2 or 3 wins.\n- **High outcome:** A full 8-for-8 sweep is also plausible under strong hype-driven correlation across categories.\n\n**Rationale:** Rough per-category chances:\n\n| Category | Chance of winning |\n|---|---|\n| Best Action/Adventure | ~85% |\n| Game of the Year | ~75% |\n| Best Game Direction | ~70% |\n| Best Narrative | ~55% |\n| Best Art Direction | ~50% |\n| Best Audio Design | ~50% |\n| Best Score and Music | ~45% |\n| Best Performance | ~45% |\n\nThese sum to a mean of about 4.75 wins. Jury votes across categories are highly correlated, so the distribution should be wide, with substantial weight on both a sweep and an underperformance.\n\nOption_A: 0.21\nOption_B: 0.15\nOption_C: 0.17\nOption_D: 0.18\nOption_E: 0.16\nOption_F: 0.13",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: GTA VI at The Game Awards 2026**\n\n**Current state (as of 5 Dec 2026)**\n- GTA VI is the most-nominated game of the 2026 show, with eight nominations. Those are Game of the Year, Best Game Direction, Best Narrative, Best Art Direction, Best Score and Music, Best Audio Design, Best Action/Adventure, and Best Performance for Manni L. Perez as Lucia Caminos. The announcement came on 17 Nov 2026 (Anime News Network press release; TrueAchievements).\n- Its main rivals are Resident Evil Requiem and Control Resonant, both up for six awards. Phantom Blade Zero has five (Gaming Debugged).\n- The Game of the Year field is 007 First Light, Control Resonant, GTA VI, Phantom Blade Zero, Resident Evil Requiem, and The Legend of Zelda: Ocarina of Time (Anime News Network).\n- GTA VI was the first game to be nominated in the Game of the Year category ahead of its release.\n- The game launched on 19 Nov 2026, and was met with universal critical acclaim per Wikipedia. The launch fell inside the eligibility window, which closed November 20, 2026, at 9 PM Pacific Time.\n- Sales context: Wikipedia says the game sold 32.5 million copies before its release. This is not directly relevant to awards voting.\n- I did not find any reporting on winners, odds, or voter-level data. I also did not find the full category-by-category nominee lists beyond what is summarized above.\n\n**Scheduled before the question closes**\n- The ceremony is on Thursday, December 10, 2026, live from the Peacock Theater in Los Angeles. It is streamed live on Disney+ and across other platforms.\n- The show is expected to include several announcements. A TGA homepage item also mentions The Music of GTAVI: A Special One Night Only Performance. I could not confirm its date or whether it is connected to the awards.\n- Awards are a minority of the broadcast. In 2025, most of the three-hour show was focused on announcements, with approximately 17 minutes dedicated to awards.\n\n**Base rates from past shows**\n- 2025: Clair Obscur: Expedition 33 led the ceremony with thirteen nominations and nine wins, including Game of the Year.\n- 2024: Astro Bot won four awards, and Wikipedia lists it as the most-nominated and most-awarded game. I did not confirm its nomination total.\n- 2023: Baldur's Gate 3 won six awards.\n- 2022: Elden Ring won Game of the Year, Best Game Direction, and Best Role Playing Game.\n- 2021: Forza Horizon 5 and It Takes Two tied for the most wins with three awards.\n- Pattern: the most-nominated game does not always win the most awards. I did not find a historical record for a single game with eight or more nominations across a comparable set of categories, so I could not establish a direct base rate for this situation.\n- Other 2026 awards: Clair Obscur took the most wins at the D.I.C.E. Awards and GDC Awards earlier in 2026, but I did not check how those shows' nominees overlapped with this year's TGA field.\n\n**Resolution if nothing changes**\n- The question resolves on the number of the eight listed categories that GTA VI wins at the 10 Dec 2026 ceremony. The result should be known that night. The possible range is 0 to 8.\n- Nominations are not wins. The ceremony is the only source of resolution.\n- If nothing changes, the count is determined by the ceremony itself. Any nominee cannot be withdrawn or reassigned between now and then, based on what I found.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate.** I found only three precedents for a game with eight or more nominations. In 2018, God of War and Red Dead Redemption 2 each had eight, and Red Dead Redemption 2 tied for the highest-awarded game in the show's history with four wins, and God of War was awarded Game of the Year. God of War won three awards. So the eight-nominee games converted 3 to 4 of 8. In 2025, Clair Obscur: Expedition 33 led the ceremony with thirteen nominations and nine wins. Sources disagree on that nomination total: one says Clair Obscur: Expedition 33 is still the record holder with twelve. The 2025 win count, nine, is the show's single-night record.\n\n**Primary source.** I did not access thegameawards.com directly. The nominee list comes from press coverage dated 17 Nov 2026. The Game Awards revealed its 2026 nominees with GRAND THEFT AUTO VI leading the industry with 8 nominations. No winners have been announced, so the official source has no result yet. The ceremony is on Thursday, December 10 at 5pm PT.\n\n**Evidence against a high count.**\n- Timing: the game will release Thursday, Nov. 19, just under the wire for the 2026 Game Awards' eligibility window, which ends Friday (Nov. 20). Notebookcheck argued that its inclusion has raised questions about how thoroughly it could be evaluated ahead of release. Voters had about a day with the game.\n- Strong rivals in individual categories: Best Performance includes Angela Sant'Albano, Resident Evil Requiem and Liam McIntyre, Marvel's Wolverine. Best Audio Design includes Resident Evil Requiem and Star Wars: Galactic Racer. Best Art Direction includes Control Resonant and Mouse: P.I. for Hire.\n- Game of the Year is a six-way field that includes The Legend of Zelda: Ocarina of Time from Nintendo, and Control Resonant and Resident Evil Requiem each with six nominations.\n\n**Decided already?** No. The ceremony has not happened, and nothing I found shows a winner or a withdrawal.\n\n**Not found:** Winners, odds, voter data, and the Action/Adventure and Best Ongoing nominee lists beyond GTA VI's entry. I also could not verify the first rundown's claim that GTA VI was the first game nominated for Game of the Year before release.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-05T15:00:49.201214+00:00",
+ "scheduled_resolution_time": "2026-12-11T12:00:00+00:00",
+ "status": "forecast",
+ "title": "How many awards will Grand Theft Auto VI win at The Game Awards 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46804"
+}
