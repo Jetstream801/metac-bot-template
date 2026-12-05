@@ -1,0 +1,2651 @@
+{
+ "accessed_at": "2026-12-05T12:12:38.941588+00:00",
+ "close_time": "2026-12-05T15:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.198015,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001085,
+   "in": 3349,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012334,
+   "in": 2082,
+   "out": 817,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.025576,
+   "in": 5718,
+   "out": 1414,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.004006,
+   "in": 28112,
+   "out": 2387,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024514,
+   "in": 32488,
+   "out": 2530,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037523,
+   "in": 57838,
+   "out": 3479,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.092248,
+   "in": 8577,
+   "out": 2897,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000729,
+   "in": 2092,
+   "out": 1039,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-05T15:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-05T12:13:47.013027+00:00",
+ "num_forecasters": 257,
+ "open_time": "2026-12-05T12:00:00+00:00",
+ "post_id": 46820,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 100.0
+   },
+   {
+    "percentile": 0.06250359999999999,
+    "value": 103.0
+   },
+   {
+    "percentile": 0.0746072,
+    "value": 106.0
+   },
+   {
+    "percentile": 0.08671079999999999,
+    "value": 109.0
+   },
+   {
+    "percentile": 0.09599154286,
+    "value": 112.0
+   },
+   {
+    "percentile": 0.10386085714,
+    "value": 115.0
+   },
+   {
+    "percentile": 0.11123617142,
+    "value": 118.0
+   },
+   {
+    "percentile": 0.11861148571999999,
+    "value": 121.0
+   },
+   {
+    "percentile": 0.1259868,
+    "value": 124.0
+   },
+   {
+    "percentile": 0.13370085714,
+    "value": 127.0
+   },
+   {
+    "percentile": 0.14158428571999998,
+    "value": 130.0
+   },
+   {
+    "percentile": 0.14946771428,
+    "value": 133.0
+   },
+   {
+    "percentile": 0.15735114286000002,
+    "value": 136.0
+   },
+   {
+    "percentile": 0.16523457142000003,
+    "value": 139.0
+   },
+   {
+    "percentile": 0.173118,
+    "value": 142.0
+   },
+   {
+    "percentile": 0.18100142858,
+    "value": 145.0
+   },
+   {
+    "percentile": 0.18934677922,
+    "value": 148.0
+   },
+   {
+    "percentile": 0.19821307532000002,
+    "value": 151.0
+   },
+   {
+    "percentile": 0.20812126234,
+    "value": 154.0
+   },
+   {
+    "percentile": 0.21862224936,
+    "value": 157.0
+   },
+   {
+    "percentile": 0.22941963635999998,
+    "value": 160.0
+   },
+   {
+    "percentile": 0.24067894544000001,
+    "value": 163.0
+   },
+   {
+    "percentile": 0.25193825454,
+    "value": 166.0
+   },
+   {
+    "percentile": 0.26319756364,
+    "value": 169.0
+   },
+   {
+    "percentile": 0.27445687273999997,
+    "value": 172.0
+   },
+   {
+    "percentile": 0.28571618182,
+    "value": 175.0
+   },
+   {
+    "percentile": 0.2969754909,
+    "value": 178.0
+   },
+   {
+    "percentile": 0.30823480000000003,
+    "value": 181.0
+   },
+   {
+    "percentile": 0.31949410908,
+    "value": 184.0
+   },
+   {
+    "percentile": 0.3307534182,
+    "value": 187.0
+   },
+   {
+    "percentile": 0.34201272728,
+    "value": 190.0
+   },
+   {
+    "percentile": 0.35327203636000004,
+    "value": 193.0
+   },
+   {
+    "percentile": 0.36453134544,
+    "value": 196.0
+   },
+   {
+    "percentile": 0.37579065454000005,
+    "value": 199.0
+   },
+   {
+    "percentile": 0.38719367274000005,
+    "value": 202.0
+   },
+   {
+    "percentile": 0.39866854546,
+    "value": 205.0
+   },
+   {
+    "percentile": 0.41014341818,
+    "value": 208.0
+   },
+   {
+    "percentile": 0.4216182909,
+    "value": 211.0
+   },
+   {
+    "percentile": 0.43309316364,
+    "value": 214.0
+   },
+   {
+    "percentile": 0.44471174546,
+    "value": 217.0
+   },
+   {
+    "percentile": 0.45640218182,
+    "value": 220.0
+   },
+   {
+    "percentile": 0.46809261818000003,
+    "value": 223.0
+   },
+   {
+    "percentile": 0.47978305454000003,
+    "value": 226.0
+   },
+   {
+    "percentile": 0.4914734909,
+    "value": 229.0
+   },
+   {
+    "percentile": 0.5031639272799999,
+    "value": 232.0
+   },
+   {
+    "percentile": 0.5148543636399999,
+    "value": 235.0
+   },
+   {
+    "percentile": 0.5265448,
+    "value": 238.0
+   },
+   {
+    "percentile": 0.53823523636,
+    "value": 241.0
+   },
+   {
+    "percentile": 0.5499256727199999,
+    "value": 244.0
+   },
+   {
+    "percentile": 0.5616161090999999,
+    "value": 247.0
+   },
+   {
+    "percentile": 0.57330654546,
+    "value": 250.0
+   },
+   {
+    "percentile": 0.58223058182,
+    "value": 253.0
+   },
+   {
+    "percentile": 0.5907078703599999,
+    "value": 256.0
+   },
+   {
+    "percentile": 0.59829166324,
+    "value": 259.0
+   },
+   {
+    "percentile": 0.60504636522,
+    "value": 262.0
+   },
+   {
+    "percentile": 0.6113865217400001,
+    "value": 265.0
+   },
+   {
+    "percentile": 0.6163864347800001,
+    "value": 268.0
+   },
+   {
+    "percentile": 0.62138634782,
+    "value": 271.0
+   },
+   {
+    "percentile": 0.62638626086,
+    "value": 274.0
+   },
+   {
+    "percentile": 0.6313861739,
+    "value": 277.0
+   },
+   {
+    "percentile": 0.63638608694,
+    "value": 280.0
+   },
+   {
+    "percentile": 0.641386,
+    "value": 283.0
+   },
+   {
+    "percentile": 0.6463859130599999,
+    "value": 286.0
+   },
+   {
+    "percentile": 0.6513858261000001,
+    "value": 289.0
+   },
+   {
+    "percentile": 0.65638573914,
+    "value": 292.0
+   },
+   {
+    "percentile": 0.6613856521800001,
+    "value": 295.0
+   },
+   {
+    "percentile": 0.66638556522,
+    "value": 298.0
+   },
+   {
+    "percentile": 0.6713854782600001,
+    "value": 301.0
+   },
+   {
+    "percentile": 0.6763853913,
+    "value": 304.0
+   },
+   {
+    "percentile": 0.68138530434,
+    "value": 307.0
+   },
+   {
+    "percentile": 0.68638521738,
+    "value": 310.0
+   },
+   {
+    "percentile": 0.69138513042,
+    "value": 313.0
+   },
+   {
+    "percentile": 0.6963850434600001,
+    "value": 316.0
+   },
+   {
+    "percentile": 0.70138495654,
+    "value": 319.0
+   },
+   {
+    "percentile": 0.7063848695799999,
+    "value": 322.0
+   },
+   {
+    "percentile": 0.71138478262,
+    "value": 325.0
+   },
+   {
+    "percentile": 0.71638469566,
+    "value": 328.0
+   },
+   {
+    "percentile": 0.7213846087,
+    "value": 331.0
+   },
+   {
+    "percentile": 0.72638452174,
+    "value": 334.0
+   },
+   {
+    "percentile": 0.7313844347799999,
+    "value": 337.0
+   },
+   {
+    "percentile": 0.7363843478200001,
+    "value": 340.0
+   },
+   {
+    "percentile": 0.7413842608600001,
+    "value": 343.0
+   },
+   {
+    "percentile": 0.7463841738999999,
+    "value": 346.0
+   },
+   {
+    "percentile": 0.75138408694,
+    "value": 349.0
+   },
+   {
+    "percentile": 0.7558570666600001,
+    "value": 352.0
+   },
+   {
+    "percentile": 0.76006657972,
+    "value": 355.0
+   },
+   {
+    "percentile": 0.7642760927600001,
+    "value": 358.0
+   },
+   {
+    "percentile": 0.7684856057999999,
+    "value": 361.0
+   },
+   {
+    "percentile": 0.77269511884,
+    "value": 364.0
+   },
+   {
+    "percentile": 0.77690463188,
+    "value": 367.0
+   },
+   {
+    "percentile": 0.7811141449199999,
+    "value": 370.0
+   },
+   {
+    "percentile": 0.7846047014399999,
+    "value": 373.0
+   },
+   {
+    "percentile": 0.78809525796,
+    "value": 376.0
+   },
+   {
+    "percentile": 0.79158581448,
+    "value": 379.0
+   },
+   {
+    "percentile": 0.7946360666600001,
+    "value": 382.0
+   },
+   {
+    "percentile": 0.79746616666,
+    "value": 385.0
+   },
+   {
+    "percentile": 0.8002962666599999,
+    "value": 388.0
+   },
+   {
+    "percentile": 0.8029164619,
+    "value": 391.0
+   },
+   {
+    "percentile": 0.8051168476200001,
+    "value": 394.0
+   },
+   {
+    "percentile": 0.80731723332,
+    "value": 397.0
+   },
+   {
+    "percentile": 0.80951761904,
+    "value": 400.0
+   },
+   {
+    "percentile": 0.8111970592999999,
+    "value": 403.0
+   },
+   {
+    "percentile": 0.8128764995600001,
+    "value": 406.0
+   },
+   {
+    "percentile": 0.81455593982,
+    "value": 409.0
+   },
+   {
+    "percentile": 0.81623538008,
+    "value": 412.0
+   },
+   {
+    "percentile": 0.8179148203400001,
+    "value": 415.0
+   },
+   {
+    "percentile": 0.8195942606,
+    "value": 418.0
+   },
+   {
+    "percentile": 0.82127370086,
+    "value": 421.0
+   },
+   {
+    "percentile": 0.82295314112,
+    "value": 424.0
+   },
+   {
+    "percentile": 0.8246325813599998,
+    "value": 427.0
+   },
+   {
+    "percentile": 0.82631202164,
+    "value": 430.0
+   },
+   {
+    "percentile": 0.8279914619,
+    "value": 433.00000000000006
+   },
+   {
+    "percentile": 0.82967090216,
+    "value": 436.00000000000006
+   },
+   {
+    "percentile": 0.83135034242,
+    "value": 438.99999999999994
+   },
+   {
+    "percentile": 0.8330297826799999,
+    "value": 441.99999999999994
+   },
+   {
+    "percentile": 0.8347092229399999,
+    "value": 445.0
+   },
+   {
+    "percentile": 0.8363886631799999,
+    "value": 448.0
+   },
+   {
+    "percentile": 0.8380681034599998,
+    "value": 451.0
+   },
+   {
+    "percentile": 0.83974754372,
+    "value": 454.0
+   },
+   {
+    "percentile": 0.8414269839799999,
+    "value": 457.0
+   },
+   {
+    "percentile": 0.8431064242199999,
+    "value": 460.0
+   },
+   {
+    "percentile": 0.8447858645,
+    "value": 463.0
+   },
+   {
+    "percentile": 0.84646530476,
+    "value": 466.0
+   },
+   {
+    "percentile": 0.8481447449999999,
+    "value": 469.0
+   },
+   {
+    "percentile": 0.8498241852799999,
+    "value": 472.0
+   },
+   {
+    "percentile": 0.85150362554,
+    "value": 475.0
+   },
+   {
+    "percentile": 0.8531830658,
+    "value": 478.0
+   },
+   {
+    "percentile": 0.8548625060399999,
+    "value": 481.0
+   },
+   {
+    "percentile": 0.8565419463199999,
+    "value": 484.0
+   },
+   {
+    "percentile": 0.85822138658,
+    "value": 487.0
+   },
+   {
+    "percentile": 0.85990082682,
+    "value": 490.0
+   },
+   {
+    "percentile": 0.8615802670800001,
+    "value": 493.0
+   },
+   {
+    "percentile": 0.8632597073599999,
+    "value": 496.0
+   },
+   {
+    "percentile": 0.86493914762,
+    "value": 499.0
+   },
+   {
+    "percentile": 0.8664539212000001,
+    "value": 502.0
+   },
+   {
+    "percentile": 0.8678863614800001,
+    "value": 505.0
+   },
+   {
+    "percentile": 0.8693188017400001,
+    "value": 508.00000000000006
+   },
+   {
+    "percentile": 0.8707512419799999,
+    "value": 511.00000000000006
+   },
+   {
+    "percentile": 0.87218368224,
+    "value": 514.0
+   },
+   {
+    "percentile": 0.87361612252,
+    "value": 517.0
+   },
+   {
+    "percentile": 0.87504856278,
+    "value": 520.0
+   },
+   {
+    "percentile": 0.87648100302,
+    "value": 523.0
+   },
+   {
+    "percentile": 0.87791344328,
+    "value": 526.0
+   },
+   {
+    "percentile": 0.8793458835599999,
+    "value": 529.0
+   },
+   {
+    "percentile": 0.8807783237999999,
+    "value": 532.0
+   },
+   {
+    "percentile": 0.8822107640599999,
+    "value": 535.0
+   },
+   {
+    "percentile": 0.88364320434,
+    "value": 538.0
+   },
+   {
+    "percentile": 0.8850138945999999,
+    "value": 541.0
+   },
+   {
+    "percentile": 0.8862610848399999,
+    "value": 544.0
+   },
+   {
+    "percentile": 0.8875082751000001,
+    "value": 547.0
+   },
+   {
+    "percentile": 0.8887554653799998,
+    "value": 550.0
+   },
+   {
+    "percentile": 0.89000265562,
+    "value": 553.0
+   },
+   {
+    "percentile": 0.89124984588,
+    "value": 556.0
+   },
+   {
+    "percentile": 0.89249703614,
+    "value": 559.0
+   },
+   {
+    "percentile": 0.89367736928,
+    "value": 562.0
+   },
+   {
+    "percentile": 0.8948242738000001,
+    "value": 565.0
+   },
+   {
+    "percentile": 0.8959711783400002,
+    "value": 568.0
+   },
+   {
+    "percentile": 0.8971180829200002,
+    "value": 571.0
+   },
+   {
+    "percentile": 0.8982649874399999,
+    "value": 574.0
+   },
+   {
+    "percentile": 0.89941189198,
+    "value": 577.0
+   },
+   {
+    "percentile": 0.90055879654,
+    "value": 580.0
+   },
+   {
+    "percentile": 0.9017057011,
+    "value": 583.0
+   },
+   {
+    "percentile": 0.90285260562,
+    "value": 586.0
+   },
+   {
+    "percentile": 0.90399951016,
+    "value": 589.0
+   },
+   {
+    "percentile": 0.9051464147200001,
+    "value": 592.0
+   },
+   {
+    "percentile": 0.9062933192600001,
+    "value": 595.0
+   },
+   {
+    "percentile": 0.9074402238000001,
+    "value": 598.0
+   },
+   {
+    "percentile": 0.90859183312,
+    "value": 601.0
+   },
+   {
+    "percentile": 0.9097528519599999,
+    "value": 604.0
+   },
+   {
+    "percentile": 0.91091387078,
+    "value": 607.0
+   },
+   {
+    "percentile": 0.9120748896,
+    "value": 610.0
+   },
+   {
+    "percentile": 0.9132359084400001,
+    "value": 613.0
+   },
+   {
+    "percentile": 0.91439692728,
+    "value": 616.0
+   },
+   {
+    "percentile": 0.9155579461000001,
+    "value": 619.0
+   },
+   {
+    "percentile": 0.91678632858,
+    "value": 622.0
+   },
+   {
+    "percentile": 0.9180483928600001,
+    "value": 625.0
+   },
+   {
+    "percentile": 0.9193104571399999,
+    "value": 628.0
+   },
+   {
+    "percentile": 0.9205725214199999,
+    "value": 631.0
+   },
+   {
+    "percentile": 0.9218345857199999,
+    "value": 634.0
+   },
+   {
+    "percentile": 0.92309665,
+    "value": 637.0
+   },
+   {
+    "percentile": 0.9243587142799999,
+    "value": 640.0
+   },
+   {
+    "percentile": 0.9256207785799999,
+    "value": 643.0
+   },
+   {
+    "percentile": 0.9268828428599999,
+    "value": 646.0
+   },
+   {
+    "percentile": 0.9281449071400001,
+    "value": 649.0
+   },
+   {
+    "percentile": 0.92940697142,
+    "value": 652.0
+   },
+   {
+    "percentile": 0.93066903572,
+    "value": 655.0
+   },
+   {
+    "percentile": 0.9319310999999999,
+    "value": 658.0
+   },
+   {
+    "percentile": 0.9331931642800001,
+    "value": 661.0
+   },
+   {
+    "percentile": 0.9344552285800001,
+    "value": 664.0
+   },
+   {
+    "percentile": 0.93571729286,
+    "value": 667.0
+   },
+   {
+    "percentile": 0.93697935714,
+    "value": 670.0
+   },
+   {
+    "percentile": 0.9382414214199999,
+    "value": 673.0
+   },
+   {
+    "percentile": 0.9395034857200001,
+    "value": 676.0
+   },
+   {
+    "percentile": 0.9407655500000001,
+    "value": 679.0
+   },
+   {
+    "percentile": 0.94202761428,
+    "value": 682.0
+   },
+   {
+    "percentile": 0.94328967858,
+    "value": 685.0
+   },
+   {
+    "percentile": 0.9445517428600001,
+    "value": 688.0
+   },
+   {
+    "percentile": 0.9458138071400001,
+    "value": 691.0
+   },
+   {
+    "percentile": 0.94707587142,
+    "value": 694.0
+   },
+   {
+    "percentile": 0.94833793572,
+    "value": 697.0
+   },
+   {
+    "percentile": 0.9496,
+    "value": 700.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 100.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 700.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.062804,
+  0.074812,
+  0.08682,
+  0.09604,
+  0.103865,
+  0.111201,
+  0.118538,
+  0.125875,
+  0.133546,
+  0.141385,
+  0.149224,
+  0.157063,
+  0.164902,
+  0.172741,
+  0.180579,
+  0.188875,
+  0.197685,
+  0.207524,
+  0.217949,
+  0.228667,
+  0.239841,
+  0.251015,
+  0.262189,
+  0.273363,
+  0.284538,
+  0.295712,
+  0.306886,
+  0.31806,
+  0.329234,
+  0.340409,
+  0.351583,
+  0.362757,
+  0.373931,
+  0.385247,
+  0.396635,
+  0.408022,
+  0.419409,
+  0.430796,
+  0.442325,
+  0.453925,
+  0.465526,
+  0.477126,
+  0.488726,
+  0.500326,
+  0.511926,
+  0.523526,
+  0.535126,
+  0.546727,
+  0.558327,
+  0.569927,
+  0.578794,
+  0.587219,
+  0.594762,
+  0.601486,
+  0.6078,
+  0.61279,
+  0.61778,
+  0.62277,
+  0.62776,
+  0.632749,
+  0.637739,
+  0.642729,
+  0.647719,
+  0.652709,
+  0.657699,
+  0.662689,
+  0.667679,
+  0.672669,
+  0.677659,
+  0.682649,
+  0.687639,
+  0.692628,
+  0.697618,
+  0.702608,
+  0.707598,
+  0.712588,
+  0.717578,
+  0.722568,
+  0.727558,
+  0.732548,
+  0.737538,
+  0.742528,
+  0.747517,
+  0.751987,
+  0.756196,
+  0.760405,
+  0.764614,
+  0.768823,
+  0.773032,
+  0.777241,
+  0.780739,
+  0.784238,
+  0.787737,
+  0.7908,
+  0.793647,
+  0.796493,
+  0.799131,
+  0.801355,
+  0.803579,
+  0.805803,
+  0.807513,
+  0.809222,
+  0.810931,
+  0.812641,
+  0.81435,
+  0.816059,
+  0.817768,
+  0.819478,
+  0.821187,
+  0.822896,
+  0.824606,
+  0.826315,
+  0.828024,
+  0.829733,
+  0.831443,
+  0.833152,
+  0.834861,
+  0.836571,
+  0.83828,
+  0.839989,
+  0.841698,
+  0.843408,
+  0.845117,
+  0.846826,
+  0.848536,
+  0.850245,
+  0.851954,
+  0.853663,
+  0.855373,
+  0.857082,
+  0.858791,
+  0.860501,
+  0.86221,
+  0.863756,
+  0.865222,
+  0.866687,
+  0.868152,
+  0.869617,
+  0.871083,
+  0.872548,
+  0.874013,
+  0.875478,
+  0.876944,
+  0.878409,
+  0.879874,
+  0.881339,
+  0.882744,
+  0.884026,
+  0.885308,
+  0.88659,
+  0.887873,
+  0.889155,
+  0.890437,
+  0.891653,
+  0.892836,
+  0.89402,
+  0.895203,
+  0.896386,
+  0.897569,
+  0.898752,
+  0.899935,
+  0.901118,
+  0.902302,
+  0.903485,
+  0.904668,
+  0.905851,
+  0.907039,
+  0.908236,
+  0.909433,
+  0.91063,
+  0.911827,
+  0.913024,
+  0.914221,
+  0.915485,
+  0.916782,
+  0.918079,
+  0.919376,
+  0.920673,
+  0.921969,
+  0.923266,
+  0.924563,
+  0.92586,
+  0.927157,
+  0.928454,
+  0.929751,
+  0.931048,
+  0.932345,
+  0.933642,
+  0.934939,
+  0.936236,
+  0.937533,
+  0.938829,
+  0.940126,
+  0.941423,
+  0.94272,
+  0.944017,
+  0.945314,
+  0.946611,
+  0.947908,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47078,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.06527,
+    0.08014,
+    0.09501,
+    0.10494,
+    0.1124,
+    0.11986,
+    0.12732,
+    0.13478,
+    0.14224,
+    0.1497,
+    0.15716,
+    0.16462,
+    0.17208,
+    0.17954,
+    0.187,
+    0.19446,
+    0.203043,
+    0.213871,
+    0.224699,
+    0.235527,
+    0.246355,
+    0.257184,
+    0.268012,
+    0.27884,
+    0.289668,
+    0.300496,
+    0.311325,
+    0.322153,
+    0.332981,
+    0.343809,
+    0.354637,
+    0.365465,
+    0.376294,
+    0.387122,
+    0.39795,
+    0.408778,
+    0.419606,
+    0.430435,
+    0.441263,
+    0.452091,
+    0.462919,
+    0.473747,
+    0.484575,
+    0.495404,
+    0.506232,
+    0.51706,
+    0.527888,
+    0.538716,
+    0.549545,
+    0.560373,
+    0.571201,
+    0.582029,
+    0.592857,
+    0.59954,
+    0.60415,
+    0.60876,
+    0.61337,
+    0.61798,
+    0.62259,
+    0.6272,
+    0.63181,
+    0.63642,
+    0.64103,
+    0.64564,
+    0.65025,
+    0.65486,
+    0.65947,
+    0.66408,
+    0.66869,
+    0.6733,
+    0.67791,
+    0.68252,
+    0.68713,
+    0.69174,
+    0.69635,
+    0.70096,
+    0.70557,
+    0.71018,
+    0.71479,
+    0.7194,
+    0.72401,
+    0.72862,
+    0.73323,
+    0.73784,
+    0.74245,
+    0.74706,
+    0.75167,
+    0.75628,
+    0.76089,
+    0.7655,
+    0.77011,
+    0.77472,
+    0.77933,
+    0.78394,
+    0.78855,
+    0.79316,
+    0.79672,
+    0.798182,
+    0.799643,
+    0.801105,
+    0.802566,
+    0.804028,
+    0.805489,
+    0.80695,
+    0.808412,
+    0.809873,
+    0.811335,
+    0.812796,
+    0.814258,
+    0.815719,
+    0.81718,
+    0.818642,
+    0.820103,
+    0.821565,
+    0.823026,
+    0.824488,
+    0.825949,
+    0.82741,
+    0.828872,
+    0.830333,
+    0.831795,
+    0.833256,
+    0.834718,
+    0.836179,
+    0.83764,
+    0.839102,
+    0.840563,
+    0.842025,
+    0.843486,
+    0.844948,
+    0.846409,
+    0.84787,
+    0.849332,
+    0.850793,
+    0.852255,
+    0.853716,
+    0.855178,
+    0.856639,
+    0.8581,
+    0.859562,
+    0.861023,
+    0.862485,
+    0.863946,
+    0.865408,
+    0.866869,
+    0.86833,
+    0.869792,
+    0.871253,
+    0.872715,
+    0.874176,
+    0.875638,
+    0.877099,
+    0.87856,
+    0.880022,
+    0.881483,
+    0.882945,
+    0.884406,
+    0.885868,
+    0.887329,
+    0.88879,
+    0.890252,
+    0.891713,
+    0.893175,
+    0.894636,
+    0.896098,
+    0.897559,
+    0.899044,
+    0.900576,
+    0.902108,
+    0.90364,
+    0.905172,
+    0.906704,
+    0.908236,
+    0.909768,
+    0.9113,
+    0.912832,
+    0.914364,
+    0.915896,
+    0.917428,
+    0.91896,
+    0.920492,
+    0.922024,
+    0.923556,
+    0.925088,
+    0.92662,
+    0.928152,
+    0.929684,
+    0.931216,
+    0.932748,
+    0.93428,
+    0.935812,
+    0.937344,
+    0.938876,
+    0.940408,
+    0.94194,
+    0.943472,
+    0.945004,
+    0.946536,
+    0.948068,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 110.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 150.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 205.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 260.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 390.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 600.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 700.0,
+    "zero_point": null
+   },
+   "question_id": 47078,
+   "reasoning": "(a) The window closes on December 21, 2026, so the outcome is known about 16 days from now (December 5). Epoch's data may take a little longer to update.\n\n(b) If nothing changed, I would use the 21-organization rate of about 450 a month. That gives roughly 205 Critical CVEs over 14 days. If the CSV covers all CNAs at 1,415 a month, the figure is about 650.\n\n(c) If the trend continued, the picture is unclear. The 21-organization series peaked near 625 and then eased to about 450. A rate between 400 and 600 a month gives about 185 to 280 for the window. The all-CNA scale gives about 650.\n\n(d) There are no markets. The question creator's bounds of 100 to 700 suggest the range is wide, and the upper bound looks like it covers the all-CNA scenario.\n\n(e) Low outcome: AI-driven disclosure falls off or vendors patch silently, and the holiday slowdown cuts publications. The CSV covers only notable CNAs, and the window gives about 100 to 130.\n\n(f) High outcome: the CSV includes all CNAs, or a new wave of AI-found vulnerabilities arrives, and a large batch lands (for example, a Patch Tuesday on December 8 plus big vendor releases). That gives 600 to 800 or more.\n\n(g) Not a traded price, so this does not apply.\n\nThe main uncertainty is which scope the CSV reflects. The research leans toward notable CNAs, which implies about 150 to 350 for the window. I keep a tail toward 650 for the all-CNA case. The window also includes the December 8 Patch Tuesday, which adds some Critical CVEs from Microsoft and others, but holiday weeks are usually quieter.\n\nPercentile 10: 110\nPercentile 20: 150\nPercentile 40: 205\nPercentile 60: 260\nPercentile 80: 390\nPercentile 90: 600",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.1245,
+    0.13196,
+    0.13942,
+    0.14688,
+    0.15434,
+    0.1618,
+    0.16926,
+    0.17672,
+    0.18418,
+    0.19164,
+    0.1991,
+    0.20827,
+    0.21744,
+    0.22661,
+    0.23578,
+    0.24495,
+    0.25412,
+    0.26329,
+    0.27246,
+    0.28163,
+    0.2908,
+    0.29997,
+    0.30914,
+    0.31831,
+    0.32748,
+    0.33665,
+    0.34582,
+    0.35499,
+    0.36416,
+    0.37333,
+    0.3825,
+    0.39167,
+    0.400435,
+    0.408389,
+    0.416343,
+    0.424297,
+    0.432251,
+    0.440205,
+    0.448159,
+    0.456113,
+    0.464067,
+    0.472021,
+    0.479975,
+    0.487929,
+    0.495883,
+    0.503837,
+    0.511791,
+    0.519745,
+    0.527699,
+    0.535653,
+    0.543607,
+    0.551561,
+    0.559515,
+    0.567469,
+    0.575423,
+    0.583377,
+    0.591331,
+    0.597331,
+    0.599426,
+    0.60152,
+    0.603614,
+    0.605708,
+    0.607802,
+    0.609896,
+    0.61199,
+    0.614084,
+    0.616179,
+    0.618273,
+    0.620367,
+    0.622461,
+    0.624555,
+    0.626649,
+    0.628743,
+    0.630838,
+    0.632932,
+    0.635026,
+    0.63712,
+    0.639214,
+    0.641308,
+    0.643402,
+    0.645497,
+    0.647591,
+    0.649685,
+    0.651779,
+    0.653873,
+    0.655967,
+    0.658061,
+    0.660156,
+    0.66225,
+    0.664344,
+    0.666438,
+    0.668532,
+    0.670626,
+    0.67272,
+    0.674814,
+    0.676909,
+    0.679003,
+    0.681097,
+    0.683191,
+    0.685285,
+    0.687379,
+    0.689473,
+    0.691568,
+    0.693662,
+    0.695756,
+    0.69785,
+    0.699944,
+    0.702038,
+    0.704132,
+    0.706227,
+    0.708321,
+    0.710415,
+    0.712509,
+    0.714603,
+    0.716697,
+    0.718791,
+    0.720886,
+    0.72298,
+    0.725074,
+    0.727168,
+    0.729262,
+    0.731356,
+    0.73345,
+    0.735544,
+    0.737639,
+    0.739733,
+    0.741827,
+    0.743921,
+    0.746015,
+    0.748109,
+    0.750203,
+    0.752298,
+    0.754392,
+    0.756486,
+    0.75858,
+    0.760674,
+    0.762768,
+    0.764862,
+    0.766957,
+    0.769051,
+    0.771145,
+    0.773239,
+    0.775333,
+    0.777427,
+    0.779521,
+    0.781616,
+    0.78371,
+    0.785804,
+    0.787898,
+    0.789992,
+    0.792086,
+    0.79418,
+    0.796274,
+    0.798369,
+    0.800511,
+    0.802679,
+    0.804846,
+    0.807013,
+    0.80918,
+    0.811347,
+    0.813514,
+    0.815681,
+    0.817849,
+    0.820016,
+    0.822183,
+    0.82435,
+    0.826517,
+    0.828684,
+    0.830851,
+    0.833019,
+    0.835186,
+    0.837353,
+    0.83952,
+    0.841687,
+    0.843854,
+    0.846021,
+    0.848189,
+    0.850356,
+    0.852523,
+    0.85469,
+    0.856857,
+    0.859024,
+    0.861191,
+    0.863359,
+    0.865526,
+    0.867693,
+    0.86986,
+    0.872027,
+    0.874194,
+    0.876361,
+    0.878529,
+    0.880696,
+    0.882863,
+    0.88503,
+    0.887197,
+    0.889364,
+    0.891531,
+    0.893699,
+    0.895866,
+    0.898033,
+    0.9002
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 90.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 130.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 195.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 270.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 560.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 700.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 700.0,
+    "zero_point": null
+   },
+   "question_id": 47078,
+   "reasoning": "(a) The window ends Dec 21, 2026, so the outcome is known about 16 days from now (Dec 5), plus a short lag for Epoch to update.\n\n(b) If nothing changed, the 21-organization series at about 450 per month gives roughly 205 Critical CVEs in 14 days. If the CSV covered all CNAs at 1,415 per month, it would give about 650.\n\n(c) If the current trend continued, the 21-organization series is easing from its ~625 peak, so roughly 150\u2013250 for the window. Under the all-CNA scope the figure would be about 600\u2013700.\n\n(d) There are no experts or markets. The question creator's bounds are 100 to 700. The upper bound of 700 is close to the all-CNA arithmetic (~650), which suggests the creator considered both scopes.\n\nScope is the main uncertainty. Epoch says it surfaces individual High and Critical CVEs from notable CNAs, so the CSV probably covers notable CNAs only. That makes the 21-organization scale more likely, though the Critical count in the CSV may be larger than the 21-organization headline. The headline series of 450 against 1,415 for all CNAs is a 3x gap. A 14-day window at the all-CNA scale gives about 650, and at the notable scale about 200. I put roughly 65% on the notable scope and 35% on all CNAs.\n\nMonthly counts are also volatile. The series rose from 142 in May to 606 in July and has since eased. Some of that volatility comes from batch publication by individual vendors, such as Microsoft's Patch Tuesday on Dec 8, which falls inside the window. That would add Critical CVEs to the window. Holiday slowdowns late in the window could reduce the count.\n\n(e) A low outcome: AI-driven bursts fade, vendors publish fewer records, and the CSV covers only notable CNAs. The window would then see about 80\u2013120.\n\n(f) A high outcome: the CSV includes all CNAs and a new surge of AI-discovered vulnerabilities pushes the monthly count to 2,000 or more. The window would then see 900 or more.\n\n(g) Not a traded price, so this does not apply.\n\nCombining the two scopes gives a bimodal distribution, with the notable-scope mode around 200 and the all-CNA mode around 600.\n\nPercentile 10: 90\nPercentile 20: 130\nPercentile 40: 195\nPercentile 60: 270\nPercentile 80: 560\nPercentile 90: 700",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.06527,
+    0.08014,
+    0.09501,
+    0.10494,
+    0.1124,
+    0.11986,
+    0.12732,
+    0.13478,
+    0.14224,
+    0.1497,
+    0.15716,
+    0.16462,
+    0.17208,
+    0.17954,
+    0.187,
+    0.19446,
+    0.203402,
+    0.215308,
+    0.227214,
+    0.23912,
+    0.251026,
+    0.262932,
+    0.274838,
+    0.286744,
+    0.29865,
+    0.310556,
+    0.322462,
+    0.334368,
+    0.346274,
+    0.35818,
+    0.370086,
+    0.381992,
+    0.393898,
+    0.405804,
+    0.41771,
+    0.429616,
+    0.441522,
+    0.453428,
+    0.465334,
+    0.47724,
+    0.489146,
+    0.501052,
+    0.512958,
+    0.524864,
+    0.53677,
+    0.548676,
+    0.560582,
+    0.572488,
+    0.584394,
+    0.5963,
+    0.600302,
+    0.604304,
+    0.608306,
+    0.612308,
+    0.61631,
+    0.620312,
+    0.624314,
+    0.628316,
+    0.632318,
+    0.63632,
+    0.640322,
+    0.644324,
+    0.648326,
+    0.652328,
+    0.65633,
+    0.660332,
+    0.664334,
+    0.668336,
+    0.672338,
+    0.67634,
+    0.680342,
+    0.684344,
+    0.688346,
+    0.692348,
+    0.69635,
+    0.700352,
+    0.704354,
+    0.708356,
+    0.712358,
+    0.71636,
+    0.720362,
+    0.724364,
+    0.728366,
+    0.732368,
+    0.73637,
+    0.740372,
+    0.744374,
+    0.748376,
+    0.752378,
+    0.75638,
+    0.760382,
+    0.764384,
+    0.768386,
+    0.772388,
+    0.77639,
+    0.780392,
+    0.784394,
+    0.788396,
+    0.792398,
+    0.7964,
+    0.797797,
+    0.799195,
+    0.800592,
+    0.801989,
+    0.803386,
+    0.804784,
+    0.806181,
+    0.807578,
+    0.808975,
+    0.810373,
+    0.81177,
+    0.813167,
+    0.814565,
+    0.815962,
+    0.817359,
+    0.818756,
+    0.820154,
+    0.821551,
+    0.822948,
+    0.824345,
+    0.825743,
+    0.82714,
+    0.828537,
+    0.829935,
+    0.831332,
+    0.832729,
+    0.834126,
+    0.835524,
+    0.836921,
+    0.838318,
+    0.839715,
+    0.841113,
+    0.84251,
+    0.843907,
+    0.845305,
+    0.846702,
+    0.848099,
+    0.849496,
+    0.850894,
+    0.852291,
+    0.853688,
+    0.855085,
+    0.856483,
+    0.85788,
+    0.859277,
+    0.860675,
+    0.862072,
+    0.863469,
+    0.864866,
+    0.866264,
+    0.867661,
+    0.869058,
+    0.870455,
+    0.871853,
+    0.87325,
+    0.874647,
+    0.876045,
+    0.877442,
+    0.878839,
+    0.880236,
+    0.881634,
+    0.883031,
+    0.884428,
+    0.885825,
+    0.887223,
+    0.88862,
+    0.890017,
+    0.891415,
+    0.892812,
+    0.894209,
+    0.895606,
+    0.897004,
+    0.898401,
+    0.900135,
+    0.902038,
+    0.90394,
+    0.905842,
+    0.907745,
+    0.909648,
+    0.91155,
+    0.913453,
+    0.915355,
+    0.917257,
+    0.91916,
+    0.921063,
+    0.922965,
+    0.924867,
+    0.92677,
+    0.928673,
+    0.930575,
+    0.932477,
+    0.93438,
+    0.936283,
+    0.938185,
+    0.940087,
+    0.94199,
+    0.943893,
+    0.945795,
+    0.947697,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 110.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 150.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 200.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 250.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 400.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 620.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 700.0,
+    "zero_point": null
+   },
+   "question_id": 47078,
+   "reasoning": "(a) The window closes on Dec 21, 2026, and the outcome is known shortly after, depending on when the CSV refreshes. That is about 16 days from today (Dec 5) until the window ends, and a bit longer for the data to appear.\n\n(b) If nothing changed, the monthly rate would hold at about 450 for the 21 notable CNAs. Over 14 days that gives roughly 205. If the CSV covered all CNAs at the 1,415 November rate, it would give about 650.\n\n(c) If the current trend continued, the 21-vendor series would sit between 450 and 600 a month, which gives 200\u2013280 in the window. The July peak was 606 and the later figure was about 450, so the trend is flat to down.\n\n(d) No markets exist for this. The question creator's bounds of 100 to 700 suggest the creator is uncertain about the scale, since 700 would fit the all-CNA figure.\n\n(e) Low scenario: vendors slow their AI-found CVE publications, and December holidays reduce the flow. Epoch's CSV covers only notable CNAs, and the count falls to 80\u2013120.\n\n(f) High scenario: the CSV includes all CNAs, giving 600\u2013700 or more. A burst of AI-driven disclosures, or a big Patch Tuesday (Dec 8 falls on the second Tuesday, so it is inside the window), could also push the count up. Microsoft, Adobe and others release many critical CVEs that day.\n\n(g) Not applicable, since this is not a traded price.\n\nThe scope is the main uncertainty. The November all-CNA figure of 1,415 Critical CVEs fits the usual NVD-style scale, where roughly 400\u2013600 critical CVEs a month were typical. The CSV's \"notable CNAs\" scope suggests the 21-vendor scale. The 21-vendor November figure is unknown but possibly about 450. A 14-day window then gives about 200, with a range of 120 to 350 under that scope. I put about 70% on the notable-CNA scope and 30% on all-CNA. The all-CNA scope would give about 650 and could reach 700 or more.\n\nBlending the two scopes gives a wide distribution centred near 230.\n\n\"\nPercentile 10: 110\nPercentile 20: 150\nPercentile 40: 200\nPercentile 60: 250\nPercentile 80: 400\nPercentile 90: 620\n\"",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.056378,
+    0.062356,
+    0.068334,
+    0.074312,
+    0.08029,
+    0.086268,
+    0.092246,
+    0.098224,
+    0.105896,
+    0.114414,
+    0.122933,
+    0.131451,
+    0.13997,
+    0.148489,
+    0.157007,
+    0.165526,
+    0.174044,
+    0.182563,
+    0.191081,
+    0.1996,
+    0.210428,
+    0.221256,
+    0.232085,
+    0.242913,
+    0.253741,
+    0.264569,
+    0.275397,
+    0.286225,
+    0.297054,
+    0.307882,
+    0.31871,
+    0.329538,
+    0.340366,
+    0.351195,
+    0.362023,
+    0.372851,
+    0.383679,
+    0.394507,
+    0.406054,
+    0.41796,
+    0.429866,
+    0.441772,
+    0.453678,
+    0.465584,
+    0.47749,
+    0.489396,
+    0.501302,
+    0.513208,
+    0.525114,
+    0.53702,
+    0.548926,
+    0.560832,
+    0.572738,
+    0.584644,
+    0.59655,
+    0.601755,
+    0.60696,
+    0.612164,
+    0.617369,
+    0.622574,
+    0.627779,
+    0.632983,
+    0.638188,
+    0.643393,
+    0.648598,
+    0.653803,
+    0.659007,
+    0.664212,
+    0.669417,
+    0.674622,
+    0.679827,
+    0.685031,
+    0.690236,
+    0.695441,
+    0.700646,
+    0.70585,
+    0.711055,
+    0.71626,
+    0.721465,
+    0.72667,
+    0.731874,
+    0.737079,
+    0.742284,
+    0.747489,
+    0.752693,
+    0.757898,
+    0.763103,
+    0.768308,
+    0.773513,
+    0.778717,
+    0.783922,
+    0.789127,
+    0.794332,
+    0.797335,
+    0.799238,
+    0.80114,
+    0.803042,
+    0.804945,
+    0.806848,
+    0.80875,
+    0.810652,
+    0.812555,
+    0.814457,
+    0.81636,
+    0.818263,
+    0.820165,
+    0.822067,
+    0.82397,
+    0.825873,
+    0.827775,
+    0.829677,
+    0.83158,
+    0.833483,
+    0.835385,
+    0.837287,
+    0.83919,
+    0.841093,
+    0.842995,
+    0.844897,
+    0.8468,
+    0.848703,
+    0.850605,
+    0.852507,
+    0.85441,
+    0.856313,
+    0.858215,
+    0.860117,
+    0.86202,
+    0.863923,
+    0.865825,
+    0.867727,
+    0.86963,
+    0.871533,
+    0.873435,
+    0.875337,
+    0.87724,
+    0.879143,
+    0.881045,
+    0.882947,
+    0.88485,
+    0.886753,
+    0.888655,
+    0.890558,
+    0.89246,
+    0.894362,
+    0.896265,
+    0.897859,
+    0.898835,
+    0.899811,
+    0.900787,
+    0.901764,
+    0.90274,
+    0.903716,
+    0.904693,
+    0.905669,
+    0.906645,
+    0.907621,
+    0.908597,
+    0.909574,
+    0.91055,
+    0.911526,
+    0.912502,
+    0.913479,
+    0.914455,
+    0.915431,
+    0.916408,
+    0.917384,
+    0.91836,
+    0.919336,
+    0.920312,
+    0.921289,
+    0.922265,
+    0.923241,
+    0.924218,
+    0.925194,
+    0.92617,
+    0.927146,
+    0.928122,
+    0.929099,
+    0.930075,
+    0.931051,
+    0.932028,
+    0.933004,
+    0.93398,
+    0.934956,
+    0.935932,
+    0.936909,
+    0.937885,
+    0.938861,
+    0.939837,
+    0.940814,
+    0.94179,
+    0.942766,
+    0.943743,
+    0.944719,
+    0.945695,
+    0.946671,
+    0.947647,
+    0.948624,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 125.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 160.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 215.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 265.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 380.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 540.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 700.0,
+    "zero_point": null
+   },
+   "question_id": 47078,
+   "reasoning": "(a) **Time left:** The window runs December 8\u201321, 2026, which starts in 3 days. Resolution depends on when Epoch's CSV refreshes after December 21. The underlying data was last updated December 2, so the answer is probably known in late December or early January.\n\n(b) **If nothing changed:** The CSV probably lists individual records only from notable CNAs.\n- At the latest 21-organization reading (~450/month), 14 days gives about 205\u2013210.\n- If the CSV covers all CNAs (1,415/month), it gives about 650\u2013660.\n\n(c) **If the current trend continued:** The 21-organization series peaked around 606\u2013625 in July and eased to roughly 450.\n- If it keeps easing, the window comes to about 150\u2013200.\n- If it rebounds to the summer peak, it comes to about 280\u2013300.\n- The window falls before the Christmas lull, so the holiday effect should be small.\n\n(d) **Expert expectations:** No markets cover this. The question creator's range of 100\u2013700 brackets both scales. Its lower half fits the notable-CNA reading, and its top fits the all-CNA reading.\n\n(e) **Low scenario:** The 21-vendor counts keep falling, for example because flaws are fixed silently or AI-driven findings slow down. Pre-holiday batching or late CVSS scoring also leaves many December records unrated when the CSV is pulled. The result would be about 80\u2013120.\n\n(f) **High scenario:** The CSV actually includes all CNAs, or a large batch from vendors' AI programs lands in mid-December. Either would put the count at 600\u2013800 or more.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\nI put about 75% weight on the notable-CNA scale, centred around 220\u2013250, and about 25% on the all-CNA scale, centred around 650. I kept the intervals wide because the CSV's scope and refresh timing are unverified.\n\nPercentile 10: 125\nPercentile 20: 160\nPercentile 40: 215\nPercentile 60: 265\nPercentile 80: 380\nPercentile 90: 540",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.06527,
+    0.08014,
+    0.09501,
+    0.105646,
+    0.114164,
+    0.122683,
+    0.131201,
+    0.13972,
+    0.148239,
+    0.156757,
+    0.165276,
+    0.173794,
+    0.182313,
+    0.190831,
+    0.19935,
+    0.210178,
+    0.221006,
+    0.231835,
+    0.242663,
+    0.253491,
+    0.264319,
+    0.275147,
+    0.285975,
+    0.296804,
+    0.307632,
+    0.31846,
+    0.329288,
+    0.340116,
+    0.350945,
+    0.361773,
+    0.372601,
+    0.383429,
+    0.394257,
+    0.405804,
+    0.41771,
+    0.429616,
+    0.441522,
+    0.453428,
+    0.465334,
+    0.47724,
+    0.489146,
+    0.501052,
+    0.512958,
+    0.524864,
+    0.53677,
+    0.548676,
+    0.560582,
+    0.572488,
+    0.584394,
+    0.5963,
+    0.602278,
+    0.608256,
+    0.614234,
+    0.620212,
+    0.62619,
+    0.632168,
+    0.638146,
+    0.644124,
+    0.650102,
+    0.65608,
+    0.662058,
+    0.668036,
+    0.674014,
+    0.679992,
+    0.68597,
+    0.691948,
+    0.697926,
+    0.703904,
+    0.709882,
+    0.71586,
+    0.721838,
+    0.727816,
+    0.733794,
+    0.739772,
+    0.74575,
+    0.751728,
+    0.757706,
+    0.763684,
+    0.769662,
+    0.77564,
+    0.781618,
+    0.787596,
+    0.793574,
+    0.796917,
+    0.798943,
+    0.800969,
+    0.802995,
+    0.805021,
+    0.807047,
+    0.809073,
+    0.811099,
+    0.813125,
+    0.815151,
+    0.817177,
+    0.819203,
+    0.821229,
+    0.823255,
+    0.825281,
+    0.827307,
+    0.829333,
+    0.831359,
+    0.833385,
+    0.835411,
+    0.837437,
+    0.839463,
+    0.841489,
+    0.843515,
+    0.845541,
+    0.847567,
+    0.849593,
+    0.851619,
+    0.853645,
+    0.855671,
+    0.857697,
+    0.859723,
+    0.861749,
+    0.863775,
+    0.865801,
+    0.867827,
+    0.869853,
+    0.871879,
+    0.873905,
+    0.875931,
+    0.877957,
+    0.879983,
+    0.882009,
+    0.884035,
+    0.886061,
+    0.888087,
+    0.890113,
+    0.892139,
+    0.894165,
+    0.896191,
+    0.897394,
+    0.898185,
+    0.898976,
+    0.899767,
+    0.900558,
+    0.901349,
+    0.90214,
+    0.902931,
+    0.903722,
+    0.904513,
+    0.905304,
+    0.906095,
+    0.906886,
+    0.907677,
+    0.908468,
+    0.909259,
+    0.91005,
+    0.910841,
+    0.911632,
+    0.912423,
+    0.913214,
+    0.914005,
+    0.914796,
+    0.915587,
+    0.916378,
+    0.917169,
+    0.91796,
+    0.918751,
+    0.919542,
+    0.920333,
+    0.921124,
+    0.921915,
+    0.922706,
+    0.923497,
+    0.924288,
+    0.925079,
+    0.92587,
+    0.926661,
+    0.927452,
+    0.928243,
+    0.929034,
+    0.929825,
+    0.930616,
+    0.931407,
+    0.932198,
+    0.932989,
+    0.93378,
+    0.934571,
+    0.935362,
+    0.936153,
+    0.936944,
+    0.937735,
+    0.938526,
+    0.939317,
+    0.940108,
+    0.940899,
+    0.94169,
+    0.942481,
+    0.943272,
+    0.944063,
+    0.944854,
+    0.945645,
+    0.946436,
+    0.947227,
+    0.948018,
+    0.948809,
+    0.9496
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 110.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 145.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 200.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 250.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 350.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 500.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 700.0,
+    "zero_point": null
+   },
+   "question_id": 47078,
+   "reasoning": "(a) **Time left:** The window runs December 8\u201321, 2026. The data should be known about 1\u20133 weeks after December 21, depending on when the CSV refreshes. That is roughly 3\u20135 weeks from today (Dec 5, 2026).\n\n(b) **If nothing changed:** The individual-records CSV most likely covers only the notable CNAs. Epoch says it surfaces individual High and Critical CVEs from notable CNAs. On that basis, the latest reading of about 450 per month gives about 210 for the 14-day window. December 8 is Patch Tuesday, so Microsoft, Adobe and SAP releases fall inside the window, which may push the share slightly above 46% of the month. If the CSV instead covers all CNAs (1,415 in November), the window would hold about 650.\n\n(c) **If the trend continued:** The 21-vendor series peaked at about 600\u2013625 in mid-2026 and has eased to about 450. If that easing continues, the window would hold about 170\u2013200. If it re-accelerates, the window could reach 280\u2013300.\n\n(d) **Experts and markets:** There is no market for this. The question creator expects the answer to fall between 100 and 700, which fits the notable-CNA scale with some weight on the all-CNA scale.\n\n(e) **Low scenario:** The holiday slowdown starts early, some flaws are fixed silently without a public CVE, or severity ratings are reclassified downward. The series could also keep falling toward its pre-2026 levels. Any of these could give fewer than 120.\n\n(f) **High scenario:** The CSV turns out to include all CNAs, or a large batch of AI-discovered flaws is disclosed around Patch Tuesday. Either could give 500\u2013700 or more.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\nPercentile 10: 110\nPercentile 20: 145\nPercentile 40: 200\nPercentile 60: 250\nPercentile 80: 350\nPercentile 90: 500",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.06033,
+    0.07026,
+    0.08019,
+    0.09012,
+    0.10005,
+    0.10751,
+    0.11497,
+    0.12243,
+    0.12989,
+    0.13735,
+    0.14481,
+    0.15227,
+    0.15973,
+    0.16719,
+    0.17465,
+    0.18211,
+    0.18957,
+    0.19703,
+    0.207454,
+    0.21936,
+    0.231266,
+    0.243172,
+    0.255078,
+    0.266984,
+    0.27889,
+    0.290796,
+    0.302702,
+    0.314608,
+    0.326514,
+    0.33842,
+    0.350326,
+    0.362232,
+    0.374138,
+    0.386044,
+    0.39795,
+    0.409856,
+    0.421762,
+    0.433668,
+    0.445574,
+    0.45748,
+    0.469386,
+    0.481292,
+    0.493198,
+    0.505104,
+    0.51701,
+    0.528916,
+    0.540822,
+    0.552728,
+    0.564634,
+    0.57654,
+    0.588446,
+    0.598118,
+    0.603323,
+    0.608528,
+    0.613733,
+    0.618937,
+    0.624142,
+    0.629347,
+    0.634552,
+    0.639757,
+    0.644961,
+    0.650166,
+    0.655371,
+    0.660576,
+    0.66578,
+    0.670985,
+    0.67619,
+    0.681395,
+    0.6866,
+    0.691804,
+    0.697009,
+    0.702214,
+    0.707419,
+    0.712623,
+    0.717828,
+    0.723033,
+    0.728238,
+    0.733443,
+    0.738647,
+    0.743852,
+    0.749057,
+    0.754262,
+    0.759467,
+    0.764671,
+    0.769876,
+    0.775081,
+    0.780286,
+    0.78549,
+    0.790695,
+    0.7959,
+    0.79751,
+    0.79912,
+    0.80073,
+    0.80234,
+    0.80395,
+    0.80556,
+    0.80717,
+    0.80878,
+    0.81039,
+    0.812,
+    0.81361,
+    0.81522,
+    0.81683,
+    0.81844,
+    0.82005,
+    0.82166,
+    0.82327,
+    0.82488,
+    0.82649,
+    0.8281,
+    0.82971,
+    0.83132,
+    0.83293,
+    0.83454,
+    0.83615,
+    0.83776,
+    0.83937,
+    0.84098,
+    0.84259,
+    0.8442,
+    0.84581,
+    0.84742,
+    0.84903,
+    0.85064,
+    0.85225,
+    0.85386,
+    0.85547,
+    0.85708,
+    0.85869,
+    0.8603,
+    0.86191,
+    0.86352,
+    0.86513,
+    0.86674,
+    0.86835,
+    0.86996,
+    0.87157,
+    0.87318,
+    0.87479,
+    0.8764,
+    0.87801,
+    0.87962,
+    0.88123,
+    0.88284,
+    0.88445,
+    0.88606,
+    0.88767,
+    0.88928,
+    0.89089,
+    0.8925,
+    0.89411,
+    0.89572,
+    0.89733,
+    0.898606,
+    0.899714,
+    0.900823,
+    0.901931,
+    0.90304,
+    0.904149,
+    0.905257,
+    0.906366,
+    0.907474,
+    0.908583,
+    0.909691,
+    0.9108,
+    0.911909,
+    0.913017,
+    0.914126,
+    0.915234,
+    0.916343,
+    0.917451,
+    0.91856,
+    0.919669,
+    0.920777,
+    0.921886,
+    0.922994,
+    0.924103,
+    0.925211,
+    0.92632,
+    0.927429,
+    0.928537,
+    0.929646,
+    0.930754,
+    0.931863,
+    0.932971,
+    0.93408,
+    0.935189,
+    0.936297,
+    0.937406,
+    0.938514,
+    0.939623,
+    0.940731,
+    0.94184,
+    0.942949,
+    0.944057,
+    0.945166,
+    0.946274,
+    0.947383,
+    0.948491,
+    0.9496
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 115.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 155.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 205.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 255.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 370.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 560.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 100.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 700.0,
+    "zero_point": null
+   },
+   "question_id": 47078,
+   "reasoning": "(a) **Time until the outcome is known:** The window runs December 8\u201321, 2026, which starts about 3 days from now and ends about 16 days from now. Resolution then depends on when the CSV is next refreshed. The explorer was last stamped December 2, so a refresh within days of December 21 is plausible.\n\n(b) **Outcome if nothing changed:** It depends on which records the CSV covers.\n- If it covers only the notable vendors (the 21-organization series, latest about 450 a month), 14 days is about 210 Critical CVEs.\n- If it covers all CNAs (November: 1,415), 14 days is about 650.\n- Epoch says the individual-records section surfaces High and Critical CVEs from notable CNAs. That makes the notable-vendor scale more likely, at roughly 75% in my judgement.\n\n(c) **Outcome if the current trend continued:** The 21-vendor series peaked around 606\u2013625 a month in about July and has eased to about 450. If that easing continues, December might run 350\u2013450 a month, or about 160\u2013210 in the window. If counts re-accelerate, the window could reach about 280 or more.\n\n(d) **Expectations of experts and markets:** There is no market for this. The question creator's range of 100\u2013700 spans both scope interpretations. CRACI reports about 400 a month for CVSS 9.0 and above, which is consistent with the notable-vendor scale.\n\n(e) **Unexpected low scenario:** The AI-driven vulnerability wave fades faster than expected. Vendors fix flaws silently without filing CVEs, publication slows before the holidays, and severity ratings are revised downward. The result would be under 120.\n\n(f) **Unexpected high scenario:** The CSV turns out to include all CNAs, or a broad \"notable\" set. Alternatively, a large batch of AI-found vulnerabilities is disclosed in the window, such as Microsoft's December Patch Tuesday on December 8 plus other vendors' bulk releases. The result would be over 600.\n\n(g) **Traded price or level:** Not applicable; this is not a traded quantity.\n\nPercentile 10: 115\nPercentile 20: 155\nPercentile 40: 205\nPercentile 60: 255\nPercentile 80: 370\nPercentile 90: 560",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Epoch AI critical CVE counts, for the Dec 8\u201321, 2026 question**\n\n**Current state (figures and dates)**\n\n- **Source scope:** Epoch's explorer draws on the CVE Program's cvelistV5 repository and processes every published record from 2020 onward. Dates are vulnerability publication dates, not discovery dates.\n- **All-CNA monthly total:** Epoch's data page lists November 2026 at 1,415 Critical CVEs across all CNAs, out of 17,223 total (a monthly table that is current as of about 3 December 2026, per the page snapshot).\n- **21-organization series:** Epoch's headline tracking covers 21 notable vendors. Its monthly Critical counts were: 2025-11: 21; 2025-12: 34; 2026-01: 24; 2026-02: 45; 2026-03: 57; 2026-04: 98; 2026-05: 142; 2026-06: 371 (a later Epoch table gives June as 372). A separate table gives July 2026: 606.\n- **Peak and latest reading:** One report says Critical counts climbed from around 90 at the time of the announcement to a peak of about 625, before easing to roughly 450 in the latest reading. That article is dated November 16, 2026, and I could not confirm which month the 450 figure refers to.\n- **Scope conflict:** The 21-organization series (~450 latest) and the all-CNA November figure (1,415) differ by roughly 3x. Which one the question's CSV reflects is unresolved. Epoch says that individual records: alongside the aggregates, we surface individual High and Critical severity CVEs from notable CNAs. So the CSV may cover only notable CNAs, but I could not confirm this from the CSV itself.\n\n**Scheduled before the question closes**\n\n- I found no scheduled Epoch data release, methodology change, or known vendor event tied to the Dec 8\u201321 window. I also could not confirm how often the CSV is refreshed, or whether it updates within the window.\n\n**Base rate / history**\n\n- Before 2026, Critical counts were low. One report says Critical-severity CVEs, which sit at the top of the scale, rarely cracked 100 in a month.\n- Since spring 2026 the monthly counts have risen sharply. Epoch attributes the rise to AI vulnerability-hunting programs, but it does not claim direct causation.\n- Reporting is uneven across vendors. Epoch notes that reporting procedures, labeling and cadence vary substantially between vendors.\n- I found no seasonal (e.g., holiday-period) base rate for December.\n\n**How the question resolves if nothing changes (mechanical arithmetic, not a forecast)**\n\n- The window is 14 days, about 46% of a 30-day month.\n- At the latest 21-organization reading (~450/month), that is roughly 205\u2013210 Critical CVEs in the window.\n- At the all-CNA November figure (1,415/month), it is roughly 650\u2013660.\n- Recent months have been volatile, with the 21-organization series rising and then easing from its ~625 peak. Monthly counts could change materially by December.\n- The count is of distinct CVE IDs, so the count depends on which records the CSV includes (notable CNAs only, or all CNAs) and on the publication-date field, which I could not verify.\n\n**Gaps**\n\n- I could not confirm the exact month for the ~450 reading, or the exact contents and refresh schedule of the individual-records CSV.\n- I could not find any December 2026 data yet, since the window has not begun.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- Critical CVEs across 21 major vendors never cleared roughly 100 a month for about four years. The pre-2026 record was 84 (Jul 2025).\n- The series rose sharply from spring 2026. July 2026 reached 606 critical-severity CVEs, which is the highest confirmed monthly figure I found. That is roughly 1.6\u00d7 the June figure in the first rundown (372).\n- I found no post-July monthly figure for the 21-vendor series, so I cannot give the typical monthly move since August.\n\n**Primary source**\n- The explorer's data page shows COM/CVEPROJECT/CVELISTV5, Updated Dec. 2, 2026. This is the only dated stamp I found, and I did not inspect the CSV itself.\n- The explorer says it counts CVEs across all CNAs, but ... only break[s] down individual counts for notable CNAs. Its individual-records section surface[s] individual High and Critical severity CVEs from notable CNAs. This suggests the CSV covers notable CNAs, which points toward the 21-vendor scale rather than the all-CNA 1,415 figure. That is an inference, not a confirmed fact.\n\n**Strongest evidence against the high outcome**\n- The ~450 \"latest\" reading is unverified. If it is correct, the series has already fallen from its July level.\n- Epoch notes that reporting practices vary substantially across organizations. Some Glasswing-found flaws may be fixed silently, without a public CVE filing, which would cap publications.\n- Historical counts can change because severity ratings and disclosure records are revised over time.\n- Other trackers report different levels. CRACI, using all CVEs with CVSS 9.0 and above, says through the winter the count held at around 400 a month. I could not reconcile this with Epoch's figures.\n\n**Already decided?** Nothing I found shows the outcome is settled. The window has not started, and I found no Epoch release tied to it. The main timing risk is whether the CSV refreshes after December 21 before resolution. I did not confirm that schedule.\n\n**Could not find**\n- The CSV contents and row counts.\n- Any Epoch monthly figure after July for the 21-vendor critical series.\n- The month behind the ~450 reading.\n- Any December seasonal pattern.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-05T12:13:13.130086+00:00",
+ "scheduled_resolution_time": "2026-12-28T00:00:00+00:00",
+ "status": "forecast",
+ "title": "How many distinct critical CVEs will Epoch AI report as published in the December 8\u201321, 2026 time period?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46820"
+}
