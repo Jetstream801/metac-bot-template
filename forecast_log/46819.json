@@ -1,0 +1,2656 @@
+{
+ "accessed_at": "2026-12-05T09:10:50.148067+00:00",
+ "close_time": "2026-12-05T12:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.181979,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001075,
+   "in": 3251,
+   "out": 1499,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.010194,
+   "in": 2127,
+   "out": 594,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02277,
+   "in": 5650,
+   "out": 1147,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003566,
+   "in": 26932,
+   "out": 1744,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024368,
+   "in": 31546,
+   "out": 2427,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023512,
+   "in": 24973,
+   "out": 2029,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.09568,
+   "in": 8475,
+   "out": 3089,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000814,
+   "in": 2109,
+   "out": 1207,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-05T12:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-05T09:11:50.793683+00:00",
+ "num_forecasters": 239,
+ "open_time": "2026-12-05T09:00:00+00:00",
+ "post_id": 46819,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.074036,
+    "value": 200.0
+   },
+   {
+    "percentile": 0.07748537142,
+    "value": 202.0
+   },
+   {
+    "percentile": 0.08093474285999999,
+    "value": 204.0
+   },
+   {
+    "percentile": 0.08438411428,
+    "value": 206.0
+   },
+   {
+    "percentile": 0.08783348571999999,
+    "value": 208.0
+   },
+   {
+    "percentile": 0.09128285713999999,
+    "value": 210.0
+   },
+   {
+    "percentile": 0.09473222858000001,
+    "value": 212.0
+   },
+   {
+    "percentile": 0.09818160000000001,
+    "value": 214.0
+   },
+   {
+    "percentile": 0.10163097142,
+    "value": 216.0
+   },
+   {
+    "percentile": 0.10508034286000001,
+    "value": 218.0
+   },
+   {
+    "percentile": 0.10852971428,
+    "value": 220.0
+   },
+   {
+    "percentile": 0.11197908572,
+    "value": 222.0
+   },
+   {
+    "percentile": 0.11542845714000001,
+    "value": 224.0
+   },
+   {
+    "percentile": 0.11897662858,
+    "value": 226.0
+   },
+   {
+    "percentile": 0.12262359999999999,
+    "value": 228.0
+   },
+   {
+    "percentile": 0.12627057142,
+    "value": 230.0
+   },
+   {
+    "percentile": 0.12991754286,
+    "value": 232.0
+   },
+   {
+    "percentile": 0.13356451428,
+    "value": 234.0
+   },
+   {
+    "percentile": 0.1374232,
+    "value": 236.0
+   },
+   {
+    "percentile": 0.14149360000000002,
+    "value": 238.0
+   },
+   {
+    "percentile": 0.145564,
+    "value": 240.0
+   },
+   {
+    "percentile": 0.1501284,
+    "value": 242.0
+   },
+   {
+    "percentile": 0.1546928,
+    "value": 244.0
+   },
+   {
+    "percentile": 0.15946078788,
+    "value": 246.0
+   },
+   {
+    "percentile": 0.16462511726,
+    "value": 248.0
+   },
+   {
+    "percentile": 0.16998220026000002,
+    "value": 250.0
+   },
+   {
+    "percentile": 0.17533928327999998,
+    "value": 252.0
+   },
+   {
+    "percentile": 0.18069636626000002,
+    "value": 254.0
+   },
+   {
+    "percentile": 0.18605344926000003,
+    "value": 256.0
+   },
+   {
+    "percentile": 0.19141053228,
+    "value": 258.0
+   },
+   {
+    "percentile": 0.19676761528000003,
+    "value": 260.0
+   },
+   {
+    "percentile": 0.20212469828000001,
+    "value": 262.0
+   },
+   {
+    "percentile": 0.2074817813,
+    "value": 264.0
+   },
+   {
+    "percentile": 0.2129528643,
+    "value": 266.0
+   },
+   {
+    "percentile": 0.21853794729999998,
+    "value": 268.0
+   },
+   {
+    "percentile": 0.2241230303,
+    "value": 270.0
+   },
+   {
+    "percentile": 0.2297081133,
+    "value": 272.0
+   },
+   {
+    "percentile": 0.2352931963,
+    "value": 274.0
+   },
+   {
+    "percentile": 0.24104294598,
+    "value": 276.0
+   },
+   {
+    "percentile": 0.24695736232,
+    "value": 278.0
+   },
+   {
+    "percentile": 0.25287177866,
+    "value": 280.0
+   },
+   {
+    "percentile": 0.25916095362,
+    "value": 282.0
+   },
+   {
+    "percentile": 0.26545012858000006,
+    "value": 284.0
+   },
+   {
+    "percentile": 0.27173930354,
+    "value": 286.0
+   },
+   {
+    "percentile": 0.27802847848,
+    "value": 288.0
+   },
+   {
+    "percentile": 0.28431765343999993,
+    "value": 290.0
+   },
+   {
+    "percentile": 0.2906068284,
+    "value": 292.0
+   },
+   {
+    "percentile": 0.29689600334,
+    "value": 294.0
+   },
+   {
+    "percentile": 0.30318517832,
+    "value": 296.0
+   },
+   {
+    "percentile": 0.30947435328000006,
+    "value": 298.0
+   },
+   {
+    "percentile": 0.31576352822,
+    "value": 300.0
+   },
+   {
+    "percentile": 0.32205270320000007,
+    "value": 302.0
+   },
+   {
+    "percentile": 0.32834187814000004,
+    "value": 304.0
+   },
+   {
+    "percentile": 0.33463105307999996,
+    "value": 306.0
+   },
+   {
+    "percentile": 0.34092022806,
+    "value": 308.0
+   },
+   {
+    "percentile": 0.34720940304000003,
+    "value": 310.0
+   },
+   {
+    "percentile": 0.35370632072,
+    "value": 312.0
+   },
+   {
+    "percentile": 0.36041098116,
+    "value": 314.0
+   },
+   {
+    "percentile": 0.36711564158,
+    "value": 316.0
+   },
+   {
+    "percentile": 0.37425559474000003,
+    "value": 318.0
+   },
+   {
+    "percentile": 0.38139554794,
+    "value": 320.0
+   },
+   {
+    "percentile": 0.38853550112,
+    "value": 322.0
+   },
+   {
+    "percentile": 0.39567545427999995,
+    "value": 324.0
+   },
+   {
+    "percentile": 0.40281540746,
+    "value": 326.0
+   },
+   {
+    "percentile": 0.40995536064,
+    "value": 328.0
+   },
+   {
+    "percentile": 0.41709531382,
+    "value": 330.0
+   },
+   {
+    "percentile": 0.4246000670000001,
+    "value": 332.0
+   },
+   {
+    "percentile": 0.43210482018,
+    "value": 334.0
+   },
+   {
+    "percentile": 0.43982912890000003,
+    "value": 336.0
+   },
+   {
+    "percentile": 0.44777299319999997,
+    "value": 338.0
+   },
+   {
+    "percentile": 0.45611054332,
+    "value": 340.0
+   },
+   {
+    "percentile": 0.46444809342,
+    "value": 342.0
+   },
+   {
+    "percentile": 0.47278564353999997,
+    "value": 344.0
+   },
+   {
+    "percentile": 0.48112319364000006,
+    "value": 346.0
+   },
+   {
+    "percentile": 0.48946074376000004,
+    "value": 348.0
+   },
+   {
+    "percentile": 0.49779829388,
+    "value": 350.0
+   },
+   {
+    "percentile": 0.5061358439999999,
+    "value": 352.0
+   },
+   {
+    "percentile": 0.5144733941,
+    "value": 354.0
+   },
+   {
+    "percentile": 0.52281094422,
+    "value": 356.0
+   },
+   {
+    "percentile": 0.53114849434,
+    "value": 358.0
+   },
+   {
+    "percentile": 0.53948604444,
+    "value": 360.0
+   },
+   {
+    "percentile": 0.54752786668,
+    "value": 362.0
+   },
+   {
+    "percentile": 0.55556968888,
+    "value": 364.0
+   },
+   {
+    "percentile": 0.5636115111,
+    "value": 366.0
+   },
+   {
+    "percentile": 0.5714352919600001,
+    "value": 368.0
+   },
+   {
+    "percentile": 0.5792590728,
+    "value": 370.0
+   },
+   {
+    "percentile": 0.5870828536399999,
+    "value": 372.0
+   },
+   {
+    "percentile": 0.59490663448,
+    "value": 374.0
+   },
+   {
+    "percentile": 0.60273041532,
+    "value": 376.0
+   },
+   {
+    "percentile": 0.6105541961600001,
+    "value": 378.0
+   },
+   {
+    "percentile": 0.61837797702,
+    "value": 380.0
+   },
+   {
+    "percentile": 0.6252096562599999,
+    "value": 382.0
+   },
+   {
+    "percentile": 0.63180053266,
+    "value": 384.0
+   },
+   {
+    "percentile": 0.63815060618,
+    "value": 386.0
+   },
+   {
+    "percentile": 0.6445006796799999,
+    "value": 388.0
+   },
+   {
+    "percentile": 0.6508507532000001,
+    "value": 390.0
+   },
+   {
+    "percentile": 0.6572008267399999,
+    "value": 392.0
+   },
+   {
+    "percentile": 0.66355090024,
+    "value": 394.0
+   },
+   {
+    "percentile": 0.6699009738,
+    "value": 396.0
+   },
+   {
+    "percentile": 0.67625104732,
+    "value": 398.0
+   },
+   {
+    "percentile": 0.68260112084,
+    "value": 400.0
+   },
+   {
+    "percentile": 0.68895119434,
+    "value": 402.0
+   },
+   {
+    "percentile": 0.69530126788,
+    "value": 404.0
+   },
+   {
+    "percentile": 0.70165134138,
+    "value": 406.0
+   },
+   {
+    "percentile": 0.70800141492,
+    "value": 408.0
+   },
+   {
+    "percentile": 0.7143514884400001,
+    "value": 410.0
+   },
+   {
+    "percentile": 0.72070156196,
+    "value": 412.0
+   },
+   {
+    "percentile": 0.7270516354800001,
+    "value": 414.0
+   },
+   {
+    "percentile": 0.73340170898,
+    "value": 416.0
+   },
+   {
+    "percentile": 0.7397517825000001,
+    "value": 418.0
+   },
+   {
+    "percentile": 0.74610185602,
+    "value": 420.0
+   },
+   {
+    "percentile": 0.7519249962200001,
+    "value": 422.0
+   },
+   {
+    "percentile": 0.7577481363999999,
+    "value": 424.0
+   },
+   {
+    "percentile": 0.7630676484200001,
+    "value": 426.0
+   },
+   {
+    "percentile": 0.7683871604000001,
+    "value": 428.0
+   },
+   {
+    "percentile": 0.7737066724,
+    "value": 430.0
+   },
+   {
+    "percentile": 0.7790261843999999,
+    "value": 432.0
+   },
+   {
+    "percentile": 0.78434569642,
+    "value": 434.0
+   },
+   {
+    "percentile": 0.7896652084,
+    "value": 436.0
+   },
+   {
+    "percentile": 0.7949847204199999,
+    "value": 438.0
+   },
+   {
+    "percentile": 0.80030423242,
+    "value": 440.0
+   },
+   {
+    "percentile": 0.8056237444400001,
+    "value": 442.0
+   },
+   {
+    "percentile": 0.8109432564000001,
+    "value": 444.0
+   },
+   {
+    "percentile": 0.8157853792399999,
+    "value": 446.0
+   },
+   {
+    "percentile": 0.8201501129200001,
+    "value": 448.0
+   },
+   {
+    "percentile": 0.8245148466,
+    "value": 450.0
+   },
+   {
+    "percentile": 0.82840910406,
+    "value": 452.0
+   },
+   {
+    "percentile": 0.83230336156,
+    "value": 454.0
+   },
+   {
+    "percentile": 0.83619761904,
+    "value": 456.0
+   },
+   {
+    "percentile": 0.8400918765200001,
+    "value": 458.0
+   },
+   {
+    "percentile": 0.843986134,
+    "value": 460.0
+   },
+   {
+    "percentile": 0.84788039146,
+    "value": 462.0
+   },
+   {
+    "percentile": 0.85177464894,
+    "value": 464.0
+   },
+   {
+    "percentile": 0.85566890644,
+    "value": 466.0
+   },
+   {
+    "percentile": 0.8595631639000001,
+    "value": 468.0
+   },
+   {
+    "percentile": 0.86345742138,
+    "value": 470.0
+   },
+   {
+    "percentile": 0.86600614844,
+    "value": 472.0
+   },
+   {
+    "percentile": 0.8685548754800001,
+    "value": 474.0
+   },
+   {
+    "percentile": 0.8711036024999999,
+    "value": 476.0
+   },
+   {
+    "percentile": 0.8736523295599999,
+    "value": 478.0
+   },
+   {
+    "percentile": 0.8762010566,
+    "value": 480.0
+   },
+   {
+    "percentile": 0.87874978364,
+    "value": 482.0
+   },
+   {
+    "percentile": 0.8812985107,
+    "value": 484.0
+   },
+   {
+    "percentile": 0.8838472377400001,
+    "value": 486.0
+   },
+   {
+    "percentile": 0.8863959647799999,
+    "value": 488.0
+   },
+   {
+    "percentile": 0.8889446918399999,
+    "value": 490.0
+   },
+   {
+    "percentile": 0.89149341886,
+    "value": 492.0
+   },
+   {
+    "percentile": 0.8940421459,
+    "value": 494.0
+   },
+   {
+    "percentile": 0.8962897682,
+    "value": 496.0
+   },
+   {
+    "percentile": 0.89823628572,
+    "value": 498.0
+   },
+   {
+    "percentile": 0.8996308683600001,
+    "value": 500.0
+   },
+   {
+    "percentile": 0.9010254509800001,
+    "value": 502.0
+   },
+   {
+    "percentile": 0.90242003362,
+    "value": 504.0
+   },
+   {
+    "percentile": 0.90381461624,
+    "value": 506.0
+   },
+   {
+    "percentile": 0.9052091989000001,
+    "value": 508.0
+   },
+   {
+    "percentile": 0.9066037815200001,
+    "value": 510.0
+   },
+   {
+    "percentile": 0.90755925304,
+    "value": 512.0
+   },
+   {
+    "percentile": 0.90851472456,
+    "value": 514.0
+   },
+   {
+    "percentile": 0.9094701960799998,
+    "value": 516.0
+   },
+   {
+    "percentile": 0.9104256676,
+    "value": 518.0
+   },
+   {
+    "percentile": 0.9113811391400001,
+    "value": 520.0
+   },
+   {
+    "percentile": 0.9123366106399999,
+    "value": 522.0
+   },
+   {
+    "percentile": 0.9132920821599999,
+    "value": 524.0
+   },
+   {
+    "percentile": 0.9142475536799999,
+    "value": 526.0
+   },
+   {
+    "percentile": 0.91520302522,
+    "value": 528.0
+   },
+   {
+    "percentile": 0.9161584967399999,
+    "value": 530.0
+   },
+   {
+    "percentile": 0.91711396826,
+    "value": 532.0
+   },
+   {
+    "percentile": 0.91806943976,
+    "value": 534.0
+   },
+   {
+    "percentile": 0.9190249113,
+    "value": 536.0
+   },
+   {
+    "percentile": 0.91998038282,
+    "value": 538.0
+   },
+   {
+    "percentile": 0.92093585436,
+    "value": 540.0
+   },
+   {
+    "percentile": 0.9218913258600001,
+    "value": 542.0
+   },
+   {
+    "percentile": 0.9228467973800001,
+    "value": 544.0
+   },
+   {
+    "percentile": 0.9238022689000001,
+    "value": 546.0
+   },
+   {
+    "percentile": 0.9247577404399999,
+    "value": 548.0
+   },
+   {
+    "percentile": 0.92571321196,
+    "value": 550.0
+   },
+   {
+    "percentile": 0.92666868348,
+    "value": 552.0
+   },
+   {
+    "percentile": 0.92762415498,
+    "value": 554.0
+   },
+   {
+    "percentile": 0.92857962652,
+    "value": 556.0
+   },
+   {
+    "percentile": 0.92953509804,
+    "value": 558.0
+   },
+   {
+    "percentile": 0.9304905695600001,
+    "value": 560.0
+   },
+   {
+    "percentile": 0.9314460410799998,
+    "value": 562.0
+   },
+   {
+    "percentile": 0.9324015125999999,
+    "value": 564.0
+   },
+   {
+    "percentile": 0.9333569841199999,
+    "value": 566.0
+   },
+   {
+    "percentile": 0.93431245566,
+    "value": 568.0
+   },
+   {
+    "percentile": 0.93526792716,
+    "value": 570.0
+   },
+   {
+    "percentile": 0.9362233986999999,
+    "value": 572.0
+   },
+   {
+    "percentile": 0.9371788702,
+    "value": 574.0
+   },
+   {
+    "percentile": 0.93813434174,
+    "value": 576.0
+   },
+   {
+    "percentile": 0.9390898132400001,
+    "value": 578.0
+   },
+   {
+    "percentile": 0.94004528478,
+    "value": 580.0
+   },
+   {
+    "percentile": 0.9410007563,
+    "value": 582.0
+   },
+   {
+    "percentile": 0.9419562278400001,
+    "value": 584.0
+   },
+   {
+    "percentile": 0.9429116993400001,
+    "value": 586.0
+   },
+   {
+    "percentile": 0.9438671708600002,
+    "value": 588.0
+   },
+   {
+    "percentile": 0.9448226423800001,
+    "value": 590.0
+   },
+   {
+    "percentile": 0.94577811392,
+    "value": 592.0
+   },
+   {
+    "percentile": 0.94673358544,
+    "value": 594.0
+   },
+   {
+    "percentile": 0.94768905694,
+    "value": 596.0
+   },
+   {
+    "percentile": 0.9486445284599998,
+    "value": 598.0
+   },
+   {
+    "percentile": 0.9496,
+    "value": 600.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 200.0,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 600.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.074148,
+  0.077606,
+  0.081064,
+  0.084522,
+  0.087979,
+  0.091437,
+  0.094895,
+  0.098353,
+  0.101811,
+  0.105269,
+  0.108727,
+  0.112185,
+  0.115643,
+  0.119199,
+  0.122852,
+  0.126505,
+  0.130159,
+  0.133812,
+  0.137674,
+  0.141746,
+  0.145817,
+  0.150377,
+  0.154936,
+  0.159697,
+  0.16485,
+  0.170192,
+  0.175535,
+  0.180878,
+  0.186221,
+  0.191564,
+  0.196906,
+  0.202249,
+  0.207592,
+  0.213047,
+  0.218615,
+  0.224184,
+  0.229752,
+  0.23532,
+  0.24105,
+  0.246944,
+  0.252837,
+  0.259101,
+  0.265365,
+  0.271628,
+  0.277892,
+  0.284156,
+  0.29042,
+  0.296683,
+  0.302947,
+  0.309211,
+  0.315474,
+  0.321738,
+  0.328002,
+  0.334265,
+  0.340529,
+  0.346793,
+  0.353262,
+  0.359936,
+  0.36661,
+  0.373715,
+  0.380819,
+  0.387923,
+  0.395027,
+  0.402132,
+  0.409236,
+  0.41634,
+  0.423805,
+  0.43127,
+  0.438951,
+  0.44685,
+  0.455137,
+  0.463425,
+  0.471712,
+  0.48,
+  0.488287,
+  0.496575,
+  0.504862,
+  0.51315,
+  0.521437,
+  0.529725,
+  0.538012,
+  0.546008,
+  0.554003,
+  0.561998,
+  0.569778,
+  0.577558,
+  0.585338,
+  0.593118,
+  0.600898,
+  0.608678,
+  0.616457,
+  0.623257,
+  0.629819,
+  0.636143,
+  0.642467,
+  0.648791,
+  0.655114,
+  0.661438,
+  0.667762,
+  0.674086,
+  0.68041,
+  0.686734,
+  0.693058,
+  0.699382,
+  0.705705,
+  0.712029,
+  0.718353,
+  0.724677,
+  0.731001,
+  0.737325,
+  0.743649,
+  0.749452,
+  0.755255,
+  0.760561,
+  0.765867,
+  0.771172,
+  0.776478,
+  0.781784,
+  0.787089,
+  0.792395,
+  0.797701,
+  0.803006,
+  0.808312,
+  0.813146,
+  0.817508,
+  0.821871,
+  0.825768,
+  0.829666,
+  0.833563,
+  0.837461,
+  0.841358,
+  0.845256,
+  0.849153,
+  0.853051,
+  0.856948,
+  0.860846,
+  0.863414,
+  0.865982,
+  0.86855,
+  0.871119,
+  0.873687,
+  0.876255,
+  0.878823,
+  0.881391,
+  0.883959,
+  0.886527,
+  0.889095,
+  0.891664,
+  0.893934,
+  0.895907,
+  0.897335,
+  0.898763,
+  0.900191,
+  0.901619,
+  0.903047,
+  0.904475,
+  0.905469,
+  0.906463,
+  0.907457,
+  0.908451,
+  0.909445,
+  0.910439,
+  0.911433,
+  0.912427,
+  0.913421,
+  0.914415,
+  0.915409,
+  0.916403,
+  0.917397,
+  0.918391,
+  0.919385,
+  0.920379,
+  0.921373,
+  0.922367,
+  0.923361,
+  0.924355,
+  0.925349,
+  0.926343,
+  0.927337,
+  0.928331,
+  0.929325,
+  0.930319,
+  0.931313,
+  0.932307,
+  0.933301,
+  0.934295,
+  0.935289,
+  0.936283,
+  0.937277,
+  0.938271,
+  0.939265,
+  0.940259,
+  0.941253,
+  0.942247,
+  0.943241,
+  0.944235,
+  0.945229,
+  0.946223,
+  0.947217,
+  0.948211,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "BOUNDS",
+    "why": "The percentile 10 value of 195 sits below the lower criterion bound of 200, so the forecast puts probability on a value the bounds make impossible."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47077,
+ "rationales": [
+  {
+   "cdf": [
+    0.1093,
+    0.11315,
+    0.117,
+    0.12085,
+    0.1247,
+    0.12855,
+    0.1324,
+    0.13625,
+    0.1401,
+    0.14395,
+    0.1478,
+    0.15165,
+    0.1555,
+    0.15935,
+    0.1632,
+    0.16705,
+    0.1709,
+    0.17475,
+    0.1786,
+    0.18245,
+    0.1863,
+    0.19015,
+    0.194,
+    0.19785,
+    0.202664,
+    0.208441,
+    0.214219,
+    0.219996,
+    0.225774,
+    0.231551,
+    0.237329,
+    0.243107,
+    0.248884,
+    0.254662,
+    0.260439,
+    0.266217,
+    0.271994,
+    0.277772,
+    0.283549,
+    0.289327,
+    0.295104,
+    0.300882,
+    0.306659,
+    0.312437,
+    0.318214,
+    0.323992,
+    0.32977,
+    0.335547,
+    0.341325,
+    0.347102,
+    0.35288,
+    0.358657,
+    0.364435,
+    0.370212,
+    0.37599,
+    0.381767,
+    0.387545,
+    0.393322,
+    0.3991,
+    0.407054,
+    0.415008,
+    0.422962,
+    0.430916,
+    0.43887,
+    0.446824,
+    0.454778,
+    0.462732,
+    0.470686,
+    0.47864,
+    0.486594,
+    0.494548,
+    0.502502,
+    0.510456,
+    0.51841,
+    0.526364,
+    0.534318,
+    0.542272,
+    0.550226,
+    0.55818,
+    0.566134,
+    0.574088,
+    0.582042,
+    0.589996,
+    0.59795,
+    0.604814,
+    0.611678,
+    0.618541,
+    0.625405,
+    0.632269,
+    0.639133,
+    0.645997,
+    0.65286,
+    0.659724,
+    0.666588,
+    0.673452,
+    0.680316,
+    0.687179,
+    0.694043,
+    0.700907,
+    0.707771,
+    0.714634,
+    0.721498,
+    0.728362,
+    0.735226,
+    0.74209,
+    0.748953,
+    0.755817,
+    0.762681,
+    0.769545,
+    0.776409,
+    0.783272,
+    0.790136,
+    0.797,
+    0.801346,
+    0.805691,
+    0.810037,
+    0.814383,
+    0.818728,
+    0.823074,
+    0.82742,
+    0.831765,
+    0.836111,
+    0.840457,
+    0.844802,
+    0.849148,
+    0.853493,
+    0.857839,
+    0.862185,
+    0.86653,
+    0.870876,
+    0.875222,
+    0.879567,
+    0.883913,
+    0.888259,
+    0.892604,
+    0.89695,
+    0.89776,
+    0.89857,
+    0.89938,
+    0.90019,
+    0.901,
+    0.90181,
+    0.90262,
+    0.90343,
+    0.90424,
+    0.90505,
+    0.90586,
+    0.90667,
+    0.90748,
+    0.90829,
+    0.9091,
+    0.90991,
+    0.91072,
+    0.91153,
+    0.91234,
+    0.91315,
+    0.91396,
+    0.91477,
+    0.91558,
+    0.91639,
+    0.9172,
+    0.91801,
+    0.91882,
+    0.91963,
+    0.92044,
+    0.92125,
+    0.92206,
+    0.92287,
+    0.92368,
+    0.92449,
+    0.9253,
+    0.92611,
+    0.92692,
+    0.92773,
+    0.92854,
+    0.92935,
+    0.93016,
+    0.93097,
+    0.93178,
+    0.93259,
+    0.9334,
+    0.93421,
+    0.93502,
+    0.93583,
+    0.93664,
+    0.93745,
+    0.93826,
+    0.93907,
+    0.93988,
+    0.94069,
+    0.9415,
+    0.94231,
+    0.94312,
+    0.94393,
+    0.94474,
+    0.94555,
+    0.94636,
+    0.94717,
+    0.94798,
+    0.94879,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 195.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 247.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 316.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 366.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 424.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 470.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 200.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 600.0,
+    "zero_point": null
+   },
+   "question_id": 47077,
+   "reasoning": "(a) The outcome is known on December 20, 2026, which is 15 days after today (December 5, 2026).\n\n(b) If nothing changed, aqi.in would read about 350\u2013450 for the daily average. The CPCB reading is about 313, and aqi.in's recent history runs 316\u2013369 for December 1\u20133.\n\n(c) If the current trend continued, the value would be in the 300s to low 400s. A slight improvement is forecast from December 7, but it does not reach December 20.\n\n(d) No experts or markets cover this date. Skymet expects a warmer, drier first half of December, which is mildly unfavourable for air quality. Historical aqi.in values for December 20 are 272 (2022), 204 (2023), 417 (2024) and 532 (2025). Those figures are unverified, and the 532 looks very high for a daily average. The question creator's range is 200\u2013600.\n\n(e) Low outcome: a strong western disturbance brings rain and strong winds, or a few days of good ventilation. The daily average would then fall to about 150\u2013250.\n\n(f) High outcome: stagnant winds, fog and a strong inversion in the days around December 20, as in 2024 and 2025. The daily average could then exceed 450\u2013500.\n\n(g) Not a traded price. The most recent aqi.in readings are from December 1\u20135, 2026, at roughly 316\u2013370 for daily averages, with intraday peaks near 478.\n\nDaily values on aqi.in are very variable. Late December in Delhi is typically severe, but with large spread. I centre the median around 350 and keep the interval wide.\n\nPercentile 10: 195\nPercentile 20: 247\nPercentile 40: 316\nPercentile 60: 366\nPercentile 80: 424\nPercentile 90: 470",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.07021,
+    0.09002,
+    0.102008,
+    0.106175,
+    0.110342,
+    0.114508,
+    0.118675,
+    0.122842,
+    0.127008,
+    0.131175,
+    0.135342,
+    0.139508,
+    0.143675,
+    0.147842,
+    0.152008,
+    0.156175,
+    0.160342,
+    0.164508,
+    0.168675,
+    0.172842,
+    0.177008,
+    0.181175,
+    0.185342,
+    0.189508,
+    0.193675,
+    0.197842,
+    0.202856,
+    0.208718,
+    0.214579,
+    0.220441,
+    0.226303,
+    0.232165,
+    0.238026,
+    0.243888,
+    0.24975,
+    0.255612,
+    0.261474,
+    0.267335,
+    0.273197,
+    0.279059,
+    0.284921,
+    0.290782,
+    0.296644,
+    0.302506,
+    0.308368,
+    0.314229,
+    0.320091,
+    0.325953,
+    0.331815,
+    0.337676,
+    0.343538,
+    0.3494,
+    0.355262,
+    0.361124,
+    0.366985,
+    0.372847,
+    0.378709,
+    0.384571,
+    0.390432,
+    0.396294,
+    0.403202,
+    0.411156,
+    0.41911,
+    0.427064,
+    0.435018,
+    0.442972,
+    0.450926,
+    0.45888,
+    0.466834,
+    0.474788,
+    0.482742,
+    0.490696,
+    0.49865,
+    0.506604,
+    0.514558,
+    0.522512,
+    0.530466,
+    0.53842,
+    0.546374,
+    0.554328,
+    0.562282,
+    0.570236,
+    0.57819,
+    0.586144,
+    0.594098,
+    0.601567,
+    0.60855,
+    0.615533,
+    0.622517,
+    0.6295,
+    0.636483,
+    0.643467,
+    0.65045,
+    0.657433,
+    0.664417,
+    0.6714,
+    0.678383,
+    0.685367,
+    0.69235,
+    0.699333,
+    0.706317,
+    0.7133,
+    0.720283,
+    0.727267,
+    0.73425,
+    0.741233,
+    0.748217,
+    0.7552,
+    0.762183,
+    0.769167,
+    0.77615,
+    0.783133,
+    0.790117,
+    0.7971,
+    0.801855,
+    0.80661,
+    0.811364,
+    0.816119,
+    0.820874,
+    0.825629,
+    0.830383,
+    0.835138,
+    0.839893,
+    0.844648,
+    0.849402,
+    0.854157,
+    0.858912,
+    0.863667,
+    0.868421,
+    0.873176,
+    0.877931,
+    0.882686,
+    0.88744,
+    0.892195,
+    0.89695,
+    0.89776,
+    0.89857,
+    0.89938,
+    0.90019,
+    0.901,
+    0.90181,
+    0.90262,
+    0.90343,
+    0.90424,
+    0.90505,
+    0.90586,
+    0.90667,
+    0.90748,
+    0.90829,
+    0.9091,
+    0.90991,
+    0.91072,
+    0.91153,
+    0.91234,
+    0.91315,
+    0.91396,
+    0.91477,
+    0.91558,
+    0.91639,
+    0.9172,
+    0.91801,
+    0.91882,
+    0.91963,
+    0.92044,
+    0.92125,
+    0.92206,
+    0.92287,
+    0.92368,
+    0.92449,
+    0.9253,
+    0.92611,
+    0.92692,
+    0.92773,
+    0.92854,
+    0.92935,
+    0.93016,
+    0.93097,
+    0.93178,
+    0.93259,
+    0.9334,
+    0.93421,
+    0.93502,
+    0.93583,
+    0.93664,
+    0.93745,
+    0.93826,
+    0.93907,
+    0.93988,
+    0.94069,
+    0.9415,
+    0.94231,
+    0.94312,
+    0.94393,
+    0.94474,
+    0.94555,
+    0.94636,
+    0.94717,
+    0.94798,
+    0.94879,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 205.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 253.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 321.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 371.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 428.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 470.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 200.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 600.0,
+    "zero_point": null
+   },
+   "question_id": 47077,
+   "reasoning": "(a) There are about 15 days until December 20, 2026, when the outcome becomes known.\n\n(b) If nothing changed, aqi.in's daily average would be about 350\u2013450. Recent aqi.in daily values were 316, 353 and 369 for Dec 1\u20133. The CPCB readings were around 310.\n\n(c) If the current trend continued, the value would be in the 330\u2013420 range. A slight improvement is forecast from Dec 7, but nothing covers Dec 20. Mid-to-late December in Delhi is usually bad because of inversions, fog and low winds.\n\n(d) I found no expert or market forecasts for Dec 20. The question creator's bounds are 200 to 600. The aqi.in values for Dec 20 in past years were 272 (2022), 204 (2023), 417 (2024) and 532 (2025). That is a wide spread with a median around 340. Because aqi.in uses the US AQI scale, daily averages are capped at 500 and rarely exceed 480. A value of 532 therefore looks odd and may reflect a different aggregation.\n\n(e) A low outcome would come from a strong western disturbance bringing rain and wind, or a sustained ventilation spell. The daily average could then fall to 150\u2013220.\n\n(f) A high outcome would come from a cold, calm, foggy day with a strong inversion. The aqi.in average could then reach 480\u2013530.\n\n(g) This is not a traded price. The most recent values are from Dec 3\u20135, 2026. The aqi.in daily values were about 316\u2013369, and the CPCB value on Dec 5 was 313. The window is 15 days away, so I am widening the interval.\n\nPercentile 10: 205\nPercentile 20: 253\nPercentile 40: 321\nPercentile 60: 371\nPercentile 80: 428\nPercentile 90: 470",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.10968,
+    0.113682,
+    0.117684,
+    0.121686,
+    0.125688,
+    0.12969,
+    0.133692,
+    0.137694,
+    0.141696,
+    0.145698,
+    0.1497,
+    0.153702,
+    0.157704,
+    0.161706,
+    0.165708,
+    0.16971,
+    0.173712,
+    0.177714,
+    0.181716,
+    0.185718,
+    0.18972,
+    0.193722,
+    0.197724,
+    0.202744,
+    0.208782,
+    0.21482,
+    0.220858,
+    0.226895,
+    0.232933,
+    0.238971,
+    0.245009,
+    0.251047,
+    0.257085,
+    0.263123,
+    0.269161,
+    0.275198,
+    0.281236,
+    0.287274,
+    0.293312,
+    0.29935,
+    0.305388,
+    0.311426,
+    0.317464,
+    0.323502,
+    0.329539,
+    0.335577,
+    0.341615,
+    0.347653,
+    0.353691,
+    0.359729,
+    0.365767,
+    0.371805,
+    0.377842,
+    0.38388,
+    0.389918,
+    0.395956,
+    0.403033,
+    0.411148,
+    0.419263,
+    0.427379,
+    0.435494,
+    0.443609,
+    0.451724,
+    0.45984,
+    0.467955,
+    0.47607,
+    0.484186,
+    0.492301,
+    0.500416,
+    0.508532,
+    0.516647,
+    0.524762,
+    0.532878,
+    0.540993,
+    0.549108,
+    0.557223,
+    0.565339,
+    0.573454,
+    0.581569,
+    0.589685,
+    0.5978,
+    0.604437,
+    0.611073,
+    0.61771,
+    0.624347,
+    0.630983,
+    0.63762,
+    0.644257,
+    0.650893,
+    0.65753,
+    0.664167,
+    0.670803,
+    0.67744,
+    0.684077,
+    0.690713,
+    0.69735,
+    0.703987,
+    0.710623,
+    0.71726,
+    0.723897,
+    0.730533,
+    0.73717,
+    0.743807,
+    0.750443,
+    0.75708,
+    0.763717,
+    0.770353,
+    0.77699,
+    0.783627,
+    0.790263,
+    0.7969,
+    0.800902,
+    0.804904,
+    0.808906,
+    0.812908,
+    0.81691,
+    0.820912,
+    0.824914,
+    0.828916,
+    0.832918,
+    0.83692,
+    0.840922,
+    0.844924,
+    0.848926,
+    0.852928,
+    0.85693,
+    0.860932,
+    0.864934,
+    0.868936,
+    0.872938,
+    0.87694,
+    0.880942,
+    0.884944,
+    0.888946,
+    0.892948,
+    0.89695,
+    0.89776,
+    0.89857,
+    0.89938,
+    0.90019,
+    0.901,
+    0.90181,
+    0.90262,
+    0.90343,
+    0.90424,
+    0.90505,
+    0.90586,
+    0.90667,
+    0.90748,
+    0.90829,
+    0.9091,
+    0.90991,
+    0.91072,
+    0.91153,
+    0.91234,
+    0.91315,
+    0.91396,
+    0.91477,
+    0.91558,
+    0.91639,
+    0.9172,
+    0.91801,
+    0.91882,
+    0.91963,
+    0.92044,
+    0.92125,
+    0.92206,
+    0.92287,
+    0.92368,
+    0.92449,
+    0.9253,
+    0.92611,
+    0.92692,
+    0.92773,
+    0.92854,
+    0.92935,
+    0.93016,
+    0.93097,
+    0.93178,
+    0.93259,
+    0.9334,
+    0.93421,
+    0.93502,
+    0.93583,
+    0.93664,
+    0.93745,
+    0.93826,
+    0.93907,
+    0.93988,
+    0.94069,
+    0.9415,
+    0.94231,
+    0.94312,
+    0.94393,
+    0.94474,
+    0.94555,
+    0.94636,
+    0.94717,
+    0.94798,
+    0.94879,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 195.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 245.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 311.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 360.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 420.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 470.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 200.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 600.0,
+    "zero_point": null
+   },
+   "question_id": 47077,
+   "reasoning": "(a) Fifteen days remain until December 20, 2026, when the outcome becomes known.\n\n(b) If nothing changed, the value would be around 320 to 400 on the aqi.in daily average. The CPCB reading is about 313 and aqi.in runs somewhat higher, with early-December values of 316 to 369.\n\n(c) If the current trend continued, the value would be in the 300s to 400s. The slight improvement forecast from December 7 is short-range only.\n\n(d) There are no formal expert or market forecasts for December 20. Skymet expects a warmer, drier December. An El Ni\u00f1o winter is flagged as a risk for worse pollution.\n\nPast aqi.in December 20 values are 272 (2022), 204 (2023), 417 (2024) and 532 (2025). The 2025 value looks unusually high, and the research assistant's figures conflict, so I treat the base rate as approximate.\n\n(e) Low scenario: a strong western disturbance brings rain and gusty winds, or good ventilation arrives around December 18 to 20. The daily average would then fall to 150 to 220.\n\n(f) High scenario: still winds, a strong inversion, fog and stubble or traffic emissions persist. The aqi.in daily average would then reach 450 to 550.\n\n(g) This is not a traded quantity, so there is no price level to centre on. The most recent readings are CPCB 313 on December 5 and an aqi.in value of about 314 to 478 intraday on the same day.\n\nDelhi's mid-to-late December distribution is wide. I centre the median near 350 and keep wide tails.\n\nPercentile 10: 195\nPercentile 20: 245\nPercentile 40: 311\nPercentile 60: 360\nPercentile 80: 420\nPercentile 90: 470",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.053273,
+    0.056146,
+    0.059019,
+    0.061891,
+    0.064764,
+    0.067637,
+    0.07051,
+    0.073383,
+    0.076256,
+    0.079129,
+    0.082001,
+    0.084874,
+    0.087747,
+    0.09062,
+    0.093493,
+    0.096366,
+    0.099239,
+    0.10317,
+    0.10816,
+    0.11315,
+    0.11814,
+    0.12313,
+    0.12812,
+    0.13311,
+    0.1381,
+    0.14309,
+    0.14808,
+    0.15307,
+    0.15806,
+    0.16305,
+    0.16804,
+    0.17303,
+    0.17802,
+    0.18301,
+    0.188,
+    0.19299,
+    0.19798,
+    0.203793,
+    0.21043,
+    0.217067,
+    0.223703,
+    0.23034,
+    0.236977,
+    0.243613,
+    0.25025,
+    0.256887,
+    0.263523,
+    0.27016,
+    0.276797,
+    0.283433,
+    0.29007,
+    0.296707,
+    0.303343,
+    0.30998,
+    0.316617,
+    0.323253,
+    0.32989,
+    0.336527,
+    0.343163,
+    0.3498,
+    0.356437,
+    0.363073,
+    0.36971,
+    0.376347,
+    0.382983,
+    0.38962,
+    0.396257,
+    0.403991,
+    0.412823,
+    0.421656,
+    0.430488,
+    0.43932,
+    0.448152,
+    0.456984,
+    0.465817,
+    0.474649,
+    0.483481,
+    0.492313,
+    0.501146,
+    0.509978,
+    0.51881,
+    0.527642,
+    0.536474,
+    0.545307,
+    0.554139,
+    0.562971,
+    0.571803,
+    0.580636,
+    0.589468,
+    0.5983,
+    0.60443,
+    0.61056,
+    0.61669,
+    0.62282,
+    0.62895,
+    0.63508,
+    0.64121,
+    0.64734,
+    0.65347,
+    0.6596,
+    0.66573,
+    0.67186,
+    0.67799,
+    0.68412,
+    0.69025,
+    0.69638,
+    0.70251,
+    0.70864,
+    0.71477,
+    0.7209,
+    0.72703,
+    0.73316,
+    0.73929,
+    0.74542,
+    0.75155,
+    0.75768,
+    0.76381,
+    0.76994,
+    0.77607,
+    0.7822,
+    0.78833,
+    0.79446,
+    0.799526,
+    0.803528,
+    0.80753,
+    0.811532,
+    0.815534,
+    0.819536,
+    0.823538,
+    0.82754,
+    0.831542,
+    0.835544,
+    0.839546,
+    0.843548,
+    0.84755,
+    0.851552,
+    0.855554,
+    0.859556,
+    0.863558,
+    0.86756,
+    0.871562,
+    0.875564,
+    0.879566,
+    0.883568,
+    0.88757,
+    0.891572,
+    0.895574,
+    0.89807,
+    0.899061,
+    0.900052,
+    0.901043,
+    0.902034,
+    0.903025,
+    0.904016,
+    0.905007,
+    0.905998,
+    0.906989,
+    0.90798,
+    0.908971,
+    0.909962,
+    0.910953,
+    0.911944,
+    0.912935,
+    0.913926,
+    0.914917,
+    0.915908,
+    0.916899,
+    0.91789,
+    0.91888,
+    0.919871,
+    0.920862,
+    0.921853,
+    0.922844,
+    0.923835,
+    0.924826,
+    0.925817,
+    0.926808,
+    0.927799,
+    0.92879,
+    0.929781,
+    0.930772,
+    0.931763,
+    0.932754,
+    0.933745,
+    0.934736,
+    0.935727,
+    0.936718,
+    0.937709,
+    0.9387,
+    0.93969,
+    0.940681,
+    0.941672,
+    0.942663,
+    0.943654,
+    0.944645,
+    0.945636,
+    0.946627,
+    0.947618,
+    0.948609,
+    0.9496
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 235.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 275.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 335.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 380.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 445.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 495.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 200.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 600.0,
+    "zero_point": null
+   },
+   "question_id": 47077,
+   "reasoning": "(a) **Time left:** 15 days. The question resolves on the aqi.in daily average for December 20, 2026, in New Delhi time, so the value will be known on December 20\u201321.\n\n(b) **If nothing changed:** Recent aqi.in daily averages were 316 (Dec 1), 353 (Dec 2) and 369 (Dec 3). CPCB readings are about 310\u2013315. A persistence outcome is roughly 340\u2013370 on aqi.in.\n\n(c) **If the current trend continued:** Pollution usually gets worse from early to mid-to-late December as temperatures fall and winds weaken. A value of about 380\u2013450 on aqi.in fits that pattern. The forecast slight improvement from December 7 is short-range, and the western disturbances only offer temporary relief.\n\n(d) **Expert and market expectations:** There is no forecast for December 20 itself. Skymet expects a dry, warm December. That usually means poor ventilation and high pollution, although warmth helps mixing a little.\n\nPast aqi.in values for December 20 vary widely: 272 (2022), 204 (2023), 417 (2024) and 532 (2025). The researcher could not verify these, and the 2024 figure conflicts with the CPCB reading for the same day.\n\n(e) **Low scenario:** A strong western disturbance around December 17\u201319 brings rain and gusty winds. This clears the air, and the daily average falls to about 180\u2013230.\n\n(f) **High scenario:** A cold, calm spell with dense fog and a low inversion layer sets in, as in December 2025. Hazardous conditions persist and the aqi.in daily average reaches 480\u2013550 or more.\n\n(g) **Traded price:** Not applicable, since this is not a traded price. The latest values are from December 1\u20135, 2026: CPCB 314 on December 5, and aqi.in daily averages of 316\u2013369 on December 1\u20133.\n\nThe forecast is centred near 360\u2013370, with a right tail because aqi.in can report values above 500.\n\nPercentile 10: 235\nPercentile 20: 275\nPercentile 40: 335\nPercentile 60: 380\nPercentile 80: 445\nPercentile 90: 495",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.054402,
+    0.058404,
+    0.062406,
+    0.066408,
+    0.07041,
+    0.074412,
+    0.078414,
+    0.082416,
+    0.086418,
+    0.09042,
+    0.094422,
+    0.098424,
+    0.10292,
+    0.10791,
+    0.1129,
+    0.11789,
+    0.12288,
+    0.12787,
+    0.13286,
+    0.13785,
+    0.14284,
+    0.14783,
+    0.15282,
+    0.15781,
+    0.1628,
+    0.16779,
+    0.17278,
+    0.17777,
+    0.18276,
+    0.18775,
+    0.19274,
+    0.19773,
+    0.20329,
+    0.20942,
+    0.21555,
+    0.22168,
+    0.22781,
+    0.23394,
+    0.24007,
+    0.2462,
+    0.25233,
+    0.25846,
+    0.26459,
+    0.27072,
+    0.27685,
+    0.28298,
+    0.28911,
+    0.29524,
+    0.30137,
+    0.3075,
+    0.31363,
+    0.31976,
+    0.32589,
+    0.33202,
+    0.33815,
+    0.34428,
+    0.35041,
+    0.35654,
+    0.36267,
+    0.3688,
+    0.37493,
+    0.38106,
+    0.38719,
+    0.39332,
+    0.39945,
+    0.407404,
+    0.415358,
+    0.423312,
+    0.431266,
+    0.43922,
+    0.447174,
+    0.455128,
+    0.463082,
+    0.471036,
+    0.47899,
+    0.486944,
+    0.494898,
+    0.502852,
+    0.510806,
+    0.51876,
+    0.526714,
+    0.534668,
+    0.542622,
+    0.550576,
+    0.55853,
+    0.566484,
+    0.574438,
+    0.582392,
+    0.590346,
+    0.5983,
+    0.603996,
+    0.609691,
+    0.615387,
+    0.621083,
+    0.626779,
+    0.632474,
+    0.63817,
+    0.643866,
+    0.649561,
+    0.655257,
+    0.660953,
+    0.666649,
+    0.672344,
+    0.67804,
+    0.683736,
+    0.689431,
+    0.695127,
+    0.700823,
+    0.706519,
+    0.712214,
+    0.71791,
+    0.723606,
+    0.729301,
+    0.734997,
+    0.740693,
+    0.746389,
+    0.752084,
+    0.75778,
+    0.763476,
+    0.769171,
+    0.774867,
+    0.780563,
+    0.786259,
+    0.791954,
+    0.79765,
+    0.800993,
+    0.804337,
+    0.80768,
+    0.811023,
+    0.814367,
+    0.81771,
+    0.821053,
+    0.824397,
+    0.82774,
+    0.831083,
+    0.834427,
+    0.83777,
+    0.841113,
+    0.844457,
+    0.8478,
+    0.851143,
+    0.854487,
+    0.85783,
+    0.861173,
+    0.864517,
+    0.86786,
+    0.871203,
+    0.874547,
+    0.87789,
+    0.881233,
+    0.884577,
+    0.88792,
+    0.891263,
+    0.894607,
+    0.89795,
+    0.899098,
+    0.900246,
+    0.901393,
+    0.902541,
+    0.903689,
+    0.904837,
+    0.905984,
+    0.907132,
+    0.90828,
+    0.909428,
+    0.910576,
+    0.911723,
+    0.912871,
+    0.914019,
+    0.915167,
+    0.916314,
+    0.917462,
+    0.91861,
+    0.919758,
+    0.920906,
+    0.922053,
+    0.923201,
+    0.924349,
+    0.925497,
+    0.926644,
+    0.927792,
+    0.92894,
+    0.930088,
+    0.931236,
+    0.932383,
+    0.933531,
+    0.934679,
+    0.935827,
+    0.936974,
+    0.938122,
+    0.93927,
+    0.940418,
+    0.941566,
+    0.942713,
+    0.943861,
+    0.945009,
+    0.946157,
+    0.947304,
+    0.948452,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 225.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 265.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 330.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 380.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 450.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 510.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 200.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 600.0,
+    "zero_point": null
+   },
+   "question_id": 47077,
+   "reasoning": "**(a) Time left:** The question resolves on December 20, 2026, about 15 days from now (December 5). aqi.in should post the daily average shortly after that day ends, New Delhi time.\n\n**(b) If nothing changed:** aqi.in daily averages for December 1\u20133 were 316, 353 and 369, while CPCB currently reads about 308\u2013314. If today's conditions held, the aqi.in daily value would be roughly 330\u2013380.\n\n**(c) If the current trend continued:** Mid-to-late December usually brings colder, stiller air and stronger inversions, so pollution tends to climb toward the seasonal peak. Two of the four recent December 20 values were very high: 417 in 2024 and 532 in 2025. The other two were moderate: 204 in 2023 and 272 in 2022. Continuing the trend points to roughly 350\u2013450.\n\n**(d) Experts and markets:**\n- The early warning system expects slight improvement from December 7.\n- Skymet expects a dry, warm first fortnight with a western disturbance around December 8\u201310. Dry weather without rain generally favours pollution building up.\n- No forecast covers December 20.\n- There is no market for this.\n\n**(e) Low scenario:** A strong western disturbance brings rain and gusty winds around December 18\u201320, washing out particulates. This could give an aqi.in daily average near 150\u2013220, similar to 2023's 204.\n\n**(f) High scenario:** Calm winds, dense fog and a strong inversion produce an extended \"severe\" episode, as in December 2025. This could give an aqi.in daily average of 500\u2013600 or more.\n\n**(g) Traded price:** Not applicable; this is not a traded quantity. For reference, the latest aqi.in daily value in the research is about 369 (December 3), and the latest CPCB figure is about 314 (December 5).\n\n**Distribution:** I centre on about 355\u2013360. I keep the range wide because aqi.in's scale and averaging are uncertain and past December 20 values ranged from 204 to 532.\n\nPercentile 10: 225\nPercentile 20: 265\nPercentile 40: 330\nPercentile 60: 380\nPercentile 80: 450\nPercentile 90: 510",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.05292,
+    0.05544,
+    0.05796,
+    0.06048,
+    0.063,
+    0.06552,
+    0.06804,
+    0.07056,
+    0.07308,
+    0.0756,
+    0.07812,
+    0.08064,
+    0.08316,
+    0.08568,
+    0.0882,
+    0.09072,
+    0.09324,
+    0.09576,
+    0.09828,
+    0.1008,
+    0.10579,
+    0.11078,
+    0.11577,
+    0.12076,
+    0.12575,
+    0.13074,
+    0.13573,
+    0.14072,
+    0.14571,
+    0.1507,
+    0.15569,
+    0.16068,
+    0.16567,
+    0.17066,
+    0.17565,
+    0.18064,
+    0.18563,
+    0.19062,
+    0.19561,
+    0.2006,
+    0.207464,
+    0.214328,
+    0.221191,
+    0.228055,
+    0.234919,
+    0.241783,
+    0.248647,
+    0.25551,
+    0.262374,
+    0.269238,
+    0.276102,
+    0.282966,
+    0.289829,
+    0.296693,
+    0.303557,
+    0.310421,
+    0.317284,
+    0.324148,
+    0.331012,
+    0.337876,
+    0.34474,
+    0.351603,
+    0.358467,
+    0.365331,
+    0.372195,
+    0.379059,
+    0.385922,
+    0.392786,
+    0.39965,
+    0.408482,
+    0.417314,
+    0.426147,
+    0.434979,
+    0.443811,
+    0.452643,
+    0.461476,
+    0.470308,
+    0.47914,
+    0.487972,
+    0.496804,
+    0.505637,
+    0.514469,
+    0.523301,
+    0.532133,
+    0.540966,
+    0.549798,
+    0.55863,
+    0.567462,
+    0.576294,
+    0.585127,
+    0.593959,
+    0.601587,
+    0.608011,
+    0.614435,
+    0.62086,
+    0.627284,
+    0.633708,
+    0.640132,
+    0.646556,
+    0.652981,
+    0.659405,
+    0.665829,
+    0.672253,
+    0.678677,
+    0.685102,
+    0.691526,
+    0.69795,
+    0.704374,
+    0.710798,
+    0.717223,
+    0.723647,
+    0.730071,
+    0.736495,
+    0.742919,
+    0.749344,
+    0.755768,
+    0.762192,
+    0.768616,
+    0.77504,
+    0.781465,
+    0.787889,
+    0.794313,
+    0.799414,
+    0.803192,
+    0.806971,
+    0.810749,
+    0.814527,
+    0.818306,
+    0.822084,
+    0.825862,
+    0.829641,
+    0.833419,
+    0.837197,
+    0.840975,
+    0.844754,
+    0.848532,
+    0.85231,
+    0.856089,
+    0.859867,
+    0.863645,
+    0.867424,
+    0.871202,
+    0.87498,
+    0.878758,
+    0.882537,
+    0.886315,
+    0.890093,
+    0.893872,
+    0.89765,
+    0.898669,
+    0.899687,
+    0.900706,
+    0.901725,
+    0.902743,
+    0.903762,
+    0.90478,
+    0.905799,
+    0.906818,
+    0.907836,
+    0.908855,
+    0.909874,
+    0.910892,
+    0.911911,
+    0.912929,
+    0.913948,
+    0.914967,
+    0.915985,
+    0.917004,
+    0.918023,
+    0.919041,
+    0.92006,
+    0.921078,
+    0.922097,
+    0.923116,
+    0.924134,
+    0.925153,
+    0.926172,
+    0.92719,
+    0.928209,
+    0.929227,
+    0.930246,
+    0.931265,
+    0.932283,
+    0.933302,
+    0.934321,
+    0.935339,
+    0.936358,
+    0.937376,
+    0.938395,
+    0.939414,
+    0.940432,
+    0.941451,
+    0.94247,
+    0.943488,
+    0.944507,
+    0.945525,
+    0.946544,
+    0.947563,
+    0.948581,
+    0.9496
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 240.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 280.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 338.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 383.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 445.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 498.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 200.0,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 600.0,
+    "zero_point": null
+   },
+   "question_id": 47077,
+   "reasoning": "(a) **Time left:** 15 days. The outcome will be known after December 20, 2026 ends in New Delhi time, once aqi.in posts its daily average.\n\n(b) **If nothing changed:** aqi.in daily averages for December 1\u20133 were 316\u2013369. CPCB readings are now around 308\u2013314. A December 20 value in the mid-300s on aqi.in's scale is the \"persistence\" outcome.\n\n(c) **If the current trend continued:** pollution usually deepens from mid to late December. Nights get colder, inversions get stronger and winds stay still. The December 20 readings in 2024 and 2025 were 417 and 532. That pulls the trend case toward roughly 380\u2013450. The forecast slight improvement from December 7 is short-lived. Skymet's dry, warm outlook argues against rain washing out pollution.\n\n(d) **Experts:** no forecast reaches December 20. Skymet expects a dry first fortnight with western disturbances on December 8\u201310. The early warning system expects slight easing from December 7. History on aqi.in's scale for December 20 is mixed: 272 (2022), 204 (2023), 417 (2024) and 532 (2025). That is a very wide spread, so the uncertainty is real.\n\n(e) **Low scenario:** a strong western disturbance around December 17\u201320 brings rain and gusty northwesterly winds. Pollution clears, and the daily average falls to around 180\u2013230, similar to 2023.\n\n(f) **High scenario:** a prolonged calm, foggy, anticyclonic spell with a heavy inversion layer, as in December 2025. The daily average on aqi.in rises to 480\u2013550+ (\"hazardous\").\n\n(g) **Most recent value:** this is not a traded price. The latest values are a CPCB reading of about 314 on December 5, 2026, and recent aqi.in daily averages of 316\u2013369 for December 1\u20133. I have centred the forecast slightly above those because late December is seasonally worse.\n\nPercentile 10: 240\nPercentile 20: 280\nPercentile 40: 338\nPercentile 60: 383\nPercentile 80: 445\nPercentile 90: 498",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Delhi AQI rundown for December 20, 2026 (as of December 5, 2026)**\n\n**Current state**\n- Official CPCB readings put Delhi in the 'very poor' category for a third straight day on December 5. Delhi's AQI rose to 313 on Saturday, and another report gave 314 on Saturday, 5 December 2026. A morning reading of 315 was also reported (at 9:00 a.m.).\n- Recent daily values: Friday's 24-hour average AQI was 308, compared with 310 on Thursday and 290 on Wednesday. Earlier, Delhi recorded an AQI of 293 on 2 December.\n- The aqi.in dashboard uses a different scale and reads much higher. It showed Delhi's AQI reached 478 at 7:21 AM on December 5, classified as hazardous on AQI.in's US scale. On December 4 it peaked at 475 at 9:01 AM, dropped to a low of 205 by 4:31 PM, and climbed back to 314 by 8:31 PM. Intraday swings on aqi.in are therefore large.\n- Monthly context: Delhi's pollution levels ended November at 356. On aqi.in's own history, Dec 1\u20133 readings were 316 on December 1 to 369 on December 3, and 353 on December 2.\n- Pollution is concentrated in the ~50+ CPCB stations. On December 4, Sirifort 396, Delhi Technological University 386, Aya Nagar 366, CRRI Mathura Road 359 and North Campus of Delhi University 358 were among the highest readings.\n\n**Scheduled or expected before the close date**\n- The Air Quality Early Warning System forecasts a slight improvement in the AQI starting from Monday, December 7, 2026. I found no forecast reaching December 20 specifically.\n- I did not find an IMD or CPCB forecast for mid-to-late December 2026, nor the current GRAP stage in force. I also found no confirmed scheduled policy event tied to December 20.\n\n**Historical base rates**\n- The aqi.in historical table lists a December 20 daily value for each year: Dec. 20 | | 532 | 417 | 204 | 272 (2026 blank; 2025, 2024, 2023, 2022 respectively). Its Dec 2025 monthly profile also reports Hazardous 20 Days for that month.\n- On the CPCB scale, December 20, 2025 touched 380, categorised as \"very poor.\" On December 20, 2024, the average AQI was 434 as of 7 am, in the severe category.\n- The monthly average for December 2025 was an abnormally high monthly average AQI of 351 (CPCB scale), attributed to still winds and unfavourable weather.\n- Seasonal pattern: 'Severe to Severe+' (>401) days in Delhi ranged from 6 (2022) to 24 (2019 and 2021) across 2018\u20132025 (CPCB data), so severe days are common but not guaranteed in any given winter.\n- Caveat: I found no full set of December 20 values for every year on a single consistent scale, so the base rate is approximate.\n\n**How it resolves if nothing changes**\n- The question uses aqi.in's daily average for December 20 (New Delhi time). Current aqi.in readings run well above CPCB figures, so the resolution value depends heavily on which scale and which daily aggregation is used. Past aqi.in December 20 values (417 in 2024, 532 in 2025) sit above the CPCB-based numbers reported for the same days.\n- If conditions persist, a December 20 value in the 300s to 400s on CPCB terms, and roughly 400\u2013500+ on aqi.in's US scale, would be consistent with recent data. The early-December forecast of slight improvement from December 7 is the main signal of possible easing, but I found nothing covering the week of December 20 itself.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate: not improved.** My searches did not produce year-by-year counts or any December 20 values, so the first rundown's historical figures are still unverified. Its own numbers also conflict. It says aqi.in values sit above CPCB figures, but its 2024 pair goes the other way: aqi.in 417 versus a CPCB average of 434 that day. Treat the aqi.in-versus-CPCB gap as unsettled until the scales are checked on the same days.\n\n**Primary source: not verified first-hand.** I could not open aqi.in. The latest CPCB figure I found is Delhi recorded an overall AQI of 314 on Saturday, December 5, per IBTimes citing CPCB. Other reports on the same day gave 315 in the morning, so snapshots differ. Station readings vary widely: IANS reported Delhi Technological University (DTU) recorded the highest AQI at 407.\n\n**Strongest evidence against a high outcome:**\n- Skymet expects a warmer and drier December 2026, with minimum temperatures dipping to 8\u00b0C and no rainfall expected in the first fortnight. Its forecast also notes that another western disturbance, identical to the first one, will approach between 8th and 10th December. Skymet's outlook covers only the first fortnight, so it does not reach December 20.\n- Rain is a weaker lever than it looks. IMD's light to moderate rainfall in Haryana, Chandigarh, Delhi and western Uttar Pradesh between December 4 and 5 falls before the target date.\n- The early-warning system's slight improvement starting Monday, December 7 is the only easing signal, and it is short-range.\n\n**Has it been decided?** No. No December 20 value exists yet. The question is still open.\n\n**Not found:**\n- Any aqi.in December 20 history verified on one scale.\n- Any IMD or CPCB outlook for December 14\u201320, or any wind or ventilation forecast for that week.\n- The GRAP stage currently in force.\n- Any aqi.in 2026 values beyond the first rundown's.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-05T09:11:14.506660+00:00",
+ "scheduled_resolution_time": "2026-12-20T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What will be the average air quality index in Delhi on December 20, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46819"
+}
