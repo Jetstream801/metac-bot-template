@@ -1318,6 +1318,12 @@ if __name__ == "__main__":
         if meter.library_cost and abs(meter.current_usage - meter.library_cost) > 0.1 * meter.library_cost:
             print(f"[cost] check prices in costs.py: measured ${meter.current_usage:.4f}, library's figure ${meter.library_cost:.4f}")
 
+    # A question put off by the run's spending limit is a planned deferral (the next run takes it), not an
+    # error: left in, the library's summary raised and marked the whole run failed (seen 2026-12-05 04:11 UTC).
+    deferred = [r for r in forecast_reports if budget.is_deferral(r)]
+    if deferred:
+        print(f"[budget] {len(deferred)} question(s) put off to a later run by the run spending limit")
+        forecast_reports = [r for r in forecast_reports if not budget.is_deferral(r)]
     template_bot.log_report_summary(forecast_reports)
     print_run_summary_banner(
         forecast_reports,

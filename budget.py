@@ -95,3 +95,17 @@ def record(data, estimated_cost, now=None, path=LEDGER, minibench_cost=0.0):
     data["cap"] = SEASON_CAP
     Path(path).write_text(json.dumps(data, indent=1, sort_keys=True) + "\n")
     return cost
+
+
+DEFERRAL_TEXT = "Run spending limit reached"
+
+
+def is_deferral(report) -> bool:
+    """True for an exception whose every underlying error is the run spending limit (main.py run_research):
+    the question is put off to a later run on purpose. Any other error inside makes it False."""
+    if not isinstance(report, BaseException):
+        return False
+    subs = getattr(report, "exceptions", None)
+    if subs:
+        return all(is_deferral(e) for e in subs)
+    return DEFERRAL_TEXT in str(report)

@@ -44,3 +44,14 @@ class DueTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DeferralTest(unittest.TestCase):
+    def test_only_pure_run_limit_errors_are_deferrals(self):
+        import budget
+        lim = RuntimeError("Run spending limit reached ($1.14 of $1.00); skipping this question until a later run.")
+        self.assertTrue(budget.is_deferral(lim))
+        self.assertTrue(budget.is_deferral(ExceptionGroup("Error while processing question", [ExceptionGroup("All 1 failed", [lim])])))
+        self.assertFalse(budget.is_deferral(ExceptionGroup("x", [lim, ValueError("bad json")])))
+        self.assertFalse(budget.is_deferral(ValueError("bad json")))
+        self.assertFalse(budget.is_deferral(object()))
