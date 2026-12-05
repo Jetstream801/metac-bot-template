@@ -1,0 +1,364 @@
+{
+ "accessed_at": "2026-12-05T03:06:39.714408+00:00",
+ "close_time": "2026-12-05T06:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.202135,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00085,
+   "in": 4012,
+   "out": 898,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014276,
+   "in": 2273,
+   "out": 973,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.026596,
+   "in": 6328,
+   "out": 1394,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.005066,
+   "in": 23516,
+   "out": 5428,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025222,
+   "in": 37806,
+   "out": 2882,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024552,
+   "in": 27535,
+   "out": 3596,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.104608,
+   "in": 9492,
+   "out": 3332,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000965,
+   "in": 2583,
+   "out": 1414,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-05T06:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-05T03:07:49.623913+00:00",
+ "num_forecasters": 133,
+ "open_time": "2026-12-05T03:00:00+00:00",
+ "post_id": 46818,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "\u2264$37.00",
+    "probability": 0.056
+   },
+   {
+    "option_name": ">$37.00 and <$39.00",
+    "probability": 0.2780000000000001
+   },
+   {
+    "option_name": "\u2265$39.00 and \u2264$41.00",
+    "probability": 0.33999999999999986
+   },
+   {
+    "option_name": ">$41.00 and <$43.00",
+    "probability": 0.19400000000000003
+   },
+   {
+    "option_name": "\u2265$43.00",
+    "probability": 0.13200000000000006
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "CRITERIA",
+    "why": "The beat history and consensus used to center the forecast (about $39\u2013$40) are non-GAAP figures, but the question resolves on GAAP diluted EPS, and the reasoning applies them to GAAP without adjusting for the roughly $0.31\u2013$0.55 gap."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47076,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "\u2264$37.00",
+      "probability": 0.06
+     },
+     {
+      "option_name": ">$37.00 and <$39.00",
+      "probability": 0.38
+     },
+     {
+      "option_name": "\u2265$39.00 and \u2264$41.00",
+      "probability": 0.33
+     },
+     {
+      "option_name": ">$41.00 and <$43.00",
+      "probability": 0.15
+     },
+     {
+      "option_name": "\u2265$43.00",
+      "probability": 0.08
+     }
+    ]
+   },
+   "question_id": 47076,
+   "reasoning": "(a) The outcome becomes known on December 17, 2026, about 12 days from now.\n\n(b) The status quo is the guidance midpoint of $37.84 GAAP EPS, which falls in the $37\u2013$39 bin.\n\n(c) An unexpected outcome would be a large beat. Memory prices have been rising fast, and Micron has recently beaten the top of its guidance by a wide margin. In Q3 FY26 non-GAAP EPS was $25.11 against guidance of $19.15, and in Q4 it was $33.42 against guidance of $31. Fixed contract prices with mid-quarter upside could push GAAP EPS to $41 or more. A miss is also possible. The $1B of extra costs, NAND price softness, or a tax or inventory charge could pull EPS to $37 or below.\n\nThe guidance range is $36.84\u2013$38.84, and the recent pattern is to beat the top of the range. The Q4 non-GAAP result was $33.42 against a guidance range of $30\u2013$32, which is a beat of about $1.4 over the top. Q3 was a huge beat. With gross margin already at 86%, there is less room for margin upside, because revenue upside drops through at nearly 86% gross margin and operating leverage is strong. Revenue of $61.5B \u00b1$1.5B, if beaten by $3B, would add roughly $3B \u00d7 0.85 \u00d7 (1 \u2212 0.155) / ~1.15B shares \u2248 $1.9 of EPS. A modest revenue beat of 2\u20135% gives GAAP EPS of about $39\u2013$41.\n\nConsensus near $38.2 suggests analysts expect only a small beat. Still, Micron's pattern of beating the high end suggests the distribution should center around $39\u2013$40, with substantial mass in the $37\u2013$39 bin. I put the median near $39.\n\nProbabilities:\n- \u2264$37: 6%\n- $37\u2013$39: 38%\n- $39\u2013$41: 33%\n- $41\u2013$43: 15%\n- \u2265$43: 8%\n\nOption_A: 6%\nOption_B: 38%\nOption_C: 33%\nOption_D: 15%\nOption_E: 8%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "\u2264$37.00",
+      "probability": 0.06
+     },
+     {
+      "option_name": ">$37.00 and <$39.00",
+      "probability": 0.3
+     },
+     {
+      "option_name": "\u2265$39.00 and \u2264$41.00",
+      "probability": 0.36
+     },
+     {
+      "option_name": ">$41.00 and <$43.00",
+      "probability": 0.17
+     },
+     {
+      "option_name": "\u2265$43.00",
+      "probability": 0.11
+     }
+    ]
+   },
+   "question_id": 47076,
+   "reasoning": "(a) About 12 days remain until the Q1 FY2027 release on December 17, 2026. The results will be known that evening.\n\n(b) The status quo is the guidance midpoint of $37.84 GAAP EPS, with a range of $36.84 to $38.84. That falls in the \">$37.00 and <$39.00\" bucket.\n\n(c) Several scenarios would produce a different outcome:\n- **Big beat:** Memory prices keep surging and Micron beats the top of its range, as it did last quarter. Q3 non-GAAP EPS was $25.11 against $19.15 guided, and Q4 was $33.42 against about $31 guided. A GAAP EPS of $39 or more is plausible.\n- **Miss:** The roughly $1B of extra costs, NAND weakness, or an inventory charge pulls EPS to $37.00 or below. This is less likely.\n\nReasoning on the distribution:\n- **Beat history:** Recent beats against guidance midpoints have been large, at about 8% in Q4 and 30% in Q3. The Q1 guide of $61.5B revenue already implies a large sequential jump from $54.2B.\n- **Consensus:** It sits near guidance, at about $38.2 non-GAAP, which suggests the market expects only a small beat. Because the guidance is the company's own, there is a bias toward beating.\n- **Expected outcome:** A beat of about 3-8% puts EPS around $39-41. A beat of 0-3% lands at $37.84-$39.\n- **Quarter timing:** The quarter ends in early December and guidance was set in September. Price increases during the quarter would feed into results, and contract pricing has been rising quickly.\n- **Median estimate:** I put the median near $39.5.\n\nProbabilities:\n- **\u2264$37.00:** 6%\n- **$37-39:** 30%\n- **$39-41:** 36%\n- **$41-43:** 17%\n- **\u2265$43:** 11%\n\nOption_A: 6%\nOption_B: 30%\nOption_C: 36%\nOption_D: 17%\nOption_E: 11%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "\u2264$37.00",
+      "probability": 0.05
+     },
+     {
+      "option_name": ">$37.00 and <$39.00",
+      "probability": 0.26
+     },
+     {
+      "option_name": "\u2265$39.00 and \u2264$41.00",
+      "probability": 0.32999999999999996
+     },
+     {
+      "option_name": ">$41.00 and <$43.00",
+      "probability": 0.22
+     },
+     {
+      "option_name": "\u2265$43.00",
+      "probability": 0.14
+     }
+    ]
+   },
+   "question_id": 47076,
+   "reasoning": "**(a) Time left:** The Q1 FY2027 quarter ended in early December 2026. The report is expected in mid-to-late December, so the answer is known in about 2\u20133 weeks.\n\n**(b) Status quo outcome:** Micron reports GAAP EPS near its guidance midpoint of $37.84 (range $36.84\u2013$38.84). That would land in the $37\u2013$39 bucket.\n\n**(c) Unexpected outcome scenario:**\n- **Upside:** Memory prices keep rising faster than expected, so gross margin and revenue clear the top of guidance again. In Q4, non-GAAP EPS beat the guidance midpoint by about 8%. A similar beat here gives GAAP EPS of about $40\u201341, and a larger beat gives $43 or more.\n- **Downside:** Cost overruns, inventory charges, or pricing softness hold EPS at or below $37. This looks unlikely given the bullish management commentary.\n\n**Rationale:**\n- Guidance is the anchor, but Micron has beaten the top of its guidance recently, in a strong pricing environment.\n- The question resolves on GAAP EPS, which runs slightly below non-GAAP.\n- Tax rate and share count are fairly predictable, so most of the uncertainty comes from revenue and gross margin.\n- Guidance was issued about 9 weeks before the report, and the quarter is now essentially over, so the beat could be sizable.\n- I put the median around $39.5\u201340, with the status quo bucket still substantial and a fat upper tail.\n\nOption_A: 0.05\nOption_B: 0.26\nOption_C: 0.33\nOption_D: 0.22\nOption_E: 0.14",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "\u2264$37.00",
+      "probability": 0.060000000000000005
+     },
+     {
+      "option_name": ">$37.00 and <$39.00",
+      "probability": 0.2700000000000001
+     },
+     {
+      "option_name": "\u2265$39.00 and \u2264$41.00",
+      "probability": 0.34999999999999987
+     },
+     {
+      "option_name": ">$41.00 and <$43.00",
+      "probability": 0.19000000000000003
+     },
+     {
+      "option_name": "\u2265$43.00",
+      "probability": 0.13000000000000003
+     }
+    ]
+   },
+   "question_id": 47076,
+   "reasoning": "(a) **Time left:** Micron is scheduled to report fiscal Q1 2027 results on December 17, 2026. That is about 12 days from now.\n\n(b) **Status quo outcome:** Micron's GAAP EPS guidance is $37.84 \u00b1 $1.00. If results land exactly on guidance, the outcome is the \">$37.00 and <$39.00\" bucket.\n\n(c) **Unexpected outcome scenario:** NAND contract prices start falling early, as TrendForce warns, and the roughly $1B in extra Q1 costs runs higher than planned. GAAP EPS then comes in near the low end of guidance, below $37. In the opposite direction, DRAM and HBM pricing keeps rising sharply, as it did in Q3 FY26. That quarter beat its guidance midpoint by about 31% ($25.11 vs $19.15). A similar surprise would push GAAP EPS above $43.\n\n**Rationale:**\n- **Status quo anchor:** The guidance midpoint sits in the $37\u201339 bucket. Consensus (likely non-GAAP) is around $38.2, essentially on guidance.\n- **Recent beat record:** Micron has repeatedly beaten its own guidance by a wide margin in this upcycle.\n  - Q3 FY26 beat the midpoint by about 31%.\n  - Q4 FY26 beat by about 8% (non-GAAP $33.42 vs about $31) and cleared the top of the guided range.\n  - A typical beat of 4\u201310% on $37.84 implies GAAP EPS of roughly $39.3\u2013$41.6.\n- **Headwinds:** NAND prices may soften, and management already flagged Q1 as the gross-margin floor. Both argue against an extreme upside surprise.\n- **Net view:** I put the median near $40, with a right skew because recent surprises have been large. I keep moderate probability in the tails.\n\nOption_A: 0.06\nOption_B: 0.27\nOption_C: 0.35\nOption_D: 0.19\nOption_E: 0.13",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "\u2264$37.00",
+      "probability": 0.05
+     },
+     {
+      "option_name": ">$37.00 and <$39.00",
+      "probability": 0.21
+     },
+     {
+      "option_name": "\u2265$39.00 and \u2264$41.00",
+      "probability": 0.35
+     },
+     {
+      "option_name": ">$41.00 and <$43.00",
+      "probability": 0.24
+     },
+     {
+      "option_name": "\u2265$43.00",
+      "probability": 0.15
+     }
+    ]
+   },
+   "question_id": 47076,
+   "reasoning": "**(a) Time left:** The release is scheduled for Thursday, December 17, 2026, after the close. That is about 12 days away, and resolution comes the same day.\n\n**(b) Status quo outcome:** Micron's GAAP guidance is $37.84 \u00b1 $1.00, a range of $36.84\u2013$38.84. If results land exactly on guidance, the answer is \">$37.00 and <$39.00\". However, Micron has recently beaten its own guidance by wide margins:\n- Q3 FY26: guided $19.15 non-GAAP, reported $25.11 (+31%).\n- Q4 FY26: guided about $31 non-GAAP, reported $33.42 (about +8%), above the top of its range on revenue, gross margin and EPS.\n\nManagement says memory supply will be tighter in FY2027\u201328 than in 2026. Consensus around $38.2 sits slightly above guidance.\n\nTo gauge sensitivity, I used about 1.13B diluted shares, a 15.5% tax rate and roughly 90% incremental margins. On that basis, each extra $1B of revenue adds about $0.65\u20130.70 to EPS:\n- A $3B revenue beat (about 5%) gives roughly $39.9.\n- A $5B beat gives roughly $41.2.\n- Gross-margin upside would add to either figure.\n\nIf Micron repeats its Q4-style 8% beat on the guided $37.84, GAAP EPS would be about $40.9. My median estimate is therefore around $40\u201341, with a right tail if the pricing surge continues as it did in Q3.\n\n**(c) Unexpected outcome:** Several things could push EPS to the low end:\n- NAND contract prices could start falling earlier than expected (TrendForce sees a 0\u20135% drop in Q1 2027).\n- The roughly $1B of extra costs (startup, incentive compensation) could prove larger.\n- A one-time GAAP charge could hit, such as a litigation or patent settlement, an impairment, or a tax item.\n\nAny of these could put GAAP EPS at or below $37. At the other extreme, a Q3-style blowout from spiking HBM and DRAM prices could push EPS to $43 or more.\n\nOption_A: 0.05\nOption_B: 0.21\nOption_C: 0.35\nOption_D: 0.24\nOption_E: 0.15",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "\u2264$37.00",
+      "probability": 0.05
+     },
+     {
+      "option_name": ">$37.00 and <$39.00",
+      "probability": 0.23
+     },
+     {
+      "option_name": "\u2265$39.00 and \u2264$41.00",
+      "probability": 0.31000000000000005
+     },
+     {
+      "option_name": ">$41.00 and <$43.00",
+      "probability": 0.22
+     },
+     {
+      "option_name": "\u2265$43.00",
+      "probability": 0.19
+     }
+    ]
+   },
+   "question_id": 47076,
+   "reasoning": "**(a) Time left:** Micron reports Q1 FY2027 results on December 17, 2026, after the close. That is about 12 days from today, so the outcome will be known then.\n\n**(b) Status quo outcome:** Management guided GAAP diluted EPS of $37.84 \u00b1 $1.00. That range sits almost entirely in the \"$37.00\u2013$39.00\" bucket. Consensus (likely non-GAAP) is about $38.2, essentially on guidance.\n\n**(c) Unexpected outcome scenario:** A sudden drop in DRAM or NAND pricing, or larger-than-expected startup and inventory costs, pushes gross margin below the guided ~86% floor. GAAP EPS then lands below $37. TrendForce does expect NAND contract prices to fall 0\u20135% in Q1 2027. Alternatively, a one-off GAAP charge (patent license or restructuring) widens the GAAP/non-GAAP gap.\n\n**Rationale:**\n- **Micron has beaten its own guidance by large margins during this memory upcycle.**\n  - In Q3 FY26, guidance was $19.15 non-GAAP and the actual was $25.11, about +31%.\n  - In Q4 FY26, actual non-GAAP EPS of $33.42 cleared the top of the $30\u2013$32 range, about +8% versus the midpoint.\n- **Management sounds very bullish.** It expects much tighter supply in FY27\u201328, sequential revenue growth every quarter, and calls Q1 the gross-margin floor. Guidance in this environment has looked conservative.\n- **Applying past beats to the $37.84 GAAP guide:**\n  - An +8% beat gives about $40.9.\n  - A +3% beat gives about $39.\n  - A Q3-style beat gives over $45.\n- **Offsetting factors:**\n  - NAND price softness.\n  - About $1B of extra Q1 costs, though these are already in guidance.\n  - Consensus sitting at guidance, which suggests the Street does not expect a huge beat.\n- **Overall:** I put the median around $40\u201340.5, with a fat right tail and a modest chance of landing inside the original guidance range or below it.\n\nOption_A: 0.05\nOption_B: 0.23\nOption_C: 0.31\nOption_D: 0.22\nOption_E: 0.19",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Micron Q1 FY2027 GAAP diluted EPS**\n\n**Current state (as of 2026-12-05)**\n- Micron's Q4 FY2026 results were released September 30, 2026. Revenue was $54.23B, and GAAP diluted EPS was $32.87 (Reported Sep 30, 2026, 4:02pm ET \u00b7 SEC source). Non-GAAP EPS was $33.42 (Non-GAAP diluted earnings per share in fiscal Q4 was $33.42, up 33% sequentially.).\n- Q1 FY2027 guidance (issued September 30) was revenue of $61.5B \u00b1$1.5B, a gross margin of about 86.25%, and GAAP EPS of $37.84 \u00b1$1.00. Non-GAAP EPS guidance was $38.15 \u00b1$1.00 (Adjusted EPS: $38.15, plus or minus $1.00. GAAP EPS: $37.84, plus or minus $1.00.). Since the question resolves on GAAP EPS, the relevant anchor is $37.84 \u00b1$1.00, which implies a range of about $36.84\u2013$38.84.\n- The gross margin and cost picture: Fiscal Q1 gross margin will be affected by roughly $1 billion of higher costs, including incentive compensation absorbed into fiscal Q4 inventories, startup expenses and other costs. Management also guided a tax rate of around 15.5% for Q1 and the full fiscal 2027 year.\n- Management commentary was bullish. The CEO said memory and storage supply-demand conditions to be much tighter in fiscal 2027 and 2028 than they were in 2026. Gross margin is framed as the low point of the year (We anticipate fiscal Q1 to be the floor for gross margins in fiscal 2027.).\n- Consensus figures vary by source. One cites EPS $35.00 and revenue $56.53B, below the guidance midpoint. Others cite a consensus of $35.36 to $35.40 for non-GAAP EPS (Adjusted EPS guidance of $38.15, plus or minus $1.00, also topped the consensus of $35.40.). I did not find a GAAP-specific consensus.\n\n**Scheduled before the question closes**\n- The Q1 FY2027 report date is not confirmed. One source lists Dec 23, 2026 (tentative). Another says it is expected in mid-to-late December 2026 and that Micron has not yet announced its fiscal Q1 2027 date. I could not find an official company announcement, so the date is unverified.\n- Q1 FY27 ends in early December. Management has said sequential revenue growth in every quarter of fiscal 2027.\n\n**Track record and base rate**\n- Micron has beaten EPS consensus for a sustained stretch. The Q4 FY26 print was the eighth consecutive quarter in which Micron has beaten EPS expectations.\n- Relative to its own guidance, the Q4 print cleared the top of the range. The guided non-GAAP range was $30\u2013$32 (Q4 2026 | 2 | $4.86 | $32.09 | $18.48 | 30.000 - 32.000), and the actual non-GAAP EPS was $33.42. Management said fiscal Q4 revenue, gross margin, and EPS all exceeding the high end of our guidance. This is one quarter of evidence, and sources disagree on the Q4 guidance range, so treat it cautiously.\n- Non-GAAP and GAAP differ by a modest amount. In Q4 the gap was about $0.55 per share ($33.42 vs. $32.87). For Q1 guidance the gap is about $0.31 ($38.15 vs. $37.84). Items such as stock-based compensation and patent license charges drive the difference.\n- Comparability caveat: one analysis notes a 14-week quarter caveat for Q4 FY2026. I did not verify how this affects Q1 comparability.\n\n**How the question resolves if nothing changes**\n- If Micron releases Q1 FY27 results in December as expected, the first reported GAAP diluted EPS figure in that release would be the resolving number. Current guidance points to about $37.84, with a \u00b1$1.00 range. The company's recent pattern has been to report at or above the high end of guidance, but that pattern rests on a short history and the $37.84 figure is guidance, not a result.\n- Revisions to the number after the initial release do not count. The date risk is real: if the release slips past the window or into a different period, resolution could change.\n\n**Gaps I could not fill**\n- No official confirmed release date.\n- No GAAP-specific consensus for Q1.\n- No longer-run base rate beyond the recent streak of beats.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Scheduling (new since the first rundown):** Micron's own announcement, reported on November 19, sets the fiscal Q1 2027 release for Thursday, December 17, 2026, after the close. Micron Technology announced it will report its fiscal first quarter results for 2027 on December 17, 2026. The December 23 date in the first rundown is a MarketBeat estimate. I could not open investors.micron.com directly, so this rests on secondary reports of the release.\n\n**Base rate:** Sources disagree on the beat streak. One reports non-GAAP EPS of $25.11 beat the $20.28 consensus, which made seven consecutive EPS beats. Another says Micron has beaten estimates 9 quarters in a row. A third claims that in all ten reports Micron beat on both EPS and revenue. Against guidance, the margins are large. Q3 FY26 non-GAAP guidance was $19.15 \u00b1$0.40 (non-GAAP EPS of $19.15 plus or minus $0.40), and actual EPS was $25.11. Q4 guidance was $31.00 and the actual was $33.42. I found no data reaching back before about 2024, so the true long-run base rate is unknown.\n\n**Primary-source value:** The first rundown's $37.84 GAAP guidance and $38.15 non-GAAP guidance are consistent with what I found for non-GAAP (non-GAAP EPS of $38.15 \u00b1 $1.00 and a gross margin near 86.25%). I could not verify the GAAP figure first-hand. The company has not yet published a result, so there is no primary value to report.\n\n**Strongest evidence against a beat above $37.84:**\n- Consensus sits almost on guidance. One source puts it at $38.2162, and another at $38.26, so a typical beat may be small. These figures are probably non-GAAP, and I found no GAAP consensus.\n- TrendForce expects NAND contract prices to start falling in Q1 2027, with a first-quarter drop of 0% to 5%. NAND is a meaningful share of Micron's business, so this is a real headwind.\n- The first rundown notes about $1 billion of extra Q1 costs, which pressures margins.\n- Shares have often fallen after beats. One source reports the average one-week move after earnings is -3.68%. This concerns the stock, not EPS.\n\n**Already decided?** No. The release has not occurred and falls inside the window.\n\n**Could not find:** a primary-source confirmation of the date, a GAAP-specific consensus, a verified GAAP guidance figure, and a reliable multi-year beat history. The beat-streak length also differs across sources.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-05T03:07:13.170766+00:00",
+ "scheduled_resolution_time": "2026-12-18T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What will the first reported earnings per share after November 2026 be for Micron?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46818"
+}
