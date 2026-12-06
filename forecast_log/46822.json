@@ -1,0 +1,198 @@
+{
+ "accessed_at": "2026-12-06T12:02:08.085500+00:00",
+ "close_time": "2026-12-06T15:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.155597,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001066,
+   "in": 3160,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.009374,
+   "in": 1802,
+   "out": 577,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.020022,
+   "in": 5326,
+   "out": 937,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.002421,
+   "in": 18846,
+   "out": 1073,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012973,
+   "in": 17485,
+   "out": 2449,
+   "searches": 1,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024703,
+   "in": 27527,
+   "out": 3900,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.084256,
+   "in": 7989,
+   "out": 2615,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000782,
+   "in": 2228,
+   "out": 1118,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-06T15:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-06T12:03:16.469433+00:00",
+ "num_forecasters": 43,
+ "open_time": "2026-12-06T12:00:00+00:00",
+ "post_id": 46822,
+ "prediction": 0.1654120047758788,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47080,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.24,
+   "question_id": 47080,
+   "reasoning": "(a) About 23 days remain until the outcome is known (Dec 6 to Dec 29/30).\n\n(b) If nothing changed, INSA would keep AfD at 28% and the median of the latest 5 polls would be 28.0%. That resolves No.\n\n(c) No scenario: AfD stays at 28% or drifts to 27\u201328% in INSA through December. The holiday period is quiet and there is mean reversion toward the other pollsters (average about 27.2%). The median of the five latest polls stays at 28.\n\n(d) Yes scenario: AfD edges up to 29% in INSA, perhaps helped by the aftermath of the September state elections or by government troubles. At least three of the final five polls in mid-to-late December then show 29 or more. INSA's values have been 28\u201330 since September, so this is plausible.\n\nINSA has shown AfD at 28 for at least four consecutive polls, which points to a plateau. The question needs a sustained one-point rise within about three weeks, so that three of the last five polls are at 29 or higher. INSA moves in 0.5-point increments at times, and wahlrecht.de shows decimals, so something like 28.5 would not be enough. The question was likely built around a threshold near the current value, which keeps the odds close to even but tilted toward the status quo. I put the chance of a rise to a 29 median at about 25%.\n\nProbability: 24%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.15,
+   "question_id": 47080,
+   "reasoning": "(a) About 23 days remain until December 29, 2026, when the outcome is determined.\n\n(b) The status quo outcome is No. The latest three INSA releases show AfD at 28%, so the median of the last five is 28.0%.\n\n(c) No scenario: INSA keeps AfD at 28%, or moves it between 27% and 28% through December. The usual holiday-season stability and the downward drift from the autumn peak of 29\u201330% would support this. The median of the last five polls stays at 28.\n\n(d) Yes scenario: AfD gains a point in INSA polls in mid-December, perhaps after the September state-election momentum or a government setback, and INSA reports 29% in at least three of the last five polls by December 29. This needs a sustained one-point rise within about two weeks. INSA publishes roughly twice a week, so the last five polls would cover about mid-to-late December, and the shift would have to happen early enough to fill three of those slots.\n\nA note on the data: the assistant's figures may be inconsistent. The 29.11, 01.12 and 05.12 releases are listed at 28, but that cadence is fast, and the two earlier polls are unverified. INSA numbers are often reported to one decimal on wahlrecht.de (for example 27.5 or 28.5). If so, the median could be 28.5, and a rise to 29.0 would be easier than the whole-point steps suggest. The assistant reports whole numbers, though, so I assume 28 is a rounded or actual value.\n\nThe recent trend is flat to down, from 30 in October to 28 now. Reaching 29 would take a modest reversal, which is plausible given INSA's noise of about \u00b11. A rise in three of five polls within three weeks has perhaps a 15\u201320% chance.\n\nProbability: 15%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.2,
+   "question_id": 47080,
+   "reasoning": "(a) About 23 days remain until the outcome is known (Dec 6 to Dec 29, 2026).\n\n(b) Status quo: INSA has AfD at 28% in its last four or five releases, so the median is 28.0%. That resolves No.\n\n(c) No scenario: AfD stays at 28% or drifts to 27\u201328% through December. The mid-to-late December polls are mostly 28, which gives a median of 28. Mean reversion toward the other pollsters (all-institute average about 27.2%) and the holiday news lull both support this.\n\n(d) Yes scenario: AfD edges up by one point, to 29% in INSA, on the back of the September state-election momentum, Merz's difficulties, and pollytix at 29. At least three of the five polls from roughly Dec 15\u201329 then show 29 or more. INSA reached 29\u201330 in October, so this is within its recent range.\n\nReasoning: INSA reports whole numbers or halves, so the median needs to reach 29.0. INSA has shown 28 for several weeks after 29\u201330 in October, which suggests a plateau or slight decline. A move from 28 to a stable 29 within three weeks is plausible but not the base case. Week-to-week noise is about \u00b11, and INSA sometimes publishes 28.5. A 28.5 reading would not be enough on its own, since three of the five would still need to be at 29 or higher. I put the chance of a sustained 29 by late December at roughly 20\u201325%.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.15,
+   "question_id": 47080,
+   "reasoning": "(a) **Time left:** About 23 days. Today is Dec 6, 2026, and resolution uses the INSA polls published before Dec 30, 2026.\n\n(b) **Status quo:** No. The last four INSA releases (Nov 24, Nov 29, Dec 1, Dec 5) all show AfD at 28%, so the current median is 28.0%, one point below the threshold.\n\n(c) **No scenario:** INSA keeps AfD at 28% (or 27\u201328.5%) through December. Over the holidays the political news is quiet and INSA publishes less often. At most one or two releases tick up to 29, so the median of the five latest polls stays at 28.\n\n(d) **Yes scenario:** A news shock gives AfD a lift in mid-to-late December, for example coalition infighting, a budget fight, or a migration-related incident. At least three of the last five INSA releases before Dec 30 show AfD at 29% or higher, putting the median at 29.\n\n**Rationale:**\n- **Window:** INSA publishes about twice a week, so the deciding five polls will be from roughly Dec 12\u201329. The current 28s will mostly drop out, but the status quo is a firm 28 plateau.\n- **Recent trend:** INSA drifted down from 30% in early October to 29% in mid-October, then held at 28% from late November. That is a flat-to-slightly-negative trend, not upward momentum.\n- **Size of move needed:** Yes requires a sustained one-point rise covering three of five releases, not a single blip.\n- **Half-point readings:** INSA sometimes reports values like 28.5%, which would not count as 29.\n- **Other pollsters:** YouGov and pollytix show 29, so a 29 is plausible. But the all-pollster average is about 27.2%, and INSA already sits above the field.\n- **Holidays:** Political shifts are usually muted over Christmas.\n\nA sustained one-point move within three weeks happens, but not often.\n\nProbability: 15%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.15,
+   "question_id": 47080,
+   "reasoning": "**(a) Time left:** About 23 days, until the resolution check on December 29, 2026, covering polls published before December 30.\n\n**(b) Status quo:** INSA has had AfD at 28% in four straight releases (24.11, 29.11, 01.12, 05.12). The current median is 28.0%, below the 29.0% threshold, so the status quo outcome is **No**.\n\n**(c) No scenario:** INSA keeps showing AfD at 28% or 28.5%, or drifts to 27\u201327.5% toward the all-institute average of about 27%. Even one or two releases at 29% in late December would not lift the median. Thin holiday publishing could also keep some early-December 28s in the five-poll window, which would make Yes even harder.\n\n**(d) Yes scenario:** A new political shock, such as coalition turmoil or fallout from the autumn state-election \"disaster\" for Merz, pushes INSA back to its September\u2013October 29\u201330% plateau. At least three of the last five releases before December 30 would then need to be at 29% or higher.\n\n**Rationale:**\n- **The trend is flat or down.** INSA went from 30% in early October to a stable 28% from late November.\n- **Yes needs a sustained shift.** A 1-point rise has to appear in at least three of roughly five releases within about two weeks, not just a single noisy reading.\n- **Small steps make the move harder.** INSA sometimes reports half-points, so a move to 28.5% would still count as below 29.\n- **Mean reversion points down.** INSA already runs about 1 point above other institutes.\n- **Momentum in the field is mixed.** Pollytix at 29% and an uptick in Th\u00fcringen hint at some upward pressure, and INSA has reached 29\u201330% within the past three months, so Yes is not remote.\n- **The holiday period works against Yes.** Fewer releases mean more of the existing 28s likely stay in the window.\n\nWeighting the status quo heavily, I estimate roughly a 15% chance.\n\nProbability: 15%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.15,
+   "question_id": 47080,
+   "reasoning": "**(a) Time left:** About 23 days, from December 6 to December 29, 2026. The polls that count will mostly be published in the second half of December.\n\n**(b) Status quo:** INSA has had AfD at 28% in four straight releases (Nov 24, Nov 29, Dec 1, Dec 5). If that holds, the median is 28.0% and the question resolves **No**.\n\n**(c) No scenario:** AfD stays at 28% in INSA, or drifts to 27\u201328.5%, through December. The 29\u201330% plateau of September\u2013October continues to fade, and INSA moves somewhat toward the all-institute average of about 27%. At most one or two December releases tick to 29, so the median stays at 28 or lower.\n\n**(d) Yes scenario:** A news shock, such as coalition infighting, a budget fight or a migration-related event, pushes INSA's AfD figure back to 29% or higher by mid-December. It then stays there for at least three of the five final releases. pollytix at 29% and YouGov at 29% suggest some pollsters already see this level.\n\n**Rationale:**\n- **The window matters:** INSA publishes about twice a week. The five polls that count on December 29 will mostly come from roughly December 15\u201329. So the current 28s are not locked into the result.\n- **The trend works against Yes:**\n  - INSA moved from 30% in early October to 29% and then to a stable 28% since late November.\n  - INSA already sits above the field average, by about 1.3 points versus other institutes, so mean reversion argues against a rise.\n- **Yes needs a sustained move:** One stray 29 is not enough. INSA must reach 29 and hold it in at least three of five releases within about two weeks.\n- **Half-point readings don't help:** INSA sometimes reports values like 28.5%. That still falls short of the 29.0% threshold.\n- **Holiday timing:** If INSA publishes less over Christmas, the window could reach back to early-December releases at 28. That also favors No.\n\nA one-point move within a month is plausible for INSA. But a sustained move, against both the current trend and mean reversion, is the less likely outcome. I put it at roughly 15%.\n\nProbability: 15%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: INSA national AfD polls (question closes Dec 29, 2026)**\n\n**Current state**\n- The latest INSA national poll (published 05.12.2026, fieldwork 30.11\u201304.12, 1,199 respondents) has AfD at 28%, with CDU/CSU at 20%, SPD 15%, Gr\u00fcne 15%, Linke 10%, FDP 4%, and BSW 3% ([wahl.de](https://www.wahl.de/institute/insa)).\n- The 01.12.2026 INSA poll for BILD also had AfD at 28%, unchanged from the prior release. Its fieldwork was 27\u201330 November with 2,008 respondents ([DAWUM](https://dawum.de/Bundestag/INSA/2026-12-01/)).\n- The 29.11.2026 INSA poll had AfD at 28% ([Politmonitor](https://politmonitor.de/institut/insa)). DAWUM's comparison note indicates AfD was unchanged across these releases.\n- **Implied median:** If the five most recent INSA polls are the 05.12, 01.12, and 29.11 releases plus the two before them, three values are already 28. With three of five at 28, the median is 28 whatever the other two show. Median is therefore 28.0%, one point below the threshold. I could not verify the two earlier INSA values (around 17\u201321 November), so this holds only if the earlier releases are not needed to change the set; the three confirmed 28s are sufficient for the median calculation.\n- Cross-pollster context: the all-institute average on 05.12.2026 is 27.2%, with individual pollsters ranging from 26 (Allensbach) to 29 (YouGov) ([bundestagwahlumfrage.de](https://bundestagwahlumfrage.de/bundestag/sonntagsfrage/)).\n\n**Recent INSA trajectory (from Politmonitor's listing)**\n- Sep 20 and 26, 2026: 29%\n- Oct 3 and Oct 11: 30%\n- Oct 17: 29%\n- Late Nov to Dec 5: 28%\n- Earlier in 2026 (April): 26\u201327%\nSo INSA readings have been drifting down from a 29\u201330% plateau in early autumn to 28% now. I did not find the INSA values for every release in between, so the trend is partly inferred.\n\n**Scheduled before close**\n- No national federal election falls in the window. INSA publishes its federal Sonntagsfrage several times a week, mainly for BILD, so several new polls should appear before December 29. The five most recent polls on Dec 29 will likely come from roughly mid-to-late December. I did not find a published INSA release calendar for the holiday period, so the exact count is an estimate.\n- Regional INSA polls (Th\u00fcringen, Brandenburg, Sachsen) do not count for this question.\n\n**Base rate**\n- Based on the Politmonitor listing, INSA's federal AfD number has moved in 1-point steps over recent weeks, with 28\u201330% readings common since September. Readings of 29%+ were common in Sep\u2013Oct 2026, but there was a drop to 28 by late November. I did not find a longer historical dataset to quantify how often a 1-point move occurs within a month.\n\n**Resolution if nothing changed**\n- If INSA's federal AfD figures stay at 28% through late December, the median of the five most recent polls will be 28.0%, and the question resolves **No**.\n- To resolve **Yes**, at least three of the five latest INSA AfD values on wahlrecht.de must be 29% or higher (or the middle value must reach 29). That requires a rise of one point in several consecutive releases.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (partial):** I could not find a long INSA AfD history, so these counts are from scattered releases, not a full series. INSA's federal AfD figure hit 29% in June 2026 (INSA/BamS: AfD 29%, reported around 6 June) and 28.5% on INSA/BILD: AfD 28,5% in August. A 30% reading was a first for INSA: F\u00fcr beide Parteien sind dies innerhalb der Insa-Daten bisherige H\u00f6chst- beziehungsweise Tiefstwerte. The 3 October poll is the one I could confirm at 30. Frequency is the other input. INSA has published roughly 103 in 12 Monaten federal polls, about two a week, so the five latest polls on 29 December will likely be from roughly 15\u201329 December.\n\n**Primary source:** wahlrecht.de was not directly accessible to me. The wahl.de mirror lists 05.12.2026 Bild ... AfD 28 %; 01.12.2026 ... 28 %; 29.11.2026 ... 28 %; 24.11.2026 ... 28 %. Four consecutive 28s put the current median at 28 regardless of the fifth value. This is the first rundown's point, but I can see a fourth 28 (24 November) that it did not list.\n\n**Decisive observation:** The five polls that count on 29 December will almost all be published after today. The current 28s will probably drop out of the window, so the present median is not the forecast. The question is not yet decided.\n\n**Strongest evidence against the No-leaning view (i.e., for Yes):**\n- INSA showed 29\u201330 in June and again in early October, so a return to 29 is within its recent range.\n- Other pollsters are moving up: pollytix had Bundestagswahl pollytix 03.12.2026 AfD 29,0%.\n- The Th\u00fcringen state poll rose: gewinnen die AfD und das BSW jeweils 1 Prozentpunkt(e) hinzu. It does not count here, but it suggests momentum.\n\n**Evidence against Yes:**\n- Three of the five window polls must be at 29 or higher. Four straight 28s suggest a plateau.\n- INSA sits above the field. The wahl.de table shows AfD +1,3 over the last 12 months versus other institutes, and the all-institute average was about 27.2% on 5 December, so mean reversion pushes down.\n\n**Could not find:** a full INSA history for counting 1-point moves; the wahlrecht.de table itself; a holiday release calendar; any poll after 5 December.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 1,
+ "research_second": true,
+ "research_time": "2026-12-06T12:02:42.102581+00:00",
+ "scheduled_resolution_time": "2026-12-30T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46822"
+}
