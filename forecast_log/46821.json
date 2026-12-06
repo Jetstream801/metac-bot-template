@@ -1,0 +1,198 @@
+{
+ "accessed_at": "2026-12-06T09:14:58.524509+00:00",
+ "close_time": "2026-12-06T12:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.215654,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001068,
+   "in": 3901,
+   "out": 1356,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015866,
+   "in": 2138,
+   "out": 1159,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.028328,
+   "in": 6954,
+   "out": 1442,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.002603,
+   "in": 21136,
+   "out": 981,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025035,
+   "in": 35118,
+   "out": 3046,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024213,
+   "in": 25457,
+   "out": 3335,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.117364,
+   "in": 10431,
+   "out": 3782,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001177,
+   "in": 3011,
+   "out": 1751,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-06T12:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-06T09:16:08.463535+00:00",
+ "num_forecasters": 287,
+ "open_time": "2026-12-06T09:00:00+00:00",
+ "post_id": 46821,
+ "prediction": 0.43977053682587947,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47079,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.4,
+   "question_id": 47079,
+   "reasoning": "(a) The question resolves on 29 December 2026, 23 days from today (6 December). Any Council recommendation would need to come by about 22 December to leave time for a General Assembly vote.\n\n(b) If nothing changes, the Council makes no recommendation, so the Assembly does not appoint anyone. The question resolves No. Guterres's term would lapse, be extended, or be bridged by an interim arrangement, and each of these is a No.\n\n(c) A No scenario: the straw polls keep splitting, with Grynspan facing two P5 discouragements and Nusseibeh facing one. The Council fails to reach nine encourage votes with no vetoes, or only recommends someone on 29\u201331 December. The Assembly then extends Guterres's term or names an acting Secretary-General, and the question resolves No.\n\n(d) A Yes scenario: the 11 December and 18 December straw polls produce a candidate with at least nine encourage votes and no P5 discouragement. This could be Grynspan if one P5 member relents, or Nusseibeh if her single objection is dropped. The Council holds a formal vote and recommends the candidate by about 18\u201322 December. The Assembly then adopts an appointment resolution within days, as it did in 1981 (recommendation on 11 December, appointment on 15 December). The US ambassador said all 15 members want a resolution this year, which supports this path.\n\n**Weighing the evidence.** The late-December precedents (1971, 1976 and 1981) show that late breakthroughs happen. Grynspan has led for ten polls, and the number of P5 objections to her may have fallen. P5 members usually come around once the deadline is real, and the end of Guterres's term is a strong forcing event. Against that, ten polls have produced no consensus. The reports conflict on how many P5 members object to Grynspan, and there is talk of interim arrangements. The window is also tight, and a deal on 23\u201328 December could still work only if the Assembly moves quickly. I estimate about a 45% chance of a Council recommendation by 22 December, and about 90% that the Assembly then acts before the 29th. Giving the status quo extra weight, I put the probability a bit lower.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.4,
+   "question_id": 47079,
+   "reasoning": "(a) The outcome is known by 29 December 2026, which is 23 days from today (6 December). The practical window is shorter. The Council would need to recommend someone by about 22 December for the Assembly to vote in time.\n\n(b) Status quo: no Council recommendation is made by 29 December. The Council stays deadlocked, and Guterres's term is extended or an acting arrangement is made, or the question simply lapses. All of these resolve No.\n\n(c) No scenario: the P5 vetoes keep blocking Grynspan, Nusseibeh and Grossi. The straw polls continue each Friday (11, 18 and 25 December) without any candidate reaching nine encourage votes and zero P5 discourages. Alternatively, the Council recommends someone only on 28\u201331 December, after the cutoff. The Assembly or Council then turns to an interim or acting arrangement. A late recommendation could also be followed by an Assembly vote on 30 or 31 December, which would still resolve No.\n\n(d) Yes scenario: Grynspan's P5 opposition falls from two members to none, or Nusseibeh's single objection is dropped. A straw poll then shows a candidate with at least nine encourage votes and no vetoes. The Council holds a formal vote and recommends that person by about 18\u201322 December. The Assembly adopts the appointment resolution within a few days, as in 1981 (Council recommendation on 11 December, Assembly appointment on 15 December).\n\nWeighing these: the US ambassador says all 15 members want a resolution this year, and there is strong pressure from the 31 December term end. Late-year precedent exists, with 1971, 1976 and 1981 all concluding in December. Grynspan has 11 encourage votes, so she is close in raw numbers. Against that, ten polls have not produced a consensus, P5 discouragement persists, and the next poll is delayed to 11 December. A formal vote and a quick Assembly action are still needed, and there is a real chance the Assembly acts only on 30 or 31 December. Given the strong pressure to finish, I put the chance of a Council recommendation and Assembly appointment by 29 December at somewhat below even, but not far below.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.42,
+   "question_id": 47079,
+   "reasoning": "**(a) Time left:** The question closes on 29 December, so there are 23 days. The 11th straw poll is set for 11 December. A Council recommendation would have to come by about 22\u201324 December for the General Assembly to act in time.\n\n**(b) Status quo:** There is no formal Council recommendation and no General Assembly appointment by 29 December. Guterres's term would lapse or be extended, or an interim arrangement would be made. All of these resolve No.\n\n**(c) No scenario:** The P5 stay split. Grynspan or Nusseibeh keeps drawing at least one P5 \"discourage,\" and colored ballots never clear a candidate. Bargaining drags past Christmas. The Council either recommends too late for a General Assembly vote by 29 December (for example, an appointment on 30\u201331 December) or gives up and extends Guterres or names an acting Secretary-General. All of these resolve No.\n\n**(d) Yes scenario:** The 11 December poll, or a follow-up, shows a candidate with at least nine encourage votes. Grynspan, who reached 11 encourage with only one P5 objection, is the likeliest. A colored ballot then shows no veto, and the Council adopts a recommendation by acclamation around 14\u201320 December. The General Assembly appoints within days, as it did in 1981 when it acted shortly after the Council's mid-December breakthrough.\n\n**Weighing the evidence:**\n- **For Yes:** The deadline pressure is intense. The P5 objections to Grynspan fell from three to one between the ninth and tenth polls, so the trend is toward convergence. The postponement to 11 December may mean negotiations are close to a deal.\n- **For No:** Ten polls have not produced a cleared candidate. The remaining objector could hold out. The window is tight, and an appointment on 30\u201331 December would not count. The Council is also prone to slipping deadlines, and caretaker or extension options are openly discussed.\n\nThe status quo favors No. The convergence trend and the hard year-end deadline keep Yes close to even.\n\nProbability: 42%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.47,
+   "question_id": 47079,
+   "reasoning": "**(a) Time left:** About 23 days, until December 29, 2026. In practice, a Security Council recommendation is needed by roughly December 22\u201324 to leave time for an Assembly vote.\n\n**(b) Status quo outcome:** No. No candidate has met the threshold of at least nine \"encourage\" votes and no permanent-member veto. There is no Council recommendation, so there can be no Assembly appointment.\n\n**(c) No scenario:** The straw polls on December 11 and 18 keep showing permanent-member discouragements. Grynspan is blocked by one or two permanent members, and Nusseibeh by objections over Sudan. The Council then falls back on extending Guterres's term or naming an acting or interim Secretary-General, such as Amina Mohammed. Alternatively, a recommendation comes too late and the Assembly votes on December 30\u201331.\n\n**(d) Yes scenario:** Year-end pressure works. A permanent member drops its objection, most likely to Grynspan, around the December 11 or 18 poll. The Council adopts a formal recommendation within days, and the Assembly appoints the candidate by acclamation around December 15\u201323. This would mirror 1981 (recommended December 11, appointed December 15) and 1996 (Annan, mid-December).\n\n**Rationale:**\n- **Status quo points to No.** No candidate is currently eligible, and ten polls have not produced a consensus. Reports conflict on whether one or two permanent members still oppose Grynspan.\n- **History points to Yes.** Late-year Council deadlocks over this post have usually broken before the term expired: 1971, 1976, 1981 and 1996. The one exception is 1950, the Lie extension, which happened under intense Cold War conditions.\n- **Momentum and pressure.**\n  - Grynspan's support is strong (11\u20134) and has been trending upward.\n  - Weekly Friday polls are planned for December.\n  - The US ambassador says all 15 members want this resolved this year.\n- **What holds the estimate down.**\n  - Today's geopolitical divisions are severe.\n  - Interim arrangements are already being openly discussed.\n  - The Assembly vote must happen before December 29, which leaves only about two realistic poll opportunities.\n\nBalancing the strong historical base rate for December resolutions against the current lack of any eligible candidate, I land near even, slightly below.\n\nProbability: 47%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.45,
+   "question_id": 47079,
+   "reasoning": "**(a) Time left:** About 23 days, from 6 December to 29 December 2026. The outcome will be known once the deadline passes, or earlier if the General Assembly acts.\n\n**(b) Status quo:** No Security Council recommendation exists. After ten straw polls, no candidate has nine \"encourage\" votes with no P5 discouragement. If nothing changes, the question resolves No: Guterres's term lapses or is extended, or an acting arrangement is made.\n\n**(c) No scenario:** The polls on 11 and 18 December keep showing at least one P5 member discouraging each front-runner. Grynspan stays blocked by one or two permanent members, and Nusseibeh by a member objecting over Sudan. The Council runs out of time before the holidays. The Assembly then extends Guterres briefly or designates Amina Mohammed as acting Secretary-General. A variant also resolves No: the Council recommends someone only around 23\u201328 December, and the Assembly appoints on 30 or 31 December.\n\n**(d) Yes scenario:** Year-end pressure works as it did in 1971, 1981 and 1996. One P5 holdout switches to \"no opinion\" on Grynspan, or a compromise candidate emerges. The Council adopts a recommendation on about 15\u201322 December, and the Assembly appoints by acclamation within 1\u20134 days, before the 29th.\n\n**Rationale:**\n- **Precedent favours a late breakthrough.** Late-year deadlocks have usually been resolved before 31 December:\n  - 1971: Waldheim was recommended on 21 December and appointed the next day.\n  - 1981: P\u00e9rez de Cu\u00e9llar was recommended on 11 December and appointed on 15 December, after weeks of vetoes.\n  - 1996: Annan was appointed in mid-December after the US vetoed Boutros-Ghali.\n  - 1950: the Assembly extended Trygve Lie's term instead. This is the only clean failure.\n- **Every member says it wants a result.** The US ambassador says all 15 members want a resolution this year. Liberia plans weekly Friday polls, which gives roughly two or three more chances.\n- **Grynspan is close but not there.** Her 11-4 tally is near the threshold, and the number of P5 discouragements is falling (three in the ninth poll, one or two in the tenth).\n- **Current geopolitics argue for caution.** P5 polarization is high, and ten polls without convergence is long by historical standards. The postponement of the 11th poll suggests difficulty rather than a deal being finalized.\n- **The calendar is tight.** The 29 December cutoff removes 30\u201331 December appointments, and late-December holidays compress the window further.\n- **Status quo weight.** Giving the status quo extra weight pulls me somewhat below the historical rate of roughly 75% success.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.47,
+   "question_id": 47079,
+   "reasoning": "(a) **Time left:** About 23 days, from 6 December to the 29 December 2026 deadline. Realistically the answer depends on Council straw polls on 11 and 18 December, and possibly a few days after. A recommendation later than about 22\u201324 December leaves little room for a General Assembly vote before the 29th.\n\n(b) **Status quo:** No candidate has reached nine \"encourage\" votes without a P5 objection after ten polls. No recommendation exists. If nothing changes, the question resolves No, through an extension, an acting Secretary-General (for example Amina Mohammed) or a lapse.\n\n(c) **No scenario:** P5 objections persist through the 11 and 18 December polls.\n- Grynspan still faces one or two permanent-member discouragements, possibly from China or Russia.\n- Nusseibeh is blocked over the UAE's role in Sudan.\n- The holidays intervene, and the Council agrees to a short extension of Guterres or an interim arrangement, as in 1950.\n- Alternatively, a recommendation comes on about 28\u201330 December and the Assembly vote slips past the 29th.\n\n(d) **Yes scenario:** A coloured-ballot poll on 11 or 18 December shows Grynspan, or a compromise candidate, with no P5 discouragement.\n- The objecting permanent member abstains or trades its objection for concessions.\n- The Council formally recommends her within days.\n- The Assembly appoints her by acclamation within one to four days, as in 1981 (recommended 11 December, appointed 15 December) and 1996 (Annan recommended 13 December, appointed 17 December).\n\n**Rationale:** The status quo is deadlock, which argues for No. But December deadlines have historically forced breakthroughs:\n- In 1971, 1981 and 1996, deadlock broke in mid-to-late December, with prompt Assembly action.\n- Only 1950 ended in an extension instead.\n\nSeveral factors also favour a deal:\n- Grynspan's support improved, from 11 encourage votes and fewer P5 discouragements.\n- Polls are planned weekly.\n- The US ambassador says all 15 members want this resolved this year.\n\nAgainst this:\n- At least one, and probably two, P5 discouragements remain.\n- The 11th poll has already been postponed.\n- The question's 29 December cutoff removes the last two days of the year.\n- Interim options are openly discussed.\n\nWeighing the strong late-December precedent against the current hard objections and the tight timeline, I put this near even, shaded slightly below.\n\nProbability: 47%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: UN Secretary-General successor, as of 6 December 2026**\n\n**Current state**\n- Guterres's term ends 31 December 2026. The selection is still unresolved. After ten informal Security Council straw polls, the UN enters December without a chosen successor.\n- The Council has held ten straw polls since 30 July. Results are secret and not officially released, though leaks are reported. The Security Council held ten straw polls between July 30 and November 30, 2026.\n- Latest leaked standings: Rebeca Grynspan (Costa Rica) has led most polls. In the tenth poll (30 November), she had 11 encourage, 4 discourage and 0 no-opinion. Lana Nusseibeh (UAE) had 7 encourage, 6 discourage, and 2 no opinion in the ninth poll. Her standing improved in the tenth. Rafael Grossi had 8 encourage and 6 discourage in the ninth. Carolyn Rodrigues Birkett had 6/6/3 in the ninth, per the Security Council Report table. Note the reporting conflict: one outlet says Nusseibeh emerged as the sole candidate with only one veto-power objection, narrowing the contest to two hopefuls, but Security Council Report's tenth-poll coverage still shows several candidates in play, so I could not confirm that narrowing.\n- Veto dynamics are the binding constraint. A straw poll must show at least nine \"encourage\" votes and no vetoes before the council holds a formal vote to recommend a candidate to the General Assembly. The number of P5 members discouraging Grynspan declined from three in the ninth straw poll to one in the tenth. I did not find a report of any candidate yet meeting the threshold.\n- Candidate changes: Mar\u00eda Fernanda Espinosa withdrew on 1 December, per one source. T\u00fcrkiye nominated Feridun Hadi Sinirlio\u011flu on 30 October.\n\n**Scheduled before the deadline**\n- The 11th straw poll was originally expected on 4 December. Per Security Council Report, it was postponed until Friday, 11 December. Elected members have discussed holding it sooner. I found no confirmed date for a 12th poll.\n- The UN's own selection page lists the General Assembly appointment as a December 2026 step, with no specific date.\n- The question closes 29 December. Any appointment on 30\u201331 December would resolve No.\n\n**Base rates and precedent**\n- The Charter says the Assembly appoints \"upon the recommendation of the Security Council.\" The Council can hold further straw polls before year-end, but there is no formal deadline in the Charter.\n- Past cycles: in 2006, the Council conducted straw polls between 24 July and 2 October. In 2016, the process concluded in October. From memory (not verified in these sources), the Council recommended Guterres on 6 October and the Assembly appointed him on 13 October, about a week later. Ban Ki-moon's 2006 appointment was also mid-October.\n- Late-year deadlock precedent: In December 1981 the Security Council was deadlocked over the succession to Kurt Waldheim. It broke the deadlock, producing the appointment of Javier P\u00e9rez de Cu\u00e9llar. From memory, that appointment came in mid-December 1981, so a late breakthrough has happened before. This is the only close precedent I found.\n- Expert commentary on the current deadlock notes that there is no directly applicable precedent, and options discussed include extending Guterres's term and appointing an interim, caretaker, or acting Secretary-General. Both would resolve No under the question's criteria.\n- Timing gap: once the Council recommends a name, the Assembly typically acts within days to a week or so. A recommendation after roughly 20 December would leave little margin before 29 December. This is based on the 2016 pattern from memory, not a source I retrieved.\n\n**If nothing changes**\nUnder the status quo (no Council recommendation by the deadline), the question resolves No. Guterres's term would lapse or be extended, or an acting/interim arrangement would be made. Each of these resolves No. Only a Council recommendation followed by a General Assembly resolution appointing someone else before 29 December produces Yes.\n\n**What I could not find**\n- A confirmed date for the 11th straw poll beyond the 11 December postponement, or for any formal Council vote.\n- Any official (non-leaked) tally, or any statement from a P5 member on its position.\n- Official General Assembly scheduling for an appointment vote.\n- Verified dates for the 2006 and 2016 General Assembly appointments and the 1981 appointment. Those figures are from memory, not from retrieved sources.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- Late-year timing has precedent. The Council recommended Waldheim on 21 December 1971 and reappointed him on 7 December 1976. In 1981 it recommended P\u00e9rez de Cu\u00e9llar on 11 December ([SCR](https://www.securitycouncilreport.org/research-reports/lookup-c-glkwlemtisg-b-1426023.php)), and the Assembly appointed him on 15 December ([UN](https://www.un.org/sg/en/content/selection-and-appointment-of-javier-perez-de-cuellar)). The 1996 selection also ended in December with Annan ([Archynewsy](https://www.archynewsy.com/un-security-council-deadlocked-on-secretary-general-as-grynspan-nusseibeh-lead-contenders/)).\n- The 1981 gap was four days from recommendation to appointment, so a Council recommendation by about 22 December would still allow a vote before 29 December.\n- The non-Yes precedent is 1950, when the Assembly extended Trygve Lie's term instead ([Politis](https://en.politis.com.cy/news/world/1072429/un-faces-leadership-vacuum-as-secretary-general-race-stalls)). That outcome would resolve No.\n- 2016 ran six straw polls from 21 July to 5 October ([Wikipedia](https://en.wikipedia.org/wiki/2016_United_Nations_Secretary-General_selection)). The 2026 process has run ten polls since 30 July.\n\n**Primary source and latest status**\n- The Council's 6 December preview says the 11th poll, expected 4 December, was postponed to 11 December. It describes this as what \"seems\" to have happened, so it is reported rather than confirmed ([SCR What's in Blue](https://www.securitycouncilreport.org/whatsinblue/2026/12/closed-consultations-on-the-selection-process-of-the-next-un-secretary-general.php)). The same source says Liberia plans straw polls every Friday in December.\n- Xinhua reports Grynspan at 11 encourage and 4 discourage on 30 November, with two permanent members discouraging her ([Xinhua](https://english.news.cn/20261201/59580f75edfe45d3aa36c844f8149a44/c.html)). The first rundown's claim that P5 discouragement fell to one is therefore contested. I could not retrieve the UN selection page itself.\n\n**Strongest evidence against Yes**\n- Grynspan still has at least two P5 discouragements, so she does not meet the nine-encourage, no-veto threshold ([Xinhua](https://english.news.cn/20261201/59580f75edfe45d3aa36c844f8149a44/c.html)).\n- Nusseibeh's position is reported as roughly one P5 objection, with the UAE facing accusations over Sudan ([Particle](https://particle.news/story/un-secretarygeneral-race-remains-deadlocked-after-tenth-straw-poll)).\n- Diplomats have raised interim arrangements, and Amina Mohammed could act ([Memesita](https://www.memesita.com/u-n-stalls-on-new-secretary-general-as-straw-polls-show-split/)). Those would resolve No.\n- Against this, the US ambassador said all 15 members prefer a resolution this year ([Daily Excelsior](https://www.dailyexcelsior.com/un-still-hasnt-agreed-on-next-secretary-general-as-dec-31-deadline-nears)).\n\n**Already decided?** Nothing I found shows the outcome is settled. No recommendation exists, and the ten-poll record shows no candidate near the threshold.\n\n**Could not find**\n- Official (non-leaked) tallies or any P5 statement.\n- A confirmed date for the 11th poll or any formal Council vote.\n- Official Assembly scheduling.\n- Verified Assembly appointment dates for 1971 and 1996.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-06T09:15:30.535590+00:00",
+ "scheduled_resolution_time": "2026-12-29T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the UN General Assembly appoint a successor to Ant\u00f3nio Guterres before December 29, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46821"
+}
