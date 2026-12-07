@@ -1,0 +1,389 @@
+{
+ "accessed_at": "2026-12-07T18:12:07.507763+00:00",
+ "close_time": "2026-12-07T21:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.258967,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000958,
+   "in": 3685,
+   "out": 1179,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01017,
+   "in": 2340,
+   "out": 549,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02485,
+   "in": 6330,
+   "out": 1219,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.005573,
+   "in": 30142,
+   "out": 5115,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025813,
+   "in": 37274,
+   "out": 4172,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024606,
+   "in": 27650,
+   "out": 3681,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.16616,
+   "in": 15825,
+   "out": 5143,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000837,
+   "in": 2352,
+   "out": 1203,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-07T21:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-07T18:13:24.582903+00:00",
+ "num_forecasters": 240,
+ "open_time": "2026-12-07T18:00:00+00:00",
+ "post_id": 46824,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Two or fewer",
+    "probability": 0.07857142857142858
+   },
+   {
+    "option_name": "Three or Four",
+    "probability": 0.3028571428571429
+   },
+   {
+    "option_name": "Five or Six",
+    "probability": 0.3957142857142857
+   },
+   {
+    "option_name": "Seven or more",
+    "probability": 0.22285714285714286
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47082,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Two or fewer",
+      "probability": 0.07
+     },
+     {
+      "option_name": "Three or Four",
+      "probability": 0.28
+     },
+     {
+      "option_name": "Five or Six",
+      "probability": 0.41999999999999993
+     },
+     {
+      "option_name": "Seven or more",
+      "probability": 0.23
+     }
+    ]
+   },
+   "question_id": 47082,
+   "reasoning": "(a) The window closes on December 31, 2026, so the outcome is known in about 24 days. Wikipedia listings could still be edited after that.\n\n(b) The status quo is the recent cadence of about 0.30\u20130.36 launches per day. Over 16 days that gives roughly 5\u20136 launches, with a mean near 5.3. That points to \"Five or Six.\"\n\nSome data points on the cadence:\n- Wikipedia counts 130 Falcon launches by December 5, 2026.\n- That is 7 launches in the 23 days from Nov 12 to Dec 5, or about 0.30 per day.\n- Dec 16\u201331 holds 16 days, so the expected count is about 4.9\u20135.8.\n- Late December often has a slight slowdown around the holidays. Still, SpaceX launched several times in late December in past years.\n- Some late-December Starlink flights could slip past the end of the month.\n\n(c) An unexpected outcome would be a Falcon 9 anomaly that grounds the fleet. A prolonged weather or range disruption could do the same, and either would push the count to two or fewer. In the other direction, SpaceX could catch up on a backlog of Starlink, Amazon Leo, Globalstar and SDA missions before year-end. That would produce seven or more launches.\n\nDistribution: the mean is about 5.3 with a standard deviation of about 1.8, since launch counts are somewhat underdispersed relative to Poisson.\n- P(\u22642) is about 7%.\n- P(3\u20134) is about 28%.\n- P(5\u20136) is about 42%.\n- P(\u22657) is about 23%.\n\nOption_A: 0.07\nOption_B: 0.28\nOption_C: 0.42\nOption_D: 0.23",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Two or fewer",
+      "probability": 0.04
+     },
+     {
+      "option_name": "Three or Four",
+      "probability": 0.18
+     },
+     {
+      "option_name": "Five or Six",
+      "probability": 0.43999999999999995
+     },
+     {
+      "option_name": "Seven or more",
+      "probability": 0.34
+     }
+    ]
+   },
+   "question_id": 47082,
+   "reasoning": "(a) The window runs December 16\u201331, 2026, so the outcome is fully known about 24 days from now (Dec 7 to Dec 31).\n\n(b) If the current cadence holds, the status quo is about 5\u20137 Falcon launches in the 16-day window.\n\nThe research figures give 123 launches by Nov 12, which is about 11\u201312 per month. That is a lower rate than 2025, when SpaceX flew about 165 Falcon launches. At roughly 12 per month, a 16-day window would hold about 6.3 launches. Launches are not Poisson-distributed, because pad turnaround limits the cadence, so the spread is narrower. Holiday slowdowns in late December also matter. In past years, Dec 16\u201331 saw:\n- 2023: about 5\u20136 launches.\n- 2024: about 6\u20137.\n- 2025: probably 6\u20138.\n\nAt 11\u201312 per month the expected count is about 6, and the probabilities are roughly:\n- 7 or more: about 35%.\n- 5 or 6: about 45%.\n- 3 or 4: about 17%.\n- 2 or fewer: about 3%.\n\nThe Starship Flight 16 mention is irrelevant here. A Falcon failure or grounding is a small tail risk that would push the count down.\n\n(c) An unexpected outcome would be a Falcon 9 anomaly that grounds the fleet for part of the window, which would give 2 or fewer. Alternatively, a burst of Starlink launches before year-end, with a rush to hit annual targets, could push the count to 8 or more.\n\nOption_A: 0.04\nOption_B: 0.18\nOption_C: 0.44\nOption_D: 0.34",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Two or fewer",
+      "probability": 0.05
+     },
+     {
+      "option_name": "Three or Four",
+      "probability": 0.28
+     },
+     {
+      "option_name": "Five or Six",
+      "probability": 0.43999999999999995
+     },
+     {
+      "option_name": "Seven or more",
+      "probability": 0.23
+     }
+    ]
+   },
+   "question_id": 47082,
+   "reasoning": "(a) The outcome is known at the end of December 31, 2026, so about 24 days from now (Dec 7). Wikipedia's list may be edited slightly after that.\n\n(b) If nothing changed, the current cadence would continue. The research gives 130 Falcon launches by Dec 5, 2026. The recent pace is about 0.30\u20130.36 launches per day, which gives roughly 5\u20136 launches in the 16-day window (Dec 16\u201331).\n\nSome checks on that estimate:\n- The 2026 pace is below 2025. The 2025 cadence was about 165 per year, or 0.45 per day.\n- A year-end 2026 total of 134 for SpaceX probably includes Starship, so I ignore it.\n- 130 by Dec 5 against 123 on Nov 12 is 7 launches in 23 days. That is 0.30 per day, or about 4.9 expected in 16 days.\n- The longer-run average is 130 over 339 days, or 0.38 per day, which gives about 6.1 in 16 days.\n- A blend of the two is about 5.5 expected launches.\n\nDecember often sees a push to finish the year, which may raise cadence slightly. Holidays and weather can reduce it. Launch counts are somewhat underdispersed relative to Poisson, since cadence is managed, but a small sample window still gives a spread of about \u00b12.\n\nMy distribution:\n- Two or fewer: about 5%\n- Three or four: about 28%\n- Five or six: about 44%\n- Seven or more: about 23%\n\n(c) An unexpected outcome would come from a Falcon 9 anomaly and grounding in mid-December, which would push the count to two or fewer. Alternatively, SpaceX could surge with a year-end push, many Starlink launches, and several customer missions (Globalstar, SDA, Amazon Leo), pushing the count to seven or more.\n\nOption_A: 0.05\nOption_B: 0.28\nOption_C: 0.44\nOption_D: 0.23",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Two or fewer",
+      "probability": 0.07
+     },
+     {
+      "option_name": "Three or Four",
+      "probability": 0.3
+     },
+     {
+      "option_name": "Five or Six",
+      "probability": 0.4
+     },
+     {
+      "option_name": "Seven or more",
+      "probability": 0.23
+     }
+    ]
+   },
+   "question_id": 47082,
+   "reasoning": "(a) **Time left:** The window is December 16\u201331, 2026 (UTC). The outcome will be known on January 1, 2027, about 3.5 weeks from today (December 7, 2026), allowing for brief lag in Wikipedia updates.\n\n(b) **Status quo outcome:** The Wikipedia snapshots give 130 Falcon launches by December 5. That is a full-year average of about 0.38 per day. The recent pace is slower, about 0.30\u20130.36 per day. Over a 16-day window, that implies roughly 5\u20136 launches.\n- The December manifest has about 7\u20139 SpaceX missions. Several are undated, including Globalstar, SDA Tranche 2, Amazon Leo and unnamed Starlink-type flights, so some will likely fall in the second half of the month.\n- From memory, the same window in 2024 and 2025 had roughly 6\u20138 Falcon launches, at higher overall cadences.\n- 2026 is running behind 2025, which pulls the expectation down slightly.\n- The status quo answer is therefore \"Five or Six\", with \"Three or Four\" a close neighbour.\n\n(c) **Unexpected scenarios:**\n- *Low:* A Falcon 9 anomaly (as with Starlink 9-3 in 2024) grounds the fleet for one to two weeks. Combined with holiday slowdowns, weather or range conflicts, this could leave two or fewer launches.\n- *High:* SpaceX pushes a year-end Starlink surge from three pads (SLC-40, LC-39A, SLC-4E) and clears the undated customer missions. That could give seven or more, as cadences in late 2024\u20132025 sometimes did.\n\n**Distribution:** I centre on a mean of about 5, with somewhat less spread than a Poisson distribution, since cadence is fairly regular. I keep moderate weight in both tails for the grounding risk and the year-end surge.\n\nOption_A: 0.07\nOption_B: 0.30\nOption_C: 0.40\nOption_D: 0.23",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Two or fewer",
+      "probability": 0.1
+     },
+     {
+      "option_name": "Three or Four",
+      "probability": 0.31
+     },
+     {
+      "option_name": "Five or Six",
+      "probability": 0.38
+     },
+     {
+      "option_name": "Seven or more",
+      "probability": 0.21
+     }
+    ]
+   },
+   "question_id": 47082,
+   "reasoning": "(a) **Time left:** The window runs December 16\u201331, 2026 (UTC), so the outcome will be known about 3.5 weeks from today (December 7, 2026). Wikipedia will likely be updated within a day or two of the last launch.\n\n(b) **Status quo outcome:** \"Five or Six.\" The 2026 Falcon cadence has slowed:\n- The year-to-date average is about 0.38 launches per day (130 launches by December 5).\n- The recent pace is about 0.30 per day (October 16 to December 5).\n- At 0.30\u20130.36 per day, a 16-day window implies about 5\u20136 launches.\n- The December manifest lists 7\u20139 SpaceX launches. Several are undated, and Starship Flight 16 does not count.\n- The holiday period sometimes thins the schedule. In past years, though, SpaceX kept launching through late December, including multiple launches around December 17\u201320, 2025.\n\n(c) **Unexpected-outcome scenarios:**\n- **Low outcome:** A Falcon 9 anomaly grounds the fleet, as happened after Starlink 9-3 in 2024. Or weather and range conflicts, holiday stand-downs and customer slips push most undated December missions into January. Either could leave only 0\u20132 launches.\n- **High outcome:** SpaceX rushes a year-end Starlink surge. Late-year cadence has historically been strong at all three pads. Combined with Globalstar, SDA Tranche 2, Amazon Leo and NRO missions clustering late in the month, that could produce 7 or more.\n\n**Rationale:** The central estimate is about 5 launches, with a distribution somewhat tighter than Poisson because the manifest constrains it. The recent slower pace and holiday effects shift some weight toward \"Three or Four.\" SpaceX's ability to fly Starlink on short notice keeps meaningful weight on \"Seven or more.\" I leave modest probability on \"Two or fewer\" to cover a grounding.\n\nOption_A: 0.10\nOption_B: 0.31\nOption_C: 0.38\nOption_D: 0.21",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Two or fewer",
+      "probability": 0.08
+     },
+     {
+      "option_name": "Three or Four",
+      "probability": 0.32
+     },
+     {
+      "option_name": "Five or Six",
+      "probability": 0.38
+     },
+     {
+      "option_name": "Seven or more",
+      "probability": 0.22
+     }
+    ]
+   },
+   "question_id": 47082,
+   "reasoning": "(a) **Time left:** The window runs December 16\u201331, 2026 (UTC). The outcome will be known by about January 1, 2027, roughly 3.5 weeks from today (December 7). Wikipedia may take a day or two to settle.\n\n(b) **Status quo outcome:** At the recent 2026 Falcon pace of about 0.30\u20130.36 launches per day, a 16-day window holds about 5\u20136 launches. The pace comes from:\n- the latest 23 days, with 7 launches between Nov 12 and Dec 5;\n- the summer\u2013autumn rate of 33 launches in 92 days.\n\nLate-December windows in 2024 and 2025 had roughly 6\u20138 Falcon launches. However, 2026 is running clearly behind 2025 (127 Falcon 9 flights by Dec 5, against about 152 by Dec 1, 2025), and the cadence has been slowing. The status quo therefore points to \"Five or Six\", with \"Three or Four\" close behind.\n\n(c) **Unexpected outcome scenario:**\n- **Low side:** A Falcon 9 anomaly, like the Starlink 9-3 failure in 2024, could ground the fleet for one to two weeks. Holiday stand-downs, bad weather at the range, or slips of the undated December missions (Globalstar, SDA Tranche 2, Amazon Leo) into January could then push the count to two or fewer.\n- **High side:** SpaceX could push a year-end Starlink surge using all three pads, plus the backlog of December customer missions. That could produce seven or more, as happened in recent late Decembers.\n\n**Rationale:** I model the count as roughly Poisson with a mean near 5, but with less spread than a true Poisson because launch cadence is fairly regular. I lean slightly lower for the holiday period and the decelerating 2026 trend. I keep a meaningful tail on seven or more, since late-December surges have happened before.\n\nOption_A: 0.08\nOption_B: 0.32\nOption_C: 0.38\nOption_D: 0.22",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Two or fewer",
+      "probability": 0.1
+     },
+     {
+      "option_name": "Three or Four",
+      "probability": 0.33
+     },
+     {
+      "option_name": "Five or Six",
+      "probability": 0.35
+     },
+     {
+      "option_name": "Seven or more",
+      "probability": 0.22
+     }
+    ]
+   },
+   "question_id": 47082,
+   "reasoning": "**(a) Time left:** The window runs December 16\u201331, 2026 (UTC), so the outcome will be known on about January 1, 2027. That is roughly 3.5 weeks from today.\n\n**(b) Status quo outcome:** \"Five or Six.\"\n- The 2026 pace has slowed. Wikipedia snapshots show 123 Falcon launches on Nov 12 and 130 on Dec 5. That is about 0.30 per day, versus 0.36 per day over the summer.\n- Over a 16-day window, 0.30\u20130.36 per day gives an expected 5\u20136 launches.\n- The manifest points the same way. It shows about 7\u20139 SpaceX launches for December. About 4 of those fall before Dec 16 (two already flown, OneWeb 21 on Dec 7, NROL-53 on Dec 10). That leaves roughly 4\u20135 for the window, plus some short-notice Starlink launches.\n- Late December has historically seen only a modest holiday slowdown.\n\n**(c) Unexpected scenarios:**\n- *Fewer launches:* A Falcon 9 anomaly or FAA stand-down grounds the fleet for 1\u20132 weeks. Weather, range conflicts and holiday-season slips could add to this. Together these could push the count to two or fewer.\n- *More launches:* SpaceX runs a year-end Starlink surge across three pads, as it has in past years. Several undated December missions (Globalstar, SDA Tranche 2, Amazon Leo) also bunch into late December. That could give seven or more.\n\n**Rationale:** The expected count is about 5, with dispersion somewhat larger than a Poisson distribution because of groundings and slips. Weighting the status quo, I put the most probability on \"Five or Six.\" \"Three or Four\" gets nearly as much because the recent rate has been slowing. The tails keep moderate probability.\n\nOption_A: 0.10\nOption_B: 0.33\nOption_C: 0.35\nOption_D: 0.22",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Two or fewer",
+      "probability": 0.08
+     },
+     {
+      "option_name": "Three or Four",
+      "probability": 0.3
+     },
+     {
+      "option_name": "Five or Six",
+      "probability": 0.4
+     },
+     {
+      "option_name": "Seven or more",
+      "probability": 0.22
+     }
+    ]
+   },
+   "question_id": 47082,
+   "reasoning": "**(a) Time until the outcome is known:** The window runs from December 16 to December 31, 2026 (UTC). The outcome will be known about 24 days from today (December 7), once Wikipedia's list settles in early January 2027.\n\n**(b) Status quo outcome:** The status quo is that the recent cadence continues.\n\n- **Year to date:** By December 5, 2026, SpaceX had flown 130 Falcon launches (127 Falcon 9 and 3 Falcon Heavy), about 0.38 per day.\n- **Recent pace:** The last stretch has run at about 0.30 to 0.36 per day.\n- **Window estimate:** That pace gives an expected 5 to 6 launches over 16 days.\n- **Manifest:** The December manifest shows 7 to 9 missions. Two of them (OneWeb 21 and NROL-53) are before the window, and several are undated \"NET Dec\" items.\n- **Holidays:** Late December usually sees some slowdown, but SpaceX launched several times in the late-December windows of 2024 and 2025.\n\nSo the status quo answer is \"Five or Six,\" with substantial weight on the neighbouring bins.\n\n**(c) Unexpected scenarios:**\n- **Low outcome:** A Falcon 9 anomaly grounds the fleet, as happened after Starlink 9-3 in July 2024. A cluster of weather scrubs plus holiday stand-downs could also push several missions into January, giving two or fewer launches.\n- **High outcome:** Starlink launches are surged to close the year. Undated customer missions (Globalstar, SDA, Amazon Leo) and back-to-back launches from Florida and California could then push the count to 7 or more.\n\n**Rationale:** I centre the estimate on about 5 launches. Launch counts are more regular than a Poisson process would suggest, so I concentrate weight in the middle bins. I keep meaningful tails because the late-2026 pace has been slowing and because the year-end holiday can cut the count, though a year-end push could also raise it.\n\nOption_A: 0.08\nOption_B: 0.30\nOption_C: 0.40\nOption_D: 0.22",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: SpaceX Falcon 9 / Falcon Heavy launches, Dec 16\u201331, 2026 (UTC)**\n\n**Current state (as of Dec 7, 2026)**\n- Wikipedia's cumulative count is the most recent figure I found: As of December 5, 2026, rockets from the Falcon 9 family have been launched 723 times. That page snapshot does not give a 2026-only count.\n- The most recent 2026 year-to-date figure with a clear date is from a Wikipedia snapshot: As of November 12, SpaceX has conducted 123 Falcon family vehicle launches (120 Falcon 9 and 3 Falcon Heavy) in 2026. Earlier snapshots were lower, at 118 Falcon family vehicle launches (116 Falcon 9 and 2 Falcon Heavy) as of October 16.\n- Recent flights: a Falcon 9 mission for MDA CHORUS flew from Florida on December 4 and NROL-132 flew from California on December 5, per one schedule site. Another site gave a different NROL-132 date (Dec 2), so the sources conflict on that one.\n- Per-month tracker: one tracker lists SpaceX orbital launches for December 2026 as 2 as of today, and a year-end total of 134 for SpaceX. This total is ambiguous: it may include Starship, and it does not match the Wikipedia Falcon count, so I would not use it as a Falcon-only figure.\n- Pace: the Wikipedia-based 2026 figures imply roughly 11\u201313 Falcon launches per month in the second half of the year. This is an inference from the snapshot counts, not a published rate.\n\n**Scheduled before the window closes**\n- Next up: OneWeb 21 on Falcon 9 Block 5, scheduled for 7 December 2026 at 03:50 PM UTC from Vandenberg SFB. This is before the window.\n- Another scheduled mission is NROL-53 Mission December 10, 2026 08:50 - 10:10 ET, also before the window.\n- The December manifest items with no firm date are mostly \"Dec 2026\" or \"NET\" (no earlier than). These include Globalstar 2-R Mission 2 (x 9), SDA Tranche 2 Transport Layer D, and Amazon Leo (LF-04). Two Falcon 9 missions are listed as Projected To Launch December, 2026 with no day given, and a Falcon Heavy is listed as NET 2026.\n- Starship Flight 16 is targeted for December 16, but it is not a Falcon vehicle and would not count. One source says at least seven orbital missions are on the December 2026 manifest starting December 7. Another says 9 SpaceX launches are on the manifest for December 2026 as of Nov 29, 2026.\n- I could not find confirmed dates for any mission inside Dec 16\u201331. The manifest counts are not confirmed day-by-day.\n\n**Base rate**\n- I found annual totals but not a specific historical count for the second half of December. Annual figures I found: In 2023, SpaceX launched 96 Falcon family vehicles\u201491 Falcon 9 and five Falcon Heavy rockets. Another tracker lists 2025 330 2024 263 for Falcon 9, which conflicts with the other 2025 figure of 170 total SpaceX launches. I did not resolve this conflict. The 2026 pace appears lower than 2025.\n- Using roughly 11\u201313 launches per month, a 16-day window would be expected to contain about 6\u20137 Falcon launches. This is my arithmetic from the snapshot figures, not a sourced rate.\n\n**Resolution if nothing changed**\n- The question counts Falcon 9 and Falcon Heavy launches with UTC dates from December 16 to 31, 2026, as listed on Wikipedia. If the current cadence holds, the count would land in the mid-single digits to high single digits, with the exact figure depending on whether the undated December missions slip into or out of that window.\n- Watch for date conflicts between sources (for example, NROL-132's date and time zones), since Wikipedia is the resolution source and may be revised.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (Wikipedia 2026 section):** A snapshot of the page, retrieved via a translate mirror, says that as of December 5 SpaceX had conducted 130 Falcon family vehicle launches (127 Falcon 9 and 3 Falcon Heavy) in 2026. This supersedes the first rundown's 123 (Nov 12). The snapshot does not show the December entries, so I could not confirm any in-window listing.\n\n**Recalculated pace:** The Wikipedia snapshots give these rates:\n- Jul 16 to Oct 16: 85 then 118. That is 33 launches in 92 days, about 0.36 per day.\n- Oct 16 to Nov 12 to Dec 5: 118, then 123, then 130. The last 23 days show about 0.30 per day.\n\nAt 0.30\u20130.36 per day, a 16-day window implies roughly 5\u20136 launches. The first rundown's 11\u201313 per month (6\u20137 per window) runs high. A monthly rate of about 9\u201311 fits the data better.\n\n**Base rate (limited):**\n- 2024 had 134 total Falcon flights. 2023 had 96.\n- For 2025, Spaceflight Now reported a total of 167 Falcon 9 rocket launches expected by year-end, and it cited a total of 152 times in 2025 before December 1.\n- The same 2025 window contained at least a Dec 17 pair of launches, one from Kennedy at 8:42 a.m. EST (1342 UTC), plus a Dec 20 target. I did not find a full Dec 16\u201331 count for 2025 or earlier years.\n\n**Strongest evidence against the first rundown's implied range (6\u20137):**\n- 2026 is running behind 2025. By December 5 there were 127 Falcon 9 flights, against roughly 152 by December 1, 2025.\n- The late-season pace has slowed. The 23-day rate is below the summer rate.\n- Several in-window items are undated, so slips past December 31 are plausible. Starship does not count.\n\n**Already decided?** Nothing I found suggests the outcome is settled. No in-window launch is confirmed, and the first rundown's undated items remain unscheduled.\n\n**Could not find:** Historical Dec 16\u201331 counts for prior years; a live Wikipedia listing for Dec 7 onward; firm dates for in-window missions; and an official SpaceX count that separates Falcon from Starship.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-07T18:12:48.937158+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of December 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46824"
+}
