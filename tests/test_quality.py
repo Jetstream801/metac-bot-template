@@ -22,7 +22,7 @@ class PacingTest(unittest.TestCase):
 
     def test_plans(self):
         full, lean, base = quality.plan("full"), quality.plan("lean"), quality.plan("base")
-        self.assertEqual([m["name"] for m in full["members"]], ["usual_1", "usual_2", "strong_1", "strong_2", "strong_3"])   # 3 strong since 2026-12-04
+        self.assertEqual([m["name"] for m in full["members"]], ["usual_1", "usual_2", "strong_1", "strong_2", "strong_3", "strong_4", "strong_5"])   # 5 strong since 2026-12-07
         self.assertTrue(full["second_research"] and full["control"])
         self.assertEqual(len(lean["members"]), 3)
         self.assertFalse(lean["second_research"] or lean["control"] or any(m["model"] == "strong" for m in lean["members"]))

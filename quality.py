@@ -30,7 +30,7 @@ def _env(name, default):
 ENSEMBLE_MEMBERS = _env("ENSEMBLE_MEMBERS", 2)          # forecasts from the usual forecasting model
 # ON: one more member from a stronger model. Outside evidence: the base model matters most.
 STRONG_MODEL = _env("STRONG_MODEL", "anthropic/claude-opus-5-5")   # "" turns it off
-STRONG_MEMBERS = _env("STRONG_MEMBERS", 3)        # 1 until 2026-12-04; Patrick: ~$80/month of credit to use
+STRONG_MEMBERS = _env("STRONG_MEMBERS", 5)        # 1 until 2026-12-04, 3 until 2026-12-07; Patrick: plenty of credit to use
 # ON: a second research pass for the base rate, the primary source and the case against.
 SECOND_RESEARCH = _env("SECOND_RESEARCH", True)
 # ON: one extra forecast made the old way (first research only, usual model). It is logged and
@@ -54,7 +54,7 @@ PERSONAS = _env("PERSONAS", False)
 # OFF: shrink/extremise forecasts. Contested outside; needs our own resolutions first.
 EXTREMISE = _env("EXTREMISE", 1.0)                      # 1.0 = no change (exponent on the odds)
 # The API credit this bot may use in a calendar month (it expires monthly).
-MONTHLY_CREDIT = _env("MONTHLY_CREDIT", 80.0)     # 45 until 2026-12-04 (Patrick: "at least $80 or so" a month)
+MONTHLY_CREDIT = _env("MONTHLY_CREDIT", 100.0)    # 45 until 2026-12-04, 80 until 2026-12-07 (Patrick: "at least $80 or so" a month; real use ~$2/day)
 # ON: spend credit the pace has left over on extra forecasts from the stronger model, on the same
 # question, inside the same 3-hour window (docs/quality.md, "Where the unused credit goes").
 # Re-forecasting old questions was the other candidate and is NOT built: the tournament scores only
@@ -77,7 +77,7 @@ PERSONA_LINES = (
     "For this answer, look hardest for the reason the obvious answer could be wrong.",
 )
 # Expected dollars a question by tier (docs/quality.md has the arithmetic; the log has the truth).
-EXPECTED_COST = {"full": 0.21, "lean": 0.075, "base": 0.049}   # full: +2 strong members ($0.035 each) since 2026-12-04
+EXPECTED_COST = {"full": 0.28, "lean": 0.075, "base": 0.049}   # full: +4 strong members ($0.035 each) since 2026-12-07
 
 
 def settings():
