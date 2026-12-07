@@ -1,0 +1,2651 @@
+{
+ "accessed_at": "2026-12-07T00:12:18.223670+00:00",
+ "close_time": "2026-12-07T03:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.18965,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00109,
+   "in": 3396,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.009924,
+   "in": 2102,
+   "out": 572,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.023332,
+   "in": 5896,
+   "out": 1154,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 12,
+   "cost": 0.003956,
+   "in": 27000,
+   "out": 2507,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037115,
+   "in": 54151,
+   "out": 3399,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024134,
+   "in": 24391,
+   "out": 3390,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.089336,
+   "in": 8844,
+   "out": 2698,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000763,
+   "in": 2277,
+   "out": 1070,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-07T03:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-07T00:13:28.339399+00:00",
+ "num_forecasters": 265,
+ "open_time": "2026-12-07T00:00:00+00:00",
+ "post_id": 46823,
+ "prediction": {
+  "cdf_size": 201,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.05137927444,
+    "value": 3.5075
+   },
+   {
+    "percentile": 0.05235854884,
+    "value": 3.515
+   },
+   {
+    "percentile": 0.05333782328000001,
+    "value": 3.5225
+   },
+   {
+    "percentile": 0.05431709768,
+    "value": 3.53
+   },
+   {
+    "percentile": 0.055296372120000006,
+    "value": 3.5375
+   },
+   {
+    "percentile": 0.05627564652,
+    "value": 3.545
+   },
+   {
+    "percentile": 0.05725492096,
+    "value": 3.5525
+   },
+   {
+    "percentile": 0.0582341954,
+    "value": 3.56
+   },
+   {
+    "percentile": 0.059213469819999996,
+    "value": 3.5675
+   },
+   {
+    "percentile": 0.06019274424,
+    "value": 3.575
+   },
+   {
+    "percentile": 0.061172018659999994,
+    "value": 3.5825
+   },
+   {
+    "percentile": 0.06215129308,
+    "value": 3.59
+   },
+   {
+    "percentile": 0.06313056749999998,
+    "value": 3.5975
+   },
+   {
+    "percentile": 0.06410984192,
+    "value": 3.605
+   },
+   {
+    "percentile": 0.06508911636,
+    "value": 3.6125
+   },
+   {
+    "percentile": 0.06606839076,
+    "value": 3.62
+   },
+   {
+    "percentile": 0.06704766520000001,
+    "value": 3.6275
+   },
+   {
+    "percentile": 0.06802693959999999,
+    "value": 3.635
+   },
+   {
+    "percentile": 0.06900621404,
+    "value": 3.6425
+   },
+   {
+    "percentile": 0.06998548844,
+    "value": 3.65
+   },
+   {
+    "percentile": 0.07096476288,
+    "value": 3.6575
+   },
+   {
+    "percentile": 0.07194403732,
+    "value": 3.665
+   },
+   {
+    "percentile": 0.07292331174,
+    "value": 3.6725
+   },
+   {
+    "percentile": 0.07390258616,
+    "value": 3.68
+   },
+   {
+    "percentile": 0.07488186058,
+    "value": 3.6875
+   },
+   {
+    "percentile": 0.07586113500000001,
+    "value": 3.695
+   },
+   {
+    "percentile": 0.07684040942,
+    "value": 3.7025
+   },
+   {
+    "percentile": 0.07781968384000001,
+    "value": 3.71
+   },
+   {
+    "percentile": 0.07879895828,
+    "value": 3.7175
+   },
+   {
+    "percentile": 0.07977823268,
+    "value": 3.725
+   },
+   {
+    "percentile": 0.08075750712,
+    "value": 3.7325
+   },
+   {
+    "percentile": 0.08173678152,
+    "value": 3.74
+   },
+   {
+    "percentile": 0.08271605596,
+    "value": 3.7475
+   },
+   {
+    "percentile": 0.08369533036000001,
+    "value": 3.755
+   },
+   {
+    "percentile": 0.0846746048,
+    "value": 3.7625
+   },
+   {
+    "percentile": 0.08565387924,
+    "value": 3.77
+   },
+   {
+    "percentile": 0.08663315365999999,
+    "value": 3.7775
+   },
+   {
+    "percentile": 0.0876124281,
+    "value": 3.785
+   },
+   {
+    "percentile": 0.08859170250000001,
+    "value": 3.7925
+   },
+   {
+    "percentile": 0.08957097693999999,
+    "value": 3.8
+   },
+   {
+    "percentile": 0.09055025134,
+    "value": 3.8075
+   },
+   {
+    "percentile": 0.09152952578,
+    "value": 3.815
+   },
+   {
+    "percentile": 0.0925088002,
+    "value": 3.8225
+   },
+   {
+    "percentile": 0.09348807462,
+    "value": 3.83
+   },
+   {
+    "percentile": 0.09446734904000001,
+    "value": 3.8375
+   },
+   {
+    "percentile": 0.09544662345999999,
+    "value": 3.845
+   },
+   {
+    "percentile": 0.09642589788,
+    "value": 3.8525
+   },
+   {
+    "percentile": 0.09740517230000001,
+    "value": 3.86
+   },
+   {
+    "percentile": 0.09838444672,
+    "value": 3.8675
+   },
+   {
+    "percentile": 0.10005354098,
+    "value": 3.875
+   },
+   {
+    "percentile": 0.10238254514,
+    "value": 3.8825
+   },
+   {
+    "percentile": 0.10534154930000002,
+    "value": 3.89
+   },
+   {
+    "percentile": 0.10830055344,
+    "value": 3.8975
+   },
+   {
+    "percentile": 0.11195939094000003,
+    "value": 3.9050000000000002
+   },
+   {
+    "percentile": 0.11596814508,
+    "value": 3.9125
+   },
+   {
+    "percentile": 0.11997689923999999,
+    "value": 3.92
+   },
+   {
+    "percentile": 0.12494922482000001,
+    "value": 3.9275
+   },
+   {
+    "percentile": 0.1307048485,
+    "value": 3.935
+   },
+   {
+    "percentile": 0.13685212121999998,
+    "value": 3.9425
+   },
+   {
+    "percentile": 0.14299939396,
+    "value": 3.95
+   },
+   {
+    "percentile": 0.14914666668,
+    "value": 3.9575
+   },
+   {
+    "percentile": 0.1552939394,
+    "value": 3.965
+   },
+   {
+    "percentile": 0.16144121214,
+    "value": 3.9725
+   },
+   {
+    "percentile": 0.16758848486,
+    "value": 3.98
+   },
+   {
+    "percentile": 0.17373575757999998,
+    "value": 3.9875
+   },
+   {
+    "percentile": 0.18029469698,
+    "value": 3.995
+   },
+   {
+    "percentile": 0.1870594697,
+    "value": 4.0025
+   },
+   {
+    "percentile": 0.19382424244,
+    "value": 4.01
+   },
+   {
+    "percentile": 0.20142501516000003,
+    "value": 4.0175
+   },
+   {
+    "percentile": 0.20951978788,
+    "value": 4.025
+   },
+   {
+    "percentile": 0.21786156062,
+    "value": 4.0325
+   },
+   {
+    "percentile": 0.22620333333999998,
+    "value": 4.04
+   },
+   {
+    "percentile": 0.23547783334,
+    "value": 4.0475
+   },
+   {
+    "percentile": 0.245639,
+    "value": 4.055
+   },
+   {
+    "percentile": 0.25624349999999996,
+    "value": 4.0625
+   },
+   {
+    "percentile": 0.266848,
+    "value": 4.07
+   },
+   {
+    "percentile": 0.2774525,
+    "value": 4.0775
+   },
+   {
+    "percentile": 0.28805699999999995,
+    "value": 4.085
+   },
+   {
+    "percentile": 0.2986615,
+    "value": 4.0925
+   },
+   {
+    "percentile": 0.30926599999999993,
+    "value": 4.1
+   },
+   {
+    "percentile": 0.31987050000000006,
+    "value": 4.1075
+   },
+   {
+    "percentile": 0.330475,
+    "value": 4.115
+   },
+   {
+    "percentile": 0.34107950000000004,
+    "value": 4.1225
+   },
+   {
+    "percentile": 0.351684,
+    "value": 4.13
+   },
+   {
+    "percentile": 0.3622885,
+    "value": 4.1375
+   },
+   {
+    "percentile": 0.37289300000000003,
+    "value": 4.145
+   },
+   {
+    "percentile": 0.38370333334,
+    "value": 4.1525
+   },
+   {
+    "percentile": 0.39492533334,
+    "value": 4.16
+   },
+   {
+    "percentile": 0.4068658788,
+    "value": 4.1675
+   },
+   {
+    "percentile": 0.42068953536000003,
+    "value": 4.175
+   },
+   {
+    "percentile": 0.43545474746,
+    "value": 4.1825
+   },
+   {
+    "percentile": 0.45021995960000005,
+    "value": 4.19
+   },
+   {
+    "percentile": 0.4649851717400001,
+    "value": 4.1975
+   },
+   {
+    "percentile": 0.47975038382,
+    "value": 4.205
+   },
+   {
+    "percentile": 0.49451559596,
+    "value": 4.2125
+   },
+   {
+    "percentile": 0.5092808081,
+    "value": 4.22
+   },
+   {
+    "percentile": 0.5240460201999999,
+    "value": 4.2275
+   },
+   {
+    "percentile": 0.5388112323199999,
+    "value": 4.235
+   },
+   {
+    "percentile": 0.55357644446,
+    "value": 4.2425
+   },
+   {
+    "percentile": 0.56834165656,
+    "value": 4.25
+   },
+   {
+    "percentile": 0.5831068686800001,
+    "value": 4.2575
+   },
+   {
+    "percentile": 0.59664763636,
+    "value": 4.265
+   },
+   {
+    "percentile": 0.60876033332,
+    "value": 4.2725
+   },
+   {
+    "percentile": 0.61924133332,
+    "value": 4.28
+   },
+   {
+    "percentile": 0.6297223333199999,
+    "value": 4.2875
+   },
+   {
+    "percentile": 0.6402033333199999,
+    "value": 4.295
+   },
+   {
+    "percentile": 0.65068433332,
+    "value": 4.3025
+   },
+   {
+    "percentile": 0.6611653333199999,
+    "value": 4.3100000000000005
+   },
+   {
+    "percentile": 0.67164633332,
+    "value": 4.3175
+   },
+   {
+    "percentile": 0.6821273333200001,
+    "value": 4.325
+   },
+   {
+    "percentile": 0.6926083333199999,
+    "value": 4.3325
+   },
+   {
+    "percentile": 0.7030893333199999,
+    "value": 4.34
+   },
+   {
+    "percentile": 0.7135703333200001,
+    "value": 4.3475
+   },
+   {
+    "percentile": 0.72405133332,
+    "value": 4.355
+   },
+   {
+    "percentile": 0.73453233332,
+    "value": 4.3625
+   },
+   {
+    "percentile": 0.7450133333200001,
+    "value": 4.37
+   },
+   {
+    "percentile": 0.75549433332,
+    "value": 4.3774999999999995
+   },
+   {
+    "percentile": 0.7652268484799999,
+    "value": 4.385
+   },
+   {
+    "percentile": 0.7742742121000001,
+    "value": 4.3925
+   },
+   {
+    "percentile": 0.78269975758,
+    "value": 4.4
+   },
+   {
+    "percentile": 0.7911253030200001,
+    "value": 4.4075
+   },
+   {
+    "percentile": 0.79955084848,
+    "value": 4.415
+   },
+   {
+    "percentile": 0.8077293939400001,
+    "value": 4.4225
+   },
+   {
+    "percentile": 0.81541393938,
+    "value": 4.43
+   },
+   {
+    "percentile": 0.82167348484,
+    "value": 4.4375
+   },
+   {
+    "percentile": 0.8279330303,
+    "value": 4.445
+   },
+   {
+    "percentile": 0.83419257574,
+    "value": 4.4525
+   },
+   {
+    "percentile": 0.84045212122,
+    "value": 4.46
+   },
+   {
+    "percentile": 0.8467116666600001,
+    "value": 4.4675
+   },
+   {
+    "percentile": 0.8529712120999999,
+    "value": 4.475
+   },
+   {
+    "percentile": 0.85923075758,
+    "value": 4.4825
+   },
+   {
+    "percentile": 0.86549030302,
+    "value": 4.49
+   },
+   {
+    "percentile": 0.87054786988,
+    "value": 4.4975000000000005
+   },
+   {
+    "percentile": 0.8748060549,
+    "value": 4.505
+   },
+   {
+    "percentile": 0.87866454902,
+    "value": 4.5125
+   },
+   {
+    "percentile": 0.88252304314,
+    "value": 4.52
+   },
+   {
+    "percentile": 0.8863815372399999,
+    "value": 4.5275
+   },
+   {
+    "percentile": 0.89024003136,
+    "value": 4.535
+   },
+   {
+    "percentile": 0.8937405544800001,
+    "value": 4.5425
+   },
+   {
+    "percentile": 0.8965251355400001,
+    "value": 4.55
+   },
+   {
+    "percentile": 0.89930971662,
+    "value": 4.5575
+   },
+   {
+    "percentile": 0.9007988431399999,
+    "value": 4.5649999999999995
+   },
+   {
+    "percentile": 0.9016402424200001,
+    "value": 4.5725
+   },
+   {
+    "percentile": 0.90248164166,
+    "value": 4.58
+   },
+   {
+    "percentile": 0.9033230409199999,
+    "value": 4.5875
+   },
+   {
+    "percentile": 0.90416444018,
+    "value": 4.595
+   },
+   {
+    "percentile": 0.9050058394199999,
+    "value": 4.6025
+   },
+   {
+    "percentile": 0.9058472387000001,
+    "value": 4.609999999999999
+   },
+   {
+    "percentile": 0.90668863794,
+    "value": 4.6175
+   },
+   {
+    "percentile": 0.9075300372200001,
+    "value": 4.625
+   },
+   {
+    "percentile": 0.9083714364600001,
+    "value": 4.6325
+   },
+   {
+    "percentile": 0.90921283572,
+    "value": 4.640000000000001
+   },
+   {
+    "percentile": 0.9100542349599999,
+    "value": 4.6475
+   },
+   {
+    "percentile": 0.9108956342199999,
+    "value": 4.655
+   },
+   {
+    "percentile": 0.91173703346,
+    "value": 4.6625
+   },
+   {
+    "percentile": 0.91257843274,
+    "value": 4.67
+   },
+   {
+    "percentile": 0.9134198320000001,
+    "value": 4.6775
+   },
+   {
+    "percentile": 0.91426123124,
+    "value": 4.6850000000000005
+   },
+   {
+    "percentile": 0.9151026305200001,
+    "value": 4.6925
+   },
+   {
+    "percentile": 0.91594402976,
+    "value": 4.7
+   },
+   {
+    "percentile": 0.9167854290399999,
+    "value": 4.7075
+   },
+   {
+    "percentile": 0.9176268282600001,
+    "value": 4.715
+   },
+   {
+    "percentile": 0.91846822752,
+    "value": 4.7225
+   },
+   {
+    "percentile": 0.9193096267599999,
+    "value": 4.73
+   },
+   {
+    "percentile": 0.9201510260400001,
+    "value": 4.7375
+   },
+   {
+    "percentile": 0.92099242528,
+    "value": 4.745
+   },
+   {
+    "percentile": 0.92183382456,
+    "value": 4.7524999999999995
+   },
+   {
+    "percentile": 0.92267522384,
+    "value": 4.76
+   },
+   {
+    "percentile": 0.9235166230599999,
+    "value": 4.7675
+   },
+   {
+    "percentile": 0.9243580223400001,
+    "value": 4.775
+   },
+   {
+    "percentile": 0.92519942156,
+    "value": 4.7825
+   },
+   {
+    "percentile": 0.92604082084,
+    "value": 4.79
+   },
+   {
+    "percentile": 0.9268822200800001,
+    "value": 4.797499999999999
+   },
+   {
+    "percentile": 0.92772361936,
+    "value": 4.805
+   },
+   {
+    "percentile": 0.92856501858,
+    "value": 4.8125
+   },
+   {
+    "percentile": 0.9294064178599999,
+    "value": 4.82
+   },
+   {
+    "percentile": 0.9302478170999999,
+    "value": 4.827500000000001
+   },
+   {
+    "percentile": 0.93108921638,
+    "value": 4.835
+   },
+   {
+    "percentile": 0.93193061564,
+    "value": 4.8425
+   },
+   {
+    "percentile": 0.93277201486,
+    "value": 4.85
+   },
+   {
+    "percentile": 0.9336134141400001,
+    "value": 4.8575
+   },
+   {
+    "percentile": 0.93445481338,
+    "value": 4.865
+   },
+   {
+    "percentile": 0.93529621266,
+    "value": 4.8725000000000005
+   },
+   {
+    "percentile": 0.9361376119000001,
+    "value": 4.88
+   },
+   {
+    "percentile": 0.93697901118,
+    "value": 4.8875
+   },
+   {
+    "percentile": 0.9378204104,
+    "value": 4.895
+   },
+   {
+    "percentile": 0.9386618096799999,
+    "value": 4.9025
+   },
+   {
+    "percentile": 0.9395032089,
+    "value": 4.91
+   },
+   {
+    "percentile": 0.94034460818,
+    "value": 4.9175
+   },
+   {
+    "percentile": 0.94118600746,
+    "value": 4.925
+   },
+   {
+    "percentile": 0.9420274067,
+    "value": 4.9325
+   },
+   {
+    "percentile": 0.9428688059600001,
+    "value": 4.9399999999999995
+   },
+   {
+    "percentile": 0.9437102052,
+    "value": 4.9475
+   },
+   {
+    "percentile": 0.94455160448,
+    "value": 4.955
+   },
+   {
+    "percentile": 0.9453930037199999,
+    "value": 4.9625
+   },
+   {
+    "percentile": 0.9462344029800001,
+    "value": 4.97
+   },
+   {
+    "percentile": 0.94707580222,
+    "value": 4.9775
+   },
+   {
+    "percentile": 0.9479172014799999,
+    "value": 4.984999999999999
+   },
+   {
+    "percentile": 0.94875860072,
+    "value": 4.9925
+   },
+   {
+    "percentile": 0.9496,
+    "value": 5.0
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 3.5,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 5.0,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.051813,
+  0.05283,
+  0.053848,
+  0.054865,
+  0.055883,
+  0.0569,
+  0.057918,
+  0.058935,
+  0.059953,
+  0.06097,
+  0.061988,
+  0.063005,
+  0.064023,
+  0.065041,
+  0.066058,
+  0.067076,
+  0.068093,
+  0.069111,
+  0.070128,
+  0.071146,
+  0.072163,
+  0.073181,
+  0.074198,
+  0.075216,
+  0.076233,
+  0.077251,
+  0.078268,
+  0.079286,
+  0.080303,
+  0.081321,
+  0.082338,
+  0.083356,
+  0.084373,
+  0.085391,
+  0.086409,
+  0.087426,
+  0.088444,
+  0.089461,
+  0.090479,
+  0.091496,
+  0.092514,
+  0.093531,
+  0.094549,
+  0.095566,
+  0.096584,
+  0.097601,
+  0.098619,
+  0.099636,
+  0.100654,
+  0.102353,
+  0.104704,
+  0.107677,
+  0.110651,
+  0.114316,
+  0.118327,
+  0.122337,
+  0.1273,
+  0.133036,
+  0.13916,
+  0.145283,
+  0.151407,
+  0.15753,
+  0.163654,
+  0.169777,
+  0.175901,
+  0.182431,
+  0.189165,
+  0.195898,
+  0.203458,
+  0.211506,
+  0.219797,
+  0.228089,
+  0.237302,
+  0.247391,
+  0.257919,
+  0.268446,
+  0.278973,
+  0.2895,
+  0.300028,
+  0.310555,
+  0.321082,
+  0.331609,
+  0.342137,
+  0.352664,
+  0.363191,
+  0.373718,
+  0.384449,
+  0.395586,
+  0.407433,
+  0.421141,
+  0.435779,
+  0.450417,
+  0.465055,
+  0.479693,
+  0.494331,
+  0.508969,
+  0.523607,
+  0.538245,
+  0.552884,
+  0.567522,
+  0.58216,
+  0.595588,
+  0.607605,
+  0.61801,
+  0.628416,
+  0.638821,
+  0.649226,
+  0.659631,
+  0.670037,
+  0.680442,
+  0.690847,
+  0.701252,
+  0.711657,
+  0.722063,
+  0.732468,
+  0.742873,
+  0.753278,
+  0.762944,
+  0.771933,
+  0.780307,
+  0.788682,
+  0.797056,
+  0.805187,
+  0.812829,
+  0.819063,
+  0.825298,
+  0.831532,
+  0.837767,
+  0.844001,
+  0.850236,
+  0.85647,
+  0.862704,
+  0.867751,
+  0.872008,
+  0.875871,
+  0.879733,
+  0.883595,
+  0.887457,
+  0.890966,
+  0.893767,
+  0.896568,
+  0.898089,
+  0.898971,
+  0.899852,
+  0.900733,
+  0.901614,
+  0.902496,
+  0.903377,
+  0.904258,
+  0.90514,
+  0.906021,
+  0.906902,
+  0.907784,
+  0.908665,
+  0.909546,
+  0.910427,
+  0.911309,
+  0.91219,
+  0.913071,
+  0.913953,
+  0.914834,
+  0.915715,
+  0.916597,
+  0.917478,
+  0.918359,
+  0.919241,
+  0.920122,
+  0.921003,
+  0.921884,
+  0.922766,
+  0.923647,
+  0.924528,
+  0.92541,
+  0.926291,
+  0.927172,
+  0.928054,
+  0.928935,
+  0.929816,
+  0.930697,
+  0.931579,
+  0.93246,
+  0.933341,
+  0.934223,
+  0.935104,
+  0.935985,
+  0.936867,
+  0.937748,
+  0.938629,
+  0.93951,
+  0.940392,
+  0.941273,
+  0.942154,
+  0.943036,
+  0.943917,
+  0.944798,
+  0.94568,
+  0.946561,
+  0.947442,
+  0.948323,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 3,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47081,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.051376,
+    0.052353,
+    0.053329,
+    0.054305,
+    0.055281,
+    0.056258,
+    0.057234,
+    0.05821,
+    0.059186,
+    0.060163,
+    0.061139,
+    0.062115,
+    0.063091,
+    0.064067,
+    0.065044,
+    0.06602,
+    0.066996,
+    0.067973,
+    0.068949,
+    0.069925,
+    0.070901,
+    0.071877,
+    0.072854,
+    0.07383,
+    0.074806,
+    0.075783,
+    0.076759,
+    0.077735,
+    0.078711,
+    0.079687,
+    0.080664,
+    0.08164,
+    0.082616,
+    0.083593,
+    0.084569,
+    0.085545,
+    0.086521,
+    0.087498,
+    0.088474,
+    0.08945,
+    0.090426,
+    0.091402,
+    0.092379,
+    0.093355,
+    0.094331,
+    0.095308,
+    0.096284,
+    0.09726,
+    0.098236,
+    0.099212,
+    0.100189,
+    0.101165,
+    0.102141,
+    0.106617,
+    0.112842,
+    0.119067,
+    0.125292,
+    0.131517,
+    0.137742,
+    0.143967,
+    0.150192,
+    0.156417,
+    0.162642,
+    0.168867,
+    0.175092,
+    0.181317,
+    0.187542,
+    0.193767,
+    0.199992,
+    0.209157,
+    0.219793,
+    0.230429,
+    0.241064,
+    0.2517,
+    0.262336,
+    0.272971,
+    0.283607,
+    0.294243,
+    0.304879,
+    0.315514,
+    0.32615,
+    0.336786,
+    0.347421,
+    0.358057,
+    0.368693,
+    0.379329,
+    0.389964,
+    0.4006,
+    0.41547,
+    0.43034,
+    0.44521,
+    0.46008,
+    0.47495,
+    0.48982,
+    0.50469,
+    0.51956,
+    0.53443,
+    0.5493,
+    0.56417,
+    0.57904,
+    0.59391,
+    0.605957,
+    0.616593,
+    0.627229,
+    0.637864,
+    0.6485,
+    0.659136,
+    0.669771,
+    0.680407,
+    0.691043,
+    0.701679,
+    0.712314,
+    0.72295,
+    0.733586,
+    0.744221,
+    0.754857,
+    0.765493,
+    0.776129,
+    0.786764,
+    0.7974,
+    0.804186,
+    0.810973,
+    0.817759,
+    0.824545,
+    0.831332,
+    0.838118,
+    0.844905,
+    0.851691,
+    0.858477,
+    0.865264,
+    0.87205,
+    0.878836,
+    0.885623,
+    0.892409,
+    0.897202,
+    0.898008,
+    0.898814,
+    0.89962,
+    0.900427,
+    0.901233,
+    0.902039,
+    0.902845,
+    0.903651,
+    0.904457,
+    0.905263,
+    0.906069,
+    0.906876,
+    0.907682,
+    0.908488,
+    0.909294,
+    0.9101,
+    0.910906,
+    0.911712,
+    0.912518,
+    0.913324,
+    0.914131,
+    0.914937,
+    0.915743,
+    0.916549,
+    0.917355,
+    0.918161,
+    0.918967,
+    0.919773,
+    0.92058,
+    0.921386,
+    0.922192,
+    0.922998,
+    0.923804,
+    0.92461,
+    0.925416,
+    0.926222,
+    0.927029,
+    0.927835,
+    0.928641,
+    0.929447,
+    0.930253,
+    0.931059,
+    0.931865,
+    0.932671,
+    0.933478,
+    0.934284,
+    0.93509,
+    0.935896,
+    0.936702,
+    0.937508,
+    0.938314,
+    0.93912,
+    0.939927,
+    0.940733,
+    0.941539,
+    0.942345,
+    0.943151,
+    0.943957,
+    0.944763,
+    0.945569,
+    0.946376,
+    0.947182,
+    0.947988,
+    0.948794,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3.9
+     },
+     {
+      "percentile": 0.2,
+      "value": 4.02
+     },
+     {
+      "percentile": 0.4,
+      "value": 4.16
+     },
+     {
+      "percentile": 0.6,
+      "value": 4.26
+     },
+     {
+      "percentile": 0.8,
+      "value": 4.4
+     },
+     {
+      "percentile": 0.9,
+      "value": 4.51
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 3.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 47081,
+   "reasoning": "(a) About 23 days remain until the December 30, 2026 close.\n\n(b) If nothing changed, the yield would stay around 4.23\u20134.30%.\n\n(c) The yield has fallen from the October peak of about 4.7% to about 4.23%. If that trend continued it would drift to roughly 4.1\u20134.2%. The decline has been slowing, and the ECB hike is already priced in.\n\n(d) Markets price a 96\u201398% chance of a 25bp ECB hike on December 17, to 2.75%. The Trading Economics model puts the yield at about 4.29% at quarter end, but I gave that little weight. The market-implied expectation is roughly the current level.\n\n(e) Low scenario: the hike is paired with dovish guidance, euro-area inflation falls faster, or there is a risk-off flight to safety. The BTP-Bund spread tightens toward 90bp and the Bund yield drops. The yield could fall to about 3.9%.\n\n(f) High scenario: the ECB signals further hikes or inflation surprises upward, global yields rise, or Italian fiscal or political stress widens the spread. The yield could return to about 4.7%.\n\n(g) The most recent value is about 4.23%, from December 4, 2026 (Bloomberg and a news report). Trading Economics showed 4.30% on December 1. I did not verify the MarketWatch quote, which may differ slightly. Typical 3-week volatility is about 15\u201320bp for one standard deviation. I widened the interval a little for unknown unknowns.\n\nPercentile 10: 3.90\nPercentile 20: 4.02\nPercentile 40: 4.16\nPercentile 60: 4.26\nPercentile 80: 4.40\nPercentile 90: 4.51",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051312,
+    0.052223,
+    0.053135,
+    0.054047,
+    0.054958,
+    0.05587,
+    0.056781,
+    0.057693,
+    0.058605,
+    0.059516,
+    0.060428,
+    0.06134,
+    0.062251,
+    0.063163,
+    0.064074,
+    0.064986,
+    0.065898,
+    0.066809,
+    0.067721,
+    0.068633,
+    0.069544,
+    0.070456,
+    0.071367,
+    0.072279,
+    0.073191,
+    0.074102,
+    0.075014,
+    0.075926,
+    0.076837,
+    0.077749,
+    0.07866,
+    0.079572,
+    0.080484,
+    0.081395,
+    0.082307,
+    0.083219,
+    0.08413,
+    0.085042,
+    0.085953,
+    0.086865,
+    0.087777,
+    0.088688,
+    0.0896,
+    0.090512,
+    0.091423,
+    0.092335,
+    0.093247,
+    0.094158,
+    0.09507,
+    0.095981,
+    0.096893,
+    0.097805,
+    0.098716,
+    0.099628,
+    0.10054,
+    0.101451,
+    0.102363,
+    0.107191,
+    0.113977,
+    0.120764,
+    0.12755,
+    0.134336,
+    0.141123,
+    0.147909,
+    0.154695,
+    0.161482,
+    0.168268,
+    0.175055,
+    0.181841,
+    0.188627,
+    0.195414,
+    0.2022,
+    0.21365,
+    0.2251,
+    0.23655,
+    0.248,
+    0.25945,
+    0.2709,
+    0.28235,
+    0.2938,
+    0.30525,
+    0.3167,
+    0.32815,
+    0.3396,
+    0.35105,
+    0.3625,
+    0.37395,
+    0.3854,
+    0.39685,
+    0.411678,
+    0.428194,
+    0.444711,
+    0.461228,
+    0.477744,
+    0.494261,
+    0.510778,
+    0.527294,
+    0.543811,
+    0.560328,
+    0.576844,
+    0.593361,
+    0.6065,
+    0.61795,
+    0.6294,
+    0.64085,
+    0.6523,
+    0.66375,
+    0.6752,
+    0.68665,
+    0.6981,
+    0.70955,
+    0.721,
+    0.73245,
+    0.7439,
+    0.75535,
+    0.7668,
+    0.77825,
+    0.7897,
+    0.799595,
+    0.806382,
+    0.813168,
+    0.819955,
+    0.826741,
+    0.833527,
+    0.840314,
+    0.8471,
+    0.853886,
+    0.860673,
+    0.867459,
+    0.874245,
+    0.881032,
+    0.887818,
+    0.894605,
+    0.897394,
+    0.898185,
+    0.898976,
+    0.899767,
+    0.900558,
+    0.901349,
+    0.90214,
+    0.902931,
+    0.903722,
+    0.904513,
+    0.905304,
+    0.906095,
+    0.906886,
+    0.907677,
+    0.908468,
+    0.909259,
+    0.91005,
+    0.910841,
+    0.911632,
+    0.912423,
+    0.913214,
+    0.914005,
+    0.914796,
+    0.915587,
+    0.916378,
+    0.917169,
+    0.91796,
+    0.918751,
+    0.919542,
+    0.920333,
+    0.921124,
+    0.921915,
+    0.922706,
+    0.923497,
+    0.924288,
+    0.925079,
+    0.92587,
+    0.926661,
+    0.927452,
+    0.928243,
+    0.929034,
+    0.929825,
+    0.930616,
+    0.931407,
+    0.932198,
+    0.932989,
+    0.93378,
+    0.934571,
+    0.935362,
+    0.936153,
+    0.936944,
+    0.937735,
+    0.938526,
+    0.939317,
+    0.940108,
+    0.940899,
+    0.94169,
+    0.942481,
+    0.943272,
+    0.944063,
+    0.944854,
+    0.945645,
+    0.946436,
+    0.947227,
+    0.948018,
+    0.948809,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3.93
+     },
+     {
+      "percentile": 0.2,
+      "value": 4.04
+     },
+     {
+      "percentile": 0.4,
+      "value": 4.17
+     },
+     {
+      "percentile": 0.6,
+      "value": 4.26
+     },
+     {
+      "percentile": 0.8,
+      "value": 4.39
+     },
+     {
+      "percentile": 0.9,
+      "value": 4.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 3.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 47081,
+   "reasoning": "(a) About 23 days remain until December 30, 2026, when the outcome is known.\n\n(b) If nothing changed, the yield would stay near 4.23\u20134.30%.\n\n(c) The yield has fallen from about 4.7% in October to about 4.25%, so a continued trend implies roughly 4.1\u20134.2%. Trends over three weeks are weak predictors, though.\n\n(d) Markets price a 25bp ECB hike on December 17 at 96\u201398% probability, so the hike is largely priced in. Trading Economics' model implies about 4.29%, but it is a model output and I give it little weight.\n\n(e) Low scenario: a risk-off move or a sharp drop in eurozone inflation, with the ECB signaling a pause, pulls Bund yields down. The BTP-Bund spread also tightens on a rating upgrade or fiscal good news. The yield could reach about 3.9%.\n\n(f) High scenario: a hawkish ECB signals further hikes, global bond selloffs spread, or Italian fiscal worries return. The yield could reach about 4.7%.\n\n(g) The most recent value is about 4.23% (Bloomberg, December 4, 2026), with Trading Economics at 4.25\u20134.30% on December 1. Both are within the last 7 days. I did not verify the MarketWatch quote, which may differ slightly. The usual 3-week standard deviation is about 15\u201318bp. I widen it modestly to account for the data uncertainty and the central bank week.\n\nPercentile 10: 3.93\nPercentile 20: 4.04\nPercentile 40: 4.17\nPercentile 60: 4.26\nPercentile 80: 4.39\nPercentile 90: 4.50",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051332,
+    0.052264,
+    0.053196,
+    0.054129,
+    0.055061,
+    0.055993,
+    0.056925,
+    0.057857,
+    0.058789,
+    0.059721,
+    0.060654,
+    0.061586,
+    0.062518,
+    0.06345,
+    0.064382,
+    0.065314,
+    0.066246,
+    0.067179,
+    0.068111,
+    0.069043,
+    0.069975,
+    0.070907,
+    0.071839,
+    0.072771,
+    0.073704,
+    0.074636,
+    0.075568,
+    0.0765,
+    0.077432,
+    0.078364,
+    0.079296,
+    0.080229,
+    0.081161,
+    0.082093,
+    0.083025,
+    0.083957,
+    0.084889,
+    0.085821,
+    0.086754,
+    0.087686,
+    0.088618,
+    0.08955,
+    0.090482,
+    0.091414,
+    0.092346,
+    0.093279,
+    0.094211,
+    0.095143,
+    0.096075,
+    0.097007,
+    0.097939,
+    0.098871,
+    0.099804,
+    0.100736,
+    0.101668,
+    0.1026,
+    0.10835,
+    0.1141,
+    0.11985,
+    0.1256,
+    0.13135,
+    0.1371,
+    0.14285,
+    0.1486,
+    0.15435,
+    0.1601,
+    0.16585,
+    0.1716,
+    0.17735,
+    0.1831,
+    0.18885,
+    0.1946,
+    0.20035,
+    0.210533,
+    0.222933,
+    0.235333,
+    0.247733,
+    0.260133,
+    0.272533,
+    0.284933,
+    0.297333,
+    0.309733,
+    0.322133,
+    0.334533,
+    0.346933,
+    0.359333,
+    0.371733,
+    0.384133,
+    0.396533,
+    0.411678,
+    0.428194,
+    0.444711,
+    0.461228,
+    0.477744,
+    0.494261,
+    0.510778,
+    0.527294,
+    0.543811,
+    0.560328,
+    0.576844,
+    0.593361,
+    0.607133,
+    0.619533,
+    0.631933,
+    0.644333,
+    0.656733,
+    0.669133,
+    0.681533,
+    0.693933,
+    0.706333,
+    0.718733,
+    0.731133,
+    0.743533,
+    0.755933,
+    0.768333,
+    0.780733,
+    0.793133,
+    0.801791,
+    0.808577,
+    0.815364,
+    0.82215,
+    0.828936,
+    0.835723,
+    0.842509,
+    0.849295,
+    0.856082,
+    0.862868,
+    0.869655,
+    0.876441,
+    0.883227,
+    0.890014,
+    0.8968,
+    0.897576,
+    0.898353,
+    0.899129,
+    0.899906,
+    0.900682,
+    0.901459,
+    0.902235,
+    0.903012,
+    0.903788,
+    0.904565,
+    0.905341,
+    0.906118,
+    0.906894,
+    0.907671,
+    0.908447,
+    0.909224,
+    0.91,
+    0.910776,
+    0.911553,
+    0.912329,
+    0.913106,
+    0.913882,
+    0.914659,
+    0.915435,
+    0.916212,
+    0.916988,
+    0.917765,
+    0.918541,
+    0.919318,
+    0.920094,
+    0.920871,
+    0.921647,
+    0.922424,
+    0.9232,
+    0.923976,
+    0.924753,
+    0.925529,
+    0.926306,
+    0.927082,
+    0.927859,
+    0.928635,
+    0.929412,
+    0.930188,
+    0.930965,
+    0.931741,
+    0.932518,
+    0.933294,
+    0.934071,
+    0.934847,
+    0.935624,
+    0.9364,
+    0.937176,
+    0.937953,
+    0.938729,
+    0.939506,
+    0.940282,
+    0.941059,
+    0.941835,
+    0.942612,
+    0.943388,
+    0.944165,
+    0.944941,
+    0.945718,
+    0.946494,
+    0.947271,
+    0.948047,
+    0.948824,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3.92
+     },
+     {
+      "percentile": 0.2,
+      "value": 4.05
+     },
+     {
+      "percentile": 0.4,
+      "value": 4.17
+     },
+     {
+      "percentile": 0.6,
+      "value": 4.26
+     },
+     {
+      "percentile": 0.8,
+      "value": 4.38
+     },
+     {
+      "percentile": 0.9,
+      "value": 4.49
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 3.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 47081,
+   "reasoning": "(a) About 23 days remain until the December 30, 2026 close.\n\n(b) If nothing changed, the yield would be about 4.23\u20134.30%.\n\n(c) The trend since October has been downward, from 4.7% to about 4.25%. If it continued, the yield could drift to roughly 4.1\u20134.2%. Trends over three weeks are weak predictors, though, and the decline has been slowing.\n\n(d) Markets price a 25bp ECB hike on December 17 at about 96\u201398%. The hike is therefore mostly priced in, and the reaction will depend on guidance. Trading Economics' model puts the year-end level at 4.29%, but I give that little weight.\n\n(e) Low scenario: a sharp risk-off move or a growth scare, with the ECB signalling the end of its hiking cycle and inflation falling faster. Euro-area bund yields would drop and the BTP spread would tighten further. The yield could fall to about 3.8\u20133.9%.\n\n(f) High scenario: a hawkish ECB signalling more hikes, a fiscal or political shock in Italy, or a global bond selloff. The yield could return to 4.6\u20134.8%.\n\n(g) The most recent value is about 4.23% on December 4 (Bloomberg), with 4.25\u20134.30% on December 1 (Trading Economics). Both are within the last 7 days. I did not verify the MarketWatch quote, so I allow for a small source difference. Three-week volatility for the BTP 10Y is roughly 15\u201320bp as a standard deviation, so I center the forecast near 4.23% and keep the tails wide.\n\nPercentile 10: 3.92\nPercentile 20: 4.05\nPercentile 40: 4.17\nPercentile 60: 4.26\nPercentile 80: 4.38\nPercentile 90: 4.49",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051451,
+    0.052503,
+    0.053554,
+    0.054605,
+    0.055657,
+    0.056708,
+    0.057759,
+    0.058811,
+    0.059862,
+    0.060914,
+    0.061965,
+    0.063016,
+    0.064068,
+    0.065119,
+    0.06617,
+    0.067222,
+    0.068273,
+    0.069324,
+    0.070376,
+    0.071427,
+    0.072478,
+    0.07353,
+    0.074581,
+    0.075632,
+    0.076684,
+    0.077735,
+    0.078786,
+    0.079838,
+    0.080889,
+    0.081941,
+    0.082992,
+    0.084043,
+    0.085095,
+    0.086146,
+    0.087197,
+    0.088249,
+    0.0893,
+    0.090351,
+    0.091403,
+    0.092454,
+    0.093505,
+    0.094557,
+    0.095608,
+    0.096659,
+    0.097711,
+    0.098762,
+    0.099814,
+    0.100865,
+    0.101916,
+    0.106417,
+    0.112642,
+    0.118867,
+    0.125092,
+    0.131317,
+    0.137542,
+    0.143767,
+    0.149992,
+    0.156217,
+    0.162442,
+    0.168667,
+    0.174892,
+    0.181117,
+    0.187342,
+    0.193567,
+    0.199792,
+    0.208075,
+    0.217388,
+    0.2267,
+    0.236012,
+    0.245325,
+    0.254638,
+    0.26395,
+    0.273263,
+    0.282575,
+    0.291888,
+    0.3012,
+    0.310513,
+    0.319825,
+    0.329138,
+    0.33845,
+    0.347762,
+    0.357075,
+    0.366387,
+    0.3757,
+    0.385012,
+    0.394325,
+    0.404667,
+    0.417067,
+    0.429467,
+    0.441867,
+    0.454267,
+    0.466667,
+    0.479067,
+    0.491467,
+    0.503867,
+    0.516267,
+    0.528667,
+    0.541067,
+    0.553467,
+    0.565867,
+    0.578267,
+    0.590667,
+    0.602038,
+    0.61135,
+    0.620663,
+    0.629975,
+    0.639288,
+    0.6486,
+    0.657913,
+    0.667225,
+    0.676538,
+    0.68585,
+    0.695163,
+    0.704475,
+    0.713788,
+    0.7231,
+    0.732413,
+    0.741725,
+    0.751038,
+    0.76035,
+    0.769663,
+    0.778975,
+    0.788288,
+    0.7976,
+    0.80335,
+    0.8091,
+    0.81485,
+    0.8206,
+    0.82635,
+    0.8321,
+    0.83785,
+    0.8436,
+    0.84935,
+    0.8551,
+    0.86085,
+    0.8666,
+    0.87235,
+    0.8781,
+    0.88385,
+    0.8896,
+    0.89535,
+    0.897861,
+    0.898753,
+    0.899645,
+    0.900537,
+    0.90143,
+    0.902322,
+    0.903214,
+    0.904106,
+    0.904998,
+    0.90589,
+    0.906782,
+    0.907674,
+    0.908566,
+    0.909458,
+    0.91035,
+    0.911242,
+    0.912134,
+    0.913026,
+    0.913918,
+    0.91481,
+    0.915702,
+    0.916594,
+    0.917486,
+    0.918378,
+    0.91927,
+    0.920162,
+    0.921055,
+    0.921947,
+    0.922839,
+    0.923731,
+    0.924623,
+    0.925515,
+    0.926407,
+    0.927299,
+    0.928191,
+    0.929083,
+    0.929975,
+    0.930867,
+    0.931759,
+    0.932651,
+    0.933543,
+    0.934435,
+    0.935327,
+    0.936219,
+    0.937111,
+    0.938003,
+    0.938895,
+    0.939787,
+    0.94068,
+    0.941572,
+    0.942464,
+    0.943356,
+    0.944248,
+    0.94514,
+    0.946032,
+    0.946924,
+    0.947816,
+    0.948708,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3.87
+     },
+     {
+      "percentile": 0.2,
+      "value": 3.99
+     },
+     {
+      "percentile": 0.4,
+      "value": 4.15
+     },
+     {
+      "percentile": 0.6,
+      "value": 4.27
+     },
+     {
+      "percentile": 0.8,
+      "value": 4.43
+     },
+     {
+      "percentile": 0.9,
+      "value": 4.56
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 3.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 47081,
+   "reasoning": "**(a) Time left:** About 23 calendar days (roughly 16 trading days) until the December 30, 2026 close.\n\n**(b) If nothing changed:** About 4.23%, the latest dated reading from December 4, 2026.\n\n**(c) If the current trend continued:** The yield has fallen about 45\u201350bp over eight weeks, from 4.74% in early October to about 4.23% now. That pace is roughly 6bp per week. Carried forward three weeks, it gives about 4.05\u20134.10%. However, trends in bond yields tend to fade, so I give this only partial weight.\n\n**(d) Expert and market expectations:**\n- Markets price a 25bp ECB hike on December 17 at about 96\u201398% probability. It is essentially already reflected in the yield.\n- Trading Economics' model projects 4.29% by quarter-end.\n- The BTP\u2013Bund spread is around 100bp and fairly stable.\n\n**(e) Low-outcome scenario:** The ECB signals the hike is the last one, helped by falling inflation. A global bond rally follows, possibly with risk-off flows into safe assets, and the spread compresses. The yield falls to about 3.8%.\n\n**(f) High-outcome scenario:** The ECB is hawkish and signals more hikes. Combined with fiscal worries about Italy's 2027 deficit (seen at 3.4% of GDP), a global selloff or a spread blowout pushes the yield back toward 4.6\u20134.7%.\n\n**(g) Most recent value:** 4.23% on December 4, 2026, from the spread report and Bloomberg's table. I centre the forecast there, with a slight downward lean to reflect the recent trend.\n\n**Interval width:** I assume daily volatility of about 6\u20137bp. Over 16 trading days that gives a standard deviation of roughly 25\u201328bp. I widen the tails slightly for unexpected events.\n\nPercentile 10: 3.87\nPercentile 20: 3.99\nPercentile 40: 4.15\nPercentile 60: 4.27\nPercentile 80: 4.43\nPercentile 90: 4.56",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051376,
+    0.052353,
+    0.053329,
+    0.054305,
+    0.055281,
+    0.056258,
+    0.057234,
+    0.05821,
+    0.059186,
+    0.060163,
+    0.061139,
+    0.062115,
+    0.063091,
+    0.064067,
+    0.065044,
+    0.06602,
+    0.066996,
+    0.067973,
+    0.068949,
+    0.069925,
+    0.070901,
+    0.071877,
+    0.072854,
+    0.07383,
+    0.074806,
+    0.075783,
+    0.076759,
+    0.077735,
+    0.078711,
+    0.079687,
+    0.080664,
+    0.08164,
+    0.082616,
+    0.083593,
+    0.084569,
+    0.085545,
+    0.086521,
+    0.087498,
+    0.088474,
+    0.08945,
+    0.090426,
+    0.091402,
+    0.092379,
+    0.093355,
+    0.094331,
+    0.095308,
+    0.096284,
+    0.09726,
+    0.098236,
+    0.099212,
+    0.100189,
+    0.101165,
+    0.102141,
+    0.106617,
+    0.112842,
+    0.119067,
+    0.125292,
+    0.131517,
+    0.137742,
+    0.143967,
+    0.150192,
+    0.156417,
+    0.162642,
+    0.168867,
+    0.175092,
+    0.181317,
+    0.187542,
+    0.193767,
+    0.199992,
+    0.208687,
+    0.218617,
+    0.228547,
+    0.238477,
+    0.248407,
+    0.258337,
+    0.268267,
+    0.278197,
+    0.288127,
+    0.298057,
+    0.307987,
+    0.317917,
+    0.327847,
+    0.337777,
+    0.347707,
+    0.357637,
+    0.367567,
+    0.377497,
+    0.387427,
+    0.397357,
+    0.41058,
+    0.42545,
+    0.44032,
+    0.45519,
+    0.47006,
+    0.48493,
+    0.4998,
+    0.51467,
+    0.52954,
+    0.54441,
+    0.55928,
+    0.57415,
+    0.58902,
+    0.602243,
+    0.612173,
+    0.622103,
+    0.632033,
+    0.641963,
+    0.651893,
+    0.661823,
+    0.671753,
+    0.681683,
+    0.691613,
+    0.701543,
+    0.711473,
+    0.721403,
+    0.731333,
+    0.741263,
+    0.751193,
+    0.761123,
+    0.771053,
+    0.780983,
+    0.790913,
+    0.799608,
+    0.805833,
+    0.812058,
+    0.818283,
+    0.824508,
+    0.830733,
+    0.836958,
+    0.843183,
+    0.849408,
+    0.855633,
+    0.861858,
+    0.868083,
+    0.874308,
+    0.880533,
+    0.886758,
+    0.892983,
+    0.897418,
+    0.898274,
+    0.899129,
+    0.899985,
+    0.90084,
+    0.901696,
+    0.902551,
+    0.903407,
+    0.904262,
+    0.905117,
+    0.905973,
+    0.906828,
+    0.907684,
+    0.908539,
+    0.909395,
+    0.91025,
+    0.911105,
+    0.911961,
+    0.912816,
+    0.913672,
+    0.914527,
+    0.915383,
+    0.916238,
+    0.917093,
+    0.917949,
+    0.918804,
+    0.91966,
+    0.920515,
+    0.921371,
+    0.922226,
+    0.923082,
+    0.923937,
+    0.924792,
+    0.925648,
+    0.926503,
+    0.927359,
+    0.928214,
+    0.92907,
+    0.929925,
+    0.93078,
+    0.931636,
+    0.932491,
+    0.933347,
+    0.934202,
+    0.935058,
+    0.935913,
+    0.936768,
+    0.937624,
+    0.938479,
+    0.939335,
+    0.94019,
+    0.941046,
+    0.941901,
+    0.942757,
+    0.943612,
+    0.944467,
+    0.945323,
+    0.946178,
+    0.947034,
+    0.947889,
+    0.948745,
+    0.9496
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3.9
+     },
+     {
+      "percentile": 0.2,
+      "value": 4.02
+     },
+     {
+      "percentile": 0.4,
+      "value": 4.17
+     },
+     {
+      "percentile": 0.6,
+      "value": 4.27
+     },
+     {
+      "percentile": 0.8,
+      "value": 4.42
+     },
+     {
+      "percentile": 0.9,
+      "value": 4.54
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 3.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 47081,
+   "reasoning": "(a) **Time left:** About 3 weeks, or roughly 16 trading days, from 7 December to the close on 30 December 2026.\n\n(b) **If nothing changed:** The yield would close around 4.23%, the last dated reading from 4 December. The 1 December reading was 4.30%.\n\n(c) **If the current trend continued:** The yield has fallen about 45\u201350bp over roughly eight weeks, from 4.74% in early October. Extending that pace gives about 4.05\u20134.15% by 30 December. The decline has slowed lately, so this probably overstates the drift.\n\n(d) **Experts and markets:** A 25bp ECB hike on 17 December is almost fully priced (96\u201398%). Trading Economics' model projects about 4.29% at quarter-end. The BTP\u2013Bund spread is near 100bp, and Scope's outlook on Italy is positive. Markets expect little Italy-specific drama.\n\n(e) **Low-outcome scenario:** The ECB signals the hiking cycle is over, and inflation keeps falling from 3.7%. A global bond rally follows the Fed and Bank of Japan meetings, and the spread tightens further. The yield then falls to about 3.8\u20133.9%.\n\n(f) **High-outcome scenario:** The ECB sounds hawkish, perhaps signalling more hikes, or a global sell-off in bonds hits, for example from a Bank of Japan shock. Italian fiscal or 2027 deficit worries could also flare. The spread widens and the yield returns toward 4.6\u20134.7%.\n\n(g) **Most recent value:** 4.23% on 4 December 2026 (Bloomberg and the spread report). I centre the forecast on about 4.22%, with a slight downward tilt for the trend. Typical moves of about 25bp over three weeks, plus fat tails, set the width.\n\nPercentile 10: 3.9\nPercentile 20: 4.02\nPercentile 40: 4.17\nPercentile 60: 4.27\nPercentile 80: 4.42\nPercentile 90: 4.54",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.051425,
+    0.05245,
+    0.053475,
+    0.0545,
+    0.055525,
+    0.05655,
+    0.057575,
+    0.0586,
+    0.059625,
+    0.06065,
+    0.061675,
+    0.0627,
+    0.063725,
+    0.06475,
+    0.065775,
+    0.0668,
+    0.067825,
+    0.06885,
+    0.069875,
+    0.0709,
+    0.071925,
+    0.07295,
+    0.073975,
+    0.075,
+    0.076025,
+    0.07705,
+    0.078075,
+    0.0791,
+    0.080125,
+    0.08115,
+    0.082175,
+    0.0832,
+    0.084225,
+    0.08525,
+    0.086275,
+    0.0873,
+    0.088325,
+    0.08935,
+    0.090375,
+    0.0914,
+    0.092425,
+    0.09345,
+    0.094475,
+    0.0955,
+    0.096525,
+    0.09755,
+    0.098575,
+    0.0996,
+    0.100625,
+    0.10165,
+    0.10425,
+    0.11,
+    0.11575,
+    0.1215,
+    0.12725,
+    0.133,
+    0.13875,
+    0.1445,
+    0.15025,
+    0.156,
+    0.16175,
+    0.1675,
+    0.17325,
+    0.179,
+    0.18475,
+    0.1905,
+    0.19625,
+    0.202,
+    0.21193,
+    0.22186,
+    0.23179,
+    0.24172,
+    0.25165,
+    0.26158,
+    0.27151,
+    0.28144,
+    0.29137,
+    0.3013,
+    0.31123,
+    0.32116,
+    0.33109,
+    0.34102,
+    0.35095,
+    0.36088,
+    0.37081,
+    0.38074,
+    0.39067,
+    0.4006,
+    0.414123,
+    0.427645,
+    0.441168,
+    0.454691,
+    0.468214,
+    0.481736,
+    0.495259,
+    0.508782,
+    0.522305,
+    0.535827,
+    0.54935,
+    0.562873,
+    0.576395,
+    0.589918,
+    0.602038,
+    0.61135,
+    0.620663,
+    0.629975,
+    0.639288,
+    0.6486,
+    0.657913,
+    0.667225,
+    0.676538,
+    0.68585,
+    0.695163,
+    0.704475,
+    0.713788,
+    0.7231,
+    0.732413,
+    0.741725,
+    0.751038,
+    0.76035,
+    0.769663,
+    0.778975,
+    0.788288,
+    0.7976,
+    0.80335,
+    0.8091,
+    0.81485,
+    0.8206,
+    0.82635,
+    0.8321,
+    0.83785,
+    0.8436,
+    0.84935,
+    0.8551,
+    0.86085,
+    0.8666,
+    0.87235,
+    0.8781,
+    0.88385,
+    0.8896,
+    0.89535,
+    0.897861,
+    0.898753,
+    0.899645,
+    0.900537,
+    0.90143,
+    0.902322,
+    0.903214,
+    0.904106,
+    0.904998,
+    0.90589,
+    0.906782,
+    0.907674,
+    0.908566,
+    0.909458,
+    0.91035,
+    0.911242,
+    0.912134,
+    0.913026,
+    0.913918,
+    0.91481,
+    0.915702,
+    0.916594,
+    0.917486,
+    0.918378,
+    0.91927,
+    0.920162,
+    0.921055,
+    0.921947,
+    0.922839,
+    0.923731,
+    0.924623,
+    0.925515,
+    0.926407,
+    0.927299,
+    0.928191,
+    0.929083,
+    0.929975,
+    0.930867,
+    0.931759,
+    0.932651,
+    0.933543,
+    0.934435,
+    0.935327,
+    0.936219,
+    0.937111,
+    0.938003,
+    0.938895,
+    0.939787,
+    0.94068,
+    0.941572,
+    0.942464,
+    0.943356,
+    0.944248,
+    0.94514,
+    0.946032,
+    0.946924,
+    0.947816,
+    0.948708,
+    0.9496
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 201,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 3.88
+     },
+     {
+      "percentile": 0.2,
+      "value": 4.01
+     },
+     {
+      "percentile": 0.4,
+      "value": 4.16
+     },
+     {
+      "percentile": 0.6,
+      "value": 4.27
+     },
+     {
+      "percentile": 0.8,
+      "value": 4.43
+     },
+     {
+      "percentile": 0.9,
+      "value": 4.56
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 3.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 5.0,
+    "zero_point": null
+   },
+   "question_id": 47081,
+   "reasoning": "(a) **Time left:** It is 2026-12-07 and the question resolves on the 2026-12-30 close. That is about 3 weeks, or roughly 16\u201317 trading days, with holiday-thinned trading at the end of the year.\n\n(b) **If nothing changed:** The yield would close around 4.23%, the latest dated reading. Late-November and early-December readings were in the 4.23\u20134.30% range.\n\n(c) **If the current trend continued:** The yield fell about 45\u201350bp from the early-October high of about 4.74% to about 4.23% over roughly eight weeks, or about 6bp per week. Three more weeks of that would put it near 4.05\u20134.10%. Trends at this horizon are weak predictors, so I give this only a slight downward tilt.\n\n(d) **Expert and market expectations:** The market prices a 96\u201398% chance of a 25bp ECB hike on December 17, so the hike itself is largely priced in. Euro-area inflation is easing (3.7% in November, down from 4%). The BTP-Bund spread is about 100bp. Trading Economics' model expects 4.29% at quarter end. Overall, expectations centre near 4.2\u20134.3%.\n\n(e) **Low-outcome scenario:** The ECB hikes but signals this is the end of the cycle, inflation keeps falling and global bonds rally after the Fed and BoJ meetings. Italian spreads also tighten on positive rating momentum (Scope has Italy on a positive outlook). The yield then falls to about 3.8\u20133.9%.\n\n(f) **High-outcome scenario:** The ECB adds a hawkish surprise, such as signalling more hikes or faster balance-sheet runoff. Global yields spike, perhaps on a BoJ shock or strong US data, and Italian fiscal worries (a projected 3.4% deficit in 2027, pre-election spending) widen spreads again. The yield then returns to about 4.6\u20134.7%.\n\n(g) **Most recent value:** 4.23% on 2026-12-04, from the spread report and Bloomberg's table. I centre the forecast there with a slight downward tilt. Typical daily moves of about 6\u20137bp imply a standard deviation of about 25\u201328bp over the remaining period. I widen the tails for event risk around the ECB meeting.\n\nPercentile 10: 3.88\nPercentile 20: 4.01\nPercentile 40: 4.16\nPercentile 60: 4.27\nPercentile 80: 4.43\nPercentile 90: 4.56",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Italian 10Y yield rundown (as of 2026-12-07)**\n\n**Current state**\n- The latest reading I found is about 4.23%. The gap between Italian and German 10-year bond yields closed at 100.1 points on December 4. In the same report, Italy's annual bond yield fell 9.5 points to 4.23%. Bloomberg's table also shows Italy at +4.23% dated 12/04/2026.\n- Just before that, Trading Economics had the yield rising to 4.30% on December 1, 2026, marking a 0.02 percentage points increase from the previous session. Its late-November headlines described the yield at 4.25%, the lowest since September 2026.\n- Recent trend: yields were much higher in October. One report said Italy's 10-year BTP yield jumped to 4.7232%, up 10 basis points and the highest since November 2023. A Trading Economics headline from late October said the yield had reached a high of 4.74%, and held around 4.55% on October 26. The yield then declined into late November and early December.\n- Longer-term context: the 2026 range I saw runs from about 3.28% (Investing.com's 52-week low, undated) to 4.75% (its 52-week high). Trading Economics' all-time high of 14.20 in October of 1992 is not relevant to current levels.\n- I did not verify the current MarketWatch quote itself. Its figure may differ slightly from the sources above, and some Trading Economics headlines are undated or carry stale timestamps, so I relied on the dated items.\n\n**Scheduled events before December 30**\n- ECB decision on Thursday 17 December 2026, with the press conference following. The decision is published at 14:15 CET, followed by the press conference at 14:45 CET.\n- Market pricing strongly favors a hike. One source says OIS pricing implies a 96% chance of a 25bp hike at that meeting as of December 6. Another says markets price a 98.0% probability of a 25 bps hike to 2.75%. ECB officials are signaling support: Bank of France governor Moulin said a further increase will probably be necessary at the central bank's meeting this month. Eurozone inflation is 3.7% in November from 4%, the first decline in five months.\n- A dense central bank week: Fed, SNB, ECB, Bank of England and Bank of Japan decide rates from 9 to 18 December 2026.\n- I found no confirmed Italy-specific fiscal or sovereign-rating date between now and December 30. The one Trading Economics item I saw about a budget approval on December 30 refers to the 2026 budget and appears to be from 2025, so I excluded it. Italy's next general election is expected in 2027, per an October report.\n\n**Base rates and volatility**\n- I did not find a historical volatility statistic or a monthly change distribution for the BTP 10Y. The figures below are from individual episodes, not a systematic base rate.\n- Large single-day moves have happened recently. One report noted a jump of 10 basis points in early October. Trading Economics reported moves of about 40bp over four weeks in March 2026, when over the past 4 weeks, Italy 10Y Bond Yield gained 39.80 basis points.\n- From the October high near 4.7% to the early-December level near 4.2\u20134.3%, the yield fell roughly 40\u201350bp over about six weeks.\n- Trading Economics' model expects the Italy 10-Year Government Bond Yield is expected to trade at 4.29 percent by the end of this quarter. This is a model output, not a market forecast, and I did not treat it as evidence.\n\n**If nothing changed**\n- The question resolves on the December 30 close. If the yield stayed near its latest level (about 4.23\u20134.30%), the resolution would fall in that range. The main drivers in the window are the December 17 ECB decision and the broader global bond moves around it. The sources I found do not show a clear pattern for how the BTP reacts to ECB hikes that are already priced in.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate:** I found no historical count or distribution for 3-week moves in the BTP 10Y, so I cannot give a base rate. The 2026 episodes I could date:\n- Early October: the yield hit a three-year high of 4.74%, per a Trading Economics item dated 2026-10-05 (Italy's 10-Year BTP yield traded around 4.7%, easing from its highest level in three years of 4.74%).\n- Early November: held near 4.49% ahead of the US midterms, then fell to roughly 4.40%.\n- Late November to 1 December: about 4.25\u20134.35%. That is roughly 45\u201350bp down over about eight weeks.\n- One Trading Economics headline reads \"below 3.35%, lowest since December 2024.\" It is undated and conflicts with the 4.4\u20134.5% readings from the same weeks, so I treat it as stale.\n\n**Primary source:** I did not retrieve the MarketWatch page, so I have no first-hand MarketWatch value. The latest Trading Economics body text is 4.30% on 1 December. A headline dated the same day gives 4.25%, so the two conflict. The Bund was about 3.315% in the most recent item I found (about 3 days old), which implies a BTP-Bund spread near 90\u2013100bp. That is my arithmetic, not a sourced figure.\n\n**Evidence against a rise:**\n- The ECB hike appears fully priced. One item says money markets have overwhelmingly priced a 25-basis-point hike at the December 17 meeting. A hike that is already priced may not move the BTP much.\n- Market pricing has been drifting lower. BNP's November outlook noted that market expectations have come down.\n- Scope affirmed Italy at BBB+ with a positive outlook in October, pending clarity on whether the government can maintain fiscal restraint in next year's budget.\n\n**Evidence against a fall:** Fiscal concerns persist. Italy's spread hit its widest levels since mid-2025 on 1 October, and an October item cites the budget deficit is seen rising to 3.4% of GDP in 2027.\n\n**Already decided?** No. The 17 December ECB meeting is the main scheduled event, and the hike is widely expected. The yield itself has not been decided, but its reaction may be partly priced.\n\n**Could not find:** the MarketWatch quote, a dated Bloomberg figure for 4 December, any historical volatility or 3-week change statistic, and any Italy-specific sovereign event between now and 30 December.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-07T00:12:54.754770+00:00",
+ "scheduled_resolution_time": "2026-12-31T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What will be the Italian 10Y Bond Yield on December 30, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "NumericQuestion",
+ "url": "https://www.metaculus.com/questions/46823"
+}
