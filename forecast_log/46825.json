@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-08T12:11:11.489256+00:00",
+ "close_time": "2026-12-08T15:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.252824,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000787,
+   "in": 3328,
+   "out": 909,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015232,
+   "in": 1856,
+   "out": 1152,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.022462,
+   "in": 5446,
+   "out": 1157,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003271,
+   "in": 26304,
+   "out": 1281,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024688,
+   "in": 33037,
+   "out": 2768,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024474,
+   "in": 26108,
+   "out": 3727,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.16072,
+   "in": 13615,
+   "out": 5313,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00119,
+   "in": 2301,
+   "out": 1920,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-08T15:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-08T12:12:19.591487+00:00",
+ "num_forecasters": 254,
+ "open_time": "2026-12-08T12:00:00+00:00",
+ "post_id": 46825,
+ "prediction": 0.3354439146791752,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47083,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.15,
+   "question_id": 47083,
+   "reasoning": "(a) About 23 days remain until January 1, 2027, when the question closes. The truce itself expires January 10, 2027.\n\n(b) If nothing changes, no new agreement is announced before January 1. The truce runs to January 10, and any extension comes in the January 1\u201310 window, which would be too late. The question resolves No.\n\n(c) No scenario: past extensions came close to the deadline (the September announcement was about seven weeks ahead, but the formal filings came on deadline days). The USTR said it did not seek an extension at Shenzhen. A similar pattern now would mean an announcement, if any, on January 5\u201310, after the cutoff. Alternatively, talks stall or drag into January, or the truce lapses.\n\n(d) A Yes scenario: Trump and Xi, or Bessent and He Lifeng, announce in December an extension or a broader deal. This could be tied to an agriculture working group meeting, a call between the leaders, or a Chinese MOFCOM announcement. It could also come from a Federal Register notice published in late December that extends the exclusions or suspensions past January 10. A further possibility is that the question resolver treats vague statements of \"continuing the truce\" as an agreement.\n\nThe status quo and the deadline-driven pattern favor No. Governments tend to act at the last minute, and the first extension is the only documented lead time of about seven weeks. The Shenzhen summit produced no extension, and I found no December news of talks. Some chance remains of an earlier announcement, or of lenient resolution based on ambiguous statements. Federal Register notices before the holidays are possible, but the previous ones came on deadline days.\n\nProbability: 15%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.17,
+   "question_id": 47083,
+   "reasoning": "(a) About 23 days remain before January 1, 2027. The truce itself runs until January 10, 2027.\n\n(b) The status quo is that no new extension is announced before January 1. The truce would lapse on January 10, or be extended at the last minute in January, which would resolve No under the wording.\n\n(c) No scenario: the sides keep talking and nothing is announced in December. Extensions have come close to deadlines, and the formal filings landed on the deadline day (November 9\u201310). The USTR said no extension was sought in Shenzhen. A short extension, if one comes, is announced January 8\u201310, after the cutoff.\n\n(d) Yes scenario: a December trade call or cabinet meeting (Bessent/He Lifeng), or a leaders' call, produces an announcement that the arrangement continues past January 10. The extension could also come as part of a broader deal, for example on agriculture purchases. Alternatively, the Federal Register or China's commerce ministry could publish an early notice in late December. The September extension came about 48 days before expiry, so early announcements do happen. Another point is that the question creator may count loose statements, such as \"both sides agreed to continue the arrangement\", which a lenient resolver could accept.\n\nThere are also some doubts about the research. The assistant's account of the facts is internally inconsistent: it describes the original expiry as November 10, 2026 and then a September 2026 extension. The article cited in the question is dated 2026-09, and its title says \"extend to Jan 10, pledge further talks.\" The truce has been extended in short increments, each close to the deadline. With 10 days between January 1 and January 10, the chance that the announcement falls in the window before January 1 is modest. I estimate about 20%. Deadline-driven behavior pushes the announcement late, but the holiday period could pull it earlier. Another consideration is that an extension might also be reported as agreed in principle earlier.\n\nProbability: 17%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.37,
+   "question_id": 47083,
+   "reasoning": "**(a) Time left:** About 3.5 weeks. The question needs an agreement before January 1, 2027, and the truce itself expires January 10, 2027.\n\n**(b) Status quo outcome:** No. The truce currently runs only to January 10, 2027. No further extension has been announced. The November Shenzhen APEC meeting did not produce one, and the USTR reportedly said Washington did not seek one there.\n\n**(c) No scenario:** Talks drift through December without a public commitment, or the G20 in Miami (if Xi attends, likely mid-December) yields only general pledges. The extension then comes the way earlier formal actions did, through Federal Register notices and MOFCOM statements on January 9\u201310, or the truce lapses or is folded into a larger deal negotiated in January. Any of these resolves No.\n\n**(d) Yes scenario:** Trump and Xi meet at the December G20 in Miami, or Bessent and He Lifeng hold a call. Either produces an announcement before December 31 that the Kuala Lumpur arrangement continues past January 10, for example by another two to three months or until a broader deal. This would mirror the September 23 announcement, which came about seven weeks before that deadline.\n\n**Rationale:**\n- **Against Yes:**\n  - The status quo favors No.\n  - Formal actions have tended to land right at the deadline.\n  - The US showed no interest in seeking an extension at Shenzhen.\n  - One law firm expects the next short extension in January, which is after the cutoff.\n- **For Yes:**\n  - Neither side benefits from a lapse, and the truce has been extended every time so far.\n  - The September extension was announced well ahead of its deadline and tied to a leader meeting.\n  - A December G20 meeting in the US is a plausible venue for a similar announcement.\n  - Resolution needs only a credible report that the two governments agreed to continue the truce, not formal filings.\n\nWeighing the status quo and the deadline-day pattern against the December decision point, I land somewhat below even odds.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47083,
+   "reasoning": "(a) **Time left:** about 3 weeks. The question resolves on agreements made before January 1, 2027, and today is December 8, 2026.\n\n(b) **Status quo:** No further extension has been agreed. The truce currently runs to January 10, 2027. If nothing new happens before January 1, the question resolves No.\n\n(c) **No scenario:** The talks drift toward the deadline, as before. Formal filings in the Federal Register and from China's commerce ministry come on January 9\u201310, or the truce briefly lapses. A leaders' meeting at the G20 in Miami (mid-December) either doesn't happen or ends with only vague talk of \"continued talks\", with no clear agreement to extend past January 10. That timing is consistent with the November 10 filings, which landed on the deadline itself.\n\n(d) **Yes scenario:** Trump and Xi meet at the G20 at Doral (scheduled for mid-December, which the leaders reportedly agreed to attend). They announce, or Treasury Secretary Bessent announces, that the truce terms will continue, perhaps for 2\u20133 months or longer. Alternatively, Treasury or USTR announces in late December that the suspensions will be extended, ahead of formal filings in January.\n\n**Rationale:**\n- **Against Yes:**\n  - The status quo is No.\n  - The documented pattern puts formal action at the deadline.\n  - Shenzhen produced no new extension, and the US said it did not seek one there.\n  - One law firm expects the next short extension in January, which would fall after the cutoff.\n- **For Yes:**\n  - The September extension was announced about seven weeks early, tied to a leader meeting.\n  - A further leader meeting (the G20 in Miami) appears to fall within the window. That is the natural venue for announcing that the truce continues.\n  - Neither side seems to want a lapse.\n  - The resolution wording, \"agree to continue\", is fairly loose, so a leader-level statement would likely count even before formal filings.\n\nWeighing these, I put the probability somewhat below even.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.3,
+   "question_id": 47083,
+   "reasoning": "**(a) Time left:** About 23 days remain until the January 1, 2027 cutoff. The truce itself expires on January 10, 2027.\n\n**(b) Status quo:** No new extension is announced before January 1, so the question resolves No. The truce would then run to January 10, with any extension decided in the final days. An announcement between January 1 and January 10 does not count.\n\n**(c) No scenario:** Both sides keep to their usual pattern of announcing short extensions close to the deadline. The previous formalization came a day before expiry, on November 9, so a similar one would land around January 5\u20139. Alternatively, talks stall over agriculture purchases, rare earths, chips, or the Section 301 excess-capacity levy. The truce then lapses quietly, or a last-minute fix comes after January 1. Either way, nothing is agreed before the cutoff.\n\n**(d) Yes scenario:** The leaders' November APEC meeting in Shenzhen, or follow-up cabinet talks in December, produces a longer extension or a broader deal. An agriculture working group or trade council meeting could also yield an announcement before the holidays. Another route is that a November agreement already exists that I could not confirm, and it counts as an agreement made before January 1. Both sides have shown they want stability, and the September extension came about 48 days before its deadline, so an early announcement is plausible.\n\n**Weighing it:** The truce has been extended repeatedly, so an eventual extension is likely. The binding constraint is timing. The question needs the agreement before January 1, while the deadline pressure points to January 5\u201310. Extensions have been short and announced close to expiry. I found no news from late November or December of talks on a further extension. I therefore weight the status quo (No) more heavily.\n\nProbability: 30%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.42,
+   "question_id": 47083,
+   "reasoning": "**(a) Time left:** About 23 days until the January 1, 2027 cutoff. The truce itself expires January 10, 2027.\n\n**(b) Status quo outcome:** No. The current extension runs only to January 10, 2027. No further extension has been announced. Formal filings for the last extension came right at the deadline (November 9\u201310), so on that pattern any new filings would land around January 9\u201310, after the cutoff.\n\n**(c) No scenario:** The G20 in Miami/Doral in mid-December produces nothing concrete on trade, or Xi doesn't attend. Talks continue at working level, and the extension is announced or filed on January 8\u201310. Alternatively, the truce lapses briefly or gets folded into a larger negotiation in the new year.\n\n**(d) Yes scenario:** Trump and Xi meet at the G20 in mid-December, as both sides reportedly agreed in November. They announce that the truce continues, perhaps for 2\u20133 months or tied to a broader deal. Or Bessent or MOFCOM announces in late December that the suspensions will run beyond January 10.\n\n**Rationale:**\n- **For No:**\n  - The status quo resolves No.\n  - The documented pattern is short extensions with formal action on the deadline itself.\n  - The Shenzhen summit produced no extension, and USTR said it did not seek one.\n  - A law firm expects the next short extension \"in January.\"\n- **For Yes:**\n  - Neither side benefits from a lapse, and an extension is very likely eventually (roughly 85%).\n  - The first extension was announced about seven weeks ahead of its deadline, at a leader meeting.\n  - A scheduled leader meeting in mid-December is a natural moment for an \"agreement to continue.\" A verbal announcement would plausibly count even without Federal Register filings.\n- **Net:** The question is whether the announcement comes before or after January 1. I estimate a G20 meeting happens with about 60\u201370% likelihood. Given a meeting, I put the chance of an extension announcement at about 55%. Adding a small chance of a late-December ministerial announcement brings the total to roughly 40\u201345%.\n\nProbability: 42%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.38,
+   "question_id": 47083,
+   "reasoning": "**(a) Time left:** About 23 days. The question resolves on whether an agreement is reached before January 1, 2027. The truce itself runs to January 10, 2027.\n\n**(b) Status quo outcome:** No. The truce currently ends January 10, 2027, and no further extension has been announced. If nothing new is agreed in December, the question resolves No, even if an extension is announced on January 9\u201310.\n\n**(c) No scenario:** The December G20 in Miami either doesn't bring Trump and Xi together or ends without a trade announcement. Negotiators then follow the established pattern and file a short extension on or around January 9\u201310, after the cutoff. Another possibility is that talks stall over the 7.5% excess-capacity levy, rare earths or farm purchases, and the decision slips into January.\n\n**(d) Yes scenario:** Trump and Xi meet at the G20 at Doral in mid-December, as reportedly agreed at Shenzhen. They announce that the truce conditions will stay in place, either for a short period of two to three months or as part of a broader deal. This would mirror the September 23\u201324 announcement, which came about seven weeks before that deadline. Alternatively, Bessent and He Lifeng announce a continuation in late December so businesses have certainty before the holidays.\n\n**Rationale:** The status quo favors No.\n- Formal actions have landed on deadline days.\n- The US Trade Representative explicitly did not seek an extension at Shenzhen.\n- No extension had been announced by late November, which is the point in the cycle where the September extension was announced.\n- The law-firm expectation is for a January extension, which would fall after the cutoff.\n\nThere is still a real chance of Yes.\n- A likely leader-level meeting at the G20 falls inside the window, and the previous extension was announced at exactly that kind of meeting.\n- Both sides clearly want to keep the truce alive.\n- A loose public statement that \"both sides agreed to keep the arrangement in place beyond January 10\" would count.\n\nThe uncertainties are whether Xi attends the G20 in the US and whether the leaders use it to announce an extension rather than leave it to deadline filings. Weighing these, I put Yes somewhat below even odds.\n\nProbability: 38%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47083,
+   "reasoning": "**(a) Time left:** About 3 weeks. The agreement must happen before January 1, 2027, so the outcome will be known by December 31, 2026.\n\n**(b) Status quo outcome:** No. The truce currently runs to January 10, 2027, and no extension beyond that has been agreed. If nothing happens in December, the question resolves No, even if an extension comes on January 9\u201310.\n\n**(c) No scenario:** The G20 in Miami passes without a substantive Trump\u2013Xi trade announcement, perhaps because Xi doesn't attend or the leaders give only vague statements. Negotiators keep working on rare earths, chips, agriculture and the 7.5% Section 301 levy, and they follow the established pattern of acting at the deadline. That means USTR and MOFCOM filings on January 9\u201310, after the cutoff.\n\n**(d) Yes scenario:** Trump and Xi, or Bessent and He Lifeng, meet around the mid-December G20 at Doral and announce that the truce conditions will continue past January 10. That could be a short 2\u20133 month rollover or a longer deal. Alternatively, Bessent announces the extension in late December, as he did on September 23, about seven weeks before the previous deadline.\n\n**Rationale:**\n- **Against Yes (status quo):**\n  - The formal actions so far (the November 9 Chinese statement and the November 10 USTR notices) landed right at the deadline. That suggests a January 9\u201310 formalization.\n  - The US explicitly did not seek an extension at Shenzhen.\n  - Analysts saw little progress on the substantive issues.\n  - One law firm expects another short extension in January, not December.\n- **For Yes:**\n  - The previous extension was announced verbally well before the deadline, and it was tied to a leaders' meeting.\n  - A G20 summit hosted by Trump in mid-December is a natural venue for a similar announcement, if Xi or a senior Chinese delegation attends.\n  - A lapse would be costly to both sides, so an extension of some kind is very likely eventually. The only question is whether it is announced before January 1.\n  - A credible announcement by officials of an agreed extension would likely be enough to resolve Yes, even before Federal Register filings.\n\nOverall, I think an eventual extension is highly likely (about 80%+), but the chance it is announced before January 1 is somewhat below even. I weight the status quo and the deadline-driven pattern, offset by the G20 opportunity.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will the US and China extend their trade truce before 2027?**\n\n**Current state (as of 2026-12-08)**\n- The truce's expiry has already been moved once. Treasury Secretary Bessent announced on September 23, 2026 that the Busan/Kuala Lumpur-era truce, originally due November 10, would run to January 10, 2027. President Trump and President Xi met at the White House on September 24, 2026 and endorsed an extension to January 10, 2027. One source says the White House issued no readout of that meeting (17-4).\n- China formalized its side in early November. On November 9, China effectively extended its trade truce with the US by two months, after announcing it would continue to suspend certain trade measures. Its measures include keeping a 24% additional tariff on US imports suspended, with the 10% tariff retained (4-5). Measures on 11 US firms on its unreliable entities list and 16 on its export control list stay suspended through January 10, 2027 (1-6).\n- The US side was documented later. USTR published two Federal Register notices on November 10, 2026 extending all 178 Section 301 product exclusions through January 9, 2027, and keeping port fees on China-linked ships and Chinese crane duties suspended until January 10, 2027. Earlier, one analysis said the extension had not yet been formally documented (13-6), so the sources differ on timing, but the November filings resolve that point.\n- Trade flows have shrunk. US goods imports from China were $183.5 billion in the first eight months of 2026, against $219.3 billion a year earlier.\n- Open issues: agricultural purchases and a possible 7.5% US levy on Chinese goods remain open questions. The levy comes from a separate Section 301 excess-capacity probe (8-6). Rare earths and chips were left unresolved at the September summit (6-1).\n\n**Scheduled before the question closes**\n- An agriculture working group was set to meet before the end of 2026, and a trade council was to be set up (6-3). I did not find confirmed dates for either.\n- The Xi\u2013Trump meeting at APEC in Shenzhen was scheduled for November 18\u201319 (8-5). I did not find its outcome, so I cannot say whether it changed the truce.\n- Some measures expire before the truce itself. The Section 301 exclusions run through January 9, 2027, and the port-fee suspension through January 10, 2027 (15-2). A separate reading of the sources says the US port-fee suspension was set to run only to November 9 (6-8), but the November 10 notices appear to have superseded that.\n- I found no scheduled date for a formal extension decision. The natural decision point is a leader or cabinet meeting, which I could not confirm for late 2026.\n\n**Base rate for extensions**\n- The truce has been extended repeatedly. One source describes a 90-day extension signed by Trump, though the article is undated in my results. Then came the two-month extension in September, and the November formalization.\n- Pattern: extensions have been short (90 days, then two months), announced close to the deadline, and tied to leader or cabinet meetings. One market expectation was for at least a six-month extension, but the actual extension was only two months (18-9). I found no earlier case of a full lapse followed by a new deal.\n\n**How it resolves if nothing changes**\n- Without a new agreement, the truce lapses on January 10, 2027. That is after the question's January 1 cutoff, so the question would resolve No.\n- The question requires the agreement to occur before January 1, 2027. An extension announced between January 1 and January 10 would not count under the stated wording.\n- A Yes outcome requires a new announcement in December 2026, or at the latest on December 31, that continues the truce past January 10, 2027.\n\n**Gaps I could not fill**\n- The outcome of the November Shenzhen APEC meeting.\n- Any news from late November or December 2026 on talks about a further extension or a larger deal.\n- Confirmed dates for the agriculture working group or the trade council meetings.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Not decided.** The current truce ends January 10, 2027, so a further extension is not already in place. The question needs a new agreement before January 1 that runs past January 10.\n\n**1. Base rate**\n- The October 2025 Busan truce was a one-year deal, with the deal to be renegotiated in a year. Its November 10, 2026 expiry has been extended once in documented form, and I could not verify the undated 90-day extension in the first rundown.\n- The first extension was announced on September 23 that the conditions would stay in effect until 10 January 2027, about seven weeks before the deadline. Formal filings came at the deadline: the actions were meant to expire Tuesday but will now stay in place until Jan. 10, 2027, per a Federal Register filing, published around November 9\u201310.\n- My inference: the September announcement came about 48 days before the deadline. The equivalent point for January 10 was about November 23, and as of November 24 no further extension has been announced. Formal filings would likely fall on January 9\u201310, after the cutoff.\n- One law firm expects another short extension of two to three months is likely in January.\n\n**2. Primary source**\nI did not access the Federal Register, USTR or China's commerce ministry pages directly. The latest primary actions I could confirm are China's November 9 statement, which keeps measures on 11 US firms on its unreliable entities list suspended through January 10, 2027, and the November 10 USTR notices. I found no primary action after November 10.\n\n**3. Strongest evidence against Yes**\n- The Shenzhen summit on November 19 produced no extension. The US Trade Representative said Washington did not seek a truce extension in Shenzhen. Some outlets reported an extension to January 10, but that is the existing date, not a new one.\n- Analysts saw little progress. Trump and Xi left major questions over tariffs, rare earths and technology competition unresolved in public.\n- The Trump-Xi trilateral produced no trade deal. They left without a trade deal.\n- The pattern points to a January decision. Formal action has landed on deadline days, so a qualifying announcement before January 1 is less likely than one on January 9\u201310.\n\n**Possible December decision point:** One November 19 report says the leaders agreed to meet at the APEC summit in Shenzhen, and then later at the G20 at the Trump National Doral Miami golf club in Florida. I could not confirm the G20 date or any outcome.\n\n**Could not find:** any news from December 2026 on extension talks, the G20 outcome, dates for the agriculture working group or trade council, and the source for the undated 90-day extension.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-08T12:11:44.886770+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the US and China extend their trade truce before 2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46825"
+}
