@@ -1,0 +1,461 @@
+{
+ "accessed_at": "2026-12-08T21:03:27.292900+00:00",
+ "close_time": "2026-12-09T00:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.230913,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000857,
+   "in": 3559,
+   "out": 1002,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.009116,
+   "in": 1933,
+   "out": 525,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.022718,
+   "in": 5624,
+   "out": 1147,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.007099,
+   "in": 30118,
+   "out": 8175,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025685,
+   "in": 41383,
+   "out": 3093,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024579,
+   "in": 25764,
+   "out": 4006,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.1401,
+   "in": 14060,
+   "out": 4193,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000759,
+   "in": 2193,
+   "out": 1079,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-09T00:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-08T21:04:44.044180+00:00",
+ "num_forecasters": 73,
+ "open_time": "2026-12-08T21:00:00+00:00",
+ "post_id": 46827,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Anthropic",
+    "probability": 0.5271428571428571
+   },
+   {
+    "option_name": "Google",
+    "probability": 0.39571428571428574
+   },
+   {
+    "option_name": "OpenAI",
+    "probability": 0.04
+   },
+   {
+    "option_name": "xAI",
+    "probability": 0.013571428571428571
+   },
+   {
+    "option_name": "Meta",
+    "probability": 0.005
+   },
+   {
+    "option_name": "Other",
+    "probability": 0.018571428571428572
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47085,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Anthropic",
+      "probability": 0.55
+     },
+     {
+      "option_name": "Google",
+      "probability": 0.36
+     },
+     {
+      "option_name": "OpenAI",
+      "probability": 0.05
+     },
+     {
+      "option_name": "xAI",
+      "probability": 0.015
+     },
+     {
+      "option_name": "Meta",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47085,
+   "reasoning": "(a) About 24 days remain until January 1, 2027, when Metaculus checks the leaderboard.\n\n(b) If nothing changed, Anthropic would win. The research assistant reports Claude Fable 5.2 at 1525 and Google's Gemini 4 Argon at 1521. That is a 4-point gap with overlapping confidence intervals.\n\n(c) Google could overtake Anthropic in a few ways:\n- Google releases a new Gemini checkpoint in December. Google has a history of shipping late in the year and of topping Arena soon after a release.\n- New votes shift Argon's score a few points upward.\n- Anthropic's score drifts down as more votes arrive.\n\nOpenAI could also surprise with a strong creative-writing model, but it trails by about 50 points, so that is unlikely. xAI, Meta and the open-weight labs are even further back.\n\nThe research assistant's data come from third-party sites and I could not verify them. Even so, the picture is consistent across snapshots: Anthropic has led since about July with Google close behind. Anthropic's edge is small, so the lead could easily flip. I put Anthropic at about 55%, Google at about 36%, and the remainder spread across the other options, with OpenAI getting the largest share.\n\nOption_A: 0.55\nOption_B: 0.36\nOption_C: 0.05\nOption_D: 0.015\nOption_E: 0.005\nOption_F: 0.02\n\nAnthropic: 0.55\nGoogle: 0.36\nOpenAI: 0.05\nxAI: 0.015\nMeta: 0.005\nOther: 0.02",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Anthropic",
+      "probability": 0.52
+     },
+     {
+      "option_name": "Google",
+      "probability": 0.41
+     },
+     {
+      "option_name": "OpenAI",
+      "probability": 0.04
+     },
+     {
+      "option_name": "xAI",
+      "probability": 0.015
+     },
+     {
+      "option_name": "Meta",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.01
+     }
+    ]
+   },
+   "question_id": 47085,
+   "reasoning": "(a) About 24 days remain until Jan 1, 2027, and the result is known when Metaculus checks the page on or after that date.\n\n(b) Status quo: Anthropic leads, with Claude Fable 5.2 at about 1525 against Gemini 4 Argon at about 1521. The research is conflicting, though. One aggregator dated Dec 2 shows Gemini 4 Carbon at 1535 as #1. That could be a different board or a different scoring method, or it could be real. The two sources conflict, and I cannot resolve that.\n\n(c) Unexpected outcome: Google releases a new Gemini model or checkpoint in December, or Gemini 4 Carbon's score rises as votes accumulate, and it passes Anthropic. Google has often launched models in late in the year. Alternatively, OpenAI ships a strong creative-writing model, but its best is about 50 points behind, so that is unlikely. Another route is an Anthropic release that widens its lead.\n\nGoogle is a serious threat because the gap is small, the confidence intervals overlap, and the Dec 2 report favors Google. Anthropic has been ahead in most recent snapshots and has a status quo advantage. I put Anthropic at about 52% and Google at about 41%. The remaining options get small probabilities, with OpenAI a bit above the rest.\n\nOption_A: 0.52\nOption_B: 0.41\nOption_C: 0.04\nOption_D: 0.015\nOption_E: 0.005\nOption_F: 0.01\n\nAnthropic: 0.52\nGoogle: 0.41\nOpenAI: 0.04\nxAI: 0.015\nMeta: 0.005\nOther: 0.01",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Anthropic",
+      "probability": 0.5
+     },
+     {
+      "option_name": "Google",
+      "probability": 0.4
+     },
+     {
+      "option_name": "OpenAI",
+      "probability": 0.06
+     },
+     {
+      "option_name": "xAI",
+      "probability": 0.015
+     },
+     {
+      "option_name": "Meta",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47085,
+   "reasoning": "(a) About 3.5 weeks remain, from Dec 8, 2026 to Jan 1, 2027. The question is checked on or after Jan 1.\n\n(b) The status quo is Anthropic on top, with Claude Fable 5.2 Max at about 1525 against Google's Gemini 4 Argon at about 1521. The margin is thin.\n\n(c) An unexpected outcome would be Google taking the lead. Gemini 4 Carbon could be released or updated with a score above 1530, and one aggregator already shows it at 1535 on Dec 2. Google could also win through ordinary vote drift, since the confidence intervals overlap. A surprise OpenAI release is a smaller risk. A pre-release model such as a new GPT, or a Grok model, could jump ahead, but OpenAI trails by 50 or more points. Alibaba or another lab would need an even bigger jump.\n\nThe research is conflicted. Most snapshots put Anthropic first, but the Dec 2 Carbon reading would put Google first if it is real. Its source is a single aggregator with no method shown. The two labs are within a few points, and Google has been closing in. It also leads the overall text board. Lead changes happen roughly every month or two. Google also often ships updates around December, which adds some upside for it.\n\nI put Anthropic at about 50% and Google at about 40%. OpenAI gets about 6%, and xAI, Meta and Other get small shares.\n\nOption_A: 0.5\nOption_B: 0.4\nOption_C: 0.06\nOption_D: 0.015\nOption_E: 0.005\nOption_F: 0.02\n\nFinal probabilities:\nAnthropic: 0.5\nGoogle: 0.4\nOpenAI: 0.06\nxAI: 0.015\nMeta: 0.005\nOther: 0.02",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Anthropic",
+      "probability": 0.5499999999999999
+     },
+     {
+      "option_name": "Google",
+      "probability": 0.39
+     },
+     {
+      "option_name": "OpenAI",
+      "probability": 0.03
+     },
+     {
+      "option_name": "xAI",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Meta",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.015
+     }
+    ]
+   },
+   "question_id": 47085,
+   "reasoning": "(a) **Time left:** About 24 days. The question resolves on the first check on or after January 1, 2027.\n\n(b) **Status quo:** Anthropic. Most snapshots, including the closest arena.ai page found, show Claude Fable 5.2 (Max) first at about 1,525. Gemini 4 Argon is second at about 1,521.\n\n(c) **Unexpected scenario:** OpenAI wins if it ships an unannounced frontier model in late December, such as a GPT-6.5 tuned for creative writing, and it jumps 50+ points to first. A less extreme upset is that an open-weight model from Alibaba or DeepSeek surges.\n\n**Rationale:**\n- **Status quo favors Anthropic.** Anthropic leads in most December readings, and there is little time for change. With no confirmed frontier launches before January 1, the lab-level order is probably fairly stable.\n- **The lead is fragile.**\n  - The gap is about 4 points, and the confidence intervals overlap.\n  - The lab-level lead flipped Anthropic \u2192 Google \u2192 Anthropic between October and November.\n  - One aggregator dated December 2 shows Gemini 4 Carbon (High) at 1535.1, which would mean Google already leads by about 10 points. It is unverified and conflicts with the arena.ai snapshot. Still, Carbon tops the overall text board, so it is not implausible.\n- **Google's chances.** Combining vote drift, the possibility that the Carbon figure is real, and the chance of a late Google release, I put Google at roughly 37\u201340%.\n- **Everyone else.** OpenAI trails by about 50 points, so it would need a major release. xAI ranks around 19th, and Meta is not near the top. Open-weight leaders like Qwen sit around 1,469, so \"Other\" is unlikely within 24 days.\n\nOption_A: 0.55\nOption_B: 0.39\nOption_C: 0.03\nOption_D: 0.01\nOption_E: 0.005\nOption_F: 0.015",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Anthropic",
+      "probability": 0.52
+     },
+     {
+      "option_name": "Google",
+      "probability": 0.4
+     },
+     {
+      "option_name": "OpenAI",
+      "probability": 0.04
+     },
+     {
+      "option_name": "xAI",
+      "probability": 0.015
+     },
+     {
+      "option_name": "Meta",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47085,
+   "reasoning": "**(a) Time left:** About 24 days. The question resolves on the leaderboard as checked on or after January 1, 2027.\n\n**(b) Status quo:** Anthropic is most likely first. The latest arena.ai-sourced snapshots show Claude Fable 5.2 (Max) at about 1,525 and Gemini 4 Argon at about 1,521, with overlapping confidence intervals. One aggregator dated Dec 2 instead shows Gemini 4 Carbon (High) at 1,535, which would mean Google already leads. That figure is unverified and conflicts with the arena.ai page, but it adds real uncertainty about the current state.\n\n**(c) Unexpected-outcome scenario:** Google ships a December model update, such as a Gemini 4 Ultra or a refreshed Carbon/Argon checkpoint, or simply gains a few points as votes accumulate. Google has a history of December releases. OpenAI could surprise with a GPT-6.x release tuned for style and creative writing, but it would need to gain roughly 50 points, which is unlikely within three weeks. xAI, Meta and Others (Qwen, GLM, DeepSeek) are far back, and a December release of an open-weight model taking first in creative writing would be unprecedented.\n\n**Rationale:**\n- **Status quo vs. volatility:** The status quo deserves extra weight, but the lab-level lead flipped twice between October and November, and the margin is within the noise.\n- **Conflicting source:** The Dec 2 report of Carbon at 1,535 may mean Google is already ahead.\n- **Release timing:** Google's December release pattern gives it more upside over this window than Anthropic.\n- **Net view:** Anthropic is a modest favorite, Google a strong second, and the remaining options share a small tail.\n\nOption_A: 0.52\nOption_B: 0.40\nOption_C: 0.04\nOption_D: 0.015\nOption_E: 0.005\nOption_F: 0.02",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Anthropic",
+      "probability": 0.5499999999999999
+     },
+     {
+      "option_name": "Google",
+      "probability": 0.38
+     },
+     {
+      "option_name": "OpenAI",
+      "probability": 0.03
+     },
+     {
+      "option_name": "xAI",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Meta",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.025
+     }
+    ]
+   },
+   "question_id": 47085,
+   "reasoning": "(a) **Time left:** About 24 days. The question resolves when the leaderboard is checked on or after January 1, 2027.\n\n(b) **Status quo:** Anthropic. Claude Fable 5.2 (Max) leads at about 1,525. Google's Gemini 4 Argon is about 4 points behind, and the confidence intervals overlap. Several snapshots from late November and December show this order, including the arena.ai creative-writing page itself.\n\n(c) **Unexpected-outcome scenario:** Google takes or already holds #1. One aggregator updated December 2 lists Gemini 4 Carbon (High) at 1,535 on creative writing. If that is accurate, possibly after a recent score refresh, Google already leads. Alternatively, ordinary vote drift could flip the 4-point gap, since the order flipped Anthropic \u2192 Google \u2192 Anthropic within October\u2013November. A less likely path is a surprise frontier release or a new codename model added to the board before January 1. That could come from OpenAI (GPT-6.x) or an open-weight lab such as Qwen. Releases are less likely over the holidays, and those labs are 50+ points back.\n\n**Rationale:**\n- Most sources, including the closest primary-source page, show Anthropic narrowly ahead. With little time left and few launches expected in late December, the status quo deserves the most weight.\n- The gap is small and the intervals overlap. The lead has changed hands recently, and one source claims Google already leads by about 10 points. That keeps Google's chance substantial.\n- OpenAI, xAI, Meta and other labs would need a major new model that also jumps roughly 50 points within three weeks. Each gets only a small allowance for surprises.\n\nOption_A: 0.55\nOption_B: 0.38\nOption_C: 0.03\nOption_D: 0.01\nOption_E: 0.005\nOption_F: 0.025",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Anthropic",
+      "probability": 0.53
+     },
+     {
+      "option_name": "Google",
+      "probability": 0.39
+     },
+     {
+      "option_name": "OpenAI",
+      "probability": 0.04
+     },
+     {
+      "option_name": "xAI",
+      "probability": 0.015
+     },
+     {
+      "option_name": "Meta",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47085,
+   "reasoning": "**(a) Time left:** About 24 days, from December 8, 2026 until the check on or after January 1, 2027.\n\n**(b) Status quo outcome:** Anthropic. The most consistent snapshots, including the closest arena.ai page found, show Claude Fable 5.2 (Max) at 1,525 ahead of Google's Gemini 4 Argon at 1,521. Claude Opus 5.5 and Gemini 4 Carbon are both at about 1,518.\n\n**(c) Unexpected scenario:** The lab ranking could flip to Google in three ways:\n- **Vote drift:** the margin is about 4 points with overlapping confidence intervals, so a few weeks of new votes could reverse it.\n- **The conflicting figure is right:** a Dec 2 aggregator listing Gemini 4 Carbon at 1,535 may reflect the current board, meaning Google already leads.\n- **A December release:** Google has a history of December launches (Gemini 2.0 in Dec 2024, Gemini 3 Flash in Dec 2025).\n\nA less likely upset is a surprise OpenAI frontier release, such as a GPT-6.x successor, jumping roughly 50 points. Even less likely is an open-weight model, such as a Qwen or Chinese lab release, reaching the top.\n\n**Rationale:**\n- Anthropic holds the status quo, and a short window favours it.\n- However, the lead has changed hands between Anthropic and Google at least twice from October to November, and the gap is tiny.\n- One unverified source already shows Google ahead by about 10 points.\n- The research also could not confirm whether the official page uses style control, which could change the order.\n- I therefore give Google substantial probability, somewhat below Anthropic.\n- The other labs are 50 or more points back, which is hard to close in three weeks without a major launch. Each gets only a small residual.\n\nOption_A: 0.53\nOption_B: 0.39\nOption_C: 0.04\nOption_D: 0.015\nOption_E: 0.005\nOption_F: 0.02",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Anthropic",
+      "probability": 0.52
+     },
+     {
+      "option_name": "Google",
+      "probability": 0.4
+     },
+     {
+      "option_name": "OpenAI",
+      "probability": 0.04
+     },
+     {
+      "option_name": "xAI",
+      "probability": 0.015
+     },
+     {
+      "option_name": "Meta",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47085,
+   "reasoning": "(a) **Time left:** About 24 days. The question resolves on the first check on or after January 1, 2027.\n\n(b) **Status quo:** Anthropic leads. Claude Fable 5.2 (Max) is at about 1,525, ahead of Google's Gemini 4 Argon at about 1,521. The intervals overlap, and Opus 5.5 and Gemini 4 Carbon are close behind at about 1,518.\n\n(c) **Unexpected-outcome scenario:** Google makes a December drop, such as a Gemini 4.x Ultra or an updated Argon or Carbon checkpoint, as it did with releases in December 2024. Or the disputed Dec 2 aggregator reading of Gemini 4 Carbon at 1,535 turns out to reflect the real board. Either way, Google takes #1 by a few points. Less likely, OpenAI ships a surprise GPT-6.x creative-writing-tuned model. Even then it would need to gain more than 50 points in weeks, which is very unlikely.\n\n**Rationale:**\n- **Status quo favors Anthropic.** It is #1 in most of the December-dated readings, including the closest thing to the primary source (the arena.ai creative-writing page).\n- **The margin is tiny.** The lead is about 4 points with overlapping confidence intervals. Shifts in vote accumulation alone could flip it.\n- **The lead changes often.** It went Anthropic \u2192 Google \u2192 Anthropic between October and November.\n- **There is evidence of a Google lead now.** One aggregator, dated Dec 2, shows Gemini 4 Carbon at #1 by about 10 points. It conflicts with other sources and shows no method, so I give it some weight but not much.\n- **Google also leads the overall text board** with Carbon. That board is distinct, but its strength sometimes carries over into creative writing.\n- **No confirmed frontier launches are scheduled for December.** This supports the status quo, but surprise releases and silent model updates happen.\n- **Everyone else is far behind.** OpenAI's best (GPT-6.2 Astra, about 1,471), Qwen (about 1,469) and xAI (ranked around 19th) trail by more than 50 points. Closing that gap in three weeks would take a major release.\n\nWeighing these, Anthropic is a modest favorite and Google a strong second.\n\nOption_A: 0.52\nOption_B: 0.40\nOption_C: 0.04\nOption_D: 0.015\nOption_E: 0.005\nOption_F: 0.02",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Arena Creative Writing, top lab as of Dec 8, 2026**\n\nI did not open the live arena.ai leaderboard. Everything below comes from third-party sites that report Arena data, and they sometimes disagree on names, dates, and scores.\n\n**Current state**\n- **Leader: Anthropic.** Benchlm says Claude Fable 5.2 scored 1,525 \u00b118 and Gemini 4 Argon 1,521 \u00b19, with Arena scores as of December 6, 2026. The margin is 4 points, and the confidence intervals overlap.\n- A board dated Nov 22, 2026 showed the same order: Claude Fable 5.2 (Max) at 1,525, Gemini 4 Argon (High) at 1,521 and Claude Opus 5.5 (High) at 1,518.\n- **Google is second**, with Gemini 4 Argon as its top model. Gemini 4 Carbon was also near the top in an earlier snapshot, at 1515.\n- **Everyone else is well back.** The best-rated ChatGPT model there was 1,454 for GPT-6.1 Sol in the November snapshot. A newer snapshot lists GPT-6.2 Astra at 1,471 as ChatGPT's best. One source says Grok-4.6 is ranked 19th. Open-weight leader Qwen3.8 Max was at 1,469, level with Claude Sonnet 5.5.\n- **Source conflict:** One site claims the top entry is a Gemini 4 variant at 1519. That conflicts with the Opus 5.5 figure of 1,520 cited above, and the page is older, so I'd treat it as stale.\n\n**Scheduled before Jan 1, 2027**\n- I found no confirmed frontier text-model launch from Anthropic, Google, or OpenAI scheduled for December. The December releases I found were mostly smaller or open-weight models, such as GLM-5.4 from Z.AI on December 2, 2026 and Qwen4-35B-A3B from Alibaba on December 4. Gemini Nano Banana 3 was listed for December 8, but it is an image model, so it is unlikely to affect this board.\n- I did not check for announced Arena-specific events or pre-release codename testing on the platform.\n\n**Base rate of lead changes**\n- Earlier in 2026 Google held #1. One snapshot listed Gemini 3 Pro at 1490 ahead of Claude Opus 4.6, but that page is old and its date is unclear.\n- By July 2026, Anthropic led with claude-fable-5 at 1512.8, according to a page dated July 20.\n- By late October and November, Anthropic was still on top, with Google close behind.\n- Based on these snapshots, the #1 lab has changed roughly once or twice a year, and the top two labs have been within a few points of each other for months. These are sparse snapshots, so the true change frequency is uncertain.\n\n**Resolution if nothing changes**\n- Anthropic would be the top lab on Jan 1, 2027, with Google second. Because the gap is about 4 points with overlapping intervals, the top spot could change after new votes or a new release. The tie rule would apply only if two labs had identical scores.\n- The lab-level result depends on each lab's best model. I did not confirm whether the official page ranks by style-controlled score or another method.\n\n**What I couldn't find**\n- A direct reading of the live arena.ai leaderboard from December 2026.\n- Confirmed release dates for any model expected before the question closes.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate.** I could not find a count of creative-writing #1 changes over 2024\u20132026. Snapshots show at least two lab-level changes in about four months:\n- Anthropic's claude-fable-5 led on July 20, 2026 at 1512.8, per a LMArena creative writing board published July 20, 2026.\n- On Oct 20, Claude Opus 5.5 (1,519) led, followed by Gemini 4 Argon (1,516).\n- In November, Gemini 4 Argon took first place on Arena's creative-writing board from Opus 5.5.\n- By late November, Claude Fable 5.2 Max at 1,525 led, with Gemini 4 Argon High at 1,521.\n\nSo the lab-level lead moved Anthropic \u2192 Google \u2192 Anthropic between October and late November. The lead has been 1\u20136 points for months.\n\n**Primary source.** I did not open the question's URL (the `?rankBy=labs` view). The closest page I found is the text creative-writing board at arena.ai, which has no visible date. It lists Fable 5.2 Max at 1,525, Argon at 1,521, Opus 5.5 at 1,518 and Gemini 4 Carbon at 1,518. The first rundown's \"Dec 6\" Benchlm date does not match my source: the Benchlm pages I saw are dated November 6.\n\n**Strongest evidence against an Anthropic #1:**\n- A page updated Dec 2, 2026 lists Gemini 4 Carbon (High) (1535.1) at #1. If correct, Google already leads by about 10 points. This is a single aggregator with no method shown, so it conflicts with the arena.ai snapshot and needs checking.\n- Gemini 4 Carbon also leads overall text rankings (1527 on the Dec 2026 text board). That is a different board and should not be conflated with creative writing.\n- Argon's interval overlaps Fable 5.2's, so a few new votes could flip the order.\n\n**Evidence for Anthropic:** A December list still shows Claude Fable 5.2 as #1 on Arena creative writing (1525).\n\n**Already decided?** No. I found nothing that fixes the result before January 1. The main open question is whether the Dec 2 Carbon figure is real.\n\n**What I couldn't find:**\n- The live leaderboard or the `rankBy=labs` view, or any dated reading from December 2026.\n- Whether the official page uses style control, which affects the ranking.\n- Any count of creative-writing crown changes over a longer window.\n- Release dates for frontier models. I did not check for pre-release Arena testing either.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-08T21:04:04.375483+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46827"
+}
