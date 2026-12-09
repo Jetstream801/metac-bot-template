@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-09T15:02:05.617315+00:00",
+ "close_time": "2026-12-09T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.294405,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001094,
+   "in": 3850,
+   "out": 1418,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012482,
+   "in": 2556,
+   "out": 737,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.033358,
+   "in": 7044,
+   "out": 1927,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003209,
+   "in": 26048,
+   "out": 1210,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038912,
+   "in": 65662,
+   "out": 4691,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024797,
+   "in": 26249,
+   "out": 4345,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.17938,
+   "in": 17610,
+   "out": 5447,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001173,
+   "in": 3045,
+   "out": 1737,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-09T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-09T15:03:26.292452+00:00",
+ "num_forecasters": 30,
+ "open_time": "2026-12-09T15:00:00+00:00",
+ "post_id": 46934,
+ "prediction": 0.3698745875566937,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47188,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.42,
+   "question_id": 47188,
+   "reasoning": "(a) Today is 2026-12-09. The question closes when CBP publishes November data, or on Dec 31, 2026 if it doesn't publish by then. That is at most about 22 days, and the figure is likely to appear in mid-December.\n\n(b) Status quo: the recent southwest land border total (Border Patrol apprehensions plus port-of-entry inadmissibles) has run around 11,000\u201313,000 a month. The estimate for October 2026 is about 11,443, but that number is unverified. If nothing changed, November would land near 10,700\u201311,200, essentially on the threshold. Publication before Jan 1 is likely.\n\n(c) No scenario: Border Patrol apprehensions fall about 8% from October to about 7,600, and inadmissibles stay near 3,100\u20133,300. The total is then about 10,800, under 11,000. Another route to No is that CBP publishes late, or that the resolver reads only the apprehension line.\n\n(d) Yes scenario: apprehensions hold at about 8,300 or rise, for example on the Laredo uptick, and inadmissibles stay near 3,300\u20133,500. The total is then about 11,600\u201311,800, above 11,000.\n\nThe research assistant's figures have some problems. Its October apprehension number is 8,288 and its inadmissible number for the southwest is uncertain. The inadmissibles it lists are in the 3,000\u20133,900 range, and the sum for Oct 2025 is 11,703. The real CBP figure for Nov 2025 on the southwest land border page was about 10,960, which is consistent with that.\n\nFor November 2026, the year-on-year approach gives about 4% above 10,960, or roughly 11,400. The month-over-month approach from the 11,443 October figure gives about 10,750. Averaging the two gives about 11,000, so this is close to a coin flip. Apprehensions in September (8,936) were above October (8,288). The seasonal drop from October to November in 2025 was partly driven by a general decline in that period. November has 30 days against October's 31, which gives a slight downward pull.\n\nThe resolver might read the headline apprehension number, which would be No. There is also a small risk of late publication. These both lean toward No. Overall I estimate about 42%.\n\nProbability: 42%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.36,
+   "question_id": 47188,
+   "reasoning": "**(a) Time left:** About 22 days remain until January 1, 2027. CBP will probably publish the November figures in mid-December, so the outcome should be known within one to two weeks.\n\n**(b) Status quo outcome:** The status quo points to No, though only modestly. November 2025 came in just under the threshold, at about 10,960. Applying the usual October-to-November decline to October 2026 gives about 10,700\u201311,200. As of the latest snapshot, November 2026 had not been published.\n\n**(c) No scenario:** Border Patrol apprehensions fall about 8% from October's 8,288 to roughly 7,600. Port-of-entry inadmissibles stay near 3,000\u20133,300. The combined total lands around 10,600\u201310,900, below 11,000. A No also results if CBP publishes late, after January 1, or if the resolver reads only the Border Patrol apprehension line, which is well below 11,000.\n\n**(d) Yes scenario:** Apprehensions hold near 8,000\u20138,300, as in a year-over-year increase like October's roughly 4% rise. Inadmissibles stay at about 3,400 or higher. The combined total comes in around 11,300\u201311,700, and CBP publishes in mid-December.\n\n**Weighing:** The estimate is centered slightly below 11,000, with considerable noise of roughly \u00b1700. I put about 40% on the combined total exceeding 11,000. Publication risk is small but real, and so is the risk of a narrower reading by the resolver. Both reduce the Yes probability a little.\n\nProbability: 36%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.42,
+   "question_id": 47188,
+   "reasoning": "(a) Time left: the outcome is known once CBP publishes November 2026 data, which is likely in mid-December. The hard deadline is January 1, 2027, so at most about 22 days remain.\n\n(b) Status quo: November 2025 came in at about 10,960 on the combined southwest land border measure (apprehensions plus port-of-entry inadmissibles), just under 11,000. October 2026 looks slightly above October 2025 (apprehensions 8,288 vs 7,987). The unverified October 2026 total is about 11,400, but that source conflicts with CBP on other figures. A typical October-to-November decline of 3\u20138% puts November 2026 at roughly 10,700\u201311,200, essentially at the threshold, with a slight lean below.\n\n(c) No scenario: seasonal softening cuts apprehensions to about 7,600\u20137,800, and port-of-entry inadmissibles stay near 3,000\u20133,300. The total lands around 10,700\u201310,900. A No would also follow if CBP publishes late (after December 31) or if the resolver reads only the Border Patrol apprehension line (about 7,500\u20138,500).\n\n(d) Yes scenario: apprehensions hold near 8,000\u20138,300, as the Laredo Sector uptick suggests, and inadmissibles run at 3,400 or more as in Oct-25 and Nov-25. The total is then about 11,300\u201311,700 and CBP publishes in mid-December.\n\nThis is close to a coin flip, with a small lean to No from the seasonal dip, the November 2025 precedent, and the resolution ambiguity and timing risk.\n\nProbability: 42%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.37,
+   "question_id": 47188,
+   "reasoning": "(a) **Time left:** About 1\u20133 weeks. CBP usually publishes monthly data in mid-December. The October 2026 data came out November 16, so the November figure should appear before January 1, 2027.\n\n(b) **Status quo:** Most likely No, but it is close. The total that counts is Border Patrol apprehensions plus port-of-entry inadmissibles, as shown on the Southwest Land Border Encounters page.\n- For October 2026, that total is roughly 11,300\u201311,500. This rests on CBP's 8,288 apprehensions plus about 3,000\u20133,200 inadmissibles. The 11,443 figure is from a third-party site and is unverified.\n- The total has been falling since the May peak of about 13,500. September to October dropped about 7% on apprehensions.\n- November 2025 fell about 6% from October 2025, to 10,960.\n- Carrying that seasonal and trend decline forward puts November 2026 near 10,600\u201311,000.\n\n(c) **No scenario:** The seasonal slide continues. Apprehensions fall to about 7,600\u20138,000 and inadmissibles stay near 3,000, for a total around 10,700. Alternatively, CBP publishes late or the resolver reads only the apprehension line; either also gives No.\n\n(d) **Yes scenario:** Apprehensions hold near October's level, helped by the Laredo uptick. Inadmissibles tick back up toward 3,400\u20133,600. The total lands at 11,200 or more.\n\n**Rationale:** The threshold sits right in the expected range. The most direct precedent, November 2025, came in just under 11,000. Both the downward trend since May and the usual November dip point slightly below the line. There is also a small extra chance of No from late publication or a narrower reading of which figure counts. Year-on-year levels running about 4% higher keep Yes very plausible.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.36,
+   "question_id": 47188,
+   "reasoning": "**(a) Time left:** The answer should be known in about 1\u20133 weeks. CBP usually publishes monthly data in mid-December (October's data came out November 16). The deadline is January 1, 2027.\n\n**(b) Status quo:** October 2026 Southwest Land Border Encounters were about 11,400. That is 8,288 Border Patrol apprehensions plus an estimated 3,100 port-of-entry inadmissibles, which matches the unverified 11,443 figure. October sits just above the threshold, but the usual October-to-November seasonal dip points slightly below 11,000.\n\n**(c) No scenario:** November follows last year's pattern and falls about 6\u20138%.\n- Apprehensions come in near 7,600 and inadmissibles near 3,100, for a total of about 10,700.\n- Alternatively, CBP's release slips past December 31.\n- Or the resolver uses only the Border Patrol apprehension line.\n\n**(d) Yes scenario:** The 2026 pattern stays flat instead of dipping.\n- October apprehensions were up 4% year on year, and Laredo is rising.\n- November apprehensions stay around 8,000+ and inadmissibles near 3,200, giving about 11,200+.\n\n**Rationale:**\n- November 2025 came in at 10,960, just under the threshold.\n- This year's level is a few percent higher on apprehensions but lower on inadmissibles (about 3,000\u20133,100 recently, versus about 3,600 last fall).\n- Scaling October 2026 (about 11,400) by last year's November-to-October ratio of 0.937 gives about 10,700.\n- Scaling November 2025 by the year-on-year change in the combined total (11,400 vs 11,703, roughly \u22123%) gives about 10,650.\n- Both central estimates land slightly below 11,000, with a monthly spread of roughly \u00b1700. That puts the chance of exceeding 11,000 at around 35\u201340%.\n- Small extra risks for No: publication timing, and the possibility that the resolver reads the narrower apprehension figure.\n\nProbability: 36%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47188,
+   "reasoning": "**(a) Time left:** About 1\u20133 weeks. CBP usually publishes monthly figures in mid-December. The October 2026 data came out on November 16, and November 2025 data appeared in a DHS release on December 4 and a CBP release around December 16. The deadline is January 1, 2027.\n\n**(b) Status quo:** The seasonal pattern points slightly to No.\n- October 2026 Border Patrol apprehensions were 8,288. Adding roughly 3,000\u20133,400 port-of-entry inadmissibles puts the October combined total at about 11,300\u201311,700.\n- November 2025 fell about 6\u20138% from October and ended at 10,960, just under the threshold.\n- Applying the same drop to 2026 gives about 7,600 apprehensions plus about 3,100 inadmissibles, or roughly 10,700.\n\n**(c) No scenario:**\n- The usual November dip holds: apprehensions fall to about 7,500 and inadmissibles stay near September's roughly 3,000, so the total lands around 10,500\u201310,900.\n- Or CBP's statistical release slips past January 1.\n- Or the resolver uses only the headline Border Patrol apprehension figure, which will be well under 11,000.\n\n**(d) Yes scenario:**\n- Apprehensions stay close to October's level, around 8,000 or more. Laredo Sector reached its highest monthly total of the second Trump term in October, so recent pressure is upward.\n- Port-of-entry inadmissibles hold around 3,200\u20133,500.\n- That would push the combined total to about 11,200\u201311,500, published in mid-December.\n\n**Rationale:** The threshold sits almost exactly at the projected value. Last year's November was just below 11,000. This year is running about 4% above last year on apprehensions, which roughly offsets the seasonal decline. Several things pull the estimate slightly below even odds:\n- the Oct\u2013Nov seasonal decline,\n- the lower inadmissibles in recent months (September was 3,028),\n- a small risk that publication slips past the deadline,\n- possible confusion about which figure the resolver uses.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.36,
+   "question_id": 47188,
+   "reasoning": "**(a) Time left:** CBP normally publishes monthly figures in mid-month. That puts the November 2026 release around mid-December 2026, about one to two weeks from today. The resolution deadline is January 1, 2027, about 3 weeks away.\n\n**(b) Status quo:** Recent seasonal patterns point to No, though only narrowly.\n- October 2026 Border Patrol apprehensions were 8,288.\n- Port-of-entry inadmissibles have recently run about 3,000\u20133,400.\n- That puts the October combined southwest land border total at roughly 11,300\u201311,700.\n- November usually dips. From October to November 2025 the combined total fell about 6%, from 11,703 to 10,960.\n- Applying a similar dip gives a November 2026 estimate of about 10,600\u201311,000, just under the threshold.\n\n**(c) No scenario:**\n- The usual seasonal dip continues, and November lands near 10,500\u201310,900.\n- Or the resolver uses only the Border Patrol apprehension line, which would be about 7,500. That would be No regardless.\n- Or CBP's release slips past year-end, which also resolves No.\n\n**(d) Yes scenario:**\n- Apprehensions stay near October's level, helped by the Laredo uptick.\n- Port-of-entry inadmissibles return to about 3,400\u20133,600.\n- Together these push the combined total to around 11,200 or more, and CBP publishes it in mid-December as usual.\n\n**Rationale:**\n- The threshold sits near the median of my central estimate, with a slight lean below it because of the November seasonal pattern.\n- The trend matters. Apprehensions are running about 4% above last year, which favors Yes. Inadmissibles are trending lower (about 3,000 in September 2026 versus about 3,600 in November 2025), which favors No.\n- Smaller risks add to No: the release could be late, and the resolver could read only the apprehension line.\n- Monthly noise of roughly \u00b1700 means the outcome is far from settled.\n\nProbability: 36%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.35,
+   "question_id": 47188,
+   "reasoning": "**(a) Time left:** About 1\u20133 weeks. November data usually comes out in mid-December; October 2026 data was released November 16. The deadline is January 1, 2027.\n\n**(b) Status quo outcome:** No, but only narrowly. The seasonal pattern puts November just under 11,000 on the combined measure (Border Patrol apprehensions plus port-of-entry inadmissibles).\n\n**(c) No scenario:** The usual October-to-November dip continues.\n- Apprehensions fall about 8% from October's 8,288, to roughly 7,600.\n- Port-of-entry inadmissibles stay near the recent ~3,000\u20133,100 level, below late-2025's ~3,600\u20133,700.\n- The total lands around 10,600\u201310,800.\n- A smaller risk is that CBP publishes late, after January 1.\n\n**(d) Yes scenario:** November does not dip.\n- Apprehensions stay flat or rise, as the Laredo Sector uptick might suggest, at about 8,000 or more.\n- Inadmissibles come in around 3,100 or more.\n- The total clears 11,000. Last November (10,960) shows the threshold is reachable with small changes.\n\n**Rationale:**\n- The estimated October 2026 combined total is about 11,400. That uses 8,288 apprehensions plus an assumed ~3,100 inadmissibles; the official southwest inadmissibles figure is not confirmed.\n- On that basis, October 2026 is about 2\u20133% below October 2025 (11,703).\n- Applying that year-on-year gap to November 2025 (10,960) gives about 10,700.\n- Applying the sequential 6% October-to-November drop also gives about 10,700.\n- Apprehensions alone are up about 4% year on year, but port-of-entry inadmissibles are clearly lower than a year ago. That offsets most of the gain.\n- Monthly noise is about \u00b15%, roughly \u00b1550, which keeps Yes plausible.\n- There is a small risk of no publication in time. There is also a small risk the resolver reads only the apprehension line, which would mean No.\n\nOverall, No is modestly favored.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Bottom line:** The threshold sits close to the recent range, and the main uncertainty is which number counts. CBP's headline \"Southwest border\" figure is Border Patrol apprehensions only, which runs about 8,000 to 10,000 a month. The \"Southwest Land Border Encounters\" page adds port-of-entry inadmissibles, which pushes the total above 11,000 in most recent months. I could not find an official October 2026 total on that basis, and I found no confirmed release date for November.\n\n**Current state (latest data)**\n- **October 2026 apprehensions:** CBP and DHS reported Border Patrol apprehensions along the southwest border in October (8,288) were 7% lower than September. The release came on November 16, about 16 days after the month ended.\n- **Nationwide October figures:** CBP reported 27,890 nationwide encounters in October, which was 7% lower than September and the lowest for any month since February.\n- **Port-of-entry share:** Most of October's encounters, 17,309, were migrants refused or processed at ports of entry. This is nationwide, not southwest-only, so it does not give the southwest total.\n- **Unverified October land-border total:** A third-party site, American Fact Book, reports Southwest Land Border 11,443 encounters in October 2026. This is not in any CBP or DHS release I found, and the same page's apprehension figure (10,581) does not match CBP's 8,288 southwest figure. Treat 11,443 as unconfirmed. It is consistent with 8,288 apprehensions plus roughly 3,150 port-of-entry inadmissibles, which is in line with recent months.\n- **Fiscal year 2026 monthly apprehensions (CBP):** Oct-25 7,987; Nov-25 7,353; Dec-25 6,476; Jan-26 6,077; Feb-26 6,599; Mar-26 8,271; Apr-26 8,969; May-26 10,011; Jun-26 9,856; Jul-26 9,296; Aug-26 8,874; Sep-26 8,936. Southwest border total apprehensions are the CBP figures for these months.\n- **Port-of-entry inadmissibles (CBP, FY26):** Oct-25 3,716; Nov-25 3,607; Dec-25 3,516; Jan-26 3,653; Feb-26 3,014; Mar-26 3,465; Apr-26 3,890; May-26 3,533; Jun-26 3,048; Jul-26 3,436; Aug-26 3,372; Sep-26 3,028. These come from CBP's Migrant Protection Protocols table, which lists them as the southwest field office inadmissible totals.\n- **Combined totals (my arithmetic, apprehensions plus inadmissibles):** Oct-25 \u2248 11,703; Nov-25 \u2248 10,960; Dec-25 \u2248 9,992; Jan-26 \u2248 9,730; Feb-26 \u2248 9,613; Mar-26 \u2248 11,736; Apr-26 \u2248 12,859; May-26 \u2248 13,544; Jun-26 \u2248 12,904; Jul-26 \u2248 12,732; Aug-26 \u2248 12,246; Sep-26 \u2248 11,964. Over the year, 7 of 12 months were above 11,000. Note the November 2025 total was just under the threshold.\n- **Trend:** Recent months are roughly flat to slightly up year on year. October 2026 apprehensions were about 4% above October 2025 (8,288 vs 7,987), and the national record-low framing has not changed the southwest pattern much. Laredo Sector hit its highest monthly total since Trump took office for his second term in October.\n\n**Scheduled before the question closes**\n- I found no confirmed release date for November 2026 data. Based on the October timing (released November 16), a mid-December release is the likely pattern, which would fall inside the window before January 1, 2027.\n- Earlier cycles show more lag: a homeland.house.gov brief on October 2025 data is dated December 4, 2025. So publication before year-end is likely but not guaranteed.\n- CBP's own page notes that statistical information is subject to change due to corrections. The question uses the first published figure, so later revisions do not matter.\n\n**Base rate and seasonality**\n- November 2025 was about 6% below October 2025 on the combined total (\u224810,960 vs \u224811,703), and about 8% lower on apprehensions alone.\n- Applying that Oct-to-Nov change to the unverified October 2026 figure of 11,443 gives about 10,750, which is below 11,000. Applying it to a 2026 base that is about 4% above 2025 gives a similar result. This is a rough seasonal read, not a forecast.\n- Over the past 12 months, the combined total has been above 11,000 in 7 of 12 months, and below it in the winter months (Dec\u2013Feb).\n\n**How the question resolves if nothing changes**\n- If CBP publishes the November 2026 southwest land border total (apprehensions plus port-of-entry inadmissibles) before January 1, 2027, and that figure is above 11,000, the question resolves Yes.\n- If CBP publishes it below 11,000, or does not publish it in time, it resolves No.\n- Ambiguity to check: if the resolver reads only the Border Patrol apprehension line, which CBP headlines, the November figure would likely be around 7,000\u20138,500 and the question would resolve No. The question's wording points to the land-border total, but this should be confirmed against the exact CBP table the resolver uses.\n\n**What I could not find**\n- An official CBP or DHS figure for October 2026 southwest land border encounters including port-of-entry inadmissibles.\n- A confirmed release date for November 2026 data.\n- Any announced changes to CBP's reporting schedule.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Nothing I found shows the November 2026 figure is decided. The main case against Yes is seasonal: November 2025 fell below 11,000, and the latest data I could verify point to a lower total this year.\n\n**1. Base rate**\n- The only Trump-era November on the combined measure is 2025, at 10,960 (Arizona Post, citing CBP data). That is just under the threshold.\n- The first rundown's FY26 count is off. Using its own monthly figures, the combined total exceeded 11,000 in 8 of 12 months (Oct, Mar\u2013Sep), not 7. The Dec\u2013Feb months were all below 10,000.\n- Apprehensions fell from October to November 2025: 7,987 in Oct-25 to 7,353 in Nov-25, about 8%. Applying that to October 2026's 8,288 gives roughly 7,600 apprehensions. Yes would then need about 3,400 port-of-entry inadmissibles, which is above the Sep-26 figure of 3,028 in the first rundown (I did not verify that figure).\n\n**2. Primary source**\n- I did not retrieve the Southwest Land Border Encounters page itself. The CBP nationwide page shows Southwest Border Total Apprehensions of 8,288 for Oct-26, with the Nov-26 cell empty. So November had not been published as of that snapshot, which is about 23 days old.\n- The October release came in a November 16 CBP statement. The November 2025 figures came in a preliminary DHS release dated December 4, 2025. That suggests a December release is likely, but CBP's own statistical release for that month may have come later. One source cites a December 16 CBP statistical release. Timing risk is real but modest.\n\n**3. Strongest evidence against Yes**\n- The 11,443 \"Southwest Land Border\" figure from American Fact Book conflicts with CBP. The same page reports 17,309 inadmissibles and 10,581 apprehensions, while CBP's southwest apprehension figure is 8,288. I would not rely on it.\n- Apprehensions are down sharply on last year's pace in absolute terms, and the Nov-25 seasonal dip is the most direct precedent.\n\n**Already decided?** No. I found no November 2026 southwest figure, and the question's wording is open to a narrower reading. If the resolver uses only the Border Patrol apprehension line, the answer is almost certainly No. Under the land-border total, it depends on the inadmissibles.\n\n**What I could not find**\n- The Southwest Land Border Encounters page's own latest October 2026 total, including inadmissibles.\n- A confirmed release date for November 2026 data.\n- Any official October 2026 inadmissibles breakdown for the southwest border. The 17,309 figure is nationwide.\n- The first rundown's FY26 inadmissibles figures, which I did not verify.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-09T15:02:50.208704+00:00",
+ "scheduled_resolution_time": "2026-12-15T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will USCBP report greater than 11 thousand southwest border encounters for November 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46934"
+}
