@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-09T09:12:28.829347+00:00",
+ "close_time": "2026-12-09T12:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.241225,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001105,
+   "in": 3552,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.008982,
+   "in": 1896,
+   "out": 519,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.022292,
+   "in": 6096,
+   "out": 1010,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003309,
+   "in": 25938,
+   "out": 1429,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024909,
+   "in": 33909,
+   "out": 3036,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025044,
+   "in": 27231,
+   "out": 4641,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.15478,
+   "in": 15240,
+   "out": 4691,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000804,
+   "in": 2568,
+   "out": 1094,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-09T12:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-09T09:13:39.461300+00:00",
+ "num_forecasters": 286,
+ "open_time": "2026-12-09T09:00:00+00:00",
+ "post_id": 46831,
+ "prediction": 0.02412930721833679,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47089,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.02,
+   "question_id": 47089,
+   "reasoning": "(a) About 13 days remain (Dec 9 to Dec 22), which is roughly 9 trading days.\n\n(b) The status quo is No. The stock trades around $112\u2013117, and its lowest print since listing is $73.85. It has never traded below $65.\n\n(c) No scenario: ANT stays volatile but within roughly $90\u2013130. The Dec 14 analyst initiations are mostly positive, and the Dec 15 lock-up release is absorbed with a modest dip. The price never gets near $65.\n\n(d) Yes scenario: The Dec 15 unlock of about 303 million shares triggers heavy selling. This coincides with a broader AI-trade collapse, such as the chip-stock slide the article describes, and negative news about Anthropic itself. The stock falls more than 40% in under two weeks. That would be an extreme move, though the stock has swung a lot (-8% in a day, $73 to $128 in about 10 days).\n\nEstimating the odds: daily volatility is about 5\u20136%, which annualizes to about 90%. Over 9 days the standard deviation is roughly 17%. A fall to $65 from about $114 is a log move of about -0.56, or over 3 standard deviations. The barrier-hit probability is about 2 \u00d7 P(Z < -3.3), which is around 0.1\u20130.2%. Fat tails and the lock-up event raise that, so I put it at roughly 1\u20132%.\n\nAnother uncertainty is that the question's background article is dated Nov 20, so the question may have been created when the price was lower. That doesn't change the current price, though.\n\nProbability: 2%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.01,
+   "question_id": 47089,
+   "reasoning": "(a) Time left: about 13 days, until Dec 22, 2026. That is roughly 9 to 10 regular trading sessions.\n\n(b) Status quo: ANT trades around $112\u2013117, well above $65, so the question resolves No.\n\n(c) No scenario: The stock stays volatile but holds a range of roughly $90\u2013130. The Dec 14 analyst initiations are positive, and the Dec 15 lock-up release is absorbed with a modest dip. The low stays above $65.\n\n(d) Yes scenario: The lock-up release of about 303 million shares, combined with an AI-sector selloff or bad news, triggers a crash. A drop of about 44% from the current price would also need to take it well below the prior all-time low of $73.85. That would need an extreme shock, such as a fraud revelation, a major model failure, or a market crash.\n\nReasoning: The stock needs to fall about 44% in about 9 sessions. Daily volatility is high, around 5% a day, which implies annualized volatility near 80%. Over 9 days the standard deviation is about 15%. A 44% drop is a log move of about -0.58, or roughly 3.8 sigma, and reaching it at any point has about twice that tail probability. Fat tails and the lock-up event raise this a bit, but it would still be a very rare event. Analyst targets all sit above $90, so support is also strong. I estimate about 1\u20132%.\n\nProbability: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.01,
+   "question_id": 47089,
+   "reasoning": "(a) About 13 days until Dec 22, which is roughly 9 regular trading sessions (Dec 9\u201321).\n\n(b) The status quo is No. ANT trades around $112\u2013117, and its lowest print since listing is $73.85. It has not traded below $65.\n\n(c) No scenario: the stock stays volatile but in a range of roughly $95\u2013130. The Dec 14 analyst initiations are mostly bullish, and the Dec 15 lock-up release causes only a modest dip because it was widely anticipated. The price never falls below $65.\n\n(d) Yes scenario: the Dec 15 unlock of about 303 million shares triggers heavy selling. That combines with a broader AI-trade selloff, as in the Bloomberg piece, and with a sharp negative news event such as an accounting concern, a safety incident or a major competitor release. The stock falls about 44% from ~$116 to below $65 within nine sessions. That would be a far larger move than any seen since listing, whose low is about 12% above $65.\n\nVolatility is high. Daily moves of 5\u20138% suggest annualized volatility of around 90\u2013100%. Over 9 trading days, sigma is about 0.95 \u00d7 sqrt(9/252) \u2248 0.18. A fall to $65 is ln(65/116) \u2248 \u22120.58, which is about 3.2 sigma. The barrier-hit probability is about twice the tail probability, so roughly 0.1\u20130.2% under a normal model. Fat tails and jump risk raise that to perhaps 1\u20132%. The unlock is a known catalyst, but typically produces moves of 5\u201315%, not 44%.\n\nProbability: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.03,
+   "question_id": 47089,
+   "reasoning": "**(a) Time left:** About 9 regular trading sessions (Dec 9\u201321, possibly Dec 22), so the outcome will be known in roughly two weeks.\n\n**(b) Status quo:** ANT last closed at about $116.80 on Dec 8. Its all-time intraday low is $73.85 and its lowest close is $81.91. It has never traded below $65. If nothing changes, the question resolves No.\n\n**(c) No scenario:** The stock keeps swinging in the $95\u2013130 range. Underwriter initiations on Dec 14 are mostly positive, and the Dec 15 lock-up release is absorbed with perhaps a 5\u201315% dip. The price stays well above $65 through Dec 21.\n\n**(d) Yes scenario:** Several shocks would need to stack up:\n- a broad AI-trade selloff,\n- heavy selling into the Dec 15 unlock,\n- a negative event specific to the company,\n- a market-wide crash.\n\nTogether these would drive a roughly 44% collapse in under two weeks.\n\n**Rationale:**\n- **Required move:** Reaching $65 requires a fall of about 44% (log return about -0.59) in roughly 9 sessions.\n- **Volatility estimate:** Recent daily moves of 5\u20138% imply annualized volatility of roughly 100\u2013120%. Over 9 days that is about a 20\u201323% standard deviation, so the threshold sits around 2.6\u20132.9 standard deviations away.\n- **Barrier probability:** A simple barrier-crossing estimate gives about 0.5\u20131%.\n- **Adjustments upward:** Returns on newly listed stocks have fat tails. The lock-up release is large relative to daily volume (about 303M shares against 100\u2013400M traded per day). AI sentiment is fragile.\n- **Historical comparison:** Even Facebook's worst first-month drawdown was about 32% below its offer price, measured from a much less elevated starting point.\n- **Analyst views:** Analyst targets are all above $90.\n\nWeighting the status quo heavily, I put this at around 2\u20133%.\n\nProbability: 3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.03,
+   "question_id": 47089,
+   "reasoning": "(a) **Time left:** About 9\u201310 regular trading sessions, from December 9 through December 21 (or 22) of 2026. The outcome will be known by about December 22.\n\n(b) **Status quo:** The stock last closed around $116.80. Its all-time intraday low is $73.85 and its lowest close is $81.91. It has never traded below $65. If nothing changes, the question resolves No.\n\n(c) **No scenario:** The stock stays volatile, swinging 5\u201310% on some days. The December 14 analyst initiations are mostly bullish, with targets that are all well above $65. The December 15 unlock of up to about 303 million shares brings some selling, but the market absorbs it. ANT ends the window somewhere between $90 and $130.\n\n(d) **Yes scenario:** The broader AI trade collapses, for example after a sharp market-wide tech selloff or bad macro news. At the same time, heavy selling hits at the December 15 unlock and some negative company news appears, such as a guidance warning, a regulatory problem or a large customer loss. ANT falls more than 44% in under two weeks and prints below $65 during the regular session.\n\n**Rationale:**\n- **Size of the move:** Reaching $65 requires a drop of roughly 44% (ln \u2248 \u22120.59) within about 9 sessions.\n- **Volatility estimate:** Realized volatility is very high. Daily moves of 5\u20138% are common, which implies roughly 100\u2013120% annualized volatility.\n- **What that implies:** Over 9 sessions, that is a standard deviation of about 0.19\u20130.23 in log terms. The required move is therefore about 2.5\u20133 standard deviations. A barrier-touch calculation gives roughly a 0.5\u20131.5% chance.\n- **Adjustments upward:** I raise this somewhat for fat tails and the lock-up catalyst.\n- **Historical comparisons:** Facebook's worst first-month drawdown was about 32% below its offer price. Here the stock would need to fall about 22% below its $83 offer and 44% from its current level, in under two weeks.\n- **Analyst targets:** Even the lowest analyst target ($90) is well above the threshold.\n\nProbability: 3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.03,
+   "question_id": 47089,
+   "reasoning": "**(a) Time left:** About 9 regular trading sessions remain, from Dec 9 through Dec 21 (plus Dec 22 if it counts). The outcome will be known by about December 22, 2026.\n\n**(b) Status quo:** ANT last closed around $116.80 (Dec 8). Its all-time intraday low is $73.85, and it has never traded below $65. If nothing changes, the question resolves **No**.\n\n**(c) No scenario:** The stock keeps swinging within roughly $90\u2013$130. The Dec 14 analyst initiations are mostly bullish, with all cited targets at or above $90. The Dec 15 unlock causes a dip of perhaps 5\u201315%, but the price stays far above $65.\n\n**(d) Yes scenario:** Several shocks hit together. A sharp sell-off in the broader AI trade, heavy selling at the Dec 15 lock-up release, and perhaps negative company news push ANT down about 44% in under two weeks. This would mean breaking well below its prior low of $73.85.\n\n**Rationale:**\n- **Size of the move:** Falling below $65 requires a roughly 44% decline from about $117 within about 9 sessions.\n- **Volatility estimate:** The stock is extremely volatile. It went from $73.85 to $128 in about seven sessions and has daily moves of 5\u20138%. That implies annualized volatility of roughly 100\u2013120%.\n  - Over 9 sessions, that is about 19\u201323% sigma.\n  - The log distance to $65 is about \u22120.59, or roughly 2.5\u20133 standard deviations.\n  - The probability of touching that level is about 0.5\u20131.5% under lognormal assumptions.\n- **Adjustments upward:** I add some weight for fat tails and for the large Dec 15 unlock (up to about 303 million shares, comparable to a full day's volume).\n- **Historical comparison:** Facebook's worst first-month drawdown was about 32%, and that was measured from its offer price, not from a peak 40% above it.\n- **Status quo weight:** The world usually changes slowly, and the status quo strongly favors No.\n\nProbability: 3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.03,
+   "question_id": 47089,
+   "reasoning": "**(a) Time left:** About 9 trading sessions, from Dec 9 through Dec 21, plus Dec 22 if it counts. The outcome will be known by about December 22, 2026.\n\n**(b) Status quo:** ANT last closed at about $116.80. It has never traded below $73.85 intraday or closed below $81.91. If nothing changes, the question resolves **No**.\n\n**(c) No scenario:** The stock stays volatile but range-bound, say $90\u2013130. The Dec 14 underwriter initiations are, as usual, mostly bullish. The Dec 15 unlock (up to ~303M shares) brings a few days of selling pressure, perhaps 10\u201320%, but the price stays well above $65.\n\n**(d) Yes scenario:** A sharp sell-off across AI stocks combines with heavy selling at the Dec 15 unlock and some negative company news, such as a guidance or regulatory shock. Together these drive a crash of more than 44% within about two weeks, taking the price below $65 during a regular session.\n\n**Rationale:**\n- **Size of the move:** Reaching $65 needs a fall of about 44% from $116.80 in roughly 9 sessions. ln(65/116.8) \u2248 \u22120.59.\n- **Volatility:** The stock is extremely volatile. It rose from $73.85 to $128 in about a week and has had single-day moves of 8%. Assuming annualized volatility of 120\u2013150%, the 9-day standard deviation is about 0.23\u20130.28.\n- **Probability of touching $65:** That puts $65 about 2.1\u20132.6 standard deviations away. Using the standard estimate that the chance of touching a level is about twice the chance of closing beyond it gives roughly 1\u20134%.\n- **Fat tails and catalysts:** Real returns have fatter tails than this model assumes, and the unlock is a known catalyst. However, the unlock is partial, and analyst initiations are typically supportive.\n- **Historical comparison:** Even Facebook's poor debut fell only about 32% in its first month. I found no example of a large IPO falling 44% within about three weeks of listing.\n\nWeighting the status quo heavily, I estimate about 3%.\n\nProbability: 3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.03,
+   "question_id": 47089,
+   "reasoning": "**(a) Time left:** About 9 regular trading sessions, from Dec 9 through Dec 21 (Dec 22 may also count). The outcome will be known by about December 22, 2026.\n\n**(b) Status quo:** No. ANT last closed at about $116.80 on Dec 8. It has never traded below $73.85 intraday or closed below $81.91. A print under $65 needs a fall of about 44% in under two weeks.\n\n**(c) No scenario:** The stock stays volatile, swinging 5\u201310% a day. The Dec 14 analyst initiations are mostly bullish, since targets range from $90 to $300. The Dec 15 lock-up release adds some selling but is absorbed. ANT trades somewhere between roughly $85 and $130 through Dec 21.\n\n**(d) Yes scenario:** Several shocks hit at once.\n- The broader AI trade sells off sharply.\n- The Dec 15 unlock (up to about 303 million shares) floods the market.\n- Some negative news lands, such as a revenue or guidance concern, a regulatory hit, or a big competitor announcement.\n- These trigger a cascade of more than 44%, taking the stock well below its offer price and prior lows within days.\n\n**Rationale:**\n- **Volatility math:** The stock is extremely volatile; it ran from $73.85 to $128 in about a week. Assuming annualized volatility of 120\u2013150% gives a 9-day standard deviation of about 21\u201328%. The needed log move is ln(65/116.8) \u2248 \u22120.59, which is roughly 2.1\u20132.8 standard deviations. The barrier-crossing probability is then about 0.5\u20134%.\n- **Fat tails and the unlock:** Fat tails and the lock-up catalyst push this toward the upper end of that range.\n- **Precedent:** The worst large-tech IPO precedent is Facebook, which fell about 32% below its offer within a month. That was measured from the offer price, not from a level 40% above it. ANT would need to fall about 22% below its $83 offer.\n- **Other signals:** Analyst initiations are likely supportive. Larger insider unlocks don't come until 2027.\n- The status quo strongly favours No.\n\nProbability: 3%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will ANT close below $65 before December 22, 2026?**\n\n**Current state (as of Dec 8\u20139, 2026)**\n- Anthropic priced its IPO at $83 on November 18, 2026, and began trading on Nasdaq on November 19. Anthropic (ANT) started trading on Nasdaq on 19 November 2026 after pricing its IPO at $83.\n- Since listing, the range has been wide. ANT all-time low was 73.85 USD (Nov 25, 2026), and its highest price is 128.27 USD (Dec 4, 2026). One source also says the stock traded as low as $75.61 before finishing at $81.91 early on, though I could not confirm the exact date of that session.\n- Latest prices conflict somewhat across sources. Yahoo Finance's quote page shows a 116.80 +1.12 (+0.97%) close, with the prior close at 115.68. Robinhood shows priced at $112.36 as of 2026-12-08, and Seeking Alpha showed about $114.79 mid-morning on Dec 8. The reasonable reading is a price of roughly $112\u2013117 at the last reading. I could not access the Yahoo history table directly, so I have not verified the exact closing series.\n- Recent daily moves are large. Investing.com shows an -10.32(-8.19%) move on the prior session (Dec 7), and other snapshots show intraday swings of roughly 5\u20136%.\n- Analyst targets are all above the threshold. Yahoo lists 90.00 as the lowest target, a 131.09 Average, and a high of 300.00.\n- Insider selling has occurred. Seeking Alpha lists a CFO sale of 830,000 shares at $89.30 on Dec 1, and co-founder sales at $83 on Nov 23.\n\n**Scheduled events before December 22**\n- **Dec 14 (Mon):** The syndicate analyst quiet period ends, which typically brings initiation reports from underwriters. 14 December 2026 (Monday) | Syndicate analyst quiet period ends.\n- **Dec 15 (Tue):** The first lock-up release. Select pre-IPO stockholders: Up to 303 million shares unlock on December 15, 2026. Per the prospectus summary, other holders can sell up to 6% of their locked shares on that date.\n- **Possible index inclusion:** One source mentions a Russell index addition as a possibility on Dec 14, but this is conditional (\"if added\") and I could not confirm it.\n- **Earnings:** Anthropic has not announced an earnings date. Its first report, covering FY2026, is due within 90 days of year-end, so it likely falls after December 22. I could not confirm a date.\n- Larger holder unlocks (co-founders and major stockholders) are not until Q1 2027 earnings or May 2027, and the next tranche after December 15 is January 5, 2027.\n\n**Base rates and history**\n- The stock has been public for about three weeks. Its lowest print since listing (about $73.85) is still roughly 13% above $65, and it has not traded below $65 yet.\n- I did not search for general base rates on how often newly IPO'd large-cap stocks fall 40%+ within a few weeks. I cannot give a reliable historical frequency for that.\n\n**Resolution if nothing changed**\n- The question resolves Yes only if the regular-session price (not pre-market or after-hours) prints below $65 at any point before December 22. From roughly $112\u2013117, that requires a drop of about 43\u201344%. There are about nine trading days from Dec 9 through Dec 21, and it is unclear whether Dec 22 itself counts.\n- If the price stays in its recent range, the question resolves No. The main known catalyst inside the window is the Dec 15 lock-up release, along with the Dec 14 analyst initiations.\n- No stock split or similar adjustment is currently announced.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Not decided.** The lowest intraday print since listing is 73.85 (Nov 25), and the lowest close is 81.91 (Nov 24). The $65 threshold is about 12% below the all-time intraday low.\n\n**Primary source (Yahoo not accessed directly)**\n- Investing.com's full-session row for Dec 8 shows a 116.80 close, a 110.48 low and a 120.24 high. Fool gives the Dec 7 close as 115.68. The Investing.com table lists Dec 08, 2026 at 116.80 with a 110.48 low and a 120.24 high.\n- The first rundown's \"$112\" reading was a mid-session figure. Stockanalysis's Dec 8 row shows 112.43 at 10:00 AM, a partial session. Its header reads 112.43, -2.81%, as of 10:00 AM EST, market open.\n- Investing.com's 113.90 figure is after-hours, which the criteria exclude.\n- I found no Dec 9 session data.\n\n**Base rates (counts are from cited sources, not a full dataset)**\n- The stock has not closed below 81.91 in its 14 sessions, and its lowest intraday print is 73.85.\n- A Motley Fool/LPL analysis of about 1,500 IPOs over 30 years found a median drawdown of up to 48%, but over the first year, not weeks. According to a study from LPL Financial examining nearly 1,500 initial public offerings (IPOs) over 30 years, IPO stocks experienced a median drawdown of up to 48% during their first year of trading.\n- In a Motley Fool study of 10 large IPOs (published July 2026), 8 of 10 large IPOs fell within three months of listing, with an average decline of 13%, and five posted double-digit drops.\n- Among 10 large tech IPOs since 2012, Facebook fell as far as 31.9% below its offer in its first month, and Lyft fell 22.1% below. In their first month, Facebook fell as far as 31.9% below its offer. Lyft reached 22.1% below, Uber 17.6% and CoreWeave 11.5%.\n- I found no source counting cases where a large IPO fell ~44% within about three weeks of listing.\n\n**Required move**\nFrom roughly 116.80, a print below $65 needs a fall of about 44%. That is about nine regular sessions (Dec 9\u201321), plus Dec 22 if it counts.\n\n**Strongest evidence against \"No\" (the first rundown's lean)**\n- Dips after a recovery have tended to recur. In one Yahoo analysis, all four that broke their offer price closed back at or above it after a median of 14.5 days, yet every one fell below it again within 16 days.\n- Volatility is high. The stock fell 8.19% on Dec 7 and has moved 4\u201316% on several days in the past two weeks.\n- The Dec 15 unlock is large relative to recent volume. The first rundown cites about 303 million shares, against daily volume of roughly 100\u2013400 million per Investing.com.\n- Sources conflict on analyst targets. Kalshi cites a mean of $152.78 across 14 analysts, while the first rundown cites a $131.09 average. Neither source is a bearish signal.\n\n**Could not find:** Yahoo's history table, Dec 9 data, confirmation of the Russell addition, an earnings date, and a base rate for 44%-in-three-weeks moves.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-09T09:13:07.582872+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Anthropic's share price fall below $65 before December 22, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46831"
+}
