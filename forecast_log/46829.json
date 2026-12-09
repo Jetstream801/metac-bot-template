@@ -1,0 +1,414 @@
+{
+ "accessed_at": "2026-12-09T03:07:59.278581+00:00",
+ "close_time": "2026-12-09T06:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.360655,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.066628,
+   "in": 6062,
+   "out": 2119,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000761,
+   "in": 3735,
+   "out": 775,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.010674,
+   "in": 2187,
+   "out": 630,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.026334,
+   "in": 6062,
+   "out": 1421,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 20,
+   "cost": 0.008292,
+   "in": 37872,
+   "out": 9013,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037856,
+   "in": 60627,
+   "out": 3586,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037233,
+   "in": 55169,
+   "out": 3433,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.17198,
+   "in": 15155,
+   "out": 5568,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000897,
+   "in": 2519,
+   "out": 1291,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-09T06:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-09T03:09:09.221960+00:00",
+ "num_forecasters": 175,
+ "open_time": "2026-12-09T03:00:00+00:00",
+ "post_id": 46829,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "FDA Approval",
+    "probability": 0.2922222222222222
+   },
+   {
+    "option_name": "New complete response letter",
+    "probability": 0.4322222222222222
+   },
+   {
+    "option_name": "Neither occurs before January 1, 2027",
+    "probability": 0.2755555555555556
+   }
+  ]
+ },
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47087,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "FDA Approval",
+      "probability": 0.27
+     },
+     {
+      "option_name": "New complete response letter",
+      "probability": 0.3999999999999999
+     },
+     {
+      "option_name": "Neither occurs before January 1, 2027",
+      "probability": 0.33
+     }
+    ]
+   },
+   "question_id": 47087,
+   "reasoning": "(a) Time left: about 22 days remain in the window (Dec 9 to Dec 31). The PDUFA date of Dec 18 falls 9 days from now.\n\n(b) Status quo: the FDA acts on or near Dec 18. The reinspection of the third-party manufacturer had not been scheduled as of early November, and management said it was not confident the inspection would happen within the cycle. Without an inspection, the FDA would most likely issue a CRL on the goal date. Alternatively, Camurus could submit a major amendment (adding a secondary site), which would extend the goal date by three months, so \"neither\" would occur.\n\n(c) Unexpected scenarios:\n- Approval: the FDA does the inspection quickly, or accepts the remediation evidence or a prior inspection record (for example, a waiver or a records-based review) and approves by Dec 18.\n- Neither: the FDA misses the goal date, which does happen occasionally. A major amendment extension to March 2027 also leads here.\n- Timing: if the FDA issues a CRL slightly early or on time, that resolves as a CRL. The question was created on Dec 9 and no extension had been announced by then. An extension is normally announced when it happens, and Camurus would likely have disclosed it already if the FDA had notified it. A major amendment submitted close to the goal date is still possible, though.\n\nProbabilities: The chance that the inspection occurs and approval follows is perhaps 25%. A CRL on the goal date is perhaps 40%. An extension, a missed date, or no announcement before Dec 31 is perhaps 35%. Even when the FDA issues a CRL, Camurus usually announces it within a day or two, so a CRL on Dec 18 would be public before the window closes.\n\nOption_A: 0.27\nOption_B: 0.40\nOption_C: 0.33\n\nOption_A: 0.27\nOption_B: 0.40\nOption_C: 0.33",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "FDA Approval",
+      "probability": 0.3
+     },
+     {
+      "option_name": "New complete response letter",
+      "probability": 0.37
+     },
+     {
+      "option_name": "Neither occurs before January 1, 2027",
+      "probability": 0.33
+     }
+    ]
+   },
+   "question_id": 47087,
+   "reasoning": "(a) The PDUFA date is 18 December 2026, which is 9 days away. The window closes on 31 December, about 22 days from now.\n\n(b) If nothing changed, the FDA would act on or around 18 December. Camurus said on the Q3 call that it was not confident the reinspection would happen within this cycle. The status quo is therefore a decision on the PDUFA date, and it leans toward either a CRL or a delay.\n\n(c) Unexpected scenarios:\n- **Approval:** The FDA waives the reinspection, for example by relying on a records review or on the manufacturer's remediation. Alternatively, the inspection happens in late November or December and goes well. Approval follows on or before 18 December.\n- **Extension:** Camurus adds a secondary site, which counts as a major amendment and moves the goal date about three months. That would mean neither event occurs. The FDA can also miss a date without an announcement, which has happened more often recently.\n- **CRL:** The FDA cannot complete the inspection in time and issues a second CRL on the PDUFA date. This is common for facility-related issues. The FDA sometimes issues the CRL early once it knows the inspection will not happen.\n\nUncertainties and weighting:\n- The Q3 call said the reinspection had not occurred and management lacked confidence it would happen in the cycle. That makes approval less likely.\n- If an extension had been triggered, Camurus would probably have announced it by now. A major amendment is typically submitted within three months of the goal date, and an extension notice usually arrives soon after. None was found, though the research is incomplete.\n- The FDA often acts on the PDUFA date even when the inspection is not done, and issuing a CRL is the typical result. Foreign inspections are sometimes delayed. The contract manufacturer may be in Europe, where the FDA has been doing inspections.\n- Company-announced news could also arrive after 31 December. A CRL on 18 December would typically be announced within days, so it would still fall inside the window.\n\nI put roughly 30% on approval, 35% on a CRL, and 35% on neither. \"Neither\" covers an extension, a missed date, or a decision announced late.\n\nOption_A: 0.30\nOption_B: 0.37\nOption_C: 0.33",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "FDA Approval",
+      "probability": 0.32
+     },
+     {
+      "option_name": "New complete response letter",
+      "probability": 0.38
+     },
+     {
+      "option_name": "Neither occurs before January 1, 2027",
+      "probability": 0.3
+     }
+    ]
+   },
+   "question_id": 47087,
+   "reasoning": "(a) Time left: about 22 days remain in the window (Dec 9 to Dec 31). The PDUFA date of Dec 18 is 9 days away.\n\n(b) Status quo: the FDA acts on or around Dec 18. That means either an approval or a CRL. If the reinspection has not happened, a CRL is the likelier action. The other status quo is no action in the window, either because the review was extended or because the FDA misses the date.\n\n(c) Unexpected scenarios:\n- The FDA completes the reinspection, or waives it, and approves on time. Camurus said the CMO was inspection-ready, so this is plausible.\n- Camurus adds a secondary site, which counts as a major amendment and extends the goal date to March 2027. That would resolve \"Neither.\"\n- The FDA misses the date without taking action. This happens occasionally.\n\nWeighing these:\n- On the Q3 call (early November), management said it was not confident the inspection would occur in time, and the extension was under discussion. If an extension had been triggered, Camurus would likely have announced it by now. I found no such announcement, but my search may be incomplete.\n- A major amendment normally has to be submitted within three months of the goal date, and the extension is communicated by the FDA. It is plausible that it happened without my finding it.\n- If the inspection did not take place, the FDA often issues a CRL at the goal date. Sometimes it instead extends the date or simply misses it. Foreign CMO inspections can also be done remotely or waived, with the FDA relying on other evidence.\n- The resolution window includes Dec 1\u201331, and the question was created with Camurus's disclosure in mind. A CRL would be announced promptly.\n\nRough split:\n- Extension or no action in the window: about 30%.\n- Approval: about 30%.\n- CRL: about 40%.\n\nConsidering that the FDA often approves when the facility issues are resolved, and that the reinspection is uncertain, I will lean slightly toward CRL but keep substantial weight on the other two outcomes.\n\nOption_A: 0.32\nOption_B: 0.38\nOption_C: 0.30",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "FDA Approval",
+      "probability": 0.3
+     },
+     {
+      "option_name": "New complete response letter",
+      "probability": 0.41999999999999993
+     },
+     {
+      "option_name": "Neither occurs before January 1, 2027",
+      "probability": 0.28
+     }
+    ]
+   },
+   "question_id": 47087,
+   "reasoning": "**(a) Time left:** The PDUFA goal date is 18 December 2026, nine days from now. The window closes on 31 December 2026, so the outcome should be known within about three weeks.\n\n**(b) Status quo outcome:** The FDA acts on or near 18 December. The open item is the reinspection of the third-party manufacturing site. As of early November it had not happened, and management said it was not confident it would happen within the review cycle. When the FDA cannot complete a required facility inspection, it typically issues a CRL. So the status quo leans toward a new CRL in December.\n\n**(c) Unexpected scenarios:**\n- **Approval:** The FDA quietly reinspects in November or December, or decides the remediation documents are enough without a reinspection. It then approves on or before 18 December. The EU and UK approvals of the product as Oczyesa and the clinical package being clean make this plausible.\n- **Neither:**\n  - Camurus files a major amendment (the secondary-site route), pushing the goal date to about March 2027.\n  - Or the FDA simply misses the goal date. Missed dates have become more common under recent agency staffing strain.\n\n  That no extension has been announced by 9 December lowers the first possibility somewhat but does not rule it out.\n\n**Rationale:** The key fact is management's own doubt that the reinspection would occur in time, which makes a CRL the modal outcome. However, the CRL language said resolution \"may include\" a reinspection, so approval without one is possible. Inspections can also be scheduled on short notice, and there have been no public updates since July. An extension or missed date is a meaningful third path. I put the most weight on a CRL and keep substantial probability on the other two outcomes.\n\nOption_A: 0.30\nOption_B: 0.42\nOption_C: 0.28",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "FDA Approval",
+      "probability": 0.28
+     },
+     {
+      "option_name": "New complete response letter",
+      "probability": 0.47
+     },
+     {
+      "option_name": "Neither occurs before January 1, 2027",
+      "probability": 0.25
+     }
+    ]
+   },
+   "question_id": 47087,
+   "reasoning": "**(a) Time left:** The PDUFA goal date is 18 December 2026, nine days from today. The question window closes 31 December 2026, so the answer should be known within about three weeks.\n\n**(b) Status quo outcome:** If nothing changes, the FDA acts at or near 18 December. The only open item from the June CRL is the third-party manufacturing site. As of the early-November Q3 call, the reinspection had not happened, and management said it was not confident it would happen within this review cycle. If no inspection is done, the most likely FDA action is a new CRL tied to the facility. This is a common pattern: more than half of facility-related deficiencies in the released CRLs came from inspections the FDA could not complete in time.\n\n**(c) Unexpected outcomes:**\n- **Approval:** The FDA might approve without a physical reinspection. It could clear the site through a records request (a 704(a)(4) request) or a remote assessment, or it could fit in an inspection in late November or early December that we have not heard about. Arguments for this:\n  - The CRL language says resolution \"may include\" a reinspection, so one is not strictly required.\n  - The contract manufacturer says it has finished remediation and is ready for inspection.\n  - The clinical package is clean, and the product is already approved in the EU and UK.\n- **Neither:** Camurus could add a secondary manufacturing site as a major amendment, which pushes the goal date about three months, into March 2027. The FDA could also simply miss the goal date, which has happened more often recently given staffing strains. I have found no announcement of an amendment, and Camurus would probably disclose one because it is material. Still, the research coverage after July is thin.\n\n**Weighing it:** A new CRL is the modal outcome, given the uninspected site and management's own lack of confidence. Approval keeps a meaningful share because of the inspection alternatives, and \"neither\" covers an extension or a missed date.\n\nOption_A: 0.28\nOption_B: 0.47\nOption_C: 0.25",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "FDA Approval",
+      "probability": 0.26
+     },
+     {
+      "option_name": "New complete response letter",
+      "probability": 0.44999999999999996
+     },
+     {
+      "option_name": "Neither occurs before January 1, 2027",
+      "probability": 0.29
+     }
+    ]
+   },
+   "question_id": 47087,
+   "reasoning": "**(a) Time until the outcome is known:** About 9 days to the 18 December 2026 PDUFA goal date. The question window closes 31 December 2026, about 3 weeks away.\n\n**(b) Status quo outcome:** If nothing changes, the FDA acts on or near 18 December. The only open item is a reinspection of a third-party manufacturing site. As of the early-November Q3 call it had not happened, and management said they were not confident it would happen within the review cycle. FDA normally issues a CRL when a required inspection can't be completed. So the status-quo path leans toward a new CRL.\n\n**(c) Scenarios that produce a different outcome:**\n- **Approval.** The reinspection happens quietly in November or early December, or the FDA resolves the observations through a records review or remote assessment. The CRL said a reinspection \"may\" be needed, not that it must be. The FDA then approves on or before 18 December. The EU and UK approvals of Oczyesa show there are no efficacy or safety concerns, so manufacturing is the only blocker.\n- **Neither.** Camurus files a major amendment, such as adding a secondary manufacturing site, which pushes the goal date about 3 months to around March 2027. Alternatively, the FDA misses the goal date without acting. Missed dates have become more common amid staffing strain and delays in foreign inspections, particularly when an inspection is still pending.\n\n**Rationale:**\n- This is the second time a third-party site issue has held up this product, and management has been openly pessimistic about the inspection timing. Both point toward a CRL being the most likely single outcome.\n- The extension route was actively under discussion, and FDA delays are real, so \"Neither\" deserves meaningful weight.\n- Approval stays plausible because the facility says it is inspection-ready, the remediation is reportedly complete, and the FDA has some flexibility on whether a physical reinspection is required.\n\nOption_A: 0.26\nOption_B: 0.45\nOption_C: 0.29",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "FDA Approval",
+      "probability": 0.29
+     },
+     {
+      "option_name": "New complete response letter",
+      "probability": 0.42999999999999994
+     },
+     {
+      "option_name": "Neither occurs before January 1, 2027",
+      "probability": 0.28
+     }
+    ]
+   },
+   "question_id": 47087,
+   "reasoning": "**(a) Time left:** The PDUFA goal date is 18 December 2026, nine days from now. The question closes 31 December 2026, so the outcome should be known within about three weeks at most.\n\n**(b) Status quo outcome:** The FDA acts on or near 18 December. The one open item is the third-party site reinspection. As of the Q3 call it had not happened, and management said it was not confident it would happen within the review cycle. If nothing changes, a second CRL for the same unresolved facility issue is the most likely result. The FDA usually issues a CRL rather than approve when a needed inspection is still outstanding. Camurus has been through this before: Brixadi also received a CRL over third-party facility inspection issues.\n\n**(c) Unexpected scenarios:**\n- **Approval.** The FDA reinspects quietly in November or early December, or resolves the issue without a site visit (a records request or desk assessment). The CRL said a reinspection \"may\" be required, not that it must be. With clinical, safety and labeling issues resolved and EU/UK approval as Oczyesa, the FDA approves on time or early.\n- **Neither.** Camurus files a major amendment adding a secondary manufacturing site, which pushes the goal date to about March 2027. Alternatively, the FDA simply misses the date. Missed goal dates have become more frequent with recent staffing strains. My research found no amendment announcement, but the research coverage after July was thin.\n\n**Weighing:** A CRL is the modal outcome, given the unperformed inspection and management's own pessimism. Approval keeps meaningful weight because the clinical package is clean and the FDA has some flexibility on how it assesses the facility. \"Neither\" is also substantial because of the amendment route and the risk of a missed goal date.\n\nOption_A: 0.29\nOption_B: 0.43\nOption_C: 0.28",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "FDA Approval",
+      "probability": 0.3
+     },
+     {
+      "option_name": "New complete response letter",
+      "probability": 0.44999999999999996
+     },
+     {
+      "option_name": "Neither occurs before January 1, 2027",
+      "probability": 0.25
+     }
+    ]
+   },
+   "question_id": 47087,
+   "reasoning": "**(a) Time left:** The PDUFA goal date is 18 December 2026, nine days from today. The question window closes 31 December 2026, so the outcome will be known within about three weeks at most.\n\n**(b) Status quo outcome:** With no change, the FDA acts on or near 18 December.\n\n- The only open deficiency is a third-party manufacturing facility. The FDA said fixing it \"may include\" a reinspection.\n- As of the Q3 call in early November, the reinspection had not happened.\n- Management said it was not confident the inspection would occur before 18 December.\n- If the inspection doesn't happen, the FDA's usual response is another complete response letter (CRL). Facility-related CRLs are often caused by inspections the agency could not complete in time.\n\nSo the status quo path leans toward a new CRL in December.\n\n**(c) Unexpected scenarios:**\n- **Approval:** The FDA could do the reinspection in late November or early December, or settle the issues through a document review. It might also rely on EU or UK inspection information under the mutual recognition agreement, since the product is approved there as Oczyesa. The only other outstanding item is minor labeling of the oxygen absorber in the packaging. Any of these routes leads to approval by 18 December.\n- **Neither:** Camurus could add a secondary manufacturing site as a major amendment, which pushes the goal date to about March 2027. The FDA could also simply miss the goal date, which has happened more often recently with agency strain. Either way, no action would come in December.\n\n**Rationale:**\n- The base rate for resubmissions being approved is moderately high (roughly 55\u201374% eventually). However, this cycle depends on an inspection that had not been scheduled as of the last public update.\n- The company was openly hedging about the inspection timing and mentioned the extension option. That supports a meaningful weight on \"Neither.\"\n- I found no update after early November, which is consistent with no inspection announcement but is not conclusive.\n- A new CRL is the most likely single outcome. I leave substantial weight on approval because the FDA's wording says a reinspection \"may\" be needed, not that it must be. I also leave weight on a delay.\n\nOption_A: 0.30\nOption_B: 0.45\nOption_C: 0.25",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "FDA Approval",
+      "probability": 0.28
+     },
+     {
+      "option_name": "New complete response letter",
+      "probability": 0.47
+     },
+     {
+      "option_name": "Neither occurs before January 1, 2027",
+      "probability": 0.25
+     }
+    ]
+   },
+   "question_id": 47087,
+   "reasoning": "**(a) Time left:** The PDUFA goal date is 18 December 2026, nine days from today. The question window closes on 31 December, so the answer should be known within about three weeks.\n\n**(b) Status quo outcome:** As of the last public update in early November, the required third-party facility reinspection had not happened. Management said it was not confident the reinspection would occur within the review cycle. If nothing changes, the FDA's default action on or near 18 December is a second complete response letter. The CRL itself said the cGMP observations must be satisfactorily resolved before approval.\n\n**(c) Scenarios that produce a different outcome:**\n- **Approval:** The FDA completes the reinspection quietly in November or December, or it accepts a records-based or remote regulatory assessment instead of an on-site visit. It then approves Oclaiz on or before 18 December. The manufacturer says it is inspection-ready, and the CRL wording was \"may include\" a reinspection, so this is plausible.\n- **Neither:** Camurus files a major amendment adding a secondary manufacturing site, which pushes the goal date to about March 2027. Alternatively, the FDA simply misses the goal date, which has happened more often lately given strained agency resources.\n\n**Rationale:**\n- **Why a CRL is the most likely single outcome:** Management's lack of confidence about inspection timing is the strongest signal. Unresolved facility problems typically lead to CRLs at the action date.\n- **Why approval keeps real probability:**\n  - The clinical package is clean, and the product is already approved in the EU and UK as Oczyesa.\n  - The open issue is purely about the facility.\n  - The FDA can approve once inspection issues are resolved, and an inspection could have happened without public disclosure.\n- **Why \"neither\" is less likely than it might seem:** No major amendment has been reported as of 9 December, which lowers the extension path. Still, it could be announced late, and missed PDUFA dates remain a non-trivial risk.\n\nOption_A: 0.28\nOption_B: 0.47\nOption_C: 0.25",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "FDA Approval",
+      "probability": 0.3
+     },
+     {
+      "option_name": "New complete response letter",
+      "probability": 0.44999999999999996
+     },
+     {
+      "option_name": "Neither occurs before January 1, 2027",
+      "probability": 0.25
+     }
+    ]
+   },
+   "question_id": 47087,
+   "reasoning": "**(a) Time left:** The PDUFA goal date is 18 December 2026, nine days from now. The question window closes on 31 December 2026, so the outcome should be known within about three weeks.\n\n**(b) Status quo outcome:** As of the last public update in early November, the required reinspection of the third-party manufacturer had not taken place. Management said it was not confident the inspection would happen before 18 December. The FDA's June CRL said the facility issues must be satisfactorily resolved before approval, which may include reinspection. If nothing changes, the FDA most likely acts on 18 December with a new CRL. I found no announcement of a major amendment that would push the goal date into 2027.\n\n**(c) Unexpected scenarios:**\n- **Approval:** The FDA could reinspect quietly in November or early December. It could also resolve the observations through a remote assessment or document review. This would be helped by the manufacturer's stated inspection readiness and the EU/UK approvals of the product as Oczyesa. The FDA would then approve on or before 18 December.\n- **Neither:** Camurus could submit a major amendment adding a secondary site, extending the goal date about three months. Alternatively, the FDA could simply miss the goal date while waiting on the inspection, which has happened more often recently. Either way, no action would occur before 2027.\n\n**Rationale:** The status quo points toward a CRL, because the gating reinspection was not done and management sounded pessimistic. Two things keep approval meaningfully possible:\n- The CRL language allowed resolution without a reinspection.\n- Purely manufacturing-related CRLs often clear on resubmission.\n\nA missed date or an extension is also a real possibility. The absence of any announcement of a major amendment lowers that probability somewhat.\n\nOption_A: 0.30\nOption_B: 0.45\nOption_C: 0.25",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: FDA review of CAM2029 (Oclaiz, octreotide extended-release) for acromegaly, as of 9 Dec 2026**\n\n**Current state**\n- Camurus received a Complete Response Letter (CRL) on 10 June 2026. The CRL does not relate to the clinical efficacy or safety of CAM2029. The issue was a cGMP inspection at a third-party manufacturer. The FDA's request concerns observations made during a cGMP inspection of a contract manufacturer in September 2024. According to Camurus, the agency said the issues must be satisfactorily addressed, which may include a new inspection of the manufacturing facility, before the application can be approved.\n- The FDA also proposed a change to the labeling of an oxygen absorber in the product packaging.\n- On 17 July 2026, Camurus announced that the resubmission was accepted for review, with the PDUFA target action date set to 18 December 2026. The company says the contract manufacturer has implemented all remediation actions and has confirmed inspection readiness.\n- The reinspection is the open issue. On the Q3 earnings call (reported by TipRanks roughly early November), the required reinspection had not taken place. Management said the timing remained difficult to predict and that it was not confident the inspection would occur within the review cycle ending on December 18.\n- A possible extension: adding a secondary manufacturing site to the Oclaiz application would represent a major amendment under FDA procedures. That route could extend the review goal date by three months, and Camurus had not decided whether to pursue it while discussions with the agency continue. A three-month extension would move the date to roughly March 2027, after the question closes.\n- Outside the FDA review: the EU and UK have approved the product as Oczyesa. It is approved for the treatment of patients with acromegaly in the EU and the UK under the brand name Oczyesa, and in registration phase in the US and two additional markets.\n\n**Scheduled events before the question closes (1\u201331 Dec 2026)**\n- 18 December 2026: PDUFA goal date. The FDA does not publish these dates; Camurus discloses them. The FDA can act early, and a major amendment to the application can push the date back 3 months.\n- Other Camurus milestones fall outside this window. SORENTO results are expected in the first quarter of 2027, POSITANO data are due by year-end and CAM2056 results are targeted for the first half of 2028. POSITANO is a different program and does not bear on the Oclaiz review.\n- I found no announced reinspection date, and no evidence that the FDA has acted early.\n\n**Base rates**\n- A Wells Fargo analysis of 2018\u20132021 CRLs reported that the overall approval rate was 55% among resubmitted applications. Among resubmissions with a confirmed final FDA decision, the approval rate reached 74%. The same analysis found that the average resubmission period for manufacturing or product quality-related CRLs was 224 days. The 74% figure is contested. One analysis notes it describes 202 letters, not the archive, so treat it as a rough figure.\n- Another 2026 cohort study found 64% of CRL'd new drug applications were eventually approved, 30 of 47.\n- Facility-related CRLs carry timing risk. One firm found that more than half of facility-related deficiencies in the first 200-plus released letters came from inspections the agency could not complete in time. Median time from CRL to approval is 1.28 years across the published set.\n- I did not find a base rate specific to resubmissions where the only open item is a third-party site reinspection that has not yet occurred. The figures above are broad.\n\n**How the question resolves if nothing changes**\n- With no change, the FDA would act on or around the 18 December 2026 PDUFA date, which falls inside the window. The action would be either an approval or a CRL. The FDA's stated position is that approval requires the facility issues to be satisfactorily resolved, which may mean a new inspection. Because the reinspection had not been scheduled or completed as of the last public update I found, a CRL is a plausible outcome if the inspection is not done in time.\n- A major amendment (the new-site route) would push the goal date about three months, so no FDA action would be expected in December. Camurus had not decided on this as of the last update I found.\n- I could not confirm the exact list of answer options in the question, so I cannot map the scenarios above onto them.\n\n**Gaps**\n- I found no Camurus update on the reinspection after the early-November earnings call, and no confirmation that a reinspection has been scheduled or completed.\n- I found no confirmation from the FDA of the PDUFA date; it comes from Camurus's disclosures.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate.** I found no count of resubmissions whose only open item is a pending third-party reinspection, so I can't give a comparable rate. The broad picture: the majority of applications that receive a Complete Response Letter are eventually approved after remediation and resubmission, per one analysis of 438 published CRLs. A separate source says no single definitive published study provides a precise eventual approval rate. I could not verify the first rundown's 2018\u20132021 and 64% figures. The FDA's reinspection timing goals I found are for generic-drug facilities under GDUFA, not this NDA. Those goals set 80 percent of granted reinspection requests within 4 months for FY2026\u201327, so they are only loosely relevant.\n\n**Primary source.** The latest Camurus release I found is the 17 July 2026 acceptance notice, which sets the PDUFA target action date of 18 December 2026. I found no Camurus release after that. The Drugs.com page was last updated by Judith Stewart, BPharm on July 30, 2026. A trialfriend page says Oclaiz has no FDA approval as of November 30, 2026, but it is a secondary source. I did not check the FDA's own records. The June CRL release said satisfactory resolution of these observations, which could include a reinspection of the facility, is required.\n\n**Strongest evidence against the CRL-leaning outcome:**\n- The reinspection is described as something that \"could\" be needed, not a confirmed requirement. The company says the contract manufacturer has confirmed its readiness for a reinspection. That is a company claim, not an FDA finding.\n- FDA's CRL language says the assessment may include re-inspection of the facility, which leaves room for review without one.\n- The product is approved for the treatment of patients with acromegaly in the EU and the UK under the brand name Oczyesa. I could not confirm whether the EU/UK approvals rely on the same site.\n- Any approval during December counts, including early action.\n\n**Already decided?** Nothing I found shows the FDA has acted, and no early action has been reported. The 18 December goal date falls inside the window, so the normal decision would resolve the question. The one caveat is the unconfirmed Q3 call and the possible three-month extension, which the first rundown covers.\n\n**Could not find:**\n- Any Camurus or FDA update on reinspection after July 2026.\n- The Q3 earnings call transcript.\n- A base rate for resubmissions with only a pending site reinspection.\n- The question's answer options, so I could not map outcomes to them.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-09T03:08:35.226876+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Which will occur next in the FDA\u2019s review of Camurus\u2019s CAM2029 for acromegaly before January 1, 2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46829"
+}
