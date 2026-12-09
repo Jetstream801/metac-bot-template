@@ -1,0 +1,249 @@
+{
+ "accessed_at": "2026-12-09T00:05:41.795767+00:00",
+ "close_time": "2026-12-09T03:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.317409,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.065284,
+   "in": 5306,
+   "out": 2203,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000905,
+   "in": 3300,
+   "out": 1151,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012428,
+   "in": 1744,
+   "out": 894,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.025922,
+   "in": 5306,
+   "out": 1531,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 20,
+   "cost": 0.004073,
+   "in": 33214,
+   "out": 1501,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024942,
+   "in": 34759,
+   "out": 2933,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024383,
+   "in": 24232,
+   "out": 3919,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.15868,
+   "in": 13265,
+   "out": 5281,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000792,
+   "in": 2264,
+   "out": 1131,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-09T03:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-09T00:06:49.050318+00:00",
+ "num_forecasters": 140,
+ "open_time": "2026-12-09T00:00:00+00:00",
+ "post_id": 46828,
+ "prediction": 0.1222575685365762,
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47086,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.1,
+   "question_id": 47086,
+   "reasoning": "(a) About 22 days remain, through Dec 31, 2026. That is roughly 16 to 17 trading days from Dec 9.\n\n(b) The status quo is No. The Dec 8 close was about 24,026, roughly 8.4% above 22,000, and no December close below 22,000 has occurred yet.\n\n(c) No scenario: the Fed meeting passes without a shock, and the Nasdaq stabilizes or rallies into a year-end bounce. It stays in a range of roughly 23,000 to 25,000. That would take it above its Nov 20 low of 22,618 and keep it well clear of 22,000.\n\n(d) Yes scenario: a hawkish Fed move or hike, weak Broadcom results, or a renewed AI/semiconductor rout. Together these could extend the tech selloff, with a drop of 8% or more in a few weeks and a close below 22,000. This would require breaking below the November low.\n\nProbability estimate: volatility is elevated, with the VIX around 23 and Nasdaq daily moves of 1.5% to 2.4%. Annualized volatility of about 28% gives about 7% standard deviation over 16 trading days. A drop of 8.4% is about 1.2 standard deviations. The probability of touching that level on a close at some point in the window is roughly twice the terminal probability. The terminal probability is about 10% (z of 1.2 gives about 11%), so the touch probability is about 15\u201320%. Volatility may be somewhat overstated, since the 23 VIX implies about 23% annualized volatility, or about 5.8% over the window. That gives z of about 1.45, a terminal probability of about 7%, and a touch probability of about 12\u201314%. A support level at the November low and the usual year-end seasonal strength argue for a slightly lower figure. I settle on about 10%.\n\nProbability: 10%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.1,
+   "question_id": 47086,
+   "reasoning": "(a) About 16 trading days remain, from Dec 9 to Dec 31. Dec 25 is a market holiday.\n\n(b) The status quo is No. The Composite closed at about 24,026 on Dec 8, roughly 8.4% (about 2,026 points) above 22,000. It would need a sustained selloff to get there.\n\n(c) No scenario: the Fed meeting and the Broadcom and inflation news pass without a shock. The Dec 8 rebound holds, and the index trades in a 23,000\u201325,000 range through year-end. The Nov 20 low of about 22,618 stays as the trough of this correction. Seasonal year-end strength also helps.\n\n(d) Yes scenario: the Fed is hawkish, possibly with a rate hike, or Broadcom disappoints. The AI and semiconductor rout that produced the Friday 2.4% drop and Monday 1.5% drop resumes. The index breaks below the November low near 22,600 and a further leg down, possibly with VIX above 30, pushes a close under 22,000 before Dec 31.\n\nRough estimate: with implied volatility around 23\u201328% annualized, a 16-day standard deviation is about 5.5\u20136.5%. The chance of touching a barrier about 8.7% below on a closing basis is roughly 10\u201314%. Corrections do often deepen, but the index has just bounced and the required move is large for such a short window. I lean toward the lower end of that range.\n\nProbability: 10%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.1,
+   "question_id": 47086,
+   "reasoning": "(a) About 16 trading days remain, from Dec 9 to Dec 31. The Dec 25 holiday is excluded.\n\n(b) The status quo is No. The Composite closed at 24,026 on Dec 8, about 8.4% above 22,000. Its lowest close in the current drawdown was 22,618 on Nov 20, which is still above the threshold.\n\n(c) No scenario: the Fed meeting on Dec 9, Broadcom earnings and the inflation data pass without a shock. The tech selloff stabilizes and the index trades in a 22,800\u201325,000 range. The 22,618 November low probably holds as support, and the year ends near 23,500\u201325,000.\n\n(d) Yes scenario: a hawkish Fed surprise, hot inflation or a disappointing AI-related earnings report (Nvidia, memory chips, Broadcom) restarts the rout. The Composite falls through its November low with a couple of 2%+ down days. Recent volatility is high, with a 2.4% drop on Friday and 1.5% on Monday, so this is plausible.\n\nRough barrier estimate: with annualized volatility of 22\u201328%, the chance of touching a level 8.8% below (in log terms) within 16 trading days is about 10\u201320%. Closes are observed only daily, which trims that slightly. The index also just bounced 0.84%, and the November low sits above the threshold. I weight the status quo and settle near the lower-middle of that range.\n\nProbability: 10%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.15,
+   "question_id": 47086,
+   "reasoning": "**(a) Time left:** About three weeks. Roughly 16 trading days remain, from Dec 9 to Dec 31, 2026. The outcome will be known at the Dec 31 close.\n\n**(b) Status quo:** No. The Nasdaq Composite closed at 24,026 on Dec 8, about 8.4% above the 22,000 threshold.\n\n**(c) No scenario:** The Fed decision (Dec 9), the Broadcom results and the inflation data pass without a major shock. The index chops between 23,000 and 25,000, perhaps helped by a seasonal year-end rally. The November trough of 22,618 holds, and the index never closes below 22,000.\n\n**(d) Yes scenario:** The Fed delivers a hawkish hike, or signals more to come. That shock stacks on weak AI/semiconductor sentiment, such as disappointing Broadcom guidance or more selling in Nvidia and memory chips. Hot inflation data adds to it. The index breaks the November low and falls about 8.5% over a couple of weeks, closing below 22,000 by late December. That would be a move similar in pace to the Oct\u2013Nov drawdown.\n\n**Rationale:**\n- **Distance and time:** A close below 22,000 needs a drop of about 8.8% in log terms within 16 sessions.\n- **Volatility estimate:** The VIX is around 23, so Nasdaq Composite implied volatility is plausibly around 27\u201330% annualized. That gives a 16-day standard deviation of about 7\u20137.5%.\n- **Barrier math:** The reflection-principle estimate of touching the barrier is about 2 \u00d7 N(\u22121.2), roughly 20\u201324%.\n- **Downward adjustments:**\n  - Resolution uses daily closes, not intraday prices, which lowers the chance slightly.\n  - Realized volatility often comes in below implied.\n  - Late December has a mild positive seasonal tendency.\n  - The status quo should get extra weight, since the index needs to set a new correction low.\n- **Upward adjustments:**\n  - 2026 has been a choppy year, with a third 10%+ correction already underway.\n  - The Fed reportedly may hike, which would be a hawkish shock.\n  - Tech leadership is fragile right now.\n\nBalancing these, I land somewhat below the naive barrier estimate.\n\nProbability: 15%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.12,
+   "question_id": 47086,
+   "reasoning": "**(a) Time left:** About 3 weeks. There are roughly 16 trading days from Dec 9 to Dec 31, 2026, with Dec 25 a holiday. The answer is known after the Dec 31 close.\n\n**(b) Status quo:** No. The Dec 8 close was 24,026, about 8.4% (roughly 2,026 points) above 22,000. Even the November correction trough, a 22,617.73 close on Nov 20, stayed above the threshold.\n\n**(c) No scenario:** Markets absorb the Dec 9 Fed decision, even if it is a hike, and the Broadcom results and inflation data. Volatility stays elevated and the index chops around 23,000\u201325,000. A typical December \"Santa rally\" pattern may help. The index never closes below 22,000.\n\n**(d) Yes scenario:** A hawkish Fed shock, perhaps a hike with signals of more to come, is combined with hot inflation data and a disappointing Broadcom or AI-chip result. That extends the tech rout into a fresh leg down. The index breaks the Nov 20 low of about 22,600, and panic selling pushes a close below 22,000. This deepening correction would be the third 10%+ drawdown of the year turning into a near-bear market.\n\n**Rationale:**\n- **Size of the move:** A Yes needs a decline of about 8.4% within about 16 trading days. That is large but not unheard of given current conditions.\n- **Barrier math:** The VIX is about 23, and Nasdaq volatility is perhaps 25\u201330% annualized. That gives a 16-day standard deviation of roughly 6\u20137.5%. A simple estimate of the chance of ever touching the level gives about 18\u201327%.\n- **Why I discount that estimate:**\n  - It counts any crossing, but resolution uses daily closes only.\n  - The 22,600 area, the November low, may act as support.\n  - December seasonality tends to be positive.\n  - Implied volatility usually overstates realized volatility.\n- **Why some risk remains:** 2026 has shown repeated, fast corrections, and an expected rate hike is an unusual hawkish shock, so the tail risk is real.\n\nWeighting the status quo, I estimate roughly 10\u201313%.\n\nProbability: 12%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.14,
+   "question_id": 47086,
+   "reasoning": "(a) **Time left:** About three weeks. Roughly 16 trading days remain, from December 9 through December 31, 2026. The outcome will be known after the December 31 close.\n\n(b) **Status quo:** The Composite closed at about 24,026 on December 8, roughly 8.4% (about 2,026 points) above 22,000. If nothing changes, there is no close below 22,000 and the question resolves **No**.\n\n(c) **No scenario:** The Fed decision (possibly a hike) and the week's inflation data and Broadcom results are absorbed without panic. The index chops between about 23,000 and 25,000. The usual positive seasonality around Christmas and year-end supports prices. The November trough of 22,618 holds, and the index never closes below 22,000.\n\n(d) **Yes scenario:** A hawkish surprise, such as a hike with hawkish guidance or a hot inflation print, pushes the correction into a deeper leg. Disappointing AI or semiconductor news (Broadcom, Nvidia, memory chips) adds to it. The index breaks the November low of about 22,600 and falls about 9% in two to three weeks. This would echo the fall from about 27,600 to 22,600 in roughly six weeks during October and November.\n\n**Rationale:**\n- **Volatility setup:** Volatility is clearly elevated. The VIX is about 23, and recent daily moves were \u22122.4%, \u22121.5% and +0.8%. This is the third 10%+ correction of 2026.\n- **Barrier-crossing estimate:** Annualized Nasdaq volatility of about 25\u201330% implies a standard deviation of roughly 6.3\u20137.6% over 16 trading days. The required move is a log decline of about 8.8%. A simple estimate of the chance of ever crossing that level gives roughly 16\u201325%.\n- **Adjustments downward:**\n  - The model assumes continuous monitoring, but only daily closes count.\n  - Late-December seasonality is mildly positive.\n  - The November trough (22,618) sits above 22,000 and has acted as support.\n  - The status quo deserves extra weight.\n- **Adjustments upward:**\n  - Returns have fat tails.\n  - A rate hike would be an unusual hawkish shock.\n\nBalancing these, I land somewhat below the raw model estimate.\n\nProbability: 14%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.13,
+   "question_id": 47086,
+   "reasoning": "**(a) Time left:** About 16 trading days, from Dec 9 through Dec 31, 2026. Dec 25 is a market holiday. The outcome will be known at the Dec 31 close.\n\n**(b) Status quo:** The Composite closed at about 24,026 on Dec 8, roughly 8.4% (about 2,026 points) above 22,000. If nothing changes, there is no close below 22,000, and the question resolves **No**.\n\n**(c) No scenario:** The Fed decision lands within expectations, or the market has already priced in the hike. Broadcom results and inflation data are acceptable. Tech stabilizes after the early-December rout, and the usual year-end and Santa-rally seasonality supports prices. The index chops between roughly 23,000 and 25,000 and stays well above the November trough of 22,618.\n\n**(d) Yes scenario:** The rate hike, or hawkish guidance, triggers renewed selling in AI and semiconductor names. A weak Broadcom result or hot inflation data compounds it. The index breaks the November low of about 22,600 and keeps falling, much as the October\u2013November drawdown went from 27,600 to 22,600 in six weeks. It then closes below 22,000 before year-end.\n\n**Rationale:**\n- **Volatility math.** Reaching the threshold needs about an 8.8% log decline in at most 16 sessions.\n  - With VIX at 23, Nasdaq implied volatility is probably about 26\u201330% annualized. That gives a 16-day standard deviation of roughly 6.5\u20137.5%.\n  - A reflection-principle estimate of the chance of touching the barrier comes out at about 16\u201325%.\n  - That estimate overstates the true chance. It assumes continuous monitoring, while the question uses daily closes, and implied volatility usually exceeds realized volatility.\n- **Why lower.** Year-end seasonality is positive, and buyers defended the 22,600 area in November.\n- **Why higher.** 2026 has been unusually volatile, with three 10%+ corrections. A rate hike is a real hawkish risk, and the index has just suffered a sharp two-day rout.\n- **Weighting.** Giving extra weight to the status quo, I land a bit below the raw volatility estimate.\n\nProbability: 13%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.13,
+   "question_id": 47086,
+   "reasoning": "(a) **Time left:** The question covers closes through December 31, 2026, about 16 trading days from December 9. The answer will be known by the December 31 close.\n\n(b) **Status quo:** The Composite closed at about 24,026 on December 8, roughly 8.4% (about 2,026 points) above 22,000. If nothing changes, the question resolves **No**.\n\n(c) **No scenario:** The Fed decision on December 9 and the Broadcom and inflation releases pass without a major shock. The index then chops between about 23,000 and 25,000, perhaps helped by a seasonal year-end rally. The November trough of about 22,618 is never breached, let alone 22,000.\n\n(d) **Yes scenario:** A hawkish surprise triggers renewed selling in AI and semiconductor stocks. Examples are an unexpected hike (one Schwab note mentions a hike expectation), a hot inflation print or a disappointing Broadcom guide. That would add to the 2.4% and 1.5% drops of December 4 and 7. The correction then deepens past the November low into a roughly 20% drawdown from the October peak of about 27,600, which would put the index near 22,080 or lower. It closes below 22,000 before year-end.\n\n**Rationale:**\n- **Size of move needed:** A drop of about 8.4% in about 16 trading days is needed.\n- **Volatility:** Realized and implied volatility are high. The VIX is about 23, and the Nasdaq likely has 25\u201330% annualized volatility. That implies a one-sigma move of roughly 6\u20137.6% over the window.\n- **Probability estimate:** I estimated the chance of any daily close below 22,000 using a reflection-principle approach, then adjusted for daily closes and positive drift. This gives roughly 12\u201320%.\n- **Arguments for Yes:** Fat tails, a third correction this year and Fed uncertainty push the estimate up.\n- **Arguments for No:** December seasonality, the strong December 8 rebound and the cushion above the November low push it down.\n- **Base rates:** Corrections often deepen to 20%, about 37\u201340% of the time. But they rarely do so within three weeks from a point already about 6% off the low.\n- **Status quo weight:** The world usually changes slowly, so I lean toward No.\n\nProbability: 13%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.13,
+   "question_id": 47086,
+   "reasoning": "(a) **Time left:** About three weeks. That is roughly 16 trading sessions from Dec 9 through Dec 31, 2026, with Dec 25 a holiday. The outcome will be known at the Dec 31 close.\n\n(b) **Status quo:** The Nasdaq closed at about 24,026 on Dec 8, roughly 8.4% above 22,000. If nothing changes, no December close falls below 22,000, and the question resolves **No**.\n\n(c) **No scenario:** The Fed decision on Dec 9 and the inflation data pass without a major shock. Chop around 23,500\u201324,500 continues, possibly with a seasonal year-end rally. The November trough of about 22,618 is not breached, let alone 22,000.\n\n(d) **Yes scenario:** The expected Fed rate hike comes with hawkish guidance, or inflation runs hot, or Broadcom disappoints on AI demand. The tech rout resumes and the index breaks the November low around 22,600. Momentum then carries it below 22,000 before year-end, mirroring the speed of the Oct\u2013Nov drawdown.\n\n**Rationale:**\n- **Size of the move needed:** A Yes requires a decline of about 8.8% in log terms within about 16 sessions.\n- **Volatility estimate:** The VIX is at about 23, which implies Nasdaq volatility of roughly 27\u201330% annualized.\n  - Over 16 days, that gives a standard deviation of about 7\u20137.5%.\n  - The threshold is therefore about 1.2\u20131.3 standard deviations away.\n- **Barrier probability:** A simple barrier-hitting approximation (two times the one-tailed probability) gives about 18\u201324%.\n- **Adjustments downward:**\n  - Only daily closes count, not intraday prices, which lowers the hit probability.\n  - December seasonality has a modestly positive drift.\n  - Volatility often compresses after a Fed event.\n- **Adjustments upward:**\n  - Returns have fat tails.\n  - 2026 has been unusually correction-prone, with three 10%+ corrections.\n  - A rate hike is a meaningful hawkish risk.\n- **Weighing it:** Giving extra weight to the status quo, I land in the low-to-mid teens.\n\nProbability: 13%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.11,
+   "question_id": 47086,
+   "reasoning": "**(a) Time left:** About three weeks. December 9\u201331 contains roughly 16 trading days (Dec 25 is a holiday). The outcome will be known at the Dec 31 close.\n\n**(b) Status quo:** No. The Dec 8 close was 24,026, about 8.4% (roughly 2,026 points) above 22,000.\n\n**(c) No scenario:** The Fed meeting passes without a major shock, or markets absorb a hawkish outcome. Broadcom results and inflation data are mixed or benign. The usual year-end seasonality supports prices. The index chops around 23,000\u201325,000 and never closes below 22,000. The recent low of 22,617 on Nov 20 holds as support.\n\n**(d) Yes scenario:** The Fed delivers a hawkish surprise. The Schwab note mentions an expected hike, which would be unusual. A hot inflation print or a weak Broadcom report then reignites the tech/AI selloff. The correction resumes, the November trough breaks, and the index falls about 8\u20139% within a few weeks. That is similar in pace to the October\u2013November slide.\n\n**Rationale:**\n- **Volatility math:** The VIX is around 23, so Nasdaq implied volatility is probably in the high 20s. Over 16 trading days, that gives a one-sigma move of about 7%.\n- **Barrier estimate:** A simple barrier-hitting calculation gives roughly 20% for touching \u22128.4% at some point. Three adjustments pull that down:\n  - Implied volatility usually overstates realized volatility.\n  - Only daily closes count, not intraday lows.\n  - Late December tends to be calmer and seasonally positive.\n- **Support and status quo:** The index would need to break the Nov 20 low of 22,617 by a further ~3%. The status quo strongly favors No.\n- **Why not lower:** 2026 has been an unusually volatile year, with three 10%+ corrections. There are also hints of a hawkish Fed, so I keep meaningful tail weight.\n\nProbability: 11%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will the NASDAQ Composite close below 22,000 in December 2026?**\n\n**Current state (as of Dec 8, 2026 close)**\n- The latest close I found is 24,026.10 on Tuesday, December 8, 2026, up 200.07 points, or 0.84%, from Monday's close of 23,826.04. Nasdaq's own site lists 24,026.11 for the same session, so the two sources differ only by a cent.\n- Monday's drop was sharp. The Nasdaq Composite fell 1.49% on Monday, 7 December 2026, extending Friday's 2.4% drop, as Nvidia, Tesla and memory-chip makers led a second straight technology rout.\n- The distance to 22,000 is about 8.4% below the Dec 8 close (roughly 2,026 points).\n- Recent lows: the current 2026 correction's trough was a 22,617.73 close on Nov 20, 2026. That is the lowest close in the current drawdown. I did not find a source giving a Composite close below 22,000 in November.\n- The 2026 peak was a record close of about 27,600 on Oct 6, 2026, per several sources (e.g., the record close was 27,599.79 on 6 October 2026).\n\n**Data conflicts I could not resolve**\n- A Nasdaq index page shows 21,647.61 with a day range of 21,522.75\u201321,997.09, but it carries no date. It is inconsistent with the Dec 8 close, so I treat it as stale or from an unknown date.\n- Finviz lists a 52-week low of 20,690.25, which conflicts with the March 30 close of 20,794.64 cited elsewhere. I could not confirm whether 20,690 is an intraday figure.\n\n**Scheduled before the question closes**\n- The Federal Reserve decision is on Wednesday, Dec 9, 2026. Sources describe it as the Federal Reserve's final policy meeting of 2026.\n- Investors should watch whether the Nasdaq can reclaim 24,000 after the Fed and Broadcom results.\n- Inflation data is also due that week, per one report.\n- I did not confirm exact dates for Broadcom's results or the inflation release.\n- About 16 trading days remain from Dec 9 to Dec 31 (Dec 25 is a market holiday).\n\n**Base rates**\n- In 2026 the Composite has been in repeated drawdowns. The March low was a close of 20,794.64 on March 30, which is already below 22,000. By June 1, the index had climbed to a new record of 27,190.\n- The current episode is the third 10%+ correction this year, per multiple sources. One source counts the sixth correction in four years.\n- For the Nasdaq-100 (not the Composite), one tracker counts 20 times that it fell 10% or more from a high since 1999, roughly once every 17 months.\n- A Composite-specific study says that after a rapid 12% correction, further interim decline exceeding 10% occurred in 9 of 20 cases, with a median additional drawdown of \u22128.3%. I could not verify that study's methodology.\n\n**How the question resolves if nothing changes**\n- With the index near 24,000 and no move of about 8.4% lower, no close below 22,000 would occur in December, and the question resolves No.\n- A Yes requires a sustained selloff of roughly the size of the November drawdown, which took the Composite from about 27,600 to about 22,600 in roughly six weeks. Over 16 trading days, that is a meaningful but not typical move.\n- Resolution will use Yahoo Finance's daily closes. Small differences between Yahoo's and Nasdaq's closes are unlikely to matter unless the index is very close to 22,000.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (counts, not a forecast)**\n- Since February 1971, one count finds 31 declines reached 10% and later recovered to a new record. That works out to roughly once every 21 months on average.\n- For the Nasdaq-100, it has had 36 declines of 10% or more from a record close since Jan 31, 1985, about 0.86 a year. Its 2026 is one of the years with three or more episodes.\n- Since QQQ began in 1999, the Nasdaq-100 has had 20 drawdowns of 10% or more on a closing basis.\n- I found no count of 8.4% declines within about 16 trading days. The first rundown's Composite figure (9 of 20 cases) remains unverified.\n\n**Primary source (Yahoo Finance)**\n- I did not see the Yahoo history table itself. Yahoo's own news page shows the tech-heavy Nasdaq Composite slumped 360.74 points, or 1.5%, to close at 23,826.04. Nasdaq's site lists 24,026.11 +200.07 +0.84% for Dec 8, 2026, and CNBC gives the Nasdaq Composite advanced 0.84% to close at 24,026.10.\n- The Dec 8 close is about 8.4% above 22,000, which matches the first rundown.\n\n**Strongest evidence against \"No\" (i.e., for a Yes)**\n- Schwab's Dec 8 morning note described tomorrow's expected rate hike from the Federal Reserve. The first rundown did not mention a hike expectation. A hike would be a hawkish shock.\n- Volatility is elevated: the fear gauge CBOE Volatility Index (VIX) increased 7.3% to 23.26.\n- Corrections often deepen. About four in ten 10% drops since 1971 kept going to 20% or more. The same study puts the median decline in a correction at -13.1%, measured from the record, which is well past the roughly 8.4% needed here.\n- Only the 2026 pattern points against \"No\" in the short run. Dow Jones data show the index extended a correction into a bear market about 37% of the time since 1971.\n\n**Already decided?**\n- No. The Dec 8 close is about 2,026 points above the threshold. Earlier 2026 lows (for example the March close below 22,000) fall outside December and do not count.\n\n**Could not find**\n- The Yahoo history table, the 22,617.73 November trough, the Friday 2.4% drop, and the 20,690 vs 20,794.64 discrepancy. I also did not confirm the Broadcom or inflation release dates. Bloomingbit's \"previous close at 23,730.60\" is intraday and conflicts with the official 23,826.04.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-09T00:06:15.879353+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the NASDAQ close below 22,000 during December 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46828"
+}
