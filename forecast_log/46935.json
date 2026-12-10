@@ -1,0 +1,2173 @@
+{
+ "accessed_at": "2026-12-10T00:10:46.688367+00:00",
+ "close_time": "2026-12-10T03:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.346894,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.064612,
+   "in": 6538,
+   "out": 1923,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001128,
+   "in": 3782,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01491,
+   "in": 2275,
+   "out": 1036,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.032176,
+   "in": 6538,
+   "out": 1910,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 20,
+   "cost": 0.00687,
+   "in": 45432,
+   "out": 4653,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02505,
+   "in": 37139,
+   "out": 2672,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037893,
+   "in": 58853,
+   "out": 4016,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.16338,
+   "in": 16345,
+   "out": 4900,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000875,
+   "in": 2472,
+   "out": 1255,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-10T03:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-10T00:12:00.525239+00:00",
+ "num_forecasters": 245,
+ "open_time": "2026-12-10T00:00:00+00:00",
+ "post_id": 46935,
+ "prediction": {
+  "cdf_size": 102,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": -0.005
+   },
+   {
+    "percentile": 0.05252409756666668,
+    "value": 0.004999999999999998
+   },
+   {
+    "percentile": 0.05464819513333334,
+    "value": 0.014999999999999996
+   },
+   {
+    "percentile": 0.056772292699999984,
+    "value": 0.02499999999999999
+   },
+   {
+    "percentile": 0.058896390233333325,
+    "value": 0.034999999999999996
+   },
+   {
+    "percentile": 0.06102048783333333,
+    "value": 0.04499999999999999
+   },
+   {
+    "percentile": 0.06314458538888888,
+    "value": 0.054999999999999986
+   },
+   {
+    "percentile": 0.06526868294444443,
+    "value": 0.06499999999999999
+   },
+   {
+    "percentile": 0.06739278054444445,
+    "value": 0.07499999999999998
+   },
+   {
+    "percentile": 0.06951687806666666,
+    "value": 0.08499999999999998
+   },
+   {
+    "percentile": 0.07164097564444444,
+    "value": 0.09499999999999997
+   },
+   {
+    "percentile": 0.07376507319999999,
+    "value": 0.10499999999999997
+   },
+   {
+    "percentile": 0.07588917076666667,
+    "value": 0.11499999999999996
+   },
+   {
+    "percentile": 0.07801326833333332,
+    "value": 0.12499999999999997
+   },
+   {
+    "percentile": 0.08013736587777778,
+    "value": 0.13499999999999998
+   },
+   {
+    "percentile": 0.08226146346666667,
+    "value": 0.14499999999999996
+   },
+   {
+    "percentile": 0.08438556103333333,
+    "value": 0.15499999999999997
+   },
+   {
+    "percentile": 0.0865096586,
+    "value": 0.16499999999999998
+   },
+   {
+    "percentile": 0.08863375617777777,
+    "value": 0.17499999999999996
+   },
+   {
+    "percentile": 0.09075785374444445,
+    "value": 0.18499999999999994
+   },
+   {
+    "percentile": 0.09288195127777778,
+    "value": 0.19499999999999995
+   },
+   {
+    "percentile": 0.0950060488777778,
+    "value": 0.20499999999999993
+   },
+   {
+    "percentile": 0.09713014641111112,
+    "value": 0.21499999999999994
+   },
+   {
+    "percentile": 0.1008399230111111,
+    "value": 0.22499999999999995
+   },
+   {
+    "percentile": 0.10791440145555554,
+    "value": 0.23499999999999993
+   },
+   {
+    "percentile": 0.11873942199999998,
+    "value": 0.24499999999999994
+   },
+   {
+    "percentile": 0.1323431514111111,
+    "value": 0.25499999999999995
+   },
+   {
+    "percentile": 0.14756532118888888,
+    "value": 0.26499999999999996
+   },
+   {
+    "percentile": 0.16459672165555558,
+    "value": 0.27499999999999997
+   },
+   {
+    "percentile": 0.18509253772222223,
+    "value": 0.2849999999999999
+   },
+   {
+    "percentile": 0.21043330808888885,
+    "value": 0.29499999999999993
+   },
+   {
+    "percentile": 0.23815259695555557,
+    "value": 0.30499999999999994
+   },
+   {
+    "percentile": 0.26678670067777777,
+    "value": 0.31499999999999995
+   },
+   {
+    "percentile": 0.2979822858444444,
+    "value": 0.32499999999999996
+   },
+   {
+    "percentile": 0.3308245376777778,
+    "value": 0.33499999999999996
+   },
+   {
+    "percentile": 0.3660785740555556,
+    "value": 0.3449999999999999
+   },
+   {
+    "percentile": 0.4056191712222223,
+    "value": 0.3549999999999999
+   },
+   {
+    "percentile": 0.4485315144555556,
+    "value": 0.36499999999999994
+   },
+   {
+    "percentile": 0.4923586725111111,
+    "value": 0.3749999999999999
+   },
+   {
+    "percentile": 0.5368844164111112,
+    "value": 0.3849999999999999
+   },
+   {
+    "percentile": 0.5806783084666667,
+    "value": 0.3949999999999999
+   },
+   {
+    "percentile": 0.6220936819999999,
+    "value": 0.4049999999999999
+   },
+   {
+    "percentile": 0.6622283148111111,
+    "value": 0.41499999999999987
+   },
+   {
+    "percentile": 0.6996185031666666,
+    "value": 0.4249999999999999
+   },
+   {
+    "percentile": 0.7331831022777778,
+    "value": 0.4349999999999999
+   },
+   {
+    "percentile": 0.7625561862666665,
+    "value": 0.4449999999999999
+   },
+   {
+    "percentile": 0.7890018628222222,
+    "value": 0.4549999999999999
+   },
+   {
+    "percentile": 0.8139838356777778,
+    "value": 0.4649999999999999
+   },
+   {
+    "percentile": 0.8373191418888889,
+    "value": 0.47499999999999987
+   },
+   {
+    "percentile": 0.8558189983444444,
+    "value": 0.4849999999999999
+   },
+   {
+    "percentile": 0.8683092446999999,
+    "value": 0.4949999999999999
+   },
+   {
+    "percentile": 0.8776670835555556,
+    "value": 0.5049999999999999
+   },
+   {
+    "percentile": 0.8849391555888888,
+    "value": 0.5149999999999999
+   },
+   {
+    "percentile": 0.8911688931444446,
+    "value": 0.5249999999999999
+   },
+   {
+    "percentile": 0.8965415936444445,
+    "value": 0.5349999999999999
+   },
+   {
+    "percentile": 0.8993456681555555,
+    "value": 0.5449999999999999
+   },
+   {
+    "percentile": 0.9004381536111112,
+    "value": 0.5549999999999999
+   },
+   {
+    "percentile": 0.901530639088889,
+    "value": 0.5649999999999998
+   },
+   {
+    "percentile": 0.9026231245666669,
+    "value": 0.5749999999999998
+   },
+   {
+    "percentile": 0.9037156100444442,
+    "value": 0.5849999999999999
+   },
+   {
+    "percentile": 0.9048080955111111,
+    "value": 0.5949999999999999
+   },
+   {
+    "percentile": 0.9059005809888888,
+    "value": 0.6049999999999999
+   },
+   {
+    "percentile": 0.9069930664666666,
+    "value": 0.6149999999999999
+   },
+   {
+    "percentile": 0.9080855519444445,
+    "value": 0.6249999999999999
+   },
+   {
+    "percentile": 0.9091780374333334,
+    "value": 0.6349999999999999
+   },
+   {
+    "percentile": 0.910270522911111,
+    "value": 0.6449999999999999
+   },
+   {
+    "percentile": 0.9113630083666666,
+    "value": 0.6549999999999999
+   },
+   {
+    "percentile": 0.9124554938444446,
+    "value": 0.6649999999999999
+   },
+   {
+    "percentile": 0.9135479793222222,
+    "value": 0.6749999999999999
+   },
+   {
+    "percentile": 0.914640464788889,
+    "value": 0.6849999999999999
+   },
+   {
+    "percentile": 0.9157329502666668,
+    "value": 0.6949999999999998
+   },
+   {
+    "percentile": 0.9168254357222223,
+    "value": 0.7049999999999998
+   },
+   {
+    "percentile": 0.9179179211999998,
+    "value": 0.7149999999999999
+   },
+   {
+    "percentile": 0.9190104066888889,
+    "value": 0.7249999999999999
+   },
+   {
+    "percentile": 0.9201028921666666,
+    "value": 0.7349999999999999
+   },
+   {
+    "percentile": 0.9211953776444446,
+    "value": 0.7449999999999999
+   },
+   {
+    "percentile": 0.9222878631444446,
+    "value": 0.7549999999999998
+   },
+   {
+    "percentile": 0.923380348611111,
+    "value": 0.7649999999999998
+   },
+   {
+    "percentile": 0.9244728340888888,
+    "value": 0.7749999999999998
+   },
+   {
+    "percentile": 0.9255653195666667,
+    "value": 0.7849999999999998
+   },
+   {
+    "percentile": 0.9266578050444445,
+    "value": 0.7949999999999998
+   },
+   {
+    "percentile": 0.9277502905222222,
+    "value": 0.8049999999999998
+   },
+   {
+    "percentile": 0.9288427759666666,
+    "value": 0.8149999999999998
+   },
+   {
+    "percentile": 0.9299352614444446,
+    "value": 0.8249999999999997
+   },
+   {
+    "percentile": 0.9310277469222221,
+    "value": 0.8349999999999997
+   },
+   {
+    "percentile": 0.9321202323999999,
+    "value": 0.8449999999999998
+   },
+   {
+    "percentile": 0.9332127178888889,
+    "value": 0.8549999999999998
+   },
+   {
+    "percentile": 0.9343052033666667,
+    "value": 0.8649999999999998
+   },
+   {
+    "percentile": 0.9353976888222222,
+    "value": 0.8749999999999998
+   },
+   {
+    "percentile": 0.9364901742999999,
+    "value": 0.8849999999999998
+   },
+   {
+    "percentile": 0.9375826597777777,
+    "value": 0.8949999999999998
+   },
+   {
+    "percentile": 0.9386751452666666,
+    "value": 0.9049999999999998
+   },
+   {
+    "percentile": 0.9397676307444445,
+    "value": 0.9149999999999998
+   },
+   {
+    "percentile": 0.9408601162000001,
+    "value": 0.9249999999999998
+   },
+   {
+    "percentile": 0.9419526016777778,
+    "value": 0.9349999999999998
+   },
+   {
+    "percentile": 0.9430450871444445,
+    "value": 0.9449999999999997
+   },
+   {
+    "percentile": 0.9441375726222224,
+    "value": 0.9549999999999997
+   },
+   {
+    "percentile": 0.9452300580999999,
+    "value": 0.9649999999999997
+   },
+   {
+    "percentile": 0.9463225435777777,
+    "value": 0.9749999999999998
+   },
+   {
+    "percentile": 0.9474150290444445,
+    "value": 0.9849999999999998
+   },
+   {
+    "percentile": 0.9485075145222223,
+    "value": 0.9949999999999998
+   },
+   {
+    "percentile": 0.9496,
+    "value": 1.005
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.005,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 1.005,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.052993,
+  0.05519,
+  0.057388,
+  0.059586,
+  0.061783,
+  0.063981,
+  0.066179,
+  0.068376,
+  0.070574,
+  0.072771,
+  0.074969,
+  0.077167,
+  0.079364,
+  0.081562,
+  0.083759,
+  0.085957,
+  0.088155,
+  0.090352,
+  0.09255,
+  0.094748,
+  0.096945,
+  0.099143,
+  0.102907,
+  0.109996,
+  0.12079,
+  0.134329,
+  0.149468,
+  0.166394,
+  0.186743,
+  0.211878,
+  0.239364,
+  0.267754,
+  0.298674,
+  0.331221,
+  0.366151,
+  0.405316,
+  0.447813,
+  0.491213,
+  0.535303,
+  0.578671,
+  0.619688,
+  0.65944,
+  0.696481,
+  0.729741,
+  0.758861,
+  0.785088,
+  0.809869,
+  0.833024,
+  0.851401,
+  0.86384,
+  0.873185,
+  0.880468,
+  0.886722,
+  0.89213,
+  0.894999,
+  0.896177,
+  0.897356,
+  0.898534,
+  0.899713,
+  0.900891,
+  0.902069,
+  0.903248,
+  0.904426,
+  0.905605,
+  0.906783,
+  0.907961,
+  0.90914,
+  0.910318,
+  0.911496,
+  0.912675,
+  0.913853,
+  0.915032,
+  0.91621,
+  0.917388,
+  0.918567,
+  0.919745,
+  0.920924,
+  0.922102,
+  0.92328,
+  0.924459,
+  0.925637,
+  0.926815,
+  0.927994,
+  0.929172,
+  0.930351,
+  0.931529,
+  0.932707,
+  0.933886,
+  0.935064,
+  0.936243,
+  0.937421,
+  0.938599,
+  0.939778,
+  0.940956,
+  0.942134,
+  0.943313,
+  0.944491,
+  0.94567,
+  0.946848,
+  0.948026,
+  0.949205
+ ],
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47189,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.052363,
+    0.054326,
+    0.056289,
+    0.058253,
+    0.060216,
+    0.062179,
+    0.064142,
+    0.066105,
+    0.068068,
+    0.070032,
+    0.071995,
+    0.073958,
+    0.075921,
+    0.077884,
+    0.079847,
+    0.081811,
+    0.083774,
+    0.085737,
+    0.0877,
+    0.089663,
+    0.091626,
+    0.09359,
+    0.095553,
+    0.097516,
+    0.099479,
+    0.101442,
+    0.110707,
+    0.127272,
+    0.143838,
+    0.160404,
+    0.176969,
+    0.193535,
+    0.218334,
+    0.251366,
+    0.284399,
+    0.317431,
+    0.350463,
+    0.383496,
+    0.424761,
+    0.47426,
+    0.523759,
+    0.573258,
+    0.614524,
+    0.647556,
+    0.680589,
+    0.713621,
+    0.746653,
+    0.779686,
+    0.804485,
+    0.82105,
+    0.837616,
+    0.854182,
+    0.870748,
+    0.887313,
+    0.896177,
+    0.897338,
+    0.898499,
+    0.899661,
+    0.900822,
+    0.901984,
+    0.903145,
+    0.904306,
+    0.905468,
+    0.906629,
+    0.90779,
+    0.908952,
+    0.910113,
+    0.911275,
+    0.912436,
+    0.913597,
+    0.914759,
+    0.91592,
+    0.917081,
+    0.918243,
+    0.919404,
+    0.920566,
+    0.921727,
+    0.922888,
+    0.92405,
+    0.925211,
+    0.926372,
+    0.927534,
+    0.928695,
+    0.929857,
+    0.931018,
+    0.932179,
+    0.933341,
+    0.934502,
+    0.935663,
+    0.936825,
+    0.937986,
+    0.939148,
+    0.940309,
+    0.94147,
+    0.942632,
+    0.943793,
+    0.944954,
+    0.946116,
+    0.947277,
+    0.948439,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.26
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.32
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.38
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.42
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.48
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.54
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.005,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1.005,
+    "zero_point": null
+   },
+   "question_id": 47189,
+   "reasoning": "(a) About 7 days remain until the release on December 17, 2026 (after the close).\n\n(b) If nothing changed, GAAP EPS would land near consensus of about $0.34\u2013$0.38. Zacks has $0.34 and Benzinga has $0.38. It is unclear whether the $0.38 is GAAP or adjusted.\n\n(c) If the trend continued, Nike would beat consensus again, as it has in 8 of its last 8 quarters. Q1 FY27 came in at $0.48 against a $0.44 estimate, so Q2 would land around $0.40\u2013$0.46. Revenue is falling, with Greater China down 26% and a mid-single-digit revenue headwind. Beats have also been driven partly by overhead cuts and one-offs.\n\n(d) Experts expect about $0.34\u2013$0.38. Nike gave no quarterly guidance, only full-year adjusted EPS of $1.15\u2013$1.35. Because Q1 was $0.48, that implies a much weaker remainder of the year.\n\n(e) Low scenario: a Pace restructuring charge of $0.05\u2013$0.10 lands in Q2, plus weaker gross margin from tariffs and China. GAAP EPS would then be around $0.20\u2013$0.28.\n\n(f) High scenario: a tariff-refund benefit like the one in Q4 FY26, or stronger-than-expected margins and a lower tax rate. GAAP EPS would then be $0.55\u2013$0.70.\n\n(g) Not a traded price, so this item does not apply.\n\nThe central estimate is slightly above consensus, reflecting Nike's beat history, but the interval is wide because the Pace charge timing is unknown.\n\n\"\nPercentile 10: 0.26\nPercentile 20: 0.32\nPercentile 40: 0.38\nPercentile 60: 0.42\nPercentile 80: 0.48\nPercentile 90: 0.54\n\"",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052909,
+    0.055418,
+    0.057926,
+    0.060435,
+    0.062944,
+    0.065453,
+    0.067961,
+    0.07047,
+    0.072979,
+    0.075488,
+    0.077996,
+    0.080505,
+    0.083014,
+    0.085523,
+    0.088031,
+    0.09054,
+    0.093049,
+    0.095558,
+    0.098067,
+    0.100575,
+    0.108936,
+    0.12315,
+    0.137363,
+    0.151576,
+    0.16579,
+    0.180003,
+    0.194216,
+    0.215487,
+    0.243814,
+    0.272142,
+    0.300469,
+    0.328797,
+    0.357124,
+    0.385452,
+    0.419425,
+    0.459044,
+    0.498663,
+    0.538282,
+    0.577901,
+    0.611875,
+    0.640202,
+    0.66853,
+    0.696857,
+    0.725185,
+    0.753513,
+    0.78184,
+    0.803111,
+    0.817324,
+    0.831537,
+    0.84575,
+    0.859964,
+    0.874177,
+    0.88839,
+    0.896067,
+    0.897206,
+    0.898345,
+    0.899484,
+    0.900623,
+    0.901762,
+    0.902901,
+    0.90404,
+    0.905179,
+    0.906318,
+    0.907457,
+    0.908596,
+    0.909735,
+    0.910874,
+    0.912013,
+    0.913152,
+    0.914291,
+    0.91543,
+    0.916569,
+    0.917708,
+    0.918847,
+    0.919986,
+    0.921125,
+    0.922264,
+    0.923403,
+    0.924542,
+    0.925681,
+    0.92682,
+    0.927959,
+    0.929098,
+    0.930237,
+    0.931376,
+    0.932515,
+    0.933654,
+    0.934793,
+    0.935932,
+    0.937071,
+    0.93821,
+    0.939349,
+    0.940488,
+    0.941627,
+    0.942766,
+    0.943905,
+    0.945044,
+    0.946183,
+    0.947322,
+    0.948461,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.2
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.27
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.34
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.39
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.46
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.53
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.005,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1.005,
+    "zero_point": null
+   },
+   "question_id": 47189,
+   "reasoning": "(a) About 7 days remain. Nike is expected to report on December 17, 2026.\n\n(b) If nothing changed, EPS would land near consensus of roughly $0.34 to $0.38. Q1 FY27 was $0.48 GAAP, and Q2 FY26 was $0.53.\n\n(c) If the trend continued, Nike would beat consensus modestly, as it did in recent quarters. Q1 beat by about $0.04 to $0.05. That points to about $0.38 to $0.45 before any Pace restructuring charges. Full-year guidance implies the remaining three quarters average about $0.17 to $0.24 per quarter below Q1, so a sequential step down from $0.48 is likely. This guidance read is the weakest input, because the research notes are partly inconsistent.\n\n(d) Analysts expect about $0.34 to $0.38. It is unclear whether the $0.38 is GAAP or adjusted. There is no official Q2 guide.\n\n(e) Low scenario: a large Pace restructuring charge, or a tariff, markdown or China hit, lands in Q2. GAAP EPS could then fall to $0.15 to $0.25.\n\n(f) High scenario: a strong holiday and wholesale rebound, margin recovery, a low tax rate or a one-time gain. EPS could then reach $0.55 to $0.65.\n\n(g) Not applicable, since this is not a traded price.\n\nPercentile 10: 0.2\nPercentile 20: 0.27\nPercentile 40: 0.34\nPercentile 60: 0.39\nPercentile 80: 0.46\nPercentile 90: 0.53",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052601,
+    0.054802,
+    0.057003,
+    0.059205,
+    0.061406,
+    0.063607,
+    0.065808,
+    0.068009,
+    0.07021,
+    0.072411,
+    0.074613,
+    0.076814,
+    0.079015,
+    0.081216,
+    0.083417,
+    0.085618,
+    0.087819,
+    0.09002,
+    0.092222,
+    0.094423,
+    0.096624,
+    0.098825,
+    0.101026,
+    0.112056,
+    0.131915,
+    0.151774,
+    0.171633,
+    0.191492,
+    0.219435,
+    0.255461,
+    0.291487,
+    0.327514,
+    0.36354,
+    0.399566,
+    0.449065,
+    0.498564,
+    0.548063,
+    0.597562,
+    0.633589,
+    0.669615,
+    0.705641,
+    0.741668,
+    0.777694,
+    0.805636,
+    0.825495,
+    0.845354,
+    0.865213,
+    0.885072,
+    0.895522,
+    0.896562,
+    0.897602,
+    0.898642,
+    0.899682,
+    0.900722,
+    0.901762,
+    0.902802,
+    0.903842,
+    0.904882,
+    0.905922,
+    0.906962,
+    0.908002,
+    0.909041,
+    0.910081,
+    0.911121,
+    0.912161,
+    0.913201,
+    0.914241,
+    0.915281,
+    0.916321,
+    0.917361,
+    0.918401,
+    0.919441,
+    0.920481,
+    0.921521,
+    0.922561,
+    0.923601,
+    0.924641,
+    0.925681,
+    0.926721,
+    0.927761,
+    0.928801,
+    0.929841,
+    0.930881,
+    0.931921,
+    0.932961,
+    0.934001,
+    0.935041,
+    0.93608,
+    0.93712,
+    0.93816,
+    0.9392,
+    0.94024,
+    0.94128,
+    0.94232,
+    0.94336,
+    0.9444,
+    0.94544,
+    0.94648,
+    0.94752,
+    0.94856,
+    0.9496
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.23
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.28
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.335
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.375
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.43
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.48
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.005,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1.005,
+    "zero_point": null
+   },
+   "question_id": 47189,
+   "reasoning": "**(a) Time until the outcome is known:** About one week. Nike reports Q2 FY2027 after the close on December 17, 2026.\n\n**(b) Outcome if nothing changed:** Consensus is about $0.34\u20130.38, and it is unclear whether that is GAAP or adjusted. If a small Pace restructuring charge lands in Q2, GAAP EPS would come in around $0.33\u20130.37.\n\n**(c) Outcome if the current trend continued:** Nike has beaten consensus in 8 of its last 8 quarters, and Q1 FY27 beat by about $0.04. A similar beat on adjusted EPS (about $0.40\u20130.42), minus about $0.02\u20130.05 of Pace charges, gives GAAP EPS around $0.36\u20130.40.\n\n**(d) Expert and market expectations:**\n- Benzinga/TipRanks put consensus at $0.38 (likely adjusted).\n- Zacks has $0.34.\n- Full-year adjusted guidance is $1.15\u20131.35, excluding about $0.15 of Pace charges.\n- Q1 already delivered $0.48, so the remaining three quarters imply roughly $0.67\u20130.87 in total.\n\n**(e) Low scenario:** A large share of the Pace charge (around $0.10 per share) is booked in Q2. Add a further collapse in Greater China, heavy markdowns from inventory clearance and gross-margin pressure from tariffs. GAAP EPS falls to about $0.20 or below.\n\n**(f) High scenario:** No restructuring is booked in Q2, because role decisions begin in calendar 2027. Strong cost control repeats the Q1 overhead beat, and a one-off item such as a tariff-recovery or tax benefit adds to earnings. GAAP EPS reaches about $0.50 or more.\n\n**(g) Traded price:** Not applicable. EPS is not a traded price or level.\n\nPercentile 10: 0.23\nPercentile 20: 0.28\nPercentile 40: 0.335\nPercentile 60: 0.375\nPercentile 80: 0.43\nPercentile 90: 0.48",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052436,
+    0.054473,
+    0.056509,
+    0.058545,
+    0.060581,
+    0.062618,
+    0.064654,
+    0.06669,
+    0.068726,
+    0.070763,
+    0.072799,
+    0.074835,
+    0.076871,
+    0.078908,
+    0.080944,
+    0.08298,
+    0.085017,
+    0.087053,
+    0.089089,
+    0.091125,
+    0.093162,
+    0.095198,
+    0.097234,
+    0.09927,
+    0.101307,
+    0.110608,
+    0.127173,
+    0.143739,
+    0.160305,
+    0.17687,
+    0.193436,
+    0.218235,
+    0.251267,
+    0.2843,
+    0.317332,
+    0.350364,
+    0.383397,
+    0.424662,
+    0.474161,
+    0.52366,
+    0.573159,
+    0.614425,
+    0.647457,
+    0.68049,
+    0.713522,
+    0.746554,
+    0.779587,
+    0.804386,
+    0.820951,
+    0.837517,
+    0.854083,
+    0.870649,
+    0.887214,
+    0.896067,
+    0.897206,
+    0.898345,
+    0.899484,
+    0.900623,
+    0.901762,
+    0.902901,
+    0.90404,
+    0.905179,
+    0.906318,
+    0.907457,
+    0.908596,
+    0.909735,
+    0.910874,
+    0.912013,
+    0.913152,
+    0.914291,
+    0.91543,
+    0.916569,
+    0.917708,
+    0.918847,
+    0.919986,
+    0.921125,
+    0.922264,
+    0.923403,
+    0.924542,
+    0.925681,
+    0.92682,
+    0.927959,
+    0.929098,
+    0.930237,
+    0.931376,
+    0.932515,
+    0.933654,
+    0.934793,
+    0.935932,
+    0.937071,
+    0.93821,
+    0.939349,
+    0.940488,
+    0.941627,
+    0.942766,
+    0.943905,
+    0.945044,
+    0.946183,
+    0.947322,
+    0.948461,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.25
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.31
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.37
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.41
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.47
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.53
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.005,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1.005,
+    "zero_point": null
+   },
+   "question_id": 47189,
+   "reasoning": "(a) The Q2 FY2027 release is scheduled for December 17, 2026, so the outcome is known in about 7 days.\n\n(b) If nothing changed, EPS would land near consensus of roughly $0.34 to $0.38. It is unclear whether the $0.38 is GAAP or adjusted.\n\n(c) If the trend continued, Nike would beat consensus again, as it has in 8 of its last 8 quarters. Q1 FY27 beat by about $0.04 to $0.05. Full-year adjusted guidance of $1.15 to $1.35, less Q1's $0.48, leaves about $0.67 to $0.87 for the last three quarters. That implies about $0.35 to $0.40 for Q2. A modest beat would put GAAP EPS around $0.40 to $0.45. Pace restructuring charges, if any land in Q2, could subtract a few cents.\n\n(d) Experts expect about $0.34 to $0.38, with revenue of about $11.1 billion, down mid-single digits. Estimates have been falling, which makes a beat easier.\n\n(e) A low outcome would come from a larger-than-expected Pace restructuring charge in Q2, a tariff or China-driven margin squeeze, or an inventory markdown or impairment. GAAP EPS could then fall to $0.20 or below.\n\n(f) A high outcome would come from stronger gross margin, tariff-refund recognition (the IEEPA tariff recovery added $0.52 in Q4 FY26), or a tax benefit. GAAP EPS could then reach $0.60 or more.\n\n(g) Not applicable, as this is not a traded price.\n\nPercentile 10: 0.25\nPercentile 20: 0.31\nPercentile 40: 0.37\nPercentile 60: 0.41\nPercentile 80: 0.47\nPercentile 90: 0.53",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052695,
+    0.054989,
+    0.057284,
+    0.059578,
+    0.061873,
+    0.064167,
+    0.066462,
+    0.068757,
+    0.071051,
+    0.073346,
+    0.07564,
+    0.077935,
+    0.080229,
+    0.082524,
+    0.084818,
+    0.087113,
+    0.089408,
+    0.091702,
+    0.093997,
+    0.096291,
+    0.098586,
+    0.10088,
+    0.110311,
+    0.126876,
+    0.143442,
+    0.160008,
+    0.176573,
+    0.193139,
+    0.215586,
+    0.243913,
+    0.272241,
+    0.300568,
+    0.328896,
+    0.357223,
+    0.385551,
+    0.419524,
+    0.459143,
+    0.498762,
+    0.538381,
+    0.578,
+    0.614326,
+    0.647358,
+    0.680391,
+    0.713423,
+    0.746455,
+    0.779488,
+    0.805933,
+    0.825792,
+    0.845651,
+    0.86551,
+    0.88537,
+    0.895848,
+    0.896944,
+    0.898041,
+    0.899138,
+    0.900235,
+    0.901332,
+    0.902429,
+    0.903526,
+    0.904623,
+    0.90572,
+    0.906817,
+    0.907914,
+    0.909011,
+    0.910108,
+    0.911205,
+    0.912302,
+    0.913399,
+    0.914496,
+    0.915593,
+    0.91669,
+    0.917787,
+    0.918884,
+    0.919981,
+    0.921078,
+    0.922175,
+    0.923272,
+    0.924369,
+    0.925466,
+    0.926563,
+    0.92766,
+    0.928757,
+    0.929854,
+    0.930951,
+    0.932048,
+    0.933145,
+    0.934242,
+    0.935339,
+    0.936436,
+    0.937533,
+    0.93863,
+    0.939727,
+    0.940824,
+    0.941921,
+    0.943018,
+    0.944115,
+    0.945212,
+    0.946309,
+    0.947406,
+    0.948503,
+    0.9496
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.22
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.28
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.35
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.4
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.46
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.51
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.005,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1.005,
+    "zero_point": null
+   },
+   "question_id": 47189,
+   "reasoning": "(a) **Time left:** About one week. Nike is scheduled to report after the close on December 17, 2026. Today is December 10, 2026.\n\n(b) **If nothing changed:** The anchor is consensus, about $0.34\u2013$0.38. Without restructuring charges, GAAP EPS would land near $0.38.\n\n(c) **If the current trend continued:** Nike has beaten consensus in 8 of its last 8 quarters, typically by about $0.04\u2013$0.10. That would put the result around $0.42\u2013$0.45. The Pace restructuring charge could offset some of this. Nike expects about $0.3 billion, or roughly $0.15 per share, in fiscal 2027, and Q1 carried none. So GAAP could fall $0.00\u2013$0.08 below the adjusted figure. Net, this points to roughly $0.36\u2013$0.42.\n\n(d) **Expert and market expectations:**\n- Benzinga and TipRanks show $0.38, possibly on an adjusted basis.\n- Zacks shows $0.34.\n- Full-year guidance is $1.15\u2013$1.35 adjusted, or roughly $1.00\u2013$1.20 GAAP.\n- With Q1 at $0.48, the remaining three quarters would total about $0.52\u2013$0.72 on a GAAP basis.\n\n(e) **Low scenario:** Several things go wrong at once:\n- a large Pace charge is booked in Q2;\n- holiday markdowns deepen;\n- Greater China keeps collapsing;\n- tariff costs squeeze gross margin.\n\nTogether these could push GAAP EPS to about $0.15\u2013$0.20.\n\n(f) **High scenario:** No Pace charge lands in Q2, cost control repeats Q1's overhead beat, and there is a tax benefit or another tariff-recovery-type one-off. That could produce about $0.50\u2013$0.60.\n\n(g) **Traded price:** Not applicable, since EPS is not a traded price.\n\nPercentile 10: 0.22\nPercentile 20: 0.28\nPercentile 40: 0.35\nPercentile 60: 0.40\nPercentile 80: 0.46\nPercentile 90: 0.51",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052515,
+    0.054631,
+    0.056746,
+    0.058861,
+    0.060977,
+    0.063092,
+    0.065207,
+    0.067323,
+    0.069438,
+    0.071553,
+    0.073669,
+    0.075784,
+    0.077899,
+    0.080015,
+    0.08213,
+    0.084245,
+    0.086361,
+    0.088476,
+    0.090591,
+    0.092707,
+    0.094822,
+    0.096937,
+    0.099053,
+    0.101168,
+    0.112155,
+    0.132014,
+    0.151873,
+    0.171732,
+    0.191591,
+    0.218037,
+    0.251069,
+    0.284102,
+    0.317134,
+    0.350166,
+    0.383199,
+    0.424464,
+    0.473963,
+    0.523462,
+    0.572961,
+    0.614227,
+    0.647259,
+    0.680292,
+    0.713324,
+    0.746356,
+    0.779389,
+    0.805834,
+    0.825693,
+    0.845552,
+    0.865411,
+    0.88527,
+    0.895739,
+    0.896816,
+    0.897893,
+    0.89897,
+    0.900048,
+    0.901125,
+    0.902202,
+    0.903279,
+    0.904356,
+    0.905434,
+    0.906511,
+    0.907588,
+    0.908665,
+    0.909743,
+    0.91082,
+    0.911897,
+    0.912974,
+    0.914051,
+    0.915129,
+    0.916206,
+    0.917283,
+    0.91836,
+    0.919438,
+    0.920515,
+    0.921592,
+    0.922669,
+    0.923747,
+    0.924824,
+    0.925901,
+    0.926978,
+    0.928055,
+    0.929133,
+    0.93021,
+    0.931287,
+    0.932364,
+    0.933442,
+    0.934519,
+    0.935596,
+    0.936673,
+    0.93775,
+    0.938828,
+    0.939905,
+    0.940982,
+    0.942059,
+    0.943137,
+    0.944214,
+    0.945291,
+    0.946368,
+    0.947446,
+    0.948523,
+    0.9496
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.24
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.29
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.35
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.39
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.45
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.005,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1.005,
+    "zero_point": null
+   },
+   "question_id": 47189,
+   "reasoning": "**(a) Time left:** The release is expected Thursday, December 17, 2026, after the close. That is about 7 days away.\n\n**(b) If nothing changed:** Consensus is about $0.34\u2013$0.38, and it is unclear whether that is GAAP or adjusted. If none of the Pace restructuring charge lands in Q2, GAAP should come in near consensus, plus Nike's usual beat.\n\n**(c) If the current trend continued:** Nike has beaten consensus for 8 straight quarters, typically by $0.04 or more. Q1 FY27 beat by about $0.04. Continuing that pattern gives roughly $0.40\u2013$0.42 before any restructuring charge.\n\n**(d) Expert and market expectations:**\n- Analyst consensus is about $0.38 (Benzinga/TipRanks, likely adjusted). Zacks has $0.34.\n- Full-year FY27 GAAP is implied at about $1.00\u2013$1.20, with Q1 already at $0.48.\n- About $0.15 per share of Pace charges is expected in FY27. Some may fall in Q2, though role decisions begin in calendar 2027, which points to later quarters.\n\n**(e) Low scenario:** A large Pace charge is booked in Q2, along with heavier holiday discounting, a steeper decline in Greater China and tariff-related margin pressure. GAAP EPS falls to about $0.20 or below.\n\n**(f) High scenario:** There is no restructuring charge, overhead cuts keep working, and a one-off item such as a tariff refund adjustment or a tax benefit adds to earnings. GAAP EPS reaches $0.55 or more.\n\n**(g) Traded price:** Not applicable; this is an earnings figure, not a traded price.\n\nPercentile 10: 0.24\nPercentile 20: 0.29\nPercentile 40: 0.35\nPercentile 60: 0.39\nPercentile 80: 0.45\nPercentile 90: 0.50",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052295,
+    0.054191,
+    0.056086,
+    0.057981,
+    0.059877,
+    0.061772,
+    0.063668,
+    0.065563,
+    0.067458,
+    0.069354,
+    0.071249,
+    0.073144,
+    0.07504,
+    0.076935,
+    0.078831,
+    0.080726,
+    0.082621,
+    0.084517,
+    0.086412,
+    0.088307,
+    0.090203,
+    0.092098,
+    0.093994,
+    0.095889,
+    0.097784,
+    0.09968,
+    0.101575,
+    0.112452,
+    0.132311,
+    0.15217,
+    0.172029,
+    0.191888,
+    0.218334,
+    0.251366,
+    0.284399,
+    0.317431,
+    0.350463,
+    0.383496,
+    0.424761,
+    0.47426,
+    0.523759,
+    0.573258,
+    0.614524,
+    0.647556,
+    0.680589,
+    0.713621,
+    0.746653,
+    0.779686,
+    0.804485,
+    0.82105,
+    0.837616,
+    0.854182,
+    0.870748,
+    0.887313,
+    0.896177,
+    0.897338,
+    0.898499,
+    0.899661,
+    0.900822,
+    0.901984,
+    0.903145,
+    0.904306,
+    0.905468,
+    0.906629,
+    0.90779,
+    0.908952,
+    0.910113,
+    0.911275,
+    0.912436,
+    0.913597,
+    0.914759,
+    0.91592,
+    0.917081,
+    0.918243,
+    0.919404,
+    0.920566,
+    0.921727,
+    0.922888,
+    0.92405,
+    0.925211,
+    0.926372,
+    0.927534,
+    0.928695,
+    0.929857,
+    0.931018,
+    0.932179,
+    0.933341,
+    0.934502,
+    0.935663,
+    0.936825,
+    0.937986,
+    0.939148,
+    0.940309,
+    0.94147,
+    0.942632,
+    0.943793,
+    0.944954,
+    0.946116,
+    0.947277,
+    0.948439,
+    0.9496
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.27
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.32
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.38
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.42
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.48
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.54
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.005,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1.005,
+    "zero_point": null
+   },
+   "question_id": 47189,
+   "reasoning": "**(a) Time left:** The Q2 FY2027 release is expected after the close on December 17, 2026. That is about one week away.\n\n**(b) If nothing changed:** Q2 would look like Q1 adjusted for seasonality. Q1 FY27 GAAP diluted EPS was $0.48. Holiday-quarter revenue of about $11.1B is below last year's $12.4B, and margins are under pressure. That puts Q2 around $0.38\u20130.45 before any Pace charges.\n\n**(c) If the current trend continued:** Nike has beaten consensus in 8 straight quarters, by roughly $0.04\u20130.16. Applied to the $0.34\u20130.38 consensus, that gives about $0.40\u20130.48. If part of the roughly $0.15/share FY27 Pace restructuring charge lands in Q2, GAAP EPS would be a few cents lower. However, the note that role decisions begin in calendar 2027 suggests the Q2 charge will be small.\n\n**(d) Experts and markets:** Consensus is about $0.38 (Benzinga/TipRanks, likely adjusted), and Zacks has $0.34. FY27 GAAP guidance implies roughly $1.00\u20131.20.\n\n**(e) Low scenario:** A larger-than-expected Pace charge, a worse Greater China collapse, inventory write-downs or tariff costs could push GAAP EPS to $0.20\u20130.28.\n\n**(f) High scenario:** Strong holiday sell-through, SG&A discipline, or a one-off tax or tariff-recovery benefit (like the Q4 FY26 IEEPA item) could push it to $0.55\u20130.65.\n\n**(g) Traded price:** Not applicable, since EPS is not a traded price or level.\n\nPercentile 10: 0.27\nPercentile 20: 0.32\nPercentile 40: 0.38\nPercentile 60: 0.42\nPercentile 80: 0.48\nPercentile 90: 0.54",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052601,
+    0.054802,
+    0.057003,
+    0.059205,
+    0.061406,
+    0.063607,
+    0.065808,
+    0.068009,
+    0.07021,
+    0.072411,
+    0.074613,
+    0.076814,
+    0.079015,
+    0.081216,
+    0.083417,
+    0.085618,
+    0.087819,
+    0.09002,
+    0.092222,
+    0.094423,
+    0.096624,
+    0.098825,
+    0.101026,
+    0.11041,
+    0.126975,
+    0.143541,
+    0.160107,
+    0.176672,
+    0.193238,
+    0.218037,
+    0.251069,
+    0.284102,
+    0.317134,
+    0.350166,
+    0.383199,
+    0.424464,
+    0.473963,
+    0.523462,
+    0.572961,
+    0.61752,
+    0.657139,
+    0.696758,
+    0.736377,
+    0.775996,
+    0.805735,
+    0.825594,
+    0.845453,
+    0.865312,
+    0.885171,
+    0.89563,
+    0.896688,
+    0.897747,
+    0.898805,
+    0.899863,
+    0.900921,
+    0.90198,
+    0.903038,
+    0.904096,
+    0.905154,
+    0.906212,
+    0.907271,
+    0.908329,
+    0.909387,
+    0.910445,
+    0.911504,
+    0.912562,
+    0.91362,
+    0.914678,
+    0.915737,
+    0.916795,
+    0.917853,
+    0.918911,
+    0.919969,
+    0.921028,
+    0.922086,
+    0.923144,
+    0.924202,
+    0.925261,
+    0.926319,
+    0.927377,
+    0.928435,
+    0.929494,
+    0.930552,
+    0.93161,
+    0.932668,
+    0.933727,
+    0.934785,
+    0.935843,
+    0.936901,
+    0.937959,
+    0.939018,
+    0.940076,
+    0.941134,
+    0.942192,
+    0.943251,
+    0.944309,
+    0.945367,
+    0.946425,
+    0.947484,
+    0.948542,
+    0.9496
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.23
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.29
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.35
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.39
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.44
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.49
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.005,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1.005,
+    "zero_point": null
+   },
+   "question_id": 47189,
+   "reasoning": "(a) **Time left:** About one week. Nike reports after the close on December 17, 2026.\n\n(b) **If nothing changed:** Q2 lands near consensus, about $0.34\u2013$0.38 on an adjusted basis. A small Pace restructuring charge, possibly a few cents, could pull the GAAP figure slightly below that.\n\n(c) **If the current trend continued:** Nike has beaten consensus in each of its last 8 quarters, recently by about $0.04 per quarter, helped by overhead control. That points to roughly $0.40\u2013$0.42 adjusted. Any Pace charge booked in Q2 would be subtracted from that. Most role decisions begin in calendar 2027, so the Q2 charge is probably small, around $0.00\u2013$0.05. That gives a GAAP figure of about $0.36\u2013$0.40.\n\n(d) **Experts and markets:** Benzinga puts consensus at $0.38; TipRanks calls the $0.38 adjusted. Zacks is at $0.34, down from $0.56. The full-year adjusted guide is $1.15\u2013$1.35, which excludes about $0.15 of Pace charges.\n\n(e) **Low scenario:** Nike books a large share of the roughly $0.3B FY27 Pace charge in Q2. Combined with sharper declines in China and wholesale, plus gross-margin pressure from tariffs and markdowns, GAAP EPS falls to about $0.15\u2013$0.25.\n\n(f) **High scenario:** Nike books no Pace charge in Q2. A strong holiday sell-in, cost cuts, a lower tax rate or a further tariff-recovery benefit lift GAAP EPS to about $0.50\u2013$0.55.\n\n(g) **Traded price:** Not applicable; EPS is not a traded level.\n\nPercentile 10: 0.23\nPercentile 20: 0.29\nPercentile 40: 0.35\nPercentile 60: 0.39\nPercentile 80: 0.44\nPercentile 90: 0.49",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052695,
+    0.054989,
+    0.057284,
+    0.059578,
+    0.061873,
+    0.064167,
+    0.066462,
+    0.068757,
+    0.071051,
+    0.073346,
+    0.07564,
+    0.077935,
+    0.080229,
+    0.082524,
+    0.084818,
+    0.087113,
+    0.089408,
+    0.091702,
+    0.093997,
+    0.096291,
+    0.098586,
+    0.10088,
+    0.110311,
+    0.126876,
+    0.143442,
+    0.160008,
+    0.176573,
+    0.193139,
+    0.217938,
+    0.25097,
+    0.284003,
+    0.317035,
+    0.350067,
+    0.3831,
+    0.424365,
+    0.473864,
+    0.523363,
+    0.572862,
+    0.617421,
+    0.65704,
+    0.696659,
+    0.736278,
+    0.775897,
+    0.805636,
+    0.825495,
+    0.845354,
+    0.865213,
+    0.885072,
+    0.895522,
+    0.896562,
+    0.897602,
+    0.898642,
+    0.899682,
+    0.900722,
+    0.901762,
+    0.902802,
+    0.903842,
+    0.904882,
+    0.905922,
+    0.906962,
+    0.908002,
+    0.909041,
+    0.910081,
+    0.911121,
+    0.912161,
+    0.913201,
+    0.914241,
+    0.915281,
+    0.916321,
+    0.917361,
+    0.918401,
+    0.919441,
+    0.920481,
+    0.921521,
+    0.922561,
+    0.923601,
+    0.924641,
+    0.925681,
+    0.926721,
+    0.927761,
+    0.928801,
+    0.929841,
+    0.930881,
+    0.931921,
+    0.932961,
+    0.934001,
+    0.935041,
+    0.93608,
+    0.93712,
+    0.93816,
+    0.9392,
+    0.94024,
+    0.94128,
+    0.94232,
+    0.94336,
+    0.9444,
+    0.94544,
+    0.94648,
+    0.94752,
+    0.94856,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.22
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.28
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.34
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.38
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.43
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.48
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.005,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1.005,
+    "zero_point": null
+   },
+   "question_id": 47189,
+   "reasoning": "(a) **Time left:** About 7 days. Nike reports Q2 FY2027 after the close on December 17, 2026.\n\n(b) **If nothing changed:** Consensus is about $0.34\u2013$0.38. The $0.38 figure is probably an adjusted number. Nike tends to beat, but some Pace restructuring charge may land in Q2 and pull GAAP below adjusted. That points to GAAP EPS of about $0.35\u2013$0.38.\n\n(c) **If the current trend continued:**\n- Nike has beaten consensus for 8 straight quarters, including Q1 FY27 by about $0.04.\n- Demand is still weak: Greater China fell 26% in Q1, and management guides to a high-single-digit revenue decline for the year.\n- Full-year adjusted guidance is $1.15\u2013$1.35. After Q1's $0.48, that leaves $0.67\u2013$0.87 for the last three quarters, or roughly $0.22\u2013$0.29 per quarter on average. Q2 consensus of $0.38 sits above that average, so the remaining quarters are back-end weighted lower.\n- A beat of about $0.04, less a Pace charge of roughly $0.00\u2013$0.08, gives about $0.36\u2013$0.40 GAAP.\n\n(d) **Expert and market expectations:** Benzinga and TipRanks put consensus at about $0.38, with TipRanks calling it adjusted. Zacks has $0.34.\n\n(e) **Low scenario:** A large share of the roughly $0.3 billion FY27 Pace charge is booked in Q2, worth about $0.10\u2013$0.15 per share. Add sharper China weakness and heavy discounting that hurts gross margin. GAAP EPS falls to about $0.15\u2013$0.22.\n\n(f) **High scenario:** No Pace charge in Q2, since role decisions start in calendar 2027. Overhead discipline continues, and a tax benefit or tariff-recovery-type item adds to earnings. GAAP EPS reaches about $0.50\u2013$0.55.\n\n(g) **Traded price:** Not applicable; this is not a traded price or level.\n\nPercentile 10: 0.22\nPercentile 20: 0.28\nPercentile 40: 0.34\nPercentile 60: 0.38\nPercentile 80: 0.43\nPercentile 90: 0.48",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052515,
+    0.054631,
+    0.056746,
+    0.058861,
+    0.060977,
+    0.063092,
+    0.065207,
+    0.067323,
+    0.069438,
+    0.071553,
+    0.073669,
+    0.075784,
+    0.077899,
+    0.080015,
+    0.08213,
+    0.084245,
+    0.086361,
+    0.088476,
+    0.090591,
+    0.092707,
+    0.094822,
+    0.096937,
+    0.099053,
+    0.101168,
+    0.112155,
+    0.132014,
+    0.151873,
+    0.171732,
+    0.191591,
+    0.218037,
+    0.251069,
+    0.284102,
+    0.317134,
+    0.350166,
+    0.383199,
+    0.424464,
+    0.473963,
+    0.523462,
+    0.572961,
+    0.61752,
+    0.657139,
+    0.696758,
+    0.736377,
+    0.775996,
+    0.805735,
+    0.825594,
+    0.845453,
+    0.865312,
+    0.885171,
+    0.89563,
+    0.896688,
+    0.897747,
+    0.898805,
+    0.899863,
+    0.900921,
+    0.90198,
+    0.903038,
+    0.904096,
+    0.905154,
+    0.906212,
+    0.907271,
+    0.908329,
+    0.909387,
+    0.910445,
+    0.911504,
+    0.912562,
+    0.91362,
+    0.914678,
+    0.915737,
+    0.916795,
+    0.917853,
+    0.918911,
+    0.919969,
+    0.921028,
+    0.922086,
+    0.923144,
+    0.924202,
+    0.925261,
+    0.926319,
+    0.927377,
+    0.928435,
+    0.929494,
+    0.930552,
+    0.93161,
+    0.932668,
+    0.933727,
+    0.934785,
+    0.935843,
+    0.936901,
+    0.937959,
+    0.939018,
+    0.940076,
+    0.941134,
+    0.942192,
+    0.943251,
+    0.944309,
+    0.945367,
+    0.946425,
+    0.947484,
+    0.948542,
+    0.9496
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 0.24
+     },
+     {
+      "percentile": 0.2,
+      "value": 0.29
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.35
+     },
+     {
+      "percentile": 0.6,
+      "value": 0.39
+     },
+     {
+      "percentile": 0.8,
+      "value": 0.44
+     },
+     {
+      "percentile": 0.9,
+      "value": 0.49
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.005,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 1.005,
+    "zero_point": null
+   },
+   "question_id": 47189,
+   "reasoning": "(a) **Time left:** About one week. Nike reports Q2 FY2027 after the close on December 17, 2026.\n\n(b) **If nothing changed:** The quarterly consensus is about $0.34\u2013$0.38, and it is probably an adjusted figure. Some Pace restructuring charge may land in Q2. The full-year charge is about $0.15 per share, and Q1 booked none. GAAP EPS would then sit a few cents below adjusted, around $0.33\u2013$0.36.\n\n(c) **If the current trend continued:** Nike has beaten consensus in 8 of its last 8 quarters, typically by $0.04 or more. Q1 beat by about $0.04 on overhead control. A similar beat on top of a $0.38 adjusted consensus, minus about $0.03\u2013$0.05 of Pace charges, gives roughly $0.37\u2013$0.40 GAAP.\n\n(d) **Expert and market expectations:**\n- Consensus sits at about $0.38 (Benzinga/TipRanks) or $0.34 (Zacks).\n- Full-year adjusted guidance is $1.15\u2013$1.35, so Q2 through Q4 must together deliver about $0.67\u2013$0.87 after Q1's $0.48.\n- The holiday quarter is weighed down by the Greater China decline and the flagged revenue headwind of about 400 basis points.\n\n(e) **Low scenario:** A large chunk of the roughly $0.3B Pace charge is booked in Q2. At the same time, holiday demand and China weaken further, inventory markdowns or tariff costs compress gross margin, or there is a one-off tax or impairment charge. GAAP EPS falls to about $0.15\u2013$0.25.\n\n(f) **High scenario:** No Pace charge lands in Q2, consistent with role decisions starting in calendar 2027. Strong cost control or a non-operating benefit, such as a further tariff-recovery or tax item, adds to results. GAAP EPS reaches about $0.50\u2013$0.55.\n\n(g) **Traded price:** Not applicable; this is a reported earnings figure, not a traded price.\n\nPercentile 10: 0.24\nPercentile 20: 0.29\nPercentile 40: 0.35\nPercentile 60: 0.39\nPercentile 80: 0.44\nPercentile 90: 0.49",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Nike GAAP diluted EPS, Q2 FY2027 (quarter ended Nov 30, 2026)**\n\n**Release timing:** Multiple sources say Nike reports after the U.S. close on Thursday, December 17, 2026. One preview cites a 2 p.m. PT call. Q2 fiscal 2027 (September to November 2026) \u00b7 17 December 2026, after the close [3] \u00b7 Confirmed. I did not check the IR calendar directly, but the date is consistent across sources.\n\n**Current state:**\n- **Q1 FY2027 (reported Oct 1, 2026):** Diluted EPS of $0.48 cleared the $0.44 bar. Revenue was $11,213 million, down 4%. Q1 EPS was a GAAP figure: The $0.48 is a GAAP figure with no restructuring adjustments, and the beat came from operating overhead.\n- **Year-ago comparison:** Q2 FY2026 GAAP diluted EPS was $0.53, and that quarter beats by $0.16.\n- **FY2027 guidance:** Nike guided to Adjusted Diluted earnings per share is expected to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027. Analysts read this as implying GAAP EPS of roughly $1.00 to $1.20. The company also expects an effective tax rate for fiscal 2027 in the mid-20 percent range.\n- **Pace charges:** Nike expects approximately $0.3 billion to be recognized in fiscal 2027, with the remainder expected to be recognized through fiscal 2031. The quarterly split of these charges was not disclosed in what I found. Since Q1 carried no restructuring adjustment, the charges presumably fall in later quarters, but I could not confirm how much lands in Q2 specifically. This is the main GAAP-specific uncertainty.\n- **Quarterly guidance:** \"beginning today, we intend to provide a view of our expectations for the full fiscal year,\" he said, rather than quarter by quarter. So there is no official Q2 EPS guide. Nike also began framing its outlook around operating income and operating margin instead of EBIT starting in Q2.\n- **Consensus for Q2:** Figures differ by source. Benzinga reports analysts expect Nike to report quarterly earnings of 38 cents per share on revenue of $11.11 billion. TipRanks describes the $0.38 as adjusted earnings per share. A Zacks estimate from October was $0.34 for the quarter, down from their prior estimate of $0.56. Whether $0.38 is GAAP or adjusted is unclear. If it is adjusted and the Pace charge falls in Q2, GAAP would sit below it.\n- **Demand context:** Revenue in the region fell 26% on a currency-neutral basis in the first quarter in Greater China. Management said management sees a high-single-digit revenue decline in fiscal 2027, continued pressure through fiscal 2028.\n\n**Base rates on surprises:** Recent quarters have mostly beaten consensus. Q1 FY27 beat by about $0.04 to $0.05. Q2 FY26 beat by $0.16. I did not find a long-run history of Nike GAAP EPS surprises, so this is a short sample.\n\n**Resolution if nothing changes:** The question resolves on the diluted GAAP EPS in the initial Q2 FY2027 release, expected Dec 17, 2026. No revision after release counts. On current information, the outcome depends on two things: how much Pace restructuring is booked in Q2 (not disclosed by quarter), and whether underlying operations hold near the Q1 level. Quarterly consensus was about $0.34\u2013$0.38, depending on source and whether it is GAAP or adjusted.\n\n**Not found:** the quarterly split of Pace charges, whether the $0.38 consensus is GAAP or adjusted, and any Q2-specific EPS guidance.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**1. Base rate**\n- Nike has beaten EPS consensus in 8 of its last 8 reported quarters, with an average surprise of about +95%, though much of that is driven by one-offs. Nike beat EPS estimates in 8 of its last 8 reported quarters. Q4 FY26 included a $0.52 per share benefit related to the expected recovery of $986 million in IEEPA tariffs, so a GAAP beat can come from a non-operating item.\n- Q1 FY27 beat by about 9% ($0.48 est. $0.44, per that source). Earlier, Zacks counted four straight beats through Q2 FY26.\n- **Correction to the first rundown:** the $0.53 Q2 FY26 figure was reported as adjusted. Zacks says these figures are adjusted for non-recurring items. The $0.16 \"beat\" may therefore not be GAAP-to-GAAP.\n- Sample is short: I found no multi-year history before FY25.\n\n**2. Primary source**\n- Nike's Q1 FY27 release (Oct 1, 2026) reports Diluted earnings per share was $0.48. It gives no GAAP Q2 guidance; Adjusted Diluted earnings per share is expected to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027.\n- The Pace 8-K says Approximately $0.3 billion of charges is expected in fiscal 2027, with the remainder through fiscal 2031. No quarterly split was disclosed.\n- The Q2 release is not yet out (scheduled Dec 17), so the question is open.\n\n**3. Strongest evidence against the rundown's implied downside**\n- Pace timing may not hit Q2. Role decisions will begin in calendar 2027 and beyond. That argues against a large Q2 charge.\n- Revenue headwind is expected, not a surprise. A Motley Fool piece says Nike already flagged a headwind of about 400 basis points to that quarter's revenue. Consensus of $0.38 is already built on that.\n- Estimates have fallen. A Zacks estimate went from $0.28... more relevantly, my earlier pull shows Zacks Q2 at $0.34, down from $0.56 (per the first rundown). Lower bars make beats easier.\n\n**4. Already decided?**\nNo. Nothing in the sources shows the Q2 figure is fixed. The main structural change is that starting in the second quarter, Nike began framing its outlook around operating income and operating margin instead of EBIT, which does not change the EPS line.\n\n**Not found:**\n- The quarterly split of the ~$0.3B Pace charge, including whether any lands in Q2.\n- Whether the $0.38 consensus is GAAP or adjusted. A Benzinga/finexus preview gives $0.38 with no label.\n- Nike's GAAP EPS history before FY25.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-10T00:11:24.449415+00:00",
+ "scheduled_resolution_time": "2026-12-17T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What will NIKE report as its GAAP diluted earnings per share for Q2 FY2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46935"
+}
