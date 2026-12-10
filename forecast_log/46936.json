@@ -1,0 +1,249 @@
+{
+ "accessed_at": "2026-12-10T03:12:59.129006+00:00",
+ "close_time": "2026-12-10T06:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.29191,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.059776,
+   "in": 5854,
+   "out": 1818,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000936,
+   "in": 3349,
+   "out": 1202,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00904,
+   "in": 2105,
+   "out": 483,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.020708,
+   "in": 5854,
+   "out": 900,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 20,
+   "cost": 0.003884,
+   "in": 32028,
+   "out": 1365,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025346,
+   "in": 36195,
+   "out": 3453,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024248,
+   "in": 24491,
+   "out": 3597,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.14716,
+   "in": 14635,
+   "out": 4431,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000812,
+   "in": 2445,
+   "out": 1136,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-10T06:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-10T03:14:10.938612+00:00",
+ "num_forecasters": 294,
+ "open_time": "2026-12-10T03:00:00+00:00",
+ "post_id": 46936,
+ "prediction": 0.15673066182943335,
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47190,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.12,
+   "question_id": 47190,
+   "reasoning": "(a) About 5 days until the summit ends (Dec 14\u201315), and 10 days until the Dec 20 deadline.\n\n(b) Status quo: the US presidency issues a chair's statement, or a short text that not every member joins. That resolves No.\n\n(c) No scenario: Sherpa talks fail on Ukraine, Iran and trade language. The US issues a chair's statement, or China, Russia or Argentina decline to join a declaration. South Africa's exclusion could also cause a dispute, or the US could simply skip a declaration. Every ministerial track this year ended with a chair's statement, and Brazil expects the same for the summit.\n\n(d) Yes scenario: The US presidency pushes a short, focused declaration built around its three priorities. It avoids contested language on Ukraine and climate, and every attending member signs on. Trump's leverage and a brief text could make this possible. Absent or excluded members such as South Africa might not count against it.\n\nWeighing these: the ministerial pattern and Brazil's expectation of a chair's statement point strongly to No. Even a negotiated text would face the strict \"all members join\" test. A short US-drafted text is possible, but the probability is low.\n\nProbability: 12%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.12,
+   "question_id": 47190,
+   "reasoning": "(a) About 5 days until the summit ends (Dec 14\u201315), and 10 days until the Dec 20 deadline.\n\n(b) The status quo is a US chair's statement, or no consensus text at all. Both would resolve No. Brazil, Canada-linked analysis and the pattern of 2026 ministerial meetings all point this way. The foreign ministers' meeting, the trade ministerial and the finance meeting all ended with chair's statements or with dissent from China.\n\n(c) No scenario: the US presidency issues a chair's statement, or a short declaration that China, Russia, Argentina or another member declines to join. Ukraine and Iran language, forced labor and climate remain divisive. South Africa's exclusion could also lead South Africa or others to object. Even a negotiated declaration resolves No if one represented member withholds support.\n\n(d) Yes scenario: the Trump administration pushes a short, three-priority leaders' declaration (for example on deregulation, energy and innovation) that avoids contentious geopolitical language. All attending members accept it at the Sherpa IV or summit stage, as at New Delhi 2023, and it is published by Dec 15.\n\nWeighing these: a US presidency that has shown little interest in consensus documents, the failure of ministerial tracks, and the strict resolution wording together make Yes unlikely. A brief, lowest-common-denominator declaration is still possible, since the US could draft something minimal that everyone accepts, but the signals from Brazil and Canada suggest otherwise.\n\nProbability: 12%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.09,
+   "question_id": 47190,
+   "reasoning": "(a) About 5 days until the summit ends (Dec 15) and about 10 days until the window closes (Dec 20).\n\n(b) If nothing changed, the US presidency would issue a chair's statement rather than a consensus Leaders' Declaration. That resolves No.\n\n(c) No scenario: Sherpas can't agree on text on Ukraine, Iran, trade or climate. The US presidency, which has pared the agenda back, issues a chair's statement. Alternatively, a short declaration is circulated but China, Russia, Argentina or another member declines to join it as a whole. Both cases resolve No.\n\n(d) Yes scenario: The US presidency drafts a short, pared-down declaration with no contested language on Ukraine or climate. Every member, including China, Russia and Argentina, accepts it by consensus. Trump promotes it as a success, and it is adopted at Doral on Dec 14\u201315.\n\nReasoning: The 2026 ministerial tracks all ended in chair's statements. Brazil expects a chair's statement and says only the innovation track reached agreed text. Canadian analysis agrees. Sherpa meeting IV is happening at the same time as this question, and no consensus text has emerged. A US-drafted minimalist declaration is possible, since the 2025 failure was partly the US boycott and Argentina's refusal. But the signals point strongly to No, and the status quo favours No too. I put the chance of Yes around 10%.\n\nProbability: 9%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.15,
+   "question_id": 47190,
+   "reasoning": "(a) **Time left:** About 5\u201310 days. The summit runs December 14\u201315, 2026, and the question closes December 20. The outcome should be clear by December 15\u201316.\n\n(b) **Status quo:** No. Every major 2026 ministerial track except innovation ended in a chair's statement or a text with explicit dissent. These include foreign ministers in Atlanta, finance in Asheville (China dissented on paragraphs) and trade in Milwaukee. Brazil and Canada-linked analysis both expect a US chair's statement at the summit.\n\n(c) **Scenario for No:** Sherpa Meeting IV fails to close gaps on Ukraine, Iran and forced labor. The US presidency issues a chair's statement summarizing the summit. Or a \"Doral Declaration\" is released but China, Russia or another member publicly declines to join parts or all of it, as Argentina did in 2025.\n\n(d) **Scenario for Yes:** The US pushes a short, narrow text built on its three priorities and leaves out divisive geopolitics. Sherpas agree on it December 10\u201312. Leaders adopt it at Doral with every attending member joining. Two factors make this easier: South Africa's absence removes one source of friction, and Milei is aligned with Trump.\n\n**Rationale:** The historical base rate for consensus declarations is high, and Russia's sherpa and India speak positively. But this year's evidence points strongly toward a chair's statement:\n- Repeated ministerial failures.\n- Explicit expectations from Brazil and Canada.\n- No leaders' text on g20.org.\n- A US presidency that is comfortable skipping consensus.\n\nA minimalist text could still pass, since Trump may want a signed \"Doral Declaration\" as a showpiece. Even then, China or Russia dissenting on specific paragraphs would resolve the question No. I weight the status quo heavily.\n\nProbability: 15%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.12,
+   "question_id": 47190,
+   "reasoning": "(a) **Time left:** The summit is December 14\u201315, 2026, and the window closes December 20. The outcome should be clear within about 5\u201310 days.\n\n(b) **Status quo outcome:** No. The US presidency's pattern all year has been chair's statements rather than consensus texts:\n- The Atlanta foreign ministers' meeting ended with a chair's statement.\n- The Milwaukee trade meeting also produced one.\n- At the Asheville finance meeting, China declined to endorse some paragraphs.\n\nBrazil reportedly expects a chair's statement at the summit and says only the innovation track reached agreed text. Canada-linked analysis also expects a chair's statement. Nothing shows a leaders' declaration is settled.\n\n(c) **No scenario:** The Sherpa IV talks fail to close the gaps on Ukraine, Iran and trade. The US issues a chair's statement summarizing the summit. Alternatively, a \"Doral Declaration\" is released, but China, Brazil, Argentina or another member publicly declines to join part or all of it.\n\n(d) **Yes scenario:** The US narrows the text to a short declaration on its three priorities (for example innovation, energy and deregulation), leaving out divisive geopolitics. Sherpas finalize it December 10\u201312, and all represented leaders endorse it in Miami. India and Russia have both voiced support for reaching a consensus document, which makes this plausible.\n\n**Rationale:** Historically, most G20 summits produce consensus declarations, which argues for a moderate base rate. However, the 2026 presidency is unusual:\n- The Trump administration is skeptical of multilateral texts.\n- South Africa was excluded.\n- Every major ministerial track this year has ended in a chair's statement.\n- Credible member-government sources expect a chair's statement at the summit.\n- Even a slimmed-down text faces several possible holdouts, including China, Brazil and Russia.\n\nThe remaining upside is that a minimalist declaration negotiated at Sherpa IV could still get through.\n\nProbability: 12%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.13,
+   "question_id": 47190,
+   "reasoning": "(a) **Time left:** The summit runs December 14\u201315, 2026, and the question closes December 20. The outcome should be known within about 5\u201310 days, most likely on December 15.\n\n(b) **Status quo outcome:** No. The US presidency has ended its major ministerial tracks with chair's statements:\n- Foreign ministers in Atlanta.\n- Trade ministers in Milwaukee.\n- Finance ministers in Asheville, where China did not endorse several paragraphs.\n\nBrazil reportedly expects a chair's statement, not a consensus declaration. Canada-linked analysis also judges a chair's statement likely.\n\n(c) **No scenario:** Sherpa Meeting IV fails to close gaps on Ukraine, Iran or forced labor. Or the US simply prefers a short chair's statement or a Trump-branded \"Doral Declaration\" that some members won't join. Another route is that a declaration is issued but China, Argentina or Russia declines to endorse it, or dissociates from paragraphs, as Argentina did in Johannesburg.\n\n(d) **Yes scenario:** The US uses its narrow three-priority agenda to produce a slim, low-ambition \"Doral Declaration.\" It avoids Ukraine and Iran language, the sherpas finalize it December 10\u201312, and all attending members adopt it at the summit. India and Russia are pushing for consensus, and a pared-down text lowers the bar.\n\n**Rationale:** The historical base rate for consensus declarations at full summits is high, but that norm broke in 2025. This presidency's track record is consistent: every major ministerial meeting failed to reach full consensus. Two independent government-linked sources, Brazil and Canada, predict a chair's statement. The resolution criteria are also strict, so even partial dissent by one member resolves No. The main upside is the \"Doral Declaration\" draft that negotiators reportedly still have in play, plus the strong institutional pull toward producing a leaders' text. Weighting toward the status quo, I put the probability at roughly 12\u201315%.\n\nProbability: 13%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.2,
+   "question_id": 47190,
+   "reasoning": "(a) **Time left:** The summit runs December 14\u201315, 2026, and the deadline is December 20. The outcome should be known within about 5\u201310 days.\n\n(b) **Status quo outcome:** No. This year's G20 tracks have mostly ended in chair's statements rather than consensus texts, including the foreign ministers in Atlanta and parts of the trade and finance tracks. Brazil's government and Canada-linked analysis both expect the US presidency to issue a chair's statement at the summit.\n\n(c) **No scenario:** Sherpa Meeting IV fails to close the gaps, on Ukraine, Iran, forced labor, or China's objections to finance language. The US then issues a chair's statement. Alternatively, a \"Doral Declaration\" is published, but one member openly declines to join it as a whole. That could be Argentina, as in 2025, or China or Russia.\n\n(d) **Yes scenario:** The US deliberately keeps the declaration short and focused on its three priorities, leaving out contested geopolitical language. All represented members sign on, and the declaration is announced at Doral on December 14\u201315. Several factors make this possible:\n- South Africa's absence removes one source of friction.\n- Russia and India are pushing for a joint text.\n- Trump may want a signed \"Doral Declaration\" as a showpiece.\n\n**Rationale:** Historically, G20 summits nearly always produce leaders' declarations. Bali in 2022 and New Delhi in 2023 broke apparent logjams at the last minute. That pull toward a text is real, and India confirms that negotiations on a declaration are underway. However, this year's evidence points the other way:\n- Ministerial tracks repeatedly failed to reach consensus.\n- Brazil says only the innovation track reached agreed text all year.\n- Two G20 governments' analyses predict a chair's statement.\n- The question's strict standard means a single holdout produces No, and the 2025 summit ended exactly that way.\n\nWeighting the status quo and these signals, I put the chance of a fully consensual declaration at roughly one in five.\n\nProbability: 20%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.2,
+   "question_id": 47190,
+   "reasoning": "(a) **Time left:** The summit runs December 14\u201315, 2026, and the question closes December 20. The outcome should be known in about 5\u201310 days, almost certainly by the end of the summit.\n\n(b) **Status quo outcome:** No. Every major 2026 G20 track so far has ended in a chair's statement rather than a consensus text. That includes the foreign ministers in Atlanta and the trade ministers in Milwaukee, and China held out on several paragraphs at the Asheville finance meeting. Brazil and a Global Affairs Canada-linked analysis both expect a US chair's statement at Miami.\n\n(c) **No scenario:** Sherpa Meeting IV fails to close gaps on Ukraine, Iran or forced labor. The US presidency then issues a chair's statement. Alternatively, a \"Doral Declaration\" is published but one member does not join it as a whole, as Argentina did in Johannesburg in 2025. Possible holdouts include China over the finance paragraphs, Russia over Ukraine language, or an EU member over climate omissions.\n\n(d) **Yes scenario:** The US deliberately writes a short Doral Declaration limited to its three priorities and avoids contentious geopolitical language. Members accept it to preserve the forum. Russia and India push for consensus, Argentina's Milei backs a Trump-led text, and South Africa's exclusion removes one possible objector. All members present then endorse the text.\n\n**Rationale:** Historically, G20 leaders have usually reached declarations despite failing ministerials. Bali and New Delhi both broke deadlocks at the last minute. Leaders' summits also tend to produce something even when ministerial tracks fail, and a deliberately thin text lowers the bar. Against that, the 2026 evidence is unusually consistent:\n- Ministerial tracks ended in chair's statements.\n- Only the innovation track reached agreed text.\n- Participants themselves, including Brazil, expect a chair's statement.\n- The question requires full consensus, which is a strict bar.\n\nThe US presidency has also shown willingness to bypass consensus. With the status quo pointing to No, I put the probability near 20%.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.25,
+   "question_id": 47190,
+   "reasoning": "(a) **Time left:** The summit is December 14\u201315, 2026, and the window closes December 20. The outcome should be known within about 5\u201310 days.\n\n(b) **Status quo:** No consensus declaration exists. The U.S. presidency's pattern this year has been chair's statements: the foreign ministers in Atlanta, trade in Milwaukee, and partial non-endorsement by China at the finance meeting in Asheville. Brazil and Canada-linked analysis both expect a chair's statement at the summit. That would resolve No.\n\n(c) **No scenario:** Sherpa Meeting IV cannot close gaps on Ukraine, Iran or financial language. China, Russia or Argentina objects to specific paragraphs, so the U.S. issues a chair's statement. Alternatively, a \"Doral Declaration\" is released but one member, such as China, publicly declines parts of it, as Argentina did in Johannesburg.\n\n(d) **Yes scenario:** The U.S. pares the text down to its three priorities (innovation, energy, deregulation/growth) and drops contentious geopolitical language. Russia is keen on a joint text, India is pushing for consensus, and China accepts a minimal text. All represented members, with South Africa excluded, join the short Doral Declaration at the summit.\n\n**Rationale:**\n- **Status quo points to No.** Every 2026 ministerial track except innovation failed to reach a full consensus text. Two governments with insider access (Brazil, and Canada via Global Affairs-linked analysis) predict a chair's statement.\n- **The resolution bar is strict.** Any partial dissent resolves No.\n- **Some upside remains.** A named \"Doral Declaration\" is under negotiation, and Russia, India and the host all have some interest in a leaders' text. Leaders' summits historically achieve consensus more often than ministerials do. The Trump administration may also be content with a very short text that sidesteps disputes.\n\nOverall, I put the chance of a fully consensual declaration at roughly one in four.\n\nProbability: 25%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.2,
+   "question_id": 47190,
+   "reasoning": "(a) **Time left:** The summit runs December 14\u201315, so the outcome should be known within about 5\u201310 days. The question closes December 20, 2026.\n\n(b) **Status quo outcome:** No. The pattern all year has been chair's statements instead of consensus texts: the foreign ministers in Atlanta, the trade ministers in Milwaukee, and partly the finance track, where China did not endorse some paragraphs. Brazil's government and Canadian-linked analysis both expect a US chair's statement for the summit. A chair's statement does not count as a consensus Leaders' Declaration.\n\n(c) **No scenario:** Sherpa Meeting IV fails to close gaps over Ukraine, Iran, trade or forced labor, and climate wording. The US presidency, which has little interest in watered-down multilateral texts, issues a chair's statement. Alternatively, a \"Doral Declaration\" is published, but China, Argentina or Russia publicly declines to join part or all of it, as Argentina did in Johannesburg.\n\n(d) **Yes scenario:** The US deliberately keeps the declaration short and limited to its three priorities, dropping contentious geopolitical language. Russia and China want to preserve the G20 consensus tradition, India pushes for agreement, and Argentina is aligned with Trump. Everyone signs a slim text at Doral on December 14\u201315. South Africa's exclusion means it cannot dissent.\n\n**Rationale:**\n- **Against Yes:**\n  - The strongest evidence is direct and recent. Every major ministerial track except innovation failed to reach full consensus text.\n  - Brazil, an insider to the sherpa process, explicitly expects a chair's statement.\n  - The Trump administration is skeptical of consensus documents. It also boycotted the 2025 summit and resisted that declaration.\n- **For Yes:**\n  - Negotiations on a named \"G20 Doral Declaration\" are reportedly ongoing.\n  - A host that controls the agenda can strip the text down to avoid disputes.\n  - Historically, most leaders' summits do produce declarations.\n- **Resolution bar:** Even with a declaration, any single member's dissent resolves No, which raises the bar further.\n\nWeighing the status quo heavily, I put the probability around one in five.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will the 2026 G20 Miami summit adopt a consensus Leaders' Declaration before Dec 20, 2026?**\n\n**Current state (as of Dec 10, 2026)**\n\n- **Schedule:** The summit is set for 14 \u2013 15 December 2026 in Miami, Florida at Trump National Doral Miami. The final preparatory session, Sherpa Meeting IV, is scheduled for 10\u201112 December in Miami, in order to finalise the Leaders' Declaration.\n- **Draft status:** Indian officials say negotiations on the proposed G20 Doral Declaration are underway. Russia's sherpa said on Dec 9 he hopes leaders will agree on a joint statement.\n- **Signals pointing to No:**\n  - Brazil's government reportedly does not expect a consensual leaders' declaration at the G20 summit on 14\u201315 December and says a chair's statement issued by the U.S. presidency is the most likely outcome. Brazil also reported that only the innovation track reached agreed text during the year.\n  - Global Affairs Canada-linked analysis says that it is likely that the United States will opt for a Chair's Statement summarizing the meeting, which would not require consensus among the G20 members.\n  - At the foreign ministers' meeting in Atlanta (Oct 31), ministers ended with a chair's statement rather than a joint communiqu\u00e9. Ministers divided over Russia's war in Ukraine, and the Jiji Press reported that the situation in Iran also stood in the way of a joint text.\n  - At the Asheville finance meeting, China did not endorse several specified paragraphs, while the other participating members supported them.\n  - Trade ministers in Milwaukee reached consensus on food coercion, but not on forced labor.\n- **Signals pointing to Yes:** Russia's sherpa argues that every G20 meeting has ended with the adoption of one, he added, despite the difficulty of finding wording all members could accept. India says it has supported the US presidency in working towards consensus-based outcomes. Note that Russia's claim is self-interested, and it sits uneasily with the 2025 precedent below.\n- **Membership and attendance:** South Africa, a G20 member, was excluded from ministerial meetings and not invited to the 2026 summit. Canada's PM will travel to Miami, United States of America, from December 13 to 15, 2026. The US has invited Vladimir Putin to attend, sparking controversy. I could not confirm whether Putin will attend. Wikipedia's attendee table lists Lavrov for Russia, so attendance is unclear. Argentina's government reportedly confirmed President Milei will travel to the United States for the G20 summit in Miami. I found no confirmed list of leaders for the summit.\n\n**Scheduled events before the question closes**\n- Sherpa Meeting IV, Dec 10\u201312, Miami (final drafting round).\n- Leaders' Summit, Dec 14\u201315. The question window closes Dec 20, so any declaration would almost certainly be decided at or immediately after the summit.\n\n**Base rate**\n- Russia's sherpa says since 2008, summit participants have developed a standard process for drafting leaders' declarations. This is a self-interested claim from a participant, and I could not verify it against an independent list of every year's outcome.\n- The most recent precedent cuts the other way. In 2025 in Johannesburg, Argentina refused to endorse the text and the United States boycotted the gathering.\n- The 2026 presidency has produced chair's statements rather than consensus texts at the foreign ministers' and finance meetings, as noted above.\n- I did not confirm the outcomes of the 2017\u20132024 summits from search results, so the long-run base rate rests on general knowledge rather than sourced evidence.\n\n**Resolution if nothing changes**\n- Sources consistently describe a US chair's statement as the most likely outcome. If the presidency issues only a chair's statement, the question resolves **No**. Under the question's terms, a chair's statement is not a Leaders' Declaration adopted by consensus.\n- Even if a declaration is negotiated, it resolves **No** if any represented member, such as China, Argentina, or Russia, declines to join it as a whole. The question doesn't say how to treat members who are absent or not invited. Those are ambiguities to watch.\n- A Yes would require a consensus declaration to be published by Dec 20. That is about five days after the summit ends, so it is not a timing risk.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (sourced only in part)**\n- **2023 New Delhi:** The declaration was adopted unanimously by all G20 countries on the first day of the Summit (09 September 2023). It broke a year-long logjam.\n- **2024 Rio:** The Rio G20 Leaders' Declaration was adopted on the evening of 18 November 2024. I found nothing on whether every member joined.\n- **2025 Johannesburg:** The declaration was adopted, but Argentina said it did not endorse it. The US boycotted. Under this question's wording, that pattern would resolve No.\n- **2022 Bali:** A compromise was ultimately reflected in the G20 Bali Leaders' Declaration.\n- Of the last four summits, one (2023) is confirmed unanimous, one (2025) had a public dissent, and two (2022, 2024) were adopted but I could not verify full membership. I could not check 2008\u20132021 year by year.\n\n**Primary source**\n- The g20.org homepage lists the most recent outputs as a G20 Foreign Ministers' Meeting chair's statement dated 10/31/2026. I saw no leaders' declaration or summit output on that page. The snapshot's date is unclear, so treat this as a partial check.\n\n**Strongest evidence against Yes**\n- Ministerial tracks have used chair's statements. Global Affairs notes that several ministerial meetings have resorted to Chair\u00b4s Statements, including this year's Foreign Ministers' Meeting in Atlanta and the Trade Ministerial in Milwaukee.\n- The same analysis says a chair's statement is likely because it would not require consensus among the G20 members. It also says the three-priorities focus could facilitate an agreement, which cuts the other way.\n- Johannesburg shows a declaration can be adopted and still resolve No if one member does not join.\n\n**Already decided?**\n- Nothing I found shows the leaders' outcome is settled. The chair's-statement pattern so far covers ministerial meetings, not the summit itself. The December 20 deadline leaves room after the December 14\u201315 summit.\n\n**Could not find**\n- A year-by-year consensus record for 2008\u20132024.\n- Any draft status, leaders' output, or attendee list for the Miami summit.\n- Whether Argentina, China, or Russia would join a text.\n- Results from Sherpa Meeting IV or confirmation of Brazil's or Canada's positions.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-10T03:13:37.358456+00:00",
+ "scheduled_resolution_time": "2026-12-20T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the 2026 G20 Miami summit result in a leaders' declaration adopted by consensus before December 20, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46936"
+}
