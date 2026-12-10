@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-10T15:07:19.390060+00:00",
+ "close_time": "2026-12-10T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.218069,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001034,
+   "in": 3292,
+   "out": 1409,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.008738,
+   "in": 1904,
+   "out": 493,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.021308,
+   "in": 5544,
+   "out": 1022,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003242,
+   "in": 24904,
+   "out": 1505,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025493,
+   "in": 36268,
+   "out": 3732,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024681,
+   "in": 27571,
+   "out": 3847,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.13286,
+   "in": 13860,
+   "out": 3871,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000713,
+   "in": 2310,
+   "out": 963,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-10T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-10T15:08:35.178905+00:00",
+ "num_forecasters": 173,
+ "open_time": "2026-12-10T15:00:00+00:00",
+ "post_id": 46939,
+ "prediction": 0.03367056651317177,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47193,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.04,
+   "question_id": 47193,
+   "reasoning": "(a) About 21 days remain until January 1, 2027. The constitutional 70-day clock expires December 17, and the realistic decision point is the new reading in the Assembly after December 11, plus any later readings.\n\n(b) The status quo is No. The CMP failed, and the Assembly rejected the bill unanimously at first reading (458-0). A special law then bridges the gap, and the budget is adopted in early 2027, likely via 49.3. The same thing happened for the 2026 budget.\n\n(c) No scenario: In new reading, the government either uses 49.3 (adoption without a vote, which resolves No) or lets the text fail. The Assembly rejects the bill again or the process stalls. A special law is passed in late December, and the budget is not adopted before 2027.\n\n(d) Yes scenario: A compromise with the Socialists or others gives the government a majority. The Assembly votes in new reading and in the final reading to approve the text, and the budget is adopted by vote before December 31. Given the unanimous rejection of the revenue part, this is unlikely. Even in new reading, the Assembly would probably reject the revenue part again. Also, the Senate-modified text would need Assembly approval, and the opposition on the left and from the RN would likely vote against it.\n\nThe research notes also say a 49.3 is probable, which resolves No. The unanimous rejection of the revenue part shows that no majority exists. Some uncertainty remains about the dates and my information, but a Yes looks very unlikely.\n\nProbability: 4%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.05,
+   "question_id": 47193,
+   "reasoning": "(a) About 3 weeks remain until the outcome is known (by December 31, 2026). The key decisions come within roughly 1\u20132 weeks, around December 11\u201319.\n\n(b) Status quo: no final budget is adopted by a recorded Assembly vote before January 1. A special law keeps the state running, and the budget either passes later via 49.3 or never passes by vote. This resolves No.\n\n(c) No scenario: the new reading in the Assembly fails, with the revenue part rejected again. The CMP fails again, and the government uses 49.3 for the final reading (which resolves No) or lets a special law take over. The 2025 pattern repeated.\n\n(d) Yes scenario: the Assembly holds a recorded vote on the final text, and a majority approves it. This could happen if the RN or the PS abstain or vote in favor after concessions, and the government does not use 49.3. The Assembly just rejected the bill 458-0 in the first reading, which makes this path unlikely. A deal could still emerge for a final text that passes without 49.3.\n\nThe reporting points to a 49.3 at the end, and the Assembly is deeply divided. The last three years all missed the deadline. The first part of the bill was unanimously rejected. Even if the Assembly makes a deal, a vote on the whole text is less likely than a 49.3. The question's design also resolves 49.3 adoption as No. I put the chance of Yes at a small residual.\n\nProbability: 5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.04,
+   "question_id": 47193,
+   "reasoning": "(a) About 21 days remain until the question closes on January 1, 2027. The key events (the new reading, a possible 49.3, and a censure motion) are expected between December 11 and 19, so the outcome should be clear within about 1\u20132 weeks.\n\n(b) The status quo is No. The CMP failed, the Assembly unanimously rejected the first part on November 4, and the government is flagged as likely to use 49.3 at the end. A special law would cover the start of the year, and no 2027 budget would be adopted by vote.\n\n(c) No scenario: The new reading in the Assembly fails or goes to 49.3. Either the government uses 49.3 for the new reading and the final reading, so there is no vote on the whole text, or time runs out and a special law is passed. The Assembly could also reject the text again in the new reading and the final reading. In that case the Senate-backed text would never receive a final Assembly approval. This outcome fits the 2024 and 2025 pattern.\n\n(d) Yes scenario: A compromise is struck, for example the Socialists or RN abstain or support the text. The Assembly then votes to approve the final text in the new or final reading, and the government avoids 49.3. This looks unlikely, because the Assembly rejected the revenue part 458\u20130 and the reporting points to 49.3.\n\nOne further point: even if the budget were adopted via 49.3 and a censure motion failed, the question counts it as No. If the Assembly rejects the text in the new reading, the Assembly would have the final say only through a lecture d\u00e9finitive, which also requires a vote. A \"vote to approve\" is hard to get when the Assembly has rejected the text unanimously. The probability is low.\n\nProbability: 4%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.03,
+   "question_id": 47193,
+   "reasoning": "(a) **Time left:** About three weeks. The question closes January 1, 2027, but the outcome will likely be clear by about December 17\u201319, when the Article 47 deadline expires and the final reading is scheduled.\n\n(b) **Status quo:** No. The Assembly rejected the bill 458\u20130 at first reading, and the joint committee (CMP) failed on December 9. With no majority for the bill, the government is signalling that it will use Article 49.3 for the final text. If it does not, a special law (loi sp\u00e9ciale) would cover January 1. Either way, the Assembly does not vote to approve the final text.\n\n(c) **No scenario:** The government invokes 49.3 at the new reading and final reading. It survives the censure motions with conditional RN non-censure, and the text is adopted around December 19 without a vote. Alternatively, the government is censured or the deadline slips, and a special law is passed. Both paths resolve No.\n\n(d) **Yes scenario:** A last-minute deal, for example concessions to the PS or the RN, produces a majority that actually votes for the final text in the Assembly before December 31. A unanimous rejection six weeks earlier makes this very hard to reach.\n\n**Rationale:**\n- In this Parliament, budgets have consistently gone through 49.3 or a special law, not through recorded approval votes.\n- The first-reading rejection was unanimous.\n- The government has already used 49.3 for the social security budget this week.\n- Reporting quotes \u00c9ric Coquerel saying the government intends to finish with a 49.3.\n- The base rate for an Assembly-approved budget by year-end in recent years is essentially zero.\n- A small residual chance remains for a negotiated majority vote, but nothing in the reporting points to it.\n\nProbability: 3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.03,
+   "question_id": 47193,
+   "reasoning": "(a) **Time left:** About three weeks, until January 1, 2027 (Paris time). In practice the outcome should be clear around December 17\u201323. That is when the Article 47 deadline expires and the government decides between Article 49.3, a special law, or ordinances.\n\n(b) **Status quo:** No. There is no adopted budget. The Assembly rejected the first part 458\u20130, and the joint committee (CMP) failed on December 9. Reporting says the government plans to finish with Article 49.3, as it just did for the social security budget, and a 49.3 adoption resolves No.\n\n(c) **No scenario:** The Assembly takes up the new reading on December 11. The government invokes 49.3, survives the censure motions with Rassemblement National (RN) abstention, and the text is adopted without a vote around December 19. Any of the alternative paths would also resolve No:\n- the government falls on a censure motion;\n- a special law is passed and the budget slips into 2027;\n- the budget is enacted by ordinance.\n\n(d) **Yes scenario:** A deal with the Socialists (PS) or other groups, similar to the PLFSS compromise in late 2025, produces a majority in the new or final reading. The Assembly then votes to approve the final text before December 31. That would require a sharp turnaround from a unanimous rejection five weeks ago.\n\n**Rationale:**\n- Since 2022, every year without a majority has ended with 49.3 or a special law, not a recorded approval vote on the finance bill.\n- The Assembly rejected this bill unanimously at first reading.\n- The government has just used 49.3 on the social security budget, and commentators, including \u00c9ric Coquerel, expect the same for the finance bill.\n- The base rate and the current trajectory both point strongly to No. I leave a small residual for a surprise negotiated vote.\n\nProbability: 3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.03,
+   "question_id": 47193,
+   "reasoning": "(a) **Time left:** About three weeks, until January 1, 2027 (CET). In practice the outcome will likely be clear by December 17\u201319. That is when the Article 47 70-day deadline expires and the government plans to finish the final reading.\n\n(b) **Status quo:** No.\n- The Assembly rejected the bill at first reading by 458 to 0.\n- The joint committee (CMP) failed on December 9.\n- The government is widely reported to intend to finish with Article 49.3. It has already used 49.3 on the social security budget this week.\n- If the text is not adopted by year-end, a special law (loi sp\u00e9ciale) would apply. That also resolves No.\n\n(c) **No scenario:** The new reading begins December 11 and the government invokes 49.3 on the final text. It survives the censure motion, possibly because the RN abstains, and the budget is \"adopted\" without a vote. Alternatively, the government falls or the deadline lapses, a special law is passed, and the budget slips into 2027 or is imposed by ordinance. Every one of these paths resolves No.\n\n(d) **Yes scenario:** Last-minute deals with the PS and/or LR, or RN abstentions, produce a recorded majority vote approving the text at the final reading in the Assembly before December 31, with no use of 49.3. Nothing in the reporting points this way. The government itself is signalling 49.3, and this minority parliament has rejected every recent budget outright.\n\n**Rationale:**\n- Recent budgets in this hung-parliament era have either been forced through by 49.3 or delayed into the new year via a special law.\n- The government gains nothing by risking a floor vote it expects to lose when 49.3 is available.\n- The unanimous rejection at first reading shows how far away a voting majority is.\n- The only residual chance is a surprise negotiated vote on the final text.\n\nProbability: 3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.04,
+   "question_id": 47193,
+   "reasoning": "(a) **Time left:** About three weeks, until January 1, 2027 (CET). The decisive steps should come sooner. The Assembly's new reading starts December 11. The Article 47 deadline falls around December 17\u201319.\n\n(b) **Status quo:** No. On November 4 the Assembly rejected the bill at first reading, 458\u20130. The joint committee (CMP) failed on December 9. Reporting indicates the government intends to finish the process with Article 49.3, which counts as No under the criteria. If that route fails, the fallback is a special law, which is also No.\n\n(c) **No scenario:** In the new reading, the government invokes 49.3 on the PLF and survives the censure motions, possibly through conditional RN non-censure. The text is then adopted without an Assembly vote on the whole bill. Alternatively, the government falls or the timeline slips. In that case a special law is passed and no 2027 finance law is adopted before January 1.\n\n(d) **Yes scenario:** The government negotiates enough abstentions or support, from the PS or from LR plus the centre, to hold a real vote. The Assembly then approves the text in the new reading and in the final reading (lecture d\u00e9finitive) before the deadline. The 2026 PLFSS passed this way in late 2025, so it is not impossible. Still, this year the Assembly rejected the revenue part unanimously, and the government has already used 49.3 on the PLFSS.\n\n**Rationale:** Every signal points to No:\n- The revenue part was rejected unanimously.\n- The CMP failed.\n- The government has already used 49.3 on the social security budget this session.\n- Coquerel says the government hopes to finish the PLF by 49.3.\n- Recent years show repeated failures to get a voted budget by year-end.\n\nA voted adoption would require a sharp political shift within about a week, and none of the reporting suggests one.\n\nProbability: 4%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.03,
+   "question_id": 47193,
+   "reasoning": "**(a) Time left:** About three weeks, until January 1, 2027 (CET). In practice the answer should be clear by about December 17\u201319, when the Article 47 deadline runs out and the government's pre-Christmas target for final adoption arrives.\n\n**(b) Status quo:** No. The joint committee (CMP) failed on December 9. The text goes back to the National Assembly for a new reading on December 11, in a chamber that rejected the revenue part 458\u20130 at first reading. The government has already used Article 49.3 for the social security budget this cycle, and reporting says it plans to use 49.3 again to adopt the state budget's final text. Adoption by 49.3 resolves No. A special law with no budget adopted before year-end also resolves No.\n\n**(c) No scenario:** The government invokes 49.3 in the new reading and again at the final reading. Censure motions fail, with the RN abstaining conditionally, and the budget is deemed adopted around December 19 without a vote on the whole text. That resolves No. Another route to No: the government falls or the deadline lapses, a special law is passed, and the budget is adopted in early 2027, as in each of the last three years.\n\n**(d) Yes scenario:** The government decides not to use 49.3, perhaps after a deal with the Socialists or the RN, as part of a non-censure arrangement. A negotiated text then wins a majority in the Assembly's final reading before December 31.\n\n**Rationale:** Three things make Yes very unlikely:\n- **The government's stated method.** It intends to finish with 49.3, which counts as No.\n- **Recent precedent.** Three straight years have missed the year-end deadline or relied on 49.3 or a special law.\n- **The Assembly's arithmetic.** A unanimous rejection of the revenue part signals that no majority exists for this text.\n\nThe only path to Yes is a sharp political reversal leading to a recorded majority vote within about a week. There is a small chance of that, given past episodes where governments pledged to avoid 49.3 and won narrow votes through compromise. But nothing in the current reporting points that way.\n\nProbability: 3%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Bottom line:** As of December 10, 2026, the 2027 finance bill (PLF 2027) has not been finally adopted. Parliament is still in a first-reading back-and-forth, and the joint committee (CMP) failed on December 9. Under the criteria, a Yes needs a National Assembly vote on the final text before January 1, 2027, and a 49.3 adoption without a vote resolves No.\n\n**Current state (with dates and figures)**\n- The government submitted the bill to the National Assembly on October 1, 2026 (n\u00b0 3210). The Finance Committee's report was dated October 10, 2026, and floor debate began October 13, 2026.\n- On Wednesday, November 4, 2026, the National Assembly rejected the first part of the bill, which covers revenue. Because that part was not adopted, the whole bill was considered rejected at first reading under Article 119 of the Assembly's rules. The vote was 458 to 0, per NosParlementaires.\n- The bill then went to the Senate. The Senate adopted the revenue part on November 29 (194-119). On December 9, the Senate adopted the bill 188 to 123 (32 abstentions).\n- The CMP met the same evening with seven deputies and seven senators, and did not reach agreement on the provisions still under discussion. Commentators had expected this: as last year, the CMP was unlikely to be conclusive.\n- Next step: the text returns to the National Assembly for a new reading (nouvelle lecture), with final adoption targeted before Christmas. The Assembly's Finance Committee was to examine the text on Thursday, December 10, before it returns to the floor on Friday, December 11 from 9:00.\n- Reporting on the government's position: one outlet reports that a new 49.3 is likely, which would mean adoption without a vote on the whole text. Another says that the government can use 49.3 and face a censure motion.\n\n**Scheduled before the question closes**\n- The constitutional clock: the Parliament's 70-day period expires Thursday, December 17. Everything must be done before midnight on December 17.\n- Dec 10: Assembly Finance Committee examines the text. Dec 11, from 9:00: floor, new reading.\n- After a new reading, if the two chambers still disagree, the usual sequence is a further CMP and final readings. I could not confirm the exact post-December 11 calendar.\n\n**Base rate**\n- 2024: no law was promulgated by December 31, so a special law took over, as in late 2024 and late 2025.\n- 2025: the first part was rejected 404 to 1 on November 21, 2025, the CMP failed, a special law was passed, and the 2026 budget was adopted in February 2026 by 49.3. A special law was promulgated on December 26, 2025.\n- From my own background knowledge (not checked in this search): the 2023 budget was also adopted via 49.3 in February 2023, and budgets were routinely passed before year-end in roughly 2019\u20132022.\n\n**How it resolves if nothing changes**\n- Most likely path, based on the reporting: CMP failure, then a new reading in the Assembly, then either a 49.3 (no vote on the whole text, so No) or a special law with no final budget before January 1 (No).\n- A Yes would require the Assembly to vote to approve the final text before January 1. The reporting I found does not show a clear route to that, since the CMP failed and a 49.3 is flagged as probable. I did not find reporting on the exact vote mechanics of a final Assembly vote if one occurs in the new reading.\n- Under a special law (loi sp\u00e9ciale), the 2027 budget is not adopted, so the question resolves No. One source says a special law would allow taxes to continue to be collected on January 1.\n\n**Gaps I could not fill**\n- I did not confirm the exact text of the government's intended 49.3 or the outcome of the December 11 Assembly session.\n- I did not confirm whether a censure motion has been filed.\n- I did not confirm the official schedule after December 11.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Not decided yet, but the reporting points to No. The government plans to adopt the finance bill (PLF) through 49.3 at the final stage, which the criteria count as No. A Yes would need a recorded Assembly vote on the final text, and I found no reporting of one.\n\n**1. Base rate**\n- The 2025 and 2026 budgets both missed the year-end deadline. For the second consecutive year, France will not have a finance law before December 31. A special law was adopted on December 23, 2025, and promulgated on December 27.\n- The 2024 budget was also not passed before year-end. In 2024, a special law was adopted, and the 2025 budget was promulgated on February 14, 2025.\n- The 2023 budget was not passed before year-end either. A special law was used that year, per the special-law mechanism had been used in 2023. This corrects the first rundown, which said 2023 was adopted by 49.3 in February. I could not verify the exact date.\n- Before 2023, I recall budgets usually passing by December 31, but I did not verify this in search. Recent history is three straight misses (2023\u20132025).\n\n**2. Primary source and latest status**\n- I did not retrieve the Assembly page for the PLF itself. The Assembly's dossier page for the social security budget (PLFSS) shows that a censure motion was filed on Tuesday, December 8, 2026 by 118 deputies.\n- Reuters reports that the Prime Minister invoked Article 49.3 on Tuesday to have the social security budget adopted without a vote in the National Assembly.\n\n**3. Strongest evidence against the No path (i.e., for Yes)**\n- The government's goal is still a pre-Christmas finish. Reporting says the text could be definitively adopted on December 19, if the government survives the censure motions.\n- The RN opens the door to conditional non-censure, which would let the government survive the motions.\n- Even so, a vote on the text is unlikely. Public S\u00e9nat quotes \u00c9ric Coquerel saying the government hopes to finish by adopting the final text by 49.3, which would resolve No.\n- Dates conflict. One source says the 70-day period of Article 47 expires on December 17 at midnight, while Public S\u00e9nat's calendar targets an end to proceedings by December 19 at the latest. The S\u00e9nat's own schedule has a motion examined on December 14, which is a further complication.\n\n**Could not find:** the outcome of the December 11 session; whether a censure motion was filed against the PLF 49.3; the exact post-December 11 calendar; and any sign of a non-49.3 final vote.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-10T15:08:02.401044+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the French Parliament pass the 2027 national budget by vote before 2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46939"
+}
