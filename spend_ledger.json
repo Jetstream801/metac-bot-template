@@ -27,7 +27,7 @@
   "2026-12-07": 0.4487,
   "2026-12-08": 0.7777,
   "2026-12-09": 1.4398,
-  "2026-12-10": 1.3904
+  "2026-12-10": 1.7075
  },
  "cap": 150.0,
  "market_pulse_done": {
@@ -50,11 +50,11 @@
  "note": "Season total includes two practice runs (about $3). Today's allowance was reset once after the second practice run so real forecasting could start. 2026-11-18: corrected to the Anthropic console's real figure ($3.83; the old ledger over-charged about 2.6 times); earlier days scaled by the same factor.",
  "research_search_hist": {
   "1": 5,
-  "2": 123,
+  "2": 124,
   "3": 29
  },
- "spent": 32.911,
- "stage_questions": 161,
+ "spent": 33.2281,
+ "stage_questions": 162,
  "stage_since": "2026-11-18",
  "stages": {
   "boost": {
@@ -70,80 +70,80 @@
   "check": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 156,
-   "cost": 0.163537,
-   "in": 580565,
-   "out": 210959,
+   "calls": 157,
+   "cost": 0.164593,
+   "in": 584404,
+   "out": 212304,
    "searches": 0,
    "timeouts": 0
   },
   "control": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 145,
-   "cost": 1.969208,
-   "in": 392314,
-   "out": 118458,
+   "calls": 146,
+   "cost": 1.988132,
+   "in": 394316,
+   "out": 119950,
    "searches": 0,
    "timeouts": 0
   },
   "forecast": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 329,
-   "cost": 4.921538,
-   "in": 1168839,
-   "out": 258386,
+   "calls": 332,
+   "cost": 4.963584,
+   "in": 1177437,
+   "out": 260871,
    "searches": 0,
    "timeouts": 0
   },
   "parse": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 1619,
-   "cost": 0.495515,
-   "in": 3254095,
-   "out": 340175,
+   "calls": 1640,
+   "cost": 0.506988,
+   "in": 3299118,
+   "out": 354116,
    "searches": 0,
    "timeouts": 0
   },
   "research": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 161,
-   "cost": 4.394588,
-   "in": 6426221,
-   "out": 503916,
-   "searches": 350,
+   "calls": 162,
+   "cost": 4.419279,
+   "in": 6459371,
+   "out": 506667,
+   "searches": 352,
    "timeouts": 0
   },
   "research2": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 145,
-   "cost": 4.057663,
-   "in": 4933213,
-   "out": 568681,
-   "searches": 328,
+   "calls": 146,
+   "cost": 4.095981,
+   "in": 4990726,
+   "out": 573815,
+   "searches": 331,
    "timeouts": 0
   },
   "strong": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 249,
-   "cost": 8.841408,
-   "in": 861457,
-   "out": 269779,
+   "calls": 254,
+   "cost": 9.020928,
+   "in": 875787,
+   "out": 275889,
    "searches": 0,
    "timeouts": 0
   },
   "summarise": {
    "cache_read": 0,
    "cache_write": 0,
-   "calls": 161,
-   "cost": 0.145551,
-   "in": 369684,
-   "out": 217155,
+   "calls": 162,
+   "cost": 0.146671,
+   "in": 372038,
+   "out": 218924,
    "searches": 0,
    "timeouts": 0
   }

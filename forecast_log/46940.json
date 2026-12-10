@@ -1,0 +1,461 @@
+{
+ "accessed_at": "2026-12-10T18:09:35.398254+00:00",
+ "close_time": "2026-12-10T21:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.317148,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001056,
+   "in": 3839,
+   "out": 1345,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.018924,
+   "in": 2002,
+   "out": 1492,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 3,
+   "cost": 0.042046,
+   "in": 8598,
+   "out": 2485,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 21,
+   "cost": 0.011473,
+   "in": 45023,
+   "out": 13941,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024691,
+   "in": 33150,
+   "out": 2751,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038318,
+   "in": 57513,
+   "out": 5134,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.17952,
+   "in": 14330,
+   "out": 6110,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00112,
+   "in": 2354,
+   "out": 1769,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-10T21:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-10T18:11:22.768889+00:00",
+ "num_forecasters": 216,
+ "open_time": "2026-12-10T18:00:00+00:00",
+ "post_id": 46940,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Rebeca Grynspan",
+    "probability": 0.2942857142857142
+   },
+   {
+    "option_name": "Lana Nusseibeh",
+    "probability": 0.19142857142857145
+   },
+   {
+    "option_name": "Carolyn Rodrigues Birkett",
+    "probability": 0.030000000000000002
+   },
+   {
+    "option_name": "Rafael Grossi",
+    "probability": 0.04
+   },
+   {
+    "option_name": "Other",
+    "probability": 0.11142857142857143
+   },
+   {
+    "option_name": "No Selection in 2026",
+    "probability": 0.33285714285714285
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47194,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Rebeca Grynspan",
+      "probability": 0.33
+     },
+     {
+      "option_name": "Lana Nusseibeh",
+      "probability": 0.15
+     },
+     {
+      "option_name": "Carolyn Rodrigues Birkett",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Rafael Grossi",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.07
+     },
+     {
+      "option_name": "No Selection in 2026",
+      "probability": 0.3899999999999999
+     }
+    ]
+   },
+   "question_id": 47194,
+   "reasoning": "(a) Time left: about 3 weeks. Guterres's term ends 31 December 2026, so the outcome should be known by then. A Council recommendation could come earlier, and a General Assembly appointment could follow in days.\n\n(b) Status quo: ten straw polls have produced no consensus, and every candidate faces at least one P5 opposition. If nothing changes, no one is selected in 2026. The question resolves \"No Selection in 2026\" unless an acting SG counts. The historical base rate points the other way, since every contested process since 1981 ended with a recommendation before the term ended, and 1996 and 1981 both resolved in mid-December.\n\n(c) Unexpected scenario: the Council deadlocks over the P5 vetoes and agrees on an acting or caretaker arrangement. Alternatively, a dark horse such as Birkett or a new entrant emerges as a compromise. Another possibility is that Grossi or Nusseibeh overtakes Grynspan after the P5 shifts.\n\nAssessment: Grynspan is the leader with 11 encouraged votes, though 2 P5 members discourage her. Nusseibeh has 8 encouraged and reduced P5 resistance, which makes her a plausible compromise. Grossi has fallen to fourth. Birkett is barely mentioned in the research, so I give her a low probability. The US ambassador said all 15 members want a resolution this year, which supports a 2026 outcome. A formal Council vote is needed first, then the GA appointment. The Council typically recommends by resolution and the GA follows quickly, and in 1996 the recommendation came on 13 December and the GA appointed on 17 December. The question's resolution wording is slightly ambiguous, and a Council recommendation without a GA appointment might still count.\n\nRough probabilities: a selection in 2026 is about 60%. Within that, Grynspan is about 55%, Nusseibeh about 25%, Grossi about 5%, Birkett about 5% and Other about 10%. That gives Grynspan 0.33, Nusseibeh 0.15, Grossi 0.03, Birkett 0.03 and Other 0.06. No Selection takes about 0.40.\n\nRebeca Grynspan: 0.33\nLana Nusseibeh: 0.15\nCarolyn Rodrigues Birkett: 0.03\nRafael Grossi: 0.03\nOther: 0.07\nNo Selection in 2026: 0.39",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Rebeca Grynspan",
+      "probability": 0.33
+     },
+     {
+      "option_name": "Lana Nusseibeh",
+      "probability": 0.12
+     },
+     {
+      "option_name": "Carolyn Rodrigues Birkett",
+      "probability": 0.04
+     },
+     {
+      "option_name": "Rafael Grossi",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.08
+     },
+     {
+      "option_name": "No Selection in 2026",
+      "probability": 0.4
+     }
+    ]
+   },
+   "question_id": 47194,
+   "reasoning": "(a) About 3 weeks remain, until 31 December 2026. A formal Council recommendation would likely come a few days after a decisive straw poll, with General Assembly appointment soon after. The question's \"selected\" wording suggests the Council recommendation or GA appointment would be enough.\n\n(b) If nothing changes, the deadlock continues past 2026 and the question resolves as \"No Selection in 2026.\" Within the research, the status quo is a stalemate: ten polls and every candidate opposed by at least one P5 member.\n\n(c) An unexpected outcome would be a dark-horse compromise. Carolyn Rodrigues Birkett, or someone who enters late, could emerge after the P5 reject all of the front-runners. A second scenario is that Grynspan's P5 opposition (two discouraging votes) softens and she wins in a December poll, as Annan did in 1996, when the recommendation came on 13 December.\n\nReasoning:\n- Grynspan leads with 11 encouraged votes and 3 of 5 P5 members in favour. Two P5 members are against her, so she faces a veto.\n- Nusseibeh has 8 encouraged votes but has reportedly reduced P5 resistance. A UAE candidate could be a compromise.\n- Grossi has fallen to fourth place, with 7 encouraged and 8 discouraged.\n- The base rate favours a recommendation before the term ends: every contested process since 1981 produced one. The 1996 and 1981 deadlocks both resolved in mid-December.\n- The US ambassador says all 15 members want a resolution this year. Weeks remain, and Liberia plans weekly Friday polls.\n- Against that, the Council is only now at its tenth poll, and the structure of the P5 opposition looks tough. The US reportedly opposes an extension and some acting arrangements.\n- The \"acting Secretary-General\" clause adds some chance of resolving to \"Other\", or to a named person if the Council picks an acting SG.\n\nProbabilities:\n- Grynspan is the most likely single winner, at about 33%.\n- Nusseibeh gets about 12%.\n- Rodrigues Birkett gets about 4%, as her chances are low from this position.\n- Grossi gets about 3%.\n- \"Other\" gets about 8%, covering a late entrant or an acting SG.\n- \"No Selection in 2026\" gets about 40%, given the status quo and the deadlock, offset by the pattern of historical December resolutions.\n\nRebeca Grynspan: 0.33\nLana Nusseibeh: 0.12\nCarolyn Rodrigues Birkett: 0.04\nRafael Grossi: 0.03\nOther: 0.08\nNo Selection in 2026: 0.40",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Rebeca Grynspan",
+      "probability": 0.27
+     },
+     {
+      "option_name": "Lana Nusseibeh",
+      "probability": 0.14
+     },
+     {
+      "option_name": "Carolyn Rodrigues Birkett",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Rafael Grossi",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.08
+     },
+     {
+      "option_name": "No Selection in 2026",
+      "probability": 0.45999999999999996
+     }
+    ]
+   },
+   "question_id": 47194,
+   "reasoning": "**(a) Time left:** There are 21 days until 31 December 2026, when Guterres's term ends and the question closes.\n\n**(b) Status quo:** Ten straw polls have produced no consensus candidate. Every candidate is reportedly opposed by at least one permanent member. With no scheduled eleventh poll, formal Council vote or General Assembly date, the status quo is No Selection in 2026.\n\n**(c) Unexpected outcome:** The Council could hold colour-coded ballots that distinguish permanent-member votes. Grynspan could then win over her two opposing permanent members, or Nusseibeh could emerge as the compromise. The Council would then recommend one of them in mid-December. Alternatively, a late compromise candidate outside the named four could emerge.\n\n**Reasoning:**\n- **Late selections:** The 1981 and 1996 deadlocks were both resolved in mid-December (11 December 1981, 13 December 1996). Deadlines have forced a decision before, which keeps the chance of a selection by year-end substantial.\n- **Grynspan:** She has led consistently, with 11 encouraged votes and 3 of 5 permanent members in favour. She is the most likely single winner, but she is still short of unanimity among the permanent members.\n- **Nusseibeh:** She is gaining ground, with reduced permanent-member resistance, and could become the compromise.\n- **Grossi:** He faces rising opposition after the mid-November controversy.\n- **Birkett:** She does not appear in the polling reports, so I give her a small probability.\n- **Other:** I leave a modest probability for a late compromise candidate.\n- **No selection:** I put this slightly below even. The deadlock is real, and the research assistant found no scheduled formal vote. The historical December precedents and the pressure of the term's end pull the other way.\n\nOption_A: Rebeca Grynspan: 0.27\nOption_B: Lana Nusseibeh: 0.14\nOption_C: Carolyn Rodrigues Birkett: 0.02\nOption_D: Rafael Grossi: 0.03\nOption_E: Other: 0.08\nOption_F: No Selection in 2026: 0.46\n\nOption_A: 0.27\nOption_B: 0.14\nOption_C: 0.02\nOption_D: 0.03\nOption_E: 0.08\nOption_F: 0.46",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Rebeca Grynspan",
+      "probability": 0.26
+     },
+     {
+      "option_name": "Lana Nusseibeh",
+      "probability": 0.2
+     },
+     {
+      "option_name": "Carolyn Rodrigues Birkett",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Rafael Grossi",
+      "probability": 0.04
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.13
+     },
+     {
+      "option_name": "No Selection in 2026",
+      "probability": 0.33999999999999997
+     }
+    ]
+   },
+   "question_id": 47194,
+   "reasoning": "**(a) Time left:** About 3 weeks. Guterres's term ends on 31 December 2026. The eleventh straw poll is set for 11 December, and Liberia plans Friday polls through December. A formal Council recommendation and a General Assembly appointment could come quickly once one candidate has no P5 veto against her or him.\n\n**(b) Status quo:** Deadlock. After ten straw polls, every candidate is still discouraged by at least one permanent member. If nothing changes, nobody is recommended in 2026, and the question resolves \"No Selection in 2026.\" The US has reportedly ruled out extending Guterres, and an acting appointee is contested, so the fallback routes are narrow too.\n\n**(c) Unexpected-outcome scenario:** The P5 bargain in mid-December, much as in 1981 (resolved 11 December, round 17) and 1996 (Annan, 13 December). Either:\n- the two P5 states opposing Grynspan drop their \"discouraged\" votes, or\n- Nusseibeh, whose P5 resistance has reportedly fallen sharply, becomes the consensus pick, or\n- a dark horse appears late, as P\u00e9rez de Cu\u00e9llar did in 1981, or the Council names an acting Secretary-General to avoid a vacuum.\n\n**Rationale:**\n- **Base rate favours a selection.** All five contested processes since 1981 produced a recommendation before the outgoing term ended, and two of them were resolved in mid-December after long deadlocks. All 15 members say they want a 2026 resolution.\n- **This deadlock looks harder than usual.** Every candidate still faces a P5 veto, and the P5 delayed the eleventh poll. There is also no extension fallback.\n- **No Selection gets about a third.** The status quo deserves weight, but not a majority, given the historical record.\n- **Grynspan is the most likely nominee.** She has a stable 11 encouraged votes but still 2 P5 discourages.\n- **Nusseibeh is close behind.** Her reportedly falling P5 resistance makes her a plausible compromise.\n- **Grossi is unlikely.** He has 8 discouraged votes and rising P5 opposition.\n- **Rodrigues Birkett is a long shot.** She does not appear in the reported polls.\n- **\"Other\" covers the dark horse and an acting Secretary-General.**\n\nOption_A: 0.26\nOption_B: 0.20\nOption_C: 0.03\nOption_D: 0.04\nOption_E: 0.13\nOption_F: 0.34",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Rebeca Grynspan",
+      "probability": 0.27
+     },
+     {
+      "option_name": "Lana Nusseibeh",
+      "probability": 0.23
+     },
+     {
+      "option_name": "Carolyn Rodrigues Birkett",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Rafael Grossi",
+      "probability": 0.04
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.11
+     },
+     {
+      "option_name": "No Selection in 2026",
+      "probability": 0.32999999999999996
+     }
+    ]
+   },
+   "question_id": 47194,
+   "reasoning": "**(a) Time left:** About three weeks. Guterres's term ends on 31 December 2026. The eleventh straw poll is set for Friday 11 December, and Liberia plans weekly Friday polls for the rest of December. A formal Council recommendation and General Assembly appointment could follow within days of a breakthrough.\n\n**(b) Status quo outcome:** If nothing changes, the deadlock continues. Every candidate still faces at least one permanent-member (P5) veto, no recommendation is made, and the question resolves \"No Selection in 2026.\"\n\n**(c) Unexpected-outcome scenario:**\n- **Nusseibeh overtakes Grynspan.** Nusseibeh's P5 resistance has already dropped, and a quiet bargain removes the remaining objections. She gets a \"no veto\" result on 11 or 18 December and is recommended before Christmas.\n- **An acting or caretaker figure.** The Council could appoint an acting Secretary-General, possibly a senior UN official, and the question counts that as a selection. This resolves to \"Other.\"\n- **A late entrant.** A compromise candidate in the 1996 Annan mould wins quickly once the front-runners are blocked. This also resolves to \"Other.\"\n\n**Rationale**\n\n*The case for a 2026 selection:*\n- History strongly favours a selection before the term expires. All five contested processes since 1981 produced a recommendation in time.\n- Two of them were resolved in mid-December after long deadlocks: 1981 on 11 December after 17 rounds, and 1996 on 13 December after the tenth-plus poll.\n- All 15 Council members reportedly prefer a resolution this year.\n- Extending Guterres appears ruled out by Washington, which raises the pressure to agree on someone.\n\n*The case against:*\n- Ten polls have passed without unanimity among the permanent members.\n- Grynspan's support is flat at 11 encouraged with 2 P5 discourages. Flat support with sustained P5 opposition is how real vetoes look.\n- Only three Friday polls remain, so there is little time to resolve it.\n- Contingency planning is visibly underway, which suggests insiders take the risk of a vacancy seriously.\n\n*Weighing it:* I put real weight on the status quo of deadlock. But Decembers in a final year have historically forced deals, so I don't make deadlock the majority outcome.\n\n*Among the candidates:*\n- **Grynspan** has the broadest support but faces hard P5 opposition.\n- **Nusseibeh** has the momentum in P5 resistance, which is what ultimately matters.\n- **Grossi** is fading after his P5 opposition grew.\n- **Rodrigues Birkett** has no reported traction.\n- **\"Other\"** covers an acting appointee or a compromise entrant.\n\nOption_A: 0.27\nOption_B: 0.23\nOption_C: 0.02\nOption_D: 0.04\nOption_E: 0.11\nOption_F: 0.33",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Rebeca Grynspan",
+      "probability": 0.30000000000000004
+     },
+     {
+      "option_name": "Lana Nusseibeh",
+      "probability": 0.25
+     },
+     {
+      "option_name": "Carolyn Rodrigues Birkett",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Rafael Grossi",
+      "probability": 0.04
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.09
+     },
+     {
+      "option_name": "No Selection in 2026",
+      "probability": 0.3
+     }
+    ]
+   },
+   "question_id": 47194,
+   "reasoning": "**(a) Time left:** About 3 weeks. Guterres's term ends on 31 December 2026. The eleventh straw poll is set for 11 December, and Liberia plans polls every Friday in December, so polls are likely on 11, 18 and possibly 24 December.\n\n**(b) Status quo outcome:** Deadlock. No candidate has P5 unanimity, so no recommendation is made in 2026, and the question resolves \"No Selection in 2026.\" There is ambiguity if an acting Secretary-General is named. That would likely count as a selection, probably under \"Other,\" unless the acting person is one of the named candidates.\n\n**(c) Unexpected outcome scenario:** A compromise emerges that is not among the current front-runners. One version is a late-entering dark horse. Another is the Council recommending an acting or interim Secretary-General to avoid a vacuum. Alternatively, one of the two P5 members opposing Grynspan abstains instead of vetoing, and she is recommended in the 18 December poll, as Annan was on 13 December 1996. A further possibility is that Nusseibeh's reduced P5 resistance turns into full P5 support after a Gulf-related diplomatic bargain.\n\n**Rationale:**\n- **Historical base rate favours a selection.** Every contested process since 1981 produced a recommendation before the outgoing term ended. Both late deadlocks (1981 and 1996) broke in mid-December. All 15 Council members reportedly want a resolution this year, and the US has ruled out extending Guterres. That creates real pressure to settle.\n- **The current state favours deadlock.**\n  - Every candidate still faces at least one P5 \"discourage.\"\n  - Grynspan's support is static at 11-4, with 2 P5 opposed.\n  - The P5 asked to delay the eleventh poll, which suggests bargaining rather than imminent consensus.\n  - Fallback options (an acting appointee or an extension) are contested.\n- **Weighing the two.** Given the status quo weighting and the tight timeline, I put \"No Selection\" near 30%.\n- **Grynspan** is the most likely selectee, since she already has 11 votes and only needs abstentions.\n- **Nusseibeh** is close behind because her P5 opposition is falling; she may be the compromise the P5 can accept.\n- **Grossi** has collapsed after the mid-November controversy.\n- **Rodrigues Birkett** is not even among the reported active poll leaders.\n- **Other** covers a dark horse or an acting appointee.\n\nOption_A: 0.30\nOption_B: 0.25\nOption_C: 0.02\nOption_D: 0.04\nOption_E: 0.09\nOption_F: 0.30",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Rebeca Grynspan",
+      "probability": 0.27
+     },
+     {
+      "option_name": "Lana Nusseibeh",
+      "probability": 0.22
+     },
+     {
+      "option_name": "Carolyn Rodrigues Birkett",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Rafael Grossi",
+      "probability": 0.04
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.13
+     },
+     {
+      "option_name": "No Selection in 2026",
+      "probability": 0.31999999999999995
+     }
+    ]
+   },
+   "question_id": 47194,
+   "reasoning": "**(a) Time left:** About 3 weeks. Guterres's term ends 31 December 2026. The 11th straw poll is set for 11 December, and Liberia plans Friday polls through December (11, 18 and possibly 24 December). Any recommendation would then need quick General Assembly action, which 1996 shows can happen within days: recommended 13 December, appointed 17 December.\n\n**(b) Status quo outcome:** No one has a clean poll. Every candidate still faces at least one permanent-member (P5) \"discourage\". If that holds through December, the result is \"No Selection in 2026\", unless some acting arrangement is adopted that counts as a selection.\n\n**(c) Unexpected-outcome scenario:** The deadlock hardens around Grynspan and Nusseibeh. In late December the P5 agree on a compromise figure, either a late entrant or a lower-profile candidate, or the Council names an acting Secretary-General as a stopgap. That would resolve as \"Other.\" A 1981 analogue: P\u00e9rez de Cu\u00e9llar emerged as a compromise only after a long veto standoff.\n\n**Rationale**\n- **History favours a selection.** All five contested processes since 1981 produced a recommendation before the outgoing term ended, including the two longest deadlocks (1981 and 1996, both resolved 11\u201313 December). All 15 Council members say they want a 2026 resolution.\n- **But the timing is very tight.** Ten polls have produced no P5-clean candidate. Washington has reportedly ruled out extending Guterres, which removes the easy fallback. That leaves a substantial \"No Selection\" probability.\n- **Grynspan** has the strongest overall support (11 encouraged, 4 discouraged), and it has been stable. However, she still faces two P5 discourages, and the stability shows no P5 movement toward her.\n- **Nusseibeh** has momentum and noticeably reduced P5 resistance. She is the most plausible candidate to clear the vetoes first.\n- **Grossi** has more discourages than encourages (7 to 8), rising P5 opposition, and fell to fourth place. He is a long shot.\n- **Rodrigues Birkett** does not appear in the recent poll reporting, so she is very unlikely.\n- **\"Other\"** covers a compromise late entrant, a lower-ranked candidate, or an acting appointee.\n\nOption_A: 0.27\nOption_B: 0.22\nOption_C: 0.02\nOption_D: 0.04\nOption_E: 0.13\nOption_F: 0.32",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3_fallback",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Rebeca Grynspan",
+      "probability": 0.29999999999999993
+     },
+     {
+      "option_name": "Lana Nusseibeh",
+      "probability": 0.17
+     },
+     {
+      "option_name": "Carolyn Rodrigues Birkett",
+      "probability": 0.05
+     },
+     {
+      "option_name": "Rafael Grossi",
+      "probability": 0.06
+     },
+     {
+      "option_name": "Other",
+      "probability": 0.17
+     },
+     {
+      "option_name": "No Selection in 2026",
+      "probability": 0.25
+     }
+    ]
+   },
+   "question_id": 47194,
+   "reasoning": "(a) About 3 weeks remain until 31 December 2026. The Council would need to recommend a candidate and the GA appoint one by then. The question probably resolves on the Council's recommendation or the GA appointment, which could come slightly later or earlier.\n\n(b) If nothing changes, the status quo is continued deadlock, so \"No Selection in 2026\". But every contested process since 1981 has ended in a recommendation before the term expired. The 1996 process also ran to 10+ straw polls and ended with a recommendation on 13 December. The US ambassador says all 15 members want a resolution this year.\n\n(c) An unexpected outcome would be a dark horse such as Carolyn Rodrigues Birkett or someone newly entered. Alternatively, Grossi could recover after a P5 deal. A related possibility is that Grynspan's P5 opposition (reportedly the US and possibly Russia or China) collapses after a bargain. Nusseibeh is also plausible, since her P5 resistance has reportedly fallen.\n\nAssessment: Grynspan leads with 11 encouraged votes, but two P5 members discouraged her. Nusseibeh has 8 encouraged, 5 discouraged and reduced P5 resistance. Color-coded ballots in the next polls would tell us more. The 1996 and 1981 cases show deadlocks can break in December under deadline pressure, and that a compromise candidate may emerge. The tight timeline and the lack of any fallback (the US reportedly rules out extending Guterres) both push toward a decision, though the Council might also settle on a stopgap. An acting SG qualifies under the question, so some forms of fallback would resolve as \"Other\" or as a named person.\n\nProbabilities: No Selection around 0.25, since the deadlock is real and only 3 weeks remain. Grynspan is the front-runner at about 0.30. Nusseibeh is about 0.17. Grossi is about 0.06 given his decline. Birkett is about 0.05, since she's listed but has little reported support. Other, including an acting SG or a late entrant, is about 0.17.\n\nRebeca Grynspan: 0.30\nLana Nusseibeh: 0.17\nCarolyn Rodrigues Birkett: 0.05\nRafael Grossi: 0.06\nOther: 0.17\nNo Selection in 2026: 0.25",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: UN Secretary-General selection (as of 10 Dec 2026)**\n\n**Current state**\n- **Polling so far:** The Security Council has held ten informal straw polls. The tenth was on Monday 30 November, according to results leaked to the press. I found no official results, and the Council does not publish them.\n- **Tenth poll results:** Rebeca Grynspan (Costa Rica) led with 11 encouraged and 4 discouraged votes, but she did not yet have the backing of all five permanent members. Her permanent-member count was 3 encouraged and 2 discouraged (Grynspan's own permanent-member count was 3 positive and 2 negative.). Rafael Grossi (Argentina) had 7 encouraged and 8 discouraged, and fell to fourth place after a controversy over a mid-November appointment. Lana Nusseibeh (UAE) is reported with 8 encouraged, 5 discouraged and 2 no-opinion votes, and significantly reduced resistance among the Security Council's permanent members. Maria Fernanda Espinosa and Ivonne A-Baki trail, with heavy opposition (Espinosa received 3 positive, 11 negative and 1 no-opinion ballot.).\n- **Trend:** Grynspan's support has been fairly stable. In the eighth poll, she received 11 \"encouraged\" and four \"discouraged\" votes, and the tenth poll gave her the same 11 encouraged. Grossi's permanent-member opposition rose over time. Sources disagree on Nusseibeh's position: one describes her as a leading candidate, while another frames her as gaining ground.\n- **Deadlock:** As of 9 December, ten Security Council votes had not produced consensus. A senior adviser called it a \"constitutional moment.\"\n- **Incumbent:** Guterres's second term ends on 31 December 2026. UN officials are developing contingency plans for a possible vacancy.\n\n**Scheduled before the question closes**\n- Guterres's term ends 31 December 2026, which is the main deadline.\n- Straw poll dates after 30 November: I found no confirmed date for an eleventh poll. The earlier polls came roughly every one to two weeks (the ninth on 20 November, the tenth on 30 November).\n- Formal Council vote and General Assembly appointment: I found no scheduled date for either.\n- The Council's presidency rotates monthly, and December's holder was not identified in my results.\n\n**Base rates**\n- Straw polls were introduced in 1981 and became the standard method for selecting a secretary-general in future open selections.\n- The tenth poll ties the record. The tenth straw poll would equal the total conducted during the 1996 selection process, which is the last, and only, time the Council took 10 straw polls. In 1996 the sitting Secretary-General was denied a second term, which is a different situation from this one.\n- Other selections were quicker. The 2016 process held six straw polls between July and October. The 2006 process held four, and after the final straw poll, all of the other candidates withdrew. The 1981 deadlock was resolved on 11 December 1981, after a stalemate in which China continued to veto Waldheim.\n- Several sources note that every candidate is still opposed by at least one P5 member. One says currently every candidate is still reportedly opposed by at least one of those \"P5\".\n\n**If nothing changes**\n- No 2026 recommendation is made. The question would then resolve as \"No Selection in 2026.\"\n- Guterres's term would expire without a successor, and the UN would be in a leadership vacuum. Contingency planning is underway, but I did not find who would act or on what basis.\n- The question says an acting Secretary-General qualifies. It is unclear whether a caretaker or acting appointee would count as \"the person selected\" or instead trigger the No Selection outcome. Resolution depends on how the question treats that case.\n\n**What I could not find**\n- Official straw poll results (they are not published).\n- Whether an eleventh straw poll is scheduled.\n- A date for a formal Council vote or General Assembly action.\n- Details of any acting-Secretary-General arrangement.\n- The Council president for December 2026.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Corrections to the first rundown**\n- The eleventh straw poll is scheduled. It was expected on 4 December, but P5 members asked for it to move to Friday 11 December, per the P5 meeting on the results of the tenth straw poll, held on 30 November. Liberia announced its intention to hold straw polls each Friday in December.\n- The rundown's \"no selection\" framing needs one more check: the UN Charter has no official protocol or automatic line of succession.\n\n**Base rate (counts and years)**\n- 1981: the deadlock ran to a 17th round on 11 December 1981. Note that an Arab News piece wrongly names Annan for that date.\n- 1991: six rounds of straw polling over a six-week period.\n- 1996: the 1996 process involved ten straw polls, and Annan was recommended on 13 December.\n- 2006: four straw polls, with a recommendation on 9 October. 2016: six straw polls, with a recommendation on 6 October.\n- So all five contested processes since 1981 produced a recommendation before the outgoing term ended. A secretary-general has never ended their term without a replacement.\n\n**Strongest evidence against a 2026 selection**\n- Permanent-member resistance persists. Grynspan's latest reported tally was 11 votes of encouragement but faced opposition from two veto-wielding powers.\n- The 1996 precedent cuts both ways. The veto against Annan was sustained until, after seven rounds of straw polls, Annan had the support of all fourteen other members.\n- Fallback options are contested. An acting appointee the US has signalled it would resist is one of the thin options, and extending Guterres has reportedly been ruled out by Washington.\n- The US ambassador said all 15 council members prefer a resolution this year, which is evidence for a 2026 outcome.\n\n**Already decided?**\nNot on available evidence. There is no formal Council vote or General Assembly action. The acting-SG clause is the live ambiguity: the Council could recommend an acting secretary-general to avoid a power vacuum, which the question might count as a selection.\n\n**Primary source**\nStraw poll results are not published, so the resolving source will be a formal Council recommendation and GA appointment. I did not reach a UN.org page. My latest first-hand-type sources are Security Council Report (7 December) and press reports from 9 December.\n\n**What I could not find**\n- Official UN pages or Council press releases.\n- Whether the 11 December poll took place or its results.\n- Any formal vote or GA date.\n- Details of an acting-SG arrangement beyond general options.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-10T18:10:19.626506+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Who will be the next UN Secretary-General?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46940"
+}
