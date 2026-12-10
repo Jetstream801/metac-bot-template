@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-10T12:04:12.137691+00:00",
+ "close_time": "2026-12-10T15:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.259875,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001092,
+   "in": 3422,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.010388,
+   "in": 1844,
+   "out": 670,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.024204,
+   "in": 5372,
+   "out": 1346,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003418,
+   "in": 27568,
+   "out": 1323,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024561,
+   "in": 32747,
+   "out": 2572,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023741,
+   "in": 24680,
+   "out": 2547,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.17164,
+   "in": 13430,
+   "out": 5896,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000831,
+   "in": 2223,
+   "out": 1217,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-10T15:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-10T12:05:19.227186+00:00",
+ "num_forecasters": 100,
+ "open_time": "2026-12-10T12:00:00+00:00",
+ "post_id": 46938,
+ "prediction": 0.5998481570587725,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47192,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.78,
+   "question_id": 47192,
+   "reasoning": "(a) About 3 weeks (Dec 10 to Dec 31, 2026). The outcome could be known as early as Dec 11\u201315.\n\n(b) The status quo is that the package is a proposal still under negotiation and not adopted. If nothing changed, it would stay unadopted and the question would resolve No. The status quo is also that EU sanctions packages eventually pass. There is a clear institutional push to finish before the holidays, with the Foreign Affairs Council set for Dec 14 and a Commission goal of adoption before year-end.\n\n(c) No scenario: Bulgaria or Slovakia holds out on the sports and visa provisions, or on the 36-month timeline. Denmark and others also stay at odds over visa limits. Coreper fails again on Dec 11 and the Dec 14 Foreign Affairs Council passes with no agreement. The holiday break then pushes talks into January 2027, perhaps after Hungary or Slovakia extract concessions elsewhere.\n\n(d) Yes scenario: Coreper agrees on Dec 11 after the sports measures are softened or dropped and the visa language is compromised. The Council then adopts the package at the Dec 14 Foreign Affairs Council or by written procedure by Dec 15\u201320. This is the usual pattern, since packages typically pass after a slip of days to weeks with softened measures.\n\nAssessment: The disputes are narrow and about secondary items (sports and visas), which can be dropped easily. The Irish Presidency is optimistic, and there is a roughly 3-week window, including written procedure options. Past packages have slipped but generally passed within weeks. The 20th package slipped past its Feb 23 target, though it was probably adopted later. Three weeks is a reasonable buffer, but the Dec 9 failure and Slovakia's veto threat add risk. Also, the proposal-to-adoption lag here, about 3\u20135 weeks, is tight against the usual pace, though the holiday deadline gives urgency.\n\nI estimate about 78%.\n\nProbability: 78%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.7,
+   "question_id": 47192,
+   "reasoning": "(a) About 3 weeks remain (Dec 10 to Dec 31, 2026). The key near-term checkpoints are the Coreper meeting on Dec 11 and the Foreign Affairs Council on Dec 14.\n\n(b) The status quo is that the package is a proposal and has not been adopted. If nothing changes, it is not adopted and the question resolves No. But the status quo here is an active process with a strong push toward adoption before the holiday break. The Irish Presidency is aiming for agreement and has circulated revised texts it calls balanced.\n\n(c) No scenario: Bulgaria or Slovakia holds out over the sports and visa measures, or over the 36-month duration. Denmark and others disagree on the visa ban. Coreper misses the Dec 11 target and the Dec 14 FAC passes without adoption. Negotiators then fail to close the gap before the holidays, as happened with the 20th package, which slipped about two months. The package then rolls into January 2027 or later.\n\n(d) Yes scenario: Coreper agrees on Dec 11 after the sports measures are softened or dropped, the visa language is compromised, and the duration is adjusted. The Council adopts the package on Dec 14 or by written procedure shortly after, before the Christmas break. The package was proposed Nov 23 and the Presidency is clearly working to a year-end deadline. Adoption would take about 3 to 5 weeks, which matches the usual pace.\n\nThe objections are on peripheral items (sports and visas), and these are easy to drop or soften. That favors a deal. A written procedure can also be used up to Dec 31, which leaves some slack beyond Dec 14. Against that, Coreper already missed once, Slovakia could veto, and the 20th package showed deadlocks can last months. Presidencies strongly want to finish before the end of their term, and the Irish Presidency's term runs to Dec 31, 2026. EU sanctions packages usually do get adopted in the end, though often late. The window of about three weeks leaves limited room for slippage.\n\nI estimate about 70%.\n\nProbability: 70%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.7,
+   "question_id": 47192,
+   "reasoning": "(a) About 3 weeks remain until Jan 1, 2027. Coreper meets Dec 11 and the Foreign Affairs Council on Dec 14, so the first answer may come within days.\n\n(b) The status quo is that the package is a Commission proposal, not yet adopted. If nothing changes, the question resolves No. The status quo is also an ongoing negotiation that has been moving toward agreement, with the Presidency pushing for a deal.\n\n(c) No scenario: Bulgaria (athletes, 36-month duration), Slovakia (a veto threat over sports), or Denmark (visa demands) holds out past the Dec 14 FAC. Holiday recess then pushes the talks into January or later, as happened with the 20th package, which slipped about two months. Alternatively, Hungary or Slovakia attaches new demands to the package.\n\n(d) Yes scenario: Coreper agrees on Dec 11 or in the following week after the contested sports and visa language is softened or dropped, and the Council adopts the package at the Dec 14 FAC or by written procedure before Dec 31. The Commission and Presidency want it done before year-end, and the contested items are peripheral to the core package of banks, vessels and the fuel ban. Those items can be dropped without losing the core, which makes a deal easy to reach.\n\nWeighing the two: the package was proposed on Nov 23 and adoption by Dec 14 would be fast, but the objections are narrow and the sports and visa pieces are easily traded away. The ~5 weeks a typical package takes would still end before Jan 1. The risk is that a single member state, Slovakia or Bulgaria, holds out, as happened with the 20th package. A written procedure remains available through Dec 31, and the pre-Christmas deadline tends to concentrate minds. The December 9 failure is a mild negative, and the 20th package showed that deadlock can last months. Overall I put the chance of adoption before Jan 1 at roughly 70%.\n\nProbability: 70%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.62,
+   "question_id": 47192,
+   "reasoning": "**(a) Time left:** About 3 weeks. The deadline is January 1, 2027, and today is December 10, 2026. The key milestones are the Coreper meeting on December 11 and the Foreign Affairs Council on December 14. A written procedure could also be used any time before the holidays.\n\n**(b) Status quo outcome:** The package is still only a proposal. Coreper failed to agree on December 9. If nothing changes, nothing is adopted by January 1 and the question resolves No. Still, the process is actively converging, and the Presidency says the texts are \"balanced and settled.\"\n\n**(c) No scenario:** Slovakia keeps its veto threat over the sports measures. Bulgaria also holds out on both the athlete restrictions and the 36-month duration, and Denmark won't accept a watered-down visa clause. Coreper misses December 11, the December 14 Council passes without adoption, and the holiday break pushes the file to the Lithuanian Presidency in January. This would repeat the 20th package, which was due February 23 and adopted April 23.\n\n**(d) Yes scenario:** The athlete restrictions are dropped or softened to satisfy Bulgaria and Slovakia. Denmark accepts a compromise on visas. Coreper agrees on December 11 or the following week, and the Council adopts the package on December 14\u201315 or by written procedure before Christmas. A fallback is to adopt it just before or around the mid-December European Council summit.\n\n**Rationale:**\n- **Status quo pulls toward No.** The package has not been adopted, one Coreper target has already slipped, and unanimity is a binding constraint. The 20th package showed that deadlocks can last for months.\n- **The disputes are the easily traded kind.** The open issues are sports and visa measures, which are peripheral and can be dropped. They are not core economic measures. Past packages have usually passed once contested items were cut.\n- **The Presidency has a hard incentive.** The Irish Presidency ends December 31, so it wants to close the file before handing over.\n- **The timing fits past packages.** Adoption by late December would mean roughly 5 weeks from proposal, in line with the 18th and 19th packages.\n- **Slovakia's threats have tended to end in concessions,** not indefinite blocks.\n\nWeighing these, I put adoption by year-end somewhat above even odds. The main risk is spillover past the holiday break.\n\nProbability: 62%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.6,
+   "question_id": 47192,
+   "reasoning": "**(a) Time left:** About three weeks, from December 10, 2026 to January 1, 2027. The outcome will likely be clear within days, at the December 11 Coreper meeting and the December 14 Foreign Affairs Council. If those slip, there is still room until roughly December 23, through a later meeting or a written procedure.\n\n**(b) Status quo:** The package is still a proposal. Coreper failed to agree on December 9. If nothing changes, it is not adopted before January 1, and the question resolves No.\n\n**(c) No scenario:** Bulgaria keeps objecting to the athlete restrictions and the 36-month duration. Slovakia threatens a veto while the sports measures stay in. Denmark and others keep arguing over the visa language. Coreper misses December 11, December 14 passes without adoption, and the holiday break pushes the package into 2027. The 20th package followed this pattern: it was due in February 2026, but disputes and the view that \"more substantive beats faster\" delayed it to April.\n\n**(d) Yes scenario:** The Irish Presidency's revised texts are accepted on December 11, possibly with the sports measures softened or dropped and the visa wording compromised. Formal adoption follows at the December 14 Foreign Affairs Council or by written procedure before Christmas, and the Council issues a press release.\n\n**Rationale:**\n- **Base rates favour Yes, with friction.** December packages have historically been pushed through before the holidays:\n  - The 12th package was proposed in mid-November 2023 and adopted on December 18.\n  - The 15th was proposed in late November 2024 and adopted on December 16, after a last-minute Baltic dispute.\n- **The remaining issues look removable.** The open disputes concern side measures (sports, visas, duration), not the core banking and shadow-fleet listings. That is the kind of objection typically resolved by dropping or softening items.\n- **The Presidency signals the texts are nearly settled.** It calls them \"balanced and settled,\" which suggests the end-game.\n- **The status quo and the 2026 record argue against.** The package is not adopted today. Unanimity gives Slovakia leverage. The 20th package showed a two-month slip is plausible. The window is short, and once mid-December passes, momentum fades into the holidays.\n\nWeighing a strong year-end adoption tradition against an active veto threat and a short window, I land a little above even.\n\nProbability: 60%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.5,
+   "question_id": 47192,
+   "reasoning": "**(a) Time left:** About 3 weeks. Today is Dec 10, 2026, and the question closes Jan 1, 2027. The Christmas break effectively shortens the working window to about 2 weeks.\n\n**(b) Status quo:** No. The package is still only a Commission proposal. Coreper failed to agree on Dec 9, and nothing has been adopted yet.\n\n**(c) No scenario:** The Dec 11 Coreper meeting fails again. Bulgaria holds out on the sports measures and the 36-month duration, Slovakia threatens a veto, and Denmark keeps pushing for stronger visa limits. The Dec 14 Foreign Affairs Council passes without adoption, and the holiday break pushes the package into January 2027. This would mirror the 20th package, which slipped about two months from its Feb 23 target to Apr 23.\n\n**(d) Yes scenario:** The Presidency's revised texts, possibly with the sports measures softened or dropped, win agreement at Coreper on Dec 11 or in the following week. The Council then adopts the package on Dec 14\u201315 or by written procedure before Christmas. That fits the usual pattern of contested items being cut to get unanimity before a symbolic deadline, with the year-end European Council adding pressure.\n\n**Rationale:**\n- **Typical timing:** Proposal-to-adoption lags for recent packages have usually been 4\u20138 weeks. I recall about 5.5 weeks for the 18th and about 5 weeks for the 19th, though neither figure is verified. A Jan 1 deadline gives about 5.5 weeks, which sits at the fast-to-median end of that range.\n- **Signs of progress:** The disputes are on peripheral items (sports and visas), which can easily be dropped. The Presidency calls the texts \"balanced and settled\", which points to being close to a deal.\n- **Signs of risk:** Coreper has already missed one target this cycle. Slovakia's veto threat and Bulgaria's objection to the duration show more than one holdout. The 2026 record includes a two-month slip on the 20th package. The holiday break raises the cost of any further delay.\n\nWeighing the status quo against the visible momentum toward a deal, I put this at roughly a coin flip.\n\nProbability: 50%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.5,
+   "question_id": 47192,
+   "reasoning": "(a) **Time left:** About three weeks, until January 1, 2027. The key dates are the Coreper meeting on December 11, the Foreign Affairs Council on December 14, and any written procedure before the holiday break.\n\n(b) **Status quo:** The package is still a proposal. Coreper failed to agree on December 9. If nothing changes, it is not adopted by January 1, and the question resolves No.\n\n(c) **No scenario:** The December 11 Coreper fails again. Bulgaria holds out on the athlete restrictions and the 36-month duration. Slovakia threatens a veto over the sports measures, or extracts unrelated concessions, as Fico did with the 18th package. Denmark resists a watered-down visa provision. The December 14 Foreign Affairs Council passes without agreement. The holiday break and the European Council summit absorb attention, and adoption slips into January or February 2027, much as the 20th package slipped by two months.\n\n(d) **Yes scenario:** The Irish Presidency's revised texts, which it calls \"balanced and settled,\" get through Coreper on December 11 or in a follow-up meeting. The sports measures are softened or dropped and the visa language is compromised. The Council adopts at the December 14 Foreign Affairs Council or by written procedure before Christmas. The Presidency has a strong incentive to finish, because its term ends December 31.\n\n**Rationale:**\n- **Against Yes:**\n  - The status quo favours No, and unanimity is a hard constraint.\n  - The recent record is mixed. In 2025, packages took about five weeks from proposal to adoption (18th and 19th), though I could not verify those dates. The 20th package in 2026 slipped about two months.\n  - This window is only about five and a half weeks from proposal, and it runs into the holidays.\n- **For Yes:**\n  - The open issues (sports and visas) are peripheral and easy to drop, which is how past deadlocks were usually resolved.\n  - The Presidency is pushing hard to close before its term ends, and the texts are already in a revised form.\n  - Written procedure allows adoption without a scheduled meeting.\n  - No Hungarian blockade is reported this round.\n- **Main risk:** Slovakia's possible veto.\n\nWeighing these, I put the outcome at roughly even odds.\n\nProbability: 50%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.57,
+   "question_id": 47192,
+   "reasoning": "**(a) Time left:** About three weeks. The window closes January 1, 2027, and the holiday break shortens the working time further. The key milestones are Coreper on December 11 and the Foreign Affairs Council on December 14. A written procedure could be used at any point before December 31.\n\n**(b) Status quo:** The package is not adopted. It is still a proposal, and Coreper failed to agree on December 9. If nothing changes, the question resolves No.\n\n**(c) No scenario:** The Coreper meeting on December 11 also fails. Bulgaria and Slovakia hold firm against the athlete restrictions and the 36-month duration, and Denmark resists diluting the visa measures. The December 14 Foreign Affairs Council passes without adoption. The European Council summit and the holidays absorb the remaining time, and the package slips into early 2027. That would echo the 20th package, which slipped about two months, or an adoption timed to the February 24 anniversary.\n\n**(d) Yes scenario:** The Irish Presidency's revised texts go through on December 11 or the following week. The likely trade is softening or dropping the sports measures in exchange for keeping the visa language, possibly with a shorter timeline. The Council then adopts the package at the December 14 Foreign Affairs Council, or by written procedure before Christmas.\n\n**Rationale:**\n- **Status quo weighs against Yes.** Adoption requires unanimity, one Coreper target has already been missed, and the 20th package shows deadlocks can last months. Only about three working weeks remain.\n- **The disputes look tradable.** The open issues are peripheral items (sports, visas, duration), not the core banking, shadow-fleet and oil measures. Such items are routinely dropped to secure unanimity.\n- **The Presidency signals readiness.** It calls the texts \"balanced and settled,\" which suggests a deal is close.\n- **There is a direct precedent.** The 15th package was proposed in late November 2024 and adopted December 16, 2024, despite last-minute holdouts.\n- **Institutional pressure helps.** Presidencies push hard to close files before the year ends.\n- **The pace is not unusual.** Adoption by December 31 would be about five weeks after the proposal, which is a normal proposal-to-adoption lag.\n- **Slovakia's veto threat is a risk, but bounded.** It is tied to the sports measures, which can be removed.\n\nBalancing these, I put the chance of adoption before January 1 slightly above even.\n\nProbability: 57%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: EU 22nd Russia sanctions package (question closes Jan 1, 2027; today is Dec 10, 2026)**\n\n**Current state**\n- The Commission presented the package on November 23, 2026. It is a proposal, not yet law. Sanctions require unanimity to become law.\n- Main contents, per the Commission proposal as reported: more than 60 Russian banks and financial institutions added to the EU transaction-ban list; more than 70 vessels linked to Russia's shadow fleet; a fuel-oil and vacuum gas oil import ban; and sports and visa measures. The sports measures would limit Russian athletes and bar Russians who fought in Ukraine from short-stay visas.\n- Negotiations: the Coreper (ambassadors) meeting on December 9 failed to agree. The unresolved issues were Bulgaria's objection to restrictions on Russian athletes and Denmark's push for stronger visa limits. Slovakia may exercise its veto if the sports sanctions remain in the document. The next meeting of EU ambassadors on approving the sanctions has been postponed until Friday.\n- Bulgaria also objects to the 36-month timeline in the package. The Irish Presidency considers the revised texts balanced and is aiming for agreement at the next Coreper meeting on Friday, 11 December.\n- Reporting is conflicting on the scope of changes. One report says the Commission is reportedly considering dropping proposals that have previously faced opposition from member states, including a ban on maritime services. Another says the visa ban is meeting resistance from a number of European states.\n\n**Scheduled before the close**\n- Coreper agreement target: Friday, Dec 11, 2026 (not yet confirmed as achieved).\n- Foreign Affairs Council formal adoption: December 14. Some reports say final adoption and publication could slip to Dec 14\u201315.\n- The Commission's stated goal is adoption before the end of December.\n- No other Council meeting date before Jan 1 was found in my searches. If Dec 14 slips, the next realistic formal step would be a later December Council meeting or a written procedure; I did not verify the December calendar.\n\n**Base rates (partly from memory, not verified by search)**\n- The 21st package was adopted by the Council on July 23, 2026. I did not find its proposal date, so I cannot give its proposal-to-adoption lag.\n- From memory, the 18th package was proposed June 10, 2025 and adopted July 18, 2025 (about 5.5 weeks), and the 19th was proposed Sept 19 and adopted Oct 23, 2025 (about 5 weeks). Please verify these.\n- The 20th package was due for adoption Feb 23, 2026, but the Coreper failed to reach agreement on February 20. I did not confirm when it was finally adopted.\n- Here, Dec 14 is about three weeks after proposal, which is faster than most recent packages. Adoption by Jan 1 would require about five weeks, which matches the typical pace.\n- Packages have usually passed after slips from the initial target, typically through dropped or softened measures.\n\n**Resolution if nothing changes**\n- Adoption at the Dec 14 Foreign Affairs Council (or shortly after, by Dec 31) would resolve Yes. The Council's press release or the Official Journal publication would be the usual confirmation.\n- If the deadlock persists past mid-December, the question hinges on whether Bulgaria and Slovakia accept the sports changes and Denmark accepts the visa compromise before the holiday break. Otherwise the package slips into 2027 and resolves No.\n- Unresolved as of my last search: whether the Dec 11 Coreper meeting reached agreement. I did not find reporting on its outcome.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (2026, confirmed by search)**\n- Two full packages have been adopted this year: the 20th on April 23, 2026, and the 21st on July 23, 2026. The Council's 20th-package release is dated 23/04/2026, and the 21st is 23 July 2026.\n- The 20th slipped about two months. It was due on 23 February, and Coreper failed to agree on February 20. Diplomats said some member states think it is better to have a more substantive package than a faster one.\n- I could not confirm the 21st's proposal date, so I cannot compute a proposal-to-adoption lag for it or check the first rundown's 2025 figures.\n\n**Primary source**\n- I did not find a Council press release for the 22nd package, and I did not retrieve the Commission's November 23 statement. My only first-hand text is a Coreper report from December 9\u201310. Agence Europe reports that Coreper did not reach an agreement, with revised texts. The Irish Presidency considers the texts to be balanced and settled and hopes an agreement will be reached at the Coreper meeting scheduled for Friday 11 December.\n- I found no report of the December 11 outcome.\n\n**Evidence against the Yes outcome**\n- Coreper has already missed one target this cycle. Its December 9 meeting ended without agreement, and the sports and visa issues remain open. Bulgaria's objection covers both the athlete restrictions and the 36-month duration.\n- The sports measures are contested: the proposal would prohibit professional athletes representing Russia from taking part in sporting events in the EU.\n- The 20th-package precedent shows that deadlocks can run for months, not days.\n- Unanimity is the binding constraint. Renewal fights in 2026 have also needed last-minute extensions. In September, EU ambassadors in Coreper agreed to postpone the expiry of the measures by seven days.\n\n**Possibly already decided?**\n- Not the 22nd package itself. A Lexology note says on 12 October 2026, the Council ... adopted its 22nd package of Russian sanctions. That is a listings-only decision. The Council's own October 12 release describes it as the single largest set of listings and does not use the \"22nd\" label. This labelling conflict could mislead a resolver, but it falls before the window and does not satisfy the criteria, which point to the November 23 proposal.\n\n**Could not find**\n- The December 11 Coreper result, the Council's December meeting calendar, the 2025 package lags, and the 21st package's proposal date.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-10T12:04:41.443633+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the EU formally adopt a 22nd package of sanctions against Russia before January 1, 2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46938"
+}
