@@ -1,0 +1,353 @@
+{
+ "accessed_at": "2026-12-11T21:13:54.460836+00:00",
+ "close_time": "2026-12-12T00:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.224373,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000904,
+   "in": 3486,
+   "out": 1111,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.008842,
+   "in": 2001,
+   "out": 484,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.021408,
+   "in": 5984,
+   "out": 944,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.005741,
+   "in": 29026,
+   "out": 5677,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024813,
+   "in": 35400,
+   "out": 2545,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024085,
+   "in": 26402,
+   "out": 2890,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.13788,
+   "in": 14960,
+   "out": 3902,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.0007,
+   "in": 2328,
+   "out": 934,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-12T00:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-11T21:14:56.125644+00:00",
+ "num_forecasters": 321,
+ "open_time": "2026-12-11T21:00:00+00:00",
+ "post_id": 46944,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Science data resumed",
+    "probability": 0.09999999999999999
+   },
+   {
+    "option_name": "Usable engineering data restored",
+    "probability": 0.8371428571428572
+   },
+   {
+    "option_name": "No usable engineering or science data",
+    "probability": 0.06285714285714286
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47198,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Science data resumed",
+      "probability": 0.08
+     },
+     {
+      "option_name": "Usable engineering data restored",
+      "probability": 0.88
+     },
+     {
+      "option_name": "No usable engineering or science data",
+      "probability": 0.04
+     }
+    ]
+   },
+   "question_id": 47198,
+   "reasoning": "(a) The outcome is known on Dec 23, 2026, with public information counted through Dec 27. That is about 12 days away, plus 4 days for reporting.\n\n(b) The status quo is \"Usable engineering data restored\". Engineering data came back on Dec 8, and NASA is deliberately keeping the probe in a mode that returns no science data while it investigates.\n\n(c) Unexpected outcomes:\n- **Science resumes quickly.** The cause may already be understood from the 1981 records. Engineers could then command the science mode back on and announce it by Dec 27. After the 2023 anomaly, science took about 2 months to return after engineering data came back. Here the team plans a memory readout first, with roughly 2-day round trips for commands, and has said the diagnosis may take weeks. A science return by Dec 23 is possible but unlikely, around 8%.\n- **The link lapses.** The fault recurs, or only the carrier is detected on Dec 23. The probe is old and had an outage in October, but the fix was applied only recently. I put this at about 5%.\n\nEngineering data being reported as restored also counts under option B, so the status quo is quite robust.\n\nOption_A: 0.08\nOption_B: 0.88\nOption_C: 0.04",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Science data resumed",
+      "probability": 0.1
+     },
+     {
+      "option_name": "Usable engineering data restored",
+      "probability": 0.86
+     },
+     {
+      "option_name": "No usable engineering or science data",
+      "probability": 0.04
+     }
+    ]
+   },
+   "question_id": 47198,
+   "reasoning": "(a) About 12 days remain until Dec 23, with the public record counting through Dec 27, so roughly 16 days until the outcome is known.\n\n(b) The status quo is \"Usable engineering data restored.\" Engineering data resumed on Dec 8, and NASA says science will stay off until the team confirms the spacecraft is healthy. A memory readout comes first, with a round-trip lag of about 2 days. In 2023\u201324, science came back roughly 2 months after engineering did, not within weeks. Science returning by Dec 23 would be unusually fast.\n\n(c) Unexpected outcomes could go two ways:\n- **Science resumes early.** The memory readout shows nothing wrong, and NASA quickly turns the science instruments back on, such as the magnetometer, and announces it by Dec 27. The fault this time looks like state vectors and a reset, which is simpler than the 2023 memory corruption. That makes a faster return plausible, though NASA is usually cautious and its blog posts are infrequent.\n- **Engineering link lost again.** The spacecraft faults again, or the signal is lost, leaving only a carrier. That would give \"No usable data.\"\n\nThe status quo gets the most weight, with moderate residual weight on the other two. I put science resuming at about 10%, since the team could move fast and the report window runs to Dec 27. The odds of another loss of engineering data are about 4%.\n\nOption_A: 0.1\nOption_B: 0.86\nOption_C: 0.04",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Science data resumed",
+      "probability": 0.07
+     },
+     {
+      "option_name": "Usable engineering data restored",
+      "probability": 0.87
+     },
+     {
+      "option_name": "No usable engineering or science data",
+      "probability": 0.06
+     }
+    ]
+   },
+   "question_id": 47198,
+   "reasoning": "(a) About 12 days remain until December 23, 2026. The resolution record is assessed through December 27, so about 16 days until the outcome is fully known.\n\n(b) The status quo is \"Usable engineering data restored.\" Engineering data came back on December 8, and NASA's December 10 blog says science data is deliberately off while the team confirms the spacecraft is healthy.\n\n(c) Unexpected outcomes could go either way:\n- **Science resumed:** The cause appears to be already identified (misconfigured state vectors, as in 1981). NASA could therefore turn the science instruments back on quickly, perhaps after the memory readout. This would take a round-trip of about two days per command cycle plus verification. The 2023-24 precedent put science about two months after engineering returned, so a return within 2 weeks is unlikely. Probability is about 7%.\n- **No usable data:** The engineering link could lapse again, or the fault could recur, leaving only a carrier signal. A recurrence within 12 days is possible, since the root cause is unknown. Voyager 1 also had a brief self-recovering dropout in October. Probability is about 6%.\n\nOther considerations:\n- A ground-side reporting ambiguity is possible. The resolution says \"data restored\" counts as engineering, so the status quo is well supported.\n- A deliberate NASA pause on engineering downlink, such as a switch to another mode for the memory readout, would still produce data, since the readout itself is engineering data.\n\nOption_A: 0.07\nOption_B: 0.87\nOption_C: 0.06\n\nOption_A: 0.07\nOption_B: 0.87\nOption_C: 0.06",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Science data resumed",
+      "probability": 0.12
+     },
+     {
+      "option_name": "Usable engineering data restored",
+      "probability": 0.81
+     },
+     {
+      "option_name": "No usable engineering or science data",
+      "probability": 0.07
+     }
+    ]
+   },
+   "question_id": 47198,
+   "reasoning": "**(a) Time left:** The status date is December 23, 2026, 12 days from today. The public record closes December 27, so the outcome should be known within about 16 days.\n\n**(b) Status quo outcome:** NASA's December 10 update says Voyager 1 resumed sending engineering data on December 8 after a reset of the flight data subsystem and corrected state vectors. Science data is deliberately being withheld while the team confirms the probe is healthy. If nothing changes, the question resolves \"Usable engineering data restored.\"\n\n**(c) Unexpected scenarios:**\n- **Science resumes quickly.** The 1981 records may point directly to the cause, the state-vector misconfiguration. If so, the memory readout could come back clean within one or two round trips (about two days each). NASA might then command the magnetometer or plasma wave data back on before Dec. 23, perhaps announced in a holiday blog post.\n  - Against this, the 2023 episode took about two months from engineering return to science return.\n  - NASA has said the diagnosis \"may take weeks or longer.\"\n  - Holiday staffing and limited Deep Space Network time also slow things down.\n- **The link fails again.** The underlying cause of the changed settings is unknown, so the same fault could recur. The probe could go back to carrier-only, or lose signal entirely, before Dec. 23. Power is declining and the hardware is aged, which adds tail risk. The October 2026 outage shows short disruptions do happen.\n\n**Rationale:** I put heavy weight on the status quo, which is already met by published reports. NASA has given no schedule for science return, and precedent points to weeks to months. I assign moderate probability to a quick science restoration and a smaller probability to a relapse.\n\nOption_A: 0.12\nOption_B: 0.81\nOption_C: 0.07",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Science data resumed",
+      "probability": 0.11
+     },
+     {
+      "option_name": "Usable engineering data restored",
+      "probability": 0.8200000000000001
+     },
+     {
+      "option_name": "No usable engineering or science data",
+      "probability": 0.07
+     }
+    ]
+   },
+   "question_id": 47198,
+   "reasoning": "(a) **Time left:** The question covers status on December 23, 2026, which is 12 days from today (Dec 11). Public information counts through December 27, so the answer should be known within about 16 days.\n\n(b) **Status quo outcome:** \"Usable engineering data restored.\" NASA's Dec. 10 blog confirms engineering data resumed on Dec. 8. It also says Voyager 1 is deliberately being held in a mode that returns no science data until the team confirms the spacecraft is healthy.\n\n(c) **Unexpected-outcome scenarios:**\n- **Science resumes early.** The fix (an FDS reset plus correcting state vectors, as in 1981) may turn out to be a complete diagnosis. If the memory readout comes back clean within a few days, NASA could command the magnetometer and plasma wave data back on before Dec. 23. Given the two-day round trip, this would mean a readout around Dec. 13\u201315, a quick review, and a science-mode command around Dec. 18\u201320.\n- **Data lost again.** The cause of the corrupted state vectors is unknown, so the same fault could recur. A recurrence, or a separate fault such as a power or thruster problem in this aging spacecraft, would drop Voyager 1 back to carrier-only before Dec. 23. That would resolve \"No usable engineering or science data.\"\n\n**Rationale:** The status quo is strongly favored for four reasons:\n- Only about 12 days remain.\n- NASA has explicitly said science will stay off while it investigates.\n- The memory readout has no date yet, and reports say diagnosis may take weeks or longer.\n- In 2023, about two months passed between engineering return and science return.\n\nThe holiday period and the 24-hour one-way light time slow things further. Still, this fault appears simpler and has a historical precedent, so an early science restart is plausible but unlikely. A renewed loss of data is a small but real risk, given the unexplained root cause and the recent episodes in October and November.\n\nOption_A: 0.11\nOption_B: 0.82\nOption_C: 0.07",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Science data resumed",
+      "probability": 0.09
+     },
+     {
+      "option_name": "Usable engineering data restored",
+      "probability": 0.85
+     },
+     {
+      "option_name": "No usable engineering or science data",
+      "probability": 0.06
+     }
+    ]
+   },
+   "question_id": 47198,
+   "reasoning": "(a) **Time left:** The question resolves on December 23, 2026, using information available by December 27. That is about 12 days of real time, or 16 days counting the reporting window. Each command-and-response cycle takes about two days because of the roughly 24-hour one-way light time. The window also falls over the holidays.\n\n(b) **Status quo outcome:** NASA's December 10 update confirms that engineering data has been flowing again since December 8. Voyager 1 is deliberately being kept in a mode that returns no science data while the team investigates. If nothing changes, the outcome is **\"Usable engineering data restored.\"**\n\n(c) **Unexpected scenarios:**\n- **Science resumes early.** The cause (misconfigured state vectors, matching the 1981 precedent) may already be understood. If the memory readout comes back clean quickly, NASA could re-enable science mode for the magnetometer and plasma wave instruments before Dec 23 and announce it by Dec 27. In the 2023\u201324 episode, partial science return followed engineering return by roughly a month. Here the team says diagnosis \"may take weeks or longer,\" and they are cautious, so this is unlikely within 12 days.\n- **Link relapses.** The underlying reason the state vectors changed is still unknown. The flight data subsystem could fault again, leaving only a carrier signal, or a power or attitude problem could arise. That would resolve as \"No usable engineering or science data.\" Voyager is old and has had several anomalies in 2026, so this risk is small but real.\n\n**Rationale:** The status quo already satisfies \"Usable engineering data restored,\" and only a short window remains. NASA has set no date for the memory readout and has stated it will hold science off until the probe is confirmed healthy. Both alternatives get small but meaningful probabilities.\n\nOption_A: 0.09\nOption_B: 0.85\nOption_C: 0.06",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Science data resumed",
+      "probability": 0.11
+     },
+     {
+      "option_name": "Usable engineering data restored",
+      "probability": 0.8200000000000001
+     },
+     {
+      "option_name": "No usable engineering or science data",
+      "probability": 0.07
+     }
+    ]
+   },
+   "question_id": 47198,
+   "reasoning": "(a) **Time left:** The question covers Voyager 1's status on December 23, 2026, which is 12 days away. The public record is judged as of December 27, about 16 days from now.\n\n(b) **Status quo outcome:** \"Usable engineering data restored.\" NASA's December 10 blog confirmed that engineering data resumed on December 8. NASA also said Voyager 1 will stay in a mode without science data while the team checks the spacecraft's health.\n\n(c) **Unexpected outcomes:**\n- **Science returns early.** The full memory readout of the flight data subsystem quickly confirms that the cause was the misconfigured state vectors, matching the 1981 precedent. NASA then commands the magnetometer and plasma wave data back on before December 23 and posts an update before December 27.\n- **The link fails again.** The unexplained fault recurs, perhaps because whatever corrupted the state vectors happens again. Voyager 1 drops back to sending only a carrier signal, or loses the signal entirely, before December 23.\n\n**Rationale:**\n- **The status quo is already met.** Unless something changes, this question resolves as \"Usable engineering data restored.\"\n- **Early science return is unlikely.** In 2023, it took about a month after engineering data returned before even partial science data came back, and about two months for full science return. This time NASA has said explicitly that it will keep science off while it investigates. The next step is a memory readout with no announced date, and reports say diagnosis may take weeks or longer. With a two-day round trip for every command and reply, and the holiday period approaching, a science-resumed announcement covering December 23 is unlikely, though not impossible. The cause may already be understood, which could speed things up.\n- **A relapse is possible but not the main risk.** Engineers do not know why the settings changed, so the problem could come back. Still, an outage that both recurs and gets reported within roughly two weeks is fairly unlikely.\n\nOption_A: 0.11\nOption_B: 0.82\nOption_C: 0.07",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Science data resumed",
+      "probability": 0.12
+     },
+     {
+      "option_name": "Usable engineering data restored",
+      "probability": 0.81
+     },
+     {
+      "option_name": "No usable engineering or science data",
+      "probability": 0.07
+     }
+    ]
+   },
+   "question_id": 47198,
+   "reasoning": "(a) **Time left:** The status is judged as of December 23, 2026, about 12 days from now. The public record counts through December 27, so the outcome will be known in about 16 days.\n\n(b) **Status quo:** NASA's December 10 blog confirms that engineering data resumed on December 8. Science data remains off on purpose while the team investigates. If nothing changes, the question resolves as \"Usable engineering data restored.\"\n\n(c) **Unexpected-outcome scenarios:**\n1. **Quick science return.** The flight data subsystem memory readout comes back quickly and confirms the fault was only the misconfigured state vectors. These settings were already fixed, using guidance from the 1981 records. The team then commands science mode back on, perhaps for the magnetometer and plasma wave instruments, before Christmas.\n2. **Relapse.** The underlying cause of the state-vector corruption has not been explained, and it recurs. Telemetry drops back to a carrier-only signal before December 23. Given the probe's age and power limits, a loss of the carrier is also possible.\n\n**Rationale:**\n- **Engineering-only is the default.** It is already confirmed by NASA. NASA has said science stays off until the probe is confirmed healthy and the memory readout is analysed, and reports suggest that diagnosis \"may take weeks or longer.\"\n- **The 2023 precedent argues against a fast science return.** About a month passed between engineering return (April 20, 2024) and the first science data (May 2024), and full science took until June. That episode involved a hardware chip failure that needed code relocation. This one looks like a simpler configuration fault, so it could be faster. Still, the cautious posture, the roughly two-day round-trip command cycle, and the holiday period make a science announcement within about two weeks unlikely.\n- **A relapse to carrier-only is possible but not the base case.** The fix restored data, but the cause is still unknown.\n\nOption_A: 0.12\nOption_B: 0.81\nOption_C: 0.07",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Current state (as of Dec 11, 2026)**\n\n- **Outage:** Voyager 1 stopped transmitting usable telemetry on Nov. 14, 2026, a few days before it became the farthest spacecraft to reach one light-day from Earth. During the gap it sent only an empty carrier signal. NASA says Voyager 1 resumed sending engineering data on December 8, over three weeks after its data stopped on November 14.\n- **Engineering data is back, science data is not:** NASA's mission blog update of Dec. 10 is the main source. Engineers have now successfully restored the spacecraft's ability to send engineering data, which provides information about the health and condition of the probe. The fix was a reset of the flight data subsystem, plus correcting misconfigured state vectors (the solution involved resetting Voyager 1's flight data subsystem. Engineers also corrected a series of settings, known as state vectors).\n- **Science is still off:** For now, Voyager 1 will remain in an operational mode in which it isn't returning science data while the team continues its investigation. NASA has said it will keep the probe in this mode until the team confirms it is healthy. NASA's Voyager blog did not give a date for when science data might return.\n- **Instruments:** Coverage differs on the remaining science instruments. One report says NASA's instrument status page lists the magnetometer and the plasma wave subsystem as the two science instruments still on aboard Voyager 1. Another says the low-energy charged particle instrument was shut off in April 2026 to save power, leaving two working instruments (plasma waves and magnetic fields). Either way, the magnetometer is the instrument most likely to be named in any \"science resumed\" report.\n- **Next step:** NASA's mission team plans to command Voyager 1 to send a complete readout of its flight data subsystem's memory. I found no date for this readout.\n\n**Scheduled before Dec 23:** I found no scheduled milestone, NASA date, or announced target for restoring science data. The only stated near-term step is the memory readout, with no date given. Communication lag is about 24 hours each way, so commands and replies take roughly two days.\n\n**Base rates:**\n- **2023 episode:** Voyager 1 stopped sending usable data in November 2023, and engineering data only began flowing again on April 20, 2024. Science downlink returned later: the 2023 anomaly required several months of engineering work before science downlink returned in June 2024. That is roughly five months from engineering return to science return, or about seven months from outage to science return.\n- **Other episodes:** Voyager 1 had carrier-only episodes in 1981 and 2023, each with a different cause. Voyager 1 also restored itself following a two-day communications outage in October. The 1981 recovery timeline was not found in these results.\n\n**Resolution if nothing changes:** The probe is currently returning engineering data but no science data. Under the stated criteria, a Dec. 23 status with no change would fall under \"Usable engineering data restored,\" because engineering data is flowing again and no statement yet says science has resumed. It would not count as \"Science data resumed.\" If the engineering link lapsed again before Dec. 23 and only the carrier returned, the outcome would be \"No usable engineering or science data.\" The criteria also allow the Dec. 27 public record to count, so any announcement of science return made by then would count even if it came after Dec. 23, provided it covered the Dec. 23 status.\n\n**Gaps:** I could not find a current NASA statement dated after Dec. 10, any date for the memory readout, or a precise current instrument list from NASA itself. The sources disagree on which instruments are still active, and I did not verify this against NASA's own status page.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- Carrier-only episodes with no usable data: three in about 49 years, in 1981, 2023 and 2026. NASA says each had a different cause. Twice before in the mission's history \u2014 in 1981 and 2023 \u2014 Voyager 1 stopped sending data but continued to transmit a carrier signal.\n- Recovery speed is the key number. The 2023 outage took until June 2024 to fully clear, per one report. When the FDS failed in November 2023, it took until June 2024 for everything to be back in order. Correction to the first rundown: engineering data returned April 20, 2024, so the gap from engineering return to science return was about two months, not five. The roughly seven-month total from outage to science is right.\n- Current episode: data stopped Nov. 14, so Dec. 23 is about 39 days into the gap. Even the 2023 precedent suggests science return takes months after the outage.\n- A shorter disruption in October 2026 self-recovered. Ground antennas could not detect Voyager 1 on Oct. 18 and 19, before the signal returned on Oct. 20.\n\n**Primary source**\n- I did not retrieve the full NASA blog text. The Dec. 8 engineering return is confirmed in NASA's own Dec. 10 post. Its science-status wording comes from secondary reports quoting it. It is not yet returning science data: the team is deliberately keeping it in a mode without science while it confirms the probe is healthy.\n- Next, the team plans to have the spacecraft send a full readout of its FDS memory to find out what caused the problem, and that diagnosis may take weeks or longer, according to reports of the blog. I found no NASA statement dated after Dec. 10.\n\n**Evidence against the engineering-only outcome the first rundown points to**\n- The main case against it is that science return could come earlier than the 2023 precedent suggests, since the cause may already be identified. NASA says it consulted documentation from both previous instances and were ultimately assisted by records from 1981 documenting how misconfigured state vectors had caused a communications interruption.\n- The engineering-only status itself is also fragile. Restoring the settings got the data flowing, but it does not explain why they changed. Until that is known, the team has not said whether the same fault could return.\n\n**Has it already been decided?**\n- Partly. The \"Usable engineering data restored\" wording is met by reports published Dec. 10\u201311, so that outcome holds unless the engineering link lapses before Dec. 23 (or the record otherwise changes). The only open question is whether a science-resumed statement appears by Dec. 27. The criteria allow that later statement to count if it covers the Dec. 23 status.\n\n**Could not find**\n- Any NASA statement after Dec. 10, any date for the memory readout, and NASA's own current instrument list. Wikipedia lists two operational instruments as of 2026, the plasma wave subsystem and the magnetometer, but I did not verify this against NASA's status page.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-11T21:14:23.426524+00:00",
+ "scheduled_resolution_time": "2026-12-27T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What will be Voyager 1's data-return status as of December 23, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/46944"
+}
