@@ -1,0 +1,254 @@
+{
+ "accessed_at": "2026-12-11T06:02:47.298233+00:00",
+ "close_time": "2026-12-11T09:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.365074,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.073188,
+   "in": 7212,
+   "out": 2217,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000993,
+   "in": 4136,
+   "out": 1158,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011046,
+   "in": 2583,
+   "out": 588,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.027844,
+   "in": 7212,
+   "out": 1342,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 20,
+   "cost": 0.004347,
+   "in": 35000,
+   "out": 1688,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025304,
+   "in": 36532,
+   "out": 3301,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037158,
+   "in": 54968,
+   "out": 3322,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.18406,
+   "in": 18030,
+   "out": 5597,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001134,
+   "in": 3044,
+   "out": 1659,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-11T09:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-11T06:04:00.554121+00:00",
+ "num_forecasters": 59,
+ "open_time": "2026-12-11T06:00:00+00:00",
+ "post_id": 46942,
+ "prediction": 0.5542981242061406,
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [
+   {
+    "kind": "CRITERIA",
+    "why": "The reasoning says \"the pace of numbered ATTACK warnings is about 236 total warnings,\" but 236 is the sequence number across all warning types, not a count of Attack-classified incidents, which is what the criteria require."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47196,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.55,
+   "question_id": 47196,
+   "reasoning": "(a) The window closes on 21 December, about 10 days from now. The portal may be accessed up to 8 January 2027, so the outcome is known within roughly 2\u20134 weeks.\n\n(b) The status quo is an ongoing war with near-daily Iranian attacks around Hormuz. The pace recently reported is several attacks per week. If it continues, 4 or more UKMTO-numbered attacks in the 13\u201321 December window is plausible, perhaps slightly more likely than not.\n\n(c) A No scenario: a ceasefire or talks breakthrough lowers the tempo, or ships avoid the area because of the blockade. Another No path is that UKMTO logs fewer incidents as \"Attack\", with many entries labeled \"Incident\" or \"Suspicious activity\". Attacks may also arrive in clusters, such as 4 tankers on one day, with quiet days between them. The portal could also fail to update or could be inaccessible, which resolves No. The research assistant could not verify how the portal classifies incidents or counts them.\n\n(d) A Yes scenario: Iran escalates after Bessent's sanctions announcement. A repeat of the 5\u20137 December pattern would give 4 or more attacks in 8 days, since a single cluster day can nearly reach the threshold alone.\n\nConsiderations: Recent weeks (15\u201316 Nov, 21 Nov, 5\u20137 Dec) show clusters, but there seem to be quiet gaps, for example 22 Nov to 4 Dec, where I found no reports. The window is 8 days. The UKMTO portal often lists multiple incidents in a cluster. The warning numbering at about 22 per 2 weeks includes advisories. Uncertainty about classification and portal mechanics pulls the estimate down somewhat.\n\nProbability: 55%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.55,
+   "question_id": 47196,
+   "reasoning": "(a) The window runs from 13 Dec to 21 Dec 2026 (UTC). Resolution depends on the portal being accessed after that, with a deadline of 8 Jan 2027. That leaves about 10 days until the window closes, and the outcome is known shortly after.\n\n(b) The status quo is an ongoing conflict with near-daily attacks around Hormuz. Recent weekly counts have been 5 (week ending 4 Dec) and about 12 (mid-October). Unverified items from the research assistant also show a burst on 4\u20137 Dec. If that continues, 4 or more attacks in the 8-day window is plausible, but not certain.\n\n(c) A No scenario has several possible causes:\n- Traffic keeps collapsing and tankers idle, so there are fewer targets.\n- Attacks come in bursts and the window falls in a lull.\n- UKMTO classifies events as \"Incident\" rather than \"Attack\", or merges them into fewer entries.\n- Most vessels do not report, so the portal undercounts.\n- A diplomatic pause occurs.\n- The portal fails to update or cannot be accessed, which resolves No.\n\n(d) A Yes scenario is that Iranian missile and drone strikes continue at the recent \"almost daily\" pace, with several tankers hit in a cluster as on 5\u20137 Dec. UKMTO logs at least 4 separate numbered ATTACK warnings across the 8 days. The sanctions escalation Bessent flagged could also prompt more Iranian action.\n\nWeighing these: the pace of numbered ATTACK warnings is about 236 total warnings by 7 Dec, with several recent attack entries (231, 236, 237 and others). In the 4 Dec\u20137 Dec period alone there were 3 or more. The window is 8 days, and the recent rate of roughly 3\u20135 per week gives about a 55% chance of reaching 4. Declining traffic and classification risk pull this down a little, while the 8-day length and the possibility of split incidents pull it up.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.55,
+   "question_id": 47196,
+   "reasoning": "(a) The window runs from 13 Dec to 21 Dec UTC, so roughly 10 days remain until the incidents are all known. Resolution then depends on an admin checking the portal, with a deadline of 8 Jan 2027.\n\n(b) The status quo is an ongoing conflict with near-daily attacks on shipping. Weekly UKMTO counts are variable: 12 in mid-October, 5 in the week to 4 Dec, and a burst of 4\u20136 in 4\u20137 Dec. The window is about 8 days, so continuing at the recent pace would likely produce 4 or more UKMTO-numbered attacks. That makes the status quo lean Yes, but not strongly.\n\n(c) A No scenario: traffic stays depressed, with tankers idling and few transits, so there are fewer targets. Attacks go unreported to UKMTO or are not classified as \"Attack\". Alternatively, a lull or a diplomatic pause occurs, or the portal is slow to update or does not show the entries. The portal's classification inconsistencies add risk, and the \"after 13 Dec\" boundary is a minor issue.\n\n(d) A Yes scenario: Iran keeps up near-daily drone and missile strikes near Hormuz, and one burst like 5\u20137 Dec lands in the window. UKMTO issues numbered ATTACK warnings, possibly splitting events into several entries. Sanctions escalation could also prompt more Iranian attacks.\n\nWeighing it up: the pace of roughly 22 warnings in two weeks, of which many were attacks, and the burst pattern make 4 or more in 8 days more likely than not. Against that, the weekly count was 5 in the week to 4 Dec, and the 22 Nov\u20136 Dec period had only about 6 attacks by JMIC's count, which is below 4 per 8 days in some stretches. Traffic is collapsing, which lowers the supply of targets. Portal and resolution risk lowers the estimate a bit further. Overall I put it at about 55%.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.55,
+   "question_id": 47196,
+   "reasoning": "**(a) Time until the outcome is known:** The window covers incidents timestamped after 13 Dec and before 21 Dec 2026. That closes in about 10 days. Resolution may take longer while the portal updates, up to 8 January 2027.\n\n**(b) Status quo outcome:** A war of attrition against shipping around Hormuz continues, with attacks \"almost daily.\" If the late-November to early-December pace holds, roughly 3 to 6 UKMTO-classified attacks would fall in a 7-day window. That sits right around the threshold, leaning slightly toward Yes.\n\n**(c) Scenario for No:**\n- Traffic through the Strait collapses (Kpler showed zero transits on one recent Sunday), so there are fewer targets.\n- Or Iran pauses during a mediation push.\n- Or attacks happen but vessels don't report to UKMTO, or UKMTO files them as \"Incident\" or \"Suspicious activity\" rather than \"Attack.\"\n- Any of these leaves the count at 0\u20133. Portal access or update failure also resolves No.\n\n**(d) Scenario for Yes:** Iran keeps striking tankers near Khasab and in the Gulf of Oman, possibly escalating in response to tighter sanctions as Bessent warned. A burst like 4\u20137 December (five tankers in three days, plus two more on 7 December) produces 4 or more UKMTO \"Attack\" entries during 14\u201320 December.\n\n**Rationale:**\n- **Recent weekly counts:** The latest weekly overview reported 5 incidents. JMIC counted 6 attacks over 22 Nov\u20136 Dec, about 3 per week. Then 4\u20137 December produced around 7 attacks.\n- **Volatility:** Weekly counts swing widely, from about 3 to 12. A threshold of 4 is close to the median of recent weeks.\n- **Headwinds:**\n  - Shipping traffic is drying up, which reduces targets.\n  - UKMTO says most attacked vessels don't report to it.\n  - Classification matters: only \"Attack\" entries count.\n  - There is some risk from portal or timestamp quirks.\n- **Tailwinds:**\n  - Escalation rhetoric, with sanctions intensifying and Iran expected to respond.\n  - No ceasefire is scheduled.\n  - October and November were the most intense two-month period of the war.\n  - Single events sometimes get split into multiple attack entries.\n\nOverall, I see this as a near coin-flip with a slight lean toward Yes, given the elevated current pace.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.57,
+   "question_id": 47196,
+   "reasoning": "**(a) Time until the outcome is known:** The window covers incidents timestamped from 14 to 20 December 2026 (UTC). That is about 9 to 10 days from today, 11 December. The portal must reflect those incidents before 8 January 2027, so final resolution is roughly 1 to 4 weeks away.\n\n**(b) Status quo outcome:** The current tempo is high. Insurance Journal (9 Dec) describes \"almost daily\" attacks. About 7 tankers were struck between 4 and 7 December, and October\u2013November was the most intense two-month period of the war. If that continues, 4 or more UKMTO \"Attack\" entries in a 7-day window is more likely than not. However, the latest weekly counts are mixed:\n- The week ending 4 December had 5 incidents, not all of them necessarily classified as attacks.\n- JMIC counted only 6 attacks over 22 November\u20136 December, about 3 per week.\n\n**(c) No scenario:** Commercial transits are already collapsing (zero tracked transits on one recent Sunday, and tankers idling offshore), which leaves few targets. In addition:\n- Several strikes may be logged as \"Incident\" rather than \"Attack\", or never reported to UKMTO, since most attacked vessels reportedly refuse to report.\n- US disablements of blockade runners may not count as attacks.\n- The week ends with 2 or 3 qualifying entries.\n- Separately, the portal may fail to show the entries or fail to update in time.\n\n**(d) Yes scenario:** Iran keeps up near-daily missile and drone strikes on tankers near Khasab and south of the Strait, perhaps escalating in response to tighter sanctions. UKMTO issues 4 or more \"ATTACK\" warnings dated 14\u201320 December, as it did over 4\u20137 December.\n\n**Rationale:** The status quo is an active, escalatory campaign with no scheduled pause, which favours Yes. Several factors pull the probability down toward a coin flip:\n- Weekly counts swing widely and sit near the threshold.\n- Falling traffic reduces the number of available targets.\n- How the portal classifies incidents is uncertain.\n- Any failure to access or update the portal resolves the question as No.\n\nProbability: 57%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.56,
+   "question_id": 47196,
+   "reasoning": "**(a) Time until the outcome is known.** The window covers incident timestamps from 14\u201320 December 2026 (UTC), which ends about 9\u201310 days from now. The portal must update before 8 January 2027, so the answer will be known in roughly 1\u20134 weeks.\n\n**(b) Status quo outcome.** The conflict is active and Iran is attacking ships \"almost daily\" near the Strait.\n- **For Yes:**\n  - The 4\u20136 December burst alone produced five tanker strikes.\n  - 7 December added two more.\n  - The week ending 4 December logged 5 incidents.\n  - Mid-October logged 12.\n  - UKMTO warning numbers ran from 215-26 to 237-26 over about 16 days. That is about 10 warnings a week, though not all are attacks.\n- **Against Yes:** JMIC counted only six attacks over 22 November\u20136 December, about 3 a week.\n- **Net:** if the current pace holds, the count sits near or slightly above the threshold of 4.\n\n**(c) Scenario for No.**\n- Commercial transits keep collapsing (Kpler showed zero transits on one recent day), and tankers idle offshore, leaving few targets.\n- Many attacked vessels decline to report to UKMTO, as UKMTO says most already do.\n- Some events are logged as \"Incident\" rather than \"Attack\", or fall outside the date window.\n- The portal ends up showing 0\u20133 attacks for 14\u201320 December. A portal access or update failure would also resolve No.\n\n**(d) Scenario for Yes.**\n- Iran escalates in response to tighter sanctions, as Bessent warned on 8 December.\n- It hits blockade-adjacent tankers in several clusters, like the 4\u20137 December bursts.\n- UKMTO logs at least four numbered \"Attack\" entries in the Strait of Hormuz and Gulf of Oman during the week.\n\n**Rationale.** The recent run rate, measured by warning volume and multi-attack days, makes 4 or more in a 7-day window somewhat more likely than not. Several factors pull the estimate down:\n- Weekly counts are lumpy, and JMIC's lower figure averages under 4 a week.\n- Shipping traffic is drying up, which reduces targets.\n- The portal undercounts because vessels don't report.\n- Some events may be classified as something other than \"Attack\".\n- Resolution depends on admin access to the portal, and any problem there resolves No.\n\nPersistence of the current high-intensity phase favors Yes, but only modestly.\n\nProbability: 56%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.55,
+   "question_id": 47196,
+   "reasoning": "**(a) Time until the outcome is known:** The window runs from 14 to 20 December 2026, about 3 to 10 days from today. Resolution needs the portal to update by 8 January 2027, so the outcome should be known within roughly 2\u20134 weeks.\n\n**(b) Status quo outcome:** The conflict is active and Iran is mounting \"almost daily\" strikes near the Strait, so the status quo leans toward Yes. Recent UKMTO-reported weekly counts include:\n- mid-October: 12 attacks in one week;\n- week ending 4 December: 5 incidents;\n- 4\u20136 December: 5 tankers struck;\n- 7 December: 2 more tankers struck.\n\nJMIC's lower count of 6 attacks in the two weeks from 22 November to 6 December (about 3 per week) shows that quieter stretches also occur.\n\n**(c) Scenario for No:** Commercial traffic, which is already collapsing (zero tracked transits one Sunday), dries up further and leaves few targets. Alternatively, ship operators keep declining to report attacks to UKMTO, or UKMTO classifies some events as \"Incident\" rather than \"Attack\". The count then lands at 2\u20133. A data failure is also possible: the portal is not updated, or it carries the template inconsistency seen in the 4 December overview (\"no attacks in last 30 days\").\n\n**(d) Scenario for Yes:** Iran keeps up its early-December tempo, and US sanctions or the blockade provoke further escalation. UKMTO records 4 or more Attack-classified events across the Strait of Hormuz and Gulf of Oman in 14\u201320 December. Since a single day (5 December) produced 4 tankers targeted, the whole threshold can be met in one burst.\n\n**Rationale:** The recent pace of roughly 3\u20137 attacks per week puts the threshold of 4 near the median outcome. Several things push down:\n- traffic is thinning, so there are fewer targets;\n- attacks are under-reported to UKMTO;\n- the count depends on UKMTO's \"Attack\" classification;\n- any problem with the resolution source resolves the question No.\n\nPushing up:\n- escalation rhetoric is rising;\n- no ceasefire talks are scheduled;\n- attacks tend to come in clusters, and UKMTO sometimes splits one event into several (as with Warning 219-26, reclassified as three attacks).\n\nOn balance, Yes is slightly more likely than not.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.55,
+   "question_id": 47196,
+   "reasoning": "**(a) Time until the outcome is known:** The window covers incidents after 13 Dec and before 21 Dec 2026 UTC, so the count is known by about 21 Dec. That is roughly 10 days from today. If the portal is slow to update, resolution could slip as late as 8 Jan 2027, and a portal that never updates resolves No.\n\n**(b) Status quo outcome:** The war is active, with \"almost daily\" Iranian missile and drone attacks near the Strait, and no talks are scheduled. Recent weeks sit at or just above the threshold of 4:\n- The week ending 4 Dec had 5 incidents.\n- About five tankers were struck between 4 and 6 Dec.\n- Two vessels were hit on 7 Dec.\n- JMIC counted about 6 attacks in the two weeks from 22 Nov to 6 Dec, which is about 3 a week.\n- Mid-October hit 12 in one week.\n\nIf nothing changes, a 7-day window lands near or slightly above 4. So the status quo leans weakly Yes.\n\n**(c) No scenario:** Commercial transits keep collapsing: tankers idle at sea, and Kpler showed zero transits on one recent day. With few targets, Iranian strikes shift toward US naval assets or blockade runners that UKMTO does not log as \"Attack\". Some struck vessels also decline to report to UKMTO. The portal ends up showing 2\u20133 entries classified as Attack, with others labelled \"Incident\" or \"Suspicious activity\". A portal access or update problem would also produce No.\n\n**(d) Yes scenario:** Bessent warned on 8 Dec that sanctions will intensify and Iran may escalate in response. Iran keeps up near-daily strikes around Khasab and the Gulf of Oman, with bursts like 4\u20137 Dec (5 or more in a few days). The portal logs 4 or more Attack entries with timestamps from 14 to 20 Dec. A reported 18 Dec statement that no talks are going on suggests no pause during the window, though that source postdates today and should be treated with caution.\n\n**Rationale:** The threshold sits near the median weekly count of the current phase, and recent attacks have run at or above it. Three things pull the estimate down:\n- Fewer commercial vessels are transiting, so there are fewer targets.\n- Many attacked vessels do not report to UKMTO.\n- The portal's classifications are uncertain; the 4 Dec overview contradicted itself, reporting five incidents while saying no attacks were reported in the last 30 days.\n\nThe escalation signals and the absence of any diplomatic pause pull it up. On balance it is slightly better than a coin flip.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.57,
+   "question_id": 47196,
+   "reasoning": "**(a) Time left:** The window covers incidents timestamped from 14 to 20 December 2026 (UTC). The outcome should be visible on the portal within days of 21 December. The latest it can be settled is 8 January 2027, because if the portal has not updated by then the question resolves No. That is roughly 10 days to 4 weeks from today, 11 December.\n\n**(b) Status quo:** The conflict is active and recent attack rates sit near or above the threshold.\n- The week ending 4 December logged 5 incidents (2 in the Strait of Hormuz, 3 in the Gulf of Oman).\n- Five tankers were struck between 4 and 6 December, and two more were attacked on 7 December.\n- Press reports describe \"almost daily\" attacks.\n- Mid-October had a 12-attack week.\n- However, JMIC counted only about 3 attacks per week from 22 November to 6 December.\n\nIf the current pace holds, 4 or more \"Attack\" entries in a 7-day window is somewhat more likely than not.\n\n**(c) No scenario:** Traffic through the Strait keeps collapsing. Kpler recorded zero transits on one recent day, and tankers are idling at sea, so there are fewer targets. Several other things could also keep the count at 3 or fewer:\n- Vessels keep declining to report attacks to UKMTO.\n- Some events are logged as \"Incident\" or \"Suspicious Activity\" rather than \"Attack.\"\n- US disablements of blockade runners are not counted as attacks.\n- The portal lags or is inconsistent, as the odd \"no attacks in 30 days\" line in the 4 December overview suggests.\n\n**(d) Yes scenario:** Iran keeps up or steps up its strikes in response to tighter sanctions and the blockade, and talks stay stalled. A burst like 4\u20137 December (5 to 7 attacks in a few days) repeats during 14\u201320 December, and UKMTO publishes numbered \"Attack\" warnings for at least 4 of them.\n\n**Rationale:** The recent base rate is about 3 to 7 attacks a week, which puts the threshold near the middle of the distribution. Escalation and the lack of any scheduled pause push the estimate up. Falling traffic, under-reporting, the classification rules, and the strict resolution mechanics push it down. On balance the status quo is a high-tempo conflict that has recently produced 4 or more attacks a week, so the estimate lands modestly above even.\n\nProbability: 57%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.45,
+   "question_id": 47196,
+   "reasoning": "**(a) Time until the outcome is known:** The window covers incidents after 13 Dec and before 21 Dec 2026, so it closes in about 10 days. Resolution depends on a Metaculus admin checking the UKMTO portal sometime before 8 Jan 2027.\n\n**(b) Status quo outcome:** Iran is attacking ships at an elevated but very uneven pace. Recent weeks swing between about 1 and 5 or more \"Attack\"-classified incidents. If nothing changed, a given week is roughly a coin flip to reach 4.\n\n**(c) Scenario for No:**\n- Traffic through the Strait stays near zero (Kpler showed none on one recent Sunday), so there are few targets.\n- Tankers keep idling rather than approaching.\n- Attacked vessels go unreported to UKMTO, or are classified as \"Incident\" rather than \"Attack\".\n- The week then produces only 1\u20133 qualifying entries.\n- Separately, portal access or update problems would also resolve No.\n\n**(d) Scenario for Yes:** Iran keeps up its \"almost daily\" strikes, possibly escalating in response to the tighter sanctions Bessent flagged. That would produce a burst like 4\u20136 Dec, when five tankers were struck in three days, or the mid-October week with 12 attacks. UKMTO would then log 4 or more numbered Attack entries in the Strait or Gulf of Oman.\n\n**Rationale:**\n- **For Yes:** The base rate in the current phase is mixed.\n  - The week ending 4 Dec had 5 incidents, and a 4\u20137 Dec cluster followed.\n  - Warning numbers rose about 22 in two weeks.\n  - October\u2013November was the most intense two-month period of the war, and no talks are scheduled.\n- **Against Yes:** Several factors point the other way.\n  - JMIC's six attacks over 22 Nov\u20136 Dec imply that some weeks were well under 4; most of those six fell in the 4\u20136 Dec burst.\n  - Transits are collapsing, which reduces targets.\n  - UKMTO reports that most attacked vessels refuse to report, and portal classification can be inconsistent.\n  - A requirement of \"4 or more Attack-classified entries\" is stricter than general news counts of incidents.\n- **Weighing it:** Attacks come in bursts, so roughly half of recent weeks appear to reach 4. Thinning traffic and portal and resolution risk pull slightly below even.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: UKMTO attack counts near Iran, for the week of 13\u201321 December 2026**\n\nI could not access the UKMTO Recent Incidents portal itself, so every count below comes from news reports and UKMTO warnings quoted by them. I have no verified day-by-day tally from the portal.\n\n**Current state (as of 11 Dec 2026)**\n- The backdrop is an active conflict. The US\u2013Israeli strikes on Iran began 28 February 2026. A US naval blockade of Iranian ports was reinstated on 14 July, after an interim truce collapsed on 8 July when Iran struck several commercial ships. [Wikipedia, 2026 Strait of Hormuz crisis](https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis) and [Wikipedia, Strait of Hormuz campaign](https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_campaign)\n- Recent UKMTO-reported incidents I found:\n  - 15 Nov: an attack on a vessel heading toward the Strait, reported via Indian authorities. [gCaptain](https://gcaptain.com/ukmto-reports-two-tanker-attacks-in-strait-of-hormuz/)\n  - 16 Nov: two tanker attacks in the Strait, one at about 0558 UTC and one at about 1900 UTC. [gCaptain](https://gcaptain.com/ukmto-reports-two-tanker-attacks-in-strait-of-hormuz/)\n  - 21 Nov: a tanker hit about 11 NM north of Khasab, Oman, at 0500 UTC (UKMTO Warning 215-26). [World Today News](https://www.world-today-news.com/ukmto-reports-tanker-incident-with-military-forces-east-of-strait-of-hormuz/)\n  - 5 Dec: UKMTO reported at least 4 tankers targeted south of the Strait in a single day. [ABC News live blog](https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913)\n  - 7 Dec: an LNG tanker struck about 9 NM northeast of Khasab (UKMTO Warning 237-26), and a separate tanker was struck by an unidentified projectile the same day. [SAFETY4SEA](https://safety4sea.com/lng-tanker-catches-fire-following-attack-in-strait-of-hormuz/)\n  - A gCaptain headline reports six tankers attacked in four days, but I could not confirm its date.\n- Pace: Insurance Journal (9 Dec) describes Iran as mounting \"almost daily\" missile and drone attacks near the Strait. [Insurance Journal](https://insurancejournal.com/news/international/2026/12/09/895103.htm) Maritime trackers say October and November saw more attacks than any other two-month period of the war. [Washington Post](https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/)\n- Warning numbering: from 215-26 (21 Nov) to 237-26 (about 7 Dec) is roughly 22 warnings in about two weeks. My inference is that this is a high volume, but the numbering covers all warning types, not only attacks.\n- Diplomacy: CNBC (7 Dec) reports Gulf mediators struggling to revive stalled peace talks. [CNBC](https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html) On 8 Dec, US Treasury Secretary Bessent said sanctions are expected to intensify and that Iran may escalate in response. [Insurance Journal](https://insurancejournal.com/news/international/2026/12/09/895103.htm)\n\n**Scheduled events before the window closes**\n- I found no scheduled ceasefire deadline, talks date, or other fixed event between now and 21 December.\n\n**Base rate**\n- Counts of 4 or more in a week have happened recently. The 5 Dec single-day report and the 15\u201316 Nov cluster suggest multi-incident weeks are common in the current phase. However, I found no complete weekly count from the portal, so I cannot say how often a given week reached 4.\n- Earlier in the conflict, the IMO listed nine attacks in one week in early March. [Yahoo/AFP](https://www.yahoo.com/news/articles/10-vessels-attacked-hormuz-strait-213304812.html)\n- Some incidents are reported by Iran or CENTCOM but not classified as UKMTO attacks. US disablements of blockade runners in the Gulf of Oman may not appear as UKMTO \"Attack\" entries, so they may not count.\n\n**Window and resolution mechanics**\n- The question's window is incident timestamps after 13 Dec and before 21 Dec 2026 (UTC). That is roughly seven to eight days, which does not match the \"second complete week\" wording in the title. The resolution criteria control.\n- The question needs at least 4 incidents classified as \"Attack\" (not \"Incident\" or \"Suspicious activity\") in the Persian Gulf, Strait of Hormuz or Gulf of Oman.\n- If nothing changes, the current pace suggests the count is plausible but not certain. Attack classification and timestamp handling on the portal are the main uncertainties, and I could not verify either.\n- If the portal fails to update by 8 Jan 2027, the question resolves No.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**1. Base rate**\n\n- Weekly UKMTO-reported counts in this conflict vary widely. In mid-October, 12 attacks were reported this week: 10 in the Strait of Hormuz, 1 in the Arabian Gulf and 1 in the Gulf of Oman.\n- The most recent weekly overview (week ending 4 Dec) was lower. It reported 5 incidents reported this week: 2 in the Strait of Hormuz, 3 in the Gulf of Oman.\n- Bursts are common. JMIC counted six Iranian attacks in the two-week period between 22 Nov-06 Dec. Separately, five tankers were struck by an unknown projectile between 4 and 6 Dec, the 5 Dec one of which is UKMTO 231-26.\n- I found no full-year weekly distribution, so I cannot give a frequency for weeks at or above 4.\n\n**2. Primary source**\n\n- I could not access the Recent Incidents page. The latest UKMTO product I could confirm is Warning 236-26: \"236-26 - ATTACK, Incident Date: 07 Dec 2026, Incident Time: 0915UTC\". I found nothing dated after about 9 Dec.\n- The 4 Dec weekly VRA overview is internally inconsistent. It reports five incidents that week, yet also states \"No attacks reported to UKMTO in the last 30 days within the defined area\". This may be a template or calculation artifact, and it matters for how the portal counts.\n- UKMTO has also said it was aware of further attacks through other sources but could not include them in its figures without verification.\n\n**3. Strongest evidence against Yes**\n\n- Target supply may be thinning. At least half a dozen oil tankers... appear to be idling at sea rather than approaching the offshore transfer areas (Bloomberg data, 10 Dec).\n- Traffic is collapsing. Kpler data showed five tracked commodity-vessel transits on Saturday and none recorded on Sunday, down from 31 the previous weekend.\n- JMIC expects that AIS-on transits are expected to remain low while strikes continue.\n- Reporting is incomplete. UKMTO says majority of vessels attacked refusing to report to UKMTO, so the portal may undercount. This cuts against Yes, though a single incident can also be split into several, as with Warning 219-26, which was reclassified as three separate attacks.\n- Diplomacy has not produced a scheduled pause. Trump said on 18 Dec that \"There are no talks or conversations going on, or scheduled\". That date falls after today, so treat this source with caution.\n\n**4. Already decided?**\n\nNothing I found shows the outcome is settled. The count depends on incidents after 13 Dec, and no timestamps in that window are yet visible.\n\n**Could not find**\n\n- Portal entries after about 9 Dec, or a verified count for 7\u201311 Dec.\n- Any full weekly history of UKMTO \"Attack\" classifications.\n- The date of the gCaptain \"six tankers in four days\" headline.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-11T06:03:23.967432+00:00",
+ "scheduled_resolution_time": "2026-12-26T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the UK Maritime Trade Operations recent incidents portal record at least 4 ship attacks in the vicinity of Iran in the second complete week of December 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46942"
+}
