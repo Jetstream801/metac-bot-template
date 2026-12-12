@@ -1,0 +1,249 @@
+{
+ "accessed_at": "2026-12-12T06:04:54.694631+00:00",
+ "close_time": "2026-12-12T09:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.44435,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.092916,
+   "in": 4664,
+   "out": 3713,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001061,
+   "in": 3111,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.020632,
+   "in": 1966,
+   "out": 1670,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.046448,
+   "in": 4664,
+   "out": 3712,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 20,
+   "cost": 0.004219,
+   "in": 34752,
+   "out": 1489,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038759,
+   "in": 63238,
+   "out": 4871,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.026225,
+   "in": 28399,
+   "out": 6771,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.21336,
+   "in": 11660,
+   "out": 8336,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00073,
+   "in": 1922,
+   "out": 1075,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-12T09:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-12T06:06:40.269493+00:00",
+ "num_forecasters": 108,
+ "open_time": "2026-12-12T06:00:00+00:00",
+ "post_id": 46946,
+ "prediction": 0.39989242483510434,
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47200,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.4,
+   "question_id": 47200,
+   "reasoning": "(a) About 9 days remain. The first preliminary Dec 1\u201320 release is expected around Dec 21, 2026.\n\n(b) The status quo is a No, but only narrowly. The Dec 1\u201310 pace gives roughly $69B for the 20 days. The Nov 1\u201320 pace and the year-on-year growth rates give roughly $74\u201375B, just under or at the line.\n\n**Arithmetic (my calculation):**\n- Dec 1\u201310 exports were $37.67B over 8.5 working days.\n- Dec 11\u201320 has about 7 working days: 6 weekdays plus 2 Saturdays at half-weight, with Dec 20 falling on a Sunday.\n- To top $75B, Dec 11\u201320 needs more than about $37.3B, or roughly $5.3B per working day.\n- That is about 20% above the Dec 1\u201310 daily pace of $4.43B.\n- In 2025, the daily pace in Dec 11\u201320 was about 16% above the Dec 1\u201310 pace (roughly $2.81B vs $2.42B). Applying the same uplift to 2026 gives about $5.1B per day, or about $36B for the period. That puts the total near $73.7B.\n- Holding the Dec 1\u201310 year-on-year growth of 83% against Dec 1\u201320, 2025 gives about $74B.\n- Every approach lands slightly below $75B, but within the normal noise of the data, which is around \u00b1$3B.\n\n(c) **No scenario:** Semiconductor shipments are lumpy and the later-month pickup is only modest, at about $5.0B per day. Dec 11\u201320 comes in around $35B and the total is about $72\u201374B. The Sunday on the 20th and holiday-related slowdowns also work against a big surge.\n\n(d) **Yes scenario:** Strong chip prices and year-end shipment front-loading push Dec 11\u201320 daily exports to the Nov 1\u201320 level of $4.84B or above, and past the $5.3B needed. The total then reaches $75\u201378B, similar to November's $77.4B record.\n\nProbability: 40%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.4,
+   "question_id": 47200,
+   "reasoning": "**(a) Time left:** The first preliminary Dec 1\u201320 release should come out around Dec 21, so about 9 days from now.\n\n**(b) Status quo outcome:** The status quo is that the current pace continues. Dec 1\u201310 came in at $37.67B over 8.5 working days, or $4.43B per day. Over about 15.5 working days that gives roughly $69B, which is a No. The Nov 1\u201320 daily pace of $4.84B gives about $75.0B, which is right at the line.\n\n**Arithmetic:**\n- Dec 11\u201320 has about 7 working days: 6 weekdays plus 2 Saturdays counted as half-days. Dec 20 is a Sunday.\n- To exceed $75B, those days need more than $37.3B, or about $5.33B per day.\n- That is about 20% above the Dec 1\u201310 daily average.\n- In 2025, Dec 1\u201310 was about $20.5B, which I derived from the 83.4% growth figure. Dec 11\u201320 was about $22.5B over 8 working days.\n- That makes the 2025 daily pace about 16% higher in the second 10 days.\n- Applying the same uplift to 2026 gives about $5.14B per day, or about $36B for Dec 11\u201320. The Dec 1\u201320 total would be about $73.7B, slightly under the threshold.\n\nThe estimate is close to the line, and monthly semiconductor shipments are volatile. I put the standard deviation at about $3B.\n\n**(c) No scenario:** Dec 11\u201320 daily exports stay near $4.5\u20135.1B, as the first-half pace or the 2025 seasonal pattern would suggest. Chip shipments plateau after the record first 10 days. Dec 1\u201320 comes in around $69\u201374B.\n\n**(d) Yes scenario:** The usual second-half pickup is stronger than in 2025, with daily exports reaching $5.3B or more as in the Nov 1\u201320 run. Chip and other year-end shipments surge. Dec 1\u201320 comes in above $75B, possibly near $77B like November.\n\nMy central estimate is about $73\u201374B, slightly below the threshold, with substantial uncertainty.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47200,
+   "reasoning": "**(a) Time left:** About 9 days. The Korea Customs Service's Dec 1\u201320 preliminary release is expected around Monday, Dec 21, 2026.\n\n**(b) Status quo:** At the Dec 1\u201310 daily pace ($4.43B per working day over about 15.5 days), the total would be about $68.7B. That resolves **No**. Even the November daily pace only reaches about $75.0B, right at the line.\n\n**(c) No scenario:** Dec 11\u201320 exports run at roughly $4.5\u20135.2B per working day. Chips stay strong but the jump from the first ten days is modest. The 20-day total lands between $70B and $74.9B.\n\n**(d) Yes scenario:** The usual within-month pattern holds, where the second ten days have higher daily exports than the first ten. Add continued semiconductor price and volume acceleration, and Dec 11\u201320 reaches more than $37.3B, about $5.33B per day over 7 working days. The total clears $75B.\n\n**Rationale:**\n- **The bar is high.** Dec 1\u201310 is fixed at $37.67B, so Dec 11\u201320 must average about 20% more per working day than Dec 1\u201310.\n- **Last December gives a benchmark.** I recall Dec 1\u201310, 2025 at about $20.6B. Combined with the reported Dec 1\u201320 total of $43.03B, that implies the second ten days ran roughly 15\u201317% higher per day than the first. Applying that uplift to Dec 1\u201310, 2026 gives about $73.5\u201374B, just short of the threshold.\n- **November suggests the gap can be closed.** Nov 1\u201320 averaged $4.84B per day. If Nov 1\u201310 looked like Dec 1\u201310 (about $4.4B per day), then Nov 11\u201320 ran near $5.3B per day, which is exactly what December needs.\n- **Momentum helps.** Semiconductor-driven growth of 80\u2013100% year on year adds some upside.\n- **Net:** The threshold sits slightly above the central estimate, so this is a bit below a coin flip.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.4,
+   "question_id": 47200,
+   "reasoning": "**(a) Time left:** The first preliminary Dec 1\u201320 release should come around Dec 21, about 9 days from now. The release date is inferred from past timing, not confirmed.\n\n**(b) Status quo outcome:** Extending the current run-rate gives roughly $69\u201375B, mostly just under the line. On a pure status quo basis this leans No, though only slightly.\n\n**Arithmetic:**\n- Dec 1\u201310 is already $37.67B over 8.5 working days, or $4.43B a day.\n- Dec 1\u201320, 2026 should have about 15.5 working days. Dec 11\u201320 has 6 weekdays plus 2 Saturdays counted as half-days, so about 7 days.\n- To exceed $75B, Dec 11\u201320 needs more than about $37.3B, or roughly $5.33B a day. That is about 20% above the Dec 1\u201310 daily pace.\n- In 2025, the Dec 11\u201320 daily pace was about 1.16 times the Dec 1\u201310 pace ($2.81B vs $2.42B). Dec 11\u201320, 2025 had about $22.5B over 8 working days. Applying the same 1.16 ratio gives about $5.14B a day, or roughly $36.0B. That puts the Dec 1\u201320 total near $73.7B, just under the threshold.\n- Applying Dec 1\u201310's 83.4% year-on-year growth to the 2025 Dec 11\u201320 daily pace gives about $5.15B a day, or about $73.7B. Reaching $75B needs about 90% growth.\n- The Nov 1\u201320 daily pace of $4.84B over 15.5 days gives about $75.0B, essentially on the line.\n\n**(c) No scenario:** Dec 11\u201320 shipments only modestly beat the early-December pace, at about $4.8\u20135.2B a day. Chip shipment timing normalizes, and the total lands around $72\u201374.5B. Fewer effective working days or a pause in chip price gains would also produce No.\n\n**(d) Yes scenario:** Chip exports keep surging and year-end shipments are front-loaded, pushing the Dec 11\u201320 daily pace to $5.4B or more. That is similar to or above the November pace. The total then clears $75B, perhaps at $76\u201378B.\n\nThe estimate sits slightly below the line, with wide uncertainty from within-month timing swings.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47200,
+   "reasoning": "**(a) Time left:** About 9 days. The Korea Customs Service should publish the Dec 1\u201320 preliminary figure around Monday, Dec 21, 2026.\n\n**(b) Status quo:** Dec 1\u201310 brought in $37.67B over 8.5 working days, or $4.43B per day. Holding that pace for all 15.5 working days gives about $68.7B, which is No. Applying the same year-on-year growth to the usual within-month pattern gives about $74B, which is also slightly No.\n\n**(c) No scenario:** Dec 11\u201320 exports grow at roughly the same year-on-year rate as Dec 1\u201310 (+83%).\n- In Dec 2025, the second ten days ran about $2.81B per working day, against about $2.42B in the first ten. That is about 16% higher.\n- Applying +83% to that base gives about $5.16B per day. Over 7 working days that is about $36.1B, for a total near $73.8B, just under the line.\n- Any easing in chip shipments, or year-end lumpiness falling on Dec 21\u201331 instead, keeps the total below $75B.\n\n**(d) Yes scenario:** The surge driven by semiconductors keeps accelerating, as it did from October ($61.6B) to November ($77.4B).\n- Dec 11\u201320 needs to average more than about $5.33B per working day. That is about 20% above the Dec 1\u201310 daily rate and about 10% above the Nov 1\u201320 daily average.\n- Large chip or ship shipments clustered mid-month would get it there, since the second ten days of a month typically run 10\u201320% above the first.\n\n**Rationale:**\n- The working-day count checks out against the calendar: Dec 11\u201320 has 6 weekdays plus 2 Saturdays counted as half-days, so 7 days.\n- The required daily rate is somewhat above what the historical within-month uplift implies (about 20% needed versus about 16% typical).\n- Ten-day export figures are volatile, often swinging around \u00b110%, and momentum this year has been extraordinary. The November 20-day figure cleared $75B.\n- The central estimate sits roughly $1\u20131.5B below the threshold, with an uncertainty of several billion dollars. That puts the outcome slightly below a coin flip.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.37,
+   "question_id": 47200,
+   "reasoning": "(a) **Time left:** About 9 days. The Korea Customs Service's Dec 1\u201320 preliminary release is expected around Monday, Dec 21, 2026.\n\n(b) **Status quo:** Projecting the Dec 1\u201310 daily pace ($4.43B) over about 15.5 working days gives about $68.7B. That is No. Even the stronger Nov 1\u201320 pace only reaches about $75.0B, right at the line.\n\n(c) **No scenario:** Dec 11\u201320 has only about 7 working days, versus 8.5 in Dec 1\u201310. The daily rate rises modestly from the first ten days, as it usually does, to around $5.0\u20135.2B/day. Dec 11\u201320 then comes in at about $35\u201336.5B, and the 20-day total lands around $73\u201374B.\n\n(d) **Yes scenario:** Chip shipments, already at record levels, accelerate further near year-end. The daily rate climbs above $5.33B, about 20% higher than Dec 1\u201310. Dec 11\u201320 exceeds $37.3B and the total tops $75B, as in November's $77.4B.\n\n**Rationale:**\n- **What Dec 11\u201320 needs:** Dec 1\u201310 is fixed at $37.67B, so Dec 11\u201320 must exceed $37.33B. That is almost the same dollar amount as the first ten days, but with about 18% fewer working days (7 vs 8.5).\n- **Last year's pattern:**\n  - Dec 1\u201310, 2025 was about $20.54B (implied by the 83.4% growth figure), so Dec 11\u201320, 2025 was about $22.5B.\n  - Daily exports were about $2.42B in the first ten days and about $2.81B in the second, a rise of roughly 16%.\n  - Applying that 16% uplift to 2026 gives 37.67 \u00d7 (7/8.5) \u00d7 1.16 \u2248 $36.0B for Dec 11\u201320, or about $73.7B in total. That falls short of the threshold.\n- **Arguments for Yes:**\n  - Momentum is extraordinary: Nov 1\u201320 averaged $4.84B/day, so there may be a back-loaded pattern within the month.\n  - Ten-day export figures are volatile, typically by about \u00b18\u201310%.\n  - The needed uplift (~20%) is not far beyond the historical one (~16%).\n- **Balance:** The central estimate sits slightly below the threshold, and the uncertainty is wide.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.43,
+   "question_id": 47200,
+   "reasoning": "(a) **Time left:** About 9 days. The Korea Customs Service's Dec 1\u201320 preliminary release is expected around Monday, Dec 21, 2026.\n\n(b) **Status quo:** If Dec 11\u201320 matches the Dec 1\u201310 daily pace of $4.43B, the 20-day total comes to about $68.7B. That would resolve **No**. At the Nov 1\u201320 daily pace ($4.84B), the total is about $75.0B, right on the line.\n\n(c) **No scenario:** Dec 11\u201320 daily exports come in around $4.5\u20135.2B. That is up from the first ten days, but by less than the roughly 20% jump required. Chip shipments plateau after the record first ten days, and the total lands around $70\u201374B.\n\n(d) **Yes scenario:** The usual within-month ramp is strong this time. Dec 11\u201320 averages above about $5.33B per working day, helped by year-end and pre-Christmas front-loading of semiconductor shipments. The total exceeds $75B, as Nov 1\u201320 ($77.4B) did.\n\n**Rationale:**\n- **Working days:** The calendar checks out. Dec 1\u201310 had 8.5 working days, and Dec 11\u201320 has 6 weekdays plus 2 Saturdays at half weight, or 7.0. The total is 15.5.\n- **Required pace:** Dec 11\u201320 must deliver more than $37.33B, or about $5.33B per working day. That is about 20% above the Dec 1\u201310 daily rate.\n- **Within-month pattern:** In Korea the first ten days usually have the weakest daily rate. In Dec 2025, Dec 1\u201310 was roughly $20.6B over 8.5 days (about $2.42B/day). Dec 11\u201320 was roughly $22.4B over 8 days (about $2.8B/day), roughly 15\u201316% higher. The 2025 figures are from my own recollection, not the research brief.\n- **Applying that pattern:** A similar ramp now gives about $5.1\u20135.2B/day, which falls just short. The Nov 2026 analogue points to mid-month daily rates near $5.3B, which is right at the threshold.\n- **Overall:** The momentum in chip exports is extraordinary and volatile, so the outcome is close to a coin flip with a slight lean to No. The status-quo extrapolation falls below the line, and a Yes needs a stronger-than-typical ramp.\n\nProbability: 43%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47200,
+   "reasoning": "**(a) Time left:** About 9 days. The Korea Customs Service's Dec 1\u201320 preliminary release is expected around Monday, Dec 21, 2026.\n\n**(b) Status quo:** Dec 1\u201310 brought in $37.67B over 8.5 working days, or $4.43B per day. At that pace, 15.5 working days gives about $68.7B, which is **No**. To clear $75B, Dec 11\u201320 needs more than about $37.3B over roughly 7 working days. I checked the count against the calendar: Dec 11 is a Friday, then Dec 14\u201318 are weekdays, and the Saturdays of Dec 12 and 19 count as half-days. That requires about $5.33B per day, roughly 20% above the Dec 1\u201310 pace.\n\n**(c) No scenario:** Dec 11\u201320 runs at the usual modest step-up over the first ten days. I take the Dec 1\u201310, 2025 figure as roughly $20.5B, back-calculated from the 83.4% growth rate. That implies Dec 11\u201320, 2025 was about $22.5B over 8 days, or $2.81 per day, about 16% above the first-10-day pace. A 16% step-up now gives about $5.14B per day, or $36B, for a total near $73.7B. Applying the 83.4% year-on-year growth rate to Dec 11\u201320 of last year gives a similar result. Either way it falls short by about $1\u20131.5B.\n\n**(d) Yes scenario:** The chip boom keeps accelerating, as in Nov 1\u201320, when growth was 101.5%. Large semiconductor or ship deliveries land in mid-December and push the daily average to $5.3B or more. Year-on-year growth for Dec 11\u201320 would need to be about 90% or higher, which is plausible given the recent 80\u2013100% range.\n\n**Rationale:** The central estimates cluster at about $73\u201375B, just under the threshold. Within-month back-loading and the strong momentum make Yes quite possible. However, the status quo pace and the seasonal step-up from last year both point slightly below $75B. Lumpy shipments add meaningful variance, roughly \u00b1$3B.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.46,
+   "question_id": 47200,
+   "reasoning": "**(a) Time left:** The Korea Customs Service's Dec 1\u201320 preliminary release is expected around December 21, 2026. That is about 9 days away.\n\n**(b) Status quo:** At the Dec 1\u201310 daily pace of $4.43B over about 15.5 working days, the period totals about $68.7B. That is a No. But the second ten days of a month are usually stronger than the first, so the realistic status quo is close to the line.\n\n**(c) No scenario:** Dec 11\u201320 has only 7 working days, compared with 8 in the same window of 2025. If daily exports rise by the usual within-month amount (about 16% in Dec 2025), Dec 11\u201320 comes to about $36.0B and the 20-day total to about $73.7B, which is a No. A slight cooling in chip shipments would also produce a No.\n\n**(d) Yes scenario:** The chip boom keeps accelerating, as it did in Nov 1\u201320 (daily average up 95% year on year), and year-end shipment pushes add to it. Dec 11\u201320 daily exports reach $5.3B or more, about 90% above Dec 11\u201320, 2025's $2.81B per day, and the total tops $75B.\n\n**Rationale:**\n- **What Dec 11\u201320 must deliver:** Dec 1\u201310 contributed $37.67B, so Dec 11\u201320 needs more than $37.33B. Over 7 working days that is about $5.33B per day.\n- **Dec 2025 pattern:** Dec 1\u201310, 2025 was about $20.54B (implied by the 83.4% growth), leaving about $22.49B for Dec 11\u201320, 2025.\n  - Daily exports were about $2.42B in the first ten days and about $2.81B in the second, a ratio of about 1.16.\n  - Applying that ratio to this year gives about $5.14B per day. That is just short of what is needed.\n- **Year-on-year framing:** Exceeding $75B over 15.5 days requires about 85% daily growth for the whole 20-day period.\n  - Dec 1\u201310 showed 83.4%.\n  - Nov 1\u201320 showed 95%.\n- **Overall:** This is essentially a coin flip, tilted slightly toward No because Dec 11\u201320 has one fewer working day and the Dec 1\u201310 growth rate came in just under what is required.\n\nProbability: 46%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.33,
+   "question_id": 47200,
+   "reasoning": "(a) **Time left:** About 9 days. The Korea Customs Service's preliminary Dec 1\u201320 release is expected around Monday, December 21, 2026. That date is inferred from past release timing, not a confirmed calendar.\n\n(b) **Status quo:** If the Dec 1\u201310 daily pace ($4.43B per working day) simply continued, Dec 1\u201320 would total about $68.7B. That resolves **No**. Even November's 20-day daily average ($4.84B) gives only about $71.5B for Dec 1\u201320, because December's period has 15.5 working days rather than 16.\n\n(c) **No scenario:** Dec 11\u201320 has 7 working days: Friday the 11th, Monday\u2013Friday the 14th\u201318th, and two Saturdays counted as half-days. Exports in that stretch come in around $33\u201336B, a daily pace up 5\u201315% on the first ten days. That would be a normal second-decade uplift, and the total would land at roughly $71\u201374B.\n\n(d) **Yes scenario:** Lumpy semiconductor shipments, booming chip prices and year-end order pulls push Dec 11\u201320 daily exports above about $5.33B. That is roughly 20% above the Dec 1\u201310 pace and about 10% above November's 20-day average. The total would then clear $75B, much as Nov 1\u201320 hit a record $77.4B.\n\n**Rationale:**\n- Exports need to exceed about $37.3B in Dec 11\u201320, against $37.67B already booked over 8.5 working days in Dec 1\u201310.\n- The second ten days of a month are usually stronger per day than the first ten. In Dec 2025, the implied daily rate rose from about $2.42B (Dec 1\u201310) to about $2.81B (Dec 11\u201320), a 16% increase.\n- Applying the same 16% uplift gives about $5.14B per day, or about $36.0B over 7 days. The total would be about $73.7B, short of the threshold.\n- Hitting the line requires roughly a 20% uplift. That is plausible given explosive and accelerating chip-driven growth, and the November record shows such levels are achievable. Still, it is above the typical pattern.\n- The calendar works against Yes: one fewer working day than the comparable 2025 period, and fewer days than November's 16.0.\n- Ten-day chip shipment figures are volatile enough that Yes remains meaningfully possible, but No is the more likely outcome.\n\nProbability: 33%",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Bottom line for the rundown:** The threshold is close to the current run-rate. Dec 1\u201310 is already in hand, so the question comes down to whether Dec 11\u201320 keeps pace. I did not produce a forecast.\n\n**Current state (as of Dec 12, 2026)**\n\n- **Dec 1\u201310, 2026 (preliminary, released Dec 11):** Exports were $37.668 billion on a customs-clearance preliminary basis, up 83.4% from a year earlier. The period had 8.5 working days, the same as a year earlier. Average daily exports ... rose 83.4% to $4.43 billion. Chips were $18.123 billion, a record for the Dec. 1-10 period.\n- **Nov 1\u201320, 2026 (the most recent comparable 20-day release):** Exports came to $77.4 billion on a preliminary customs-clearance basis, up 101.5% from a year earlier. That period had 16.0 working days, and average daily exports rose 95.2% to $4.84 billion.\n- **Dec 1\u201320, 2025 (prior-year base):** Exports climbed 6.8 percent from a year earlier to US$43.03 billion. Average daily exports, adjusted for working days, rose 3.6 percent to US$2.61 billion. That implies roughly 16.5 working days (my calculation).\n\n**Arithmetic on the threshold (my calculation, not from sources)**\n\n- Dec 1\u201320, 2026 should have about 15.5 working days: 8.5 for Dec 1\u201310 (confirmed) plus about 7 for Dec 11\u201320 (6 weekdays plus 2 Saturdays counted as half-days). The Saturday convention is consistent with the 16.0 days reported for Nov 1\u201320, but I did not find a source stating it directly.\n- To exceed $75B, Dec 11\u201320 needs more than about $37.3B, which is roughly $5.3B per working day. That is about 10% above the Nov 1\u201320 daily average ($4.84B) and about 20% above the Dec 1\u201310 daily average ($4.43B).\n- Simple extrapolations: the Dec 1\u201310 daily pace over 15.5 days gives about $68.7B. The Nov 1\u201320 daily pace gives about $75.0B, essentially at the line. Applying Dec 1\u201310's 83.4% year-on-year growth to the 2025 daily average gives about $74B.\n\n**Scheduled before close**\n\n- The Dec 1\u201320 preliminary release should come around Dec 21, 2026 (a Monday). This is an inference from past timing: the Jan 2026 20-day data came out on the 21st, and Dec 2025's came on Monday the 22nd, when the 21st fell on a Sunday. I did not find a confirmed release calendar.\n- No full-month December 2026 figure exists yet, and I did not find the full November 2026 monthly total.\n\n**Base rates and recent trend**\n\n- Nov 1\u201320, 2026 was the highest ever recorded for the first 20 days of any month, and Dec 1\u201310 set a record for any 10-day period. The previous 10-day record was $35.1 billion set in September this year.\n- Year-on-year growth has been very strong and accelerating: Jan 1\u201320, 2026 was up 14.9% year-on-year to USD 36.36 billion, while Nov 1\u201320 rose 101.5% and Dec 1\u201310 rose 83.4%. Growth is concentrated in semiconductors (Dec 1\u201310 chips were 48.1% of total exports).\n- Full-month context: In December 2025, outbound shipments rose 13.4% yoy to USD 69.58 billion, and exports surged 33.9% yoy to USD 65.85 billion in January 2026.\n- Sources did not give a Dec 11\u201320 daily breakdown, a Nov 1\u201310 figure, or a working-day rule from the customs agency, so I could not check the within-month pattern beyond 2025.\n\n**If nothing changed**\n\n- The question resolves on the first preliminary Dec 1\u201320 release (exports row, Dec 1\u201320 column). Yes requires a figure above $75.0B. Dec 1\u201310 has already contributed $37.7B, so the outcome depends almost entirely on Dec 11\u201320 exports. Any later revision does not count.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** I found nothing showing the question is already decided. The Dec 1\u201320 release is not out, and the result depends on Dec 11\u201320.\n\n**Primary source**\n- The Dec 1\u201310 figure matches the Korea Customs Service's Dec 11 preliminary release as reported by Yonhap and others: $37.67 billion, a record for the first 10 days of any month. I did not check the customs site directly.\n- The Dec 1\u201320 release date (Dec 21) is still my inference, not a confirmed calendar.\n\n**Base rate**\n- The prior record for Dec 1\u201320 was $40.3 billion, set the year before. Dec 1\u201320, 2025 then reached $43.0 billion, up 6.8%.\n- In the sources I found, no 20-day figure has exceeded $75B except Nov 1\u201320, 2026 ($77.4B, from the first rundown; I did not re-verify it).\n- Growth has accelerated sharply: Jan 1\u201320, 2026 exports rose 14.9% to $36.36 billion.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-12T06:05:58.111278+00:00",
+ "scheduled_resolution_time": "2026-12-30T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will South Korea export more than US$75 billion in goods in the first 20 days of December 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46946"
+}
