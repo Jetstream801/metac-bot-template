@@ -1,0 +1,249 @@
+{
+ "accessed_at": "2026-12-12T00:00:59.163848+00:00",
+ "close_time": "2026-12-12T03:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.479338,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.107968,
+   "in": 6462,
+   "out": 4106,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001118,
+   "in": 3920,
+   "out": 1452,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.019268,
+   "in": 2259,
+   "out": 1475,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.048264,
+   "in": 6462,
+   "out": 3534,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 20,
+   "cost": 0.004354,
+   "in": 35100,
+   "out": 1687,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038865,
+   "in": 63510,
+   "out": 5028,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025023,
+   "in": 25905,
+   "out": 4865,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.23322,
+   "in": 16155,
+   "out": 8430,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001258,
+   "in": 2876,
+   "out": 1940,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-12T03:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-12T00:02:34.981795+00:00",
+ "num_forecasters": 8,
+ "open_time": "2026-12-12T00:00:00+00:00",
+ "post_id": 46945,
+ "prediction": 0.32177462414160085,
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47199,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.27,
+   "question_id": 47199,
+   "reasoning": "**(a) Time left:** The window ends Dec 27, 2026, so about 15 days remain. TSA posts daily counts with a short lag, so the outcome should be known by about Dec 28\u201329.\n\n**(b) Status quo:** The threshold of 18,365,751 is about 2.62M per day. It is probably the 2025 weekday-aligned week (Mon Dec 22 to Sun Dec 28). I could not confirm that, but my rough sum of the known 2025 daily counts lands near 18.0\u201318.5M. The 2026 trend is flat to slightly negative: Thanksgiving week was -0.8% year over year, the Thanksgiving record day was missed, and summer and fall ran 2\u20133% below 2025. Under the status quo, the record is not broken.\n\n**(c) No scenario:** Demand stays 0\u20133% below 2025, as it has since summer. Christmas falls on a Friday, so the 2026 window (Christmas-4 to Christmas+2) misses the big post-Christmas Sunday-after peak that the 2025 window contained. That 2025 day, Dec 28, drew about 2.92M. Weather disruptions or capacity limits would add to the shortfall. The total then lands around 17.8\u201318.3M.\n\n**(d) Yes scenario:** Holiday-specific demand outperforms the weak 2026 trend, as Thanksgiving week did against its projection. Friday Christmas adds long-weekend travel on Dec 26\u201327 and strong Dec 22\u201323 departures. The total edges just past 18.37M, which would need roughly flat to +1% growth.\n\nThe threshold is near the likely level and the calendar shift is a small headwind, so I lean No.\n\nProbability: 27%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.33,
+   "question_id": 47199,
+   "reasoning": "(a) The outcome is known once TSA posts the Dec 27 count, which should be around Dec 28\u201330. That is about 16\u201318 days from now.\n\n(b) **Status quo.** There is no record yet. The 2026 trend is flat to slightly negative against 2025. Year-to-date volume is down about 0.7%, Thanksgiving week was down 0.8%, and the Thanksgiving daily record was not broken. If that continues, the week lands at or slightly below last year's comparable week, so the status quo points to No.\n\nThe threshold of 18,365,751 is probably the 2025 Dec 22\u201328 total or another record window, but I could not confirm that. The five 2025 days I could source sum to about 12.84M. Dec 26 and Dec 27, 2025 are missing, and my rough guess is that they total about 5.2\u20135.4M. That would put the 2025 week near 18.0\u201318.2M, and the threshold would then need roughly 1% growth over 2025.\n\n(c) **No scenario.** Demand stays flat or slightly down, as it has since the summer. Airfares, capacity or weather trim volumes, or a funding lapse or delay affects TSA or FAA operations. The Dec 21\u201327 sum then comes in around 18.0\u201318.3M, just short of the threshold.\n\n(d) **Yes scenario.** The Friday Christmas calendar concentrates travel into the Dec 23 and Dec 27 peaks, and reported airline demand for the holidays is strong. TSA has beaten its own 2026 forecasts, including Thanksgiving week. The sum then reaches about 18.4M or more, with Sunday Dec 27 near 3M.\n\nI put the chance somewhat below even because the trend is slightly negative and the threshold is probably at or above the 2025 total.\n\nProbability: 33%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.2,
+   "question_id": 47199,
+   "reasoning": "**(a) Time left:** The window ends Dec 27, 2026, 15 days from now. The TSA portal may not post the Dec 27 count until about Dec 28 or later, so the outcome should be known by roughly Dec 29\u201331.\n\n**(b) Status quo:** The threshold of 18,365,751 is probably the 2025 Dec 22\u201328 total, which is the previous record. I could not confirm that. Recent 2026 volumes run flat to slightly below 2025: Thanksgiving week was -0.8%, year-to-date through Nov 22 was -0.7%, and several fall weeks were down 2\u20133%. Under a flat-to-slightly-lower trend, the status quo points to No.\n\n**Calendar shift:** The 2025 window (Dec 22\u201328) included the Sunday Dec 28 peak of 2.92M, plus strong Dec 22\u201323 days of about 2.8M each. The 2026 window (Dec 21\u201327) ends on Sunday Dec 27. That day will be busy, but probably below the 2025 peak, because the biggest return day, Monday Dec 28, falls outside the window. The window also starts on Monday Dec 21, which is a weaker pre-holiday day than Tuesday Dec 22 was in 2025.\n\n**Rough 2026 estimate:** My day-by-day guess is Mon 2.6M, Tue 2.7M, Wed 2.7M, Thu 2.2M, Fri 2.0M, Sat 2.5M and Sun 2.9M. That sums to about 17.6\u201318.0M, below the threshold. This is my own rough estimate, not sourced data.\n\n**(c) No scenario:** Demand stays flat or slightly down year over year. The calendar leaves the 2026 window without a second peak day, and the total lands around 17.6\u201318.2M. Weather disruptions, a TSA or FAA funding lapse, or delayed data could also push the outcome toward No.\n\n**(d) Yes scenario:** Airline demand is strong, as the record holiday-demand headlines suggest. TSA again beats its forecast, as it did at Thanksgiving. Travel compresses into the weekends around a Friday Christmas, and Sunday Dec 27 plus Dec 21\u201323 come in near 2.9M and 2.8M. That would lift the seven-day total past 18.37M.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.35,
+   "question_id": 47199,
+   "reasoning": "**(a) Time until the outcome is known:** About 2\u20133 weeks. The window runs Dec 21\u201327, 2026. TSA posts counts on weekdays, and holiday weeks can lag, so the full sum should be available around Dec 28\u201330, 2026.\n\n**(b) Status quo outcome:** Probably No.\n- The threshold almost certainly equals the 2025 comparable window, Mon Dec 22 to Sun Dec 28, 2025. The five known 2025 days sum to about 12.84M. That leaves about 5.5M for Dec 26\u201327, which is consistent with typical post-Christmas volumes.\n- 2026 volumes are running slightly below 2025: year-to-date about \u22120.7%, Thanksgiving week \u22120.8%, and summer and October weaker.\n- If that trend holds, the 2026 window falls just short.\n\n**(c) No scenario:** Demand stays about 0.5\u20131% below 2025.\n- The calendar shift also hurts. With Christmas on Friday, many travelers return the weekend of Jan 2\u20133, so Sun Dec 27, 2026 is lower than the 2.92M Sun Dec 28, 2025 peak.\n- The total lands around 18.0\u201318.3M.\n\n**(d) Yes scenario:** Reports of record airline holiday bookings prove right.\n- Four pre-Christmas travel days (Dec 21\u201324) fall inside the window, and they are strong, each around 2.7\u20132.9M.\n- Sun Dec 27 still draws a heavy return crowd. The total edges past 18.37M by a small margin.\n\n**Rationale:** The threshold is effectively \"beat last year's same-weekday window.\" The 2026 trend has been flat to slightly negative, and the Thanksgiving record was narrowly missed. Two things argue against a confident No:\n- The calendar shift's effect is ambiguous. The window gains a pre-Christmas weekday but loses a day of return travel.\n- The margins are under 1%, so noise matters.\n\nWeighting the status quo of slight year-over-year declines, I lean No, but not strongly.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.35,
+   "question_id": 47199,
+   "reasoning": "**(a) Time until the outcome is known:** About 2\u20133 weeks. The window ends Sunday, Dec 27, 2026. TSA posts daily counts on weekdays, with possible holiday delays, so all seven days should be published by roughly Dec 28\u201330.\n\n**(b) Status quo outcome:** No, by a small margin. The threshold of 18,365,751 (about 2.62M/day) is very likely the 2025 Mon\u2013Sun Christmas-week total (Dec 22\u201328, 2025). The five 2025 days I can source sum to about 12.84M, which leaves about 2.76M/day for Dec 26\u201327. That is plausible, so the threshold is consistent with the 2025 total. In 2026, TSA volume has run slightly below 2025:\n- Year-to-date is about -0.7%.\n- Thanksgiving week was -0.8%.\n- Summer and October were weaker.\n\nA flat-to-down year implies a sum just under the threshold.\n\n**(c) Scenario for No:** The trend of roughly -1% year over year continues. The calendar also hurts slightly. In 2025 the window ended on Sunday Dec 28, the season's peak day (2.92M). In 2026, Sunday Dec 27 comes only two days after Christmas, so many travelers return later, around Jan 2\u20133. Meanwhile Christmas Eve and Christmas Day stay low. There is also a possible TSA/FAA funding lapse after Dec 11, which could disrupt operations or perceptions. Together these keep the total around 18.0\u201318.3M.\n\n**(d) Scenario for Yes:** Reports of record airline holiday bookings hold up. TSA keeps beating its own projections, as it did at Thanksgiving. The window also captures strong early departures on Mon Dec 21 and Tue Dec 22, plus a busy Sat\u2013Sun return on Dec 26\u201327. Volumes come in about 0.5\u20131% above 2025, which is enough to clear the threshold.\n\n**Rationale:** The threshold is almost certainly last year's figure, so the question is essentially whether this year's week beats last year's. Two things favor No:\n- The prevailing 2026 trend is slightly negative, and the near-record-but-short Thanksgiving is the most relevant recent analogue.\n- The calendar shift likely moves some return travel out of the window.\n\nHoliday-specific demand reports are somewhat positive, and year-over-year differences are small enough that noise matters. So this is a moderate lean toward No rather than a strong one.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.33,
+   "question_id": 47199,
+   "reasoning": "(a) **Time left:** The window runs Dec 21\u201327, 2026. Sunday's count will likely post Dec 28\u201329, possibly later because of holiday-week delays. The outcome should be known in about 2.5 weeks.\n\n(b) **Status quo:** No. The threshold of 18,365,751 is almost certainly the 2025 total for the same Monday-to-Sunday Christmas week (Dec 22\u201328, 2025). The five 2025 days I could source sum to 12.84M. That leaves about 5.53M for Dec 26\u201327, which is plausible for a Friday and Saturday after Christmas. 2026 volumes have run slightly below 2025: year-to-date about -0.7%, Thanksgiving week -0.8%, and summer and October weaker. If that trend holds, the 2026 week falls short.\n\n(c) **No scenario:** Demand stays roughly 0.5\u20131% below 2025. The calendar does not help either:\n- In 2025, the window included three strong post-Christmas days: Friday the 26th, Saturday the 27th and Sunday the 28th at 2.92M.\n- In 2026, Christmas Eve and Christmas Day (Thursday and Friday) are the two weakest days. Saturday the 26th is likely soft, so only Sunday the 27th is a clear peak.\n\nA plausible build is about 2.7 + 2.8 + 2.85 + 2.3 + 2.0 + 2.5 + 2.9, or roughly 18.0\u201318.2M. That is under the threshold. Weather disruptions or a TSA funding lapse would push further toward No.\n\n(d) **Yes scenario:** Airline reports of record holiday bookings prove right. Christmas on a Friday shifts departures into Mon\u2013Wed, Dec 21\u201323, giving three days near or above 2.8M. Saturday the 26th and Sunday the 27th then run strong, with Sunday above 3M. The week totals about 18.4M or more.\n\n**Rationale:** Every holiday period from 2023 to 2025 set records, but 2026 has broken that pattern. Thanksgiving fell short of the prior year and the daily record, and year-to-date volume is down. The threshold appears to require roughly flat-to-up year-over-year growth on a calendar that is neutral or slightly unfavorable. Positive booking signals and TSA beating its own projections keep this from being a strong No.\n\nProbability: 33%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.36,
+   "question_id": 47199,
+   "reasoning": "(a) **Time left:** The window runs Mon Dec 21 to Sun Dec 27, 2026. TSA posts counts on weekday mornings and may delay them over the holidays, so the full total should be known around Dec 28\u201329, about 2\u20132.5 weeks from today.\n\n(b) **Status quo:** The threshold is very likely the 2025 total for the comparable Mon\u2013Sun window (Dec 22\u201328, 2025). Five sourced 2025 days sum to about 12.84M. That leaves about 5.52M for Dec 26\u201327, or roughly 2.76M per day, which is plausible. So the threshold is effectively \"beat last year's Christmas week.\"\n\n2026 volumes are running flat to slightly down:\n- Year to date is about \u22120.7%.\n- Thanksgiving week was \u22120.8%, and its single-day record went unbroken.\n- Summer and October were down about 2\u20133%.\n\nIf that trend holds, the 2026 total lands just under the threshold. The status quo is No.\n\n(c) **No scenario:** Volumes stay about 0.5\u20131% below 2025. Christmas on a Friday also shifts the heaviest return traffic to Sunday Jan 3 rather than Dec 27. The 2025 window captured a 2.92M Sunday peak on Dec 28; Dec 27, 2026 comes in lower, and the week total falls short by a few hundred thousand.\n\n(d) **Yes scenario:** Airlines report record holiday demand, and the Friday Christmas pulls more trips into the window. In particular, Mon Dec 21 through Wed Dec 23 are three full high-volume pre-holiday days. Sunday Dec 27 still draws a strong return peak, and the total edges above 18.37M by about 1%.\n\n**Rationale:** The calendar shift could help or hurt, so its net effect is roughly neutral. The underlying 2026 trend is slightly negative. The margin is thin either way, since a \u00b11% swing decides the outcome, which keeps the forecast from being extreme. I lean No, in line with the status quo and the recent near-misses, including Thanksgiving.\n\nProbability: 36%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.35,
+   "question_id": 47199,
+   "reasoning": "**(a) Time left:** The window closes Sunday, Dec 27, 2026, and TSA posts weekend counts on the next business day. The outcome should be known around Dec 28\u201329, 2026, about 16\u201317 days from now.\n\n**(b) Status quo:** No record. Volumes in 2026 have been flat to slightly down from 2025. Year-to-date was about -0.7%, Thanksgiving week -0.8%, and summer and October weeks were lower. The threshold of 18,365,751 is almost certainly the 2025 Mon Dec 22\u2013Sun Dec 28 total. The five known 2025 days sum to about 12.84M, and the remaining two (Fri/Sat after Christmas) would need about 2.76M each, which fits typical counts for those days. Matching last year's pace therefore gives roughly a coin flip at best, and the current trend points slightly below it.\n\n**(c) No scenario:** Demand stays about 0.5\u20131% below 2025. The 2026 calendar is also slightly worse:\n- Christmas Eve (Thu) and Christmas Day (Fri) are both weak days, around 2.0\u20132.2M.\n- Saturday Dec 26 comes in near 2.5\u20132.6M.\n- Part of the return surge shifts to Sunday Jan 3, outside the window.\n\nThat puts the total near 18.0\u201318.2M. Weather disruptions or fallout from the TSA/FAA funding deadline would push it lower.\n\n**(d) Yes scenario:** Reported strong airline holiday demand holds up.\n- Mon\u2013Wed Dec 21\u201323 each run about 2.8\u20132.9M, since Wednesday becomes a full pre-holiday peak day.\n- Sunday Dec 27 becomes a major return day above 3.0M, because the Friday Christmas compresses short trips into the following weekend.\n- Saturday Dec 26 holds near 2.7M.\n\nThat lifts the sum past 18.37M.\n\n**Rationale:** My rough day-by-day estimate for 2026 is about 2.75 + 2.85 + 2.85 + 2.2 + 2.0 + 2.6 + 2.85, or roughly 18.1M, a bit under the threshold.\n- **Against:** The underlying trend is slightly negative year-over-year, and two of the seven days are structurally weak holiday days.\n- **For:** The Friday-Christmas calendar does put a strong pre-holiday Wednesday and a strong return Sunday inside the window. TSA has beaten its own projections, and multi-week holiday totals rose again in 2025.\n- **Uncertainty:** It is high, because I can't verify the threshold's exact composition and calendar shifts can move a week's total by about 2%.\n\nWeighting the status quo of flat-to-down volumes, I lean No.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.25,
+   "question_id": 47199,
+   "reasoning": "**(a) Time until the outcome is known:** About 2\u20133 weeks. The window closes Sunday, Dec 27, 2026. TSA posts counts on weekday mornings and holiday weeks can be delayed, so the full sum should be checkable around Dec 28\u201330.\n\n**(b) Status quo outcome:** No. The threshold of 18,365,751 is very likely the 2025 Mon\u2013Sun total for Dec 22\u201328. The five sourced 2025 days sum to 12.84M. That leaves about 5.5M for Dec 26\u201327, a plausible amount. 2026 volumes are running about 0.7\u20130.8% behind 2025, both year-to-date and over Thanksgiving week. Thanksgiving also failed to set a daily record. Flat-to-down traffic means the comparable week would fall short.\n\n**(c) No scenario:** The calendar hurts the window. In 2025 the window included Friday, Dec 26 (about 2.8M) and Sunday, Dec 28 (2.92M), both strong post-Christmas days. In 2026, Dec 26 is a Saturday, which tends to be weaker, and Christmas Day falls on Friday. Much of the return travel shifts to Jan 2\u20133, after the window. A rough day-by-day estimate for 2026:\n\n| Day | Estimate |\n|---|---|\n| Mon Dec 21 | ~2.70M |\n| Tue Dec 22 | ~2.75M |\n| Wed Dec 23 | ~2.80M |\n| Thu Dec 24 | ~2.30M |\n| Fri Dec 25 | ~2.00M |\n| Sat Dec 26 | ~2.40M |\n| Sun Dec 27 | ~2.85M |\n| **Total** | **~17.8M** |\n\nThat is about 3% below the threshold. Modestly negative year-over-year demand, or any disruption from TSA/FAA funding or weather, would widen the gap.\n\n**(d) Yes scenario:** Airlines' reported \"record\" Christmas demand is real. December runs flat to positive year over year, unlike the slightly negative fall. A Friday Christmas pushes heavy departures into Mon\u2013Wed Dec 21\u201323, and Sunday Dec 27 becomes a near-3M return day. Together these push the seven-day sum past 18.37M.\n\n**Rationale:** The trend in 2026 is slightly negative, and the calendar shift moves a strong post-Christmas Friday out of the window. Uncertainty remains because the threshold's origin is unconfirmed, airline demand is reported as strong, and calendar effects are hard to estimate precisely. I lean No with moderate confidence.\n\nProbability: 25%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.3,
+   "question_id": 47199,
+   "reasoning": "**(a) Time until the outcome is known:** About 2\u20133 weeks. The window closes Sunday, Dec 27, 2026. TSA posts counts on weekdays and holiday weeks can be delayed, so the full sum should be available around Dec 28\u201330.\n\n**(b) Status quo outcome:** No, leaning. The threshold of 18,365,751 is almost certainly the 2025 Mon\u2013Sun total for Dec 22\u201328. The five sourced 2025 days leave about 5.5M for Dec 26\u201327, roughly 2.76M each, which is plausible for a Friday and Saturday after Christmas. 2026 volumes are running slightly below 2025: about \u20130.7% year to date and \u20130.8% for Thanksgiving week. Summer and October were weaker still. With flat-to-negative growth, a record is not the default.\n\n**Calendar effect:**\n- In 2025 (Christmas on Thursday), the window held two strong pre-Christmas weekdays, the Christmas Eve and Christmas Day lows, and three strong post-Christmas days (Fri 26, Sat 27, Sun 28 peak of 2.92M).\n- In 2026 (Christmas on Friday), the window holds three strong pre-Christmas weekdays (Dec 21\u201323), the Eve and Christmas lows, then Sat Dec 26 and Sun Dec 27.\n- So 2026 gains a pre-holiday Wednesday but loses a post-holiday Friday.\n- A Saturday right after Christmas tends to be softer, and many return trips will shift to the Jan 2\u20133 weekend.\n- A rough projection for 2026: Mon 2.7, Tue 2.8, Wed 2.75, Thu 2.2, Fri 2.0, Sat 2.5, Sun 2.85 (millions). That totals about 17.8M, below the threshold.\n\n**(c) No scenario:** Demand stays about 1% below 2025, and the Friday Christmas pushes returns into the New Year weekend. Saturday Dec 26 comes in around 2.4\u20132.5M, and the week totals about 17.7\u201318.2M.\n\n**(d) Yes scenario:** Airlines' reported record holiday demand shows up as strong year-over-year growth in December. The Friday-Christmas calendar packs Mon\u2013Wed travel very densely, at 2.8M+ each, and Sunday Dec 27 tops 3M. The total edges past 18.37M.\n\n**Rationale:** The status quo (2026 volumes trending slightly below 2025) and a calendar that is neutral to slightly unfavorable both point to No. The uncertainties are the threshold's exact origin, my rough modeling of daily calendar effects, and the reports of strong airline holiday bookings.\n\nProbability: 30%",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: US Christmas air travel 2026 (TSA Mon Dec 21 to Sun Dec 27, 2026; threshold 18,365,751)**\n\n**Current state (as of Dec 12, 2026)**\n\n- **Threshold origin not confirmed.** I could not find the source of the 18,365,751 figure. It is probably a 2025 comparable-window total, but I could not verify that. The window is Monday through Sunday and includes Christmas Day (Friday, Dec 25, 2026).\n- **2025 comparable-window data is partial.** TSA's 2025 holiday projection was 44.3 million for Dec 19 to Jan 4, with the busiest day expected on Dec 28. The peak travel day was expected to be Sunday, Dec. 28, with approximately 2.86 million passengers. A later summary reports the actual Dec 28, 2025 count as 2.92 million travelers, about 18% above an average day. Other known 2025 daily counts are Dec 23 at 2,822,653 and Christmas Day at 2,066,118. I could not assemble a full seven-day 2025 total to check the threshold against. Note that one source reports 30-airport counts (e.g., Dec 28 at 1,722,083), which are a different scope and should not be mixed with national totals.\n- **Holiday 2025 season total.** One summary says TSA screened nearly 45.0 million travelers over the 2025-2026 winter holidays, above its projection. This is a secondary source, and I could not check it against TSA directly.\n- **Recent 2026 trend is flat to slightly negative.** For Thanksgiving week, TSA screened about 17.8 million, exceeding its pre-holiday projection of 17.6 million passengers, but the holiday week ran 0.8% behind 2025. Sunday, Nov 29, 2026 reached 3,043,874, about 90,700 short of the all-time record set on Nov 30, 2025.\n- **Summer and fall were weaker.** One analysis found that TSA screened 204.15 million flyers June 21 to September 7, down 5.76 million from 2025. In October, one reported week was about 373,000 fewer than the same weekdays a year earlier, and the prior week was down 2.7%.\n- **Conflicting signals on July 4.** One source reports a record July 4 period with air travel's 0.2% increase over 2025 is a record, but a slender one. Another says the July 4 period drew about 18.3 million travelers against TSA's 18.7 million projection. I could not resolve which is correct.\n- **Early-December 2026 daily counts** are available on TSA's portal: Dec 5 at 1,893,622; Dec 6 at 2,394,801; Dec 7 at 2,274,775; Dec 8 at 1,909,843; Dec 9 at 2,084,658; Dec 10 at 2,482,798. I did not find the matching 2025 December figures, so I cannot compute a year-over-year change for December.\n\n**Scheduled before the question closes**\n\n- **TSA Christmas/New Year projection: not found.** Last year TSA issued its holiday projection on Dec 22, 2025. A 2026 equivalent may come in the week of Dec 18 to 22, but I found nothing confirmed.\n- **AAA and Airlines for America Christmas forecasts for 2026: not found.**\n- **FAA holiday forecast:** For Thanksgiving, the FAA forecast more than 417,000 forecast flights over a nine-day period. I found no equivalent Christmas forecast.\n- **Resolution data lag:** The TSA portal posts daily counts after the fact, so all seven days (through Dec 27) must be published before the question can be checked.\n\n**Base rates and history**\n\n- **Holiday records have been common in recent years.** TSA screened 39 million individuals from Dec. 19, 2024, to Jan. 2, 2025, which it called its busiest end-of-year period. The 2025 holiday window was higher still.\n- **Single-day records are rarer.** The all-time daily record is 3,134,613 travelers screened on 30 November 2025. The Dec 28, 2025 count of about 2.92 million is the highest Christmas-period day since 2019 in TSA's daily data, per one source.\n- **Multi-week totals have grown each year**, per one source covering Dec 18 to Jan 5: 46.3 million people in 2023, 49.0 million in 2024 and 50.1 million in 2025.\n- **The 2026 pattern differs.** Several 2026 comparisons are at or below 2025, and the Thanksgiving daily record was not broken.\n\n**If nothing changes (status-quo resolution)**\n\n- The question resolves Yes only if the Mon Dec 21 to Sun Dec 27, 2026 TSA sum exceeds 18,365,751. That is an average of about 2.62 million per day across the seven days.\n- Recent 2026 comparisons (Thanksgiving week -0.8%, October weeks -2% to -2.7%) point to flat-to-lower year-over-year volumes. Whether that matters depends on whether the threshold equals the 2025 comparable-window total, which I could not confirm.\n- The Christmas-week outcome also depends on the calendar: in 2026, Christmas falls on a Friday, while the 2025 comparison window had Christmas on a Thursday.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- Multi-week holiday totals have risen three years running. TSA counted 46.3 million people in 2023, 49.0 million in 2024 and 50.1 million in 2025 for Dec 18 to Jan 5. That is roughly +6% in 2024 and +2% in 2025.\n- Single-day records are rarer. The Dec 28, 2025 count of 2,924,593 was the highest Christmas-period day since 2019.\n- Thanksgiving 2026 was not a record. Its Sunday peak was more than 3 million, making it the fifth-busiest day in TSA history.\n\n**Threshold check (not resolved)**\n- I could not find a full 2025 Dec 22\u201328 total. Five 2025 days I could source sum to about 12.84M: Dec 22 at 2,795,090, Dec 23 at 2,822,653, Dec 24 at 2,236,205, Dec 25 at 2,066,118 and Dec 28 at 2,924,593. Dec 26 and Dec 27 are missing. The threshold would need about 5.5M from those two days, roughly 2.76M each. That is plausible but unverified.\n\n**Primary source**\n- I did not check the TSA portal directly. The first rundown lists Dec 10, 2026 at 2,482,798, and I have no newer value.\n- TSA says its checkpoint totals are updated Monday through Friday by 9 a.m., though holiday-week figures can be delayed. A Sunday Dec 27 count may not post until after Dec 28.\n- The question is not decided. No Dec 21\u201327 counts exist yet. One risk: funding for TSA and FAA is due to expire after December 11, 2026. I did not confirm whether a lapse occurred or whether it affects data publication.\n\n**Strongest evidence against the No lean**\n- Airline demand is reportedly strong. One headline says airlines are heading for record Christmas and New Year holiday demand. I could not retrieve AAA's figures.\n- The calendar helps the window. With Christmas on a Friday, people compress their trips around the weekends on either side of it. Sunday Dec 27 falls inside the window.\n- TSA has beaten its own forecasts in 2026. Thanksgiving week came in above the pre-holiday projection of 17.6 million, and July 2 came in at 2,901,753 against an expected 3 million or more.\n\n**Evidence supporting the No lean**\n- Year-to-date volume is slightly down. Through Nov 22, TSA screened roughly 0.7% fewer than over the same dates in 2025. Thanksgiving week was 0.8% behind 2025 (first rundown).\n\n**Could not find**\n- TSA's 2026 holiday projection, AAA's Christmas figures, Dec 26\u201327, 2025 counts, a full 2025 window total, and any 2026 daily counts after Dec 10.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-12T00:01:48.110218+00:00",
+ "scheduled_resolution_time": "2026-12-28T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will US Christmas air travel in 2026 set a new record?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46945"
+}
