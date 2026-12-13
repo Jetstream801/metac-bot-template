@@ -1,0 +1,829 @@
+{
+ "accessed_at": "2026-12-13T15:12:29.318499+00:00",
+ "close_time": "2026-12-13T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.273357,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000902,
+   "in": 3323,
+   "out": 1139,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011442,
+   "in": 2626,
+   "out": 619,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.026618,
+   "in": 6894,
+   "out": 1283,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024568,
+   "in": 32530,
+   "out": 2630,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024303,
+   "in": 25025,
+   "out": 3600,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.18474,
+   "in": 17235,
+   "out": 5790,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000784,
+   "in": 2001,
+   "out": 1168,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-13T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-13T15:14:09.107293+00:00",
+ "num_forecasters": 267,
+ "open_time": "2026-12-13T15:00:00+00:00",
+ "post_id": 46930,
+ "prediction": {
+  "cdf_size": 11,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.5794428571428571,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.6101428571428571,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.6564,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.7380142857142857,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.7743714285714286,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.8178000000000001,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.8499142857142855,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.8792,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.9056571428571429,
+    "value": 8.5
+   },
+   {
+    "percentile": 1.0,
+    "value": 9.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": false,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 9.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.574648,
+  0.606041,
+  0.652836,
+  0.734634,
+  0.771628,
+  0.815622,
+  0.848415,
+  0.878408,
+  0.905601,
+  1.0
+ ],
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47184,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.5356,
+    0.5762,
+    0.6267,
+    0.697,
+    0.7376,
+    0.7782,
+    0.8188,
+    0.8594,
+    0.9,
+    1.0
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 11,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.5399999999999999,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.58,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.6299999999999999,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.6999999999999998,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.7399999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.7799999999999999,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.82,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.86,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 9.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.5,
+    "zero_point": null
+   },
+   "question_id": 47184,
+   "reasoning": "(a) About 15 days remain until 09:00 GMT on 28 December 2026, when the outcome is known.\n\n(b) If nothing changed, the current yellow alert for three northern regions expires on 13 December, so the count would be 0.\n\n(c) If the current trend continued, a few northern regions would carry yellow alerts. That gives a count of about 0 to 3.\n\n(d) The Met Office outlook for 27 December to 10 January shows a slightly higher than normal chance of cold, mainly in the north. The chance of prolonged cold before Christmas is low, and the pattern is mostly unsettled Atlantic with near or slightly above average temperatures. The Wisevoter report of an amber alert through 5 January is probably misdated from 2025, so I give it little weight.\n\n(e) A low outcome of 0 would come from a mild, unsettled Atlantic pattern with no alerts at all. This is the most likely single outcome.\n\n(f) A high outcome of 9 would come from a widespread cold snap or a prolonged alert, as in late December 2025 when all nine regions were covered. It could also come from an alert extended through the end of December.\n\n(g) Not a traded quantity, so this does not apply.\n\nBase rate: alerts on any given late-December day occur perhaps 35-45% of the time in recent winters, and when they occur they often cover many regions. A 15-day horizon leaves a lot of uncertainty, so I put about 55% on 0. The remaining mass sits mostly on small northern alerts (1 to 3 regions) and a fat tail at 9.\n\nOutcome 0: 54%\nOutcome 1: 4%\nOutcome 2: 5%\nOutcome 3: 7%\nOutcome 4: 4%\nOutcome 5: 4%\nOutcome 6: 4%\nOutcome 7: 4%\nOutcome 8: 4%\nOutcome 9: 10%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.6544,
+    0.6851,
+    0.7158,
+    0.7762,
+    0.8069,
+    0.8376,
+    0.8683,
+    0.899,
+    0.9297,
+    1.0
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 11,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.6599999999999999,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.69,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.72,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7799999999999999,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8099999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.84,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.87,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.93,
+      "value": 8.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 9.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.5,
+    "zero_point": null
+   },
+   "question_id": 47184,
+   "reasoning": "(a) The outcome is known on 28 December 2026, 15 days from today (13 December).\n\n(b) If nothing changed, the current alert ends on 13 December and the count would be 0.\n\n(c) If the current trend continued, the count would be 3 northern regions. Cold spells recur, but this one is short.\n\n(d) I found no expert or market forecasts for 28 December. Climatologically, cold-health alerts are fairly common in late December. In recent winters, alerts were in force on 28 December 2025 (all 9 regions) and, I think, in some earlier years. In many other years there was no alert on that date. Alerts are issued when the Met Office forecasts cold conditions of about 2\u00b0C or below, or severe weather such as ice and snow. Over a season, roughly 25-35% of days have at least one alert, and the 28 December figure is likely similar. A 15-day lead time gives little skill. The 2026-27 winter seems to be starting cold, with alerts in November and December. That slightly raises the odds, but weather persistence at this range is weak.\n\nProbability that at least one region has an alert is about 30%. When alerts exist, they tend to cover either the northern regions (3 or so) or most of England (7 to 9).\n\n(e) Low scenario: a mild, Atlantic-dominated Christmas period with no alerts, giving 0.\n\n(f) High scenario: a Scandinavian blocking high or a Northerly outbreak brings widespread frost, ice and snow, and all 9 regions get alerts, as in 2025.\n\n(g) Not a traded quantity.\n\nOutcome 0: 66%\nOutcome 1: 3%\nOutcome 2: 3%\nOutcome 3: 6%\nOutcome 4: 3%\nOutcome 5: 3%\nOutcome 6: 3%\nOutcome 7: 3%\nOutcome 8: 3%\nOutcome 9: 7%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.6148,
+    0.6653,
+    0.7158,
+    0.7861,
+    0.8168,
+    0.8475,
+    0.8782,
+    0.9089,
+    0.9396,
+    1.0
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 11,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.6199999999999999,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.6699999999999999,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.72,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7899999999999999,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.82,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.85,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.88,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.91,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9400000000000001,
+      "value": 8.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 9.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.5,
+    "zero_point": null
+   },
+   "question_id": 47184,
+   "reasoning": "(a) About 15 days remain until 09:00 GMT on 28 December 2026. Today is 13 December.\n\n(b) If nothing changed, the outcome is 0. The current yellow alert for three northern regions ends at 9am on 13 December.\n\n(c) If the current trend continued, the count would be 0 to 3, since cold spells have mostly affected northern regions. The Wisevoter report of an amber alert running to 5 January looks misdated. It matches the 2025 pattern, so I give it little weight.\n\n(d) The Met Office outlook for 27 December to 10 January shows a slightly higher than normal chance of colder conditions, mainly in the north. Its 22 December to 5 January outlook favours an unsettled Atlantic pattern with near or slightly above average temperatures. I found no markets. A forecast this far out has little skill.\n\nBase rate: the alert season is roughly 150 days. In recent winters, yellow alerts have covered a meaningful share of days, perhaps 25\u201335% of days with at least one region. For a given late-December day, the chance of any alert is perhaps 25\u201330%. This season has already been cold in the north, which pushes it slightly higher. Given an alert, the count tends to be bimodal, either a few northern regions or all nine.\n\n(e) Low scenario: a mild, unsettled Atlantic pattern persists through the end of the year. No alerts are issued and the count is 0.\n\n(f) High scenario: a Arctic or Scandinavian blocking high brings widespread cold around Christmas to New Year. Yellow or amber alerts cover all nine regions on 28 December, as in 2025.\n\n(g) Not a traded quantity, so this does not apply.\n\nOutcome 0: 62%\nOutcome 1: 5%\nOutcome 2: 5%\nOutcome 3: 7%\nOutcome 4: 3%\nOutcome 5: 3%\nOutcome 6: 3%\nOutcome 7: 3%\nOutcome 8: 3%\nOutcome 9: 6%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.6049,
+    0.6356,
+    0.6861,
+    0.7762,
+    0.8168,
+    0.8574,
+    0.8881,
+    0.9089,
+    0.9297,
+    1.0
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 11,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.6099999999999999,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.6399999999999999,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.69,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7799999999999999,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.82,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.86,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.89,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.91,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.93,
+      "value": 8.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 9.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.5,
+    "zero_point": null
+   },
+   "question_id": 47184,
+   "reasoning": "(a) **Time left:** 15 days. The status at 09:00 GMT on 28 December 2026 will be decided by alerts issued from about 23 to 27 December.\n\n(b) **If nothing changed:** 0 regions. The current yellow alert for the North West, North East, and Yorkshire and the Humber ends at 09:00 on 13 December.\n\n(c) **If the current trend continued:** Short, northern-focused yellow alerts keep recurring. That suggests either 0 regions or about 3 northern regions on any given day. Most days so far have had no alert.\n\n(d) **Experts and markets:**\n- The Met Office outlook for 22 December to 5 January favours an unsettled Atlantic pattern, with temperatures near or slightly above average.\n- The outlook for 27 December to 10 January gives a slightly higher than normal chance of colder conditions, mainly in the north.\n- The Wisevoter report of an amber alert running from 13 December to 5 January almost certainly copies the 2025 dates, so I give it little weight.\n- My rough base rate for any alert being active on a late-December date is about 30\u201340%. Late December 2023 and 2024 were mostly alert-free, while 2025 had a nationwide alert.\n\n(e) **Low-outcome surprise:** A cold northerly snap forecast for around Christmas instead brings mild, wet westerlies. All alerts lapse before 28 December, giving 0.\n\n(f) **High-outcome surprise:** A blocking high sets up after Christmas, a cold easterly or northerly brings widespread frost and snow, and UKHSA issues yellow or amber alerts for all 9 regions, as it did in late December 2025.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\nOutcome 0: 61%\nOutcome 1: 3%\nOutcome 2: 5%\nOutcome 3: 9%\nOutcome 4: 4%\nOutcome 5: 4%\nOutcome 6: 3%\nOutcome 7: 2%\nOutcome 8: 2%\nOutcome 9: 7%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.5455,
+    0.5762,
+    0.6267,
+    0.7168,
+    0.7574,
+    0.8079,
+    0.8386,
+    0.8693,
+    0.8901,
+    1.0
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 11,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.5499999999999999,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.58,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.6299999999999999,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7199999999999999,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.7599999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.8099999999999998,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.8399999999999999,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.8699999999999999,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.8899999999999999,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9999999999999999,
+      "value": 9.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.5,
+    "zero_point": null
+   },
+   "question_id": 47184,
+   "reasoning": "(a) **Time left:** about 15 days. The outcome is fixed at 09:00 GMT on 28 December 2026.\n\n(b) **If nothing changes:** 0 regions. The current yellow alert for the North West, North East and Yorkshire and the Humber expires at 9am on 13 December.\n\n(c) **If the current trend continues:** There have been repeated northern yellow alerts this season. A recurrence would most likely cover about 3 northern regions. The Met Office outlook leans slightly cold in the north for 27 December to 10 January.\n\n(d) **Expert expectations:** The Met Office expects an unsettled Atlantic pattern with temperatures near or slightly above average. It gives a slightly higher than normal chance of cold, mainly in the north, from late December. There is no market on this.\n- From memory, recent late-December base rates are mixed. 2025 had alerts covering all nine regions around 28 December, though the amber started at 8pm that day. I don't recall alerts on 28 December in 2023 or 2024, but I haven't checked.\n- The Wisevoter report of an amber alert running to 5 January 2027 looks like a misdated copy of the 2025 story.\n\n(e) **Low scenario:** Mild, wet westerlies dominate the Christmas period and no alert is in force, giving 0.\n\n(f) **High scenario:** A northerly or easterly outbreak after Christmas triggers yellow or amber alerts nationwide, giving 9. This is like late December 2025.\n\n(g) **Traded price:** Not applicable. This is not a traded quantity.\n\nZero is the single most likely outcome. If an alert is in force, the count tends to cluster at 3 (northern regions only) or 9 (nationwide).\n\nOutcome 0: 55%\nOutcome 1: 3%\nOutcome 2: 5%\nOutcome 3: 9%\nOutcome 4: 4%\nOutcome 5: 5%\nOutcome 6: 3%\nOutcome 7: 3%\nOutcome 8: 2%\nOutcome 9: 11%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.5653,
+    0.5861,
+    0.6267,
+    0.7267,
+    0.7574,
+    0.8079,
+    0.8386,
+    0.8693,
+    0.9,
+    1.0
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 11,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.5699999999999998,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5899999999999999,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.6299999999999999,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7299999999999999,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.7599999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.8099999999999998,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.8399999999999999,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.8699999999999999,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.8999999999999999,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9999999999999999,
+      "value": 9.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.5,
+    "zero_point": null
+   },
+   "question_id": 47184,
+   "reasoning": "**Forecast: number of English regions under a Cold-Health Alert at 09:00 GMT on 28 December 2026**\n\n(a) **Time left:** About 15 days. The question resolves on the UKHSA status at 09:00 GMT on 28 December 2026.\n\n(b) **If nothing changed:** 0 regions. The current yellow alert for the North East, North West and Yorkshire and the Humber expires at 9am on 13 December.\n\n(c) **If the current trend continued:** Early-season cold has mostly hit the north. A repeat would most likely mean the three northern regions (3), possibly plus the Midlands (5).\n\n(d) **Experts and markets:**\n- The Met Office's 22 December to 5 January outlook favours an unsettled Atlantic pattern, with temperatures near or slightly above average.\n- Its 27 December to 10 January outlook gives a slightly higher than normal chance of cold, mainly in the north.\n- No market exists.\n- The Wisevoter report of an amber alert running to 5 January 2027 looks like a misdated copy of the 2025 alert, so I give it little weight.\n\n(e) **Low-outcome scenario:** Mild south-westerly airflow persists through Christmas and no alert is in force, giving 0. This is also the status quo.\n\n(f) **High-outcome scenario:** A northerly or easterly outbreak around Christmas prompts a nationwide yellow or amber alert, as in early January 2024 and late December 2025, giving 9.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\n**Reasoning:** Late-December alerts are fairly common, but on a fixed date in a forecast-mild period they are probably present well under half the time. When alerts are issued they tend to come in clusters: either the three northern regions, the north plus the Midlands, or all nine regions. That is why the probabilities below peak at 0, 3, 5 and 9 rather than spreading evenly.\n\nOutcome 0: 57%\nOutcome 1: 2%\nOutcome 2: 4%\nOutcome 3: 10%\nOutcome 4: 3%\nOutcome 5: 5%\nOutcome 6: 3%\nOutcome 7: 3%\nOutcome 8: 3%\nOutcome 9: 10%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.5653,
+    0.5861,
+    0.6267,
+    0.697,
+    0.7376,
+    0.7881,
+    0.8188,
+    0.8495,
+    0.8703,
+    1.0
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 11,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.57,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.59,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.63,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.74,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.79,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.8200000000000001,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.8500000000000001,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.8700000000000001,
+      "value": 8.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 9.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.5,
+    "zero_point": null
+   },
+   "question_id": 47184,
+   "reasoning": "**(a) Time left:** About 15 days. The outcome is the UKHSA dashboard status at 09:00 GMT on 28 December 2026.\n\n**(b) If nothing changed:** 0 regions. The current yellow alert (North West, North East, Yorkshire and the Humber) expires at 09:00 on 13 December.\n\n**(c) If the current trend continued:** If the recent run of northern cold spells repeats, a yellow alert for 2\u20133 northern regions is plausible. The 27 December\u201310 January Met Office outlook leans slightly toward colder conditions, mainly in the north.\n\n**(d) Expert expectations:** The Met Office outlooks point in slightly different directions:\n- For 22 December\u20135 January, it favours an unsettled Atlantic pattern with temperatures near or slightly above average. That argues against a widespread cold spell.\n- It gives a slightly raised chance of colder conditions in the north from about 27 December.\n- There are no markets on this.\n- The Wisevoter report of an amber alert running until 5 January 2027 closely matches the 2025 dates, so it is probably misdated. I give it little weight.\n\n**Base rate:** Under the current system, a 28 December alert happened in about one of the last three years (2025, when all nine regions were covered). Late December 2023 and 2024 appear to have had no alert. When alerts are issued they often cover all nine regions, or the north plus the Midlands.\n\n**(e) Low scenario:** Mild Atlantic westerlies persist through New Year, so no alert is in force on 28 December and the count is 0. This is actually the most likely outcome.\n\n**(f) High scenario:** A northerly or easterly outbreak arrives after Christmas, and UKHSA issues yellow or amber alerts for all of England, giving 9.\n\n**(g) Traded price:** Not applicable; this is not a traded price or level.\n\nMy probabilities put the most weight on 0, a secondary peak at 9 (whole-country alerts), and a smaller cluster at 3\u20135 (north-only or north-plus-Midlands alerts).\n\nOutcome 0: 57%\nOutcome 1: 2%\nOutcome 2: 4%\nOutcome 3: 7%\nOutcome 4: 4%\nOutcome 5: 5%\nOutcome 6: 3%\nOutcome 7: 3%\nOutcome 8: 2%\nOutcome 9: 13%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.6247,
+    0.6455,
+    0.6861,
+    0.7663,
+    0.797,
+    0.8376,
+    0.8683,
+    0.8891,
+    0.9099,
+    1.0
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 11,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.6299999999999999,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.6499999999999999,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.69,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7699999999999999,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.7999999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.84,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.87,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.89,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.91,
+      "value": 8.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 9.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 9.5,
+    "zero_point": null
+   },
+   "question_id": 47184,
+   "reasoning": "(a) **Time left:** about 15 days. Resolution is the UKHSA dashboard status at 09:00 GMT on 28 December 2026.\n\n(b) **If nothing changes:** 0 regions. The current yellow alert for the North West, North East and Yorkshire and the Humber expires at 9am on 13 December.\n\n(c) **If the current trend continues:** probably 0. The Met Office favours unsettled Atlantic weather with near or slightly above average temperatures for 22 December to 5 January. If cold does return, it would most likely be another northern alert covering about 3 regions.\n\n(d) **Expert and market expectations:** There is no market. The Met Office outlook for 27 December to 10 January gives a slightly higher than normal chance of cold, mainly in the north, but rated widespread or prolonged cold before Christmas as low. The Wisevoter report of amber alerts running 13 December to 5 January almost certainly repeats the 2025 event with the dates misplaced, so I give it little weight. My base-rate guess is that roughly a third of late-December days in recent winters have had some active alert.\n\n(e) **Low-outcome scenario:** Mild south-westerly flow persists through the Christmas period and no alert is in force on 28 December, giving 0.\n\n(f) **High-outcome scenario:** A northerly or easterly outbreak arrives after Christmas, as in late December 2025 or early January 2024, and UKHSA issues yellow or amber alerts for all nine regions, giving 9.\n\n(g) **Traded price:** Not applicable; this is not a traded price or level.\n\nThe distribution is bimodal. When alerts are issued they tend to cover either the 3 northern regions or all of England, which is why 3 and 9 carry more weight than their neighbours.\n\nOutcome 0: 63%\nOutcome 1: 2%\nOutcome 2: 4%\nOutcome 3: 8%\nOutcome 4: 3%\nOutcome 5: 4%\nOutcome 6: 3%\nOutcome 7: 2%\nOutcome 8: 2%\nOutcome 9: 9%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: England cold-health alert count for 28 December 2026**\n\n**Current state (as of about 12 December 2026)**\n- UKHSA issued a yellow cold-health alert for three regions, the North West, North East, and Yorkshire and the Humber. The alert runs from 9pm Thursday 10 December until 9am Sunday 13 December. Other regions of England are currently unaffected.\n- The most recent GOV.UK update is dated 9 December 2026. A news report from 12 December says the North West alert remains in place until Sunday 13 December 2026. So the count is 3 today, and it falls back to 0 at 9am on 13 December unless a new alert is issued.\n- The alert service runs from 1 November to 31 March, so late December is inside the season.\n\n**Scheduled before the question closes**\n- Nothing scheduled that I could find. The current alert ends on 13 December. I found no UKHSA forecast-based schedule or Met Office outlook for 28 December 2026. The alert count on that date depends on forecasts issued closer to the day, and UKHSA says it makes daily risk assessments and issues a new alert when the level changes.\n\n**Base rates from earlier winters**\n- 28 December 2025 is the closest comparison. An amber alert was issued for the North West and North East, with yellow alerts elsewhere. That covers all nine English regions. The amber alert ran from 8pm on Sunday 28 December to midday on Monday 5 January 2026, and was later extended.\n- Earlier, in early January 2024, there was an Amber Cold-Health Alert for the north west of England, West Midlands, East Midlands and south west of England, with a yellow alert remaining for the north east, Yorkshire and The Humber, East of England, south east and London. That is again all nine regions.\n- In November 2025, the amber alert covered three regions, and the rest of England was on yellow.\n- In December 2022, UKHSA issued a level 3 cold weather alert for every region in England (this was the older alert system, so it is not directly comparable).\n- Taken together, cold spells in past winters have often covered several or all regions at once, but the current cold spell covers only three regions. I found no statistics on how frequently a given late-December date has had alerts, so the base rate is based on a few examples only.\n\n**Resolution if nothing changes**\n- The question resolves on the latest UKHSA status at 09:00 GMT on 28 December 2026. The current alert expires on 13 December, so under a no-change assumption the count would be 0. No new alert means the status quo is zero regions.\n- If the current weather pattern continues, or a new cold spell arrives, the count could rise. The 2024 and 2025 examples show a count of up to all nine regions is possible at this time of year.\n\n**Gaps I could not fill**\n- No forecast for late December 2026 was found, so I cannot say whether a cold spell is likely around 28 December.\n- I did not check the UKHSA dashboard directly. I relied on GOV.UK and news reports, which both reflect the 9 December update.\n- Several sources give slightly different start and end times for the 2025 alert (some say 8pm, some 12pm), so the exact dates for past events are uncertain.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Not decided.** The 28 December status is about two weeks away, and nothing I found fixes it.\n\n**1. Base rate (thin)**\n- I found only a few comparable snapshots. In early January 2024, UKHSA issued amber for four regions (north west, West Midlands, East Midlands, south west) and kept yellow for the other five, so all nine were covered at once (Amber for the north west of England, West Midlands, East Midlands and south west of England, with yellow remaining for the north east, Yorkshire and The Humber, East of England, south east and London).\n- The late-December 2025 and November 2025 examples come from the first rundown. I did not verify them.\n- I found no count of how often a late-December date has had alerts, so I cannot give a true base rate.\n\n**2. Primary source**\n- The UKHSA dashboard snippet I retrieved shows a yellow cold health alert for the North East, North West and Yorkshire and The Humber from 9pm on 10 December to 9am on 13 December. The metadata marks this as 31 days old, so it may be a stale cache. I could not confirm the live status.\n\n**3. Evidence against the first rundown's zero path**\n- **Possible conflict:** A Wisevoter piece published 9 December says amber alerts for north-west and north-east England run from Sunday 13 December 2026 at 8pm until midday on Monday 5 January 2027. Other reports say there is no amber alert in place. The Wisevoter dates match the 2025 pattern in the first rundown, so the story may be misdated. I could not verify it against UKHSA or GOV.UK. If it is correct, the count on 28 December would be at least two.\n- **Cold later in the window:** The Met Office outlook for 27 December to 10 January gives a slightly higher than normal chance of colder conditions, mainly in the north (a slightly higher than normal chance of colder conditions, but mainly in the north).\n- **Against a high count:** The Met Office put the chance of prolonged or widespread cold before Christmas as low (low). Its 22 December to 5 January outlook still favours an unsettled Atlantic pattern, with temperatures near or slightly above average (unsettled Atlantic pattern, with temperatures near or slightly above average overall).\n\n**Could not find:** a live UKHSA reading after 9 December; any forecast-based alert for 28 December; a count of late-December alert history; and confirmation of the Wisevoter amber report.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-13T15:13:35.120309+00:00",
+ "scheduled_resolution_time": "2026-12-28T09:00:00+00:00",
+ "status": "forecast",
+ "title": "How many regions in England will have Cold-Health Alerts on December 28, 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46930"
+}

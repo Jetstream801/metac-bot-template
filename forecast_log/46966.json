@@ -1,0 +1,249 @@
+{
+ "accessed_at": "2026-12-13T15:12:29.318213+00:00",
+ "close_time": "2026-12-13T18:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.381482,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.078316,
+   "in": 6924,
+   "out": 2531,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000972,
+   "in": 3725,
+   "out": 1199,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012318,
+   "in": 2594,
+   "out": 713,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.027288,
+   "in": 6924,
+   "out": 1344,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 20,
+   "cost": 0.004354,
+   "in": 34896,
+   "out": 1732,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037977,
+   "in": 66535,
+   "out": 2647,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037099,
+   "in": 54637,
+   "out": 3270,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.18216,
+   "in": 17310,
+   "out": 5646,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000998,
+   "in": 2492,
+   "out": 1498,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-13T18:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-13T15:13:41.255861+00:00",
+ "num_forecasters": 295,
+ "open_time": "2026-12-13T15:00:00+00:00",
+ "post_id": 46966,
+ "prediction": 0.6277358895540492,
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47220,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.55,
+   "question_id": 47220,
+   "reasoning": "(a) Time left: about 18 days, until Dec 31, 2026.\n\n(b) Status quo: no confirmed retail delivery has happened, so the question resolves No.\n\n(c) No scenario: Tesla's December estimate slips into January or later. Tesla may hold back on handovers because of the NHTSA audit, the unfinished software, or because the production units are all going to its own fleet. Or handovers happen but are not publicly confirmed, or only go to Tesla-connected people, such as employees or influencers, and don't count as retail.\n\n(d) Yes scenario: Tesla holds a small handover in Austin around Dec 15\u201331. It hands cars to invited buyers, which fits the app message \"Tesla will contact you to prepare for delivery\" and the Dec 15 agreement date. Musk wants to win or honor the MKBHD bet, and Tesla has strong incentive to hit the \"before 2027\" claim with at least one symbolic delivery. Tesla or credible media would confirm it, possibly with Musk posting about it.\n\nWeighing these: Tesla has a strong incentive to hand over at least one car by year-end. Production is underway and orders have been placed with paperwork in the app. A symbolic delivery to a customer, possibly MKBHD or another invited buyer, is cheap to do. Tesla has often hit these symbolic milestones, such as the Cybertruck deliveries event on Nov 30, 2023, and the Robotaxi launch on June 22, 2025. Musk publicly said it would happen before 2027. The risks are a regulatory hold, the \"legal possession\" wording, and the ambiguity over whether the delivery counts as retail. The Cybercab also has no controls, so a customer-owned unit would need to operate autonomously, probably geofenced, which may be doable.\n\nI estimate about 55\u201360% that a delivery happens and is confirmed, trimmed a little for the status quo and for the resolution ambiguity.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.55,
+   "question_id": 47220,
+   "reasoning": "(a) About 18 days remain, from December 13 to January 1, 2027.\n\n(b) The status quo is No. As of December 13 no retail handover has been confirmed, and Tesla has published no delivery date.\n\n(c) A No scenario: Tesla slips deliveries into January or later. Possible causes are the unfinished software, an NHTSA audit or exemption problem, or production going only to Tesla's own fleet. Tesla's own wording is \"trying to,\" and the order terms call the delivery date an estimate. Tesla's delivery dates have slipped often, as with the Cybertruck, Roadster and Semi. Paperwork showing up in the app also isn't a handover.\n\n(d) A Yes scenario: Tesla, which likes year-end milestones, hands a few Cybercabs to invited buyers in Texas in the last two weeks of December. Musk has publicly committed to this because of the MKBHD bet. Production has been running since April, and the buyers' apps now show purchase documents with a December 15 agreement date. Musk would likely announce the handovers on X, and Electrek and others would report them. A handful of deliveries to friendly invited buyers, such as influencers or Tesla fans, is easy to stage. Electrek reports Tesla is handing cars to private buyers this month.\n\nConsiderations: Tesla has strong incentive to hit the self-imposed date and has already moved to the paperwork stage, which suggests that delivery is imminent. A token delivery is cheap, and Tesla has built the vehicles. The self-certification means no exemption is formally needed, and NHTSA moves slowly. Risks are the \"legally in possession\" and \"safely and legally autonomous\" requirements, and whether the buyers are truly unconnected to Tesla. Tesla also often hits the symbolic target by delivering a small number of vehicles just before the deadline, as with the first Cybertruck deliveries in November 2023 and the Semi. Given that, the chance of at least one confirmed delivery by December 31 is moderately high, though the status quo and Tesla's history of slipping temper it.\n\nI estimate about 55%.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.6,
+   "question_id": 47220,
+   "reasoning": "(a) About 18 days remain, from December 13 to December 31, 2026.\n\n(b) The status quo outcome is No. As of today no retail Cybercab handover has been confirmed.\n\n(c) A No scenario: Tesla's delivery estimate slips into January or later. The reasons could be the unfinished software, the open NHTSA audit, or a production ramp that still sends every vehicle to Tesla's own fleet. Another path is that handovers happen but are not publicly confirmed or are disputed, for example if the buyer is a business rather than a retail customer, or if the buyer lacks legal possession.\n\n(d) A Yes scenario: Tesla wants to meet Musk's public \"before 2027\" claim and the MKBHD bet, and it has said it is trying for year-end deliveries. It would hand one or a few cars to invited buyers in Texas in the last two weeks of December, likely with a showy event or a Musk post, and MKBHD or another buyer would confirm it publicly.\n\nSeveral things favor Yes. Orders opened on November 13, and buyers had paperwork in their apps by December 11. A purchase agreement is dated December 15. Tesla has strong incentives to hit the date, since the bet and Musk's public statements make a symbolic delivery likely. Tesla has been producing Cybercabs since April, so it has vehicles, and it self-certified the car, so it does not need an exemption. Tesla often manages token deliveries at year-end, for example the Cybertruck in November 2023 and the Semi in December 2022, both events with a few handovers.\n\nSeveral things favor No. Tesla's autonomy timelines often slip. The delivery date is only an estimate. NHTSA scrutiny is ongoing. Production vehicles are all going to the internal fleet. The software is not finished. Customer cars would also need to operate legally and under the subscription terms.\n\nWeighing these, a symbolic delivery in the last two weeks of December seems more likely than not. Tesla has strong incentives and a history of year-end token deliveries, and the paperwork is already in motion. I put the probability at about 60%, with a discount for slippage and for the confirmation requirement.\n\nProbability: 60%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.65,
+   "question_id": 47220,
+   "reasoning": "**(a) Time left:** About 18 days, until January 1, 2027.\n\n**(b) Status quo outcome:** No. As of December 13 there is no confirmed retail handover.\n\n**(c) No scenario:** Paperwork moves forward but handovers slip into January. Possible causes:\n- The unfinished software item isn't ready.\n- Tesla stays cautious while the NHTSA audit is open.\n- Holiday logistics get in the way.\n- The first \"deliveries\" go to employees or Tesla-connected people, which wouldn't count.\n\n**(d) Yes scenario:** Invited buyers in Texas get their Cybercabs in the second half of December. The purchase agreement is dated December 15, so handovers could start right after that. Tesla or Musk publicizes it, partly to settle the MKBHD bet, and credible outlets report a private owner taking possession.\n\n**Rationale:**\n\n*Reasons the status quo might not hold:* The status quo is No, but the order pipeline is well advanced.\n- Invited buyers have reservation numbers, purchase documents, title and tag forms, and an agreement dated December 15.\n- The app says \"Tesla will contact you to prepare for delivery.\"\n- Production has run since April, so physical vehicles exist.\n\n*Track record:* Tesla often misses delivery timelines by years, but it also has a strong habit of hitting symbolic \"first delivery\" milestones at the last minute when it has publicly committed.\n- The Semi went to Pepsi in December 2022.\n- Cybertruck deliveries started in November 2023, though years late.\n\nHere, unlike those multi-year slips, the car is in production and orders are processed. Musk is also personally and publicly invested in the bet.\n\n*Main risks:*\n- **NHTSA.** Tesla self-certified, and NHTSA has no quick mechanism to block a sale before year-end. Still, the open audit creates some chance of a \"legal possession\" dispute.\n- **Software or logistics slips** pushing handovers past December 31.\n- **Disputes over who counts** as an external retail customer.\n\nA small number of handovers to outside invitees before December 31 seems more likely than not. The tight window and Tesla's history of slipping deliveries argue against high confidence.\n\nProbability: 65%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.68,
+   "question_id": 47220,
+   "reasoning": "**(a) Time left:** About 18 days. The window closes January 1, 2027, and today is December 13, 2026.\n\n**(b) Status quo:** No confirmed retail Cybercab handover yet. If nothing changes, the question resolves No.\n\n**(c) No scenario:** Tesla slips the handovers into January or later. Possible reasons:\n- NHTSA questions over self-certification without a Part 555 exemption.\n- The unfinished software item.\n- Holiday-period logistics.\n\nAlternatively, Tesla hands over a car but the delivery is disputed. It might go to someone connected with Tesla, or the car might not be cleared to drive itself legally in the owner's hands.\n\n**(d) Yes scenario:** Tesla contacts invited Texas buyers after the December 15 purchase-agreement date. It holds a small handover in Austin, possibly a publicized one, maybe even to MKBHD. Tesla or credible outlets report it before December 31.\n\n**Rationale:** The status quo is No, and Tesla's history on delivery dates is poor (Cybertruck, Roadster). But this case looks different from those multi-year slips in several ways:\n- **Production is real.** It has run since April, and cars are already operating as paid robotaxis.\n- **Retail paperwork is out.** Invited buyers have reservation numbers, purchase documents and an agreement dated December 15. Their apps say \"Tesla will contact you to prepare for delivery.\"\n- **Tesla has a track record on symbolic first deliveries.** When production is ready, it tends to hit them: Model 3 in July 2017, Model Y early, Cybertruck at its announced November 2023 event.\n- **Musk has a public stake.** The MKBHD bet is a strong incentive to get at least one car into a customer's hands before year end.\n- **Texas law is permissive** for driverless operation.\n\nThe main risks are:\n- NHTSA acting against Tesla's self-certification, though NHTSA rarely moves fast enough to block within weeks.\n- Tesla quietly slipping into January.\n- Ambiguity over whether a handover counts as \"legal possession.\"\n\nWeighing the strong in-window signals against Tesla's slippage history and the short window, I estimate roughly two in three.\n\nProbability: 68%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.66,
+   "question_id": 47220,
+   "reasoning": "**(a) Time left:** About 18 days, until January 1, 2027. The outcome should be clear shortly after, depending on Tesla confirmation or credible reporting.\n\n**(b) Status quo:** No retail Cybercab has been handed over yet. If nothing changes, the question resolves No.\n\n**(c) No scenario:** Something pushes handovers into January:\n- the NHTSA audit or certification questions,\n- the unfinished software item, or\n- ordinary logistics slippage.\n\nAlternatively, Tesla hands cars only to employees or fleet partners, and those don't count as unconnected retail customers. Or a token handover happens without clear confirmation that the buyer legally possesses the car.\n\n**(d) Yes scenario:** In the last two weeks of December, Tesla holds a small handover in Austin or elsewhere in Texas for a few invited buyers, possibly including MKBHD. Musk or Tesla posts about it, and Electrek and others report it.\n\n**Rationale:**\n- **Status quo and track record:** Both favor No. Tesla delivery dates often slip, Tesla's own wording is only \"trying to,\" and no handover date has been set.\n- **This case is unusually advanced:** Orders are taken and deposits paid. On December 11, buyers' apps showed purchase documents and a \"prepare for delivery\" notice, and one agreement is dated December 15.\n- **Tesla's habits:** Tesla has a strong record of hitting symbolic deadlines with token deliveries. Examples are the Cybertruck event on November 30, 2023, and the Semi going to PepsiCo in December 2022.\n- **Musk's incentive:** He has a very public, personal stake in the MKBHD bet and in his own year-end claim. That makes a symbolic pre-January 1 handover to at least one external buyer quite likely.\n- **Remaining risks:** NHTSA could intervene, the first recipients might be Tesla-connected, and buyers might not clearly gain legal possession in time. None of these is dominant.\n\nOn balance, the late-stage paperwork and Musk's incentive outweigh the status quo, though the risks keep this well short of certain.\n\nProbability: 66%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.66,
+   "question_id": 47220,
+   "reasoning": "(a) **Time left:** About 18 days. The window closes on January 1, 2027, and the outcome should be clear within days after that.\n\n(b) **Status quo:** No retail Cybercab has been confirmed as delivered. If nothing changes, the question resolves No.\n\n(c) **No scenario:** Paperwork goes out, but handovers slip into January or Q1 2027. Possible causes are unfinished software, NHTSA pressure over the self-certification, or ordinary logistics. Alternatively, the only early \"deliveries\" go to employees or fleet partners, or happen too late or too ambiguously for Tesla or credible outlets to confirm before January 1.\n\n(d) **Yes scenario:** Around December 15\u201330, Tesla hands one or more Cybercabs to invited buyers in Austin or another Texas city. The buyers are likely fans or influencers, possibly MKBHD himself. Tesla or Musk publicizes it on X, and Electrek, Reuters and others report it.\n\n**Rationale**\n\nThe status quo is No, but the situation is moving quickly toward delivery.\n\nEvidence for Yes:\n- **Orders are live.** Tesla opened retail orders on November 13 with a December delivery estimate.\n- **Buyers have paperwork.** On December 11 they received purchase documents and \"prepare for delivery\" notices, and at least one agreement is dated December 15.\n- **Production is not the bottleneck.** Vehicles have been coming off the line at Giga Texas since April.\n- **Musk has a strong reason to deliver.** His public bet with MKBHD gives him a personal and PR incentive to hit the deadline.\n- **Tesla has done this before.** It has a long record of staging token deliveries to meet a stated deadline: Model 3 in July 2017, Semi to PepsiCo in December 2022, and the Cybertruck event in November 2023. Even a handful of handovers to non-employee buyers would satisfy the criteria.\n\nEvidence for No:\n- **The timeline is soft.** Tesla's own wording is \"trying to,\" and no handover date has been set.\n- **Regulation is unsettled.** The NHTSA questions are unresolved. However, NHTSA has not acted to block sales, and self-certification is legally the default route.\n- **Software may not be finished.** One report says a software item is still incomplete.\n- **Delivery dates often slip.** Tesla delivery dates slip often, though less so when the vehicles physically exist and the paperwork is already issued, as here.\n\nWeighing the status quo against the strong momentum toward a token delivery, I put this somewhat above even.\n\nProbability: 66%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.62,
+   "question_id": 47220,
+   "reasoning": "(a) **Time left:** About 18 days. The window closes January 1, 2027, and the outcome should be clear almost immediately after.\n\n(b) **Status quo:** No retail Cybercab has been delivered yet. If nothing changes, the question resolves No.\n\n(c) **No scenario:** The handover slips into January or Q1 2027. Possible causes are the unfinished software item, the open NHTSA questions about selling a self-certified car without a steering wheel to private owners, or plain logistics. Another path to No: the only December handovers go to employees or Tesla-affiliated people, which would not count.\n\n(d) **Yes scenario:** Around or after the December 15 agreement date, Tesla calls invited Texas buyers in and hands over a few Cybercabs before New Year's. Musk or Tesla publicizes it on X, with credible coverage from Electrek and others. The buyers could be influencers, or even MKBHD himself.\n\n**Rationale:**\nThe status quo is No, and Tesla's track record on delivery dates is poor. The Cybertruck and Roadster both slipped by years. Moravy's wording, \"trying to,\" is a hedge, and no delivery date or VIN has appeared yet.\n\nHowever, this case differs from past slips in several ways:\n- **Production is real.** Cars have been coming off the line since April, and a paid fleet has been running since September.\n- **The paperwork is advanced.** Orders are open, purchase documents and a dated agreement are showing in buyers' apps, and the app says \"Tesla will contact you to prepare for delivery.\" That is typically a few weeks before handover.\n- **Musk has a strong reason to hit the date.** His public bet with MKBHD gives him a personal and PR incentive to complete at least one token delivery before the deadline.\n- **Tesla has done this before.** It has met symbolic deadlines with minimal first deliveries, such as the Model 3 in July 2017 and the Cybertruck at the end of November 2023.\n- **The bar is low.** Only one delivery is needed.\n\nSeveral risks remain:\n- **Regulation.** The NHTSA questions could lead Tesla's lawyers to delay retail handovers, since a fleet the company operates itself carries different liability.\n- **Buyer eligibility.** First recipients might be insiders, who would not count.\n- **Timing.** The holiday period compresses an already short window.\n\nWeighing these, I lean modestly toward Yes but discount for Tesla's slippage history and the regulatory uncertainty.\n\nProbability: 62%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.62,
+   "question_id": 47220,
+   "reasoning": "**(a) Time left:** About 18 days. The window closes January 1, 2027, and confirmation would likely come quickly through Tesla, Musk on X, or the buyers themselves.\n\n**(b) Status quo outcome:** No. As of December 13, 2026, no retail Cybercab has been confirmed delivered. If nothing changes, the question resolves No.\n\n**(c) No scenario:** Tesla keeps putting all Cybercab production into its own Robotaxi fleet. Customer handovers slip into Q1 2027 for one of three reasons:\n- the unfinished software item isn't ready,\n- an NHTSA action over the self-certification or the school-zone petition makes Tesla cautious,\n- Texas title and registration hiccups for a car with no steering wheel.\n\nAlternatively, the only \"deliveries\" go to employees or fleet partners, which may not count as unconnected retail customers.\n\n**(d) Yes scenario:** Tesla contacts invited Texas buyers after the December 15 purchase agreements. It holds a handover event in Austin in the last two weeks of December, possibly including MKBHD or another high-profile buyer, and Musk publicly claims the bet. Credible outlets report that a non-Tesla buyer has taken possession of a titled, functioning Cybercab.\n\n**Rationale:** The status quo favors No, and Tesla has a long record of slipping delivery dates (Cybertruck, Roadster). But this case differs in several ways:\n- **Production is real and ongoing.** Cybercab production has run since April 2026, and the car has been carrying paid passengers in Austin since September.\n- **The order pipeline has reached the paperwork stage.** Orders opened November 13. On December 11, buyers saw vehicle details, purchase documents, a \"prepare for delivery\" message, and an agreement dated December 15. In Tesla's usual process, that stage typically comes a week or two before handover.\n- **Musk has a strong personal and reputational incentive.** The public MKBHD bet gives him reason to get at least one symbolic delivery done by December 31. Tesla is good at token year-end or quarter-end deliveries; the first Cybertrucks were handed over at a staged event.\n- **The bar is low.** Only one delivery is needed.\n\nThe main risks are regulatory (an NHTSA intervention, or a \"legal possession\" dispute), the unfinished software item, the holiday period, and the requirement that the buyer be unconnected to Tesla. Weighing the strong late-stage signals against the status quo and Tesla's history of slips, I land moderately above even.\n\nProbability: 62%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.63,
+   "question_id": 47220,
+   "reasoning": "**(a) Time left:** About 18 days, until January 1, 2027. Any qualifying delivery would likely be publicized by Musk or Tesla immediately, so the outcome should be known almost at once.\n\n**(b) Status quo:** No confirmed retail handover exists today. If nothing changes, the question resolves No.\n\n**(c) No scenario:**\n- Tesla slips handovers into January or Q1 2027, citing:\n  - the unfinished software item,\n  - the NHTSA audit, or\n  - Texas authorization logistics for driverless private operation.\n- Alternatively, early units go only to employees or fleet-linked buyers, and Tesla's year-end \"trying to\" target joins its long list of missed delivery windows.\n\n**(d) Yes scenario:**\n- Following the purchase agreements dated December 15, Tesla calls invited buyers in Texas and hands over a few Cybercabs in late December, possibly at a small Austin event.\n- Musk publicizes it to win the MKBHD bet.\n- Credible outlets confirm a non-Tesla buyer holds title, and NHTSA has not acted to block the sale.\n\n**Rationale:**\nThe status quo is No, and Tesla's history of missed delivery dates argues for caution:\n- Cybertruck deliveries came about two years late.\n- The Roadster has been delayed repeatedly.\n- The latest official wording is only that Tesla is \"trying to\" deliver by year-end.\n\nHowever, the near-term signals are unusually concrete:\n- Orders opened November 13 at $29,990.\n- Invited buyers' apps now show purchase documents and \"Tesla will contact you to prepare for delivery.\"\n- One report says a purchase agreement is dated December 15.\n- Production has run since April, so physical units exist.\n\nMusk is also publicly committed through the MKBHD bet. Tesla has a record of rushing symbolic first deliveries to meet self-imposed deadlines; the Cybertruck event on November 30, 2023 is one example. Only one qualifying delivery is needed.\n\nThe main risks are regulatory and definitional:\n- NHTSA's pending review of Tesla's self-certification. Self-certification generally lets a sale proceed unless regulators take active steps to stop it, and I found no ruling.\n- Texas permitting for driverless operation by a private owner.\n- Whether the first buyer counts as \"not connected with Tesla.\"\n\nWeighing a strong last-mile signal against Tesla's slippage history, I put a Yes somewhat above even.\n\nProbability: 63%",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Bottom line:** As of December 13, 2026, I found no confirmed retail Cybercab handover. Tesla has a December 2026 target, invited buyers have order paperwork and app notices, and an open NHTSA audit remains the main regulatory question.\n\n**Current state (dates and figures)**\n- **Official target:** On the October 21, 2026 earnings call, Lars Moravy said \"In short, we're trying to get Cybercabs to customers by the end of this year, 2026.\" He also said production is underway on the line at Gigafactory Texas, but \"all of those are currently going to our own internal Robotaxi fleet.\"\n- **Order opening:** Tesla opened Cybercab orders for personal use on November 13, inviting selected customers to purchase the vehicle for $29,990. Orders carry a mandatory $299 monthly autonomy subscription and a $1,000 non-refundable deposit. Reports say the delivery estimate is December 2026 and that Tesla's order terms label the delivery date an estimate, not a promise.\n- **Latest buyer signals (Dec 11\u201312):** On December 11, invited buyers reported that the Cybercab had appeared in their Tesla apps, with a reservation number, vehicle details and purchase documents. The app says \"Tesla will contact you to prepare for delivery.\" One report says a purchase agreement is dated December 15, 2026, but Tesla has not presented that date as a delivery day. Neither account showed a VIN, a final price or a delivery date. Single-source reports are thin, so treat them as provisional.\n- **Delivery locations:** Reported first locations are Austin, Dallas, Houston, San Antonio and Fort Worth.\n- **Current paid service:** Tesla has been running paid Cybercab rides since early September. Wikipedia reports that Tesla held an invitation-only Cybercab launch event in Austin, Texas on September 3, 2026, and the next day started offering paid Cybercab rides. These rides run on Tesla's own fleet, not retail ownership.\n- **Regulatory status:** Tesla has not obtained a Part 555 exemption and says it self-certified the vehicle. It told NHTSA it certified the Cybercab as meeting all applicable federal safety standards, with no exemption. NHTSA had not decided by November 11, 2026 whether to grant or deny the request for a formal investigation. I found no later report of a final NHTSA ruling. Separately, NHTSA opened defect petition file DP26010 on October 9, 2026, over alleged speeding by 2026 Tesla Model Y and Cybercab robotaxis in active school zones.\n- **Unresolved detail:** One report says one piece of software is still unfinished. I could not confirm which software item that is or whether it has shipped.\n\n**Scheduled before the question closes (January 1, 2027)**\n- No firm handover date has been published. The only dated item is the December 15 agreement date, which Tesla has not described as a delivery day.\n- The December 2026 delivery window is an estimate. Tesla has not announced any delivery event, and I found no scheduled NHTSA decision date.\n\n**Track record and base rates**\n- Tesla's Cybercab production timing has largely held: Musk said in November 2025 that production would start in Q2 2026. The first production vehicle was announced in February 2026, and formal production began in April 2026. Customer deliveries, however, have been repeatedly described as \"trying to\" meet a year-end target, and the earlier 2024 statements about personal ownership were later walked back.\n- I did not find a systematic base rate for Tesla hitting stated delivery windows for new vehicles. The closest comparison is Tesla's history of slipping autonomy timelines, which I did not verify with a source in this search.\n\n**Resolution if nothing changes**\n- The question requires Tesla to confirm a delivery to a non-Tesla-connected retail customer before January 1, 2027. As of December 13, no confirmed handover exists, and the window is about 18 days. Without a change, the question resolves **No**. A Yes would require a handover within that window, along with public confirmation or credible third-party reporting that the buyer legally holds the car.\n- Possible sources of a Yes: an Austin handover to an invited buyer in the final days of December, reported by Tesla or credible outlets. Possible sources of a No even with a handover: disputes over whether the car is \"legally\" in the buyer's possession given the NHTSA audit, or whether a fleet or business buyer counts as a retail customer.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** No confirmed handover as of December 13, 2026. Tesla's own wording is \"trying to,\" and the strongest evidence against a Yes is that Tesla has not set a delivery date.\n\n**1. Base rate (small sample, not systematic)**\n- Cybertruck: Tesla first announced its Cybertruck in 2019, claiming first deliveries would be scheduled for 2021. The first trucks were handed over on the last day of November, 2023.\n- A 2026 base-Cybertruck trim slipped faster: delivery estimates slipped from June to September-October within days of launch, and by late February had pushed out to April 2027 for new orders.\n- Roadster: the first delay came when the Roadster was delayed two years from 2020 to 2022. Now, into 2021, the Roadster has been delayed once more, this time to 2022.\n- Production dates have mostly held (first rundown), but delivery dates have slipped repeatedly. I found no count across Tesla launches.\n\n**2. Primary source**\nI could not access Tesla's order page or any Tesla statement after the October 21, 2026 call. The latest first-hand Tesla line I have is Moravy's \"trying to get Cybercabs to customers by the end of this year\" (October 21). On December 11, buyers' apps said \"Tesla will contact you to prepare for delivery.\" None of the screenshots shows a delivery date or a VIN, and Tesla has not announced when customer handovers start.\n\n**3. Strongest evidence against a Yes**\n- While the agreement carries that date, Tesla has not identified December 15 as a delivery date.\n- Paperwork is not handover: the title and tag forms do not prove a finished Cybercab is waiting in Austin for its first private owner.\n- Legal possession is the live risk. NHTSA's probe centers on whether the Cybercab can lawfully be sold to private customers without a formal exemption. Tesla has not used the exemption route and self-certified the Cybercab as meeting federal standards.\n- Electrek (December 11) says Tesla is handing the car to private buyers this month. That is a single outlet's framing, and it is not Tesla's own statement.\n\n**Already decided?** No. Brownlee's bet is public, and he said he would make a donation on January 1, regardless of the outcome. That is a social bet, not the resolution.\n\n**Could not find:** Tesla's live order terms; any Tesla or NHTSA statement after December 11; a final NHTSA ruling on the audit; which unfinished software item remains; any systematic base rate for Tesla delivery dates.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-13T15:13:01.893776+00:00",
+ "scheduled_resolution_time": "2027-01-01T23:59:00+00:00",
+ "status": "forecast",
+ "title": "Will Tesla deliver a production Cybercab to an external retail customer before January 1, 2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46966"
+}
