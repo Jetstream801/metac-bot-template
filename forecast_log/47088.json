@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-14T12:26:29.432337+00:00",
+ "close_time": "2026-12-14T15:22:45+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.304124,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001146,
+   "in": 3958,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014722,
+   "in": 3901,
+   "out": 692,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.032682,
+   "in": 9556,
+   "out": 1357,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003426,
+   "in": 26678,
+   "out": 1519,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025365,
+   "in": 37072,
+   "out": 3315,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025278,
+   "in": 27622,
+   "out": 5031,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.20048,
+   "in": 23890,
+   "out": 5246,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001025,
+   "in": 2412,
+   "out": 1567,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T15:22:45+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T12:27:50.931910+00:00",
+ "num_forecasters": 42,
+ "open_time": "2026-12-14T12:22:45+00:00",
+ "post_id": 47088,
+ "prediction": 0.6884046887680557,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47339,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.67,
+   "question_id": 47339,
+   "reasoning": "(a) The resolving edition is dated 25 December 2026, so about 11 days remain from today (14 December). If the edition is delayed, it could take a few more days.\n\n(b) If nothing changed, the figure would stay at about -18%, which resolves YES, since -16% or lower counts as YES.\n\n(c) NO scenario: the recovery continues at 1\u20132 points a week and the 25 December edition shows -16% or better (or -15%, -14%). Container lines keep moving services back from the Cape routing, Q1 2027 normalisation is already expected, and no attacks have occurred for 107 days. Note that a reading of exactly -16% still resolves YES, so NO needs the shortfall to narrow by at least 3 points from -18% in two weekly editions. A holiday week could also bring a noisy rebound.\n\n(d) YES scenario: the figure stalls or reverses. Houthi escalation against Saudi targets, such as the Jeddah port declaration on 11 December, deters transits. Weekly noise could also push the figure back to -20% or so. JMIC's S&P count was already falling, from 32 to 27 transits per day, and the assistant's note of 24 per day for 10\u201312 December points the same way. That suggests the shortfall may widen rather than narrow.\n\nAssessment: the trend is roughly 1 point per week with noise of about \u00b12. The expected value on 25 December is about -16 to -17. The 18 December edition is unknown to me.\n\nReaching -15 or better needs a 3-point move in two weeks. The recent pace was 6 points in 4 weeks (-24 to -18), which is 1.5 per week, so 3 points in two weeks is plausible at that pace. But the series is noisy, and the daily JMIC numbers (27 and then 24 per day) suggest a dip, which would widen the shortfall. The baseline of 33 per day also implies that 24\u201327 per day is a 18\u201327% shortfall.\n\nI put the probability of a figure at -16 or lower at about 65\u201370%.\n\nProbability: 67%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.64,
+   "question_id": 47339,
+   "reasoning": "(a) The resolving edition is dated 25 December 2026, so about 11 days remain from today (14 December). The 18 December edition will come out before then and will show the trend.\n\n(b) The status quo is the latest reading of -18%, which resolves YES because it is below the -16% cutoff.\n\n(c) NO scenario: The recovery continues at about 1 point per week, and the 25 December edition reads -16% or higher. Container lines keep shifting back from the Cape routing, and no attacks occur. A reading of -15% or better would resolve NO. A -16% reading would still resolve YES, so NO needs -15% or better. That means a 3-point move in 2 weeks, which is plausible but faster than the recent pace. A short-term dip in the daily counts (JMIC reports 24 per day on 10\u201312 Dec) could instead push the figure the other way.\n\n(d) YES scenario: The figure stalls or reverses at -17% to -20%. Reasons could be the holiday slowdown, Houthi escalation against Saudi ports (Jeddah was declared a target on 11 Dec), or the noisy JMIC and S&P counts showing lower daily transits. The recent pace has been about 1 point per week, with one flat week. From -18%, two more weeks at that pace gives -16%, which still resolves YES. The figure must improve by at least 3 points to resolve NO, and the series is noisy in both directions.\n\nThe weekly changes in the series have been -2, -2, 0, -2 (using 24 \u2192 22 \u2192 20 \u2192 20 \u2192 18). The average is about 1.5 points per week, so a 3-point improvement over 2 weeks is roughly the trend, which makes it close to a coin flip. Daily transit counts in early December are falling (32 \u2192 27 \u2192 24), which suggests the shortfall might widen rather than narrow. The reported figures are also in even numbers, so -16% would be a likely reading and would resolve YES. NO needs -15% or better, or -14%, since readings seem to come in steps of 2. The status quo favors YES, and I put the probability a bit above 60%.\n\nProbability: 64%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.68,
+   "question_id": 47339,
+   "reasoning": "(a) Time left: about 11 days until the 25 December 2026 edition is published. The 18 December edition comes out in between. If publication slips, the next edition after that is used.\n\n(b) Status quo: the latest figure is -18% (11 December). That resolves YES, since -18% is at or below -16%.\n\n(c) NO scenario: the recovery continues at about 1 point per week, or slightly faster. Container lines keep returning to the Red Sea, so the figure reaches -16% or better by 25 December, and a reading of -15% or higher resolves NO. A -16% reading still resolves YES. So NO needs at least 3 points of improvement in two weeks, which is a bit faster than the recent trend of about 1 point per week (-24, -22, -20, -20, -18). It could happen through a jump in the weekly transit count or a change in how UKMTO computes the figure. The JMIC numbers suggest a volatile week, with 32 per day then 27 per day. A drop to 24 per day in the 10\u201312 December window, per my assistant (not confirmed by the question background), would push the figure back toward a larger shortfall, which favours YES.\n\n(d) YES scenario: the figure stays flat or recovers slowly, ending at -16% to -20% on 25 December. A holiday dip in traffic, or renewed Houthi threats, could widen the shortfall. The trend is slow, and the volatility of this weekly number is about \u00b12 points.\n\nEstimate: the expected value on 25 December is about -16.5% (two weeks at about 1 point per week from -18). The threshold is -16 or lower, inclusive, so I need the outcome to be at least -16. The distribution is centred around -16.5 with a standard deviation of about 2.2. Reported values are integers, so P(value \u2264 -16) is roughly P(continuous value < -15.5), which is about 0.6 to 0.65. Adding the status quo weighting and the possibility of a reversal gives about 0.65 to 0.7. There is also some seasonal tendency for transit counts to dip around Christmas, which slightly supports YES.\n\nProbability: 68%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.66,
+   "question_id": 47339,
+   "reasoning": "**(a) Time left:** The resolving edition is dated 25 December 2026, about 11 days from now. A holiday delay could push resolution to the next edition, likely around 31 December or 2 January.\n\n**(b) Status quo:** The latest reading is -18% (11 December), which already counts as a shortfall of at least 16%. If nothing changes, the question resolves YES.\n\n**(c) NO scenario:** The recovery of about 1\u20132 points per week continues. Container lines keep returning from the Cape, and with no attacks for over 100 days, confidence builds. The 18 December edition shows -17% and the 25 December edition (or a delayed early-January edition) shows -15% or better.\n\n**(d) YES scenario:** The dip in daily counts reported by JMIC shows up in UKMTO's comparison. JMIC tracked about 32 transits per day on 3\u20135 December, about 27 per day on 6\u20139 December, and about 24 per day on 10\u201312 December. Holiday-season scheduling slows the return of container services. The Houthi declaration on 11 December that Jeddah port is a legitimate military target also adds caution. The figure then stays flat or widens, somewhere around -17% to -22%.\n\n**Rationale:** The status quo favours YES, with a 2-point cushion and only two weekly updates left.\n\nThe extrapolated trend is the main risk. Since mid-November the figure has improved about 1.5 points per week, which would land near -15 or -16 by 25 December. That is right at the line, and -16% itself still resolves YES.\n\nHowever, the most recent high-frequency data points the other way. JMIC's S&P counts fell from about 32 to about 27 to about 24 per day in early-to-mid December, below the roughly 27 per day implied by -18%. Escalation toward Saudi targets also argues against a quick recovery.\n\nThe series has been noisy and has not moved in one direction. It plateaued at -20% for a week, and earlier moved from -22% to -24%. A delay to an early-January edition adds a little extra time for recovery, which slightly favours NO.\n\nOn balance, YES is moderately more likely.\n\nProbability: 66%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.69,
+   "question_id": 47339,
+   "reasoning": "**(a) Time left:** The resolving edition is dated Friday 25 December 2026, 11 days from today (14 Dec). A Christmas delay could push resolution into the first week of January 2027. The 18 December edition will give one more data point.\n\n**(b) Status quo:** The latest figure is about -18%. That is below the -16% cutoff, so an unchanged reading resolves YES.\n\n**(c) NO scenario:** The steady recovery continues. From -24% (13 Nov) to -18% (11 Dec) the shortfall narrowed by about 1.5 points a week. At that pace the 25 Dec KPI would read -15% or better. Calm persists, with no Red Sea attacks since 24 August, and container lines keep moving services back from the Cape. A holiday delay that pushes resolution to a January edition would allow more recovery time.\n\n**(d) YES scenario:** The recovery stalls or reverses.\n- JMIC daily counts are falling: about 32 per day (3\u20135 Dec), 27 per day (6\u20139 Dec), then 24 per day (10\u201312 Dec).\n- The Houthis declared Jeddah port a legitimate target on 11 December.\n- If the UKMTO metric tracks these lower counts, the 18 and 25 Dec readings would sit around -18% to -22%.\n- Even with modest recovery, -16% exactly still resolves YES.\n\n**Rationale:** NO requires roughly a 3-point improvement in two weeks. The November\u2013early December trend makes that plausible, but it is not the base case.\n- The most recent high-frequency data, JMIC's daily counts, point the other way. A reading of 24 per day against a baseline of about 33 per day implies a shortfall of more than 25%.\n- The Houthis are escalating their threats against Saudi ports.\n- The series has been noisy, including a flat week.\n\nWeighting the status quo, and given that an exact -16% counts as YES, I lean YES with meaningful uncertainty.\n\nProbability: 69%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.76,
+   "question_id": 47339,
+   "reasoning": "(a) **Time left.** Today is 14 December 2026. The resolving edition is dated 25 December, and UKMTO may publish it in the days after Christmas. The answer should be known within about 11\u201316 days. The 18 December edition will appear in between.\n\n(b) **Status quo.** The latest reading (11 Dec) is about -18%. That already resolves YES, since anything at -16% or below counts. For NO, the shortfall has to narrow by at least 3 points, to -15% or better, within two editions.\n\n(c) **Scenario for NO.** The recovery speeds up. Container lines keep moving services back from the Cape, the 18 Dec edition prints -16% or -17%, and the 25 Dec edition prints -15% or better. The fastest verified two-week move was 4 points (13 to 27 Nov), so this is plausible but would need above-trend improvement.\n\n(d) **Scenario for YES.** The recovery stalls or reverses, which the latest data already hints at:\n- JMIC daily counts fell from about 32 per day (3\u20135 Dec) to 27 per day (6\u20139 Dec) to 24 per day (10\u201312 Dec). Against a baseline of about 33 per day, 24 per day is roughly 27% below.\n- The Houthis declared Jeddah port a legitimate military target on 11 December, which could deter transits.\n- Holiday-period traffic may be lower.\n\nAny of these keeps the figure at -16% or worse. Even the recent trend of about 1 point per week only brings it to about -16% by 25 December, which still resolves YES.\n\n**Rationale.** The status quo favours YES with a 2-point buffer. The resolution rule is asymmetric: -16% itself is YES, so NO needs a 3-point gain. The most recent daily tracking points toward a wider shortfall, not a narrower one. The main risk is the steady weekly narrowing from -24% to -18% over the past month. If it continues at its fastest pace, it could cross the line. A holiday delay just shifts resolution to an early-January edition, which doesn't change the picture much.\n\nProbability: 76%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.7,
+   "question_id": 47339,
+   "reasoning": "**(a) Time left:** The resolving edition is dated 25 December 2026, about 11 days from today. If UKMTO skips Christmas week, resolution moves to the next edition, probably around 1 January 2027.\n\n**(b) Status quo:** The latest UKMTO reading is about -18% (11 December). That is a shortfall of at least 16%, so if nothing changes the question resolves YES.\n\n**(c) NO scenario:** The recent recovery of about 1\u20132 points per week continues as container lines keep returning from the Cape routing. The figure reaches -16% by 18 December and -15% or better by 25 December. A holiday delay that pushes resolution into early January adds another week of recovery and makes this more likely.\n\n**(d) YES scenario:** The 25 December figure stays at -16% or worse. Several things point that way:\n- **Falling daily counts.** JMIC's S&P figures dropped from about 32 per day (3\u20135 December) to about 27 (6\u20139 December) to about 24 (10\u201312 December). That suggests the UKMTO comparison will stall or slip back, not improve.\n- **Rising Houthi threat.** The Houthis declared Jeddah port a legitimate target on 11 December, which could deter Saudi-linked and cautious operators.\n- **Holiday lull.** Seasonal quietness could also hold transits down.\n\n**Rationale:** The status quo is YES with about a 2-point buffer. The headline trend, about one point of recovery per week, projects to roughly -16% by 25 December. That lands exactly on the threshold, which still counts as YES. The most recent high-frequency data runs against the trend: about 24 transits per day against a baseline of about 33 implies roughly -27%. The KPI appears to be smoothed, but this daily data means the next readings are more likely to hold or worsen than to improve by 3 or more points. The series is noisy, and 2-point weekly moves happen, so NO remains quite possible, especially if publication slips into January.\n\nProbability: 70%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.72,
+   "question_id": 47339,
+   "reasoning": "**(a) Time left:** The resolving edition is dated 25 December 2026, 11 days from today (14 Dec). If UKMTO skips the holiday week, the next edition, probably around 1 January 2027, would resolve it. The 18 December edition will appear before then.\n\n**(b) Status quo:** The latest reading is -18% (11 Dec). If nothing changes, the question resolves YES, with a 2-point cushion above the -16% cutoff.\n\n**(c) NO scenario:** The recovery keeps going at the faster end of its recent pace, about 1.5\u20132 points a week. The 18 Dec edition shows about -16/-17% and the 25 Dec edition shows -15% or better. This would be driven by container lines continuing to move services back from the Cape and by no attacks in the strait. A holiday delay to an early-January edition would give the recovery one more week, which also helps NO.\n\n**(d) YES scenario:** The recovery stalls or reverses. JMIC's S&P daily counts are already falling: about 32/day on 3\u20135 Dec, 27/day on 6\u20139 Dec and 24/day on 10\u201312 Dec. Against a baseline of about 33/day, 24/day would be roughly 27% below. The Houthi escalation against Saudi targets, including declaring Jeddah port a \"legitimate target\" on 11 Dec, adds deterrence. Holiday-season traffic is also typically softer. Together these keep the KPI at -16% or lower.\n\n**Rationale:**\n- **Trend (favours NO):** From 13 Nov to 11 Dec the figure moved from -24% to -18%, about 1.5 points a week. Simply extending that line puts the 25 Dec reading near -15/-16%, right at the cutoff.\n- **High-frequency data (favours YES):** The most recent daily counts point clearly downward. Even allowing for UKMTO smoothing its figure, they make the next readings more likely to flatten or worsen than to improve by 3 points.\n- **Noise and status quo (favour YES):** The series is not monotonic and stalled at -20% for one week. The status quo already resolves YES with some cushion.\n\nBalancing the trend against the falling daily counts, YES is more likely than not.\n\nProbability: 72%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: UKMTO Bab el-Mandeb transit figure (resolving edition dated 25 Dec 2026)**\n\n**Current state**\n\n- The most recent figure I found is from UKMTO's weekly report of 11 December 2026. News coverage says Bab el-Mandeb traffic remains 18% below levels before Houthi blockade. Another report says the shortfall is approximately 18% compared with levels recorded before the Houthis announced their blockade on July 22. I did not open the 11 December PDF itself, so the 18% figure rests on press reports of UKMTO's publication.\n- I found no edition dated 4 December 2026, so I cannot confirm a figure for that week.\n- The 11 December report also says no attacks had been reported since August 24, a period of 107 days as of December 11.\n- A separate JMIC advisory gives daily transit estimates rather than the UKMTO comparison. It reports about 30 per day for 29 Nov\u20132 Dec, against approx. 27 per day from 06-09 Dec. It then reports 24 transits per day on S&P from 10-12 Dec. This is a different source and baseline, so it is not the resolving metric, but it points in the direction of a falling daily rate.\n\n**Recent trend of the UKMTO KPI field (\"Bab El-Mandeb Transits Prior to 22 Jul 26\")**\n\n- 21 Aug 2026 edition: -19%\n- 28 Aug 2026 edition: -26%\n- 2 Oct 2026 edition: -24%\n- 16 Oct 2026 edition: -22%\n- 6 Nov 2026 edition: KPI -23%, while the commentary said 24%. Under the question's rules, the KPI figure governs.\n- 13 Nov 2026 edition: -24%\n- 20 Nov 2026 edition: -22%\n- 27 Nov 2026 edition: -20%\n- 11 Dec 2026 edition: about -18% (press-reported)\n\nSince mid-November the shortfall has narrowed by roughly 1\u20132 points a week, though the series is noisy and not monotonic. The field has appeared in every edition I found from August to December, so I found no sign of discontinuation or a change in baseline.\n\n**Scheduled before the question closes**\n\n- UKMTO's VRA weekly overviews have been dated Fridays (27 Nov and 11 Dec 2026 were Fridays). The Friday editions I would expect in the window are 18 Dec and 25 Dec 2026.\n- 25 Dec 2026 is Christmas Day. I found no notice of a publication change. If no edition dated 24, 25 or 26 December appears, the question uses the next edition published after that.\n- JMIC publishes separate advisory updates roughly weekly. I found no specific scheduled Red Sea or Houthi event with a known date before the close.\n\n**Base rate and frequency**\n\n- The reported shortfall has stayed between about 18% and 26% in every edition I found since late August. I found no edition in that period showing a figure at or above the pre-22 July level.\n- Attacks in the Red Sea and Bab el-Mandeb have been absent since 24 August 2026, per UKMTO's reports. The 11 December edition also notes six confirmed attacks and six casualties in the defined area this year.\n- Earlier Lloyd's List data, cited by a third-party site, uses a different baseline and shows roughly 47% below pre-crisis in September. It is not comparable to UKMTO's figure.\n\n**How the question resolves if nothing changes**\n\n- The threshold is a reported shortfall of 16% or more, so a figure of -16% or lower resolves YES.\n- At the latest reported figure of about -18%, the status quo resolves YES. A recovery of more than about two points from the 11 December level, reported in the 25 December edition, would move it to NO.\n\n**What I could not find**\n\n- The 4 December 2026 edition and its figure.\n- The text of the 11 December PDF KPI field, confirmed directly rather than via press reports.\n- Any editions dated 18, 24 or 25 December 2026, which would be after today.\n- Any official UKMTO statement about publication timing over the Christmas period.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (UKMTO PDFs, checked directly this time)**\n- 27 Nov edition: KPI field -20%, with commentary saying ~20% below levels prior to the Houthi blockade announcement on 22 Jul.\n- 20 Nov: KPI -22%.\n- 13 Nov: KPI -24%.\n- 6 Nov: KPI -23%, while the commentary gave 24% (Bab el-Mandeb transits remain 24% below).\n- 11 Dec: I still have not opened the PDF. Cobisnis reports the latest weekly report as a decline of around 18 percent versus pre-22 July levels. That is press-based, so it is unconfirmed by the primary document.\n\n**Base rate**\n- Verified readings since 7 Aug: 22% (22% Decrease), then 24% (2 Oct), 22% (16 Oct), 23%, 24%, 22%, 20%, and about 18% (11 Dec). All fall between 18 and 24. None is near 16, but the series is short, starting in August 2026, and I found no earlier history of this field.\n- Fortnight moves in the verified data: 6\u219220 Nov moved 1 point; 13\u219227 Nov moved 4 points. One-week moves reached 2 points (20\u219227 Nov). A move of 2 points, the gap from -18 to -16, is within that range.\n\n**Strongest evidence against YES**\n- Direction of travel. The shortfall has narrowed from -24 (13 Nov) to about -18 (11 Dec). If that pace held over the two remaining weekly editions, the figure would move past the -16 line. This is the main case for NO.\n- Margin. The latest figure is only about two points from the cutoff.\n\n**Has it already been decided?**\nNo. The 25 Dec edition has not been published, and the field label \"Prior to 22 Jul 26\" still appears in the 27 Nov edition. Violence is not a clear driver of the figure: JMIC says no corroborated attack on commercial shipping in the Red Sea has been reported since 24 Aug 2026. However, Houthi escalation toward Saudi ports is rising, with Jeddah port declared a legitimate military target on 11 Dec. Such escalation could deter transits, which would push the figure toward YES.\n\n**Could not find**\n- The 4 Dec edition.\n- Direct text of the 11 Dec PDF.\n- The 21 and 28 Aug figures from the first rundown; I did not verify them.\n- Any editions dated 18, 24 or 25 Dec, or any UKMTO notice on Christmas-period publication.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T12:27:13.505067+00:00",
+ "scheduled_resolution_time": "2026-12-26T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will UKMTO report Bab el-Mandeb transits at least 16% below pre-22 July 2026 levels in its late-December 2026 weekly overview?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47088"
+}
