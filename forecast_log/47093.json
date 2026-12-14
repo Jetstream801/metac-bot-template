@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-14T20:02:22.845181+00:00",
+ "close_time": "2026-12-14T23:01:59+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.357575,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001075,
+   "in": 3568,
+   "out": 1436,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015376,
+   "in": 2873,
+   "out": 963,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.033544,
+   "in": 7512,
+   "out": 1852,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003554,
+   "in": 29656,
+   "out": 1179,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03769,
+   "in": 64253,
+   "out": 2529,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038027,
+   "in": 56057,
+   "out": 4842,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.22728,
+   "in": 18780,
+   "out": 7608,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001029,
+   "in": 1969,
+   "out": 1665,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T23:01:59+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T20:03:49.872400+00:00",
+ "num_forecasters": 0,
+ "open_time": "2026-12-14T20:01:59+00:00",
+ "post_id": 47093,
+ "prediction": 0.5520035001931038,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47344,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.62,
+   "question_id": 47344,
+   "reasoning": "(a) About 11 days remain until the vote on 25 December 2026.\n\n(b) The status quo is that the KMT has 28 seats and, with its three pan-blue allies, 31. That gets the nominee exactly 31 if all four stay loyal and no one is absent or defects, which is NO under a 32-vote threshold. A YES needs at least one vote from the TPP or from the DPP.\n\n(c) NO scenario: the TPP stays a bloc and either backs the DPP's Liu Yao-jen or abstains, or the KMT-aligned independents and Hou Han-ting vote for the KMT and the tally is 31 or fewer. Another NO path is that Hsu Li-hsin follows the TPP and the KMT falls to 30 or 29. The TPP also has an incentive to extract maximum concessions, such as the deputy speakership or committee posts, by staying uncommitted until the last moment. A cross-party deal could also be struck that leaves the KMT with only 31.\n\n(d) YES scenario: the TPP, which backed Tai in 2022, makes a deal with the KMT. The KMT might give it the deputy speakership or committee chairs, and all six TPP members (or at least some) vote for Chen Ping-fu. This would give 34-37 votes. Alternatively, the TPP splits and one or two members vote KMT. The TPP is a pan-blue-adjacent party, and the Huang Kuo-chang/Ko Wen-je dynamics, along with the DPP's hostility toward the TPP over past disputes, could make it lean KMT. Still, the TPP nationally has been cooperating with the KMT in the legislature, and the TPP's Taipei caucus has often sided with the KMT on the council.\n\nConsiderations: the TPP has just 6 seats, and the bloc is the kingmaker. The KMT can offer the deputy speakership, and the DPP can also offer it. In 2022 the TPP supported the KMT's Tai. The KMT-TPP cooperation in the legislature since 2024 suggests the TPP would lean KMT, especially in Taipei, where the TPP's roots (Ko Wen-je) lie. But the DPP-TPP relationship could be different after Ko's prosecution, and the TPP wants to maximize its leverage. The TPP might also vote for the KMT in the first round as part of a deal. If the TPP backs the DPP, the DPP would have 23+6+1 SDP+maybe Hsu = 30-31, which would not be a majority on its own. The TPP would more likely strike a deal with the KMT, since the KMT is bigger and the alternative offers no certain win. Also, the first round only requires more than half of those present, and the KMT's 31 is borderline. The TPP could secure the deputy speakership by trading votes.\n\nI estimate roughly a 60% chance of a KMT-TPP deal producing 32 or more votes.\n\nProbability: 62%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.55,
+   "question_id": 47344,
+   "reasoning": "(a) Time left: 11 days, until the vote on 25 December 2026.\n\n(b) Status quo: the KMT has 28 seats and its three pan-blue allies take it to at most 31. That is short of 32, so the status quo is NO unless at least one TPP member backs the KMT nominee.\n\n(c) NO scenario: the TPP caucus votes as a bloc for the DPP or for its own candidate, or abstains or splits in a way that gives the KMT no extra votes. The KMT nominee, probably Chen Ping-fu, then gets 28 to 31 votes. A related path is a pan-blue independent such as Hsu Li-hsin following the TPP, which would leave the KMT with even fewer than 31. The KMT could also fail to field a nominee, but that would annul the question rather than resolve it NO.\n\n(d) YES scenario: the TPP, or part of it, makes a deal with the KMT. In return it might get the deputy speakership, committee chairs or other posts. Alternatively the TPP lets its members vote individually. The KMT nominee then gets 32 or more, as Tai did with 38 in 2022, when four TPP members supported him.\n\nWeighing the two:\n- The TPP is pivotal and bargains for the most it can get. The KMT-TPP national alliance has been strained, and the TPP has said it rules out no cooperation.\n- The DPP is courting the TPP, but the TPP and DPP are ideologically distant. The TPP has historically cooperated more with the KMT in Taipei, and the 2022 precedent shows the KMT winning TPP votes.\n- The TPP could also demand the speakership itself, which the KMT would be unlikely to concede. The TPP has only 6 seats, so a DPP-TPP deal would likely give the TPP the speakership or deputy speakership. That would be a bigger prize than the KMT can offer, since the KMT would probably keep the speakership.\n- The Speaker vote is recorded, which gives the TPP leverage but also exposes it to blame whichever way it votes.\n- The KMT, with 28 seats and three allies, could also win by getting a TPP member to cross over, or even through a TPP-friendly deputy speakership deal.\n- Even if the KMT wins on the second ballot by plurality, the question only counts the first round. A TPP that backs the KMT only on the second ballot would still produce NO.\n\nThe Taipei TPP's base has leaned anti-DPP, and Ko Wen-je's legacy cuts against the DPP. The TPP might therefore back the KMT in return for the deputy speakership. Alternatively, with the KMT at only 31 at best, the TPP could hold out for the speakership with DPP support. I estimate roughly 55% that at least one TPP member votes for the KMT nominee in the first round.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.58,
+   "question_id": 47344,
+   "reasoning": "(a) Time left: 11 days, until the vote on 25 December 2026.\n\n(b) Status quo: no TPP-KMT deal has been announced. The KMT has 28 seats and its three pan-blue allies take it to 31, so with no deal its nominee gets at most 31 votes and the question resolves NO. The status quo is therefore NO, though only narrowly.\n\n(c) NO scenario: the TPP holds out for the deputy speakership or other concessions and either backs the DPP or abstains or splits. The KMT nominee gets 31 or fewer votes. A second scenario is that one of the allies (Hsu Li-hsin, for example) follows the TPP, which leaves the KMT below 31.\n\n(d) YES scenario: the KMT and TPP agree to cooperate, as they did in 2022 when four TPP members backed Tai, perhaps by giving the TPP a deputy speaker slot or committee posts. The TPP's pan-blue-leaning councillors then vote for Chen Ping-fu. Even a partial TPP split, with just one TPP member voting KMT, would be enough to reach 32.\n\nConsiderations:\n- The TPP is ideologically closer to the KMT on city governance in Taipei, and the KMT has run the council jointly with the TPP before. The TPP's leader, Huang Kuo-chang, has been cooperating with the KMT in the legislature, although there has been friction. The TPP wants leverage, and a 31-vote KMT with zero margin is fragile, so the KMT has strong incentive to offer the TPP something.\n- The DPP is a poor partner for the TPP in Taipei, since the TPP campaigned against the DPP there. But the DPP could offer the TPP the Deputy Speaker post, which would be an attractive prize.\n- The TPP says it will vote as a bloc and decide only around the swearing-in. If the bloc backs the KMT, it delivers 34 or more votes. If it backs the DPP, the KMT stays at 31 or less.\n- Some TPP members may defect individually. The recorded vote, however, makes discipline strong.\n- A further risk is that the KMT nominee is weakened by the internal fight (Chen Ping-fu versus Tai's faction), which could cost a vote or two. Absences also matter, because the 32 threshold is absolute rather than relative.\n\nThe TPP is more likely to cooperate with the KMT than with the DPP in Taipei, so I put the chance of a TPP-KMT arrangement at about 55-60%. A DPP-TPP alliance would give 23 + 6 + 1 SDP + maybe independents = about 31, so it is not a sure majority either, which weakens the DPP offer. The KMT can probably offer more. There is also a possibility that the TPP splits.\n\nProbability: 58%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.55,
+   "question_id": 47344,
+   "reasoning": "**(a) Time left:** 11 days. The vote takes place on 25 December 2026, right after the swearing-in. Tallies will be public the same day.\n\n**(b) Status quo:** The KMT plus its three pan-blue allies (New Party's Hou and independents Hsu and Chen) reach exactly 31 votes. With no TPP commitment, the status-quo count is 31, which resolves NO. A deal between the KMT and the TPP is plausible but has not been made.\n\n**(c) NO scenario:** The KMT keeps both posts for itself (Chen Ping-fu for Speaker, Yeh Lin-chuan for Deputy) and offers the TPP nothing it values. The TPP then does one of three things:\n- runs its own candidate in the first round to show leverage,\n- casts blank votes or abstains, or\n- backs the DPP's Liu Yao-jen in exchange for the deputy speakership, possibly taking Hsu Li-hsin with it.\n\nIn each case the KMT nominee gets 31 votes or fewer. A single missing or defecting pan-blue ally makes NO even more certain.\n\n**(d) YES scenario:** The KMT and TPP agree a deal, for example on committee posts or other council positions, consistent with the national blue-white cooperation. The six TPP members vote as a bloc for Chen Ping-fu in the first round, as they did for Tai Hsi-chin in 2022 when he won 38 votes. The KMT nominee gets about 37 votes.\n\n**Rationale:**\n\nFactors favouring YES:\n- KMT\u2013TPP cooperation has been a strong national pattern.\n- DPP\u2013TPP relations are deeply hostile after the Ko Wen-je prosecution and the 2025 recall battles. That makes it hard for the TPP to back a DPP speaker in Taipei.\n- In 2022 the TPP supported the KMT's speaker candidate.\n\nFactors favouring NO:\n- The TPP is openly holding out for concessions and says it will decide only around the swearing-in.\n- The KMT's tentative ticket leaves no deputy speakership for the TPP.\n- The research says Chen Ping-fu's challenge to Tai was framed around cooperation with the TPP. The direction of that dispute is unclear, but it hints at friction.\n- The TPP ended its partnership with the KMT in Hsinchu County in September 2026.\n- A first-round protest vote by the TPP would be a cheap way to signal leverage. If no one wins a majority, the second ballot is decided by plurality, which the KMT would likely win anyway.\n\nOn balance, the TPP is most likely to end up with the KMT, but a first-round holdout or a DPP deal are real risks.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.5,
+   "question_id": 47344,
+   "reasoning": "**(a) Time left:** 11 days. The vote takes place on 25 December 2026, right after the swearing-in, and tallies are usually reported the same day.\n\n**(b) Status quo:** There is no announced KMT\u2013TPP deal. The KMT bloc (28 seats plus the New Party member and two independents) controls exactly 31 votes. If nothing changes, the KMT nominee gets 31 or fewer, which resolves NO. The 2022 precedent, however, was a TPP-backed KMT speaker, and the broader blue-white cooperation of recent years points toward the TPP siding with the KMT again.\n\n**(c) NO scenario:** The TPP keeps its options open to raise its bargaining weight. In the first round it either fields its own candidate or abstains, or, less likely, backs the DPP's Liu Yao-jen in exchange for the deputy speakership or committee posts. Chen Ping-fu then wins with exactly 31, or with fewer if one pan-blue ally such as Hsu Li-hsin wavers. The KMT has some reason not to pay the TPP's price, since 31 already wins outright. The KMT ticket pairs Chen with incumbent deputy Yeh Lin-chuan, which leaves no deputy slot for the TPP. There are also reports of KMT friction over TPP cooperation and of the TPP\u2013KMT split in Hsinchu County.\n\n**(d) YES scenario:** The KMT and TPP reach a late council-level deal, such as committee convenorships or other posts, consistent with the national blue-white alignment and the TPP's grassroots hostility to the DPP. The TPP votes as a bloc for Chen Ping-fu in the first round, as it did for Tai in 2022, and he gets about 37 votes.\n\n**Rationale:** Several things favour YES:\n- Ideological proximity between the TPP and KMT.\n- The 2022 precedent.\n- The TPP's reluctance to be seen propping up the DPP.\n\nSeveral things cut against it:\n- The KMT does not need the TPP, so it has less incentive to concede.\n- The deputy slot is already taken by Yeh Lin-chuan.\n- The TPP's explicit seat-maximising, wait-until-swearing-in posture.\n- The option of a symbolic first-round vote for the TPP's own candidate.\n\nEven if the TPP ultimately cooperates, the cooperation could come in a form other than first-round votes for the KMT nominee. Overall I see this as roughly a coin flip, leaning slightly toward the TPP backing the KMT.\n\nProbability: 50%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.55,
+   "question_id": 47344,
+   "reasoning": "**(a) Time left:** 11 days. The vote takes place right after the swearing-in on 25 December 2026, and tallies are published the same day.\n\n**(b) Status quo:** There is no announced KMT\u2013TPP deal. The TPP says it will vote as a bloc and decide only around the swearing-in. If nothing changes, the KMT's 28 members plus three pan-blue allies give the nominee 31 votes at most. That is enough to win, but it resolves NO. Even so, the long-standing pattern is that the TPP sides with the KMT. It did so in the 2022 Taipei speaker vote and nationally through 2024\u201326.\n\n**(c) NO scenario:** The KMT keeps the deputy speakership for Yeh Lin-chuan and offers the TPP too little. The TPP then votes for its own symbolic candidate, abstains, or backs the DPP in round one to show it is independent. The KMT nominee gets 31 or fewer. He may still win outright with 31, or win the plurality second ballot. A single absence or defection among the pan-blue allies would also cap the count below 32.\n\n**(d) YES scenario:** The KMT and TPP agree a deal before or on 25 December, trading committee chairs or other posts. The six TPP members vote as a bloc for Chen Ping-fu, as they did for Tai in 2022. He gets about 37 votes in the first round.\n\n**Rationale:**\n- **For YES:** The structural forces favour TPP support for the KMT. The two parties have an alliance in the national legislature, the TPP is strongly hostile to the DPP after Ko Wen-je's prosecution, and Taipei is Ko's home base and has a KMT mayor. The 2022 precedent also points this way.\n- **Against YES:** The TPP's public posture is explicitly transactional. Its councillor says it is still waiting for a KMT response, and the KMT has already filled the deputy slot. The September 2026 Hsinchu County breakup shows local cooperation can collapse. The KMT can also win without the TPP, which lowers its incentive to pay. That makes a symbolic first-round TPP candidacy plausible.\n- **On a TPP\u2013DPP deal:** Backing the DPP is less likely given national politics, but the DPP is openly courting the TPP.\n\nWeighing the alliance pattern against the bargaining uncertainty, I put YES slightly above even.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.56,
+   "question_id": 47344,
+   "reasoning": "**(a) Time left:** 11 days. The Speaker vote takes place right after the swearing-in on 25 December 2026, and per-candidate tallies are usually reported the same day.\n\n**(b) Status quo:** No deal has been announced. The KMT's 28 seats plus its three pan-blue allies give exactly 31 votes. The default trajectory, though, mirrors 2022, when the TPP voted with the KMT and Tai won 38 votes on the first ballot. Taipei's TPP base leans pan-blue, and Mayor Chiang Wan-an (KMT) was just re-elected. So the \"world changes slowly\" prior points toward continued blue-white cooperation, which would mean YES.\n\n**(c) NO scenario:** The TPP uses its pivotal position:\n- It fields its own candidate in round one, or casts blank ballots, to show leverage. Or it strikes a deal with the DPP: DPP 23 + TPP 6 + Miao 1 + Hsu 1 (who said he would follow the TPP) = 31.\n- The KMT's pairing of Chen Ping-fu with Yeh Lin-chuan leaves no deputy post for the TPP, and the TPP ended its partnership with the KMT in Hsinchu County in September 2026. Both point to friction.\n- Even if the TPP only abstains in round one, the KMT nominee is capped at 31, and one KMT absence lowers that further.\n\n**(d) YES scenario:** The KMT and TPP caucuses reach a deal before or on 25 December, for example committee convenerships or other posts. The six TPP members vote as a bloc for Chen Ping-fu, and he gets about 37 votes in the first round, much like 2022.\n\n**Rationale:**\n- **For YES:** The 2022 precedent, national-level blue-white cooperation, and the TPP's Taipei voter base all favour the TPP backing the KMT. Voting with the DPP in Taipei would carry real political costs for the TPP.\n- **For NO:** The TPP is explicitly keeping its options open, delaying its decision until the swearing-in, and is visibly bargaining. A first-round own-candidate or abstention tactic, with cooperation only in a second ballot, is a plausible way to resolve NO even without a DPP-TPP alliance. The intra-KMT dispute that reportedly turned on cooperation with the TPP adds more uncertainty.\n\nOn balance, YES is slightly more likely than not.\n\nProbability: 56%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.55,
+   "question_id": 47344,
+   "reasoning": "**(a) Time left:** The vote is on 25 December 2026, 11 days from today (14 December). The result will be known that day.\n\n**(b) Status quo:** The KMT plus its three pan-blue allies (New Party's Hou and independents Hsu and Chen) can deliver at most 31 votes. That is enough to win, but it resolves NO. Getting to 32 needs at least one TPP vote. The TPP says it will vote as a bloc, so in practice it is all six TPP votes or none. In 2022 the TPP backed the KMT's Tai, which gave him 38 votes, so the last precedent points to YES. However, the TPP has made no commitment this time.\n\n**(c) NO scenario:** The KMT keeps the deputy speakership for Yeh Lin-chuan and offers the TPP little. The TPP then:\n- runs its own candidate or casts blank votes to show its independence, or\n- allies with the DPP, which would also tip Hsu toward the DPP side.\n\nThe KMT nominee ends up with 31 or fewer votes, even if he still wins.\n\n**(d) YES scenario:** A last-minute KMT\u2013TPP deal brings the TPP bloc over. The deal could cover committee posts, policy items, or simply being on the winning side, as in 2022. Chen Ping-fu then gets 34\u201337 votes in the first round.\n\n**Rationale:**\n\nFactors favouring YES:\n- KMT\u2013TPP cooperation has been the dominant pattern since 2024, both nationally and on local councils.\n- The TPP's hostility toward the DPP makes backing the DPP's Liu Yao-jen costly with its base. With recorded votes, that choice would be visible.\n- The 2022 precedent shows the TPP joining the KMT even when the KMT did not need its votes.\n\nFactors favouring NO:\n- The KMT's 31 locked votes are enough to win, so it has little reason to pay the TPP much.\n- The deputy speakership is already allocated to Yeh, which removes the most obvious prize for the TPP.\n- The TPP is openly bargaining and has delayed its decision.\n- There are signs of strain, including the end of the Hsinchu County partnership and the contest within the KMT over TPP cooperation.\n\nA symbolic TPP candidate in the first round is a quite plausible way for the party to show leverage without helping the DPP.\n\nOn balance, YES is slightly favoured.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: KMT nominee for Taipei City Council Speaker, first-round votes on 25 Dec 2026**\n\n**Current state**\n- The KMT won 28 of the 61 Taipei council seats in the 28 November 2026 local elections. The DPP won 23 and the TPP six. The remaining 10 seats went to other parties and independents. The 2022 KMT total was about two seats higher, the KMT lost two seats and the DPP gained two.\n- The council majority is 31 seats, per the Wikipedia election infobox. A 32-vote first-round result therefore means the KMT's 28 seats plus at least 4 votes from outside the KMT, which is more than a bare majority.\n- Losses: three veteran KMT councilors lost their seats, including former speaker Chen Chin-hsiang. Some of the 28 KMT seats are new members.\n- Mayor: KMT incumbent Chiang Wan-an won re-election. He fended off a strong challenge from DPP Legislator Puma Shen.\n- Incumbent speaker: Tai Hsi-chin (KMT), in office since 25 December 2022. Deputy speaker Yeh Lin-chuang (KMT) has been in office since 25 December 2018. Whether Tai is running again is not confirmed in my results.\n\n**Scheduled before close**\n- The KMT party primary for the speaker nomination was set for 18 December 2026, according to your question. I found no report of its outcome or of who entered the race.\n- The council's new term and the speaker ballot are set for 25 December 2026. Per the question, the ballot follows the swearing-in.\n\n**Base rates**\n- I found no first-round tally from the 2022 Taipei speaker vote, so I cannot say how many votes KMT nominees have drawn in past Taipei speaker elections. I also did not find a comparable tally for other cities, and I did not confirm whether the KMT and TPP have a council-level arrangement for the speaker vote.\n\n**Resolution if nothing changes**\n- The question asks whether the KMT nominee gets at least 32 first-round votes. Without a pre-arranged cross-party deal, the KMT's 28 seats alone would not reach 32. The nominee would need at least 4 votes from TPP, independents, or others, or defections from the DPP.\n- If the nominee is not the one who wins, the first-round count still resolves the question. Any second ballot is ignored.\n\n**Gaps I could not fill**\n- Who the KMT nominee is, or whether the 18 December primary happened or was contested.\n- The exact seat breakdown among the other 10 non-KMT, non-DPP, non-TPP members.\n- The 2022 first-round tally and any cross-party arrangements for the 2026 vote.\n- Which outlet will report per-candidate tallies on 25 December.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (2022 is the only comparable Taipei count I found)**\n- In the 2022 primary, KMT councillor Tai Hsi-chin won 18 votes, a majority, while incumbent speaker Chen Chin-hsiang got 9. The caucus had 31 voters, and a majority of 16 was needed.\n- On 25 Dec 2022 Tai got 38 votes, Lee Chien-chang 21 and Lin Liang-chun 2, with no invalid ballots. That was a single round, so the 38 is the first-round tally. The outside support came from the 31 KMT members, a New Party member, four TPP members and independents.\n- I found no tallies for earlier Taipei speaker votes or for other cities.\n\n**Primary source**\n- The resolving tallies would come from news reports or the Taipei City Council. I did not reach the council's site, so I have no first-hand 2026 statement.\n- Caution on the first rundown's seat numbers: my sources do not confirm the 2026 result of 28 KMT, 23 DPP and 6 TPP. The Wikipedia page for the 2026 election lists only the 2022 results. A Wikipedia composition box shows 28 KMT, but it does not say when it was compiled. The KMT lost its majority in the city council, per Liberty Times.\n\n**Strongest evidence against 32**\n- Arithmetic: if the KMT has about 28 seats, it needs four or more non-KMT votes. In 2022 those came from a TPP bloc that backed Tai.\n- The TPP is not committed. The TPP, with six seats, has become a deciding factor in the speakership contest. TPP councillor Huang Ching-ying said she was awaiting a response from the KMT on potential cooperation. I found no reported deal.\n- The KMT may not field its 2022 nominee. Tai is facing a challenge from fellow KMT councillor Chen Ping-fu over cooperation with the TPP.\n- Partnership strain: the TPP announced in September 2026 that its partnership with the KMT had ended for Hsinchu County offices.\n\n**Already decided?**\n- Nothing I found shows the outcome is settled. The 18 December primary and the 25 December vote have not happened as of today, and I found no report of who entered the primary.\n\n**Could not find**\n- The KMT nominee, or whether the primary was contested.\n- A verified 2026 seat breakdown, including the independents and minor parties.\n- Any 2026 TPP\u2013KMT arrangement for the speaker vote.\n- Pre-2022 Taipei speaker tallies, and the council's own 2026 statement.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-14T20:03:04.532554+00:00",
+ "scheduled_resolution_time": "2026-12-25T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the Kuomintang's nominee for Speaker of the Taipei City Council receive at least 32 votes in the first round of voting on December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47093"
+}
