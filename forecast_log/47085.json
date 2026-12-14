@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-14T11:56:13.572390+00:00",
+ "close_time": "2026-12-14T14:55:19+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.28458,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000963,
+   "in": 3740,
+   "out": 1177,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012126,
+   "in": 3173,
+   "out": 578,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.027816,
+   "in": 8208,
+   "out": 1140,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003342,
+   "in": 26634,
+   "out": 1355,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024787,
+   "in": 37197,
+   "out": 2135,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037597,
+   "in": 58357,
+   "out": 3522,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.17728,
+   "in": 20520,
+   "out": 4760,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000669,
+   "in": 2279,
+   "out": 883,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T14:55:19+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T11:57:18.246988+00:00",
+ "num_forecasters": 7,
+ "open_time": "2026-12-14T11:55:19+00:00",
+ "post_id": 47085,
+ "prediction": 0.25,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47336,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.24,
+   "question_id": 47336,
+   "reasoning": "(a) About 11.5 days remain, from Dec 14 to 00:00 UTC on Dec 26.\n\n(b) The status quo is NO. Grok 4.7 stays the flagship and no grok-4.8 entry appears in the docs or release notes.\n\n(c) No scenario: Musk's repeated slips continue. The team has not chosen among the beta variants, and the holiday period or a Grok 5 focus pushes the launch to January or later. Bot-only or app-only access continues without a public API model ID.\n\n(d) Yes scenario: xAI picks a variant and ships Grok 4.8 around mid-to-late December, possibly as a Christmas release matching the \"merry christmas\" teaser. It goes live the same day on the API with a release-notes entry and a pricing row. A beta- or preview-labelled grok-4.8 model that any developer can call would also count.\n\nWeighing the evidence:\n- The model is overdue, the gap since 4.7 is large, and pre-training is done. A Bot soft rollout has been running since mid-November, so the model is functional.\n- Musk's timelines have slipped every time, by 5 to 46 days. The \"week or two\" window expired, the Dec 9 teaser was a false positive, and the variant decision was still open as of Nov 19.\n- Musk reportedly said the model was \"not yet incredible,\" which suggests it may not be ready.\n- The window is short at 11.5 days, and the Christmas caption is only weak evidence of a launch inside it. Releasing just before Christmas, around Dec 22-25, is plausible, but a release timed for Christmas Day itself would still count since it falls before Dec 26.\n- Over a roughly 12-day window, a hazard rate for a long-overdue release might give 25-30%. Weighting the status quo, I settle a bit lower.\n\nProbability: 24%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.25,
+   "question_id": 47336,
+   "reasoning": "(a) Time left: about 11.5 days, from December 14 to 00:00 UTC on December 26, 2026.\n\n(b) Status quo: NO. Grok 4.7 stays the flagship and there is no grok-4.8 entry in the models page or release notes.\n\n(c) NO scenario: Musk's timelines keep slipping. The team still hasn't picked among the beta variants, or it holds the launch until January, or it launches the model only to Grok Bot or app users without API access. It could also release a variant under a name other than 4.8, or fold the work into Grok 5 in February.\n\n(d) YES scenario: xAI ships Grok 4.8 before the holidays. The \"merry christmas\" teaser suggests a Christmas-timed release, and pre-training and RL are done, with trials already running. The launch would arrive with same-day API availability and a release-notes entry dated December 15\u201325. xAI has a history of shipping around holidays, and the model is well overdue against the 7\u201310 week cadence.\n\nRationale: The model is clearly close. Musk said a \"week or two\" on Nov 17, and that window passed with nothing shipped. The Dec 9 false positive shows the signals are unreliable. A model that is several variants in beta with no choice made, and that Musk reportedly called \"not yet incredible,\" argues for further delay. xAI's slips of 5 to 46 days are consistent with a launch in late December or January. The window is short, and the Christmas teaser is a real but weak signal. The question also requires the API to be public and the name to include 4.8. I estimate roughly a 25\u201330% chance of a launch in this 12-day window.\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.27,
+   "question_id": 47336,
+   "reasoning": "(a) About 11.5 days remain, from Dec 14 until 00:00 UTC on Dec 26.\n\n(b) The status quo outcome is NO. Grok 4.7 remains the flagship, there is no grok-4.8 entry in the docs or release notes, and Grok 4.8 is available only through trials and Grok Bot.\n\n(c) A NO scenario: Musk's timelines keep slipping. The team hasn't picked among the beta variants, and Musk has reportedly said the model is \"not yet incredible\". The launch is held for a \"merry christmas\" drop on Dec 25 or later, or pushed into January or toward a Grok 5 push in February. Even a launch in the app first, with the API following later, would resolve NO.\n\n(d) A YES scenario: xAI ships Grok 4.8 before Christmas, as the teaser caption hints. The model is already overdue on the 7-10 week cadence and has been in beta for over a month. xAI typically launches with same-day API availability, and a variant such as grok-4.8 or grok-4.8-fast appears in the release notes and on the models page before Dec 26.\n\nReasoning: The model is well overdue and the teaser points to a holiday launch, so a release in the window is plausible. But Musk's repeated slippage, the unresolved variant choice, and the short 11-day window all weigh against it. The \"merry christmas\" caption could point to Dec 25, which would still count, but it could equally mean a later date. Dec 24-25 releases are plausible, though a launch could just as easily land at Dec 26 or later. The base rate of a launch in any given 11-day window, even for an overdue model, is perhaps 25-30%. The Dec 9 false positive lowers my estimate slightly.\n\nProbability: 27%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.27,
+   "question_id": 47336,
+   "reasoning": "**(a) Time left:** About 11\u201312 days, until 00:00 UTC on December 26, 2026. The answer will be known once the models page and release notes are checked after that point.\n\n**(b) Status quo:** NO. As of the latest secondhand checks (Dec 9\u201310), Grok 4.8 has no model ID, price or release-notes entry. Grok 4.7 is still listed as the flagship, and Grok 4.8 exists only as Bot-only trials across several beta variants.\n\n**(c) NO scenario:** The team is still choosing among the beta variants and RL polish continues, so the launch slips again. Grok 4.8 might get a wider app or Bot rollout before Christmas, but API availability waits, or the whole launch moves into late December or January. That could even mean folding it into the run-up to Grok 5. Musk's 2026 targets have slipped by 5 to 46 days, and the Nov 17 \"week or two\" window has already expired.\n\n**(d) YES scenario:** The \"merry christmas\" teaser was a real hint. xAI picks a variant and ships Grok 4.8 around Dec 17\u201324 as a holiday launch. As with Grok 4.7, the API is live the same day, and a dated release-notes entry plus a grok-4.8 row on the models page appear before Dec 26.\n\n**Rationale:**\n\nSeveral things point toward a launch soon:\n- The model is overdue: about 85 days since Grok 4.7, against a typical 7\u201310 week cadence.\n- Pre-training is done and the model is in RL.\n- A staffer's teaser explicitly references Christmas.\n- xAI usually ships API access the same day as a launch.\n\nSeveral things point against:\n- Musk's stated timelines have slipped every time.\n- He said there is \"no decision\" on which variant goes to wide release, and that the model is \"not yet incredible.\"\n- The window is short and includes the holidays.\n- The teaser was already over-read once (the Dec 9 false positive).\n- A holiday launch could easily fall on or after Dec 26.\n- An app-first rollout without the API would still resolve NO.\n\nI give real weight to the Christmas framing, but the status quo and the slippage history dominate.\n\nProbability: 27%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.25,
+   "question_id": 47336,
+   "reasoning": "**(a) Time left:** About 12 days, until 00:00 UTC on December 26, 2026. The answer will be clear within days of that cutoff from the release notes and models page (docs.x.ai, which may now redirect to docs.grok.com).\n\n**(b) Status quo:** NO. Grok 4.7 is still the flagship. There is no grok-4.8 model ID, price or release-notes entry, and Grok 4.8 exists only as several beta variants trialled with Grok Bot users.\n\n**(c) NO scenario:** The variant choice and the \"polish\" keep dragging on. The holiday period goes by with at most a Bot or app expansion. The public launch slips to late December after the cutoff, or into January. It is also possible the work gets folded toward the Grok 5 timeline, around February.\n\n**(d) YES scenario:** xAI picks a variant and launches Grok 4.8 the week before Christmas, matching the \"merry christmas\" teaser. It goes out with xAI's usual same-day API availability, and a dated release-notes entry and a priced grok-4.8 row appear on the models page before December 26.\n\n**Rationale:**\n- **Evidence for a launch soon:**\n  - The model is clearly well along. Pre-training finished in early November, it has been in RL since then, and a Bot soft rollout has run since mid-November.\n  - It is about 85 days past Grok 4.7, while xAI's 2026 gaps between generations ran 7\u201310 weeks.\n  - A staffer's teaser explicitly references Christmas.\n  - xAI has historically shipped API access on launch day, so a launch would very likely count.\n- **Evidence against:**\n  - Every traceable 2026 Musk target slipped, by 5 to 46 days.\n  - The \"week or two\" window from November 17 has already lapsed, and the December 9 teaser reading was a false positive.\n  - As of November 19 the team had not decided which variant would go to wide release, and Musk reportedly called the model \"not yet incredible.\"\n  - December 25 itself is excluded, and the holiday period reduces staffing for launches.\n  - The window is only 12 days, and the status quo is strongly NO.\n\nWeighing the overdue cadence and the Christmas teaser against repeated slippage and the short window, I put the chance of a public-API launch before the cutoff at roughly a quarter.\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.25,
+   "question_id": 47336,
+   "reasoning": "(a) **Time left:** About 12 days. The question resolves at 00:00 UTC on December 26, 2026, and today is December 14.\n\n(b) **Status quo:** NO. Grok 4.8 has no model ID, price or release-notes entry. Grok 4.7 is still the flagship on the docs. The latest secondhand checks (December 9\u201310) show Grok 4.8 only in limited Bot-user trials.\n\n(c) **NO scenario:** xAI is still choosing among the beta variants, and polishing drags past the holidays. The Bot-only soft rollout continues, and Grok 4.8 launches in late December or January. It might also be folded into the run-up to Grok 5. Alternatively, it ships in the app first, and the API listing lands on or after December 26.\n\n(d) **YES scenario:** The team picks a variant, and xAI does a pre-Christmas launch, as the \"merry christmas\" teaser hints. That launch would put a grok-4.8 model ID on the models page and a dated release-notes entry, with the same-day API availability seen for Grok 4.7.\n\n**Rationale:**\n- **Against a release in the window:**\n  - The status quo is a firm NO, and the window is short.\n  - Every traceable 2026 Musk timeline slipped, by roughly 5 to 46 days. The \"week or two\" from November 17 has already lapsed, and the December 9 reading of the teaser was a false positive.\n  - The unresolved choice among beta variants is a concrete blocker: an API model ID can't appear until one variant is picked.\n  - Christmas week itself is a low-shipping period.\n- **For a release in the window:**\n  - Pre-training is done, and the model has been in RL and Bot trials for about a month.\n  - Grok 4.8 is well overdue against the usual 7\u201310 week cadence.\n  - The staffer teaser explicitly references Christmas.\n  - xAI's past launches have included same-day API access.\n- **Hazard estimate:** I'd put the chance of release in the next 4\u20136 weeks at around 60\u201370%. The 12-day share of that, discounted for the holiday and the possibility that the API trails the app, comes to roughly a quarter.\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.25,
+   "question_id": 47336,
+   "reasoning": "**(a) Time left:** About 12 days. The window closes at 00:00 UTC on December 26, 2026, so the outcome will be known then.\n\n**(b) Status quo:** NO. As of the latest secondhand checks (Dec 9\u201310), there is no grok-4.8 model ID, pricing or release-notes entry. Grok 4.7 is still the API flagship, and Grok 4.8 exists only as beta variants trialled with Grok Bot users.\n\n**(c) NO scenario:** The team is still choosing among the beta variants, or reinforcement-learning polish runs into the holidays. Musk pushes the timeline again, and xAI either targets January or folds the effort toward Grok 5 (Feb 2027). Alternatively, 4.8 reaches the app or Bot users before Christmas, but the API entry comes later or is waitlisted.\n\n**(d) YES scenario:** xAI picks a variant and ships \"Grok 4.8\" as a Christmas launch, in line with the \"endings and new beginnings. merry christmas\" teaser. It goes live on the API the same day, as Grok 4.7 did, around Dec 16\u201324, with a new row on the models page and a dated release-notes entry.\n\n**Rationale**\n\nThe arguments for YES:\n- The model is clearly overdue: about 84 days since 4.7, against a 7\u201310 week cadence.\n- Pre-training is done and reinforcement learning is reportedly progressing.\n- A staffer's teaser explicitly ties the release to Christmas.\n- xAI historically ships to the API the same day as the main launch.\n- The question window covers the likely \"Christmas launch\" dates.\n\nThe arguments for NO are stronger:\n- Every traceable 2026 Musk target slipped, by 5 to 46 days.\n- The \"week or two\" window from Nov 17 has already lapsed by about 12 days.\n- The Dec 9 teaser reading was a false positive.\n- As of Nov 18\u201319, no decision had been made on which variant goes to wide release.\n- Musk reportedly said the model is \"not yet incredible,\" which suggests further delay.\n- The window is short and runs into the holidays.\n- A launch could land on the app first without counting.\n\nOverall, the status quo favours NO, but a pre-Christmas API launch is plausible enough that I put it at roughly one in four.\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.25,
+   "question_id": 47336,
+   "reasoning": "(a) **Time left:** about 11.5 days. The window closes at 00:00 UTC on December 26, 2026, and the outcome will be clear from docs.x.ai (or docs.grok.com) by then.\n\n(b) **Status quo:** NO. As of the latest secondhand checks (Dec 9\u201310), Grok 4.8 has no model ID, price or release-notes entry. Grok 4.7 is still the API flagship.\n\n(c) **NO scenario:** Slippage continues. The team is still choosing among beta variants, holiday staffing slows things down, and the launch moves to January. It could also be folded into the Grok 5 timeline, or start as an app/Bot-only rollout before the API. The teaser's \"merry christmas\" turns out to be loose marketing, as the \"9\" was.\n\n(d) **YES scenario:** xAI chooses a variant and ships it as a holiday release around Dec 18\u201324, matching the staffer's \"merry christmas\" teaser. As with Grok 4.7, the API goes live the same day, and a dated release-notes entry and a grok-4.8 row with pricing appear.\n\n**Rationale:**\n- **Status quo:** It favours NO, and it is reinforced by Musk's track record. Every traceable 2026 target slipped, by 5 to 46 days. The Nov 17 \"week or two\" has already lapsed by roughly two weeks.\n- **Unresolved variant choice:** Musk said on Nov 18\u201319 that the team had not decided which beta variant goes to wide release, and he admitted it was \"not yet incredible\". Neither suggests an imminent launch.\n- **Grok 5 pressure:** With Grok 5 pencilled in for around February 2027, xAI has reason to ship 4.8 soon. Otherwise it may be squeezed out.\n- **Holiday teaser:** An insider teaser captioned \"merry christmas\" points to a Christmas-window target.\n- **Readiness:** The model has been in Bot trials for about a month and is well past the usual cadence. That raises the per-week chance of release.\n- **API timing:** xAI usually opens the API the same day as a launch, so if it ships, YES is likely.\n- **Net:** I put the chance of a public launch in this 12-day window at roughly 30%, and slightly less once I account for the possibility of an app-first rollout.\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will SpaceXAI (xAI) release Grok 4.8 to its public API before December 26, 2026?**\n\n**Current state (as of Dec 14, 2026)**\n- Grok 4.8 does not appear to be publicly available. The most recent source I found, dated Dec 9, says public release (API, grok.com, general access) has not happened, and that the model is still in limited beta/trials with Bot users.\n- The developer documentation still lists Grok 4.7 as the flagship. One Dec 3 check said grok-4.7 remains xAI's active flagship text and coding route, while neither Grok 4.8 nor Grok 5 is announced, priced, or callable on xAI's developer API. Another said there is no Grok 4.8 entry in API release notes, pricing, or the Grok app model selector.\n- Caveat: I did not access docs.x.ai directly. These status claims come from third-party blogs and aggregators that say they checked the docs, so treat them as secondhand. I found nothing dated Dec 10\u201314 confirming any change.\n- Musk's statements: on Nov 10, Musk said the model would get a soft release to Grok Bot users. On Nov 17 he said it needed another week or two of polish before general release. On Nov 18 he said \"Grok 4.8\" actually included several beta variants and the team had not yet decided which one would be widely released. Per one account, he also said the model is \"not yet incredible\" and not as good as Claude Opus 5.5.\n\n**Scheduled or expected events before Dec 26**\n- No official launch date has been announced. I found no confirmed event, livestream, or release window.\n- A teaser image circulated around Dec 4. Some read a faint \"9\" as a hint toward December 9, but one outlet later updated that Grok 4.8 hasn't been released as of December 9; this signal was a false positive.\n- The \"week or two\" window Musk gave on Nov 17 expired on December 2, 2026 without a release.\n\n**Base rate and slippage history**\n- Timeline from third-party compilations: September 13, 2026: Musk announces Grok 4.8 as 2.5T model trained with new C++ software stack. September 21, 2026: xAI releases Grok 4.7 instead of Grok 4.8. September 29, 2026: grok-4.8 appears in test code in xAI Grok Build repository.\n- Earlier in the cycle, one outlet noted that on October 30, he acknowledged that it was \"taking longer than expected.\"\n- Pattern: Musk's informal timelines have slipped repeatedly (September, then the Nov 17 \"week or two,\" then the Dec 9 teaser). The Bot-only soft rollout has been running since mid-November, and the public API has not followed. Stated timing has been unreliable, though I can't quantify how often it has slipped beyond these few data points.\n\n**Resolution if nothing changes**\n- The question window is roughly 12 days (Dec 14 to just before Dec 26). If no Grok 4.8 entry appears on docs.x.ai/developers/models or in the release notes before 00:00 UTC on Dec 26, it resolves NO. Bot-only, app-only, or beta access without a public API route does not count.\n- Official launch signals to watch: a grok-4.8 model ID on the models page, a release-notes entry, published token prices, and the model in the Grok app selector.\n\n**What I could not find**\n- Direct confirmation from docs.x.ai, the release notes, or x.ai/news for any date after Dec 3. My latest status evidence is from Dec 9.\n- Any official SpaceXAI statement with a date or a model ID.\n- Any official pricing or context window for Grok 4.8.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**1. Base rate (2026 xAI release history)**\n- Grok 4.5 shipped July 16, about 46 days after Musk's \"hopefully late May\" target. Grok 4.5 slipped 46 days (Musk said \"hopefully late May,\" shipped July 16).\n- Grok 4.6 shipped August 12, about 5 days after its \"2 weeks\" target. Grok 4.6 slipped 5 days (\"2 weeks\" on July 24, shipped August 12).\n- Grok 4.7 shipped September 21 after repeated walk-backs. xAI released Grok 4.7 on Monday, after at least five delays since late July.\n- Grok 5 missed both its Q1 and Q2 2026 windows. Grok 5 was supposed to ship in Q1 2026, then Q2. Both windows closed.\n\nSo none of the traceable 2026 targets landed on the date given, and slips ran from about 5 to 46 days. Grok 4.8 is already about 84 days past 4.7 with no public API entry. The question window is 12 days.\n\n**2. Primary source**\n- I could not reach docs.x.ai directly. A Dec 10 third-party check says xAI has not announced Grok 4.8, published a model card, or listed a grok-4-8 model ID. That is the latest dated status I found, and it is secondhand.\n- One Dec 7 source says docs.x.ai now redirects to docs.grok.com, so the watched URL has moved. Check both.\n- The Dec 9 teaser reading is unconfirmed; TestingCatalog reported on December 6 that the image has a faint 9 in its upper right corner, and said it is not an official announcement.\n\n**3. Strongest evidence against the NO lean**\n- Development looks further along than the slips suggest. Reported status: pre-training finished early November; model moved into RL with evals climbing. These are Musk-sourced claims relayed by third parties.\n- API access has not lagged far behind launches. Grok 4.7 ships with no waitlist, live same-day across the Grok app, Cursor, Grok Build, and the API. A Bot-only soft launch is not the same as a blocked API.\n- Counterpoint: Multiple variants are in beta; the team hasn't chosen which one goes to wide release. A variant choice still has to happen before a public API model ID appears.\n\n**Already decided?**\nNothing I found suggests the outcome is settled. No dated entry, model ID, or price exists in any source after Dec 10.\n\n**Could not find**\n- Any direct check of docs.grok.com or the release notes dated after Dec 10.\n- Any official SpaceXAI statement with a date or model ID.\n- Any pricing or context window for Grok 4.8.\n- Reliable news from Dec 11\u201314.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T11:56:45.194982+00:00",
+ "scheduled_resolution_time": "2026-12-25T23:59:00+00:00",
+ "status": "forecast",
+ "title": "Will SpaceXAI release Grok 4.8 to its public API before December 26, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47085"
+}
