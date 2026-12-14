@@ -1,0 +1,2173 @@
+{
+ "accessed_at": "2026-12-14T02:50:58.748582+00:00",
+ "close_time": "2026-12-14T05:47:41+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.345258,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.067716,
+   "in": 8144,
+   "out": 1757,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001123,
+   "in": 3734,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012968,
+   "in": 3224,
+   "out": 652,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.029948,
+   "in": 8144,
+   "out": 1366,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 20,
+   "cost": 0.006569,
+   "in": 45270,
+   "out": 4086,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024728,
+   "in": 34834,
+   "out": 2490,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024302,
+   "in": 25662,
+   "out": 3471,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.17714,
+   "in": 20360,
+   "out": 4785,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000764,
+   "in": 2166,
+   "out": 1095,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T05:47:41+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T02:52:06.675165+00:00",
+ "num_forecasters": 36,
+ "open_time": "2026-12-14T02:47:41+00:00",
+ "post_id": 47070,
+ "prediction": {
+  "cdf_size": 102,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0504,
+    "value": 49.5
+   },
+   {
+    "percentile": 0.052293807088888894,
+    "value": 50.5
+   },
+   {
+    "percentile": 0.05418761423333334,
+    "value": 51.5
+   },
+   {
+    "percentile": 0.05608142132222222,
+    "value": 52.5
+   },
+   {
+    "percentile": 0.05797522843333333,
+    "value": 53.5
+   },
+   {
+    "percentile": 0.059869035577777785,
+    "value": 54.5
+   },
+   {
+    "percentile": 0.061762842666666665,
+    "value": 55.5
+   },
+   {
+    "percentile": 0.0636566497777778,
+    "value": 56.5
+   },
+   {
+    "percentile": 0.06555045692222222,
+    "value": 57.5
+   },
+   {
+    "percentile": 0.06744426398888886,
+    "value": 58.5
+   },
+   {
+    "percentile": 0.0693380711,
+    "value": 59.5
+   },
+   {
+    "percentile": 0.07123187823333332,
+    "value": 60.5
+   },
+   {
+    "percentile": 0.07312568533333334,
+    "value": 61.5
+   },
+   {
+    "percentile": 0.07501949244444445,
+    "value": 62.5
+   },
+   {
+    "percentile": 0.07691329955555555,
+    "value": 63.5
+   },
+   {
+    "percentile": 0.07880710669999999,
+    "value": 64.5
+   },
+   {
+    "percentile": 0.0807009137888889,
+    "value": 65.5
+   },
+   {
+    "percentile": 0.08259472090000002,
+    "value": 66.5
+   },
+   {
+    "percentile": 0.08448852802222223,
+    "value": 67.5
+   },
+   {
+    "percentile": 0.08638233513333334,
+    "value": 68.5
+   },
+   {
+    "percentile": 0.08827614222222223,
+    "value": 69.5
+   },
+   {
+    "percentile": 0.09016994934444446,
+    "value": 70.5
+   },
+   {
+    "percentile": 0.09206375647777779,
+    "value": 71.5
+   },
+   {
+    "percentile": 0.09395756358888888,
+    "value": 72.5
+   },
+   {
+    "percentile": 0.09585137068888888,
+    "value": 73.5
+   },
+   {
+    "percentile": 0.09873093743333333,
+    "value": 74.5
+   },
+   {
+    "percentile": 0.10259626384444444,
+    "value": 75.5
+   },
+   {
+    "percentile": 0.10813636706666666,
+    "value": 76.5
+   },
+   {
+    "percentile": 0.11716424386666668,
+    "value": 77.5
+   },
+   {
+    "percentile": 0.1300080802222222,
+    "value": 78.5
+   },
+   {
+    "percentile": 0.14759622293333335,
+    "value": 79.5
+   },
+   {
+    "percentile": 0.16792570902222226,
+    "value": 80.5
+   },
+   {
+    "percentile": 0.1889870469777778,
+    "value": 81.5
+   },
+   {
+    "percentile": 0.21151208862222223,
+    "value": 82.5
+   },
+   {
+    "percentile": 0.2372781884666667,
+    "value": 83.5
+   },
+   {
+    "percentile": 0.26701719837777776,
+    "value": 84.5
+   },
+   {
+    "percentile": 0.29913472678888886,
+    "value": 85.5
+   },
+   {
+    "percentile": 0.3321670700333333,
+    "value": 86.5
+   },
+   {
+    "percentile": 0.3655653391777778,
+    "value": 87.5
+   },
+   {
+    "percentile": 0.40024434907777784,
+    "value": 88.5
+   },
+   {
+    "percentile": 0.4359427240666667,
+    "value": 89.5
+   },
+   {
+    "percentile": 0.47357527892222223,
+    "value": 90.5
+   },
+   {
+    "percentile": 0.5139522782444446,
+    "value": 91.5
+   },
+   {
+    "percentile": 0.5537019759777778,
+    "value": 92.5
+   },
+   {
+    "percentile": 0.5909947425111111,
+    "value": 93.5
+   },
+   {
+    "percentile": 0.624915763,
+    "value": 94.5
+   },
+   {
+    "percentile": 0.6563798522444445,
+    "value": 95.5
+   },
+   {
+    "percentile": 0.6871905023888888,
+    "value": 96.5
+   },
+   {
+    "percentile": 0.7164328985,
+    "value": 97.5
+   },
+   {
+    "percentile": 0.743845665022222,
+    "value": 98.5
+   },
+   {
+    "percentile": 0.7687753627666667,
+    "value": 99.5
+   },
+   {
+    "percentile": 0.7903071769333332,
+    "value": 100.5
+   },
+   {
+    "percentile": 0.8093559222777778,
+    "value": 101.5
+   },
+   {
+    "percentile": 0.8268930001444443,
+    "value": 102.5
+   },
+   {
+    "percentile": 0.8435718496777778,
+    "value": 103.5
+   },
+   {
+    "percentile": 0.859394904711111,
+    "value": 104.5
+   },
+   {
+    "percentile": 0.8716076678555557,
+    "value": 105.5
+   },
+   {
+    "percentile": 0.8793596498555556,
+    "value": 106.5
+   },
+   {
+    "percentile": 0.8845536239111111,
+    "value": 107.5
+   },
+   {
+    "percentile": 0.8888958738555556,
+    "value": 108.5
+   },
+   {
+    "percentile": 0.8932381237444444,
+    "value": 109.5
+   },
+   {
+    "percentile": 0.8975803736666668,
+    "value": 110.5
+   },
+   {
+    "percentile": 0.9010772883666667,
+    "value": 111.5
+   },
+   {
+    "percentile": 0.9030160251666667,
+    "value": 112.5
+   },
+   {
+    "percentile": 0.9042419192555554,
+    "value": 113.5
+   },
+   {
+    "percentile": 0.9054678133222223,
+    "value": 114.5
+   },
+   {
+    "percentile": 0.9066937074111111,
+    "value": 115.5
+   },
+   {
+    "percentile": 0.9079196014666666,
+    "value": 116.5
+   },
+   {
+    "percentile": 0.9091454955333335,
+    "value": 117.5
+   },
+   {
+    "percentile": 0.910371389611111,
+    "value": 118.5
+   },
+   {
+    "percentile": 0.9115972836777778,
+    "value": 119.5
+   },
+   {
+    "percentile": 0.9128231777666667,
+    "value": 120.5
+   },
+   {
+    "percentile": 0.9140490718222222,
+    "value": 121.5
+   },
+   {
+    "percentile": 0.915274965911111,
+    "value": 122.5
+   },
+   {
+    "percentile": 0.9165008600000001,
+    "value": 123.5
+   },
+   {
+    "percentile": 0.9177267540444445,
+    "value": 124.5
+   },
+   {
+    "percentile": 0.9189526481333333,
+    "value": 125.5
+   },
+   {
+    "percentile": 0.9201785422111111,
+    "value": 126.5
+   },
+   {
+    "percentile": 0.9214044362888889,
+    "value": 127.5
+   },
+   {
+    "percentile": 0.9226303303666666,
+    "value": 128.5
+   },
+   {
+    "percentile": 0.9238562244333335,
+    "value": 129.5
+   },
+   {
+    "percentile": 0.9250821185333334,
+    "value": 130.5
+   },
+   {
+    "percentile": 0.926308012588889,
+    "value": 131.5
+   },
+   {
+    "percentile": 0.9275339066555556,
+    "value": 132.5
+   },
+   {
+    "percentile": 0.9287598007444444,
+    "value": 133.5
+   },
+   {
+    "percentile": 0.9299856947999999,
+    "value": 134.5
+   },
+   {
+    "percentile": 0.9312115888777779,
+    "value": 135.5
+   },
+   {
+    "percentile": 0.9324374829666667,
+    "value": 136.5
+   },
+   {
+    "percentile": 0.9336633770333334,
+    "value": 137.5
+   },
+   {
+    "percentile": 0.9348892711333333,
+    "value": 138.5
+   },
+   {
+    "percentile": 0.9361151651777777,
+    "value": 139.5
+   },
+   {
+    "percentile": 0.9373410592666668,
+    "value": 140.5
+   },
+   {
+    "percentile": 0.9385669533333334,
+    "value": 141.5
+   },
+   {
+    "percentile": 0.9397928474000001,
+    "value": 142.5
+   },
+   {
+    "percentile": 0.941018741488889,
+    "value": 143.5
+   },
+   {
+    "percentile": 0.9422446355444445,
+    "value": 144.5
+   },
+   {
+    "percentile": 0.9434705296333333,
+    "value": 145.5
+   },
+   {
+    "percentile": 0.9446964237333333,
+    "value": 146.5
+   },
+   {
+    "percentile": 0.9459223177555557,
+    "value": 147.5
+   },
+   {
+    "percentile": 0.9471482118444445,
+    "value": 148.5
+   },
+   {
+    "percentile": 0.9483741059111109,
+    "value": 149.5
+   },
+   {
+    "percentile": 0.9496,
+    "value": 150.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 49.5,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 150.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.050795,
+  0.052765,
+  0.054735,
+  0.056705,
+  0.058676,
+  0.060646,
+  0.062616,
+  0.064586,
+  0.066556,
+  0.068526,
+  0.070496,
+  0.072466,
+  0.074436,
+  0.076406,
+  0.078376,
+  0.080347,
+  0.082317,
+  0.084287,
+  0.086257,
+  0.088227,
+  0.090197,
+  0.092167,
+  0.094137,
+  0.096107,
+  0.098077,
+  0.101021,
+  0.104939,
+  0.110512,
+  0.119531,
+  0.132319,
+  0.149795,
+  0.16998,
+  0.190888,
+  0.213241,
+  0.238797,
+  0.268278,
+  0.300109,
+  0.332844,
+  0.365941,
+  0.400303,
+  0.435672,
+  0.472952,
+  0.512943,
+  0.552315,
+  0.589259,
+  0.622872,
+  0.654058,
+  0.684598,
+  0.713588,
+  0.740771,
+  0.765501,
+  0.786873,
+  0.805792,
+  0.823218,
+  0.839796,
+  0.855528,
+  0.867693,
+  0.875451,
+  0.880682,
+  0.885071,
+  0.88946,
+  0.893849,
+  0.897403,
+  0.899417,
+  0.900728,
+  0.902038,
+  0.903348,
+  0.904658,
+  0.905968,
+  0.907279,
+  0.908589,
+  0.909899,
+  0.911209,
+  0.912519,
+  0.91383,
+  0.91514,
+  0.91645,
+  0.91776,
+  0.91907,
+  0.920381,
+  0.921691,
+  0.923001,
+  0.924311,
+  0.925621,
+  0.926932,
+  0.928242,
+  0.929552,
+  0.930862,
+  0.932172,
+  0.933482,
+  0.934793,
+  0.936103,
+  0.937413,
+  0.938723,
+  0.940033,
+  0.941344,
+  0.942654,
+  0.943964,
+  0.945274,
+  0.946584,
+  0.947895,
+  0.949205
+ ],
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47321,
+ "rationales": [
+  {
+   "cdf": [
+    0.0504,
+    0.052363,
+    0.054326,
+    0.056289,
+    0.058253,
+    0.060216,
+    0.062179,
+    0.064142,
+    0.066105,
+    0.068068,
+    0.070032,
+    0.071995,
+    0.073958,
+    0.075921,
+    0.077884,
+    0.079847,
+    0.081811,
+    0.083774,
+    0.085737,
+    0.0877,
+    0.089663,
+    0.091626,
+    0.09359,
+    0.095553,
+    0.097516,
+    0.099479,
+    0.101442,
+    0.10953,
+    0.123744,
+    0.137957,
+    0.15217,
+    0.166384,
+    0.180597,
+    0.19481,
+    0.214316,
+    0.239115,
+    0.263914,
+    0.288713,
+    0.313512,
+    0.338311,
+    0.36311,
+    0.387909,
+    0.416825,
+    0.449857,
+    0.48289,
+    0.515922,
+    0.548954,
+    0.581987,
+    0.610902,
+    0.635701,
+    0.6605,
+    0.6853,
+    0.710099,
+    0.734898,
+    0.759697,
+    0.784496,
+    0.804002,
+    0.818215,
+    0.832428,
+    0.846642,
+    0.860855,
+    0.875068,
+    0.889281,
+    0.897079,
+    0.898461,
+    0.899843,
+    0.901226,
+    0.902608,
+    0.90399,
+    0.905372,
+    0.906754,
+    0.908136,
+    0.909518,
+    0.9109,
+    0.912283,
+    0.913665,
+    0.915047,
+    0.916429,
+    0.917811,
+    0.919193,
+    0.920575,
+    0.921957,
+    0.92334,
+    0.924722,
+    0.926104,
+    0.927486,
+    0.928868,
+    0.93025,
+    0.931632,
+    0.933014,
+    0.934397,
+    0.935779,
+    0.937161,
+    0.938543,
+    0.939925,
+    0.941307,
+    0.942689,
+    0.944071,
+    0.945454,
+    0.946836,
+    0.948218,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 76.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 83.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 91.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 97.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 105.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 112.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 49.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47321,
+   "reasoning": "(a) Eleven days remain until December 25, and the value is known when the report is retrieved on December 26.\n\n(b) If nothing changed, the index would stay at 98%, the December 11 value. The median rises through late December, though, so a flat pack would drift down slightly.\n\n(c) If the trend continued, the index went from 105% on December 5 to 98% on December 11, a fall during a dry spell. Sub-seasonal guidance shows below-normal moisture transport through about December 20. That points to a drift down to roughly 85\u201392% by December 20. A storm around December 22\u201323 is flagged as likely for Colorado, and that could lift the index by 5\u201315 points.\n\n(d) I found no markets. OpenSnow expects a storm around December 22\u201323, and NOAA's outlook is near the wet/dry boundary for the central Rockies. State-level snowpack is below normal in Colorado, with the south and Utah stronger. Water-year-to-date precipitation is 164% of median, which suggests a wet fall and a wet southern basin.\n\n(e) Low scenario: the storm misses or tracks south, the dry pattern persists, and the median keeps growing. The index could fall to about 70\u201375%.\n\n(f) High scenario: a strong atmospheric river or storm cycle hits Utah and the southern basins plus the Colorado mountains on December 20\u201325, pushing the index to 115\u2013125%.\n\n(g) This is not a traded price. The latest NRCS-based value is 98% on December 11, with a secondary source showing 103% on December 7, so the interval is kept wide.\n\nThe center is about 95%. A dry spell through December 20 pulls it down, and the likely storm at the end pulls it back up. The index swings widely, with a standard deviation of roughly 13 points.\n\nPercentile 10: 76\nPercentile 20: 83\nPercentile 40: 91\nPercentile 60: 97\nPercentile 80: 105\nPercentile 90: 112",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052295,
+    0.054191,
+    0.056086,
+    0.057981,
+    0.059877,
+    0.061772,
+    0.063668,
+    0.065563,
+    0.067458,
+    0.069354,
+    0.071249,
+    0.073144,
+    0.07504,
+    0.076935,
+    0.078831,
+    0.080726,
+    0.082621,
+    0.084517,
+    0.086412,
+    0.088307,
+    0.090203,
+    0.092098,
+    0.093994,
+    0.095889,
+    0.097784,
+    0.09968,
+    0.101575,
+    0.110806,
+    0.127371,
+    0.143937,
+    0.160503,
+    0.177068,
+    0.193634,
+    0.214316,
+    0.239115,
+    0.263914,
+    0.288713,
+    0.313512,
+    0.338311,
+    0.36311,
+    0.387909,
+    0.416825,
+    0.449857,
+    0.48289,
+    0.515922,
+    0.548954,
+    0.581987,
+    0.610902,
+    0.635701,
+    0.6605,
+    0.6853,
+    0.710099,
+    0.734898,
+    0.759697,
+    0.784496,
+    0.805178,
+    0.821744,
+    0.838309,
+    0.854875,
+    0.871441,
+    0.888006,
+    0.896964,
+    0.898314,
+    0.899663,
+    0.901013,
+    0.902363,
+    0.903712,
+    0.905062,
+    0.906411,
+    0.907761,
+    0.909111,
+    0.91046,
+    0.91181,
+    0.91316,
+    0.914509,
+    0.915859,
+    0.917209,
+    0.918558,
+    0.919908,
+    0.921258,
+    0.922607,
+    0.923957,
+    0.925306,
+    0.926656,
+    0.928006,
+    0.929355,
+    0.930705,
+    0.932055,
+    0.933404,
+    0.934754,
+    0.936104,
+    0.937453,
+    0.938803,
+    0.940153,
+    0.941502,
+    0.942852,
+    0.944201,
+    0.945551,
+    0.946901,
+    0.94825,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 77.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 83.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 91.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 97.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 105.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 111.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 49.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47321,
+   "reasoning": "(a) Time left: 11 days from Dec 14 (the report for Dec 25 is retrieved on or after Dec 26).\n\n(b) If nothing changed: 98%, the NRCS print for Dec 11. The question text gives 105% on Dec 5 and 98% on Dec 11, so the index is volatile.\n\n(c) If the trend continued: the index fell from 105 to 98 in the dry stretch. The subseasonal outlook has below-normal moisture through Dec 20, so the index would drift down toward the low 90s or high 80s. The median SWE also rises through December, which adds to the downward drift in dry weather. A storm is forecast for around Dec 22\u201323 (OpenSnow), which could push it back up.\n\n(d) Experts and markets: no market exists. OpenSnow expects a storm around Dec 22\u201323 in Colorado. The NOAA outlook is neutral to wet for the central Rockies, and the El Ni\u00f1o pattern favors the south, where Utah and the San Juan area are strong. CW3E's subseasonal outlook shows below-normal atmospheric river activity through Dec 20.\n\n(e) Low scenario: a dry, ridged pattern through Dec 25, with the Dec 22\u201323 storm missing or tracking south. Basin SWE would stall at about 3.9 in while the median climbs to about 4.8 in, giving roughly 80%.\n\n(f) High scenario: a strong storm Dec 22\u201325 favoring Utah and the southern basins. The index would jump 10\u201315 points to 110\u2013115%.\n\n(g) Not a traded price. The most recent value is 98% on Dec 11 (NRCS). The research assistant's third-party figures were 103% on Dec 7 and 98% on Dec 11, which is consistent. The Dec 14 value is unknown, so I widen the interval.\n\nThe median is about 95. The storm on Dec 22\u201323 is likely to partially offset the dry spell, and the water-year precipitation is 164% of median, which suggests an active pattern in the south. The distribution is wide.\n\nPercentile 10: 77\nPercentile 20: 83\nPercentile 40: 91\nPercentile 60: 97\nPercentile 80: 105\nPercentile 90: 111",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052295,
+    0.054191,
+    0.056086,
+    0.057981,
+    0.059877,
+    0.061772,
+    0.063668,
+    0.065563,
+    0.067458,
+    0.069354,
+    0.071249,
+    0.073144,
+    0.07504,
+    0.076935,
+    0.078831,
+    0.080726,
+    0.082621,
+    0.084517,
+    0.086412,
+    0.088307,
+    0.090203,
+    0.092098,
+    0.093994,
+    0.095889,
+    0.097784,
+    0.09968,
+    0.101575,
+    0.110806,
+    0.127371,
+    0.143937,
+    0.160503,
+    0.177068,
+    0.193634,
+    0.216081,
+    0.244408,
+    0.272736,
+    0.301063,
+    0.329391,
+    0.357719,
+    0.386046,
+    0.416726,
+    0.449758,
+    0.482791,
+    0.515823,
+    0.548855,
+    0.581888,
+    0.610803,
+    0.635602,
+    0.660401,
+    0.6852,
+    0.71,
+    0.734799,
+    0.759598,
+    0.784397,
+    0.803903,
+    0.818116,
+    0.832329,
+    0.846543,
+    0.860756,
+    0.874969,
+    0.889182,
+    0.896964,
+    0.898314,
+    0.899663,
+    0.901013,
+    0.902363,
+    0.903712,
+    0.905062,
+    0.906411,
+    0.907761,
+    0.909111,
+    0.91046,
+    0.91181,
+    0.91316,
+    0.914509,
+    0.915859,
+    0.917209,
+    0.918558,
+    0.919908,
+    0.921258,
+    0.922607,
+    0.923957,
+    0.925306,
+    0.926656,
+    0.928006,
+    0.929355,
+    0.930705,
+    0.932055,
+    0.933404,
+    0.934754,
+    0.936104,
+    0.937453,
+    0.938803,
+    0.940153,
+    0.941502,
+    0.942852,
+    0.944201,
+    0.945551,
+    0.946901,
+    0.94825,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 77.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 83.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 90.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 96.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 104.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 111.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 49.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47321,
+   "reasoning": "(a) Time left: about 11 days from Dec 14 until the Dec 25 report, which is read on or after Dec 26.\n\n(b) If nothing changed, the value would be about 98%, the Dec 11 reading.\n\n(c) If the current trend continued, the index would drift down in dry weather. It fell from 105% on Dec 5 to 98% on Dec 11. Without new snow, the percentage of median erodes because the median keeps accumulating, so the index could fall to roughly 85\u201392% by Dec 25. Sub-seasonal models show below-normal atmospheric-river moisture through Dec 20. OpenSnow flagged a storm around Dec 22\u201323 as likely for Colorado, which could offset the decline.\n\n(d) Expectations of experts and markets: there is no market. Forecasters expect a dry first part of the period and a possible storm near Dec 22\u201323. The El Ni\u00f1o pattern favors the south, and the basin is split, with the northern subbasins poor and the southern and Utah subbasins good. Water-year precipitation of 164% suggests that wet conditions, much of it fallen as rain or in the south, have already occurred.\n\n(e) Low scenario: the ridge persists through Christmas and the storm misses or turns out to be warm. The index slides to about 78\u201385%.\n\n(f) High scenario: a strong storm at Dec 22\u201323 favors the southern and Utah subbasins, which are already above normal, and pushes the index to 110\u2013120%.\n\n(g) Not a traded price, so this does not apply. The latest NRCS value is 98% on Dec 11, which is within the last 7 days of the research date.\n\nThe median is about 94%, reflecting some dry-weather decay offset by the likely storm. The spread is wide, since the index can swing 5\u201315 points during a storm cycle.\n\n\"\nPercentile 10: 77\nPercentile 20: 83\nPercentile 40: 90\nPercentile 60: 96\nPercentile 80: 104\nPercentile 90: 111\n\"",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052363,
+    0.054326,
+    0.056289,
+    0.058253,
+    0.060216,
+    0.062179,
+    0.064142,
+    0.066105,
+    0.068068,
+    0.070032,
+    0.071995,
+    0.073958,
+    0.075921,
+    0.077884,
+    0.079847,
+    0.081811,
+    0.083774,
+    0.085737,
+    0.0877,
+    0.089663,
+    0.091626,
+    0.09359,
+    0.095553,
+    0.097516,
+    0.099479,
+    0.101442,
+    0.112353,
+    0.132212,
+    0.152071,
+    0.17193,
+    0.191789,
+    0.218235,
+    0.251267,
+    0.2843,
+    0.317332,
+    0.350364,
+    0.383397,
+    0.419722,
+    0.459341,
+    0.49896,
+    0.538579,
+    0.578198,
+    0.612172,
+    0.640499,
+    0.668827,
+    0.697154,
+    0.725482,
+    0.75381,
+    0.782137,
+    0.804584,
+    0.82115,
+    0.837715,
+    0.854281,
+    0.870847,
+    0.887412,
+    0.896287,
+    0.897472,
+    0.898657,
+    0.899842,
+    0.901026,
+    0.902211,
+    0.903396,
+    0.90458,
+    0.905765,
+    0.90695,
+    0.908135,
+    0.909319,
+    0.910504,
+    0.911689,
+    0.912874,
+    0.914058,
+    0.915243,
+    0.916428,
+    0.917612,
+    0.918797,
+    0.919982,
+    0.921167,
+    0.922351,
+    0.923536,
+    0.924721,
+    0.925906,
+    0.92709,
+    0.928275,
+    0.92946,
+    0.930644,
+    0.931829,
+    0.933014,
+    0.934199,
+    0.935383,
+    0.936568,
+    0.937753,
+    0.938937,
+    0.940122,
+    0.941307,
+    0.942492,
+    0.943676,
+    0.944861,
+    0.946046,
+    0.947231,
+    0.948415,
+    0.9496
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 76.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 81.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 87.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 92.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 99.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 105.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 49.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47321,
+   "reasoning": "(a) **Time left:** The December 25 report will be available on December 26, 2026, about 11\u201312 days from now. The weather that matters falls roughly between December 14 and December 25.\n\n(b) **If nothing changed:** The last printed value was 98% on December 11. If the index stayed frozen, the answer would be 98.\n\n(c) **If the current trend continued:** The index fell from 105% on December 5 to 98% on December 11, about 1.2 points a day. The median SWE for the date rises through late December, from about 4.0 in on December 10 to roughly 5 in by December 25. In dry weather, that keeps pulling the index down by about 1\u20131.5 points a day. Two dry weeks would leave it near 80\u201385%.\n\n(d) **Expert expectations:**\n- Subseasonal guidance from CW3E calls for below-normal moisture transport through about December 20.\n- OpenSnow flags a likely storm around December 22\u201323 for Colorado.\n- NOAA's El Ni\u00f1o outlook favours the southern sub-basins, which are already above normal. The northern headwaters (Colorado, Yampa, White) are lagging.\n- Net expectation: decline through about December 20, then partial recovery from the late storm. That points to roughly 85\u201395%.\n\n(e) **Low scenario:** The December 22\u201323 storm misses or is weak and focused on the north. The pattern stays dry through Christmas, and the index slides into the mid-70s.\n\n(f) **High scenario:** An El Ni\u00f1o-enhanced subtropical system or a strong storm cycle around December 18\u201324 hits the San Juan, Gunnison and Utah basins hard. The index jumps back above 100%, possibly to around 110%.\n\n(g) **Traded price or level:** Not applicable; this is not a traded quantity. For reference, the latest value is 98%, dated December 11, 2026.\n\nPercentile 10: 76\nPercentile 20: 81\nPercentile 40: 87\nPercentile 60: 92\nPercentile 80: 99\nPercentile 90: 105",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052174,
+    0.053947,
+    0.055721,
+    0.057494,
+    0.059268,
+    0.061042,
+    0.062815,
+    0.064589,
+    0.066362,
+    0.068136,
+    0.069909,
+    0.071683,
+    0.073457,
+    0.07523,
+    0.077004,
+    0.078777,
+    0.080551,
+    0.082325,
+    0.084098,
+    0.085872,
+    0.087645,
+    0.089419,
+    0.091192,
+    0.092966,
+    0.09474,
+    0.096513,
+    0.098287,
+    0.10006,
+    0.101834,
+    0.11265,
+    0.132509,
+    0.152368,
+    0.172227,
+    0.192086,
+    0.218532,
+    0.251564,
+    0.284597,
+    0.317629,
+    0.350661,
+    0.383694,
+    0.424959,
+    0.474458,
+    0.523957,
+    0.573456,
+    0.614722,
+    0.647754,
+    0.680787,
+    0.713819,
+    0.746851,
+    0.779884,
+    0.804683,
+    0.821249,
+    0.837814,
+    0.85438,
+    0.870946,
+    0.887511,
+    0.896399,
+    0.897608,
+    0.898817,
+    0.900026,
+    0.901235,
+    0.902444,
+    0.903653,
+    0.904862,
+    0.906072,
+    0.907281,
+    0.90849,
+    0.909699,
+    0.910908,
+    0.912117,
+    0.913326,
+    0.914535,
+    0.915745,
+    0.916954,
+    0.918163,
+    0.919372,
+    0.920581,
+    0.92179,
+    0.922999,
+    0.924208,
+    0.925418,
+    0.926627,
+    0.927836,
+    0.929045,
+    0.930254,
+    0.931463,
+    0.932672,
+    0.933881,
+    0.935091,
+    0.9363,
+    0.937509,
+    0.938718,
+    0.939927,
+    0.941136,
+    0.942345,
+    0.943554,
+    0.944764,
+    0.945973,
+    0.947182,
+    0.948391,
+    0.9496
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 79.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 84.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 90.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 94.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 100.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 106.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 49.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47321,
+   "reasoning": "(a) **Time left:** The reading is dated December 25, 2026, which is 11 days away. It resolves when the report is retrieved on or after December 26.\n\n(b) **If nothing changed:** The index would stay at 98%. That is the latest printed reading, from December 11.\n\n(c) **If the current trend continued:** The index fell from 105% on December 5 to 98% on December 11, about 1 point per day. The median SWE for the date climbs steeply through late December, so the index falls whenever it is dry. A dry spell from December 11 to 21 would bring it to roughly 86\u201390%. The storm forecast for December 22\u201323 would likely add about 4\u201310 points. That puts the central estimate in the low 90s.\n\n(d) **Expert expectations:**\n- Subseasonal models favour below-normal moisture through about December 20.\n- OpenSnow flags a likely Colorado storm around December 22\u201323.\n- El Ni\u00f1o favours the southern sub-basins (San Juan, Dirty Devil). The northern sub-basins (Yampa, Colorado headwaters) are running well below normal.\n- There is no market for this quantity.\n\n(e) **Low scenario:** The dry spell persists, and the December 22\u201323 storm fizzles or tracks south of the basin. The rising median then drags the index into the low 80s or upper 70s.\n\n(f) **High scenario:** An active El Ni\u00f1o-enhanced pattern sets in after about December 17, bringing two storm cycles, including a strong one on December 22\u201323 across the San Juan and central Colorado. The index jumps back above 105\u2013110%.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity. For reference, the latest value is 98% on December 11, 2026.\n\nPercentile 10: 79\nPercentile 20: 84\nPercentile 40: 90\nPercentile 60: 94\nPercentile 80: 100\nPercentile 90: 106",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052174,
+    0.053947,
+    0.055721,
+    0.057494,
+    0.059268,
+    0.061042,
+    0.062815,
+    0.064589,
+    0.066362,
+    0.068136,
+    0.069909,
+    0.071683,
+    0.073457,
+    0.07523,
+    0.077004,
+    0.078777,
+    0.080551,
+    0.082325,
+    0.084098,
+    0.085872,
+    0.087645,
+    0.089419,
+    0.091192,
+    0.092966,
+    0.09474,
+    0.096513,
+    0.098287,
+    0.10006,
+    0.101834,
+    0.11265,
+    0.132509,
+    0.152368,
+    0.172227,
+    0.192086,
+    0.218532,
+    0.251564,
+    0.284597,
+    0.317629,
+    0.350661,
+    0.383694,
+    0.424959,
+    0.474458,
+    0.523957,
+    0.573456,
+    0.614722,
+    0.647754,
+    0.680787,
+    0.713819,
+    0.746851,
+    0.779884,
+    0.804683,
+    0.821249,
+    0.837814,
+    0.85438,
+    0.870946,
+    0.887511,
+    0.896399,
+    0.897608,
+    0.898817,
+    0.900026,
+    0.901235,
+    0.902444,
+    0.903653,
+    0.904862,
+    0.906072,
+    0.907281,
+    0.90849,
+    0.909699,
+    0.910908,
+    0.912117,
+    0.913326,
+    0.914535,
+    0.915745,
+    0.916954,
+    0.918163,
+    0.919372,
+    0.920581,
+    0.92179,
+    0.922999,
+    0.924208,
+    0.925418,
+    0.926627,
+    0.927836,
+    0.929045,
+    0.930254,
+    0.931463,
+    0.932672,
+    0.933881,
+    0.935091,
+    0.9363,
+    0.937509,
+    0.938718,
+    0.939927,
+    0.941136,
+    0.942345,
+    0.943554,
+    0.944764,
+    0.945973,
+    0.947182,
+    0.948391,
+    0.9496
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 79.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 84.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 90.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 94.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 100.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 106.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 49.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47321,
+   "reasoning": "(a) **Time left:** The Dec 25, 2026 reading is 11 days away. It resolves when the report is first retrieved on or after Dec 26.\n\n(b) **If nothing changed:** The index would stay at 98%, the Dec 11 printed value.\n\n(c) **If the current trend continued:** The index fell from 105% on Dec 5 to 98% on Dec 11, about 1 point a day. The median curve keeps rising through late December, roughly 0.06\u20130.07 inches a day. If the next week is dry, as the subseasonal outlooks favour, the index would drift to the mid-80s by about Dec 21. A storm on Dec 22\u201323 could then recover 5\u201315 points. That points to a value somewhere around 88\u201397.\n\n(d) **Expert expectations:** Below-normal atmospheric-river activity is forecast through Dec 20. OpenSnow flags a likely Colorado storm on Dec 22\u201323. The El Ni\u00f1o pattern favours the southern sub-basins (San Juan, Utah) over the northern ones (Yampa, Colorado headwaters). There are no markets on this.\n\n(e) **Low scenario:** A persistent ridge holds through Christmas and the Dec 22\u201323 storm misses or is weak. The index slides about 1 point a day to the low 80s or high 70s.\n\n(f) **High scenario:** An active southern-branch El Ni\u00f1o storm track arrives early, followed by a strong Dec 22\u201324 storm cycle across the whole basin. The index jumps back to 105\u2013115%.\n\n(g) **Traded price:** Not applicable. The most recent value is 98% on Dec 11, 2026.\n\nI centre the forecast slightly below the current value, at about 92, because of the dry-week drift partly offset by the likely late storm.\n\nPercentile 10: 79\nPercentile 20: 84\nPercentile 40: 90\nPercentile 60: 94\nPercentile 80: 100\nPercentile 90: 106",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052232,
+    0.054065,
+    0.055897,
+    0.057729,
+    0.059562,
+    0.061394,
+    0.063226,
+    0.065059,
+    0.066891,
+    0.068723,
+    0.070556,
+    0.072388,
+    0.07422,
+    0.076053,
+    0.077885,
+    0.079717,
+    0.08155,
+    0.083382,
+    0.085215,
+    0.087047,
+    0.088879,
+    0.090712,
+    0.092544,
+    0.094376,
+    0.096209,
+    0.098041,
+    0.099873,
+    0.101706,
+    0.112551,
+    0.13241,
+    0.152269,
+    0.172128,
+    0.191987,
+    0.218433,
+    0.251465,
+    0.284498,
+    0.31753,
+    0.350562,
+    0.383595,
+    0.42486,
+    0.474359,
+    0.523858,
+    0.573357,
+    0.614623,
+    0.647655,
+    0.680688,
+    0.71372,
+    0.746752,
+    0.779785,
+    0.804584,
+    0.82115,
+    0.837715,
+    0.854281,
+    0.870847,
+    0.887412,
+    0.896287,
+    0.897472,
+    0.898657,
+    0.899842,
+    0.901026,
+    0.902211,
+    0.903396,
+    0.90458,
+    0.905765,
+    0.90695,
+    0.908135,
+    0.909319,
+    0.910504,
+    0.911689,
+    0.912874,
+    0.914058,
+    0.915243,
+    0.916428,
+    0.917612,
+    0.918797,
+    0.919982,
+    0.921167,
+    0.922351,
+    0.923536,
+    0.924721,
+    0.925906,
+    0.92709,
+    0.928275,
+    0.92946,
+    0.930644,
+    0.931829,
+    0.933014,
+    0.934199,
+    0.935383,
+    0.936568,
+    0.937753,
+    0.938937,
+    0.940122,
+    0.941307,
+    0.942492,
+    0.943676,
+    0.944861,
+    0.946046,
+    0.947231,
+    0.948415,
+    0.9496
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 78.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 83.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 89.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 93.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 99.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 105.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 49.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47321,
+   "reasoning": "(a) **Time left:** The Dec 25 reading will be known on Dec 26. That is about 12 days from today (Dec 14) and 14 days after the last confirmed reading (Dec 11).\n\n(b) **If nothing changed:** The index would stay at 98%.\n\n(c) **If the current trend continued:**\n- The index fell about 1.2 points a day between Dec 5 (105%) and Dec 11 (98%).\n- The median for the date climbs quickly in late December, from about 4.0 in on Dec 10 to roughly 5 in by Dec 25. That means dry days steadily erode the percentage.\n- A fully dry spell would leave the index around 78\u201385%.\n- With a dry pattern through about Dec 20 followed by the flagged Dec 22\u201323 storm, I expect roughly 88\u201395%.\n\n(d) **Experts and outlooks:**\n- Subseasonal guidance favours below-normal moisture transport through Dec 20.\n- OpenSnow flags a likely storm in Colorado around Dec 22\u201323.\n- El Ni\u00f1o favours the southern sub-basins, which prop up the aggregate. The northern sub-basins are weak.\n- There are no markets on this.\n\n(e) **Low scenario:** The Dec 22\u201323 storm fizzles or tracks south. The basin stays dry for two weeks while the median keeps rising, and the index slides to about 75\u201380%.\n\n(f) **High scenario:** An active, El Ni\u00f1o-enhanced southern-branch storm sequence from Dec 18\u201325 hits the San Juan, Gunnison and Utah basins hard. That could push the index to about 105\u2013115%.\n\n(g) **Not applicable:** This is not a traded price. The latest value in the research is 98% on Dec 11, which is within the last 7 days.\n\nPercentile 10: 78\nPercentile 20: 83\nPercentile 40: 89\nPercentile 60: 93\nPercentile 80: 99\nPercentile 90: 105",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052295,
+    0.054191,
+    0.056086,
+    0.057981,
+    0.059877,
+    0.061772,
+    0.063668,
+    0.065563,
+    0.067458,
+    0.069354,
+    0.071249,
+    0.073144,
+    0.07504,
+    0.076935,
+    0.078831,
+    0.080726,
+    0.082621,
+    0.084517,
+    0.086412,
+    0.088307,
+    0.090203,
+    0.092098,
+    0.093994,
+    0.095889,
+    0.097784,
+    0.09968,
+    0.101575,
+    0.112452,
+    0.132311,
+    0.15217,
+    0.172029,
+    0.191888,
+    0.218334,
+    0.251366,
+    0.284399,
+    0.317431,
+    0.350463,
+    0.383496,
+    0.424761,
+    0.47426,
+    0.523759,
+    0.573258,
+    0.614524,
+    0.647556,
+    0.680589,
+    0.713621,
+    0.746653,
+    0.779686,
+    0.804485,
+    0.82105,
+    0.837616,
+    0.854182,
+    0.870748,
+    0.887313,
+    0.896177,
+    0.897338,
+    0.898499,
+    0.899661,
+    0.900822,
+    0.901984,
+    0.903145,
+    0.904306,
+    0.905468,
+    0.906629,
+    0.90779,
+    0.908952,
+    0.910113,
+    0.911275,
+    0.912436,
+    0.913597,
+    0.914759,
+    0.91592,
+    0.917081,
+    0.918243,
+    0.919404,
+    0.920566,
+    0.921727,
+    0.922888,
+    0.92405,
+    0.925211,
+    0.926372,
+    0.927534,
+    0.928695,
+    0.929857,
+    0.931018,
+    0.932179,
+    0.933341,
+    0.934502,
+    0.935663,
+    0.936825,
+    0.937986,
+    0.939148,
+    0.940309,
+    0.94147,
+    0.942632,
+    0.943793,
+    0.944954,
+    0.946116,
+    0.947277,
+    0.948439,
+    0.9496
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 77.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 82.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 88.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 92.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 98.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 104.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 49.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47321,
+   "reasoning": "(a) **Time left:** 11 days. The December 25 report is read on or after December 26, 2026, so the outcome is known in about 12 days.\n\n(b) **If nothing changed:** The index would stay at the last printed value of 98%. But \"nothing changes\" in weather terms means dry days. The 1991\u20132020 median rises steadily through late December, so a static pack would see the index slide.\n\n(c) **If the current trend continued:**\n- The index fell from 105 on Dec 5 to 98 on Dec 11, about 1 point per day.\n- The Week 3 (Dec 14\u201320) outlook favours below-normal moisture.\n- Continuing that slide gives roughly 85\u201388% by Dec 21 and possibly about 82% by Dec 25 with no storm.\n- The flagged storm around Dec 22\u201323 would likely recover 5\u201310 points, putting it near 88\u201395%.\n\n(d) **Expert and market expectations:**\n- There is no market on this.\n- El Ni\u00f1o favours the southern basins, which supports the aggregate. The northern headwaters are weak.\n- The CW3E subseasonal guidance is dry through Dec 20.\n- OpenSnow flags a storm around Dec 22\u201323 for Colorado.\n\n(e) **Low scenario:** The Dec 22\u201323 storm misses or stays weak and the dry pattern persists. The index erodes to the high 70s.\n\n(f) **High scenario:** A strong, El Ni\u00f1o-favoured subtropical system dumps heavily on the San Juans, Gunnison and Utah ranges. Combined with an unexpectedly wet Dec 15\u201320, it pushes the index to 105\u2013115%.\n\n(g) **Recent value:** This is not a traded price. The most recent value is 98% on Dec 11, 2026, within the last 7 days.\n\nPercentile 10: 77\nPercentile 20: 82\nPercentile 40: 88\nPercentile 60: 92\nPercentile 80: 98\nPercentile 90: 104",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052515,
+    0.054631,
+    0.056746,
+    0.058861,
+    0.060977,
+    0.063092,
+    0.065207,
+    0.067323,
+    0.069438,
+    0.071553,
+    0.073669,
+    0.075784,
+    0.077899,
+    0.080015,
+    0.08213,
+    0.084245,
+    0.086361,
+    0.088476,
+    0.090591,
+    0.092707,
+    0.094822,
+    0.096937,
+    0.099053,
+    0.101168,
+    0.112155,
+    0.132014,
+    0.151873,
+    0.171732,
+    0.191591,
+    0.218037,
+    0.251069,
+    0.284102,
+    0.317134,
+    0.350166,
+    0.383199,
+    0.424464,
+    0.473963,
+    0.523462,
+    0.572961,
+    0.611875,
+    0.640202,
+    0.66853,
+    0.696857,
+    0.725185,
+    0.753513,
+    0.78184,
+    0.804287,
+    0.820852,
+    0.837418,
+    0.853984,
+    0.87055,
+    0.887115,
+    0.895957,
+    0.897074,
+    0.898192,
+    0.89931,
+    0.900427,
+    0.901545,
+    0.902662,
+    0.90378,
+    0.904897,
+    0.906015,
+    0.907132,
+    0.90825,
+    0.909368,
+    0.910485,
+    0.911603,
+    0.91272,
+    0.913838,
+    0.914955,
+    0.916073,
+    0.917191,
+    0.918308,
+    0.919426,
+    0.920543,
+    0.921661,
+    0.922778,
+    0.923896,
+    0.925014,
+    0.926131,
+    0.927249,
+    0.928366,
+    0.929484,
+    0.930601,
+    0.931719,
+    0.932837,
+    0.933954,
+    0.935072,
+    0.936189,
+    0.937307,
+    0.938424,
+    0.939542,
+    0.940659,
+    0.941777,
+    0.942895,
+    0.944012,
+    0.94513,
+    0.946247,
+    0.947365,
+    0.948482,
+    0.9496
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 74.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 79.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 85.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 89.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 96.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 102.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 49.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47321,
+   "reasoning": "(a) **Time left:** 11 days to the reading date (December 25). The value will be known when the report is retrieved on or after December 26, about 12 days from now.\n\n(b) **If nothing changed:** The index would stay at about 98%. Holding steady is not realistic, though. The median rises roughly 0.08\u20130.1 in per day in late December, so a pack with no new snow loses about 2 percentage points per day.\n\n(c) **If the current trend continued:** The index fell 7 points in 6 days (105% \u2192 98%), and subseasonal guidance favours dry weather through about December 20. Ten more dry days would put it near 78\u201382% by December 21. The December 22\u201323 storm flagged by OpenSnow could add roughly 5\u201315 points. That puts the central estimate around 85\u201390%.\n\n(d) **Experts and markets:**\n- There is no market for this.\n- NOAA's El Ni\u00f1o outlook places the central Rockies on the wet/dry boundary.\n- CW3E projects below-normal atmospheric-river activity through mid-December.\n- OpenSnow expects a storm around December 22\u201323.\n\n(e) **Low scenario:** The dry pattern persists and the December 22\u201323 storm misses or stays mostly south of the basin. The northern sub-basins (Yampa, Upper Green, Colorado headwaters) stay very low, and the index slides to about 70\u201375%.\n\n(f) **High scenario:** An El Ni\u00f1o-driven active southern storm track delivers a multi-day atmospheric-river cycle from December 18 to 24 that covers the San Juan, Gunnison and Utah basins. The index jumps back to 105\u2013115%.\n\n(g) **Traded price:** Not applicable; this is not a traded price. The most recent value is 98% on December 11, three days ago.\n\nPercentile 10: 74\nPercentile 20: 79\nPercentile 40: 85\nPercentile 60: 89\nPercentile 80: 96\nPercentile 90: 102",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0504,
+    0.052232,
+    0.054065,
+    0.055897,
+    0.057729,
+    0.059562,
+    0.061394,
+    0.063226,
+    0.065059,
+    0.066891,
+    0.068723,
+    0.070556,
+    0.072388,
+    0.07422,
+    0.076053,
+    0.077885,
+    0.079717,
+    0.08155,
+    0.083382,
+    0.085215,
+    0.087047,
+    0.088879,
+    0.090712,
+    0.092544,
+    0.094376,
+    0.096209,
+    0.098041,
+    0.099873,
+    0.101706,
+    0.112551,
+    0.13241,
+    0.152269,
+    0.172128,
+    0.191987,
+    0.218433,
+    0.251465,
+    0.284498,
+    0.31753,
+    0.350562,
+    0.383595,
+    0.41992,
+    0.459539,
+    0.499158,
+    0.538777,
+    0.578396,
+    0.61237,
+    0.640697,
+    0.669025,
+    0.697352,
+    0.72568,
+    0.754008,
+    0.782335,
+    0.804782,
+    0.821348,
+    0.837913,
+    0.854479,
+    0.871045,
+    0.88761,
+    0.89651,
+    0.897745,
+    0.89898,
+    0.900214,
+    0.901449,
+    0.902684,
+    0.903918,
+    0.905153,
+    0.906388,
+    0.907622,
+    0.908857,
+    0.910091,
+    0.911326,
+    0.912561,
+    0.913795,
+    0.91503,
+    0.916265,
+    0.917499,
+    0.918734,
+    0.919969,
+    0.921203,
+    0.922438,
+    0.923673,
+    0.924907,
+    0.926142,
+    0.927376,
+    0.928611,
+    0.929846,
+    0.93108,
+    0.932315,
+    0.93355,
+    0.934784,
+    0.936019,
+    0.937254,
+    0.938488,
+    0.939723,
+    0.940958,
+    0.942192,
+    0.943427,
+    0.944661,
+    0.945896,
+    0.947131,
+    0.948365,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 102,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 78.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 83.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 89.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 94.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 101.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 107.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 49.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 150.5,
+    "zero_point": null
+   },
+   "question_id": 47321,
+   "reasoning": "(a) **Time left:** The Dec 25, 2026 report will be readable on or after Dec 26, about 12 days from today (Dec 14).\n\n(b) **If nothing changed:** The index would stay near the latest printed value of 98%. Truly \"nothing changing\" (no new snow) would actually lower it, as described in (c).\n\n(c) **If the current trend continued:** The basin median is about 3.98 in on Dec 10. I estimate it rises to roughly 5.0\u20135.2 in by Dec 25; this is my own figure, not sourced. With no new snow, the current 3.87 in would be about 75\u201378% of that median. Subseasonal guidance points to a drier-than-normal Dec 14\u201320, so the index likely slides into the high 80s by about Dec 21. The storm forecast for Dec 22\u201323 would then push it back up by perhaps 5\u201310 points.\n\n(d) **Expert expectations:** NOAA's El Ni\u00f1o outlook leaves the central Rockies near the boundary between wet and dry. CW3E's subseasonal guidance shows below-normal moisture through Dec 20. OpenSnow expects a storm for Colorado around Dec 22\u201323. There is no market for this number.\n\n(e) **Low scenario:** The Dec 22\u201323 storm misses or stays weak, and a persistent ridge keeps the basin dry for the full two weeks. The index falls to the high 70s.\n\n(f) **High scenario:** An El Ni\u00f1o-enhanced southern storm track brings big totals to the San Juan, Gunnison and Utah sub-basins in a Dec 18\u201325 storm cycle. The index jumps to 110\u2013120%.\n\n(g) **Not a traded price.** The latest value is 98% on Dec 11 (NRCS figure, confirmed only through a secondary site). I am centring a little below it because the median rises through late December and the near-term pattern looks dry.\n\nPercentile 10: 78\nPercentile 20: 83\nPercentile 40: 89\nPercentile 60: 94\nPercentile 80: 101\nPercentile 90: 107",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Upper Colorado River Basin SWE as % of 1991\u20132020 median, for the December 25, 2026 NRCS report**\n\n**Current state (as of ~Dec 14, 2026)**\n- **Early December, CW3E:** Basin snowpack was slightly below normal (89% of median) on December 2, with SWE at ~18% of the median seasonal peak.\n- **NRCS-based figure, Dec 1:** Upper Colorado River Basin snowpack remained below its historical median at 87%, citing NRCS data.\n- **Most recent figure I found, Dec 11:** A third-party site (lakepowellwaterlevel.com) reports 98% of median today (December 11, 2026) and says the figure follows USDA's index of about 130 SNOTEL stations. It also lists the app at 103% of median on December 7. I could not confirm these against the NRCS report itself, so treat them as secondary.\n- **Regional split:** Northeastern subbasins are well below normal, with the Colorado headwaters, Yampa and White at 36\u201366%, while most Utah and southern subbasins are near to above normal.\n- **Weather outlook:** Sub-seasonal models unanimously project below-normal atmospheric-river moisture transport across the entire basin for both Week 2 (Dec. 7\u201313) and Week 3 (Dec. 14\u201320). This suggests the basin may not gain much ground before Christmas, though I found no forecast for Dec 21\u201325.\n- **Stale data to ignore:** A Northern Water item citing 57% of average is marked 167 days old, so it does not reflect the current season.\n- **Context:** Last water year, winter snowpack reached its lowest point since record-keeping began in the 1930s. This is background only and does not bear directly on the December figure.\n\n**Scheduled before the question closes**\n- I found no specific scheduled event between now and December 25 that would change the SWE index directly. Weather systems are the main driver.\n- The first supply forecast is due Jan. 1, which falls after the resolution date.\n- I did not verify that NRCS publishes the Upper Colorado report daily or whether it runs on the Christmas holiday. The question's annulment clause covers the case where no report is published.\n\n**Base rates and history**\n- **Mid-December 2022:** the Upper Colorado River Basin was at 114% of median snow water equivalent on December 15.\n- **December 2024:** The Colorado Basin River Forecast Center put the Upper Basin at about 65% of the normal snowpack from 1991 to 2020 for the month. This is a different basin definition and a monthly average, so it is not directly comparable.\n- **Early-season swings:** Sub-basin values can move sharply in a few weeks. In 2021, the Upper Colorado Headwaters basin moved from 56% of median to 74% after storms.\n- **Gap:** I did not find historical NRCS values for the Upper Colorado aggregate on December 25 in any year, so I cannot give a clean base rate for that date.\n\n**Resolution if nothing changes**\n- The question resolves to the integer printed in the NRCS report for December 25, 2026, retrieved on or after December 26.\n- Current readings span roughly 87\u201398% depending on the date and source. A dry pattern through about Dec 20 would tend to push the index down from its early-December level, while a storm would push it up.\n- I could not confirm the exact row label or structure of the NRCS report from these sources. The question's stated row, \"Colorado River Basin Above Lake Powell,\" should be checked directly on the report page.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Additions to the first rundown**\n\n**1. Base rate (thin).** I found one comparable mid-December NRCS-based reading: As of December 15, 2022, the Upper Colorado River Basin was at 114% of median snow water equivalent (compared to 1991\u20132020). The December 2024 figure of about 65% is a monthly average from a different basin definition. I found no December 25 values for any year, so I cannot give counts of comparable moves. The 2026 readings are from mixed sources: about 86% on November 25 per the USDA, 87% on December 1, and 89% on December 2 per CW3E. The third-party app then showed 103% on December 7 and 98% on December 11. That is a swing of about 17 points in two weeks, but the series is not consistent.\n\n**2. Primary source (not verified first-hand).** I could not open the NRCS report, so the latest value I can cite is the secondary 98% for December 11. That site says its index combines about 130 SNOTEL snow stations across all eight basins, and its \"Upper Colorado total\" row reads 98%. Its 103% figure for December 7 conflicts with CW3E's 89% for December 2 unless the index moved quickly. I could not confirm that the question's row label, \"Colorado River Basin Above Lake Powell,\" matches what that site uses.\n\n**3. Strongest evidence against the rundown's downward lean.**\n- The rundown assumes a dry pattern will push the index down through about December 20. The subseasonal outlook is only a forecast, and I found nothing for December 21\u201325. A storm in that window could move the index up.\n- The latest reading (98%) is already near the top of the range the rundown describes. If the basin's snow gains hold, the index could stay near 98%.\n- The aggregate may be propped up by Utah and southern basins. CW3E reported that Northeastern subbasins (e.g., Colorado headwaters, Yampa & White) are well-below normal (36-66%), so the total is sensitive to which sites and basins dominate.\n- My own inference, not sourced: the 1991\u20132020 median generally rises through late December, so holding near 98% requires continued snowfall.\n\n**Already decided?** No. Nothing I found fixes the December 25 value.\n\n**Annulment risk.** I did not confirm whether NRCS publishes this report on the Christmas holiday.\n\n**Could not find:** the NRCS report itself; any December 25 historical values; a forecast for December 21\u201325; confirmation of the row label; and a multi-year count of how far the index moves over this period.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T02:51:30.987492+00:00",
+ "scheduled_resolution_time": "2026-12-26T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What percent of the 1991\u20132020 median will Upper Colorado River Basin snowpack be on December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/47070"
+}
