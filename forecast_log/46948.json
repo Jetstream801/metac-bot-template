@@ -1,0 +1,879 @@
+{
+ "accessed_at": "2026-12-14T12:11:14.433990+00:00",
+ "close_time": "2026-12-14T15:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.25832,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000818,
+   "in": 3361,
+   "out": 963,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01075,
+   "in": 2085,
+   "out": 658,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.0242,
+   "in": 6020,
+   "out": 1216,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024661,
+   "in": 31710,
+   "out": 2980,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.036695,
+   "in": 45800,
+   "out": 4231,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.16032,
+   "in": 15050,
+   "out": 5006,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000876,
+   "in": 2151,
+   "out": 1322,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T15:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T12:12:25.685257+00:00",
+ "num_forecasters": 225,
+ "open_time": "2026-12-14T12:00:00+00:00",
+ "post_id": 46948,
+ "prediction": {
+  "cdf_size": 12,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.38955807977142853,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.5925652780285714,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.7432793869285715,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.8431161093714286,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.9062083640714286,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.9459833498857143,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.9699295469714286,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.9825691201857143,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.9906872375999999,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.9955551948142857,
+    "value": 9.5
+   },
+   {
+    "percentile": 1.0,
+    "value": 10.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": false,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 10.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.386572,
+  0.588458,
+  0.738574,
+  0.838321,
+  0.901692,
+  0.941978,
+  0.966594,
+  0.980016,
+  0.988962,
+  0.994691,
+  1.0
+ ],
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "DATE",
+    "why": "Dec 14 to about Jan 1, 2027 is 18 days, not 17 (the window starting in 8 days is correct)."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47202,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.396909,
+    0.605718,
+    0.745227,
+    0.835236,
+    0.895545,
+    0.936055,
+    0.966664,
+    0.982423,
+    0.991252,
+    0.996121,
+    1.0
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.4,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.61,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.75,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.84,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8999999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.94,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.97,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.985,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.993,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.997,
+      "value": 9.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47202,
+   "reasoning": "(a) The outcome is known on about January 1, 2027, so 17 days from now (Dec 14, 2026). The window itself starts in 8 days.\n\n(b) If nothing changed, climatology gives roughly 0 to 1 rain days. The station is AZC, which I believe is Colorado City, AZ. It is a small ASOS site, and it may report missing data, which counts as no precipitation. That pushes the count lower.\n\n(c) If the current trend continued, the wet early December and the possible pattern shift near Christmas would give a modestly higher chance of 1 to 2 days. That signal is weak and comes from a Phoenix-area outlook.\n\n(d) No expert or market forecasts exist for this location and window. Climatology puts the expected count at about 0.7 to 1.2 days. The question was probably generated from the weather.com forecast, which hints at some rain chance, but that page may be stale.\n\n(e) Low scenario: a persistent ridge brings dry weather through year-end, or the station reports M or trace for any light events. The count is then 0.\n\n(f) High scenario: a strong series of Pacific storms, helped by El Ni\u00f1o, hits northern Arizona around Dec 25\u201331. Rain or snow falls on 4 to 6 days, and any snow melt-equivalent counts as precipitation.\n\n(g) This is not a traded price, so it does not apply.\n\nZero is the most likely single outcome, with a long right tail.\n\nOutcome 0: 40%\nOutcome 1: 21%\nOutcome 2: 14%\nOutcome 3: 9%\nOutcome 4: 6%\nOutcome 5: 4%\nOutcome 6: 3%\nOutcome 7: 1.5%\nOutcome 8: 0.8%\nOutcome 9: 0.4%\nOutcome 10: 0.3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.396511,
+    0.605111,
+    0.754371,
+    0.844291,
+    0.90454,
+    0.945009,
+    0.970644,
+    0.986388,
+    0.992242,
+    0.996121,
+    1.0
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.39959798994974877,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.6093869346733669,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.7592361809045227,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.8491457286432161,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9090854271356784,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9490452261306533,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9740201005025126,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9890050251256283,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9940000000000001,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47202,
+   "reasoning": "(a) The outcome is known on 31 December 2026, about 17 days from now (14 December). The station data may take a few days longer to finalize.\n\n(b) If nothing changed, climatology suggests about 0 to 1 days. Colorado City, AZ is in a dry region, and December wet-day frequency (days with at least 0.01\") is roughly 8\u201312% per day. That gives an expected count of about 0.8 to 1.\n\n(c) If the current trend continued, an active El Ni\u00f1o winter would raise the odds somewhat. The research notes a possible pattern shift toward wet disturbances in late December, but that comes from a Phoenix-area outlook and is uncertain. I would put the expected count at about 1 to 1.5 days.\n\n(d) There are no markets. The experts' view is a possible wet pattern shift, with low confidence in any specific forecast.\n\nA further caveat: the station AZC may be a small ASOS site with missing data. Missing days count as zero, which pushes the outcome lower. Precipitation recorded by the station may also be sparse, since trace amounts and M both count as zero.\n\n(e) Low outcome: a persistent ridge keeps the region dry, or the station reports M for most days. The result is 0.\n\n(f) High outcome: a series of Pacific storms moves through Mohave County over Christmas week. The result is 4 to 6 days.\n\nMixing the climatological and El Ni\u00f1o-influenced estimates, zero is the most likely single outcome, and the right tail is long because of storm clustering.\n\nOutcome 0: 40%\nOutcome 1: 21%\nOutcome 2: 15%\nOutcome 3: 9%\nOutcome 4: 6%\nOutcome 5: 4%\nOutcome 6: 2.5%\nOutcome 7: 1.5%\nOutcome 8: 0.5%\nOutcome 9: 0.3%\nOutcome 10: 0.2%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.327281,
+    0.565551,
+    0.734591,
+    0.844291,
+    0.91443,
+    0.954899,
+    0.975589,
+    0.986388,
+    0.992242,
+    0.996121,
+    1.0
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.32966834170854276,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.569427135678392,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.7392562814070351,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.849145728643216,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9190753768844221,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.959035175879397,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9790150753768845,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9890050251256282,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.994,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.997,
+      "value": 9.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47202,
+   "reasoning": "(a) 17 days remain until the window ends on Dec 31, with data finalized in early January.\n\n(b) If nothing changed, the climatological expectation is about 0 to 2 rain days. The base rate is roughly 10\u201312% per day, so the mean is about 1 day. Clustering by storm makes zero a common outcome.\n\n(c) If the current trend continued, a pattern shift toward wetter conditions in late December is possible. This would raise the expected count modestly to perhaps 1 to 2 days.\n\n(d) There are no market expectations. The Maricopa outlook hints at a wetter pattern around Christmas and New Year's, but it is not specific to Colorado City, and the El Ni\u00f1o background adds a slight wet tilt.\n\nStation-specific issues also matter. The AZC ASOS station may have missing data, and ASOS under-records light precipitation. Trace and M both count as zero, which pushes the count lower. Colorado City, AZ sits at about 4,800 ft on the Arizona Strip, a dry area, and a day needs at least 0.01 inches to count.\n\n(e) Low outcome: a persistent ridge keeps the area dry through Dec 31, or the station reports missing data, giving 0 days.\n\n(f) High outcome: a series of Pacific storms, boosted by El Ni\u00f1o, moves through over several days, with 4 to 6 days of measurable precipitation, mostly snow or rain at the station.\n\n(g) Not a traded quantity.\n\nProbabilities: P(0) is about 35%, since climatology gives 30\u201340% and the wetter signal and El Ni\u00f1o partly offset the station's tendency to under-record.\n\nOutcome 0: 33%\nOutcome 1: 24%\nOutcome 2: 17%\nOutcome 3: 11%\nOutcome 4: 7%\nOutcome 5: 4%\nOutcome 6: 2%\nOutcome 7: 1%\nOutcome 8: 0.5%\nOutcome 9: 0.3%\nOutcome 10: 0.2%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.356952,
+    0.565553,
+    0.724703,
+    0.834403,
+    0.904543,
+    0.945012,
+    0.970646,
+    0.983424,
+    0.991256,
+    0.996121,
+    1.0
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.3596392785571142,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5694288577154308,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.7292685370741483,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.8391583166332666,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9090881763527054,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9490480961923848,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9740230460921845,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9860110220440883,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9930040080160322,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47202,
+   "reasoning": "**(a) Time until resolution:** The window is Dec 22\u201331, about 8 to 17 days from now. The result is known once the station's December record is final, in early January 2027.\n\n**(b) If nothing changed:** Climatology for Colorado City, AZ (about 5,000 ft) suggests roughly 3 to 4 days in December with at least 0.01\". That scales to about 1 to 1.3 wet days in a 10-day window. Because storms cluster, zero is the most likely single outcome.\n\n**(c) If the current trend continued:** December has been active, with early-December storms and an El Ni\u00f1o background. Metro-area guidance hints at a late-December shift toward wet disturbances over Arizona. That tilts the odds modestly toward 1 to 3 days. None of this guidance is specific to Colorado City.\n\n**(d) Expert and market expectations:** No location-specific forecast or market exists. The Maricopa outlook leans slightly wet for late December.\n\n**(e) Low scenario:** A ridge holds over the Southwest through New Year's and nothing reaches the station. Separately, days marked missing (M) or trace count as zero, which could hold the count at 0 even if precipitation fell nearby.\n\n**(f) High scenario:** An El Ni\u00f1o-driven Pacific storm train runs through Christmas and New Year's, with several systems bringing rain or snow. That could produce 5 to 7 measurable days.\n\n**(g) Traded price:** Not applicable.\n\nOutcome 0: 36%\nOutcome 1: 21%\nOutcome 2: 16%\nOutcome 3: 11%\nOutcome 4: 7%\nOutcome 5: 4%\nOutcome 6: 2.5%\nOutcome 7: 1.2%\nOutcome 8: 0.7%\nOutcome 9: 0.4%\nOutcome 10: 0.2%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.396909,
+    0.595818,
+    0.745227,
+    0.845136,
+    0.905445,
+    0.945955,
+    0.966664,
+    0.977473,
+    0.988282,
+    0.994141,
+    1.0
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.3999999999999999,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5999999999999999,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.7499999999999998,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.8499999999999998,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9099999999999997,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9499999999999997,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9699999999999998,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9799999999999998,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9899999999999998,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9949999999999998,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9999999999999998,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47202,
+   "reasoning": "**(a) Time left:** The window is Dec 22\u201331, 2026, 8\u201317 days from now. The station data should be available by early January 2027.\n\n**(b) Outcome if nothing changed:** Climatology at a dry, high-desert site (KAZC, about 4,900 ft) with roughly 1 inch of December precipitation gives about 1 expected day with at least 0.01 inch in a 10-day window. Zero is the most likely single count. Two further risks push toward zero:\n- Small airport stations (AWOS/ASOS) often report missing precipitation, and missing counts as zero here.\n- Trace amounts also count as zero.\n\n**(c) Outcome if the current trend continued:** The research cites a strong El Ni\u00f1o and a Maricopa County outlook pointing to a possible wet pattern shift around late December. That tilts the count slightly upward, perhaps 1\u20132 days.\n\n**(d) Expert and market expectations:** I found no specific forecast. Base rates imply about 0.7\u20132 days.\n\n**(e) Low scenario:** A ridge sits over the Southwest for the whole window, or the station's gauge reports missing or trace values. Either gives 0 days.\n\n**(f) High scenario:** An active El Ni\u00f1o storm train with several Pacific systems brings 4\u20136 wet days.\n\n**(g) Traded price:** Not applicable.\n\nOutcome 0: 40%\nOutcome 1: 20%\nOutcome 2: 15%\nOutcome 3: 10%\nOutcome 4: 6%\nOutcome 5: 4%\nOutcome 6: 2%\nOutcome 7: 1%\nOutcome 8: 1%\nOutcome 9: 0.5%\nOutcome 10: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.396909,
+    0.595818,
+    0.745227,
+    0.845136,
+    0.905445,
+    0.945955,
+    0.966664,
+    0.977473,
+    0.988282,
+    0.994141,
+    1.0
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.3999999999999999,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5999999999999999,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.7499999999999998,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.8499999999999998,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9099999999999997,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9499999999999997,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9699999999999998,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9799999999999998,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9899999999999998,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9949999999999998,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9999999999999998,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47202,
+   "reasoning": "**(a) Time until the outcome is known:** The window is Dec 22\u201331, 2026, which starts 8 days from now and ends 17 days from now. Final station data should be available in early January 2027.\n\n**(b) Outcome if nothing changed:** Climatology gives about 2\u20133 measurable-precipitation days in December at this site, or about 0.7\u20131 day per 10-day window. Wet days come in storm clusters, so 0 is the single most likely count.\n\n**(c) Outcome if the current trend continued:** The research mentions an El Ni\u00f1o storm series and model hints of a pattern shift around Christmas that could favor wet systems over Arizona. If that verifies, one or two storm systems could bring 2\u20134 wet days. These signals come from the Phoenix metro area, not Colorado City, and confidence at this range is low.\n\n**(d) Expert and market expectations:** There is no specific NWS or CPC outlook for Colorado City for this window and no market. The general expert view is extended-range guidance pointing to a possibly wetter late December in Arizona.\n\n**(e) Low-outcome scenario:** A ridge sets up over the Southwest and storms track north. Alternatively, the KAZC station's precipitation sensor reports missing values or only traces, which count as zero. Either way the result is 0 days.\n\n**(f) High-outcome scenario:** A persistent El Ni\u00f1o-driven storm train hits Arizona over the holidays, with back-to-back systems giving measurable rain or snow on 5 or more days.\n\n**(g) Traded price:** Not applicable.\n\nStation reliability (an airport weather station that may log missing or trace values) and the dry high-desert climatology push the forecast toward low counts. The possible wet pattern adds a fat right tail.\n\nOutcome 0: 40%\nOutcome 1: 20%\nOutcome 2: 15%\nOutcome 3: 10%\nOutcome 4: 6%\nOutcome 5: 4%\nOutcome 6: 2%\nOutcome 7: 1%\nOutcome 8: 1%\nOutcome 9: 0.5%\nOutcome 10: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.366842,
+    0.565553,
+    0.724703,
+    0.834403,
+    0.904543,
+    0.945012,
+    0.970646,
+    0.983424,
+    0.991256,
+    0.996121,
+    1.0
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.36962925851703404,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5694288577154308,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.7292685370741483,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.8391583166332666,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.9090881763527054,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9490480961923848,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9740230460921845,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9860110220440883,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9930040080160322,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47202,
+   "reasoning": "**(a) Time until resolution:** About 17 days. The window is Dec 22\u201331, 2026, and the station data should be available in early January.\n\n**(b) Outcome if nothing changes:** Zero rain days. Climatology for Colorado City (about 5,000 ft elevation) suggests roughly 2\u20135 measurable-precipitation days in December. That scales to about 0.7\u20131.5 expected days in a 10-day window. Because storms cluster, zero is the most likely single outcome. There is also a measurement risk: KAZC is an airport AWOS/ASOS site. If its precipitation sensor reports poorly, days would show as M or 0.00, and those count as no rain.\n\n**(c) Outcome if the current trend continues:** About 1\u20133 days. December has been active, with early-December storms across the Southwest. There is reportedly a strong El Ni\u00f1o, and extended guidance hints at a wetter East Pacific pattern shift around Christmas and New Year's. That tilts the forecast modestly above climatology.\n\n**(d) Expert and market expectations:** There is no specific forecast for this location. The Maricopa County outlook suggests a possible wet pattern in late December. There are no markets on this.\n\n**(e) Low-outcome scenario:** A ridge sets up over the West during the holidays and every day is dry. Or the station's precipitation data comes back missing or zero.\n\n**(f) High-outcome scenario:** An El Ni\u00f1o-driven, persistent southern-branch storm track sends two or three systems through, each bringing multi-day rain or snow. That could produce 5\u20137 wet days.\n\n**(g) Traded price:** Not applicable.\n\nOutcome 0: 37%\nOutcome 1: 20%\nOutcome 2: 16%\nOutcome 3: 11%\nOutcome 4: 7%\nOutcome 5: 4%\nOutcome 6: 2.5%\nOutcome 7: 1.2%\nOutcome 8: 0.7%\nOutcome 9: 0.4%\nOutcome 10: 0.2%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.415874,
+    0.614386,
+    0.763497,
+    0.863207,
+    0.923397,
+    0.958886,
+    0.977579,
+    0.987381,
+    0.992242,
+    0.996121,
+    1.0
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 12,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.4191566265060241,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.6187550200803213,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.7684538152610443,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.8682530120481928,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.928132530120482,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.963062248995984,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9810261044176708,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9900080321285142,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9940000000000001,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 1.0,
+      "value": 10.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": false,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 10.5,
+    "zero_point": null
+   },
+   "question_id": 47202,
+   "reasoning": "**(a) Time left:** The window is Dec 22\u201331, 2026, so it opens 8 days from now. The answer will be known in early January 2027, once the station's daily summaries are final.\n\n**(b) If nothing changed:** Normal climatology applies. December precipitation at this ~5,000 ft site is roughly 0.8\u20131.1 inches, falling on about 2\u20135 measurable-precipitation days in the month. That scales to about 0.7\u20131.5 expected wet days in a 10-day window. Storms come in clusters, so zero is the single most likely count.\n\n**(c) If the current trend continued:** The pattern has been active, with early-December systems and El Ni\u00f1o-driven West Coast storms. Extended guidance hints at a pattern shift around Christmas and New Year's that would favour wet disturbances over Arizona. That nudges the distribution upward, to maybe 1\u20133 days if it verifies.\n\n**(d) Experts and markets:** There is no Colorado City-specific forecast for the window. The only relevant signal is the Phoenix-area outlook of a possible wet late-December pattern, and confidence at that range is low.\n\n**(e) Low-outcome scenario:** A ridge sets up over the Southwest and the window is dry. A second route to a low count is the station itself: the AZC AWOS may lack a reliable precipitation sensor, or may log snow as trace or missing. Missing data counts as zero, so this would produce 0 even if storms pass.\n\n**(f) High-outcome scenario:** An El Ni\u00f1o-enhanced subtropical jet sends several storms through northern Arizona across Christmas and New Year's. That could give 5\u20137 days of measurable rain or snow.\n\n**(g) Traded price:** Not applicable.\n\nThe 0 outcome gets the most weight, both from storm clustering and from the station-sensor risk.\n\nOutcome 0: 42%\nOutcome 1: 20%\nOutcome 2: 15%\nOutcome 3: 10%\nOutcome 4: 6%\nOutcome 5: 3.5%\nOutcome 6: 1.8%\nOutcome 7: 0.9%\nOutcome 8: 0.4%\nOutcome 9: 0.2%\nOutcome 10: 0.2%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Colorado City (AZ) rain days, Dec 22\u201331, 2026**\n\n**Station and definition.** The link points to the AZ_ASOS network, station AZC, which I take to be Colorado City, Arizona in Mohave County. Under the question's rules, a day counts only if it records more than 0.00 inches (not trace or M). I did not confirm the station's own record, so the base rates below come from general climate sites.\n\n**Base rates (climatology, not station-verified):**\n- Monthly December normals vary by source. One source gives 0.78\" precipitation for a December average, while another gives an average rainfall in December of 1.06\". A third lists 41mm | 1.6 inches for December.\n- Wet-day frequency is the more useful figure for this question. Weather Spark estimates that a wet day is one with at least 0.04 inches, and the chance of a wet day over the course of December is increasing, starting the month at 8% and ending it at 12%.\n- Another source gives average rainfall days in December: 5.1 days, though its threshold is unclear. Nomad Season gives 6 days of at least 1 mm in December.\n- Implied arithmetic: a ~12% daily wet-day chance across 10 days averages roughly one wet day. Wet days are clustered by storms, so the chance of zero wet days is higher than independent-day math suggests. I did not find a direct count of rain days for Dec 22\u201331 at this station.\n\n**Current state (as of Dec 14, 2026):**\n- An early-December system brought rain to Arizona. Forecasters described the Valley could see 0.5 to 1.5 inches of rain for Phoenix-area sites on Dec 1\u20132. I found no reporting on Colorado City's totals from that event.\n- A Maricopa County outlook issued Dec 11 said extended model guidance output trends are advertising a potential large-scale weather pattern shift in the East Pacific region happening late December (i.e., around Christmas and New Year's) that could favor wet disturbances over Arizona. This is a metro-area outlook, not a Colorado City forecast.\n- Northern Arizona outlook (checked Nov 25) said much lower confidence applies to individual days in the second and third weeks. Its window ends Dec 18, so it does not cover Dec 22\u201331.\n- Context: one report describes a record-strength El Ni\u00f1o driving a series of West Coast storms. This is background, not a specific late-December signal.\n\n**Scheduled events before close:** None found. The question closes with the Dec 31 data. No official NWS or CPC forecast specific to Colorado City for Dec 22\u201331 turned up in my searches. Note that the station record for late December will not be final until early January, so the resolution-day count depends on when the data is pulled.\n\n**Resolution if nothing changes:** The count is the number of days from Dec 22 to 31 with recorded precipitation above 0.00 inches, with trace and M counted as zero. Using the ~12% daily wet-day base rate, the typical result is about 0 to 2 days. Storm clustering makes zero days a common outcome. Any late-December pattern change, if it materializes, would be the main driver of a higher count.\n\n**Gaps I could not fill:** the station's own historical count for Dec 22\u201331, the Colorado City-specific forecast for those days, and the station's December 2026 totals to date.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Scope note:** I could not confirm that station AZC is Colorado City, AZ, or retrieve its data. The mesonet page did not come up in my searches.\n\n**1. Base rate (climatology, not station-verified)**\n- Weather Spark, Colorado City Municipal Airport: 2.2 rain days in December, which is one of the lower counts. Its threshold is not stated.\n- Other sites give higher counts: 5.1 average rainfall days in December (Weather-atlas, threshold unstated) and 6 days at \u22651 mm (Nomad Season). Weather25 gives 2 rainy days in Arizona during December.\n- Scaling 2.2 days over 31 to 10 days gives about 0.7 expected days. Scaling 6 days gives about 2. Clustering makes zero-day outcomes more likely than independent-day math implies.\n- I found no year-by-year count for Dec 22\u201331 at any station.\n- A NWS \"Colorado City coop\" table lists monthly December totals, but its URL uses the Midland (MAF) office code, which suggests Colorado City, Texas. I did not use it.\n\n**2. Primary source (not found first-hand)**\n- No 2026 data from AZC came up. The nearest 2026 record I found is for Mohave Valley 86440, a different site in southern Mohave County, which had 0.29 inches in the past 24 hours as of Dec 2, 2026. It cannot stand in for the station.\n- The most recent official statement I found is from NWS Las Vegas, dated Dec 2: another system set to impact the Desert Southwest late this week and additional systems early next week. That is about three weeks before the window.\n- Colorado City forecast pages (weather.com, AccuWeather) show 40\u2013100% rain chances, but they are undated. One AccuWeather snippet refers to Tropical Rainstorm Rachel, which suggests an older page. I would not rely on them.\n\n**3. Strongest evidence against the first rundown's wet pattern**\n- The \"late-December pattern shift\" comes from a Maricopa County metro outlook, not from anything specific to Colorado City. I found no official outlook for Dec 22\u201331 at this location.\n- The only NOAA outlook I found, the CPC 6\u201310 day outlook, is dated Nov 29 and covers a different period (valid November 29\u2013December 3).\n- The station climatology above implies only about 1 wet day in this 10-day window, so zero is the most likely single count.\n\n**Already decided?** No. The window is entirely in the future, and nothing I found settles it.\n\n**Could not find:** the AZC station identity and its data; December 2026 month-to-date totals for Colorado City; any NWS or CPC forecast for Colorado City dated after Dec 2.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T12:11:53.801269+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "How many days will Colorado City experience rain during the last 10 days of 2026?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46948"
+}

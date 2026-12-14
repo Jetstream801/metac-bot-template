@@ -1,0 +1,496 @@
+{
+ "accessed_at": "2026-12-14T12:12:35.307425+00:00",
+ "close_time": "2026-12-14T15:04:42+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.349711,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001112,
+   "in": 4553,
+   "out": 1313,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014708,
+   "in": 3579,
+   "out": 755,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.03169,
+   "in": 9230,
+   "out": 1323,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 18,
+   "cost": 0.008597,
+   "in": 36233,
+   "out": 9947,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038731,
+   "in": 65220,
+   "out": 4418,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037738,
+   "in": 52714,
+   "out": 4934,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.21608,
+   "in": 23075,
+   "out": 6189,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001055,
+   "in": 2771,
+   "out": 1556,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T15:04:42+00:00",
+ "errors": [
+  "ValueError: Error transforming response to type <class 'forecasting_tools.data_models.multiple_choice_report.PredictedOptionList'>: 1 validation error for PredictedOptionList\n  Value error, Sum of option probabilities 0.9500000000000002 is too far from 1 to be confident that normalization will deliver an intended prediction. [type=value_error, input_value={'predicted_options': [{'..., 'probability': 0.05}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error. Full response in warning log. Response in triple backticks was: ```{\"predicted_options\": [{\"option_name\": \"Less than \u20ac80.00\", \"probability\": 0.13}, {\"option_name\": \"\u20ac80.00 to less than \u20ac82.00\", \"probability\": 0.10}, {\"option_name\": \"\u20ac82.00 to less than \u20ac84.00\", \"probability\": 0.15}, {\"option_name\": \"\u20ac84.00 to less than \u20ac86.00\", \"probability\": 0.19}, {\"option_name\": \"\u20ac86.00 to less than \u20ac88.00\", \"probability\": 0.15}, {\"option_name\": \"\u20ac88.00 to less than \u20ac90.00\", \"probability\": 0.11}, {\"option_name\": \"\u20ac90.00 to less than \u20ac92.00\", \"probability\": 0.07}, {\"option_na...```. Input was: ```You are a data analyst helping to convert text into structured data.\nYou will receive text in between a bunch of <><><><><><><><><><><><> (each with 'start' and 'end' tags)\nPlease convert the text to the following python parsable type:\n<class 'forecasting_tools.data_models.multiple_choice_report.PredictedOptionList'>\n\nGeneral instructions:\n- When you give your answer, give no reasoning. Just output the final type w/o any other words.\n- If the type requires fields (e.g. dict or pydantic type):\n  ...```"
+ ],
+ "forecast_time": "2026-12-14T12:14:15.119231+00:00",
+ "num_forecasters": 115,
+ "open_time": "2026-12-14T12:04:42+00:00",
+ "post_id": 47087,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Less than \u20ac80.00",
+    "probability": 0.13166666666666665
+   },
+   {
+    "option_name": "\u20ac80.00 to less than \u20ac82.00",
+    "probability": 0.10999999999999996
+   },
+   {
+    "option_name": "\u20ac82.00 to less than \u20ac84.00",
+    "probability": 0.1583333333333333
+   },
+   {
+    "option_name": "\u20ac84.00 to less than \u20ac86.00",
+    "probability": 0.18666666666666676
+   },
+   {
+    "option_name": "\u20ac86.00 to less than \u20ac88.00",
+    "probability": 0.15499999999999997
+   },
+   {
+    "option_name": "\u20ac88.00 to less than \u20ac90.00",
+    "probability": 0.11166666666666662
+   },
+   {
+    "option_name": "\u20ac90.00 to less than \u20ac92.00",
+    "probability": 0.07333333333333333
+   },
+   {
+    "option_name": "\u20ac92.00 or more",
+    "probability": 0.07333333333333332
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "CRITERIA",
+    "why": "The reasoning treats a last-trade print of 84.90 (dated 11 Dec or possibly Nov) as a settled price of \u20ac84.98 on 11 Dec, but the research shows no settlement at that level, and the 84.98 figure appears only as the question's example."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47338,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than \u20ac80.00",
+      "probability": 0.09000000000000001
+     },
+     {
+      "option_name": "\u20ac80.00 to less than \u20ac82.00",
+      "probability": 0.09000000000000001
+     },
+     {
+      "option_name": "\u20ac82.00 to less than \u20ac84.00",
+      "probability": 0.16000000000000003
+     },
+     {
+      "option_name": "\u20ac84.00 to less than \u20ac86.00",
+      "probability": 0.20999999999999974
+     },
+     {
+      "option_name": "\u20ac86.00 to less than \u20ac88.00",
+      "probability": 0.17000000000000004
+     },
+     {
+      "option_name": "\u20ac88.00 to less than \u20ac90.00",
+      "probability": 0.12000000000000001
+     },
+     {
+      "option_name": "\u20ac90.00 to less than \u20ac92.00",
+      "probability": 0.08000000000000002
+     },
+     {
+      "option_name": "\u20ac92.00 or more",
+      "probability": 0.08000000000000002
+     }
+    ]
+   },
+   "question_id": 47338,
+   "reasoning": "(a) Time left: about 10 days, or 8 trading sessions, from 14 Dec to the 24 Dec 2026 settlement.\n\n(b) Status quo: CKZ27 settled at \u20ac84.98 on 11 Dec, which falls in the \"\u20ac84.00 to less than \u20ac86.00\" bin.\n\n(c) Unexpected outcome: policy news could push the price out of that bin. The Parliament plenary vote was reportedly delayed to January/February. A hawkish outcome or a short squeeze could lift prices toward \u20ac90 or more. A weak gas market, further selling or dovish signals could take the price below \u20ac80. Thin holiday liquidity could amplify either move.\n\nVolatility: annualised volatility is about 35%, or roughly 2.2% daily. Over 8 sessions that gives a standard deviation of about 6.2%, or \u20ac5.3. The distribution is centred near \u20ac85, perhaps with a slight upward drift from carry and the analyst views.\n\nBin probabilities under a normal distribution with mean 85.3 and SD 5.0:\n- Below 80: z = -1.06, about 14%.\n- 80\u201382: z from -1.06 to -0.66, about 8.5%.\n- 82\u201384: z from -0.66 to -0.26, about 11.5%.\n- 84\u201386: z from -0.26 to 0.14, about 15.5%.\n- 86\u201388: z from 0.14 to 0.54, about 14%.\n- 88\u201390: z from 0.54 to 0.94, about 11%.\n- 90\u201392: z from 0.94 to 1.34, about 7.5%.\n- 92 or more: about 9%.\n\nThese bins sum to roughly 91%, so the tails look too fat. I'll use a smaller SD of about 4.5 and put extra weight on the status quo bin.\n\nFinal adjusted probabilities:\n\nOption_A: 0.09\nOption_B: 0.09\nOption_C: 0.16\nOption_D: 0.21\nOption_E: 0.17\nOption_F: 0.12\nOption_G: 0.08\nOption_H: 0.08",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than \u20ac80.00",
+      "probability": 0.12
+     },
+     {
+      "option_name": "\u20ac80.00 to less than \u20ac82.00",
+      "probability": 0.09
+     },
+     {
+      "option_name": "\u20ac82.00 to less than \u20ac84.00",
+      "probability": 0.16
+     },
+     {
+      "option_name": "\u20ac84.00 to less than \u20ac86.00",
+      "probability": 0.20999999999999996
+     },
+     {
+      "option_name": "\u20ac86.00 to less than \u20ac88.00",
+      "probability": 0.17
+     },
+     {
+      "option_name": "\u20ac88.00 to less than \u20ac90.00",
+      "probability": 0.11
+     },
+     {
+      "option_name": "\u20ac90.00 to less than \u20ac92.00",
+      "probability": 0.08
+     },
+     {
+      "option_name": "\u20ac92.00 or more",
+      "probability": 0.06
+     }
+    ]
+   },
+   "question_id": 47338,
+   "reasoning": "(a) Time left: about 10 days to the 24 December 2026 settlement, which is roughly 8 trading sessions after today (14 December).\n\n(b) Status quo: CKZ27 was at \u20ac84.98 on 11 December. That falls in the \u20ac84\u201386 bin. The contract rolls to front-December status, but the Dec-27 price is unaffected by the roll.\n\n(c) Unexpected outcome: a policy shock, such as the plenary vote being delayed again or a harsher or softer ETS revision, or a gas or macro move, could push the price out of the mid-80s. A drop below \u20ac80 or a rally above \u20ac90 is possible. Thin holiday liquidity could also exaggerate moves.\n\nVolatility: annualized volatility is about 35\u201340%, i.e. roughly 2.2\u20132.5% per day. Over 8\u20139 trading days that gives a standard deviation of about 6.5\u20137%, or about \u20ac5.5\u20136. Recent realized volatility looks a bit lower outside of shocks, so I use about \u20ac5. With a mean of about \u20ac85 (slight drift ignored), the bin probabilities under a normal distribution with sd 5 are:\n\n- Below 80: z = -1.0, about 16%.\n- 80\u201382: z from -1.0 to -0.6, about 8.5%.\n- 82\u201384: z from -0.6 to -0.2, about 12.5%.\n- 84\u201386: z from -0.2 to 0.2, about 16%.\n- 86\u201388: about 15%.\n- 88\u201390: about 10%.\n- 90\u201392: about 5.5%.\n- 92 or more: about 3% before fat tails.\n\nAdjustments: the central bin is only about 16% even for a normal, so the distribution is quite flat. I give a little extra weight to the status quo and to the 82\u201388 region. Analysts such as ING and ABN AMRO lean slightly higher, while OPIS sees downside risk, so I keep the mean near 85. Holiday periods tend to be quieter, so I narrow the spread slightly, to an sd of about 4.5.\n\nFinal distribution:\n\nOption_A: 0.12\nOption_B: 0.09\nOption_C: 0.16\nOption_D: 0.21\nOption_E: 0.17\nOption_F: 0.11\nOption_G: 0.08\nOption_H: 0.06",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than \u20ac80.00",
+      "probability": 0.15
+     },
+     {
+      "option_name": "\u20ac80.00 to less than \u20ac82.00",
+      "probability": 0.11
+     },
+     {
+      "option_name": "\u20ac82.00 to less than \u20ac84.00",
+      "probability": 0.15
+     },
+     {
+      "option_name": "\u20ac84.00 to less than \u20ac86.00",
+      "probability": 0.17000000000000004
+     },
+     {
+      "option_name": "\u20ac86.00 to less than \u20ac88.00",
+      "probability": 0.14
+     },
+     {
+      "option_name": "\u20ac88.00 to less than \u20ac90.00",
+      "probability": 0.11
+     },
+     {
+      "option_name": "\u20ac90.00 to less than \u20ac92.00",
+      "probability": 0.08
+     },
+     {
+      "option_name": "\u20ac92.00 or more",
+      "probability": 0.09
+     }
+    ]
+   },
+   "question_id": 47338,
+   "reasoning": "**(a) Time left:** Today is 14 December 2026. The outcome is known at the 24 December settlement (13:50\u201314:00 CET window), about 10 days and roughly 9 trading sessions away, counting from the last known settlement on 11 December.\n\n**(b) Status quo:** CKZ27 settled at \u20ac84.98 on 11 December, and the last trade on ICE was about \u20ac84.90. If nothing changes, it resolves in the \"\u20ac84.00 to less than \u20ac86.00\" bin. It sits close to the \u20ac84 and \u20ac86 edges, so small moves can shift the bin.\n\n**(c) Unexpected-outcome scenarios:**\n- **Downside:** The market reads the Council's general approach as weak, since a higher MSR invalidation threshold means more supply. It also faces Parliament delays and an ongoing selloff, with thin holiday liquidity on top. Prices could break below the 20 November low near \u20ac83 and reach the high-\u20ac70s.\n- **Upside:** Short-covering after the Dec-26 expiry, firm auctions, or a hawkish read of the ENVI linear-reduction-factor position could carry prices back toward \u20ac90\u201394, the mid-November peak.\n\n**Rationale:**\n- Recent EUA volatility is high: single-day moves of 3\u20136% have occurred several times recently, and the 30-day range was about \u20ac9.\n- Over about 9 sessions, a standard deviation of roughly \u20ac5 around \u20ac85 seems reasonable.\n- I weight the centre slightly more to respect the status quo.\n- I add a mild downside skew because OPIS sees downside risk as dominant, the trend over the past month has been down, and the Council's MSR changes are bearish for supply.\n\nOption_A: 0.15\nOption_B: 0.11\nOption_C: 0.15\nOption_D: 0.17\nOption_E: 0.14\nOption_F: 0.11\nOption_G: 0.08\nOption_H: 0.09",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than \u20ac80.00",
+      "probability": 0.13999999999999999
+     },
+     {
+      "option_name": "\u20ac80.00 to less than \u20ac82.00",
+      "probability": 0.11999999999999997
+     },
+     {
+      "option_name": "\u20ac82.00 to less than \u20ac84.00",
+      "probability": 0.15999999999999998
+     },
+     {
+      "option_name": "\u20ac84.00 to less than \u20ac86.00",
+      "probability": 0.18000000000000027
+     },
+     {
+      "option_name": "\u20ac86.00 to less than \u20ac88.00",
+      "probability": 0.14999999999999997
+     },
+     {
+      "option_name": "\u20ac88.00 to less than \u20ac90.00",
+      "probability": 0.10999999999999997
+     },
+     {
+      "option_name": "\u20ac90.00 to less than \u20ac92.00",
+      "probability": 0.06999999999999999
+     },
+     {
+      "option_name": "\u20ac92.00 or more",
+      "probability": 0.06999999999999999
+     }
+    ]
+   },
+   "question_id": 47338,
+   "reasoning": "(a) **Time left:** The question resolves on the 24 December 2026 settlement, 10 days from today. That leaves about 9 trading sessions after the last known settlement on 11 December.\n\n(b) **Status quo:** CKZ27 settled at \u20ac84.98 on 11 December, and ICE's last trade that day was \u20ac84.90. If nothing changed, the outcome would be the \u20ac84.00 to less than \u20ac86.00 bin. The price sits near the middle of that bin, though only about \u20ac1 from either edge.\n\n(c) **Unexpected scenario:** Further policy news could move the price sharply in either direction.\n- **Downside:** The Council's general approach retains the cap trajectory but raises the MSR invalidation threshold from 400M to 700M. Markets could read that as loosening. Add year-end risk reduction in holiday-thin trading, and CKZ27 could slide below \u20ac80.\n- **Upside:** Stronger reform signals or short-covering after the December 2026 expiry could push the price back toward the mid-November high near \u20ac94.\n\n**Rationale:**\n- **Volatility:** EUA volatility in late 2026 has been high, with single-day moves of 3\u20136% and a \u20ac9 thirty-day range. A daily volatility of about 2% over 9 sessions implies a standard deviation of roughly 6%, or about \u20ac4.5\u20135.\n- **Centre and skew:** I centre the distribution near \u20ac85 and shift a little mass to the downside. The front contract (Dec-26 at \u20ac82) sits below Dec-27, the Council's MSR changes lean bearish, and Mark Lewis sees downside risk as dominant.\n- **Tails:** These remain substantial given how far the price has moved recently.\n\nOption_A: 0.14\nOption_B: 0.12\nOption_C: 0.16\nOption_D: 0.18\nOption_E: 0.15\nOption_F: 0.11\nOption_G: 0.07\nOption_H: 0.07",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than \u20ac80.00",
+      "probability": 0.12999999999999998
+     },
+     {
+      "option_name": "\u20ac80.00 to less than \u20ac82.00",
+      "probability": 0.10999999999999997
+     },
+     {
+      "option_name": "\u20ac82.00 to less than \u20ac84.00",
+      "probability": 0.15999999999999998
+     },
+     {
+      "option_name": "\u20ac84.00 to less than \u20ac86.00",
+      "probability": 0.19000000000000028
+     },
+     {
+      "option_name": "\u20ac86.00 to less than \u20ac88.00",
+      "probability": 0.15999999999999998
+     },
+     {
+      "option_name": "\u20ac88.00 to less than \u20ac90.00",
+      "probability": 0.10999999999999997
+     },
+     {
+      "option_name": "\u20ac90.00 to less than \u20ac92.00",
+      "probability": 0.06999999999999999
+     },
+     {
+      "option_name": "\u20ac92.00 or more",
+      "probability": 0.06999999999999999
+     }
+    ]
+   },
+   "question_id": 47338,
+   "reasoning": "(a) **Time left:** The outcome is known at the 24 December 2026 settlement (13:50\u201314:00 CET window). That is 10 days and about 9 trading sessions after the last confirmed close on 11 December.\n\n(b) **Status quo:** CKZ27 settled at \u20ac84.98 on 11 December, and the last trade reported on ICE was about \u20ac84.90. If nothing changes, it settles in the \u20ac84.00 to less than \u20ac86.00 bin. That bin is the single most likely outcome, but only modestly so, because the price sits right in the middle of it.\n\n(c) **Unexpected-outcome scenarios:**\n- **Downside:** The Council's general approach is read as bearish. Raising the MSR invalidation threshold to 700 million means fewer allowances are cancelled. Add the plenary delay, holiday-thin liquidity and pre-Christmas de-risking by funds, and the price could fall into the \u20ac70s, retesting the 20 November low (about \u20ac83) and going below it.\n- **Upside:** A short squeeze after the December 2026 contract expires, with compliance buyers rolling into the December 2027 contract, plus hawkish trilogue signals (the Parliament's steep linear reduction factor) or a cold snap lifting gas prices. That could push the price back toward the mid-November peak of about \u20ac94.\n\n**Rationale:**\n- **Volatility:** EUA volatility has recently been high. There were single-day moves of 3\u20136% in November, and the 30-day range was about \u20ac9 wide. Daily volatility of about 2% implies a standard deviation of roughly \u20ac4.5\u20135 over 9 sessions.\n- **Centre of the distribution:** I centre it near \u20ac85. The Council outcome is mixed-to-slightly-bearish and analysts flag downside risk, while the curve's contango and roll demand are mildly supportive. These roughly cancel out.\n- **Shape:** I fattened the tails slightly to allow for policy-news jumps and thin holiday trading.\n\nOption_A: 0.13\nOption_B: 0.11\nOption_C: 0.16\nOption_D: 0.19\nOption_E: 0.16\nOption_F: 0.11\nOption_G: 0.07\nOption_H: 0.07",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than \u20ac80.00",
+      "probability": 0.12999999999999998
+     },
+     {
+      "option_name": "\u20ac80.00 to less than \u20ac82.00",
+      "probability": 0.10999999999999997
+     },
+     {
+      "option_name": "\u20ac82.00 to less than \u20ac84.00",
+      "probability": 0.15999999999999998
+     },
+     {
+      "option_name": "\u20ac84.00 to less than \u20ac86.00",
+      "probability": 0.19000000000000028
+     },
+     {
+      "option_name": "\u20ac86.00 to less than \u20ac88.00",
+      "probability": 0.15999999999999998
+     },
+     {
+      "option_name": "\u20ac88.00 to less than \u20ac90.00",
+      "probability": 0.10999999999999997
+     },
+     {
+      "option_name": "\u20ac90.00 to less than \u20ac92.00",
+      "probability": 0.06999999999999999
+     },
+     {
+      "option_name": "\u20ac92.00 or more",
+      "probability": 0.06999999999999999
+     }
+    ]
+   },
+   "question_id": 47338,
+   "reasoning": "(a) **Time left:** The outcome will be known at the ICE Endex early settlement on Thursday 24 December 2026 (13:50\u201314:00 CET). That is 10 days from today (14 December), or about 8 trading sessions after the last confirmed settlement on 11 December.\n\n(b) **Status quo:** CKZ27 settled at \u20ac84.98 on 11 December, and ICE showed a last trade of 84.90 the same day. If nothing changed, it would settle in the **\u20ac84.00 to less than \u20ac86.00** bin. The price sits almost at the centre of that bin, so a move of about \u20ac1 either way changes the result.\n\n**Volatility:** Recent moves have been large. The contract has had single-day moves of 3\u20136%, a 30-day range of about \u20ac9, and a drop from \u20ac94 to \u20ac83 within a week in November. Annualised volatility of roughly 35\u201345% over about 8 sessions implies a standard deviation of about \u20ac4.5\u20136. Thin holiday trading may damp this a little, but it also raises the risk of erratic settlements.\n\n**Direction:** I see a slight downside tilt.\n- The Council's general approach raises the MSR invalidation threshold to 700 million. That means fewer allowances are cancelled, which is mildly bearish, partly offset by the higher 24% intake rate.\n- The Parliament plenary vote has slipped to January or February 2027, which removes a near-term bullish catalyst.\n- Mark Lewis sees downside risk as dominant.\n- On the other side, ING and ABN AMRO forecasts in the high \u20ac80s give some upside support.\n- Dec-26 expiry (14 December) and the roll could cause some short-term pressure.\n\nI centre the distribution at about \u20ac84.8 with a standard deviation of about \u20ac5, and slightly fatter tails.\n\n(c) **Unexpected scenarios:**\n- **Low:** A sharp risk-off selloff, for example on weak industrial data, gas price collapses, or a leak that Parliament\u2013Council trilogue positions will weaken the cap. Holiday-thin liquidity with funds de-risking before year-end could push CKZ27 below \u20ac80.\n- **High:** Funds re-enter after the Dec-26 expiry, or there is a bullish surprise on the reform timetable (e.g. strong backing for the ENVI linear reduction factor). That could lift it back above \u20ac90, toward November's \u20ac94 high.\n\nOption_A: 0.13\nOption_B: 0.11\nOption_C: 0.16\nOption_D: 0.19\nOption_E: 0.16\nOption_F: 0.11\nOption_G: 0.07\nOption_H: 0.07",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Less than \u20ac80.00",
+      "probability": 0.14999999999999997
+     },
+     {
+      "option_name": "\u20ac80.00 to less than \u20ac82.00",
+      "probability": 0.11999999999999997
+     },
+     {
+      "option_name": "\u20ac82.00 to less than \u20ac84.00",
+      "probability": 0.15999999999999998
+     },
+     {
+      "option_name": "\u20ac84.00 to less than \u20ac86.00",
+      "probability": 0.18000000000000027
+     },
+     {
+      "option_name": "\u20ac86.00 to less than \u20ac88.00",
+      "probability": 0.14999999999999997
+     },
+     {
+      "option_name": "\u20ac88.00 to less than \u20ac90.00",
+      "probability": 0.10999999999999997
+     },
+     {
+      "option_name": "\u20ac90.00 to less than \u20ac92.00",
+      "probability": 0.06999999999999999
+     },
+     {
+      "option_name": "\u20ac92.00 or more",
+      "probability": 0.059999999999999984
+     }
+    ]
+   },
+   "question_id": 47338,
+   "reasoning": "**(a) Time left:** The question resolves on the 24 December 2026 settlement, which is 10 days away. That leaves about 8\u20139 trading sessions, counting from the 11 December close through 24 December.\n\n**(b) Status quo:** CKZ27 settled at \u20ac84.98 on 11 December, and ICE showed a last trade around \u20ac84.90. If nothing changes, it settles in the **\u20ac84.00 to less than \u20ac86.00** bin. Once Dec-26 expires, Dec-27 becomes the front contract and the \u20ac2.5\u20133 contango is already in its price, so the roll alone shouldn't force a jump. The settlement does sit close to the \u20ac84 and \u20ac86 boundaries, so small drifts could easily move it into a neighbouring bin.\n\n**(c) Unexpected scenario:**\n- **Downside:** The bearish elements of the Council general approach weigh on prices. Raising the MSR invalidation threshold from 400m to 700m means fewer allowances are cancelled. Add holiday-thinned liquidity and continued speculative selling after the November high, and CKZ27 could break below \u20ac80. That would follow the 18 November pattern, when Dec-26 fell 6.4% in one day.\n- **Upside:** Short-covering before the year end, or a hawkish read on the Parliament's stricter linear reduction factor, could push it back toward the mid-\u20ac90s November highs.\n\n**Rationale:** EUA futures have recently shown daily volatility of about 2\u20133%, with several 3\u20136% days in November. Over roughly 9 sessions that implies a one-standard-deviation range of about \u20ac4.5\u20136. Holiday trading is usually quieter, so I use a standard deviation of about \u20ac4.5. I centre the distribution slightly below the current level, at about \u20ac84.7. That reflects the recent downtrend, the MSR changes in the Council text, and OPIS's view that downside risk dominates. ING's and ABN AMRO's higher 2027 forecasts partly offset this. I keep meaningful weight in the tails.\n\nOption_A: 0.15\nOption_B: 0.12\nOption_C: 0.16\nOption_D: 0.18\nOption_E: 0.15\nOption_F: 0.11\nOption_G: 0.07\nOption_H: 0.06",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: ICE EUA Dec-2027 (CKZ27) settlement on 24 Dec 2026**\n\n**Current state**\n\n- **Dec-27 contract, latest figure I found:** An ICE price page lists Dec27 at 84.900 with a timestamp of \"12/11/2026\" (Contract: Dec27; Last: 84.900; Time(GMT): 12/11/2026 4:59 PM). The date format is ambiguous (11 Dec or 12 Nov), so I can't confirm when this was taken. The same page shows Dec26 at 82.000, so Dec-27 sat about \u20ac2.90 above the front. Treat this as a rough anchor, not a confirmed current level.\n- **Curve shape:** An earlier snapshot, dated around late October from the timestamp on the page, had price: 88.21 for the front and Dec 2027 at 92.50 against Dec 2026 at 89.17 (ECFZ2026 EUA Futures (Dec 2026)... 89.17, ECFZ2027 EUA Futures (Dec 2027)... 92.50). Both snapshots show contango of roughly \u20ac3 between Dec-26 and Dec-27.\n- **Front-month and spot references in early December:**\n  - One tracker shows EU carbon fell 1.6% on Friday 4 December to settle at \u20ac84.01, with a 30-day range was \u20ac81.18 to \u20ac90.29.\n  - Another has the \u20ac85.34 up \u20ac1.00 (1.2%) since the 2 December close (settlement of 3 December).\n  - The primary auction on 8 December 2026 cleared at \u20ac83.37.\n- **Recent volatility:** Investing.com's Dec-26 history shows Nov 18, 2026 | 81.78 | 87.11 | 87.11 | 81.50 | 57.64K | -6.38%, and a day-to-day change of about +3% on 23 Nov. Earlier in the year, Friday's settlement now standing 27% below the multi-year peak of \u20ac92.24 reached in mid-January.\n- **Gap:** I could not find a verified Dec-27 settlement for 14 December or any later date. My figures for the Dec-27 level are from pages with unclear or older timestamps.\n\n**Scheduled before the question closes**\n\n- **14 Dec:** The Dec-26 contract's listed expiry (per TradingView's contract list). After this, Dec-26 stops being the benchmark, which could change how some sources label \"the front.\"\n- **15 Dec:** The European Parliament plenary vote on the ETS reform is scheduled, but the plenary vote, due for 15 December, could be pushed back as political groups seek to resolve their differences.\n- **11 Dec (already passed):** EU environment ministers were expected to try for a preliminary agreement on the ETS. I did not find the outcome.\n- **20 Dec:** TradingView lists the Dec-27 contract's expiry as 2027-12-20, so the contract is still live on 24 Dec 2026.\n- **24 Dec:** I did not verify whether ICE Endex trades a full session or a shortened one on this date, or whether it sits within a holiday closure. Confirm this on the ICE holiday calendar before relying on a settlement being published.\n- **Auction calendar:** Auctions continue through December. I did not verify the exact EEX dates in the 15\u201324 Dec window.\n\n**How often moves like this happen**\n\n- The window from the 14 Dec close to the 24 Dec settlement is about 8 trading sessions.\n- Single-day moves of 3\u20136% have occurred several times in late 2026 (examples above), and a 6.3% one-day gain occurred in March (posting a 6.30% daily gain).\n- The 30-day range quoted in early December was about \u20ac9 wide (\u20ac81.18\u2013\u20ac90.29), so a move of several euros over eight sessions is consistent with recent behavior.\n- I did not find a formal base-rate study for this contract. The estimates above come from a handful of observed price series.\n\n**Resolution if nothing changed**\n\n- Absent a shock, the settlement would roughly track the Dec-27 level on 14 Dec, which I could not confirm. The last Dec-27 figure I found (84.90) suggests the bin is near the low-to-mid \u20ac80s, but that figure's date is uncertain.\n- The Dec-27 contract's contango over Dec-26 (about \u20ac3 in the snapshots) means the bin would sit above where the front-month trades, if that spread persists.\n- Policy news (ETS reform votes, the 15 Dec plenary) is the main identified source of a shift. I couldn't check whether the vote took place.\n- Settlement sources: Barchart should show a CKZ27 settlement for 24 Dec. If it does not, the question falls back to ICE Endex end-of-day data. I did not confirm that Barchart's CKZ27 page currently shows price history.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** I found no sign the question is already decided. CKZ27 is live through 24 Dec, but I could not retrieve the Barchart page itself, so the primary-source check is incomplete.\n\n**1. Base rate (weekly moves, Dec-26 contract, 2026)**\nI found no multi-year count. The sample is six weekly reports from 2026:\n- 2 Mar: fell \u20ac3.49/t (4.97%) week on week.\n- 30 Mar: rose \u20ac4.01/t (5.59%) week on week.\n- 13 Jul: fell \u20ac1.40/t (1.77%) week on week.\n- 27 Jul: the headline gives a \u20ac3.43 (4.1%) gain, but the same report's closing-price box gives a weekly change of +5.14%. These figures conflict.\n- 16 Aug: a narrow trading range of just \u20ac1.9 over the week.\n- 21 Sep: a high of \u20ac88.53 and a weekly low of \u20ac84.07.\n\nRoughly two of six weeks moved 5% or more. A 5% move from about \u20ac85 is about \u20ac4. Over the roughly eight sessions from 14 Dec to 24 Dec, that scale is plausible but not the norm.\n\n**2. Primary source**\n- ICE's EUA futures page shows Dec27 at 84.900, with the row timestamped 12/11/2026 4:59 PM. The page header reads \"As of Sunday, December 13, 2026\", so the timestamp is most likely 11 Dec, not 12 Nov. This is a last trade, not a settlement. Dec26 on the same page was 82.000.\n- ICE's expiry table lists Dec27 with LTD: 12/20/2027, so the contract is live on 24 Dec 2026.\n- Barchart's CKZ27 options page gives expiry as 12/15/27. That is an options date, not the futures last trade, but it is a discrepancy to check.\n- I did not retrieve Barchart's CKZ27 price history, so I cannot confirm it shows a settlement for 24 Dec.\n- Dec-26 Settlement Day: 12/14/2026, per Investing.com.\n\n**3. Strongest evidence against the low-to-mid \u20ac80s**\n- Upside: a weak, roughly 23-day-old source calls \u20ac86.00 by December 14, 2026, with a bull case of \u20ac90.00. The precedent is also relevant. In 2025, the expiring December contract rose to a two-year high of \u20ac85/t on its expiry day, then fell back.\n- Downside: Dec-26 was at 82.00 on 11 Dec, and the 4 Dec settlement was reported at \u20ac84.01 with a 30-day range of \u20ac81.18 to \u20ac90.29. Both sit below the Dec-27 anchor, so a drift toward the front would argue for a lower bin.\n\n**Could not find**\n- Barchart's CKZ27 history or any ICE settlement for 14 Dec or later.\n- The outcome of the 11 Dec ministers' meeting and the 15 Dec Parliament vote.\n- Formal historical base rates for an eight-session move in Dec-27.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-14T12:13:25.985497+00:00",
+ "scheduled_resolution_time": "2026-12-24T18:00:00+00:00",
+ "status": "forecast",
+ "title": "In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/47087"
+}

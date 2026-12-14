@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-14T12:12:35.307646+00:00",
+ "close_time": "2026-12-14T15:02:15+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.359611,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001069,
+   "in": 3188,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.017442,
+   "in": 2631,
+   "out": 1218,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.042776,
+   "in": 6848,
+   "out": 2908,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003323,
+   "in": 26372,
+   "out": 1367,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038029,
+   "in": 57055,
+   "out": 4647,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037089,
+   "in": 50367,
+   "out": 4104,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.21874,
+   "in": 17120,
+   "out": 7513,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001143,
+   "in": 2029,
+   "out": 1880,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T15:02:15+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T12:14:58.231516+00:00",
+ "num_forecasters": 165,
+ "open_time": "2026-12-14T12:02:15+00:00",
+ "post_id": 47086,
+ "prediction": 0.39694343128154014,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47337,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.32,
+   "question_id": 47337,
+   "reasoning": "(a) The outcome is known on December 24, 2026, about 10 days from now. The December 16 figure, published December 17, will arrive before then.\n\n(b) The status quo is NO. The December 9 level of 2,520,916M is about 14.1B below the threshold. Holding the recent pace of roughly 2\u20136B per week, or applying the seasonal bump from 2024 or 2025, lands around 2,528\u20132,533B.\n\n(c) A NO scenario: the pre-Christmas rise is concentrated in the last few days before the holiday. December 23 is two days before Christmas, so less of that rise is captured than in 2025. The weekly gains look like last year's, about +2\u20133B and then +8\u201310B, for a total of 10\u201313B and a level near 2,531\u20132,534B. The slowdown in recent weekly gains (+14.6B, +6.5B, +2.0B) also points this way.\n\n(d) A YES scenario: the faster 2026 underlying trend continues, with year-over-year growth of 3.8% against about 3% elsewhere. It adds to a normal seasonal bump of roughly 10B, and the two-week rise reaches at least 14.1B. That is slightly more than the 12.9B in 2025, so it takes an above-normal week or two.\n\nThe comparisons are close but lean NO. The required rise is above last year's, and the calendar timing is slightly worse. The faster trend and weekly noise of several billion keep YES plausible.\n\nProbability: 32%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.33,
+   "question_id": 47337,
+   "reasoning": "**(a) Time left:** The Dec 24, 2026 release is about 10 days away. The Dec 16 figure, published Dec 17, will be known before then.\n\n**(b) Status quo outcome:** The last reliable Wednesday level is $2,520,916M (Dec 9). If currency simply followed a typical seasonal path, it would reach roughly $2,531\u20132,534B by Dec 23. That is slightly below the $2,535,000M threshold, so the status quo leans NO.\n\nThe research assistant's figures conflict with the question background. It gives the Dec 2 Wednesday level as 2,515,845, where the background has 2,518,890. I rely on the background figures, since they are internally consistent. The assistant's data does not change the picture much.\n\n**(c) NO scenario:** Seasonal demand is more muted than last year, and the Dec 23 snapshot is two days before Christmas, which captures less of the peak. The Dec 2 to Dec 9 gain was only about $2B, which suggests the fast November rise is slowing. A two-week gain of about $10\u201312B would leave the level around $2,531\u20132,533B, below the threshold.\n\n**(d) YES scenario:** The faster 2026 trend resumes, and holiday cash demand is strong. The two-week gain then reaches at least $14.1B, which is slightly above 2025's $12.9B rise and well above 2024's $8.1B. A big week on Dec 16, which I can't see yet, would put the threshold within easy reach.\n\n**Estimate:** My central estimate is about $2,532.5B, with a standard deviation of roughly $4B. That gives around a one-in-three chance of exceeding $2,535B.\n\nProbability: 33%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.42,
+   "question_id": 47337,
+   "reasoning": "**(a) Time left:** The outcome will be known on December 24, 2026, about 10 days from now. The December 16 figure comes out on December 17 and will sharpen the picture considerably.\n\n**(b) Status quo:** At the latest Wednesday level, $2,520,916M on December 9, the question resolves NO. The value needs to rise $14,084M in two weeks.\n\n**(c) NO scenario:** Early December flattens out. The +$2.0B week to December 9 suggests the fast November rise was partly front-loaded around Thanksgiving. The two-week gain then looks like 2024's (+$8B) or a little more. The December 23 snapshot, two days before Christmas, also misses part of the holiday peak. The level ends around $2,530\u20132,534B.\n\n**(d) YES scenario:** The faster 2026 underlying trend (about +$6B a week from November 11 to December 9, versus near zero in 2025) sits on top of the usual pre-Christmas surge. That surge was +$10.5B in the final week of 2025. Together they give something like +$3\u20135B in the week to December 16, then +$10\u201312B in the week to December 23, for a total above $14B.\n\n**Rationale:**\n- **Last year's analog:** The two-week rise to December 24, 2025 was +$12.9B. That is just short of the $14.1B needed, and it included one more pre-Christmas day than the 2026 window will.\n- **Trend:** The stronger 2026 underlying trend pushes the expected gain upward. However, the most recent week (+$2.0B) is weak, so that trend may already be fading.\n- **Data conflict:** My research assistant reported different Wednesday figures for December 2. They listed $2,515,845M as the Wednesday level and $2,518,890M as the weekly average. If the background figures are actually averages, the true starting point is unclear. This adds uncertainty in both directions.\n- **Estimate:** I expect a two-week gain of about $13B \u00b1 $4\u20135B. That puts the threshold slightly above the median.\n\nProbability: 42%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.44,
+   "question_id": 47337,
+   "reasoning": "(a) **Time left:** The Dec 23 figure is published Thursday, Dec 24, 2026, about 10 days from now. The Dec 16 figure arrives Dec 17 and will narrow the range.\n\n(b) **Status quo:** The latest Wednesday level is $2,520,916M (Dec 9). That is $14.1B below the threshold, so if nothing changed the question resolves NO. However, a seasonal rise before Christmas is near-certain. The real question is whether that rise reaches about $14B in two weeks.\n\n(c) **NO scenario:** The slowdown seen in the Dec 9 week (+$2.0B) continues into Dec 16, adding only about $2\u20134B. Then the Dec 23 snapshot, two days before Christmas, catches a smaller pre-holiday bump of about $8\u20139B. The level lands near $2,531\u20132,533B.\n\n(d) **YES scenario:** The faster 2026 underlying trend continues. That trend added about $25B from Nov 11 to Dec 9, compared with about $2B over the same window in 2025. Dec 16 adds about $4\u20135B, and the pre-Christmas week adds about $10B or more, pushing the level past $2,535B.\n\n**Rationale:**\n- **Last two years:** The comparable two-week rises were +$12.9B (2025, ending Dec 24) and +$8.1B (2024, ending Dec 25). Both fall short of the +$14.1B needed.\n- **Calendar effect:** The 2026 snapshot falls earlier relative to Christmas, so it likely captures slightly less of the holiday surge.\n- **Underlying trend:** 2026's trend is much stronger than 2025's. If that momentum adds about $3\u20135B over two weeks on top of a 2025-like seasonal gain, the total lands right around the threshold.\n- **Recent slowdown:** The most recent week's +$2B suggests the momentum may be fading.\n- **Data discrepancy:** The research assistant's numbers disagree with the background on whether the Dec 2 figure of $2,518,890M is a Wednesday level or a weekly average. I treat the question background as authoritative, but this adds some uncertainty.\n\nOn balance, the central estimate is about $2,532\u20132,536B, which is close to a coin flip, tilted slightly toward NO because of the status quo and the earlier calendar date.\n\nProbability: 44%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.44,
+   "question_id": 47337,
+   "reasoning": "**(a) Time until the outcome is known:** About 10 days. The December 24, 2026 H.4.1 release reports the December 23 Wednesday level. The December 16 figure comes out on December 17.\n\n**(b) Status quo:** The level is $2,520,916M as of December 9, about $14.1B below the threshold. If nothing changes, the answer is NO. Reaching the threshold takes roughly +$7B per week for two weeks.\n\n**(c) NO scenario:** Growth stays slow, like the +$2.0B in the latest week, and the December 16 week adds only $2\u20134B. The final week before Christmas adds about $8\u201310B. Because December 23 falls two days before Christmas, it catches less of the holiday peak than December 24, 2025 did. The level ends around $2,531\u20132,534B.\n\n**(d) YES scenario:** The faster 2026 trend continues. The level has risen about $25B since November 11, compared with about $2B over the same weeks in 2025. Stacked on the normal pre-Christmas surge, that gives two-week gains of $15B or more, lifting the level above $2,535B.\n\n**Rationale:**\n- **Last year's benchmark:** The two-week rise in 2025 was $12.9B, just short of the $14.1B needed.\n- **Arguments for YES:** The underlying trend in 2026 is much stronger, about 3.8% year over year versus a flatter late 2025. That adds perhaps $1\u20133B on top of a similar seasonal rise.\n- **Arguments for NO:**\n  - The 2026 snapshot falls a day earlier relative to Christmas.\n  - Last week's gain slowed to +$2.0B.\n  - 2024's two-week rise was only $8.1B.\n- **Data conflict:** My research assistant reports $2,518,890M as a week-average figure, with a lower Wednesday level of $2,515,845M on December 2. If that is right, the true starting point is lower and the gap larger. I give the question's background more weight, but this conflict adds some downside risk.\n- **Net view:** The threshold looks close to the median outcome, with a slight lean toward NO.\n\nProbability: 44%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.32,
+   "question_id": 47337,
+   "reasoning": "(a) The outcome is known on December 24, 2026, about 10 days from today (December 14). The December 16 figure comes out on December 17.\n\n(b) The status quo points to NO. The latest Wednesday level I can trust is December 2 at about 2,515,845M. The 2,518,890M and 2,520,916M figures in the question background look like weekly averages, not Wednesday levels. Reaching 2,535,000M needs roughly +19,000M over three weeks, about 6,400M a week, which is slightly above the recent pace of about 6,000M a week.\n\n(c) NO scenario: the seasonal bump is a typical +8,000M to +10,000M, as in 2024 and 2025, and the December 23 date captures slightly less of the Christmas peak. Currency lands around 2,525,000M to 2,532,000M, below the threshold. The faster autumn trend has already pulled some of the seasonal demand forward, so a late-year flattening is plausible.\n\n(d) YES scenario: the autumn momentum continues at 6,000M or more a week and the Christmas demand adds the usual +10,000M or more. The year-over-year rate rises to about 4%, as last year's December 24 level of 2,438,550M times 1.04 is about 2,536,000M. Week-to-week noise of \u00b15,000M could also push the level over.\n\nMy own arithmetic puts the central estimate near 2,528,000M to 2,531,000M, with weekly noise of several billion. The threshold is therefore somewhat above the median, so I put the chance of YES a bit under one in three.\n\nProbability: 32%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.37,
+   "question_id": 47337,
+   "reasoning": "(a) **Time left:** The deciding figure, the Wednesday level for December 23, 2026, will be published on Thursday, December 24, 2026. That is about 10 days from today (Dec 14). The December 16 figure comes out on Dec 17.\n\n(b) **Status quo:** The latest Wednesday level is $2,520,916M (Dec 9). That is $14.1B below the threshold. If nothing changed, the answer is NO.\n\n(c) **NO scenario:** Growth keeps slowing, as it did from Dec 2 to Dec 9 (+$2.0B). December 16 comes in around +$2\u20133B. The pre-Christmas surge into Dec 23 is about +$8\u201310B, slightly less than 2025's +$10.5B because the snapshot is two days before Christmas. That leaves the level around $2,531\u20132,534B.\n\n(d) **YES scenario:** The faster 2026 trend (+3.8% year over year, versus about 3% a year ago) carries through. December 16 adds about $4B, and the Dec 23 week adds $11B or more as holiday cash demand builds. The level ends at $2,535\u20132,538B.\n\n**Rationale**\n\n- **Last year's comparison:** In 2025 the two-week rise from Dec 10 to Dec 24 was $12.9B. About $2.8B of that was underlying trend and about $10B was seasonal.\n- **Adjusting for 2026:**\n  - The underlying trend over two weeks is higher, about $3.7B.\n  - The seasonal bump captured by a Dec 23 snapshot is likely somewhat smaller, perhaps 85\u201395% of last year's.\n  - Together that gives an expected rise of roughly $12\u201313.5B and a central estimate of about $2,533\u20132,534B. That is just under the threshold.\n- **Noise:** Weekly moves vary by several billion. My standard deviation is about $4B.\n- **Data discrepancy:** My research assistant suggests the background's \"Wednesday\" figures may actually be weekly averages. If so, the true Wednesday level for Dec 2 was $2,515.8B, which would make the required rise larger. This adds uncertainty and leans slightly toward NO.\n- **Conclusion:** Overall the outcome is close to a coin flip, tilted toward NO.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.44,
+   "question_id": 47337,
+   "reasoning": "**(a) Time left:** The answer comes with the H.4.1 release on Thursday, December 24, 2026, about 10 days from now. The December 16 figure, published December 17, will give a strong interim signal.\n\n**(b) Status quo:** The level as of December 9 is $2,520,916M, which is $14.1B below the threshold. If nothing changed, the answer is No. Reaching Yes requires a seasonal rise of a size seen only in the stronger recent Decembers.\n\n**(c) No scenario:** The two-week gain stays below $14B. This could happen because:\n- The pre-Christmas surge is weaker than in 2025.\n- The Wednesday, December 23 snapshot catches less of the holiday peak than 2025's December 24 snapshot did.\n- Underlying growth keeps slowing. The last week added only about +$2.0B, down from +$6.5B and +$14.6B around Thanksgiving.\n\nAs a cross-check, applying the current year-over-year growth of 3.8% to 2025's December 24 level ($2,438,550M) gives about $2,531B. Adjusting for the one-day-earlier snapshot pushes that slightly lower, still under the threshold.\n\n**(d) Yes scenario:** The stronger 2026 trend continues at about $3\u20135B per week and stacks on the usual pre-Christmas holiday demand of about $8\u201310B. Specifically:\n- December 9 to 16 adds about +$5B.\n- December 16 to 23 adds about +$10B.\n\nTogether that is about +$15B, clearing the threshold.\n\n**Rationale:**\n- **The 2025 pattern:** From December 10 to 24, 2025, the level rose $12.9B against an almost flat underlying trend. Only about $1B per week of that was trend, so roughly $11B was seasonal.\n- **2026 trend:** Growth in 2026 is clearly faster, about $6B per week from November to early December. However, part of that came from Thanksgiving, and the latest week slowed to $2B.\n- **Combined estimate:** Seasonal demand of about $9\u201311B (adjusted down for the December 23 date) plus trend of about $2\u20135B over two weeks gives a central estimate near +$13\u201315B. That is essentially at the threshold.\n- **Year-over-year check:** The year-over-year projection points slightly below the threshold.\n\nGiven the status-quo lean and the calendar penalty, I put this slightly below even odds.\n\n**Data caveat:** The research assistant's figures for December 2 conflict with the question background. I rely on the question's own data.\n\nProbability: 44%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: H.4.1 currency in circulation, Wednesday level, week ended Dec 23, 2026 (threshold: 2,535,000 million)**\n\n**Current state**\n- The latest H.4.1 I could find is the December 3, 2026 release. It shows the Wednesday, December 2 level at 2,515,845 million, with the week-average figure at 2,518,890. The question uses the Wednesday column, so the 2,518,890 average does not count.\n- The prior release (November 25) showed the Wednesday November 25 level at 2,503,651 million, a weekly change of +6,795 million.\n- The threshold needs a rise of about 19,200 million over three weeks (December 9, 16, and 23) from the December 2 level. That is roughly +6,400 million per week on average.\n- I could not find the December 10 or December 17, 2026 releases, so I have no figures for those weeks.\n- Year-over-year growth is the main anchor. One source reports the currency series at 2.475T, up from 2.401T one year ago, a 3.06% change from one year ago. That source does not say which Wednesday or average it uses, so treat it as approximate.\n\n**Last year's December path (comparison)**\n- Two sources show slightly different series for December 2025. One lists December 3, 2025 at 2.429T, December 17 at 2.428T, and December 24 at 2.439T. The other lists December 3, 2025 at 2.428T, December 17 at 2.426T, and December 24 at 2.433T.\n- The series definitions are not confirmed as Wednesday levels, so the comparison is approximate. On either version, the early-December-to-December-24 rise was roughly +5 to +10 billion.\n- For comparison, reaching the threshold this year requires about +19 billion over the same window. That is roughly double last year's seasonal increase.\n\n**Scheduled before close**\n- The December 10 and December 17, 2026 H.4.1 releases should have occurred before today, but I could not retrieve them.\n- The December 24, 2026 release falls on a Thursday, which fits the usual Thursday schedule. I did not confirm any holiday-related change to that date.\n\n**Base rates and volatility**\n- Week-to-week moves are noisy. The November 25 to December 2 change was about +12 billion in one week. Early 2026 data show a post-holiday decline, with the Wednesday level falling from 2,441,944 on January 7, 2026 to about 2.43 trillion by late January, and then rising again in February and March.\n- I did not find a multi-year record of the specific late-December Wednesday level, so the seasonal pattern rests on the one year of data above.\n\n**If nothing changed**\n- Applying the current year-over-year rate (about 3 to 3.6%) to last year's December 24 level (about 2.433 to 2.439 trillion) implies a Wednesday level around 2.51 to 2.53 trillion. That sits just below the 2.535 trillion threshold.\n- This is arithmetic, not a forecast. The outcome is sensitive to a few billion dollars of weekly noise and to the seasonal bump, both of which I could not measure precisely.\n\n**Gaps**\n- No data for the December 10 and 17, 2026 releases.\n- No confirmed definition of the two December 2025 series.\n- No multi-year seasonal record for late December.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- I found no multi-year count of late-December Wednesday levels, so the base rate rests on one year. The Fed's research says December remains the clear peak, though its relative magnitude has declined precipitously.\n- Monthly December averages from H.6 (not Wednesday levels) are 2,335.3 billion for December 2023, 2,363.1 for December 2024, and 2,432.0 for December 2025. That is about +1.2% and then +2.9% year over year, by my arithmetic.\n- 2026 pace: the Wednesday level was 2,485,878 on October 28 and 2,515,845 on December 2. That is roughly +30,000 over five weeks, or about 6,000 a week. The threshold needs +19,155 over three weeks, about 6,400 a week, so it sits slightly above the recent pace.\n\n**Primary source status**\n- The H.4.1 release page shows Last Update: December 10, 2026, so the December 10 release exists. FRED shows Wednesday December 9 data updated that day, for example reserve balances at 2,992,295 million.\n- I could not retrieve the December 9, 16 or 23 currency figures. The first rundown's December 3 figure is the latest I have, and cached copies disagree on what is current (one shows the November 25 release).\n\n**Strongest evidence against YES**\n- The first rundown's December 2025 path (+5 to +10 billion from early December to December 24) is unverified, but if it holds, it implies a level near the threshold's lower edge, not above it.\n- Year-over-year growth is not settled. YCharts reports 2.87% from one year ago on a monthly basis, while the first rundown cited 3.06%. A 2.9% rate applied to last year's late-December level points to roughly 2.50\u20132.51 trillion, below the threshold.\n- Weekly noise is large. The December 2 week alone added +12,194 million, so a single-week swing of this size could decide the outcome.\n\n**Already decided?**\n- Nothing I found shows the question is decided. The December 9, 16 and 23 values are unknown to me. The first check should be the December 10 release's currency line, which is already public.\n\n**Could not find**\n- The December 10, 16 and 23 currency values.\n- A confirmed Wednesday-level series for December 2025.\n- Any multi-year record of late-December Wednesday levels.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-14T12:14:13.625793+00:00",
+ "scheduled_resolution_time": "2026-12-24T22:00:00+00:00",
+ "status": "forecast",
+ "title": "Will currency in circulation exceed $2,535 billion in the H.4.1 released December 24, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47086"
+}
