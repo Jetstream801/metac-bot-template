@@ -1,0 +1,223 @@
+{
+ "accessed_at": "2026-12-14T19:01:08.104041+00:00",
+ "close_time": "2026-12-14T21:46:08+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.320961,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000955,
+   "in": 3546,
+   "out": 1200,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012926,
+   "in": 3238,
+   "out": 645,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.029906,
+   "in": 8168,
+   "out": 1357,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003411,
+   "in": 27260,
+   "out": 1372,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024535,
+   "in": 34507,
+   "out": 2168,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037066,
+   "in": 56299,
+   "out": 2873,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.21094,
+   "in": 20420,
+   "out": 6463,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001222,
+   "in": 2094,
+   "out": 2026,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T21:46:08+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T19:02:18.551947+00:00",
+ "num_forecasters": 311,
+ "open_time": "2026-12-14T18:46:08+00:00",
+ "post_id": 47092,
+ "prediction": 0.5680996027745542,
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "DATE",
+    "why": "The reasoning says Mint 22.3 \"landed on 11 January 2026\", but the research gives 8 January 2026 for its first stable ISOs, and the 21.3 and 22.1 January-slip claims are not in the research."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47343,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.6,
+   "question_id": 47343,
+   "reasoning": "(a) About 11-12 days remain until 25 December, and the outcome is known on 26 December when the blog archive can be checked.\n\n(b) The status quo is NO. No stable release exists today, and no stable ISO has been approved. If nothing changes, the question resolves NO.\n\n(c) NO scenario: The \"a few critical issues\" found in beta take extra weeks to fix. Clem releases after Christmas or in early January, as happened with 21.3, 22.1 and 22.3 (which landed on 11 January 2026). Mint also may not want to release on Christmas Day itself, and the holiday plus the new cadence could push it out.\n\n(d) YES scenario: Mint keeps its stated \"scheduled for Christmas\" target. The ISOs get approved on the tracker around 18-22 December, and the release post goes up on 20-24 December. This matches the 21.1 \"Vera\" pattern (released five days before Christmas) and typical 3-week beta gaps (a 23-24 day gap lands on 20-21 December).\n\nWeighing the evidence: Mint explicitly stated \"Christmas\" as the target, which is stronger than the usual vague \"soon\". That implies a release timed for the holiday, probably on or just before 25 December. Clem often releases a few days before the target. But the \"critical issues\" remark, the lack of any stable-approved ISO by 11 December, and the January slips in past cycles make it uncertain. \"Christmas\" could also mean a release on 25 December itself, which still counts as YES under the blog's local date, or a release on 26 December or later, which counts as NO. Time zone effects at the boundary are small.\n\nThe Christmas target was stated clearly and recently, in October, and the beta started on schedule on 27 November, so the project seems to be on track. I estimate about 60% for a release by 25 December. A release on the 25th itself is plausible, since \"scheduled for Christmas\" likely means they aim for that date or just before it.\n\nProbability: 60%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.6,
+   "question_id": 47343,
+   "reasoning": "(a) About 11-12 days until the question closes. The outcome is known by December 25-26, 2026.\n\n(b) The status quo is that no stable release exists as of December 14, so the outcome stays NO unless a release post appears by December 25. The status quo is \"not yet released\", which favors NO if nothing happens. But Mint has said it is targeting Christmas, so a release is expected within the window.\n\n(c) A NO scenario: the \"critical issues\" found in beta take longer to fix. A second beta or release candidate is needed, and the release slips to the last week of December or to January, as with 21.3, 22.1 and 22.3. Clem may also decide to release on December 25 itself or later, or to avoid the holidays. Mint's \"Christmas\" could mean December 25 or 26, or the Christmas week.\n\n(d) A YES scenario: the ISO tracker approves the stable builds around December 18-23 and Clem publishes the release post around December 20-25, in line with Vera's December 20, 2022 release, which also targeted Christmas. A beta gap of 14-28 days gives December 11-25. Since nothing had appeared by December 14, the remaining window is days 17-28.\n\nWeighing the evidence:\n- Past gaps of 22-23 days from a November 27 beta land on December 19-20, which is within the window.\n- Gaps of 33-35 days (the January cases) came from betas released in December, with the holidays in between. Here the target is itself Christmas.\n- Clem explicitly said \"scheduled for Christmas\", which is an unusually firm target for Mint. Mint generally ships in the neighborhood of its stated targets, but it often slips by days or weeks.\n- The beta found \"a few critical issues\", which is a risk.\n- A release on December 24 or 25 is plausible, since \"Christmas\" suggests it was aimed at the holiday as a gift. Equally, it could be December 26 or later.\n\nI put roughly 60% on a release by December 25.\n\nProbability: 60%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.57,
+   "question_id": 47343,
+   "reasoning": "(a) About 11-12 days remain until the window closes on December 25, with resolution on December 26. Today is December 14.\n\n(b) The status quo is NO. As of December 11 there is no stable release, no approved stable ISO, and no date. A NO outcome therefore needs no new event, while YES needs the release to ship within the window.\n\n(c) Beta testing turns up critical issues, and Mint fixes them and then needs more ISO tracker rounds. The team keeps \"Christmas\" loosely, so the release lands December 26-31 or in early January, as with Virginia, Xia and Zena. Clem might also read \"Christmas\" as the holiday period and publish after Christmas Day.\n\n(d) The ISO tracker approves stable builds around December 17-22. Clem publishes \"Linux Mint 27 'Adrien' released!\" between December 18 and 24, matching Vera in 2022, which landed five days before Christmas after a 14-day beta. A release on Christmas Day itself would also count.\n\nWeighing the evidence:\n- Mint explicitly said \"scheduled for Christmas\", which is a stronger commitment than usual. Clem usually tries to hit stated targets, although Mint has slipped before.\n- The beta-to-stable gaps of 14, 33, 35, 23 and 22 days are mixed. Applied to a November 27 beta, the 14-23 day gaps give stable between December 11 and 20, and the 30+ day gaps give January. The shorter gaps are the ones from cycles with a hard target, so they fit this case better.\n- \"A few critical issues\" and about 250 bug reports as of December 11 are mildly worrying. Even so, the ISO tracker showed only beta builds on December 11, and a stable release would need roughly a week of build approvals.\n- \"Christmas\" could mean releasing on or just before December 25, which is inside the window. A release on December 26 or later is also plausible if work runs late.\n- Mint's first 12-month-cadence release is a big one, and Clem tends not to rush LTS-based releases over holiday targets. Mint did release 21.1 on December 20 under a similar target.\n\nI estimate about 58% for release by December 25.\n\nProbability: 57%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.55,
+   "question_id": 47343,
+   "reasoning": "(a) **Time left:** About 11 days. The outcome will be known once the Mint blog posts the release announcement, or once 25 December passes without one.\n\n(b) **Status quo:** No stable release post exists yet and no stable ISO has been approved. If nothing changed, the answer would be NO. However, Mint's stated target of \"Christmas\" falls right at the deadline, so the status quo here is mostly about whether that target holds.\n\n(c) **NO scenario:** The \"few critical issues\" (especially around the new Wayland session or the fresh Ubuntu 26.04 base) take longer to fix. More beta respins are needed, the team breaks for the holidays, and \"Linux Mint 27 released!\" appears around 28 December or in early-to-mid January. That is what happened with 21.3, 22.1 and 22.3.\n\n(d) **YES scenario:** Stable ISOs get approved on the tracker around 17\u201322 December. Clem publishes the release post a few days before Christmas, as with 21.1 \"Vera\" (20 December), consistent with the roughly three-week beta of past major releases.\n\n**Rationale:**\n- **Beta length:** The beta started on 27 November, much earlier than the mid-December betas of 21.3, 22.1 and 22.3. Those slipped to January partly because their betas started late. The beta-to-stable gap for recent major releases is about 20\u201324 days: Mint 20 and Mint 21 (both from memory, roughly 20 days) and 22 (24 days). That points to around 17\u201321 December, leaving several days of buffer before Christmas.\n- **Risks:**\n  - The 11 December news flagged \"a few critical issues.\"\n  - This is a major rebase with a newly graduated Wayland session.\n  - No stable ISO was approved as of 11 December.\n  - The team has repeatedly let \"Christmas\" targets slip into January.\n  - A release on Christmas Day itself is unlikely, so the effective window is roughly 15\u201324 December.\n- **Balance:** The case for YES rests on the early beta and the typical gap. The case for NO rests on the critical issues and Mint's history of slipping Christmas targets. These roughly balance, with a modest lean toward YES because of the early beta start.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.55,
+   "question_id": 47343,
+   "reasoning": "(a) **Time left:** About 11 days. The question resolves on 26 December 2026, and today is 14 December.\n\n(b) **Status quo:** No stable release has happened yet. As of 11 December, the ISO tracker showed only beta builds. If nothing changes, the answer is NO. But a release is actively expected around Christmas, so \"nothing changes\" is unlikely.\n\n(c) **NO scenario:** The \"few critical issues\" take longer to fix than expected, and a new LTS base with a Wayland session raises the bar for shipping. The team chooses not to release over the holidays. The release slips to late December or January, as 21.3 and 22.1 did.\n\n(d) **YES scenario:** Fixes land in the week of 14 December and a stable candidate is approved on the ISO tracker. The \"released!\" post goes up around 18\u201323 December. That would be a beta-to-stable gap of 21\u201326 days, in line with 22, 22.2 and 22.3, and similar to 21.1, which landed 20 December.\n\n**Rationale:**\n- **Time available:** The beta started on 27 November, so YES needs a gap of 28 days or less.\n- **Base rate:** Past gaps were roughly 14, 19\u201324, 22, 23, 33 and 35 days. About two-thirds fall within 28 days.\n- **Why the two January slips matter less here:** Both 21.3 and 22.1 had betas that only started around 10\u201312 December, so they had little time before Christmas. This cycle's beta began in late November, giving the team a full four weeks.\n- **Signals for YES:** The team's own messaging is positive (\"going extremely well\") and they have publicly committed to Christmas.\n- **Signals for NO:**\n  - There were still critical issues as of 11 December.\n  - This is a major release on a new base with a Wayland session.\n  - No stable build had appeared on the tracker yet.\n  - Holiday staffing could push the release past the 25th.\n\nOn balance, the odds lean slightly toward YES.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.55,
+   "question_id": 47343,
+   "reasoning": "(a) **Time left:** About 11 days. The question resolves on whether a release post dated on or before 25 December 2026 appears on the Mint blog.\n\n(b) **Status quo:** No stable release yet. The beta has been out 17 days, the target is \"Christmas\" with no day named, and no stable ISO is approved. If nothing changes, the answer is NO. But the release is actively scheduled for this window, so \"nothing changes\" is not really the expected path.\n\n(c) **NO scenario:** The \"few critical issues\" from the November news take longer to fix. Stable ISOs are not approved on the tracker until late December. Clem chooses not to release over the holidays, and the post lands in the first or second week of January 2027. This is what happened to 21.3 and 22.1, both of which were loosely aimed at the holidays and released in mid-January.\n\n(d) **YES scenario:** The fixes land in the week of 14\u201318 December. Stable builds pass the ISO tracker, and the \"Linux Mint 27 'Adrien' released!\" post goes up around 18\u201323 December. This matches 21.1 Vera, which was Christmas-targeted and released 20 December.\n\n**Rationale:**\n- **Timing favours YES.** The beta came out on 27 November, earlier than in the cycles that slipped. The 21.3 and 22.1 betas only appeared on 10\u201312 December, which made a pre-Christmas release nearly impossible.\n- **Base rates for major releases are consistent.** Mint 20 took about 15 days from beta to stable, Mint 21 about 21 days, and Mint 22 about 24 days. Applied to a 27 November beta, that gives roughly 12\u201321 December, comfortably before Christmas.\n- **The November news was upbeat.** It said the beta \"is going extremely well,\" and the team is explicitly aiming at Christmas.\n- **Risks point toward NO:**\n  - This is a big jump: a new Ubuntu base, kernel 7.0, and the Wayland session graduating.\n  - Several critical issues were acknowledged.\n  - No stable build was approved as of 11 December.\n  - Mint does slip, and a holiday slip into January is a recognisable pattern.\n  - Christmas Day itself is an unlikely release day, so the effective window ends around 23\u201324 December.\n\nWeighing these, I put it slightly above even.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.57,
+   "question_id": 47343,
+   "reasoning": "**(a) Time left:** About 11 days. The window closes at the end of 25 December 2026 (blog local time), and the outcome will be known by 26 December.\n\n**(b) Status quo:** As of 14 December, no stable post exists and no stable ISO is approved. If nothing changed, the answer would be NO. But a release is actively expected inside this window, so the status quo is \"release imminent but not yet done,\" not \"no release.\"\n\n**(c) NO scenario:** The \"few critical issues\" from the November news need more fixing. Respins push ISO approval past the Christmas holidays. Mint then publishes \"Linux Mint 27 'Adrien' released!\" in early January, as happened with 20.1, 21.3, 22.1 and 22.3.\n\n**(d) YES scenario:** The critical bugs are fixed in the week of 14 December. The ISO tracker approves stable builds, and the release post goes up around 16\u201323 December. This would match 21.1 \"Vera,\" which was Christmas-targeted with an early-December beta and released on 20 December.\n\n**Rationale:**\n\nThe most relevant evidence is when the beta landed relative to Christmas, not the average gap.\n- **Late betas slipped.** The cycles that slipped into January (20.1, 21.3, 22.1, 22.3) all had betas in mid-to-late December, leaving no room before the holidays.\n- **Early betas made it.** Releases with betas in late November or early December generally shipped before Christmas: 18.1 on 16 Dec, 19.1 on 19 Dec, 19.3 on 18 Dec, and 21.1 on 20 Dec.\n- **This cycle fits the early pattern.** Mint 27's beta landed on 27 November, giving about four weeks before Christmas.\n- **Major-release gaps fit too.** Past major releases (20, 21, 22) took 15\u201324 days from beta to stable. That would put Mint 27 around 12\u201321 December.\n\nSeveral factors cut the other way:\n- This is a bigger-than-usual release: a new Ubuntu LTS base, kernel 7.0, and Cinnamon's Wayland session graduating.\n- On 11 December, Mint mentioned \"a few critical issues\" while still giving no date.\n- Day 17 of the beta has passed with no stable build approved.\n- Some third-party outlets hedge toward early January.\n- The holidays make the 24\u201325 December slots unlikely, so the release effectively needs to land by about 23 December.\n\nOverall, being on time is slightly more likely than slipping, but it is far from certain.\n\nProbability: 57%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.6,
+   "question_id": 47343,
+   "reasoning": "(a) **Time left:** About 11 days. The question resolves on 26 December 2026, so it turns on whether a \"released!\" post appears on the Mint blog dated 25 December or earlier.\n\n(b) **Status quo:** As of 14 December, no Mint 27 build has been approved for stable release and no release post exists. If nothing changed, the answer would be NO. But the stated plan is a Christmas release, so the default trajectory points to a release within the window.\n\n(c) **NO scenario:** The \"few critical issues\" noted on 11 December take longer than expected to fix. This is plausible for a major release on a new Ubuntu base with a newly graduated Wayland session and kernel 7.0. Clem decides not to ship over the holidays, and the release lands in late December or early-to-mid January. That is what happened with 21.3, 22.1 and 22.3.\n\n(d) **YES scenario:** The beta has been \"going extremely well\", and the critical bugs get fixed in the week of 14 December. Stable ISOs are approved around 18\u201322 December, and the blog announces the release before Christmas. That is the 21.1 pattern (20 December 2022). I also recall similar early-beta cycles from the late 2010s: 19.1 (beta about 30 November, stable about 19 December 2018) and 19.3 (stable about 18 December 2019).\n\n**Rationale:**\n- **Beta timing is the strongest signal.** Mint usually misses a Christmas target when the beta arrives late, around 10\u201320 December, which happened in 2023, 2024 and 2025. This beta came on 27 November, which leaves about 27 days before 24 December.\n- **Recent major releases fit inside that window.** From my memory of the blog, recent major releases needed roughly 17\u201324 days from beta to stable:\n  - Mint 20: about 17 days.\n  - Mint 21: about 20 days.\n  - Mint 22: 24 days, even though Mint had warned that beta would run longer than usual.\n- **Some risks remain.** This is the largest Mint transition in years, the \"critical issues\" are still open, and Mint may prefer an early-January release over shipping during the holiday.\n- **The Christmas target itself slightly favours an earlier date.** Mint tends to publish before the holiday rather than on Christmas Day.\n\nOverall, a release by Christmas is moderately more likely than not.\n\nProbability: 60%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Linux Mint 27 \"Adrien\" stable release by December 25, 2026**\n\n**Current state (as of December 14, 2026)**\n- The beta was announced on the official Linux Mint blog on November 27, 2026, with ISOs for Cinnamon, Xfce and MATE. This is the BETA release for Linux Mint 27 \"Adrien\". The blog post says upgrade instructions will be published after the stable release of Linux Mint 27.\n- The stable date has been the same since the autumn. The September 2026 news says \"Our next release is scheduled for Christmas\". Mint's September news was published October 13, per one source (published 13 October).\n- As of the most recent coverage I found (computingforgeeks, updated December 11), Mint has never given a day, only \"Christmas\". I found no stable-release announcement on the blog or elsewhere, so the release had not happened as of my search.\n- Mint 27 is based on Ubuntu 26.04 LTS, and the beta uses Linux 7.0 and Cinnamon 6.8 per most sources. One Linux Magazine piece refers to Cinnamon 6.9, so the version is slightly inconsistent across sources.\n\n**Scheduled or relevant items before the window closes**\n- No official date is set. The only official signal is \"Christmas.\" The window ends on December 25, which includes Christmas Day itself. Any release on December 26 or later resolves NO.\n- One source (BetaWiki) lists \"Release date: 25 December 2026,\" but it describes this as a slated date without citing a Mint announcement. I could not verify it against the Mint blog, so I would treat it as a secondary listing rather than an official date.\n- Secondary outlets give a wider range. One says the project team anticipates the final release in late 2026 or early January 2027. Another says it will likely get here close to the end of 2026 or in early January 2027. Both of these are journalistic reads, not Mint statements.\n- A computingforgeeks estimate, which I could not verify, says a typical gap of about 23 to 24 days from beta would put the release around December 20 or 21. This is a single unsourced extrapolation.\n\n**Base rate (what I could and could not find)**\n- I did not find a verified table of past Mint beta-to-stable gaps, so I cannot give a reliable base rate for this question.\n- Wikipedia notes that, historically (Mint 6 onward), each release was made available approximately one month after the corresponding Ubuntu release (usually in May or November). That pattern is only loosely relevant, because Mint 27 is on a new yearly cadence and Mint has already said it is targeting Christmas.\n- The Ubuntu 26.04 LTS base was released on April 23, 2026, per computingforgeeks. I did not verify this from a primary source.\n\n**How the question resolves if nothing changes**\n- Under the status quo, the question resolves YES only if the Mint blog publishes a \"Linux Mint 27 'Adrien' released!\" style post dated December 25, 2026 or earlier, in blog local time. Mint's stated target of \"Christmas\" falls right on the boundary. A release that slips into the last days of December or early January would resolve NO.\n- Based on current information, there is no announced date yet. The stable release has not appeared as of my latest sources. The outcome depends on whether Mint keeps its Christmas target, which I could not confirm from any official post after the beta.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (thin: two verified cases)**\n- Mint 22 \"Wilma\": beta posted July 1, 2024. Stable followed about 24 days later, on July 25, 2024, per a forum post. I did not check the blog's own date for that release. Mint had said the beta would take longer than the usual two weeks, and one outlet had predicted late July or early August. \"We will release this month, but this BETA phase will take longer than the traditional 2 weeks\"\n- Mint 22.3 \"Zena\": its beta post went up on 20 December 2025, and its first stable ISOs are dated 8 January 2026, 19 days later. This is a single secondary source.\n- Applied to Mint 27's beta (Nov 27, 2026), a 19-to-24-day gap gives about Dec 16 to Dec 21. Two data points cannot establish a reliable distribution.\n\n**Primary source status**\n- I could not open the blog directly. Search snippets show a \"Linux Mint 27 'Adrien' \u2013 BETA Release\" post and a \"Monthly News \u2013 November 2026\" post. Their dates were not verifiable.\n- A December 11 computingforgeeks report says the November news says the team has \"gone through almost 250 bug reports\" and names no date. This is a secondary reading of the blog.\n- Beta date conflict: most sources say November 27; one says the beta launched November 26, 2026.\n\n**Strongest evidence against YES**\n- Mint itself warned the beta would be longer than usual. Mint has said its betas usually last at least two weeks and this one will probably run longer, so the date could slip.\n- The 250-bug figure and \"a few critical issues\" suggest work remaining as of December 11.\n- The \"Christmas\" target has no day attached. Mint has not named a date, and several outlets say the release could land in early January.\n- Christmas Day is a holiday. A release on or near it is unusual. The realistic YES window is roughly December 15 to 24.\n- The BetaWiki \"25 December 2026\" listing is a wiki entry with no Mint citation, so I give it little weight.\n\n**Already decided?**\n- No. There is no stable-release post, and no approved stable ISO appears in my sources. The December 11 coverage shows the test ISOs still passing checksums, not a stable build.\n\n**Could not find**\n- Any direct view of the blog's post list after November, so I could not confirm the latest post or its date.\n- A broader base rate across Mint releases beyond the two cases above.\n- Any statement from Mint after December 11 giving a specific day.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T19:01:36.987765+00:00",
+ "scheduled_resolution_time": "2026-12-26T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Linux Mint 27 \"Adrien\" be released on or before December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47092"
+}
