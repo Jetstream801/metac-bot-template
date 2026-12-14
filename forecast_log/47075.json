@@ -1,0 +1,533 @@
+{
+ "accessed_at": "2026-12-14T04:37:04.048586+00:00",
+ "close_time": "2026-12-14T07:27:59+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.318841,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001202,
+   "in": 4515,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015052,
+   "in": 4191,
+   "out": 667,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.035382,
+   "in": 10326,
+   "out": 1473,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.008766,
+   "in": 33296,
+   "out": 10872,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02493,
+   "in": 38042,
+   "out": 2252,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024494,
+   "in": 24204,
+   "out": 4148,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.2083,
+   "in": 25815,
+   "out": 5252,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000715,
+   "in": 2338,
+   "out": 963,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T07:27:59+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T04:38:18.339436+00:00",
+ "num_forecasters": 134,
+ "open_time": "2026-12-14T04:27:59+00:00",
+ "post_id": 47075,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Gemini 4 Carbon (Google, any reasoning level)",
+    "probability": 0.7528571428571429
+   },
+   {
+    "option_name": "Gemini 4 Argon (Google, any reasoning level)",
+    "probability": 0.11357142857142855
+   },
+   {
+    "option_name": "Gemini 4 Neon (Google, any reasoning level)",
+    "probability": 0.03
+   },
+   {
+    "option_name": "Any other Google model",
+    "probability": 0.019285714285714285
+   },
+   {
+    "option_name": "Any Anthropic (Claude) model",
+    "probability": 0.032857142857142856
+   },
+   {
+    "option_name": "Any Meta (Muse) model",
+    "probability": 0.032857142857142856
+   },
+   {
+    "option_name": "Any OpenAI (GPT) model",
+    "probability": 0.009285714285714286
+   },
+   {
+    "option_name": "Any other model not listed above",
+    "probability": 0.009285714285714286
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47326,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Gemini 4 Carbon (Google, any reasoning level)",
+      "probability": 0.65
+     },
+     {
+      "option_name": "Gemini 4 Argon (Google, any reasoning level)",
+      "probability": 0.16999999999999998
+     },
+     {
+      "option_name": "Gemini 4 Neon (Google, any reasoning level)",
+      "probability": 0.034999999999999996
+     },
+     {
+      "option_name": "Any other Google model",
+      "probability": 0.029999999999999992
+     },
+     {
+      "option_name": "Any Anthropic (Claude) model",
+      "probability": 0.029999999999999992
+     },
+     {
+      "option_name": "Any Meta (Muse) model",
+      "probability": 0.054999999999999986
+     },
+     {
+      "option_name": "Any OpenAI (GPT) model",
+      "probability": 0.009999999999999998
+     },
+     {
+      "option_name": "Any other model not listed above",
+      "probability": 0.019999999999999997
+     }
+    ]
+   },
+   "question_id": 47326,
+   "reasoning": "(a) About 12 days remain until December 26, 2026. The outcome would be known shortly after that, once the dataset can be checked.\n\n(b) The status quo is Gemini 4 Carbon (High) at #1 on the November 22 publication. That publication stays in force if no new Text Arena board is published by December 26.\n\n(c) An unexpected outcome could come from a new publication that reorders the top. Carbon has only about 4,255 votes, so its noisy score could drop below Argon's, which has about 28,856 votes. Argon would then take #1. Alternatively, a new model could debut on top, such as Gemini 4 Ultra or another Google model. Meta's Muse Wonder (Max) is tied with Neon at 1,512 and could overtake the leaders. An Anthropic model is the other possibility, though the best Claude entry is 20 points back, so it is unlikely.\n\nReasoning:\n- No Text Arena publication has appeared in the first 11 days of December. I put roughly 30\u201335% on no new publication before the 26th, in which case Carbon wins automatically.\n- If a new publication does appear (about 65\u201370%), Carbon's lead is only 7 points and its score is noisy. Its vote count will grow, and new-model scores often regress toward the mean. I give Carbon about 50% to stay #1 in that case, Argon about 25%, Neon about 5%, Meta about 8%, another Google model about 4%, Anthropic about 4%, OpenAI about 1% and others about 3%.\n- Combining the two cases gives Carbon about 0.33 + 0.67\u00d70.5 \u2248 0.66. Argon comes to about 0.17.\n- The remaining shares are roughly Neon 0.035, other Google 0.03, Meta 0.055, Anthropic 0.03, OpenAI 0.01 and other 0.02.\n\nOption_A: 0.65\nOption_B: 0.17\nOption_C: 0.035\nOption_D: 0.03\nOption_E: 0.03\nOption_F: 0.055\nOption_G: 0.01\nOption_H: 0.02",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Gemini 4 Carbon (Google, any reasoning level)",
+      "probability": 0.67
+     },
+     {
+      "option_name": "Gemini 4 Argon (Google, any reasoning level)",
+      "probability": 0.13999999999999999
+     },
+     {
+      "option_name": "Gemini 4 Neon (Google, any reasoning level)",
+      "probability": 0.029999999999999992
+     },
+     {
+      "option_name": "Any other Google model",
+      "probability": 0.039999999999999994
+     },
+     {
+      "option_name": "Any Anthropic (Claude) model",
+      "probability": 0.039999999999999994
+     },
+     {
+      "option_name": "Any Meta (Muse) model",
+      "probability": 0.04999999999999999
+     },
+     {
+      "option_name": "Any OpenAI (GPT) model",
+      "probability": 0.009999999999999998
+     },
+     {
+      "option_name": "Any other model not listed above",
+      "probability": 0.019999999999999997
+     }
+    ]
+   },
+   "question_id": 47326,
+   "reasoning": "(a) There are 12 days left until December 26, 2026. The outcome may be known a little later, once any publication dated on or before that day is recorded.\n\n(b) The status quo is Gemini 4 Carbon (High) at #1 in the November 22 publication. It stays in force if no new Text Arena publication appears before December 26.\n\n(c) An unexpected outcome would come from a new publication in the window. Carbon has only about 4,255 votes, so its score is noisy. As votes accumulate it could regress toward the other Gemini 4 models, and Argon, with about 28,856 votes, could take #1 by a few points. Another path is a new release, such as Meta's Muse Ember or a new Gemini or Claude model, landing at the top. Meta's Muse Wonder is at 1,512 and Claude Opus 5.5 at 1,507, so a surprise from either is possible but less likely.\n\nProbability that a new publication appears before the cutoff: Text Arena had been published every one to two weeks, but there has been a gap since November 22. I put the chance of a new publication at about 65%.\n\nIf a new publication does appear, my rough split for #1 is:\n- Carbon: about 50%\n- Argon: about 22%\n- Neon: about 5%\n- Other Google: about 6%\n- Anthropic: about 5%\n- Meta: about 7%\n- OpenAI: about 1%\n- Other: about 4%\n\nIf no new publication appears (35%), Carbon stays #1.\n\nCombined: Carbon is about 0.35 + 0.65 \u00d7 0.50 = 0.675. Argon is about 0.14. Neon is about 0.03. Other Google is about 0.04. Anthropic is about 0.035. Meta is about 0.045. OpenAI is about 0.01. Other is about 0.025.\n\nOption_A: 0.67\nOption_B: 0.14\nOption_C: 0.03\nOption_D: 0.04\nOption_E: 0.04\nOption_F: 0.05\nOption_G: 0.01\nOption_H: 0.02",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Gemini 4 Carbon (Google, any reasoning level)",
+      "probability": 0.7
+     },
+     {
+      "option_name": "Gemini 4 Argon (Google, any reasoning level)",
+      "probability": 0.16
+     },
+     {
+      "option_name": "Gemini 4 Neon (Google, any reasoning level)",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Any other Google model",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Any Anthropic (Claude) model",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Any Meta (Muse) model",
+      "probability": 0.04
+     },
+     {
+      "option_name": "Any OpenAI (GPT) model",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Any other model not listed above",
+      "probability": 0.01
+     }
+    ]
+   },
+   "question_id": 47326,
+   "reasoning": "(a) Time left: about 12 days, until December 26, 2026. The outcome only becomes known once the dataset is checked after that date.\n\n(b) Status quo: Gemini 4 Carbon (High) stays #1. That happens if no new Text Arena publication appears, because the November 22 board remains in force. It also happens if a new publication keeps Carbon at #1.\n\n(c) Unexpected outcome: Arena publishes a new snapshot in mid-to-late December. Carbon's estimate comes from only about 4,255 votes, so more votes could pull its score down. Argon, which has about 28,856 votes, could then edge ahead. Alternatively, a new Meta Muse model or Claude model could appear and take #1. Muse Wonder is already tied with Neon at 1,512, and a new Muse or Claude release is plausible.\n\nReasoning:\n- No Text Arena publication has appeared since November 22, which is a gap of more than 3 weeks. The historical cadence suggests a new one is fairly likely before December 26, perhaps 60-70%.\n- If a new publication lands, Carbon stays #1 with roughly 55-60% probability. The 7-point lead is inside the confidence intervals, and Carbon's estimate is noisy.\n- Argon is the most likely replacement, at about 25% conditional on a publication. Neon gets about 4%. Meta, which is already at 1,512, gets about 5%. Anthropic gets about 4%. Another Google model gets about 3%. OpenAI and other labs together get about 1%.\n- With a 35% chance of no publication, Carbon wins automatically in that case. Combining the two cases:\n  - Carbon: 0.35 + 0.65\u00d70.58 \u2248 0.73. I shade this to 0.70 for uncertainty about the data.\n  - Argon: 0.65\u00d70.25 \u2248 0.16.\n  - Neon: about 0.03.\n  - Other Google: about 0.02.\n  - Anthropic: about 0.03.\n  - Meta: about 0.04.\n  - OpenAI: about 0.01.\n  - Other: about 0.01.\n\nOption_A: 0.70\nOption_B: 0.16\nOption_C: 0.03\nOption_D: 0.02\nOption_E: 0.03\nOption_F: 0.04\nOption_G: 0.01\nOption_H: 0.01",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Gemini 4 Carbon (Google, any reasoning level)",
+      "probability": 0.79
+     },
+     {
+      "option_name": "Gemini 4 Argon (Google, any reasoning level)",
+      "probability": 0.1
+     },
+     {
+      "option_name": "Gemini 4 Neon (Google, any reasoning level)",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Any other Google model",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Any Anthropic (Claude) model",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Any Meta (Muse) model",
+      "probability": 0.025
+     },
+     {
+      "option_name": "Any OpenAI (GPT) model",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Any other model not listed above",
+      "probability": 0.005
+     }
+    ]
+   },
+   "question_id": 47326,
+   "reasoning": "**(a) Time left:** The cutoff is December 26, 2026, which is 12 days away. The outcome depends on the latest Text Arena publication dated on or before that date. It will be known once the dataset can be checked after December 26.\n\n**(b) Status quo:** The November 22 publication is still in force, and it has Gemini 4 Carbon (High) at #1 (1,526.54). If Arena publishes no new Text Arena board before December 26, this resolves to Gemini 4 Carbon.\n\n**(c) Unexpected scenario:** A new Text Arena publication lands before Christmas. Carbon's small vote count (~4.3k) lets its estimate drift down several points, and Gemini 4 Argon (28.8k votes, #1 in October) retakes the lead. A less likely variant: Muse Ember 1.1 or a new Claude or GPT entry debuts high on text with a preliminary score above 1,527.\n\n**Rationale:**\n- **Will a new board appear?** Past gaps between publications (6\u201368 days, mostly under 34) suggest an update before December 26 is likely. Against that, nothing has appeared for 22 days even though WebDev was refreshed, and the holiday period slows releases. I put the chance of a new text publication by the cutoff at about 50%.\n- **If one appears, does Carbon hold?** Carbon's 7-point lead sits inside the confidence intervals, and its estimate is the noisiest of the top three. Even so, it has led every snapshot since early November, from November 7\u20139 through November 22. Its score has held around 1,526\u20131,527 as votes accumulated, so it hasn't been deflating. I give Carbon about 60% conditional on a new board. Argon gets about 20%, and the remainder is spread across Neon, Meta, Anthropic and new entrants.\n- **Combined:** Carbon \u2248 0.5 + 0.5 \u00d7 0.6 \u2248 0.80.\n\nOption_A: 0.79\nOption_B: 0.10\nOption_C: 0.03\nOption_D: 0.01\nOption_E: 0.03\nOption_F: 0.025\nOption_G: 0.01\nOption_H: 0.005",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Gemini 4 Carbon (Google, any reasoning level)",
+      "probability": 0.78
+     },
+     {
+      "option_name": "Gemini 4 Argon (Google, any reasoning level)",
+      "probability": 0.1
+     },
+     {
+      "option_name": "Gemini 4 Neon (Google, any reasoning level)",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Any other Google model",
+      "probability": 0.015
+     },
+     {
+      "option_name": "Any Anthropic (Claude) model",
+      "probability": 0.035
+     },
+     {
+      "option_name": "Any Meta (Muse) model",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Any OpenAI (GPT) model",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Any other model not listed above",
+      "probability": 0.01
+     }
+    ]
+   },
+   "question_id": 47326,
+   "reasoning": "**(a) Time left:** The cutoff is December 26, 2026, which is 12 days from today (December 14). The outcome will be known once the dataset is checked after that date. It depends on whether a new Text Arena publication appears before the cutoff and what it shows.\n\n**(b) Status quo:** The November 22, 2026 publication is still the latest. It has Gemini 4 Carbon (High) at #1, at 1,526.54 versus 1,519.81 for Argon. If nothing new is published before December 26, the question resolves to Gemini 4 Carbon.\n\n**(c) Unexpected-outcome scenario:** A new text publication lands in mid-to-late December. Carbon's thin vote base (about 4.3k) means its rating could slide several points as votes accumulate, letting Gemini 4 Argon (about 28.9k votes, so more stable) or Neon overtake it. A more remote path: a newly added model debuts high and takes #1. Candidates include a Muse Ember variant, a new Claude Fable or Opus release, or a fresh Gemini variant.\n\n**Rationale:**\n- **Will a new publication appear?** Historically the gaps between text_style_control updates were mostly under five weeks. However, no update has appeared in 22 days, other arenas were refreshed instead, and the holiday period is approaching. I put the chance of a new text publication dated on or before December 26 at about 55%.\n- **If one appears, does Carbon hold?** Carbon's 7-point lead is inside the confidence intervals, and new votes could move its estimate materially. Still, the leader usually stays the leader over a few weeks of extra votes. Its lead also grew from about 4 points on November 9 to 7 on November 22, so the trend isn't against it. I give Carbon about 62% conditional on a new publication, Argon about 18%, and the remaining ~20% spread across Neon and newcomers from other labs.\n- **Combined:** Carbon comes out at about 0.45 + 0.55 \u00d7 0.62 \u2248 0.79. Argon is about 0.10, and the small remainder is spread across the other options.\n\nOption_A: 0.78\nOption_B: 0.10\nOption_C: 0.03\nOption_D: 0.015\nOption_E: 0.035\nOption_F: 0.02\nOption_G: 0.01\nOption_H: 0.01",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Gemini 4 Carbon (Google, any reasoning level)",
+      "probability": 0.78
+     },
+     {
+      "option_name": "Gemini 4 Argon (Google, any reasoning level)",
+      "probability": 0.1
+     },
+     {
+      "option_name": "Gemini 4 Neon (Google, any reasoning level)",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Any other Google model",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Any Anthropic (Claude) model",
+      "probability": 0.035
+     },
+     {
+      "option_name": "Any Meta (Muse) model",
+      "probability": 0.025
+     },
+     {
+      "option_name": "Any OpenAI (GPT) model",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Any other model not listed above",
+      "probability": 0.005
+     }
+    ]
+   },
+   "question_id": 47326,
+   "reasoning": "**(a) Time left:** The cutoff is December 26, 2026, which is 12 days from today (December 14). The outcome will be known once the dataset can be checked shortly after that date. It depends on whether Arena publishes a new Text Arena snapshot before then, and if so, who leads it.\n\n**(b) Status quo:** The November 22 publication is the latest one in force. Gemini 4 Carbon (High) is #1 there at 1,526.54, about 7 points ahead of Argon. If no new publication appears before December 26, the question resolves to Gemini 4 Carbon.\n\n**(c) Unexpected scenario:** Arena publishes a refresh around December 18\u201323. Carbon has only about 4,255 votes, so its rating is the noisiest of the top entries. As votes accumulate it could regress a few points, letting Argon (1,520, much more stable) or a tied Neon/Muse Wonder group overtake it. A less likely path is a surprise new frontier entry debuting at #1, such as a new Claude Opus/Fable release, a Muse Ember text entry, or a new Gemini variant.\n\n**Rationale:**\n- **Chance of a new publication:** History argues for one. Five of six past gaps between publications were under 34 days. But it has already been 22 days with no Text Arena refresh, even though WebDev was refreshed on December 8, and the holidays are approaching. I put the chance of a new publication before the cutoff at about 55%.\n- **Who leads if there is one:**\n  - Carbon has led since early November across several snapshots, so I keep it at about 60%.\n  - Argon, the previous leader in October, gets about 18%.\n  - The rest is spread across other entries and new arrivals.\n- **Combined estimate:** Carbon \u2248 0.45 (no publication) + 0.55 \u00d7 0.6 (keeps the lead) \u2248 0.78.\n\nOption_A: 0.78\nOption_B: 0.10\nOption_C: 0.03\nOption_D: 0.02\nOption_E: 0.035\nOption_F: 0.025\nOption_G: 0.005\nOption_H: 0.005",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Gemini 4 Carbon (Google, any reasoning level)",
+      "probability": 0.79
+     },
+     {
+      "option_name": "Gemini 4 Argon (Google, any reasoning level)",
+      "probability": 0.075
+     },
+     {
+      "option_name": "Gemini 4 Neon (Google, any reasoning level)",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Any other Google model",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Any Anthropic (Claude) model",
+      "probability": 0.035
+     },
+     {
+      "option_name": "Any Meta (Muse) model",
+      "probability": 0.03
+     },
+     {
+      "option_name": "Any OpenAI (GPT) model",
+      "probability": 0.012
+     },
+     {
+      "option_name": "Any other model not listed above",
+      "probability": 0.008
+     }
+    ]
+   },
+   "question_id": 47326,
+   "reasoning": "**(a) Time left:** The cutoff is December 26, 2026, which is 12 days away. The outcome will be known once the dataset is checked after that date. It is set by whichever Text Arena publication is the latest one dated on or before December 26.\n\n**(b) Status quo:** The November 22, 2026 publication is the one in force. It has Gemini 4 Carbon (High) at #1 with 1,526.54, ahead of Argon at 1,519.81. If no new Text Arena publication appears before December 26, the answer is **Gemini 4 Carbon**.\n\n**(c) Unexpected scenario:** Arena publishes a new Text board around December 18\u201324. Carbon's thin vote count (about 4,255) lets its score regress by 5\u201310 points, and Argon (High) edges ahead. Other possible upsets:\n- Meta's Muse Ember 1.1, already on the WebDev and Agent boards, is added to Text and debuts at #1.\n- A new Claude or OpenAI release enters the board high.\n\n**Rationale:**\n\n*Chance of a new publication.* Historical gaps between text_style_control updates (6\u201368 days, usually under about 34) suggest a new publication before December 26 is plausible. However:\n- Nothing has appeared in the first two weeks of December, even though other arenas were refreshed.\n- The holiday period may slow updates.\n\nI put roughly 50% on a new publication landing in time.\n\n*If one does land.* Carbon probably remains #1, at about 60%:\n- It has led since early November across several snapshots.\n- Its lead over Argon grew from 4 to 7 points between November 9 and November 22.\n\nIts low vote count, however, makes a reversal toward Argon the main risk. Outside Google, the contenders are distant on Text:\n- Best Anthropic entry: 1,507.\n- Meta's Muse Wonder: 1,512.\n- Best OpenAI entry: about 1,485.\n\nThe plausible routes for those labs are new model entries rather than existing ones climbing. Neon and Muse Wonder are tied at 1,512, so either could move up, but both would need to jump about 15 points.\n\n*Combining.* Carbon gets about 0.5 + 0.5 \u00d7 0.6, rounded slightly down to 0.79. The remaining probability is spread across the alternatives, with Argon as the main beneficiary.\n\nOption_A: 0.79\nOption_B: 0.075\nOption_C: 0.03\nOption_D: 0.02\nOption_E: 0.035\nOption_F: 0.03\nOption_G: 0.012\nOption_H: 0.008",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Gemini 4 Carbon (Google, any reasoning level)",
+      "probability": 0.78
+     },
+     {
+      "option_name": "Gemini 4 Argon (Google, any reasoning level)",
+      "probability": 0.09
+     },
+     {
+      "option_name": "Gemini 4 Neon (Google, any reasoning level)",
+      "probability": 0.025
+     },
+     {
+      "option_name": "Any other Google model",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Any Anthropic (Claude) model",
+      "probability": 0.035
+     },
+     {
+      "option_name": "Any Meta (Muse) model",
+      "probability": 0.035
+     },
+     {
+      "option_name": "Any OpenAI (GPT) model",
+      "probability": 0.008
+     },
+     {
+      "option_name": "Any other model not listed above",
+      "probability": 0.007
+     }
+    ]
+   },
+   "question_id": 47326,
+   "reasoning": "**(a) Time left:** About 12 days, from December 14 to the December 26, 2026 cutoff. The answer will be known once the dataset is checked after the cutoff.\n\n**(b) Status quo:** The November 22, 2026 publication is still the latest. Gemini 4 Carbon (High) is #1 at about 1,527, so the question resolves to Gemini 4 Carbon. If no new Text Arena publication appears before December 26, this outcome is locked in.\n\n**(c) Unexpected scenario:** Arena republishes the Text board before Christmas. Carbon has only about 4,255 votes, and as more accumulate its estimate falls back toward Argon's. Argon has about 28,856 votes, held #1 in October, and trailed Carbon by just 4 points on November 9. Argon could retake #1. Less likely alternatives:\n- Meta's Muse Ember 1.1, already added to the WebDev and Agent boards on December 8, enters Text and debuts on top. Meta's Muse Wonder already sits at 1,512.\n- A new Anthropic or Google release debuts at #1.\n\n**Rationale:**\n- **Will there be a new publication?** Historical gaps between text_style_control updates (6\u201368 days, mostly 20\u201330) suggest a new publication before December 26 is more likely than not. Against that, nothing has appeared in December so far, the holidays are approaching, and the research found no dataset commit after November 22. I put the chance of a new publication at about 60%.\n- **If there is one, does Carbon stay #1?** It leads by about 7 points with overlapping confidence intervals, and its small vote count makes the estimate noisy. Still, the leader usually stays the leader over a two- to four-week stretch. I give Carbon about 65% conditional on a new publication, Argon about 15%, and the remainder spread across new entrants.\n- **Combined:** 0.40 + 0.60 \u00d7 0.65 \u2248 0.79 for Carbon.\n\nOption_A: 0.78\nOption_B: 0.09\nOption_C: 0.025\nOption_D: 0.02\nOption_E: 0.035\nOption_F: 0.035\nOption_G: 0.008\nOption_H: 0.007",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Arena Text Overall #1 as of December 26, 2026**\n\n**Current state (as of about December 14, 2026)**\n- Google's Gemini 4 Carbon (High) is #1. Arena's own text page lists it at 1,527, 7 points above Gemini 4 Argon (1,520), with Gemini 4 Neon (1,512), Muse Wonder (1,512) and Claude Opus 5.5 (1,507) following. (Gemini 4 Carbon High at 1,527, 7 points above rank 2.)\n- Other sources report different numbers for the same leader. Superindex, dated December 11, shows Gemini 4 Carbon leads at 1,539 Elo among 202 models measured, and Kalshi reports 1,539 as well. The gap likely reflects different views or settings, not a different #1. The question uses the style-controlled `text_style_control` data, which I could not check directly, so I can't confirm the exact style-controlled score.\n- Publication dating is unclear. Kalshi reports that the raw Overall Text Arena board checked December 11 still displayed a November 22, 2026 snapshot. Several other sites cite the November 22 result as their source date. I found no Arena publication dated after November 22.\n- Earlier snapshots: on November 9, Gemini 4 Carbon led at 1,526 but was tagged Preliminary with a \u00b110 margin (read the margin and vote count first). On November 7, another source reported the same leader at 1,526\u00b19.\n- The top three are statistically close. Superindex notes the top 3 can't be told apart at the 95% level. Gemini 4 Carbon's lead over Argon is about 7 points (1,527 vs 1,520 on Arena's page), or about 11 points on the 1,539 figure.\n\n**Scheduled before the cutoff**\n- I found no announced Arena leaderboard publication date between now and December 26. Arena's publication cadence appears irregular, with snapshots on roughly November 6, November 9 and November 22, and nothing confirmed since.\n- Kalshi has a year-end market on the top Arena model, resolving December 31. It is a market, not an Arena event, and I found no product launch scheduled in the window.\n\n**Base rate and history**\n- Claude Fable 5 briefly reached #1 after its June 9 launch, at about 1,525. It was then suspended worldwide on June 12 under a U.S. export-control order. Anthropic restored access on July 1, 2026, and by August one source said it was back at #1, though that source is less reliable.\n- Gemini 4 Carbon has held #1 since at least early November, so the current leader has been stable for about five weeks.\n- Source quality is mixed. Several sites appear to be auto-generated or inconsistent. For example, one lists Claude Mythos 5 at #1 in November, while others do not. I weighted Arena's own page and the most consistent third-party sources more heavily.\n\n**Resolution if nothing changes**\n- If no new publication displaces Gemini 4 Carbon, the question resolves to \"Gemini 4 Carbon (Google, any reasoning level),\" since the leader is listed as Gemini 4 Carbon (High) and the rule ignores suffixes.\n- The resolution date is the latest publication dated on or before December 26. If the Hugging Face dataset's most recent publication is still the November 22 snapshot, that snapshot is the one that counts.\n\n**Unresolved gaps**\n- I could not access the Hugging Face dataset, so I could not confirm the `text_style_control` rows, the exact publication dates in the dataset, or the style-controlled rating.\n- I could not confirm whether Arena published anything after November 22.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate.** Arena's text_style_control dataset has been updated on these dates: June 5, August 12, September 11, October 2, October 8, October 28 and November 22, 2026 (text_style_control updated for 2026-11-22). The gaps are about 68, 30, 21, 6, 20 and 25 days. Five of six gaps were under 34 days, which is the length of the Nov 22 to Dec 26 window, so a new publication before the cutoff is the historical norm. Nothing after Nov 22 is visible for this subset, though, and the cached pages are inconsistent. The #1 seat changed hands about twice in six months. Claude Fable 5 took #1 after its June launch (the new #1 overall), and gemini-4-argon-high led on October 2 at 1525 and on October 15 at 1524. Gemini 4 Carbon was first by November 9 (1526, tagged Preliminary with a \u00b110 margin).\n\n**Primary source.** I could not open the dataset itself. The dataset's commit history shows the latest text_style_control update as November 22, 2026, and I found no later one. The Nov 22 snapshot is reported with Carbon first at 1527 and Argon second at 1520 (Gemini 4 Carbon high 1527; Gemini 4 Argon high 1520). Noometry lists the same Nov 22 date at 1539, with Argon at 1528 (Gemini 4 Carbon 1539, Gemini 4 Argon 1528). I could not reconcile these figures, and neither is confirmed as the style-controlled value.\n\n**Strongest evidence against Carbon staying #1:**\n- Argon led the board on October 2 and October 15, so Carbon's position is recent.\n- The Nov 9 snapshot put Carbon 1526 to Argon's 1522, a 4-point gap (ahead of Gemini 4 Argon (High) at 1522).\n- A 7-point lead with overlapping error bars is not a settled margin.\n- A new publication before Dec 26 is likely on cadence, and any such update could reorder the top three.\n- Claude Fable 5.2 leads Arena's WebDev and agent boards (Claude Fable 5.2 is #1 on Arena's WebDev and agent boards), so Anthropic is competitive on other boards.\n\n**Has it been decided already?** Not formally. The rule uses the latest publication on or before December 26. If none appears, the Nov 22 snapshot governs, and it names Carbon. In that sense the default outcome is already Gemini 4 Carbon, and only a new publication changes it.\n\n**Could not find:**\n- The dataset rows, the style-controlled ratings, and the exact publication dates.\n- Any Arena publication dated after November 22.\n- Any announced date for the next update.\n- Reliable confirmation of the August claim that Fable 5 returned to #1. The source is weak.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T04:37:38.176415+00:00",
+ "scheduled_resolution_time": "2026-12-26T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Which model will be ranked #1 in the Overall category of LMArena's Text Arena leaderboard as of December 26, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/47075"
+}
