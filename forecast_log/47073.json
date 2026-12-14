@@ -1,0 +1,1369 @@
+{
+ "accessed_at": "2026-12-14T04:06:54.199195+00:00",
+ "close_time": "2026-12-14T06:57:57+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.334693,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001198,
+   "in": 4481,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.016418,
+   "in": 4069,
+   "out": 828,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.036628,
+   "in": 9964,
+   "out": 1670,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025181,
+   "in": 36447,
+   "out": 3073,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02506,
+   "in": 26822,
+   "out": 4756,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.22926,
+   "in": 24910,
+   "out": 6481,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000948,
+   "in": 2583,
+   "out": 1380,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T06:57:57+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T04:08:47.967678+00:00",
+ "num_forecasters": 162,
+ "open_time": "2026-12-14T03:57:57+00:00",
+ "post_id": 47073,
+ "prediction": {
+  "cdf_size": 23,
+  "declared_percentiles": [
+   {
+    "percentile": 0.008209142857142858,
+    "value": 22.5
+   },
+   {
+    "percentile": 0.015872831214285715,
+    "value": 23.5
+   },
+   {
+    "percentile": 0.03893795565714286,
+    "value": 24.5
+   },
+   {
+    "percentile": 0.07473365925714286,
+    "value": 25.5
+   },
+   {
+    "percentile": 0.12821803704285714,
+    "value": 26.5
+   },
+   {
+    "percentile": 0.2007940492,
+    "value": 27.5
+   },
+   {
+    "percentile": 0.2896388384142857,
+    "value": 28.5
+   },
+   {
+    "percentile": 0.3841751591428571,
+    "value": 29.5
+   },
+   {
+    "percentile": 0.48297348741428564,
+    "value": 30.5
+   },
+   {
+    "percentile": 0.5768318157714285,
+    "value": 31.5
+   },
+   {
+    "percentile": 0.6614977630714286,
+    "value": 32.5
+   },
+   {
+    "percentile": 0.7313159885714285,
+    "value": 33.5
+   },
+   {
+    "percentile": 0.7876979207285714,
+    "value": 34.5
+   },
+   {
+    "percentile": 0.8341721309,
+    "value": 35.5
+   },
+   {
+    "percentile": 0.8707386192571428,
+    "value": 36.5
+   },
+   {
+    "percentile": 0.8985373856142855,
+    "value": 37.5
+   },
+   {
+    "percentile": 0.9219474777714286,
+    "value": 38.5
+   },
+   {
+    "percentile": 0.9388432841285714,
+    "value": 39.5
+   },
+   {
+    "percentile": 0.9524831782000002,
+    "value": 40.5
+   },
+   {
+    "percentile": 0.9638503102714286,
+    "value": 41.5
+   },
+   {
+    "percentile": 0.9728071567142856,
+    "value": 42.5
+   },
+   {
+    "percentile": 0.9795033287857143,
+    "value": 43.5
+   },
+   {
+    "percentile": 0.9856276914285714,
+    "value": 44.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 22.5,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 44.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.009111,
+  0.017137,
+  0.04038,
+  0.0762,
+  0.129498,
+  0.201657,
+  0.28989,
+  0.383747,
+  0.481814,
+  0.575001,
+  0.659105,
+  0.72854,
+  0.7847,
+  0.831071,
+  0.867653,
+  0.895573,
+  0.919157,
+  0.936304,
+  0.950235,
+  0.96192,
+  0.971224,
+  0.978295,
+  0.9848
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47324,
+ "rationales": [
+  {
+   "cdf": [
+    0.00404,
+    0.007535,
+    0.018122,
+    0.038844,
+    0.074765,
+    0.125886,
+    0.192207,
+    0.273728,
+    0.365383,
+    0.457038,
+    0.543625,
+    0.62008,
+    0.686401,
+    0.742589,
+    0.788644,
+    0.827605,
+    0.860486,
+    0.887287,
+    0.909022,
+    0.926703,
+    0.941344,
+    0.952945,
+    0.96252
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 23,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0030769230769230774,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.006153846153846155,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.016410256410256414,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.03692307692307693,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.07282051282051283,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.12410256410256412,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.1907692307692308,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.2728205128205129,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.3651282051282052,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.4574358974358975,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.5446153846153847,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.6215384615384616,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.6882051282051282,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.7446153846153847,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.7907692307692309,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.8297435897435899,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.8625641025641027,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.8892307692307693,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.9107692307692308,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.9282051282051282,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.9425641025641026,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.9538461538461539,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.9630769230769232,
+      "value": 44.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 22.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 44.5,
+    "zero_point": null
+   },
+   "question_id": 47324,
+   "reasoning": "(a) Time left: about 10 days from today (14 Dec) until 24 Dec 2026. The count is known shortly after that.\n\n(b) If nothing changed: England stays at 24 (the 12 Dec table value), which is the floor. A withdrawal could push it slightly lower, but that is unlikely.\n\n(c) If the current trend continued: the recent pace is 0.5 to 0.6 cases per day. Over the 12 days from 12 to 24 Dec that gives about 6 to 7 more cases, so roughly 30 to 31. Clusters near Driffield and Northallerton could add linked cases. The pace in the last week was 3 to 4 per week, which gives about 5 to 7 more cases and a total near 29 to 31.\n\n(d) Expectations: the question creator's range is 23 to 44. The season is slow compared with last year, but the risk is described as very high. Last year's pace in December was about 0.5 per day, and this year's rate is similar. Pace often slows before Christmas, but housing orders do not stop cases entirely.\n\n(e) Low scenario: a quiet spell with only 1 to 3 new cases, giving 25 to 27 in total.\n\n(f) High scenario: a burst of cases, for example H5N5 reaching England or a new cluster of commercial poultry outbreaks, giving 38 or more.\n\n(g) Not a traded price.\n\nForecast: the median is about 30, with a standard deviation of about 4 and a right skew. The 12 Dec value of 24 is a firm floor. I do not know of any announcements on 13 to 14 Dec, but the rate suggests perhaps 1 to 2 more by now.\n\nOutcome below 23: 0.3%\nOutcome 23: 0.3%\nOutcome 24: 1%\nOutcome 25: 2%\nOutcome 26: 3.5%\nOutcome 27: 5%\nOutcome 28: 6.5%\nOutcome 29: 8%\nOutcome 30: 9%\nOutcome 31: 9%\nOutcome 32: 8.5%\nOutcome 33: 7.5%\nOutcome 34: 6.5%\nOutcome 35: 5.5%\nOutcome 36: 4.5%\nOutcome 37: 3.8%\nOutcome 38: 3.2%\nOutcome 39: 2.6%\nOutcome 40: 2.1%\nOutcome 41: 1.7%\nOutcome 42: 1.4%\nOutcome 43: 1.1%\nOutcome 44: 0.9%\nOutcome above 44: 3.6%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.006146,
+    0.016892,
+    0.03793,
+    0.069259,
+    0.121172,
+    0.183377,
+    0.261019,
+    0.343807,
+    0.426595,
+    0.504237,
+    0.576733,
+    0.644083,
+    0.701142,
+    0.753055,
+    0.799822,
+    0.836297,
+    0.867627,
+    0.893811,
+    0.914848,
+    0.930741,
+    0.943545,
+    0.954291,
+    0.962979
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 23,
+    "declared_percentiles": [
+     {
+      "percentile": 0.005208333333333334,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.015625,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.036458333333333336,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.06770833333333334,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.11979166666666669,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.18229166666666669,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.2604166666666667,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.34375,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.42708333333333337,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.5052083333333334,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.578125,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.6458333333333334,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.703125,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.7552083333333334,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.8020833333333334,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.8385416666666667,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.8697916666666667,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.8958333333333334,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.9166666666666667,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.9322916666666667,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.9447916666666667,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.9552083333333333,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.9635416666666666,
+      "value": 44.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 22.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 44.5,
+    "zero_point": null
+   },
+   "question_id": 47324,
+   "reasoning": "(a) Time left: about 10 days from today (14 Dec) until 24 Dec 2026.\n\n(b) If nothing changed: 23, the count as of 11 Dec. The research assistant found no announcements after 11 Dec. Cases on 12\u201314 Dec are possible but unconfirmed.\n\n(c) If the current trend continued: about 3\u20134 cases per week, or roughly 0.5 per day. From 11 Dec to 24 Dec that is 13 days, so about 6 more cases, giving roughly 29. The Driffield and Northallerton clusters may produce more linked cases. Season-wide, cases are running below last year's pace, and the housing order may reduce incursions into poultry. Poultry cases usually continue through December, so a rate of 2\u20135 per week is plausible.\n\n(d) Expert expectations: detections are expected to stay high across Europe. The question creator's range is 23 to 44, which suggests the central estimate is near 28\u201332.\n\n(e) Low scenario: the clusters burn out, housing works, and only 1\u20133 new cases are confirmed, giving 24\u201326. A reclassification or withdrawal could also lower the count.\n\n(f) High scenario: a large cluster appears in dense poultry areas such as Yorkshire, Norfolk or Lancashire, or H5N5 reaches England, producing 15 or more new cases and a total of about 40 or higher.\n\n(g) Not a traded price, so this does not apply.\n\nMy estimate is a median of about 29, with a right skew. New cases over 13 days follow a roughly overdispersed distribution with a mean near 6.5 and a standard deviation near 4.5.\n\nOutcome below 23: 0.5%\nOutcome 23: 1%\nOutcome 24: 2%\nOutcome 25: 3%\nOutcome 26: 5%\nOutcome 27: 6%\nOutcome 28: 7.5%\nOutcome 29: 8%\nOutcome 30: 8%\nOutcome 31: 7.5%\nOutcome 32: 7%\nOutcome 33: 6.5%\nOutcome 34: 5.5%\nOutcome 35: 5%\nOutcome 36: 4.5%\nOutcome 37: 3.5%\nOutcome 38: 3%\nOutcome 39: 2.5%\nOutcome 40: 2%\nOutcome 41: 1.5%\nOutcome 42: 1.2%\nOutcome 43: 1%\nOutcome 44: 0.8%\nOutcome above 44: 3.5%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.003964,
+    0.007383,
+    0.017658,
+    0.037754,
+    0.067671,
+    0.117229,
+    0.186428,
+    0.265449,
+    0.35429,
+    0.443131,
+    0.531972,
+    0.610992,
+    0.680192,
+    0.73957,
+    0.789129,
+    0.828866,
+    0.858783,
+    0.888699,
+    0.908795,
+    0.928891,
+    0.948987,
+    0.959263,
+    0.969538
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 23,
+    "declared_percentiles": [
+     {
+      "percentile": 0.003000000000000001,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.006000000000000002,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.015940000000000003,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.035820000000000005,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.06564,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.11534,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.18492000000000003,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.26444000000000006,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.3539000000000001,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.4433600000000001,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.5328200000000001,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.6123400000000001,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.6819200000000001,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.7415600000000001,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.7912600000000001,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.8310200000000001,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.86084,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.89066,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.91054,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.93042,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.9503,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.96024,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.9701799999999999,
+      "value": 44.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 22.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 44.5,
+    "zero_point": null
+   },
+   "question_id": 47324,
+   "reasoning": "(a) About 10 days remain until 24 December 2026 (today is 14 December).\n\n(b) If nothing changed, the count would be 24, the table value as of 12 December. The 23 in the question is one case lower, and the second research pass found the table at 24 on 12 December.\n\n(c) The trend has been about 0.5 cases per day, or 3 to 4 per week. The remaining 12 days (13 to 24 December) would add about 5 to 7 cases, which gives roughly 29 to 31. The England count went from 14 on 25 November to 24 on 12 December, which is about 0.6 per day. Last season's pace over a similar window was about 0.5 per day. Cases are clustered (Driffield, Northallerton), so further linked cases are likely. Cases confirmed from 13 December onward are not yet known.\n\n(d) No market exists. The question creator's range is 23 to 44. The sharp slowdown reported for Europe overall suggests a moderate pace.\n\n(e) Low scenario: the Driffield and Northallerton clusters stop producing new cases, there are few new incursions under the housing order, and only 2 to 3 more cases are announced, so the count is 26 to 27.\n\n(f) High scenario: a wave of wild-bird-driven incursions, possibly H5N5 or a large commercial cluster in Yorkshire, Lincolnshire or East Anglia, produces 15 to 20 more cases, so the count reaches 40 or more.\n\n(g) Not a traded quantity.\n\nMy median for new cases over 13 to 24 December is about 6, so the median total is about 30. The distribution is right-skewed because of clustering and overdispersion, and the 12 December table value of 24 is the floor.\n\nOutcome below 23: 0%\nOutcome 23: 0%\nOutcome 24: 1%\nOutcome 25: 2%\nOutcome 26: 3%\nOutcome 27: 5%\nOutcome 28: 7%\nOutcome 29: 8%\nOutcome 30: 9%\nOutcome 31: 9%\nOutcome 32: 9%\nOutcome 33: 8%\nOutcome 34: 7%\nOutcome 35: 6%\nOutcome 36: 5%\nOutcome 37: 4%\nOutcome 38: 3%\nOutcome 39: 3%\nOutcome 40: 2%\nOutcome 41: 2%\nOutcome 42: 2%\nOutcome 43: 1%\nOutcome 44: 1%\nOutcome above 44: 3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.021215,
+    0.051309,
+    0.101164,
+    0.170778,
+    0.260153,
+    0.359407,
+    0.458662,
+    0.557916,
+    0.647291,
+    0.726785,
+    0.78652,
+    0.836375,
+    0.876349,
+    0.906444,
+    0.926658,
+    0.946873,
+    0.957207,
+    0.967542,
+    0.977876,
+    0.983271,
+    0.988665,
+    0.99406
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 23,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.02,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.05,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.1,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.17,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.26,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.36,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.45999999999999996,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.5599999999999999,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.6499999999999999,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.7299999999999999,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.7899999999999998,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.8399999999999999,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.8799999999999999,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.9099999999999999,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.9299999999999999,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.95,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.96,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.97,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.985,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.99,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 44.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 22.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 44.5,
+    "zero_point": null
+   },
+   "question_id": 47324,
+   "reasoning": "(a) **Time left:** The question resolves on 24 December 2026, 10 days from today (14 December). The announcements that count run from 13 to 24 December, which is 12 days.\n\n(b) **If nothing changed:** England stays at 24 (the GOV.UK table showed 24 on 12 December).\n\n(c) **If the current trend continued:** The recent pace is about 0.5\u20130.6 cases per day, which adds roughly 6\u20137 cases and gives about 30\u201331. Last season's England pace for 6\u201329 December was also about 0.5 per day. The active clusters (Driffield, Northallerton) could produce more linked cases.\n\n(d) **Expectations of experts and markets:** Defra rates the risk to wild birds as \"very high\" and the risk to poultry as high or medium. EFSA expects detections to remain high in the coming weeks. However, this season is running at roughly a third to a half of last season's pace. There is no market.\n\n(e) **Low scenario:** The clusters burn out under the housing order, colder weather reduces spread, and there is a holiday reporting lull. Only 0\u20132 cases are added, for a total of 24\u201326.\n\n(f) **High scenario:** An H5N5 incursion into England, plus a dense cluster in Yorkshire or Lincolnshire turkey and duck farms, produces 12 or more cases before Christmas, for a total of 36 or more.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\nI centre the forecast at about 29\u201330, with an overdispersed spread around that mean.\n\nOutcome below 23: 1%\nOutcome 23: 1%\nOutcome 24: 3%\nOutcome 25: 5%\nOutcome 26: 7%\nOutcome 27: 9%\nOutcome 28: 10%\nOutcome 29: 10%\nOutcome 30: 10%\nOutcome 31: 9%\nOutcome 32: 8%\nOutcome 33: 6%\nOutcome 34: 5%\nOutcome 35: 4%\nOutcome 36: 3%\nOutcome 37: 2%\nOutcome 38: 2%\nOutcome 39: 1%\nOutcome 40: 1%\nOutcome 41: 1%\nOutcome 42: 0.5%\nOutcome 43: 0.5%\nOutcome 44: 0.5%\nOutcome above 44: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.021215,
+    0.051309,
+    0.101164,
+    0.170778,
+    0.260153,
+    0.359407,
+    0.458662,
+    0.552976,
+    0.642351,
+    0.721845,
+    0.78158,
+    0.831435,
+    0.871409,
+    0.901504,
+    0.926658,
+    0.946873,
+    0.962147,
+    0.972482,
+    0.979852,
+    0.985247,
+    0.989653,
+    0.993072
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 23,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.02,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.05,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.1,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.17,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.26,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.36,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.45999999999999996,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.5549999999999999,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.6449999999999999,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.7249999999999999,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.7849999999999999,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.835,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.875,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.905,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.93,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.9500000000000001,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.9650000000000001,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.9750000000000001,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.9820000000000001,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.9870000000000001,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.9910000000000001,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.9940000000000001,
+      "value": 44.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 22.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 44.5,
+    "zero_point": null
+   },
+   "question_id": 47324,
+   "reasoning": "**(a) Time left:** 10 days, to 24 December 2026. Cases announced on 24 December count.\n\n**(b) If nothing changed:** 24. The GOV.UK table, last modified 12 December, shows England at 24 after a sixth Driffield premises was confirmed. A count of 23 or below would need the table to be wrong or a case withdrawn, which I consider unlikely.\n\n**(c) If the current trend continued:** about 30. The recent pace is roughly 0.5\u20130.6 cases per day. That adds about 6\u20137 cases over the 12 days from 13 to 24 December.\n\n**(d) Expectations of experts and markets:**\n- No markets exist on this.\n- Defra rates the wild-bird risk as \"very high\" and expects European detections to stay high in the coming weeks.\n- Last season England added about 0.5 cases per day across December, which supports a steady pace.\n- The active clusters (Driffield, Northallerton) usually produce linked confirmations as zones are tested.\n\n**(e) Low scenario:** The clusters burn out under the housing order and wild-bird pressure eases. Holiday-period reporting is slow, so only 0\u20132 cases are announced, giving 24\u201326.\n\n**(f) High scenario:** A large new cluster appears, perhaps in Norfolk, Suffolk or Lincolnshire turkey and duck units before Christmas. H5N5 could also reach English poultry. Either could push 15 or more confirmations into the window, taking England into the high 30s or 40s.\n\n**(g) Traded price:** Not applicable; this is not a traded quantity.\n\nMy forecast centres on about 29\u201330, with a right-skewed spread because cases arrive in clusters.\n\nOutcome below 23: 1%\nOutcome 23: 1%\nOutcome 24: 3%\nOutcome 25: 5%\nOutcome 26: 7%\nOutcome 27: 9%\nOutcome 28: 10%\nOutcome 29: 10%\nOutcome 30: 9.5%\nOutcome 31: 9%\nOutcome 32: 8%\nOutcome 33: 6%\nOutcome 34: 5%\nOutcome 35: 4%\nOutcome 36: 3%\nOutcome 37: 2.5%\nOutcome 38: 2%\nOutcome 39: 1.5%\nOutcome 40: 1%\nOutcome 41: 0.7%\nOutcome 42: 0.5%\nOutcome 43: 0.4%\nOutcome 44: 0.3%\nOutcome above 44: 0.6%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.021215,
+    0.051309,
+    0.091284,
+    0.151018,
+    0.230513,
+    0.329767,
+    0.433962,
+    0.538156,
+    0.637411,
+    0.726785,
+    0.7964,
+    0.846255,
+    0.886229,
+    0.916324,
+    0.936538,
+    0.951813,
+    0.962147,
+    0.972482,
+    0.977876,
+    0.983271,
+    0.988665,
+    0.99406
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 23,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.02,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.05,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.09,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.15,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.22999999999999998,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.32999999999999996,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.43499999999999994,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.5399999999999999,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.6399999999999999,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.7299999999999999,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.7999999999999998,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.8499999999999999,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.8899999999999999,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.9199999999999999,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.94,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.955,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.965,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.975,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.985,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.99,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 44.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 22.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 44.5,
+    "zero_point": null
+   },
+   "question_id": 47324,
+   "reasoning": "(a) **Time left:** The window closes on 24 December 2026, 10 days from today. The resolution count should be visible on GOV.UK within about a day of that.\n\n(b) **If nothing changed:** The GOV.UK table, last modified 12 December, shows England at 24. That includes the sixth Driffield premises confirmed on 12 December. If no further cases were announced, the answer would be 24.\n\n(c) **If the current trend continued:** Cases have been arriving at about 0.5\u20130.6 per day, from 14 on 25 November to 24 on 12 December. Over the roughly 12 days from 13 to 24 December, that adds about 6\u20137 cases, giving around 30\u201331. Last season England also added about 0.5 per day through December, rising from 54 to 65.\n\n(d) **Experts and markets:** Defra rates the wild-bird risk \"very high\" and expects detections in Europe to stay high. The season is running at roughly a third to half of last year's pace. Active clusters around Driffield and Northallerton will likely produce further linked confirmations. No markets were found.\n\n(e) **Low scenario:** The housing order and cold weather suppress new incursions, the clusters burn out, and only 0\u20132 cases are announced before Christmas. That would give 24\u201326.\n\n(f) **High scenario:** An H5N5 incursion into England, or a new dense cluster in Lincolnshire or East Anglian turkey and duck farms, combined with intensive surveillance in the restriction zones. That could produce a burst of 12 or more cases, giving 37\u201340 or more.\n\n(g) **Traded price:** Not applicable; this is a case count, not a traded price.\n\nMy forecast centres on about 30, with a right-skewed distribution to allow for cluster-driven bursts.\n\nOutcome below 23: 1%\nOutcome 23: 1%\nOutcome 24: 3%\nOutcome 25: 4%\nOutcome 26: 6%\nOutcome 27: 8%\nOutcome 28: 10%\nOutcome 29: 10.5%\nOutcome 30: 10.5%\nOutcome 31: 10%\nOutcome 32: 9%\nOutcome 33: 7%\nOutcome 34: 5%\nOutcome 35: 4%\nOutcome 36: 3%\nOutcome 37: 2%\nOutcome 38: 1.5%\nOutcome 39: 1%\nOutcome 40: 1%\nOutcome 41: 0.5%\nOutcome 42: 0.5%\nOutcome 43: 0.5%\nOutcome 44: 0.5%\nOutcome above 44: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.00594,
+    0.011335,
+    0.031549,
+    0.061644,
+    0.111498,
+    0.181113,
+    0.270487,
+    0.369742,
+    0.473936,
+    0.573191,
+    0.662565,
+    0.73712,
+    0.796855,
+    0.846709,
+    0.886684,
+    0.916778,
+    0.941933,
+    0.957207,
+    0.969518,
+    0.977876,
+    0.984259,
+    0.988665,
+    0.992084
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 23,
+    "declared_percentiles": [
+     {
+      "percentile": 0.005,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.01,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.03,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.06,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.11,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.18,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.27,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.37,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.475,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.575,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.6649999999999999,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.7399999999999999,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.7999999999999998,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.8499999999999999,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.8899999999999999,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.9199999999999999,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.945,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.96,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.972,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.986,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.99,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.993,
+      "value": 44.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 22.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 44.5,
+    "zero_point": null
+   },
+   "question_id": 47324,
+   "reasoning": "**England HPAI cases in poultry and captive birds by 24 December 2026: forecast**\n\n**(a) Time left:** About 10 days. Cases announced up to and including 24 December 2026 count, and the outcome will be known on that date.\n\n**(b) If nothing changed:** The GOV.UK table, last modified 12 December, shows England at 24, after a sixth Driffield premises was confirmed on 12 December. If no further cases were announced, the answer would be 24.\n\n**(c) If the current trend continued:** England has averaged about 0.5\u20130.6 cases per day since late November (14 cases on 25 November, 24 on 12 December). The window from 13 to 24 December is 12 days, which adds roughly 6\u20137 cases and gives a total of about 30\u201331. Confirmations come in clusters, so the spread around this should be wider than a simple steady-rate model suggests. Clusters near Driffield and Northallerton are still active.\n\n**(d) Experts and markets:** Defra rates the wild-bird risk in Great Britain as \"very high\". A 10 December report expects detections across Europe to stay high in the coming weeks. This season is clearly slower than last, but England in 2025-26 still added about 0.5 cases per day through December. There is no market for this question. The question creator's range is 23\u201344.\n\n**(e) Low scenario:** The housing order and biosecurity measures suppress new incursions, the Driffield cluster stops spreading, and only 1\u20133 cases are announced. Holiday-period publishing delays push some confirmations past 24 December. The total ends at 25\u201327.\n\n**(f) High scenario:** H5N5 or a fresh wave of wild-bird incursions hits England, or a dense poultry area such as Norfolk/Suffolk or Lincolnshire starts a large cluster. That would produce more than 1 case per day and a total of 38 or more.\n\n**(g) Traded price:** Not applicable; this is not a traded quantity.\n\nMy central estimate is about 30, with a 90% interval of roughly 25\u201338.\n\nOutcome below 23: 0.5%\nOutcome 23: 0.5%\nOutcome 24: 2%\nOutcome 25: 3%\nOutcome 26: 5%\nOutcome 27: 7%\nOutcome 28: 9%\nOutcome 29: 10%\nOutcome 30: 10.5%\nOutcome 31: 10%\nOutcome 32: 9%\nOutcome 33: 7.5%\nOutcome 34: 6%\nOutcome 35: 5%\nOutcome 36: 4%\nOutcome 37: 3%\nOutcome 38: 2.5%\nOutcome 39: 1.5%\nOutcome 40: 1.2%\nOutcome 41: 0.8%\nOutcome 42: 0.6%\nOutcome 43: 0.4%\nOutcome 44: 0.3%\nOutcome above 44: 0.7%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.021215,
+    0.051309,
+    0.091284,
+    0.151018,
+    0.230513,
+    0.329767,
+    0.429022,
+    0.538156,
+    0.637411,
+    0.716905,
+    0.78652,
+    0.836375,
+    0.876349,
+    0.906444,
+    0.926658,
+    0.946873,
+    0.957207,
+    0.967542,
+    0.977876,
+    0.983271,
+    0.988665,
+    0.99406
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 23,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.02,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.05,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.09,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.15,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.22999999999999998,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.32999999999999996,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.42999999999999994,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.5399999999999999,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.6399999999999999,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.7199999999999999,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.7899999999999998,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.8399999999999999,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.8799999999999999,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.9099999999999999,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.9299999999999999,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.95,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.96,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.97,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.985,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.99,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 44.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 22.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 44.5,
+    "zero_point": null
+   },
+   "question_id": 47324,
+   "reasoning": "**England HPAI cases in poultry and captive birds, 2026\u201127 season, by 24 December 2026: forecast**\n\nMy central estimate is about 29\u201330 cases, with an 80% range of roughly 25 to 35.\n\n(a) **Time left.** About 10 days remain until 24 December. Announcements dated up to and including 24 December count. The resolving GOV.UK table should show the answer within a day or two after that.\n\n(b) **If nothing changed.** The table was last modified on 12 December and showed England at 24. A sixth premises near Driffield was confirmed that day. With no further cases, the answer would be 24.\n\n(c) **If the current trend continued.** Cases have arrived at about 0.5\u20130.6 per day, or 3\u20134 per week, since late November. Over the roughly 12 days from 13 to 24 December, that adds about 6\u20137 cases, giving about 30\u201331.\n\n(d) **Expert expectations.**\n- Defra rates the wild-bird risk \"very high\", and the poultry incursion risk is \"high\" where biosecurity is weak.\n- Scientists expect European detections to stay high in the coming weeks.\n- Active clusters around Driffield and Northallerton tend to produce further linked confirmations.\n- Against that, Europe's season is the slowest since 2020, and the housing order has been in force since 13 November.\n- Last season England's count rose about 0.5 per day through December.\n- There is no market on this question.\n\n(e) **Low scenario.** The clusters burn out, housing and the prevention zone suppress new incursions, and there is a quiet pre-Christmas spell. Only 0\u20132 cases are added, leaving England at 24\u201326.\n\n(f) **High scenario.** The Driffield and Yorkshire clusters keep spreading through surveillance-zone testing. H5N5 reaches English flocks, and a burst like the seven cases between 18 and 25 November recurs. England ends up at 38 or more.\n\n(g) **Traded price.** Not applicable; this is not a traded quantity.\n\nOutcome below 23: 1%\nOutcome 23: 1%\nOutcome 24: 3%\nOutcome 25: 4%\nOutcome 26: 6%\nOutcome 27: 8%\nOutcome 28: 10%\nOutcome 29: 10%\nOutcome 30: 11%\nOutcome 31: 10%\nOutcome 32: 8%\nOutcome 33: 7%\nOutcome 34: 5%\nOutcome 35: 4%\nOutcome 36: 3%\nOutcome 37: 2%\nOutcome 38: 2%\nOutcome 39: 1%\nOutcome 40: 1%\nOutcome 41: 1%\nOutcome 42: 0.5%\nOutcome 43: 0.5%\nOutcome 44: 0.5%\nOutcome above 44: 0.5%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: England HPAI cases, 2026-27 season (as of 14 Dec 2026)**\n\n**Current state**\n- The season began 1 October 2026. The first UK case was in Scotland on 2 October, and the infection was officially confirmed on 19 October 2026 at a premises near Belford, North East England. That was England's first case of the season.\n- England's count has risen steeply since November. Approximate figures from the sources I found:\n  - 11 Nov: England had 6 cases, per the GOV.UK table as reported that day (England 6 H5N1, Scotland 1 H5N1 and 1 H5N5).\n  - ~18 Nov: nine cases had been confirmed in poultry in England between 19 October and 18 November, per a Defra written answer.\n  - 22 Nov: GOV.UK's table on 22 November showed 16 confirmed cases in kept birds since the 2026 to 2027 season began, 15 of H5N1 and one of H5N5, with 12 in England.\n  - 25 Nov: the total number of confirmed cases of highly pathogenic bird flu in England during the 2026/27 season was 14.\n  - 11 Dec: your question states England was 23. I could not open the GOV.UK table to verify this directly.\n- Recent cases: the latest cases were confirmed on 9 December at premises near Little Waltham, Chelmsford, Essex, and Northallerton, North Yorkshire. The Essex case was a backyard flock of geese, ducks and chickens, which is a captive-bird case.\n- Pace: from 14 (25 Nov) to 23 (11 Dec) is about 9 cases in 16 days, roughly 0.5 per day. Between 6 (11 Nov) and 14 (25 Nov) the pace was higher, about 0.6 per day.\n- Policy context: a mandatory housing order issued by the UK Chief Veterinary Officer, Christine Middlemiss, took effect across England on 13 November. Housing does not stop cases; the outbreaks above occurred under it.\n\n**Source conflict to note**\n- The UK total is reported inconsistently. One source says the UK total was 25 cases since the start of October on 11 Dec. Another says 18 recorded across the UK when England was at 14 (26 Nov). Non-England cases were 4 in late November, but a UK total of 25 with England at 23 would imply only 2 non-England cases. So either England's figure is lower than 23, or the UK total is off. This matters for the resolution count. Treat the GOV.UK England Total column, or the dated announcements, as the authority.\n- One outlet (Nature World News) said the figures in that table do not fully add up, which supports caution about the table.\n\n**Scheduled events before 24 December**\n- I found no specific scheduled Defra decision date before 24 December. The housing order from 13 November is in force. Its end date, if any, was not in my results.\n- Scientists expect continued risk: bird flu detections are expected to remain high across Europe in the coming weeks, per a 10 December report.\n- Window: 11 Dec to 24 Dec is about 13 days. Cases announced on 24 December count. I found no announcements after 11 December.\n\n**Base rates from prior seasons (UK totals, all kept birds)**\n- Previous season totals: 100 HPAI cases in 2025 to 2026, 82 in 2024 to 2025 and 207 in 2022 to 2023, as listed by Defra. I did not find the England-only split for 2025-26 or 2024-25 in these results. One 2025-26 article reported 66 cases have been confirmed in England at an earlier point in that season, so the figure rose over time. I did not find the England-only totals for previous seasons by December.\n- I could not find an England-only count for the same point (late December) in prior seasons.\n\n**How the question resolves if nothing changes**\n- If the current pace (about 0.5 per day) continues, England would add roughly 6 cases over the 13 days to 24 December, giving about 29 by that date. This is a mechanical extrapolation, not a forecast. The range is wide, and a slowdown or a burst is plausible.\n- The resolution counts the cumulative England total of cases announced on or before 24 December, per the GOV.UK England Total column or dated announcements. Starting from 23 as of 11 December, the answer equals 23 plus the number of new England announcements dated 12\u201324 December, minus any withdrawn or reclassified cases.\n- Key uncertainties: whether the 23 figure is correct (the UK total conflicts with it), how the table is updated, and whether any cases were announced on 12\u201314 December that I did not find.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (2025-26 England, same calendar point):** Last season England had about 54 HPAI cases by 6 December 2025, 54 have been recorded in England, one in Scotland, seven in Wales and four in Northern Ireland. It reached 56 cases in England by mid-December, 60 cases have been confirmed in England by about 21 December, and England has recorded 65 confirmed cases by 29 December. So the 2025-26 England count was roughly 60 to 65 by 24 December (my interpolation). A GOV.UK snapshot in my results showed England at 79 for 2025-26, which conflicts with these press figures, so I could not settle that. By comparison, the 2026-27 England count of about 24 by 12 December is well under half last season's pace at the same date.\n\n**Primary source:** The GOV.UK page was last modified 12 December 2026. Its 2026-27 table shows England: 0 \u00b7 24 \u00b7 24, with a UK Total: 1 \u00b7 27 \u00b7 28 (the table I saw does not show a Northern Ireland row, so the UK sum is unclear). The England total of 24 fits the first rundown's 23 on 11 December, since a sixth premises near Driffield, East Riding of Yorkshire was confirmed on 12 December. I could not see the \"Show all updates\" log, so per-case announcement dates after 12 December are unverified.\n\n**Strongest evidence against the rundown's extrapolation:**\n- The current pace is lumpy. Seven commercial poultry outbreaks were confirmed in England between 18 and 25 November alone, and then the count rose more slowly. From 14 (25 November) to 24 (12 December) is about 0.6 per day, but the cases came in clusters, so a quiet spell is plausible.\n- The rundown's 0.5 per day average may overstate things. Last year's England count rose from 54 to 65 between 6 and 29 December, about 0.5 per day, which suggests a steady rate is more likely than a sharp slowdown. This weakens the case against a steady pace rather than supporting a drop.\n- Nothing I found shows a withdrawal or reclassification, so the cumulative count is not obviously shrinking.\n\n**Already decided?** No. The count is cumulative and only rises unless a case is withdrawn. Nothing in the results suggests a resolution-relevant change has already occurred. The main risk is the source conflict: the UK total of 25 reported in press does not match the table's 28, so the England figure should be checked against the table's dated log.\n\n**Could not find:** any announcements dated 13\u201314 December; the GOV.UK \"Show all updates\" log; England-only totals for 2024-25 by late December; and any scheduled decision on the housing order's end date.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T04:08:10.817117+00:00",
+ "scheduled_resolution_time": "2026-12-24T23:59:00+00:00",
+ "status": "forecast",
+ "title": "How many HPAI cases in poultry and other captive birds will England have confirmed in the 2026-27 season by 24 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/47073"
+}

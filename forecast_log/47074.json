@@ -1,0 +1,458 @@
+{
+ "accessed_at": "2026-12-14T04:06:54.198909+00:00",
+ "close_time": "2026-12-14T07:04:12+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.372714,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.074596,
+   "in": 7894,
+   "out": 2151,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000912,
+   "in": 3818,
+   "out": 1061,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014798,
+   "in": 3064,
+   "out": 867,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.030008,
+   "in": 7894,
+   "out": 1422,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 20,
+   "cost": 0.008885,
+   "in": 39688,
+   "out": 9832,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024985,
+   "in": 35036,
+   "out": 2963,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02432,
+   "in": 26460,
+   "out": 3348,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.19344,
+   "in": 19735,
+   "out": 5725,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00077,
+   "in": 2272,
+   "out": 1085,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T07:04:12+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T04:08:08.186563+00:00",
+ "num_forecasters": 25,
+ "open_time": "2026-12-14T04:04:12+00:00",
+ "post_id": 47074,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "NORMAL",
+    "probability": 0.013333333333333338
+   },
+   {
+    "option_name": "ADVISORY",
+    "probability": 0.7455555555555555
+   },
+   {
+    "option_name": "WATCH",
+    "probability": 0.22111111111111115
+   },
+   {
+    "option_name": "WARNING",
+    "probability": 0.020000000000000004
+   }
+  ]
+ },
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47325,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "NORMAL",
+      "probability": 0.01
+     },
+     {
+      "option_name": "ADVISORY",
+      "probability": 0.75
+     },
+     {
+      "option_name": "WATCH",
+      "probability": 0.23
+     },
+     {
+      "option_name": "WARNING",
+      "probability": 0.01
+     }
+    ]
+   },
+   "question_id": 47325,
+   "reasoning": "(a) About 11 days remain until the December 25, 2026 update is issued.\n\n(b) The status quo is WATCH, since the level is WATCH as of December 12\u201313. That is a weak anchor, though. WATCH only tracks an episode being imminent or underway, and HVO drops back to ADVISORY within hours after each episode ends.\n\n(c) Unexpected outcomes:\n- Episode 58 fountains around December 13\u201316, the level drops to ADVISORY, and no precursory activity for episode 59 has begun by December 25. This is the most likely path, and it gives ADVISORY.\n- Episode 58 is delayed far longer, so WATCH persists through December 25. This is unlikely.\n- Episode 59 precursors start around December 24\u201325 and HVO raises the level to WATCH. This is plausible.\n- WARNING or NORMAL are very unlikely.\n\nTiming estimate: episode 58 probably occurs between December 13 and 17. Gaps between episodes have been about 18\u201319 days, but this one is stretched. If episode 58 occurs around December 15, a gap of 18 days puts episode 59 around January 2. Precursors began about 2\u20135 days before the last few episodes. Episode 58's precursors began December 8, with fountaining expected around December 13\u201316, which is about 5\u20138 days of precursors. If episode 59 follows an 18\u201325 day gap, its precursors could start around December 28 or later. So by December 25 the level is most likely ADVISORY.\n\nChance of WATCH on December 25:\n- Episode 58 still not occurred by December 25: about 5%.\n- Episode 59 precursors already underway: about 15\u201320%.\n- Gap-length uncertainty: the gaps were 19 and 18 days, and the previous gap was 53 days (episode 54\u219255), so long pauses are possible. That works against WATCH.\n\nI estimate WATCH at about 22%, ADVISORY at about 75%, and WARNING and NORMAL at about 1\u20132% each.\n\nOption_A: 0.01\nOption_B: 0.75\nOption_C: 0.23\nOption_D: 0.01",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "NORMAL",
+      "probability": 0.01
+     },
+     {
+      "option_name": "ADVISORY",
+      "probability": 0.74
+     },
+     {
+      "option_name": "WATCH",
+      "probability": 0.24
+     },
+     {
+      "option_name": "WARNING",
+      "probability": 0.01
+     }
+    ]
+   },
+   "question_id": 47325,
+   "reasoning": "(a) About 11 days remain until the December 25, 2026 update, which is the one that resolves the question.\n\n(b) The status quo is WATCH, which has been in force since December 8. Episode 58's precursory activity is unusually drawn out, and the forecast window has slipped repeatedly. Even so, the status quo is unlikely to hold for 11 more days, because HVO drops the level to ADVISORY within hours to a day after each episode ends.\n\n(c) The question turns on where episode 58 and the next cycle fall relative to December 25.\n\nEpisode 58 most likely occurs between about December 14 and 18, and the level then drops back to ADVISORY. The gap after previous episodes has been roughly 17\u201319 days. If episode 58 occurs around December 15, the next precursory window would start around December 29 to January 3, after December 25. If episode 58 slips later, say to December 20 or beyond, the next episode would fall further out, so ADVISORY would still be the likely level on December 25.\n\nScenarios where WATCH holds on December 25:\n- Episode 58 is delayed further, past December 25. This is unlikely, since the buildup is already long, but possible with maybe 5% probability.\n- Episode 58 occurs in the days just before December 25, and the level has not yet dropped. This is unlikely because HVO drops the level quickly.\n- Episode 59 precursors begin early, by about December 24 or 25. This would require a short gap after episode 58, for example if episode 58 happens on about December 14 and the gap is 10 days. Gaps are typically 17\u201319 days, but the precursory phase for episode 58 was long, so the gap between episodes could be shorter. HVO has raised the level when overflows begin, a few days before fountaining. If episode 58 occurs December 14\u201315 and the next gap is about 18 days, precursors would start around December 29 or later. A gap of 10 days or fewer is unlikely.\n\nOverall, I put WATCH at about 22%, ADVISORY at about 74%, and small probabilities on WARNING (about 1%) and NORMAL (about 1%).\n\nOption_A: 0.01\nOption_B: 0.74\nOption_C: 0.24\nOption_D: 0.01",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "NORMAL",
+      "probability": 0.015
+     },
+     {
+      "option_name": "ADVISORY",
+      "probability": 0.74
+     },
+     {
+      "option_name": "WATCH",
+      "probability": 0.23
+     },
+     {
+      "option_name": "WARNING",
+      "probability": 0.015
+     }
+    ]
+   },
+   "question_id": 47325,
+   "reasoning": "(a) About 11 days remain until the December 25, 2026 update is issued (today is December 14).\n\n(b) The status quo is WATCH, which is the current level. However, WATCH is only held around fountaining episodes. HVO has usually dropped to ADVISORY within about a day after each episode ends. The most likely baseline for a random day in this eruption is therefore ADVISORY, because the pauses are long and WATCH is only in force for a few days around each episode.\n\nThe assistant's research is somewhat inconsistent. It mentions a \"brief move to WARNING\", which conflicts with the background saying WARNING was never used, so I discount it.\n\nThe timing of episode 58 matters. It was forecast for Dec 12\u201315 and has been delayed repeatedly. It will probably occur by about Dec 15\u201318. After it ends, the level drops to ADVISORY. The next episode would then come roughly 17\u201319 days later, around Jan 2\u20135. Precursory overflows start a few days before fountaining, so WATCH would be raised around Dec 30\u2013Jan 2 or later. The Dec 25 update would then most likely read ADVISORY.\n\nThere are two risks to this. The first is that episode 58 is delayed much longer, until Dec 25 or later. The build-up has been unusually drawn out, but 11 more days seems unlikely. The second is that episode 58 happens around Dec 15 and episode 59 follows unusually fast, with precursory activity starting by Dec 24\u201325. The gap would need to be about 9\u201310 days, which is shorter than any recent gap. The WATCH raise can also come days before fountaining, so a ~14-day gap would be enough to put the level at WATCH on Dec 25. That is possible if episode 58 occurs Dec 11\u201312, but it has not yet occurred as of Dec 12\u201313. If episode 58 happens around Dec 15, the next episode would be expected around Jan 2, and the precursory window would be Dec 29\u201331. This leaves a small chance of WATCH on Dec 25.\n\n(c) The unexpected outcome would be episode 58 delayed to the Dec 22\u201326 window, or a sudden change in the eruption's behavior, so that WATCH is still in force on Dec 25. Another possibility is an eruption pause that leads to NORMAL, or a hazardous change that leads to WARNING. Both are very unlikely.\n\nI estimate WATCH at about 22%, ADVISORY at about 74%, WARNING at about 1.5%, and NORMAL at about 1.5%.\n\nOption_A: 0.015\nOption_B: 0.74\nOption_C: 0.23\nOption_D: 0.015",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "NORMAL",
+      "probability": 0.02
+     },
+     {
+      "option_name": "ADVISORY",
+      "probability": 0.76
+     },
+     {
+      "option_name": "WATCH",
+      "probability": 0.2
+     },
+     {
+      "option_name": "WARNING",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47325,
+   "reasoning": "(a) **Time left:** About 11 days. The outcome will be known when HVO issues its K\u012blauea daily update on the morning of December 25, 2026 (HST).\n\n(b) **Status quo:** The level is WATCH/ORANGE today, because episode 58's precursory overflows are under way. If nothing changed, the December 25 header would read WATCH. However, the status quo is tied to a short-lived phase of the eruption cycle. Under HVO's protocol, WATCH covers precursors and fountaining, and every recent episode (55, 56, 57) ended with a same-day or next-day drop to ADVISORY. The relevant \"status quo\" is therefore the cycle itself, not today's level.\n\n**Expected path:**\n- HVO now forecasts episode 58 for December 13\u201315. Even with further slippage, it very likely fountains and ends well before December 25, followed by a return to ADVISORY.\n- Recent episode spacing is about 18\u201321 days. With 57\u219258 at roughly 21\u201322 days, episode 59 would fall around January 2\u20135.\n- Episode 58's precursors began about six days before fountaining. On that pattern, WATCH would be raised again around December 27\u201331, after December 25.\n- So the most likely header on December 25 is ADVISORY.\n\n(c) **Unexpected scenarios:**\n- **WATCH because the cycle runs faster.** Gaps have been about 7\u201312 days at times during this eruption. If the pause after episode 58 is unusually short, or precursory overflows begin very early, WATCH could be in place on the morning of December 25.\n- **WATCH because episode 58 stalls.** Its build-up could drag on for another ten days. This is unlikely given the trend, but the forecast windows have already slipped four times.\n- **WARNING.** A fissure outside the caldera, a rift-zone intrusion or an unusually hazardous episode could prompt WARNING/RED. This is rare.\n- **NORMAL.** The eruption could end outright and HVO could step down to NORMAL. This is very unlikely within 11 days; HVO would almost certainly hold at ADVISORY for some time.\n\nOption_A: 0.02\nOption_B: 0.76\nOption_C: 0.20\nOption_D: 0.02",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "NORMAL",
+      "probability": 0.01
+     },
+     {
+      "option_name": "ADVISORY",
+      "probability": 0.77
+     },
+     {
+      "option_name": "WATCH",
+      "probability": 0.2
+     },
+     {
+      "option_name": "WARNING",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47325,
+   "reasoning": "(a) **Time left:** About 11 days. The outcome is known when HVO issues its daily update on the morning of December 25, 2026 (HST).\n\n(b) **Status quo:** WATCH/ORANGE has been in effect since December 8 while precursors for episode 58 continue. If nothing changed, the header would read WATCH. But the status quo is very unlikely to hold for 11 more days. Episode 58 is forecast for December 13\u201315, and HVO has lowered the level to ADVISORY on the same day each recent episode ended.\n\n(c) **Unexpected-outcome scenario:** The level could be WATCH on December 25 in either of two ways:\n- Episode 58 stalls for another 10 or more days. This seems unlikely, but the build-up has already slipped through four forecast windows.\n- The repose after episode 58 shortens to about 7\u20139 days, as happened at times in 2025. HVO would then raise WATCH for episode 59's precursors around December 22\u201325.\n\nLess plausibly, a fountaining episode that sends lava beyond the closed caldera, or a rift intrusion or eruption, could bring WARNING. A return to NORMAL is essentially excluded while the eruption continues.\n\n**Reasoning:** Suppose episode 58 fountains around December 14\u201316 and the level drops to ADVISORY that day. The recent spacing is about 18 days between episodes, with WATCH raised roughly 15 days after the previous episode (November 23 \u2192 December 8). That puts the next WATCH around December 29\u201331, after December 25. So ADVISORY is the most likely header.\n\nThe main risks are timing variability: the repose could shorten, episode 58 could slip further, or precursors could start early. These leave a meaningful chance of WATCH.\n\nOption_A: 0.01\nOption_B: 0.77\nOption_C: 0.20\nOption_D: 0.02",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "NORMAL",
+      "probability": 0.02
+     },
+     {
+      "option_name": "ADVISORY",
+      "probability": 0.75
+     },
+     {
+      "option_name": "WATCH",
+      "probability": 0.21
+     },
+     {
+      "option_name": "WARNING",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47325,
+   "reasoning": "(a) **Time left:** About 11 days. The outcome is known when HVO issues its K\u012blauea daily update on the morning of December 25, 2026 (HST).\n\n(b) **Status quo:** The header currently reads WATCH, because precursors for episode 58 have been under way since December 8. But WATCH under HVO's protocol is tied to a specific episode, not a lasting state. Episode 58 is forecast for December 13\u201315. After each recent episode (55, 56, 57), HVO lowered the level to ADVISORY the same day or the next. So the realistic baseline for December 25 is ADVISORY during the pause after episode 58.\n\n**Timing analysis:**\n- Recent gaps between episodes have been about 18\u201322 days. Episode 57 was November 23, and episode 58 is expected around December 14\u201315.\n- That puts episode 59 around January 1\u20135.\n- WATCH has been raised a few days to about a week before fountaining. Episode 58's lead-up was an unusually long 6\u20137 days.\n- So the next WATCH would likely start around December 27 to January 1. That is after December 25, but not by a wide margin.\n- WATCH on December 25 would require one of the following:\n  - Episode 58 slips by more than a week.\n  - The pause after 58 is unusually short, around 10 days or less.\n  - Episode 59 has an even longer lead-up.\n\n(c) **Unexpected scenarios:**\n- Episode 58 keeps stalling with protracted overflows into late December, so WATCH persists through December 25.\n- Episode 58 shifts unusually (for example, fountaining spreads outside the caldera, or vigorous activity threatens infrastructure), prompting WARNING.\n- The eruption ends after episode 58 and the level eventually drops toward NORMAL. This is very unlikely within 10 days, since HVO would hold ADVISORY for a long time first.\n- The holiday is not a real risk: if HVO skips the December 25 update, the fallback rule uses the most recent update before December 26.\n\n**Weighing:** I put most of the weight on ADVISORY. WATCH keeps a meaningful share because the timing is close and episode 58 has already slipped repeatedly. WARNING and NORMAL get small tail probabilities.\n\nOption_A: 0.02\nOption_B: 0.75\nOption_C: 0.21\nOption_D: 0.02",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "NORMAL",
+      "probability": 0.01
+     },
+     {
+      "option_name": "ADVISORY",
+      "probability": 0.72
+     },
+     {
+      "option_name": "WATCH",
+      "probability": 0.24
+     },
+     {
+      "option_name": "WARNING",
+      "probability": 0.03
+     }
+    ]
+   },
+   "question_id": 47325,
+   "reasoning": "**(a) Time left:** About 11 days. The outcome will be known when HVO issues its K\u012blauea daily update on the morning of December 25, 2026 (HST).\n\n**(b) Status quo:** The level is WATCH today. Precursory overflows for episode 58 have been running since December 8. HVO's latest forecast window for fountaining is December 13\u201315.\n\nHowever, the status quo is not stable over 11 days. HVO's protocol ties WATCH to precursors and fountaining, and in recent episodes it has lowered the level to ADVISORY the same day an episode ends. So the \"nothing unexpected happens\" path is:\n- Episode 58 fountains within the next day or two.\n- The level drops to ADVISORY around December 14\u201316.\n- The level stays at ADVISORY through the next pause.\n\n**Timing of episode 59:**\n- Recent spacing between episodes has been about 18\u201321 days. Episode 57 was November 23, and episode 58 looks likely around December 14\u201315.\n- On that spacing, episode 59 would fall around January 1\u20135.\n- For episode 58, precursors and the WATCH raise came about 15 days after the prior episode and about 6 days before fountaining.\n- Applying the same pattern, the WATCH raise for episode 59 would land around December 29\u201330. That is after December 25, so ADVISORY is the most likely header.\n\n**(c) Unexpected scenarios:**\n- **WATCH:** This could happen in two ways:\n  - Episode 58 keeps slipping well beyond December 15, as it already has several times, and is still pending or only just finished around December 25.\n  - The pause before episode 59 is unusually short, so precursory overflows start by about December 23\u201325.\n- **WARNING:** Fountaining could escape the closed caldera, or a new vent or rift intrusion could open outside the summit. HVO has used WARNING briefly earlier in this eruption, so this is possible but unlikely.\n- **NORMAL:** The eruption would have to end abruptly and HVO would have to decide to drop two levels within 10 days. This is very unlikely.\n\n**Weighing:** ADVISORY is the strong favourite. WATCH carries meaningful weight because of the repeated delays to episode 58 and the possibility of early precursors for episode 59. WARNING and NORMAL are tail risks.\n\nOption_A: 0.01\nOption_B: 0.72\nOption_C: 0.24\nOption_D: 0.03",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "NORMAL",
+      "probability": 0.01
+     },
+     {
+      "option_name": "ADVISORY",
+      "probability": 0.72
+     },
+     {
+      "option_name": "WATCH",
+      "probability": 0.25
+     },
+     {
+      "option_name": "WARNING",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47325,
+   "reasoning": "**(a) Time left:** The outcome will be known with the HVO daily update on the morning of December 25, 2026 (HST), about 11 days from now.\n\n**(b) Status quo:** The level is currently WATCH, because episode 58's precursory overflows began December 8. But WATCH is tied to an imminent or ongoing episode, not to the pauses between episodes. Each recent episode (55, 56 and 57) was followed by a drop to ADVISORY within about a day, so the effective resting state between episodes is ADVISORY.\n\n**Timeline reasoning:**\n- **Episode 58:** HVO's latest forecast window is December 13\u201315. Even with further slippage, fountaining is very likely to start and end well before December 25. The level would then drop to ADVISORY around December 14\u201317.\n- **Episode 59 timing:** Recent gaps have been 19 days (55\u219256), 18 days (56\u219257) and about 21 days (57\u219258, if fountaining comes around December 14). That puts episode 59 roughly around January 1\u20135.\n- **When WATCH would return:** HVO raises the level when precursory overflows begin, which this cycle was about 6 days before fountaining. On that pattern, WATCH for episode 59 would likely return around December 26\u201330, just after December 25.\n- **Uncertainty:** December 25 is close enough to that window that a shorter gap or an earlier start of overflows would put WATCH in force that day.\n\n**(c) Unexpected scenarios:**\n- Episode 58 slips by a week or more, with protracted precursors continuing to around December 25, so WATCH persists.\n- Episode 58 comes quickly and episode 59's precursors start early (a gap of 14\u201316 days), so WATCH is in force on December 25.\n- A larger change, such as a rift-zone intrusion or an eruption outside the caldera, could bring WARNING. This is unlikely given that 2026 fountaining has stayed confined to the closed summit caldera.\n- The eruption ends and HVO goes to NORMAL. This is very unlikely within 11 days, since NORMAL has not been used since the eruption began.\n\n**Weighting:** ADVISORY is the most likely outcome. WATCH keeps substantial probability because December 25 sits near the edge of the expected window for episode 59's precursors.\n\nOption_A: 0.01\nOption_B: 0.72\nOption_C: 0.25\nOption_D: 0.02",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "NORMAL",
+      "probability": 0.02
+     },
+     {
+      "option_name": "ADVISORY",
+      "probability": 0.71
+     },
+     {
+      "option_name": "WATCH",
+      "probability": 0.24
+     },
+     {
+      "option_name": "WARNING",
+      "probability": 0.03
+     }
+    ]
+   },
+   "question_id": 47325,
+   "reasoning": "**(a) Time left:** About 11 days. The outcome will be known when HVO posts its K\u012blauea daily update on the morning of December 25, 2026 (HST).\n\n**(b) Status quo:** The level today is WATCH/ORANGE. It was raised on December 8 because of precursory overflows ahead of episode 58, which had not started as of December 13. HVO's latest window for episode 58 is December 13\u201315.\n\nBut WATCH is tied to individual episodes, not to the eruption as a whole. Every recent episode (55, 56, 57) ended with a drop to ADVISORY on the same day or the next. So the realistic baseline is a return to ADVISORY within a day after episode 58 ends, followed by a pause. On December 25 the level then depends on where the cycle stands:\n\n- If episode 58 fountains around December 14\u201316 and recent spacing of about 17\u201319 days holds, episode 59 lands around December 31 to January 4.\n- HVO typically raises to WATCH only a few days before fountaining, so December 25 would most likely fall in a pause, at ADVISORY.\n\n**(c) Unexpected scenarios:**\n\n- **Late or slipped episode 58 (WATCH):** The lead-up has already slipped through four forecast windows. If it keeps dragging, or fountains late (around December 20\u201322) and the level stays up, WATCH could hold.\n- **Short pause (WATCH):** Earlier in this eruption some pauses were only about 7\u201310 days. If episode 59's precursors begin by about December 23\u201325, WATCH would show on the 25th.\n- **WARNING:** An unusual vent opening, flank or rift intrusion, or lava leaving the closed caldera could prompt WARNING. HVO has not used it in 2026, so this is low but not negligible.\n- **NORMAL:** This would require the eruption to clearly end and HVO to declare it over, which is unlikely within 10 days of an episode.\n\n**Weighing:** ADVISORY is the most likely snapshot because the pause after episode 58 will very probably include December 25. WATCH keeps meaningful weight because of the drawn-out, uncertain timing and the chance of a shorter pause. WARNING and NORMAL get small tail probabilities.\n\nOption_A: 0.02\nOption_B: 0.71\nOption_C: 0.24\nOption_D: 0.03",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "NORMAL",
+      "probability": 0.01
+     },
+     {
+      "option_name": "ADVISORY",
+      "probability": 0.79
+     },
+     {
+      "option_name": "WATCH",
+      "probability": 0.18
+     },
+     {
+      "option_name": "WARNING",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47325,
+   "reasoning": "**(a) Time left:** About 11 days. The outcome will be known with the HVO daily update issued mid-morning HST on December 25, 2026.\n\n**(b) Status quo:** The level is currently WATCH/ORANGE, because episode 58's precursory overflows have been running since December 8. But the status quo here is not stable. HVO raises the level to WATCH ahead of each episode and drops it back to ADVISORY the same day the episode ends. It did this for episodes 55 and 57. So the \"default\" state between episodes is ADVISORY.\n\n**(c) Unexpected scenarios:**\n- **WATCH on Dec 25 via a stall:** Episode 58 keeps slipping, as it already has through four forecast windows, and drags on past December 25.\n- **WATCH on Dec 25 via a short pause:** Episode 58 happens around December 14\u201315, but episode 59's precursors arrive unusually fast, within about 10 days. HVO then raises the level again before December 25.\n- **WARNING:** A change in eruptive style, such as an eruption outside the closed caldera, or high effusion threatening infrastructure. This is very unlikely.\n- **NORMAL:** The eruption ends abruptly and HVO quickly lowers the level. This is extremely unlikely within 11 days.\n\n**Rationale:** Episode 58 is forecast for December 13\u201315, and HVO's protocol drops the level to ADVISORY right after fountaining ends. Recent spacing between episodes has been 18\u201321 days. That puts episode 59 around January 1\u20135. Since the lead-up can run about 6 days, the next WATCH would likely begin around December 26\u201330. December 25 therefore most likely falls in the pause, which means ADVISORY.\n\nThere is real uncertainty, though:\n- The forecasting of this episode has been drawn out.\n- Pauses earlier in the eruption were sometimes shorter.\n- An early precursor onset could overlap December 25.\n\nThat leaves meaningful probability on WATCH.\n\nOption_A: 0.01\nOption_B: 0.79\nOption_C: 0.18\nOption_D: 0.02",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: K\u012blauea volcano alert level, for the USGS HVO update dated December 25, 2026**\n\n**Current state (as of the latest sources, December 12\u201313, 2026)**\n- The alert level is WATCH, with aviation color code ORANGE. The December 12 daily update lists this in its header, and the USGS notice page also shows it. Saturday, December 12, 2026, 10:38 AM HST is the most recent dated HVO daily update I found. A December 13 local news report says the level remains at WATCH, but it was waiting on HVO's Sunday report, so I did not find a December 13 USGS update.\n- Path to WATCH: the level was ADVISORY on December 4. HVO raised the Alert Level for K\u012blauea from ADVISORY to WATCH in a notice issued December 8, 2026, when low-level precursory overflows began ahead of episode 58.\n- Episode 58 has not yet happened as of the latest update I found. The December 12 summary says precursory activity for episode 58 began on December 8 and continues, and forecast models placed the episode between Dec. 12 and 15. Earlier forecast windows (December 9\u201313, then December 11\u201313) were missed, and HVO said the build-up is unusually drawn out.\n- Context: the eruption in Halema\u02bbuma\u02bbu has been episodic since December 23, 2024. Episode 57 was on November 23, 2026. HVO also notes that lava fountaining episodes generally last less than 12 hours and are separated by pauses of two or more weeks.\n\n**Scheduled before the question closes**\n- No fixed scheduled event (review, decision date, or policy change) that I could find. HVO issues regularly scheduled daily updates and issues notices when activity changes.\n- The main uncertainty is the timing of episode 58. Its forecast window (December 12\u201315) falls well before December 25.\n- I did not confirm whether HVO issues daily updates on Friday, December 25 (a holiday). The question's fallback rule covers this: if no update is issued that day, the most recent update before December 26 governs.\n\n**Base rates and past behavior**\n- Alert changes have been frequent during this eruption. I found records of several changes: ADVISORY to WATCH (December 8, 2026), a brief move to WARNING, and then a return to WATCH, with HVO saying that the initial high effusion rates are declining, and no infrastructure is threatened. I did not find dates for the WARNING step or for the earlier changes, so I can't count how often they occurred.\n- The level appears to drop back after an episode ends. Episode 57 ended in late November, and the level was ADVISORY by December 4. I did not find the exact date of that downgrade, so I can't say how many days it took.\n- Within the current cycle, the level has been WATCH since December 8, a span of about 6 days as of December 14.\n\n**How the question resolves if nothing changes**\n- If the status quo holds through December 25, the header would read WATCH. That is the value shown in the latest updates I found.\n- A change is most likely tied to episode 58. If fountaining starts and ends, HVO could lower the level, as it did after earlier episodes. Episode 58 may also not start before December 25, in which case WATCH would likely remain. I found no source that says how HVO will handle the level after episode 58.\n\n**Source conflicts and gaps**\n- Some news outlets (for example, the Weatherboy and Wisevoter articles) describe episode 58 as having started or being underway. The official USGS updates I found through December 12 say the episode had not yet begun, so I used the USGS statements.\n- I could not confirm the USGS update schedule for December 25 or any holiday policy.\n- Some search results were undated or had inconsistent metadata, so I relied on the dated USGS notices and daily updates where possible.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source status.** I found no USGS header for December 13 or later. The latest USGS-hosted material I saw is a K\u012blauea daily update issued December 13 at 19:27 UTC. Its excerpt says forecast window: December 13\u201315 and that sustained episode 58 lava fountaining is likely to begin between December 13 and 15. That excerpt does not show the header level, so WATCH on December 13 rests on local reporting, not the USGS header.\n\n**Base rate.** Under the protocol HVO adopted in April 2026, the level goes to WATCH when an episode starts or is imminent, and drops to ADVISORY when it ends. K\u012blauea Alert Level and Aviation Color Code will be lowered to ADVISORY/YELLOW at the end of an episode. Recent cycles:\n- Episode 55 (Oct 17): fountained 720 feet for under 6 hours, and the level was lowered the same day after a 53-Day Pause (headline).\n- Episode 57 (Nov 23): fountaining ran from 12:15 a.m. to 6 a.m. HST, and the drop came the same day, at 16:04 UTC.\n- Episode 58: the level was raised to WATCH on December 8, so it has been WATCH for about six days.\n\nI could not count all alert changes since episode 44, so I cannot give a full frequency. The first rundown's \"ADVISORY by December 4\" is superseded: the drop after episode 57 was same-day.\n\n**Strongest evidence against WATCH on December 25:**\n- Each completed episode in this sequence ended with a same-day drop to ADVISORY. If episode 58 starts and ends before December 25, WATCH would be unlikely to persist that day.\n- The protocol means WATCH tracks precursors and fountaining, not the pauses between them.\n\n**Strongest evidence against ADVISORY on December 25:**\n- Episode 58's precursors have run more than five days, and HVO calls the buildup a protracted lead-up. If fountaining is still ongoing or imminent on December 25, WATCH would stand.\n- The December 13 report says overflows are continuing, which suggests precursory activity has not ended.\n\n**Already decided?** No. The question turns on episode 58's timing, which has slipped repeatedly. Earlier forecast windows were December 7\u201315, then December 9\u201313, then December 11\u201313, and then December 13\u201315.\n\n**Could not find:** the December 13 or 14 USGS header; any USGS statement on the December 25 holiday schedule; any record of WARNING dates beyond episode 43's protocol note; and whether episode 58 has begun.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T04:07:29.594818+00:00",
+ "scheduled_resolution_time": "2026-12-25T22:00:00+00:00",
+ "status": "forecast",
+ "title": "What volcano alert level will USGS HVO list for K\u012blauea in the daily update issued on December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/47074"
+}
