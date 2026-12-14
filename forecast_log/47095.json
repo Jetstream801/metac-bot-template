@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-14T20:17:20.059402+00:00",
+ "close_time": "2026-12-14T23:16:05+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.245359,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000728,
+   "in": 3251,
+   "out": 806,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.009482,
+   "in": 2606,
+   "out": 427,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.023138,
+   "in": 6854,
+   "out": 943,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003159,
+   "in": 24772,
+   "out": 1366,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03818,
+   "in": 66105,
+   "out": 3140,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02462,
+   "in": 27076,
+   "out": 3824,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.14524,
+   "in": 17135,
+   "out": 3835,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000812,
+   "in": 2202,
+   "out": 1184,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T23:16:05+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T20:18:27.401250+00:00",
+ "num_forecasters": 7,
+ "open_time": "2026-12-14T20:16:05+00:00",
+ "post_id": 47095,
+ "prediction": 0.33997146446246296,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47346,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.37,
+   "question_id": 47346,
+   "reasoning": "(a) Time left: 11 days, until Dec 25, 2026, with the box score final that evening.\n\n(b) Status quo: Giannis keeps playing as Miami's primary scorer at about 28 ppg. The 30-point threshold sits just above his average, so the status quo is a slight lean to NO on any given game, at roughly 35-42% for 30+.\n\n(c) NO scenario: Boston's elite defense holds him to the mid-20s, or Miami's game flow (a blowout, foul trouble, or minute limits) caps his scoring. He could also miss the game with a toe or groin issue, which resolves NO. He has missed 2 of about 24 games, so the absence risk is roughly 8-10%.\n\n(d) YES scenario: He plays 35 or more minutes in a close, nationally televised game and gets to the line often. He has scored 30+ in 3 of 6 career Christmas games, and he scored 30+ in about 40-45% of games this season.\n\nEstimate: if he plays, P(30+) is about 40%. His 28 ppg average with a standard deviation of 8-9 gives about 40-43% for 30 or more. Boston's strong defense trims that slightly, and his Christmas history adds a little. Multiplying by a ~92% chance he plays gives about 0.92 \u00d7 0.40 \u2248 37%.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.35,
+   "question_id": 47346,
+   "reasoning": "(a) Time left: about 11 days until the Dec 25 game, with the result known that evening.\n\n(b) Status quo: Giannis plays for Miami and averages about 28 points. A 30+ game is a substantial minority outcome, roughly 35\u201340% of games. The status quo for a specific threshold is therefore NO.\n\n(c) No scenario: He scores 22\u201328 points against Boston's elite defense, or he sits out with toe soreness or rest, or he leaves the game early in a blowout. Any of these gives NO.\n\n(d) Yes scenario: He plays about 35 minutes, gets to the line often, and has an efficient night of 31\u201336 points. He has hit 30+ in three of six Christmas games, and the Heat keep the game close.\n\nEstimate: With a mean of about 28 and an SD of about 8.5, P(\u226530) is about 41% when he plays. The reconstructed season count gives about 40%. Boston's defense lowers this a bit, to about 37%. Christmas is a high-motivation game, which raises it slightly. Injury or absence risk is about 8\u201310%, which also lowers it. His last five games average about 27, with 21 and 23 in the two most recent. That puts the final estimate at about 0.9 \u00d7 0.40 \u2248 36%.\n\nProbability: 35%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.34,
+   "question_id": 47346,
+   "reasoning": "(a) Time left: 11 days, from Dec 14 to Dec 25, 2026. The result is known after the game that afternoon.\n\n(b) Status quo: Giannis keeps playing as Miami's primary scorer at about 28 ppg, and the 30-point threshold sits slightly above his mean. The status quo for any one game is therefore NO, since he scores 30+ in roughly 40% of games.\n\n(c) No scenario: He scores in the 20s against Boston's elite defense, which has beaten Miami 10 of the last 11 meetings. He could also sit out with toe or groin soreness, get into foul trouble, or see reduced minutes in a blowout. Any of these produces a NO.\n\n(d) Yes scenario: He plays about 35 minutes in a high-intensity Christmas game, gets to the line often, and scores 30+. He has done that in 3 of 6 Christmas games, and the Heat need his scoring against a strong team.\n\nProbability estimate:\n- The mean is about 28 and the SD about 8\u20139. P(\u226530) conditional on playing is about 0.40, given the 29.5 continuity cutoff and a slight right skew. The empirical rate this season is about 40\u201345%.\n- Boston's defense lowers that slightly, to about 0.37\u20130.38.\n- The chance he doesn't play is about 8\u201310%, given recent toe and groin issues and 11 days to go.\n- Overall: 0.91 \u00d7 0.38 \u2248 0.35.\n\nProbability: 34%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.33,
+   "question_id": 47346,
+   "reasoning": "(a) **Time left:** The game tips at 2:30 p.m. ET on December 25, 2026, about 11 days from today (Dec. 14). The outcome will be known that afternoon.\n\n(b) **Status quo:** No game has been played, so the default is the question's NO path unless he reaches 30. The more useful \"status quo\" is his current scoring profile. He averages about 28 points and has scored 30+ in roughly 40\u201345% of games this season, so NO is somewhat more likely than YES in any given game.\n\n(c) **NO scenario:** His toe or groin soreness flares up and he sits or plays limited minutes. Or Boston's elite defense walls off the paint and sends help early, and he finishes with 22\u201327 points. Foul trouble or a lopsided game that shortens his minutes would also keep him under 30.\n\n(d) **YES scenario:** He is healthy on one day of rest and plays heavy minutes in a nationally televised, competitive game. He dominates in transition and at the line and posts 30+, as he did in half of his six Christmas Day appearances.\n\n**Rationale:**\n- **Season base rate:** My assistant's tally gives about 8\u20139 games of 30+ in 20 games (40\u201345%). His career rate is about 35%.\n- **Matchup:** Boston's defense (about 104 points allowed per 100 possessions) should pull his scoring down somewhat.\n- **Health:** He has had recent toe and groin flags, and his last two games were 21 and 23 points, which suggests he may be playing hampered. I estimate about a 10% chance he misses the game or is meaningfully limited.\n- **Upside:** Star usage on national TV and a competitive game help a little.\n\nConditional on playing, I estimate about 37\u201338%. After accounting for the risk he doesn't play, the estimate is about 33%.\n\nProbability: 33%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.34,
+   "question_id": 47346,
+   "reasoning": "(a) **Time left:** The game is December 25, 2026, 11 days from now. The result will be known that evening, around 5 p.m. ET.\n\n(b) **Status quo:** Without a 30-point game, the question resolves NO. His average (about 28 ppg) sits just below the threshold, so in a typical game he falls short, by a small margin.\n\n(c) **NO scenario:** Boston's elite defense loads up on Giannis, crowds the paint and puts multiple bodies on him. He finishes with 24\u201327 points. Alternatively, the toe or groin soreness flares up, his minutes are limited or he is ruled out, or foul trouble caps his output.\n\n(d) **YES scenario:** He is healthy after a day's rest and gets heavy usage as Miami's top option. He attacks in transition and gets to the line often in a nationally televised game, finishing with 31\u201335 points.\n\n**Rationale:**\n- **Base rate when he plays:** This season he has scored 30+ in roughly 40\u201345% of games (8\u20139 of about 20). His career rate is about 35%.\n- **Matchup:** Boston's defense (about 104 points allowed per 100 possessions) should pull his expected output down by a point or two, to roughly 26\u201327 points. With a standard deviation of 8\u20139 points, that puts P(30+ | plays) at about 35\u201338%.\n- **Availability:** He has two recent injury flags (toe soreness, groin listed as probable) and has already missed two games. I put the chance he misses the game or is meaningfully limited at about 8\u201310%.\n- **Christmas history:** He has scored 30+ in 3 of 6 Christmas games, a small upward nudge given his tendency to show up in showcase games.\n\nCombining these: about 0.91 \u00d7 0.37 \u2248 0.34.\n\nProbability: 34%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.35,
+   "question_id": 47346,
+   "reasoning": "**(a) Time until the outcome is known:** About 11 days. The game tips at 2:30 p.m. ET on December 25, 2026, and resolves when the final box score posts that afternoon.\n\n**(b) Status quo outcome:** No. He is averaging about 28 points per game, so 30 sits slightly above his median output. Even if he plays, a typical game falls just short of the threshold.\n\n**(c) Scenario for No:**\n- Boston's elite defense (about 104 points allowed per 100 possessions) packs the paint and sends extra defenders at him.\n- He finishes with something like 24 points in a game where Miami's offense struggles.\n- Alternatively, his toe or groin issues flare up, or he gets into foul trouble, and he sits or has his minutes cut.\n\n**(d) Scenario for Yes:**\n- He is healthy after a day of rest and plays 36 or more minutes on a national stage, where he has historically performed well (30+ in 3 of 6 Christmas games).\n- He gets to the free-throw line often and scores 32, as he has in roughly 40\u201345% of his games this season.\n\n**Rationale:**\n- **Base rate when he plays:** He has scored 30+ in roughly 40\u201345% of games this season and 35% over his career.\n- **Matchup:** Boston's top-tier defense, and Miami's poor recent record against the Celtics, lower that to about 36\u201340%.\n- **Availability:**\n  - He has had recent injury flags: toe soreness that cost him the Dec. 7 game, a groin issue listed as probable, and an earlier wrist sprain.\n  - His recent scoring has been subdued: 21 and 23 in his last two games.\n  - I estimate about an 8% chance he does not play, which counts as No.\n  - Even if he plays, minutes management or foul trouble could cap his total.\n- **Upside:** It is a high-profile road game with high usage, and he is clearly Miami's primary option.\n\nCombining these: 0.92 \u00d7 ~0.38 \u2248 0.35.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.33,
+   "question_id": 47346,
+   "reasoning": "(a) **Time left:** The game tips at 2:30 p.m. ET on December 25, 2026, about 11 days from now. The result will be known that evening.\n\n(b) **Status quo:** If nothing changed, this would resolve No. Thirty points sits a little above his ~28 PPG average, and he has missed games recently, so \"No 30-point game\" is the default outcome.\n\n(c) **No scenario:** Boston's elite defense walls off the paint and sends extra help at him. His toe or groin issues limit his minutes or aggressiveness, or foul trouble does. He finishes with something like 24 points. A late scratch for injury management also resolves No.\n\n(d) **Yes scenario:** He is healthy after a day of rest. In a nationally televised showcase, he attacks Boston's frontcourt in transition, gets to the line 10+ times and scores 30\u201335, as he did in 3 of 6 career Christmas games.\n\n**Rationale:**\n- **Base rate this season:** About 40\u201345% of his games have reached 30+ (roughly 8\u20139 of 20). His career rate is about 35%.\n- **Recent form is weaker:** His last six games were 23, 21, 29, 27, 36 and 22, with only one at 30+.\n- **Health flags:**\n  - Toe soreness caused a missed game.\n  - A groin \"probable\" tag appeared on a recent injury note.\n  - He played a minutes-limited 27-minute game on Dec. 10.\n- **Matchup:** Boston allows about 104 points per 100 possessions, which is elite, and has dominated Miami recently. That trims his expected scoring by a couple of points.\n- **Christmas spotlight:** The national-TV setting slightly raises his usage and motivation.\n- **Availability:** There is roughly a 10% chance he does not play.\n\nPutting this together: about 37\u201338% chance of 30+ if he plays, times about 0.9 for availability, gives roughly 33%.\n\nProbability: 33%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.34,
+   "question_id": 47346,
+   "reasoning": "(a) **Time left:** About 11 days. The game tips at 2:30 p.m. ET on December 25, 2026, and the result will be known that evening.\n\n(b) **Status quo:** Nothing has happened yet. On his current distribution, Giannis's most likely single outcome is 25\u201329 points, which resolves No. So the status quo leans No, but only slightly. He has scored 30+ in roughly 40\u201345% of games this season.\n\n(c) **No scenario:** His toe or groin soreness flares up and Miami rests him on Christmas. Or he plays and Boston's elite defense (about 104 points allowed per 100 possessions) walls off the paint and forces him to pass. He finishes around 24 points, possibly limited by foul trouble or a blowout.\n\n(d) **Yes scenario:** He is healthy after a day of rest. With Miami leaning on him as the primary option, he attacks in transition and at the line on the national-TV stage. He posts 30+, as he has in half his career Christmas games.\n\n**Rationale**\n- **Base rate when he plays:** This season he has 8\u20139 games of 30+ in about 20 games, roughly 40\u201345%. His career rate is about 35%. His average is around 28, about two points below the threshold.\n- **Adjustments downward:**\n  - Boston's top-tier defense, and Miami's poor recent record against them.\n  - Lingering toe and groin soreness. His recent outputs (21, 23, 29) are slightly below his season pace.\n  - A ~5\u201310% chance he misses the game outright, which resolves No.\n- **Adjustments upward:**\n  - He is Miami's clear primary option, and his usage is high.\n  - Big-stage games tend to give stars heavy minutes.\n  - He has scored 30+ in 3 of 6 career Christmas games.\n- **Estimate:** P(he plays) \u2248 0.9 and P(30+ | he plays) \u2248 0.37, which gives about 0.33.\n\nProbability: 34%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Giannis Antetokounmpo 30+ points, Heat at Celtics, Dec 25, 2026 (NBA game ID 0022600011)**\n\n**Current state (as of Dec 14, 2026)**\n- **Team:** Giannis is on the Heat, not the Bucks. The trade became official July 6, 2026, and Miami also got Bobby Portis Jr. (The Milwaukee Bucks formally moved into a new era July 6 when their trade of franchise legend Giannis Antetokounmpo to the Miami Heat became official.). The question's premise holds.\n- **Season scoring:** Sources differ slightly on the average. ESPN lists PTS 28.1 5th REB 12.4 3rd. A Dec. 14 preview lists 27.9 points per game this season. Earlier reports had him at 28.4 points to go along with 12.8 rebounds through 19 appearances.\n- **Recent form:** From the game logs I could see, his recent games were 23 pts (Dec. 12, vs NYK), 21 (Dec. 10, vs CLE), 29 (Dec. 3, vs WAS), 27 (Dec. 1, vs ATL), and 36 (Nov. 29, vs CLE). Logs from different sites don't fully agree, so treat individual totals as approximate.\n- **Injury status:** I found no current injury report for him. I did not check the Heat's or Celtics' Dec. 25 availability.\n\n**Base rate for 30+ this season**\n- From the partial game logs I could reconstruct, he has scored 30+ in roughly 8 of about 19\u201320 games. The 30+ games I counted are 35 (Oct. 21), 36 (Oct. 23), 31 (Oct. 30), 30 (a game against the Lakers, date uncertain), 30 (Nov. 10 at Utah), 34 (Nov. 14), 32 (Nov. 25), and 36 (Nov. 29). That implies roughly 40%.\n- Near misses include 29 (Oct. 26) and 29 (Dec. 3). Several games fell in the low-to-mid 20s, including 14 (Oct. 24), 21 (Dec. 10), and 22 (Nov. 27).\n- Caveat: this count is my own tally from incomplete, partly conflicting logs. I did not find a published count of 30-point games.\n\n**Scheduled before the question closes**\n- The game is scheduled for Dec. 25, 2026, and the question window ends Dec. 26 (ET). I did not verify the schedule or game ID through a search, so the game date and matchup rest on the question text.\n- The Heat play on Dec. 14 against the Bulls, and I found no information on their schedule between now and Christmas, such as back-to-backs or rest days.\n\n**Resolution if nothing changes**\n- If Giannis plays and the box score is final, the question resolves YES if his PTS is 30 or more. It resolves NO at 29 or fewer, or if he does not appear.\n- If the game is postponed or canceled such that it is not completed by the end of Dec. 26 (ET), the question is annulled.\n- Based on the season's pattern, a typical outcome is roughly 25\u201330 points, with 30+ occurring in a substantial minority of games. Dropping out on injury or rest is a live possibility that this data does not quantify.\n\n**What I could not find**\n- Confirmed Christmas Day Heat\u2013Celtics details (schedule and game ID)\n- Any current injury report for Giannis or Boston's current defensive or pace profile\n- Head-to-head history between Giannis and the Celtics, or his scoring against Boston in recent seasons\n- A published count of his 30-point games this season\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- Career: one third-party tally puts 30+ point games at 319 of 915 regular-season games, or 34.9%. Giannis Antetokounmpo had 319 games of 30 or more points. This means that he scored at least 30 in 34.9% of the 915 games he played in the Regular Season.\n- This season: the same site lists 9 games of 30+ in 20 games (45%). That figure is unverified and may be stale.\n- Confirmed 30+ games: 35 vs. Minnesota and 36 vs. Detroit in the opening week, the first player in the franchise's 39 seasons to score at least 30 in each of the season's first two games. A 30-point game at Utah on Nov. 10 is confirmed, and 32 points in Wednesday's loss to the 76ers was on Nov. 25. The Lakers game was a Monday loss, which CBS dates to Nov. 2, so it is not \"date uncertain.\"\n- Scoring average: sources give 27.7 to 28.4 points per game, so 30 sits about two points above his usual output.\n\n**Primary source**\n- I did not check the NBA box score page or game ID 0022600011. The schedule is confirmed by secondary reports: the Celtics in Boston at 2:30 p.m. The game will be televised by ABC.\n\n**Evidence against YES**\n- Health: a recent NBC note said Giannis Antetokounmpo (groin) is probable for Friday's game against the Knicks. That is a current injury flag, though I found no Dec. 25 report.\n- Earlier wrist issue: he shot 12-of-21 from the field while managing a sprained right wrist.\n- Foul trouble: one recent game ended with him fouling out in 25 minutes, which caps scoring chances.\n- Matchup: Miami lost all four games against the Celtics last regular season. That is weak evidence, since head-to-head samples this small say little about one player's scoring.\n\n**Already decided?**\n- No. The game appears to be still scheduled, and I found no result, postponement, or injury ruling. The annulment clause would apply only if the game were postponed past Dec. 26.\n\n**Could not find**\n- The NBA box score page or official game ID\n- A Dec. 25 injury report for Giannis or the Celtics\n- The Heat's schedule between Dec. 14 and Dec. 25\n- Boston's current defensive profile\n- An official NBA count of his 30-point games this season",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-14T20:17:58.133860+00:00",
+ "scheduled_resolution_time": "2026-12-26T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Giannis Antetokounmpo score 30 or more points in the Heat\u2013Celtics Christmas Day game on December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47095"
+}
