@@ -1,0 +1,964 @@
+{
+ "accessed_at": "2026-12-14T11:26:07.281653+00:00",
+ "close_time": "2026-12-14T14:11:33+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.309913,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001174,
+   "in": 4243,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014418,
+   "in": 3919,
+   "out": 658,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.033314,
+   "in": 9802,
+   "out": 1371,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024446,
+   "in": 32637,
+   "out": 2365,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037861,
+   "in": 53870,
+   "out": 4948,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.19792,
+   "in": 24505,
+   "out": 4995,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00078,
+   "in": 2469,
+   "out": 1067,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T14:11:33+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T11:27:55.555016+00:00",
+ "num_forecasters": 291,
+ "open_time": "2026-12-14T11:11:33+00:00",
+ "post_id": 47083,
+ "prediction": {
+  "cdf_size": 14,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.25
+   },
+   {
+    "percentile": 0.014189953700000002,
+    "value": 0.25
+   },
+   {
+    "percentile": 0.023435617285714284,
+    "value": 0.75
+   },
+   {
+    "percentile": 0.03903771814285715,
+    "value": 1.25
+   },
+   {
+    "percentile": 0.06452910902857142,
+    "value": 1.75
+   },
+   {
+    "percentile": 0.12392481138571429,
+    "value": 2.25
+   },
+   {
+    "percentile": 0.20097980814285715,
+    "value": 2.75
+   },
+   {
+    "percentile": 0.46026213730000004,
+    "value": 3.25
+   },
+   {
+    "percentile": 0.7915859811571427,
+    "value": 3.75
+   },
+   {
+    "percentile": 0.9124310295285715,
+    "value": 4.25
+   },
+   {
+    "percentile": 0.9527552904714286,
+    "value": 4.75
+   },
+   {
+    "percentile": 0.9775409627571428,
+    "value": 5.25
+   },
+   {
+    "percentile": 0.9857976263428572,
+    "value": 5.75
+   },
+   {
+    "percentile": 0.9936311428571429,
+    "value": 6.25
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.25,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 6.25,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.014803,
+  0.024716,
+  0.040916,
+  0.066896,
+  0.126408,
+  0.203384,
+  0.460584,
+  0.789032,
+  0.909317,
+  0.949967,
+  0.97525,
+  0.984185,
+  0.992701
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47334,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.030439,
+    0.041098,
+    0.061648,
+    0.092087,
+    0.142306,
+    0.212305,
+    0.480105,
+    0.797354,
+    0.887133,
+    0.927462,
+    0.957902,
+    0.968561,
+    0.97922
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.03,
+      "value": 0.25
+     },
+     {
+      "percentile": 0.04,
+      "value": 0.75
+     },
+     {
+      "percentile": 0.06,
+      "value": 1.25
+     },
+     {
+      "percentile": 0.09,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.14,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.21000000000000002,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.48000000000000004,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.8,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.89,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.93,
+      "value": 4.75
+     },
+     {
+      "percentile": 0.9600000000000001,
+      "value": 5.25
+     },
+     {
+      "percentile": 0.9700000000000001,
+      "value": 5.75
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 6.25
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.25,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.25,
+    "zero_point": null
+   },
+   "question_id": 47334,
+   "reasoning": "(a) The outcome is known by 25 December 2026, about 11 days from now (14 December). The relevant posts would be published on 23\u201325 December.\n\n(b) If nothing changed, the upper end would be 3.5, which is the most recent figure from 14 December.\n\n(c) If the current trend continued, the upper end would be 3 or 3.5. The December range has been 3\u20133.5, and the holiday could pull it toward 3 or lower.\n\n(d) No markets exist for this. Experts warn that attacks continue and winter demand is high. Repairs and restored capacity could reduce the outages, but a cold snap or new strikes could increase them.\n\n(e) Low outcome: Repairs, the holiday, mild weather, more imports or a ceasefire on energy infrastructure could end the schedules entirely (0), or cut them to 1\u20132 queues.\n\n(f) High outcome: Massive strikes could push the upper end to 4\u20135 queues or more. Ukraine saw up to 5\u20136 queues in some past periods, such as winter 2024 and the 2025\u201326 winter, though ranges there were mostly capped around 3.5\u20134. A severe cold snap combined with attacks on nuclear substations could also push it higher.\n\n(g) Not a traded quantity, so this does not apply.\n\nThe mass is concentrated at 3 and 3.5. In the past, the upper end has varied by day, with 3 on holiday and weekend days, so I give 3 and 3.5 similar weight. The tails get small but nonzero probability.\n\nOutcome 0: 3%\nOutcome 0.5: 1%\nOutcome 1: 2%\nOutcome 1.5: 3%\nOutcome 2: 5%\nOutcome 2.5: 7%\nOutcome 3: 27%\nOutcome 3.5: 32%\nOutcome 4: 9%\nOutcome 4.5: 4%\nOutcome 5: 3%\nOutcome 5.5: 1%\nOutcome 6: 1%\nOutcome above 6: 2%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.010649,
+    0.016359,
+    0.031948,
+    0.052477,
+    0.102647,
+    0.162696,
+    0.440107,
+    0.816319,
+    0.935649,
+    0.970998,
+    0.986588,
+    0.992297,
+    0.996033
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.00998994974874372,
+      "value": 0.25
+     },
+     {
+      "percentile": 0.01498492462311558,
+      "value": 0.75
+     },
+     {
+      "percentile": 0.029969849246231157,
+      "value": 1.25
+     },
+     {
+      "percentile": 0.049949748743718596,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.09989949748743719,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.15983919597989948,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.43955778894472364,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.819175879396985,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.9390552763819096,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9740201005025125,
+      "value": 4.75
+     },
+     {
+      "percentile": 0.9890050251256282,
+      "value": 5.25
+     },
+     {
+      "percentile": 0.994,
+      "value": 5.75
+     },
+     {
+      "percentile": 0.997,
+      "value": 6.25
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.25,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.25,
+    "zero_point": null
+   },
+   "question_id": 47334,
+   "reasoning": "(a) About 11 days until the 25 December announcement, which would appear on 23\u201324 December.\n\n(b) If nothing changed, the upper end would be 3.5. Recent days were 3.5 on some days and 3 on others, and the latest confirmed values are 3 for 12 Dec and 3.5 for 11 Dec.\n\n(c) If the current trend continued, the upper end would be 3 to 3.5. The weekend and holiday effect pushes toward 3. Strikes are escalating, which pushes toward 3.5 or higher. Hourly outages have run around the clock since late November.\n\n(d) No markets exist for this. The experts are Ukrenergo's own warnings that volumes may change with the situation. Winter heating demand and continued strikes suggest the deficit stays large through late December. Repairs, nuclear units coming back online and milder weather could bring it down.\n\n(e) Low scenario: a pause in strikes, such as an energy ceasefire, together with repairs and the holiday lull, brings the range down to 0.5\u20132 or 1\u20132. Schedules could even be suspended (0), though that is unlikely.\n\n(f) High scenario: a massive strike on generation or nuclear substations pushes the upper end to 4 or 4.5. Media reported up to 4 queues on 3 November, so 3.5 is not a hard cap.\n\n(g) Not a traded price, so this does not apply.\n\nProbabilities: the mode is 3.5 at about 40% and 3 at about 28%. The holiday lowers the figure somewhat. The most recent figure was 3. The question says the number is likely not above 6.\n\nOutcome 0: 1%\nOutcome 0.5: 0.5%\nOutcome 1: 1.5%\nOutcome 1.5: 2%\nOutcome 2: 5%\nOutcome 2.5: 6%\nOutcome 3: 28%\nOutcome 3.5: 38%\nOutcome 4: 12%\nOutcome 4.5: 3.5%\nOutcome 5: 1.5%\nOutcome 5.5: 0.5%\nOutcome 6: 0.3%\nOutcome above 6: 0.2%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.020549,
+    0.031208,
+    0.051758,
+    0.092087,
+    0.171976,
+    0.281535,
+    0.529555,
+    0.836914,
+    0.936583,
+    0.967022,
+    0.982627,
+    0.988341,
+    0.994055
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.02,
+      "value": 0.25
+     },
+     {
+      "percentile": 0.03,
+      "value": 0.75
+     },
+     {
+      "percentile": 0.05,
+      "value": 1.25
+     },
+     {
+      "percentile": 0.09,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.16999999999999998,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.27999999999999997,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.53,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.8400000000000001,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.9400000000000001,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9700000000000001,
+      "value": 4.75
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 5.25
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 5.75
+     },
+     {
+      "percentile": 0.9950000000000001,
+      "value": 6.25
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.25,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.25,
+    "zero_point": null
+   },
+   "question_id": 47334,
+   "reasoning": "(a) About 11 days until the announcements for 25 December appear on 23\u201324 December, so the outcome is known on 25 December at the latest.\n\n(b) If nothing changed, the upper end would be 3 or 3.5. The recent December range is 3 to 3.5, and the latest reported value was 3 (12 Dec), or possibly 3.5 (14 Dec, unconfirmed).\n\n(c) If the current trend continued, the upper end would be 3.5, perhaps 3 for a holiday. Several qualifying posts could state different maxima, and the highest stated value counts. That favors 3.5 over 3.\n\n(d) No markets exist. Experts expect heavy strikes to continue through winter, with outages persisting and possible relief if repairs progress or the weather is mild. Christmas typically lowers demand, so the announced range may sit lower.\n\n(e) Low outcome: a quiet period, repairs and mild weather, or a Christmas lull gives a range of 0.5\u20132 or 1\u20132.5. A ceasefire or energy truce could bring the value to 0, though that is unlikely.\n\n(f) High outcome: massive strikes before Christmas, with nuclear units offline and cold weather, push the range to 4\u20135 queues. November reports mentioned up to 4 queues.\n\n(g) Not a traded price, so this does not apply.\n\nThe distribution centers on 3 to 3.5, with a fatter tail on the low side because of the holiday and possible easing, and a smaller tail on the high side.\n\nOutcome 0: 2%\nOutcome 0.5: 1%\nOutcome 1: 2%\nOutcome 1.5: 4%\nOutcome 2: 8%\nOutcome 2.5: 11%\nOutcome 3: 25%\nOutcome 3.5: 31%\nOutcome 4: 10%\nOutcome 4.5: 3%\nOutcome 5: 1.5%\nOutcome 5.5: 0.5%\nOutcome 6: 0.5%\nOutcome above 6: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.010659,
+    0.016373,
+    0.031978,
+    0.057472,
+    0.112636,
+    0.172745,
+    0.460325,
+    0.807244,
+    0.916803,
+    0.952187,
+    0.977682,
+    0.986363,
+    0.994055
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.01,
+      "value": 0.25
+     },
+     {
+      "percentile": 0.015,
+      "value": 0.75
+     },
+     {
+      "percentile": 0.03,
+      "value": 1.25
+     },
+     {
+      "percentile": 0.055,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.11,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.16999999999999998,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.45999999999999996,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.8099999999999999,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.9199999999999999,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.955,
+      "value": 4.75
+     },
+     {
+      "percentile": 0.98,
+      "value": 5.25
+     },
+     {
+      "percentile": 0.988,
+      "value": 5.75
+     },
+     {
+      "percentile": 0.995,
+      "value": 6.25
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.25,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.25,
+    "zero_point": null
+   },
+   "question_id": 47334,
+   "reasoning": "**(a) Time until the outcome is known:** About 10\u201311 days. The announcement for 25 December would normally be posted on 24 December, possibly with updates on 25 December.\n\n**(b) Outcome if nothing changed:** 3 or 3.5. The most recent upper ends were 3 for 12 December and a reported 3.5 for 14 December, though the 14 December national figure is not verified.\n\n**(c) Outcome if the current trend continued:** The ceiling rose from about 1.5 in mid-October to 3.5 in December, and strikes are escalating. That points to 3.5, with some chance of 4. Three things offset this:\n- The Christmas holiday falls on a Friday, so demand is lower.\n- Weekend and low-demand days have tended to top out at 3.\n- If Ukrenergo posts more than one figure for the day, the highest one counts, which nudges the outcome slightly upward.\n\n**(d) Experts and markets:** There is no market for this. Ukrenergo warns repeatedly that volumes can change. Media reports in December alternate between upper ends of 3 and 3.5, and up to 4 queues was reported in November.\n\n**(e) Low-outcome scenario:** Repairs succeed, nuclear units come back online, imports rise, the weather is mild and there is a holiday lull in strikes. Ukrenergo then announces 0.5\u20132 queues, or even no hourly schedules at all.\n\n**(f) High-outcome scenario:** A massive pre-Christmas strike damages substations or generation, combined with a cold snap. Ukrenergo announces 4\u20135 or more queues for most oblasts.\n\n**(g) Traded price or level:** Not applicable; this is not a traded price.\n\nOutcome 0: 1%\nOutcome 0.5: 0.5%\nOutcome 1: 1.5%\nOutcome 1.5: 2.5%\nOutcome 2: 5.5%\nOutcome 2.5: 6%\nOutcome 3: 29%\nOutcome 3.5: 35%\nOutcome 4: 11%\nOutcome 4.5: 3.5%\nOutcome 5: 2.5%\nOutcome 5.5: 0.8%\nOutcome 6: 0.7%\nOutcome above 6: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.010659,
+    0.021318,
+    0.036923,
+    0.057472,
+    0.117581,
+    0.19747,
+    0.44549,
+    0.772629,
+    0.901968,
+    0.942297,
+    0.972737,
+    0.983396,
+    0.994055
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.01,
+      "value": 0.25
+     },
+     {
+      "percentile": 0.02,
+      "value": 0.75
+     },
+     {
+      "percentile": 0.035,
+      "value": 1.25
+     },
+     {
+      "percentile": 0.05500000000000001,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.115,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.195,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.445,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.775,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.905,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9450000000000001,
+      "value": 4.75
+     },
+     {
+      "percentile": 0.9750000000000001,
+      "value": 5.25
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 5.75
+     },
+     {
+      "percentile": 0.9950000000000001,
+      "value": 6.25
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.25,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.25,
+    "zero_point": null
+   },
+   "question_id": 47334,
+   "reasoning": "**(a) Time left:** The 25 December notice should appear on 23\u201324 December, with possible updates on the 25th. That is about 9\u201311 days from today, 14 December.\n\n**(b) If nothing changed:** The most recent upper ends are 3 for 12 December and a reported, but unconfirmed, 3.5 for 14 December. With no change, the likely value is 3.5, with 3 close behind.\n\n**(c) If the current trend continued:** The ceiling rose from about 1.5 in mid-October to 3\u20133.5 in December, and strikes intensified in early December. If that continued, 3.5 or 4 is plausible.\n\nTwo factors pull the other way:\n- 25 December is a Friday public holiday. Holiday and weekend announcements have tended to sit lower, e.g. 1\u20133 for Saturday 12 December.\n- The rules use the highest value across all qualifying posts. An intraday update can only push the figure up.\n\n**(d) Experts and markets:** There is no market. Ukrenergo keeps warning that volumes can change. Media reported up to 4 queues in early November, and last winter some reports cited 3\u20134.\n\n**(e) Low-outcome scenario:** Russian strikes pause, for example during ceasefire talks. Nuclear units return from repairs, the weather is mild and holiday demand is low. The range drops to 0.5\u20132, or schedules are cancelled outright (0).\n\n**(f) High-outcome scenario:** A massive pre-Christmas strike hits generation or substations during a cold snap. Ukrenergo announces 4\u20135 queues, or more.\n\n**(g) Traded price:** Not applicable; this is not a traded quantity.\n\nOutcome 0: 1%\nOutcome 0.5: 1%\nOutcome 1: 1.5%\nOutcome 1.5: 2%\nOutcome 2: 6%\nOutcome 2.5: 8%\nOutcome 3: 25%\nOutcome 3.5: 33%\nOutcome 4: 13%\nOutcome 4.5: 4%\nOutcome 5: 3%\nOutcome 5.5: 1%\nOutcome 6: 1%\nOutcome above 6: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.020549,
+    0.031208,
+    0.041868,
+    0.062417,
+    0.112636,
+    0.182635,
+    0.420765,
+    0.728124,
+    0.857463,
+    0.917572,
+    0.957902,
+    0.973506,
+    0.98911
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.02,
+      "value": 0.25
+     },
+     {
+      "percentile": 0.03,
+      "value": 0.75
+     },
+     {
+      "percentile": 0.04,
+      "value": 1.25
+     },
+     {
+      "percentile": 0.06,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.11,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.18,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.42,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.73,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.86,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9199999999999999,
+      "value": 4.75
+     },
+     {
+      "percentile": 0.96,
+      "value": 5.25
+     },
+     {
+      "percentile": 0.975,
+      "value": 5.75
+     },
+     {
+      "percentile": 0.99,
+      "value": 6.25
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.25,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.25,
+    "zero_point": null
+   },
+   "question_id": 47334,
+   "reasoning": "(a) **Time left:** About 9\u201311 days. The 25 December notice should appear on 24 December, possibly with updates on 23\u201325 December.\n\n(b) **If nothing changes:** The most recent clear upper ends are 3 for 12 December and 3.5 for 14 December (the latter per media, unverified). With no change, the outcome would be about 3\u20133.5.\n\n(c) **If the current trend continues:** Strikes are escalating, with weekly attacks doubling, and the ceiling has risen from 1.5 in October to 3.5 now. Continued damage would push toward 3.5\u20134. The Christmas holiday lowers demand, which favours 3 or 3.5 over a higher figure.\n\n(d) **Expert and market expectations:** There are no markets on this. Ukrenergo keeps warning that volumes can change, and analysts expect a hard winter. The consensus implicitly sits around 3\u20134 queues.\n\n(e) **Low-outcome scenario:** A lull in strikes, faster repairs, nuclear units returning, more imports and mild weather, combined with low holiday demand. Ukrenergo announces 0.5\u20132 queues, or even no schedules.\n\n(f) **High-outcome scenario:** A massive pre-Christmas strike, which has precedent around holidays, knocks out generation or substations during a cold snap. Ukrenergo raises the range to 4\u20135 or more queues. An intraday update post would set the maximum, since the highest stated value across posts counts.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\nOutcome 0: 2%\nOutcome 0.5: 1%\nOutcome 1: 1%\nOutcome 1.5: 2%\nOutcome 2: 5%\nOutcome 2.5: 7%\nOutcome 3: 24%\nOutcome 3.5: 31%\nOutcome 4: 13%\nOutcome 4.5: 6%\nOutcome 5: 4%\nOutcome 5.5: 1.5%\nOutcome 6: 1.5%\nOutcome above 6: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.015604,
+    0.026263,
+    0.041868,
+    0.072307,
+    0.132416,
+    0.212305,
+    0.460325,
+    0.787464,
+    0.916803,
+    0.957132,
+    0.982627,
+    0.988341,
+    0.994055
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.015,
+      "value": 0.25
+     },
+     {
+      "percentile": 0.025,
+      "value": 0.75
+     },
+     {
+      "percentile": 0.04,
+      "value": 1.25
+     },
+     {
+      "percentile": 0.07,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.13,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.21000000000000002,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.46,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.79,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.92,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9600000000000001,
+      "value": 4.75
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 5.25
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 5.75
+     },
+     {
+      "percentile": 0.9950000000000001,
+      "value": 6.25
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.25,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.25,
+    "zero_point": null
+   },
+   "question_id": 47334,
+   "reasoning": "**(a) Time until the outcome is known:** About 9\u201311 days. The deciding post would normally appear on 23\u201324 December, with possible updates on 25 December.\n\n**(b) Outcome if nothing changed:** 3.5. The latest reported range for 14 December was 1\u20133.5, though that figure is unverified. The confirmed 11 December figure was 0.5\u20133.5.\n\n**(c) Outcome if the current trend continued:** 3\u20133.5. Since late November the upper end has moved between 3 and 3.5.\n- Strikes are escalating and late-December cold raises heating demand, which pushes upward.\n- Christmas is a public holiday on a Friday, which pulls slightly down. Weekend days have tended toward 3.\n- Because the highest value across all qualifying posts counts, any same-day upward revision would set the result. That adds a little upside.\n\n**(d) Expert and market expectations:** There is no market on this. Ukrenergo warns that volumes can change. Media reported up to 4 queues on 3 November and around 3\u20134 last December, so 4 is plausible.\n\n**(e) Low-outcome scenario:** Repairs succeed, a nuclear unit returns, imports rise, the weather is mild, holiday demand is low and there is a strike lull. Schedules could then drop to 0.5\u20132, or even be cancelled.\n\n**(f) High-outcome scenario:** A massive strike around 20\u201324 December hits generation or substations during a cold snap. Ukrenergo could then announce 4\u20135 queues, or more.\n\n**(g) Traded price:** Not applicable; this is not a traded quantity.\n\nOutcome 0: 1.5%\nOutcome 0.5: 1%\nOutcome 1: 1.5%\nOutcome 1.5: 3%\nOutcome 2: 6%\nOutcome 2.5: 8%\nOutcome 3: 25%\nOutcome 3.5: 33%\nOutcome 4: 13%\nOutcome 4.5: 4%\nOutcome 5: 2.5%\nOutcome 5.5: 0.5%\nOutcome 6: 0.5%\nOutcome above 6: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.010659,
+    0.021318,
+    0.036923,
+    0.057472,
+    0.117581,
+    0.19747,
+    0.46527,
+    0.792409,
+    0.921748,
+    0.962077,
+    0.982627,
+    0.988341,
+    0.994055
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 14,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.25
+     },
+     {
+      "percentile": 0.01,
+      "value": 0.25
+     },
+     {
+      "percentile": 0.02,
+      "value": 0.75
+     },
+     {
+      "percentile": 0.035,
+      "value": 1.25
+     },
+     {
+      "percentile": 0.05500000000000001,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.115,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.195,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.465,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.795,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.925,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9650000000000001,
+      "value": 4.75
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 5.25
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 5.75
+     },
+     {
+      "percentile": 0.9950000000000001,
+      "value": 6.25
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.25,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 6.25,
+    "zero_point": null
+   },
+   "question_id": 47334,
+   "reasoning": "(a) **Time left:** The 25 December regime will normally be posted on 24 December, possibly updated on the 25th. That is about 10\u201311 days from today (14 Dec).\n\n(b) **If nothing changed:** The most recent stated upper ends are 3 (12 Dec) and probably 3.5 (14 Dec, from media reports I could not verify). With no change, the answer is about 3\u20133.5.\n\n(c) **If the current trend continued:** The ceiling has risen over the past two months, from about 1.5 in mid-October to 3.5 in December, with a reported 4 on 3 November. Attacks roughly doubled in early December. Continued escalation points to 3.5\u20134. The Christmas holiday on a Friday lowers demand, which pulls the figure toward 3.\n\n(d) **Experts and markets:** There is no market. Ukrenergo's routine warning is that volumes can change. Media coverage suggests a range of 3\u20133.5 is the norm.\n\n(e) **Low scenario:** A lull in strikes, completed repairs, nuclear units returning, mild weather or higher imports. Combined with holiday demand, the ceiling could drop to 2 or below, or schedules could even be cancelled.\n\n(f) **High scenario:** A massive pre-holiday strike knocks out major generation or substations, pushing schedules to 4\u20135 queues or more. Note that the highest figure across posts on 23\u201325 December counts, so an upward revision on the day would set the value.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\nOutcome 0: 1%\nOutcome 0.5: 1%\nOutcome 1: 1.5%\nOutcome 1.5: 2%\nOutcome 2: 6%\nOutcome 2.5: 8%\nOutcome 3: 27%\nOutcome 3.5: 33%\nOutcome 4: 13%\nOutcome 4.5: 4%\nOutcome 5: 2%\nOutcome 5.5: 0.5%\nOutcome 6: 0.5%\nOutcome above 6: 0.5%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Ukrenergo hourly outage schedules (\u0413\u041f\u0412) for 25 December 2026**\n\n**Bottom line:** I found no reporting on 25 December 2026 itself. The most recent figures are from 14 December, the day before this rundown, and they are all from media reports of Ukrenergo announcements, not from Ukrenergo's Telegram channel, which I could not access directly.\n\n**1. Current state (December 2026, by date)**\n- **3 Dec:** Ukrenergo's scheduled volume was from 0.5 to 3 queues depending on the region and grid situation, with hourly outages running all day.\n- **4 Dec:** Reports cited hourly outage schedules of 1 to 3.5 queues at the same time for household consumers, all day.\n- **6 Dec:** Reports said hourly outages of 1 to 3 queues would apply across most regions around the clock.\n- **7 Dec:** Reports gave a range of 1 to 3.5 queues for all consumer categories. One body passage said 1\u20133, so the sources conflict.\n- **8 Dec:** Ukrenergo said that up to 3.5 queues of consumers could be without power at the same time during the most difficult hours, with a stated range of 0.5 to 3.5 queues.\n- **13 Dec:** Coverage was inconsistent. One outlet reported one to three queues for most oblasts. Another quoted Ukrenergo's range as 0.5 to 3.5 queues.\n- **14 Dec (most recent):** Ukrenergo's announced range for most regions was 1 to 3.5 queues for all consumer categories, with industry under capacity-limitation schedules (\u0413\u041e\u041f). Several outlets reported the same range, citing a cause of enemy attacks on energy infrastructure.\n\nAcross December, the stated upper end has been 3 on some days (3, 6 Dec) and 3.5 on others (4, 7, 8, 14 Dec). The most recent confirmed upper end is 3.5 (14 Dec). Two reported values for 13 Dec (3 and 3.5) disagree, so the exact figure is not settled from the sources I could see.\n\n**2. Scheduled events before the question closes**\n- I found no announcement or forecast for 25 December 2026 specifically. Ukrenergo typically issues its daily notice the evening before, so a 25 December notice would normally appear on 24 December. This is a general pattern, not something I confirmed for this period.\n- I did not search for planned energy-system maintenance, ceasefire talks, or other scheduled events, so I cannot say whether any are expected.\n\n**3. Frequency and base rate**\n- Hourly schedules were announced on essentially every day I found in early-to-mid December. Reports described them as applying throughout the whole day in most regions, and some reports said they cover most of Ukraine.\n- Ukrenergo has repeatedly warned that volumes and duration of restrictions can change depending on the situation in the energy system.\n- Within the sampled days, the stated upper end was 3.5 on at least four of about eight days, and 3 on the others.\n\n**4. Resolution if nothing changes**\n- Under the stated rules, if Ukrenergo posts a 25 December schedule with a numeric range, the value is the upper end of that range. Based on the December pattern, the most likely value is 3.5, with 3 the next most likely. This is only a description of how the rules would apply, not a forecast.\n- If no qualifying post gives a numeric figure, the fallback is the upper end of the most recent numeric figure for another December day. That would be 3.5 from 14 December, under the most recent sources.\n- The question resolves to 0 only if Ukrenergo states that no hourly schedules will apply on 25 December. The December pattern shows no such gap, and I found no sign of one.\n\n**Gaps:** I could not access Ukrenergo's Telegram channel directly, so all figures come from media reports of its posts. I found nothing for 24 or 25 December. Because the 13 December sources conflict, the exact 13 December figure is uncertain.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** I could not read Ukrenergo's Telegram channel, so every figure below comes from media reports of its posts. Nothing I found suggests the question is already decided.\n\n**1. Base rate (December 2026 reports, Ukrenergo upper end)**\n- Clear 3.5 upper ends: 1 Dec, 1 to 3.5 queues on December 1; 4 Dec, 1 to 3.5 queues for household consumers, all day; 8 Dec, 0.5 to 3.5 queues; 10 Dec, 0.5 to 3.5 queues.\n- Clear 3 upper ends: 5 Dec, 0.5 to three queues; 6 Dec, 1 to 3 queues; 12 Dec, 1 to 3 queues.\n- Conflicting: 3 Dec (0.5 to 3 vs 0.5 to 3.5), 7 Dec (headline 1\u20133.5, body 1\u20133), and 13 Dec (one to three queues vs 0.5 to 3.5).\n- Longer history: 0.5 to 2 queues on 13 October and 0.5 to 1.5 queues on 15 October. The ceiling rose from about 1.5 to 3.5 in roughly two months. Media reported up to four outage queues on November 3, so 3.5 is not an obvious hard cap. Last December (2025), one report cited 3 to 4 queues, though that is a media summary and I did not check it against Ukrenergo's own post.\n\n**2. Primary source and latest value**\n- The criteria point to Ukrenergo's Telegram channel. One report says Ukrenergo publishes the overall volume of restrictions in its Telegram channel, but I did not see that post.\n- I could not verify the first rundown's 14 December national range. The 14 December items I found concern Kyiv city and oblast, where Ukrenergo said hourly schedules would continue with no numeric range given in the excerpt. So the 14 December \"3.5\" is unconfirmed.\n\n**3. Strongest evidence against 3.5**\n- Three of the clearly stated December days used 3 as the top value (5, 6, 12 Dec).\n- Emergency outages override hourly schedules. Ukrenergo said hourly schedules do not apply during this period on 3 Dec, and Kyiv-area reports say hourly schedules temporarily do not apply during emergency cuts. A 25 December post could therefore give a different figure or none for some regions.\n- The 0 outcome needs Ukrenergo to say no hourly schedules apply on 25 December. I found no such December day.\n\n**Decided already?** No. The 25 December post would normally appear on 23\u201324 December, and I found nothing for those dates.\n\n**What I could not find:** Ukrenergo's own Telegram posts, any 24\u201325 December notice, and a verified 14 December national figure. The 3 and 13 December figures conflict across outlets.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T11:27:22.745289+00:00",
+ "scheduled_resolution_time": "2026-12-25T23:00:00+00:00",
+ "status": "forecast",
+ "title": "What will be the highest number of outage queues (\u0447\u0435\u0440\u0433\u0438) in Ukrenergo's announced hourly outage schedules for 25 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/47083"
+}

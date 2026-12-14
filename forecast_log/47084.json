@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-14T11:26:07.281406+00:00",
+ "close_time": "2026-12-14T14:25:48+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.389462,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001117,
+   "in": 4395,
+   "out": 1355,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024976,
+   "in": 4433,
+   "out": 1611,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.05079,
+   "in": 10900,
+   "out": 2899,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003556,
+   "in": 28490,
+   "out": 1414,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02513,
+   "in": 36823,
+   "out": 2895,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024467,
+   "in": 24381,
+   "out": 4058,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.2584,
+   "in": 27250,
+   "out": 7470,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001026,
+   "in": 2558,
+   "out": 1541,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T14:25:48+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T11:27:27.238151+00:00",
+ "num_forecasters": 1,
+ "open_time": "2026-12-14T11:25:48+00:00",
+ "post_id": 47084,
+ "prediction": 0.2957834836145594,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47335,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.22,
+   "question_id": 47335,
+   "reasoning": "**(a) Time left:** The window closes at 2026-12-25 12:00 UTC, and the resolution check is no earlier than 18:00 UTC that day. From today, 14 Dec, that is about 11.5 days to the end of the window.\n\n**(b) Status quo:** The sequence keeps decaying. By 24\u201325 Dec it is about 24 days old, and M4+ events within 175 km are occurring at a rate well below one per day. A 36-hour window therefore most likely contains no M4+ event, which means NO.\n\n**Rate estimate:**\n- In-circle M4+ events found so far include 4 Dec, 7 Dec, two on 8 Dec (M5.4 and M5.1), and two on 11 Dec (M4.0 and M4.2). That is roughly 0.3\u20130.5 per day around 8\u201311 Dec.\n- I found no in-circle M4+ event on 12\u201314 Dec. The 13 Dec M4.4 was near Adak, outside the circle. This suggests the rate is already falling.\n- Take a rate of about 0.4 per day at day 10 and a modified Omori exponent p of 1.0\u20131.2. At day ~24.5 the rate falls to roughly 0.34\u20130.41 of that, or about 0.14\u20130.17 per day.\n- Over the 1.5-day window that gives about 0.2\u20130.25 expected events. Adding a small residual swarm and background contribution gives roughly 0.25.\n- The probability of at least one event is then about 1 \u2212 exp(\u22120.25) \u2248 22%.\n\n**Checks on the inputs:**\n- The OAF's 9 Dec forecast (M5+ 39% per week, b\u22481) implies about 5 M4+ events per week then, which is consistent with the rate above.\n- The 31% weekly M4+ figure from the third-party mirror looks inconsistent with the observed activity and is probably unreliable.\n\n**(c) NO scenario:** The aftershock decay continues smoothly and the swarm stays quiet. The only M4+ events in the circle occur before 24 Dec or after 25 Dec 12:00 UTC, and the query returns a count of 0.\n\n**(d) YES scenario:** A residual M4+ aftershock or swarm burst occurs in the 36-hour window. An M5 or larger event could also trigger its own aftershocks, since the Buldir area has produced multiple M6+ events this year. Either way the query returns a count of 1 or more.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.35,
+   "question_id": 47335,
+   "reasoning": "(a) The outcome is known about 11.5 days from now (the window closes 25 Dec 12:00 UTC, and the check runs 25 Dec 18:00 UTC).\n\n(b) The status quo is a decaying aftershock sequence with a low daily rate of M4+ events in the tail. The window is only 36 hours long, so the status quo leans NO unless an event lands inside it.\n\n(c) A NO scenario: the sequence keeps decaying (p somewhat above 1), only a few M4+ events occur over the following days, and none fall between 24 Dec 00:00 and 25 Dec 12:00 UTC. A quiet 36-hour gap is the most likely single outcome.\n\n(d) A YES scenario: an M4+ aftershock or a residual swarm event from the Buldir area occurs inside the circle during the window. A larger M5 event would also produce a cluster of M4+ aftershocks, and the sequence has already shown surprises, such as the M5.4 and M5.1 on 8 December.\n\n**Rate estimate.** The window runs from day 24.0 to day 25.5 after the mainshock. I combined two approaches:\n\n- **Observed events.** The partial list shows roughly 0.3\u20130.5 M4+ events per day around days 8\u201311. Scaling to day 25 with an Omori p of about 1.2 cuts the rate to about 0.38 of that. That gives about 0.15 per day, or roughly 0.2\u20130.25 expected events in the window, which is about a 20% chance.\n- **USGS forecast.** The 9 December forecast (M5+ 39% over the next week, implying about 46 M3+ events) with b near 1 gives about 0.85 M4+ events per day at day 12. Decaying that to day 25 gives about 0.4 per day, or roughly 0.6 expected events in the window, which is about 45%.\n\nThe research assistant's 11 December forecast figures (31% weekly M4+) come from an unverified third-party mirror and look inconsistent with the other numbers, so I give them little weight. The observed list is probably incomplete, so the true rate is likely somewhat above the observed-count estimate. The background rate adds almost nothing. I settle between the two approaches at about 35%.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.32,
+   "question_id": 47335,
+   "reasoning": "(a) Today is 14 December 2026. The counting window runs from 24 Dec 00:00 to 25 Dec 12:00 UTC, and resolution is checked from 25 Dec 18:00 UTC. That is about 11.5 days away.\n\n(b) In any given 36-hour slice this far into the sequence, the most likely outcome is that no M4+ event occurs. So the status quo is No.\n\n(c) No scenario: the sequence keeps decaying at Omori p slightly above 1. Small M3 events continue, but none in the 36-hour window reaches catalogued M4.0. The query returns 0.\n\n(d) Yes scenario: a stray M4.0\u20134.5 aftershock, or a residual Buldir-swarm event, lands in the window. A secondary burst triggered by a late M5 would also do it, as happened on 8 December.\n\n**Rationale.**\n- **Starting rate.** The 9 Dec USGS forecast implied about 46 M3+ events over the following week. With a b-value near 1, that is roughly 4\u20135 M4+ events per week, or about 0.6\u20130.7 per day around day 10\u201312.\n- **Observed events agree.** Events I could confirm include an M4.0 on 7 Dec, M5.4 and M5.1 on 8 Dec, and M4.0 and M4.2 on 11 Dec. That supports a rate of roughly 0.5\u20131 per day near day 10.\n- **Decay to the window.** Scaling from day ~12 to day ~24.75 with p \u2248 1.1 gives about 0.66 \u00d7 0.45 \u2248 0.3 per day. Over the 1.5-day window that is about 0.45 expected events, which corresponds to roughly a 35% chance of at least one.\n- **Lower evidence.** A third-party mirror of an 11 Dec forecast gave only 37% for M4+ over 30 days. It is of uncertain provenance and probably mis-scaled, but it pulls the estimate down somewhat.\n- **Upper evidence.** The background swarm activity and the chance of secondary sequences add a little.\n\nWeighting toward the status quo, I land a bit under 35%.\n\nProbability: 32%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.4,
+   "question_id": 47335,
+   "reasoning": "**(a) Time left:** The window closes at 2026-12-25 12:00 UTC, and resolution is checked from 18:00 UTC. That is about 11.5 days from today (2026-12-14) until the window ends.\n\n**(b) Status quo:** The sequence keeps decaying, with M4+ events getting sparser. The window is only 1.5 days long and falls 24\u201325 days after the mainshock. At that point the M4+ rate is a fraction of an event per day, so the status quo leans slightly toward no qualifying event.\n\n**Rate estimate:**\n- The 9 Dec USGS forecast implies about 46 M3+ aftershocks in the following week. With b\u22481 that is about 4.6 M4+ events, or roughly 0.65 per day around days 9\u201316.\n- Scaling with Omori decay (p\u22481 to 1.2) from about day 12 to about day 24.6 cuts the rate by a factor of roughly 2 to 2.5. That gives about 0.25\u20130.35 M4+ events per day, or about 0.4\u20130.5 expected events in the 1.5-day window.\n- As a cross-check, the OAF M5+ numbers (39% for the week, 67% for the month) give about 0.055 expected M5+ events in the window. That is roughly 0.55 M4+ events at b=1, or about 0.4 with a somewhat steeper decay.\n- Residual Buldir swarm activity and the 175 km radius add a little. The observed M5+ rate on 8 December ran above the OAF, which also nudges the estimate up slightly.\n- An expected count of about 0.45\u20130.55 gives a probability of about 36\u201342% of at least one event.\n\n**(c) No scenario:** The decay continues smoothly or steepens (p>1), and the swarm stays quiet. The few M4+ events in the tail fall on other days, so the 36-hour window has zero M4+ events in the circle.\n\n**(d) Yes scenario:** One ordinary tail aftershock of M4.0 or above occurs in the window. Alternatively, a residual swarm burst or a new M5+ event near Buldir or the 8 December cluster triggers its own M4+ aftershocks, or a magnitude revision lifts an event to 4.0 or above.\n\nProbability: 40%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.3,
+   "question_id": 47335,
+   "reasoning": "(a) **Time left:** The counting window runs from 24 Dec 00:00 UTC to 25 Dec 12:00 UTC. Resolution is checked from 25 Dec 18:00 UTC, about 11.5 days from today (14 Dec).\n\n(b) **Status quo:** Most 36-hour windows this late in the sequence will contain no M4+ event inside the circle. The status quo leans NO, but not overwhelmingly, because the sequence is still producing M4+ events every few days.\n\n(c) **NO scenario:** The aftershock rate keeps decaying, with p slightly above 1. The 24\u201325 Dec window passes with only M2\u2013M3 events, and the Buldir swarm stays quiet.\n\n(d) **YES scenario:** A single M4.0\u20134.5 aftershock, or a residual swarm event, lands in the 36-hour window. A secondary burst like the M5.4/M5.1 pair on 8 Dec would make this much more likely.\n\n**Rationale**\n\nI estimate the expected number of M4+ events in the window two ways, then convert to a probability.\n\n- **From the 9 Dec USGS forecast (OAF).** It gives M5+ at 39% for the following week, which is an expected count of about 0.5 M5+ events. With a b-value near 1, that implies about 5 M4+ events per week. That is consistent with the forecast's roughly 46 M3+ events per week. So the M4+ rate around day 12 after the mainshock is about 0.65 per day.\n- **From the observed catalogue.** The partial list shows M4+ events on 4, 7, 8 (several), and 11 December, then none found on 12\u201314 December. That suggests a rate of roughly 0.4\u20130.6 per day around day 12.\n- **Decay to the window.** The window is centred about 24.7 days after the mainshock. With a decay exponent p of about 1.1, the rate falls by a factor of about (12.5/24.7)^1.1 \u2248 0.47. That gives roughly 0.19\u20130.31 M4+ events per day. Over 1.5 days, the expected count is about 0.28\u20130.47.\n- **Probability.** Assuming random (Poisson) timing, that expected count gives a 25\u201337% chance of at least one event. Residual Buldir swarm activity adds a little. Sequences that decay faster than expected take a little away.\n\nThe third-party \"31% M4+ per week\" figure looks inconsistent with USGS's own forecasts, so I give it little weight. Even so, it argues against going much higher.\n\nProbability: 30%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.28,
+   "question_id": 47335,
+   "reasoning": "(a) The window opens in about 10 days (24 Dec 00:00 UTC). It closes 36 hours later, and resolution is checked from 25 Dec 18:00 UTC, so the outcome is known in about 11.5 days.\n\n(b) The status quo is No. A random 36-hour window late in the decaying tail is more likely than not to contain no M4.0+ event, and background seismicity adds well under 1%.\n\n(c) No scenario: the sequence keeps decaying at Omori p slightly above 1. The M4+ rate falls to roughly 0.1\u20130.2 per day by late December, and the 24\u201325 Dec window passes with only sub-M4 events, or none catalogued.\n\n(d) Yes scenario: a late M4.0\u20134.5 aftershock, a small burst triggered by a late M5, or renewed Buldir swarm activity puts at least one M4.0+ event inside the circle during the 36 hours. The 8 December M5.4 and M5.1 show that late bursts do happen.\n\n**Rationale**\n- **Forecast-based estimate.** The 9 Dec USGS forecast gave 39% for M5+ in a week. That implies about 0.5 M5+ per week, and with a b-value near 1 about 5 M4+ per week (about 0.7 per day) around days 10\u201316. Scaling to day 24.5 with p \u2248 1.1 cuts the rate by roughly half, to about 0.33 per day. Over 1.5 days that gives about 0.5 expected events, or roughly 40%.\n- **Observed rate is lower.** Since 1 Dec we have found only a partial list of in-circle M4+ events. They include Dec 4, Dec 7, Dec 8 (two M5s) and two on Dec 11. None were found for Dec 12\u201314, which points to a rate nearer 0.3\u20130.5 per day around day 12. That decays to about 0.15\u20130.25 per day by the window, giving about 0.2\u20130.37 expected events, or 20\u201330%.\n- **Unverified 11 Dec forecast.** The 11 Dec forecast seen only on a third-party mirror (31% for M4+ in a week) would imply something lower still, under about 10% for the window. Its provenance is unverified, so I give it little weight.\n- **Upward factors.** The active swarm background, the possibility of a late M5 triggering a burst, and possible magnitude revisions across the 4.0 threshold push the estimate up somewhat.\n\nWeighing these, I land a little under 30%.\n\nProbability: 28%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.3,
+   "question_id": 47335,
+   "reasoning": "(a) Today is 14 December 2026. The counting window opens in about 9.5 days (24 Dec 00:00 UTC) and closes 25 Dec 12:00 UTC. Resolution is checked from 25 Dec 18:00 UTC, so the outcome is known in about 11\u201312 days.\n\n(b) The status quo is a decaying aftershock sequence. With a background rate well under 1% for a 36-hour window, the default if the decay simply continues is a modest chance of at least one M4+ event. On balance the status quo leans toward No.\n\n(c) No scenario: the sequence keeps decaying faster than 1/t. Activity in the tail settles into M3s, which are partly undetected. No catalogued M4.0+ event falls inside the 36-hour window, so the count is 0.\n\n(d) Yes scenario: a late M4.0\u20134.5 aftershock, or a residual Buldir swarm burst, occurs during the window and is catalogued in ComCat, giving a count of at least 1. Possible triggers include a moderate late aftershock like those on 8 Dec.\n\n**Rationale**\n\n*Estimating the rate around 10\u201313 days after the mainshock:*\n- The 9 Dec USGS forecast gave M5+ at 39% for the week, which implies about 0.5 expected M5+ events. With a b-value near 1, that is about 5 M4+ events per week, or roughly 0.65 per day.\n- This fits its implied ~46 M3+ events per week.\n- It also fits the observed activity: M4.0 on 7 Dec, M5.4 and M5.1 on 8 Dec, and M4.2 and M4.0 on 11 Dec.\n\n*Projecting to the window:*\n- Scaling by Omori decay with p somewhat above 1 from about day 13 to about day 25 gives roughly 0.25\u20130.35 M4+ per day.\n- Over 36 hours that is about 0.35\u20130.5 expected events, which corresponds to a probability of roughly 30\u201340%.\n- The faster-than-Omori decay observed so far pushes this lower.\n- The unverified third-party 11 Dec forecast (31% chance of M4+ per week) would imply only a few percent. However, it is hard to reconcile with two M4s on 11 Dec, so I give it some weight but not much.\n- Residual swarm activity and the generous 175 km radius push somewhat upward.\n\nWeighting the status quo of continued decay, I land a little below the Omori central estimate.\n\nProbability: 30%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.28,
+   "question_id": 47335,
+   "reasoning": "**(a) Time until the outcome is known:** The counting window opens in about 10 days (24 Dec 00:00 UTC) and closes 25 Dec 12:00 UTC. Resolution is checked at or after 25 Dec 18:00 UTC, about 11.75 days from now.\n\n**(b) Status quo outcome:** No. A 36-hour window is short, and in the tail of a decaying sequence the most likely single result is zero M4+ events. The question is how far below 50% the probability sits.\n\n**(c) No scenario:** The sequence keeps decaying with Omori p of about 1.1 or higher. The occasional M4 events of the second week (7, 8 and 11 December) thin out to one every several days. The 24\u201325 December window happens to fall in a quiet stretch, and the query returns 0.\n\n**(d) Yes scenario:** One of the following produces an event catalogued at M\u22654.0 inside the circle during the window:\n- a routine tail aftershock;\n- a small burst of activity like the one on 8 December;\n- a pulse from the residual Buldir swarm.\n\n**Rationale:**\n\n*Estimate from the 9 Dec USGS forecast.* The 9 Dec forecast gave M5+ at 39% for the next week. That implies about 0.5 expected M5+ events over days 9\u201316, or roughly 5 M4+ events if the b-value is 1. Scaling that to days 24\u201325.5 with p between 1.0 and 1.2 gives 0.45\u20130.5 expected events, which is a 36\u201340% chance.\n\n*Estimate from observed activity.* Recent observed activity seems lower than that forecast:\n- About 2 in-circle M4+ events on 11 Dec.\n- None found on 12\u201314 Dec.\n\nThat suggests about 0.5 per day near day 11. Decaying that to day 24\u201325 gives about 0.2 per day, or roughly 0.3 expected events in the 36-hour window, which is about a 26% chance.\n\n*The 11 Dec mirrored forecast.* It puts the M4+ chance at 31% for a whole week and 37% for a month. If correct, the window would be under 10%. However, it conflicts with the 9 Dec USGS forecast and is unverified, so I give it limited weight.\n\n*Small upward adjustments.* Two factors push the estimate slightly up. First, the residual swarm adds some activity that does not follow the aftershock decay. Second, catalogued magnitudes for events near the M4.0 threshold can be revised in either direction before resolution.\n\n*Weighing.* Blending these estimates, and weighting toward the status quo of No, gives about 28%.\n\nProbability: 28%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: M4.0+ earthquakes within 175 km of the 30 Nov 2026 M7.4 Rat Islands epicenter, window 24 Dec 00:00 to 25 Dec 12:00 UTC**\n\n**Current state**\n- The mainshock occurred at 03:07:41 UTC on 30 Nov 2026. It was a shallow strike-slip event at about 10 km depth in the Rat Islands, within the Alaska-Aleutian subduction zone, and the USGS indicates the event occurred as the result of faulting within the overriding North America plate. The event is listed at M7.4 (Mww), and the epicenter is 51.769\u00b0N, 177.149\u00b0E, matching the question's coordinates (Magnitude 7.4 (mww); USGS epicenter 51.769 N 177.149 E).\n- The sequence was vigorous early on. A M6.0 followed about five minutes after the mainshock, and quakes of magnitude 5.4 at 03:18 UTC and 5.6 at 03:35 UTC followed. A magnitude 5.7 earthquake struck Alaska's Rat Islands on December 3, following a 7.4 quake and roughly 220 aftershocks. I did not confirm the Dec 3 event's exact location relative to the 175 km circle.\n- The latest USGS forecast I found was issued around 1 Dec. It gave a 42% probability of at least one earthquake of magnitude 6.0 or higher within seven days and a 5% probability of another earthquake reaching magnitude 7.0 or higher. It also projected approximately 10 earthquakes of magnitude 5.0 or higher within one month and 20 within one year, and approximately 200 earthquakes of magnitude 4.0 or higher could occur over the annual forecast period. The USGS event page shows an M4+ chance of >99% for the week after the forecast was run (M 4+ > 99%), but that is a short-horizon figure.\n- I could not find a forecast issued in mid-December, so I have no updated rate for the 24\u201325 Dec window.\n\n**Scheduled before the window closes**\n- Nothing scheduled was found. USGS aftershock forecasts are updated as the sequence evolves (The USGS updates these forecasts as the sequence develops.), so a new forecast around the window is likely but not confirmed.\n\n**Base rates and history**\n- The region is seismically active. The Rat Islands also experienced a shallow M6.4 earthquake on March 4, 2026. A 2005 Rat Islands sequence produced a M5.2 event at 08:03 UTC and the largest event of M6.8 followed 9 hours later. One source also mentions an earlier magnitude 8.7 Rat Islands earthquake on Feb., but the year is not stated in that snippet and I did not verify it.\n- The window is about 24 days after the mainshock and lasts about 36 hours. Aftershock rates typically decline with time, so the window is later and shorter than the early-sequence forecasts discussed above.\n- The USGS event page indicates the aftershock zone is small. Strike-slip events of this size are typically about 110 x 20 km in size (length x width). That is well inside the 175 km radius, so most aftershocks would be counted if they are M4+.\n\n**Resolution if nothing changes**\n- The FDSN query in the question will return a count of M4.0+ events within 175 km during the window. Any such event, including aftershocks of this sequence, resolves YES. A count of zero resolves NO.\n- Two details to note: the query's endtime is 11:59:59.999 on 25 Dec, which effectively matches the 12:00 UTC cutoff. The resolution check is set for 25 Dec 18:00 UTC, so late-catalogued events are included.\n- Magnitudes are as published in ComCat at resolution, so revisions could move an event across the 4.0 threshold.\n\n**Gaps**\n- No current (mid-December) aftershock forecast or observed M4+ count since early December was found.\n- I did not confirm the number of M4+ events in ComCat since 1 Dec or their locations.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**1. Base rate (counts from in-circle events found)**\n- I did not find a multi-year count for this circle. From the search results, I found three M4+ events inside 175 km of the epicentre since 1 Dec: an M 4.0 on 4 Dec at 12:25 UTC, 10 km deep, about 90 km south of the epicentre, and two on 11 Dec, an M 4.0 at 16:02:42 UTC and an M 4.2 at 03:15:50 UTC at 51.886\u00b0N 177.422\u00b0E. This is a partial list, not a full ComCat count.\n- Naive rate: about 3 events in 14 days, or roughly 0.2 per day, before any decay adjustment. Aftershock rates fall with time, so the 24\u201325 Dec window should run below that average.\n- Pre-sequence context: the Rat Islands had a shallow M6.4 earthquake on March 4, 2026, and the quake listing cites an M6.1 on 9 May 2026. I did not find a count of prior M4+ events for this circle.\n\n**2. Primary source (USGS)**\n- I did not see the ComCat count directly. The latest USGS forecast I found was issued 11 Dec 13:40 UTC, but it appears only on a third-party mirror (quakemap24), so verify it against the USGS page. It gives for 11\u201318 Dec a 31.21% chance of at least one M4+ (count 95% interval 0\u20136), and for the 30 days to 10 Jan a 36.94% chance of M4+ (0\u20138).\n- Latest in-circle event found: M4.2 on 11 Dec. I found no M4+ event dated 12\u201314 Dec inside the circle. A 13 Dec M4.4 near Adak lies outside it.\n\n**3. Strongest evidence against**\n- The USGS forecast's 30-day M4+ probability is only 37%. That cuts against a high chance in a 36-hour window, which is a much smaller share of that month.\n- Decay: the window is about 24 days after the mainshock, and the 11 Dec forecast already shows a much lower weekly rate than the early sequence.\n- The first rundown's figures conflict with this forecast. Its \">99%\" M4+ weekly chance and \"about 200\" M4+ events are not supported by the 11 Dec numbers. Its 5.7 event on 3 Dec may also be the M6.0 listed for 3 Dec at 10:59 UTC. The quake listings also give 6.8 for 30 Nov 03:12 UTC, while other sources give 6.0 at 03:12 UTC, so the mainshock magnitudes need checking.\n\n**Already decided?** Nothing I found shows the outcome is settled. The window has not opened, and no resolution-relevant event is recorded inside it.\n\n**Could not find:** a full ComCat count of M4+ events since 1 Dec; any forecast issued after 11 Dec; any ComCat or USGS-hosted version of the 11 Dec forecast; and a multi-year regional M4+ count.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T11:26:44.441232+00:00",
+ "scheduled_resolution_time": "2026-12-25T18:00:00+00:00",
+ "status": "forecast",
+ "title": "Will an M4.0 or larger earthquake occur within 175 km of the 30 November 2026 M7.4 Aleutian epicenter between 2026-12-24 00:00 UTC and 2026-12-25 12:00 UTC?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47084"
+}
