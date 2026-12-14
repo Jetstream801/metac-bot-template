@@ -1,0 +1,1774 @@
+{
+ "accessed_at": "2026-12-14T07:08:32.027232+00:00",
+ "close_time": "2026-12-14T10:01:22+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.500625,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00118,
+   "in": 4299,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.033708,
+   "in": 4334,
+   "out": 2504,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.066428,
+   "in": 10504,
+   "out": 4542,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024581,
+   "in": 31059,
+   "out": 2950,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038508,
+   "in": 54542,
+   "out": 6107,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.33528,
+   "in": 26260,
+   "out": 11512,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00094,
+   "in": 2296,
+   "out": 1421,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T10:01:22+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T07:10:59.585300+00:00",
+ "num_forecasters": 89,
+ "open_time": "2026-12-14T07:01:22+00:00",
+ "post_id": 47080,
+ "prediction": {
+  "cdf_size": 32,
+  "declared_percentiles": [
+   {
+    "percentile": 0.005297418999999999,
+    "value": 1.45
+   },
+   {
+    "percentile": 0.008583999628571428,
+    "value": 1.55
+   },
+   {
+    "percentile": 0.011870580271428571,
+    "value": 1.65
+   },
+   {
+    "percentile": 0.015675395085714288,
+    "value": 1.75
+   },
+   {
+    "percentile": 0.020019528628571426,
+    "value": 1.8499999999999999
+   },
+   {
+    "percentile": 0.02519497512857143,
+    "value": 1.95
+   },
+   {
+    "percentile": 0.03161589425714286,
+    "value": 2.05
+   },
+   {
+    "percentile": 0.03982956892857143,
+    "value": 2.15
+   },
+   {
+    "percentile": 0.05067637834285715,
+    "value": 2.25
+   },
+   {
+    "percentile": 0.0663733061,
+    "value": 2.3499999999999996
+   },
+   {
+    "percentile": 0.08997430742857145,
+    "value": 2.4499999999999997
+   },
+   {
+    "percentile": 0.1259005125,
+    "value": 2.55
+   },
+   {
+    "percentile": 0.18136312725714285,
+    "value": 2.6499999999999995
+   },
+   {
+    "percentile": 0.2620309662714286,
+    "value": 2.75
+   },
+   {
+    "percentile": 0.37553990190000003,
+    "value": 2.8499999999999996
+   },
+   {
+    "percentile": 0.5123192252428571,
+    "value": 2.9499999999999997
+   },
+   {
+    "percentile": 0.6514387602285714,
+    "value": 3.05
+   },
+   {
+    "percentile": 0.7667047032857143,
+    "value": 3.1499999999999995
+   },
+   {
+    "percentile": 0.8494177703857142,
+    "value": 3.25
+   },
+   {
+    "percentile": 0.9019442995285715,
+    "value": 3.3499999999999996
+   },
+   {
+    "percentile": 0.9331592022,
+    "value": 3.4499999999999997
+   },
+   {
+    "percentile": 0.9516356620428572,
+    "value": 3.55
+   },
+   {
+    "percentile": 0.9619429069857143,
+    "value": 3.6499999999999995
+   },
+   {
+    "percentile": 0.9682426380000001,
+    "value": 3.75
+   },
+   {
+    "percentile": 0.9727559012571427,
+    "value": 3.8499999999999996
+   },
+   {
+    "percentile": 0.9763156501999999,
+    "value": 3.9499999999999993
+   },
+   {
+    "percentile": 0.9796026638428571,
+    "value": 4.05
+   },
+   {
+    "percentile": 0.9828892444428573,
+    "value": 4.1499999999999995
+   },
+   {
+    "percentile": 0.9861758251428573,
+    "value": 4.25
+   },
+   {
+    "percentile": 0.9894624057428569,
+    "value": 4.35
+   },
+   {
+    "percentile": 0.9927489864428571,
+    "value": 4.449999999999999
+   },
+   {
+    "percentile": 0.9960355670428572,
+    "value": 4.55
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 1.45,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 4.55,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.006234,
+  0.009804,
+  0.013373,
+  0.017455,
+  0.02207,
+  0.027506,
+  0.034172,
+  0.04261,
+  0.053649,
+  0.06948,
+  0.09312,
+  0.128938,
+  0.184058,
+  0.26408,
+  0.37655,
+  0.51201,
+  0.649783,
+  0.763988,
+  0.846031,
+  0.89825,
+  0.929413,
+  0.94799,
+  0.958496,
+  0.965043,
+  0.969825,
+  0.973664,
+  0.977235,
+  0.980804,
+  0.984374,
+  0.987944,
+  0.991513,
+  0.995083
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47331,
+ "rationales": [
+  {
+   "cdf": [
+    0.003967,
+    0.007254,
+    0.01054,
+    0.01383,
+    0.017119,
+    0.021398,
+    0.026666,
+    0.033911,
+    0.044124,
+    0.059282,
+    0.08433,
+    0.119268,
+    0.173986,
+    0.253429,
+    0.372433,
+    0.521107,
+    0.669781,
+    0.78384,
+    0.858338,
+    0.903166,
+    0.931181,
+    0.948317,
+    0.959519,
+    0.966764,
+    0.972032,
+    0.97631,
+    0.9796,
+    0.982887,
+    0.986173,
+    0.98946,
+    0.992746,
+    0.996033
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 32,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0030030674846625765,
+      "value": 1.45
+     },
+     {
+      "percentile": 0.0060030674846625765,
+      "value": 1.55
+     },
+     {
+      "percentile": 0.009003067484662577,
+      "value": 1.65
+     },
+     {
+      "percentile": 0.012006134969325153,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.015009202453987729,
+      "value": 1.8499999999999999
+     },
+     {
+      "percentile": 0.01901329243353783,
+      "value": 1.95
+     },
+     {
+      "percentile": 0.02401840490797546,
+      "value": 2.05
+     },
+     {
+      "percentile": 0.031025562372188138,
+      "value": 2.15
+     },
+     {
+      "percentile": 0.04103578732106339,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.05605112474437627,
+      "value": 2.3499999999999996
+     },
+     {
+      "percentile": 0.0810766871165644,
+      "value": 2.4499999999999997
+     },
+     {
+      "percentile": 0.11611247443762779,
+      "value": 2.55
+     },
+     {
+      "percentile": 0.1711687116564417,
+      "value": 2.65
+     },
+     {
+      "percentile": 0.25125051124744374,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.3713732106339468,
+      "value": 2.8499999999999996
+     },
+     {
+      "percentile": 0.5215265848670756,
+      "value": 2.9499999999999997
+     },
+     {
+      "percentile": 0.6716799591002044,
+      "value": 3.05
+     },
+     {
+      "percentile": 0.7867975460122698,
+      "value": 3.15
+     },
+     {
+      "percentile": 0.8618742331288343,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.9069202453987729,
+      "value": 3.3499999999999996
+     },
+     {
+      "percentile": 0.9349488752556236,
+      "value": 3.4499999999999997
+     },
+     {
+      "percentile": 0.9519662576687116,
+      "value": 3.55
+     },
+     {
+      "percentile": 0.9629775051124744,
+      "value": 3.6499999999999995
+     },
+     {
+      "percentile": 0.969984662576687,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.9749897750511246,
+      "value": 3.8499999999999996
+     },
+     {
+      "percentile": 0.9789938650306748,
+      "value": 3.95
+     },
+     {
+      "percentile": 0.9819969325153374,
+      "value": 4.05
+     },
+     {
+      "percentile": 0.9849969325153374,
+      "value": 4.1499999999999995
+     },
+     {
+      "percentile": 0.9879969325153374,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9909969325153374,
+      "value": 4.35
+     },
+     {
+      "percentile": 0.9939969325153374,
+      "value": 4.449999999999999
+     },
+     {
+      "percentile": 0.9969969325153374,
+      "value": 4.55
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 4.55,
+    "zero_point": null
+   },
+   "question_id": 47331,
+   "reasoning": "(a) The release is on 25 December 2026, 11 days from today (14 December).\n\n(b) If nothing changes, the figure stays at November's 2.9%.\n\n(c) If the trend continues, the November re-acceleration was a one-off step. It came from the end of the summer electricity and gas subsidy, which hit the November CPI through its usage lag. December's CPI reflects November usage, so it carries no new subsidy, and energy y/y should hold at roughly +9 to +10%. Several factors lean slightly higher:\n- The base is softer, because December 2025 fell 0.5pt from November 2025. Part of that was the gasoline subsidy ramp-up.\n- Gasoline subsidies are shrinking.\n- Food excluding fresh food is firm at +3.1%.\n\nRice (-33.8% y/y) and the free-preschool-fee policy are persistent drags. Core-core at 2.5% is softer. I centre on about 2.9 to 3.0.\n\n(d) I found no December consensus. The recent pattern is that prints run slightly below consensus, with November at 2.9% against 3.0% expected. National November CPI comes on 18 December.\n\n(e) Low scenario: energy prices are revised down or the CPI timing differs from my inference. Rice and food fall back, the +0.5% SA m/m jump in November partly reverses, and the print comes in near 2.4 to 2.5.\n\n(f) High scenario: a rebound in gasoline prices as subsidies shrink, together with a soft December 2025 base and firm food and services, pushes the print to 3.3 to 3.5.\n\n(g) Not a traded price or level, so this does not apply.\n\nOutcome below 1.5: 0.3%\nOutcome 1.5: 0.2%\nOutcome 1.6: 0.2%\nOutcome 1.7: 0.3%\nOutcome 1.8: 0.3%\nOutcome 1.9: 0.4%\nOutcome 2: 0.5%\nOutcome 2.1: 0.7%\nOutcome 2.2: 1%\nOutcome 2.3: 1.5%\nOutcome 2.4: 2.5%\nOutcome 2.5: 3.5%\nOutcome 2.6: 5.5%\nOutcome 2.7: 8%\nOutcome 2.8: 12%\nOutcome 2.9: 15%\nOutcome 3: 15%\nOutcome 3.1: 11.5%\nOutcome 3.2: 7.5%\nOutcome 3.3: 4.5%\nOutcome 3.4: 2.8%\nOutcome 3.5: 1.7%\nOutcome 3.6: 1.1%\nOutcome 3.7: 0.7%\nOutcome 3.8: 0.5%\nOutcome 3.9: 0.4%\nOutcome 4: 0.3%\nOutcome 4.1: 0.2%\nOutcome 4.2: 0.2%\nOutcome 4.3: 0.2%\nOutcome 4.4: 0.1%\nOutcome 4.5: 0.1%\nOutcome above 4.5: 0.3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.003964,
+    0.007251,
+    0.010537,
+    0.013824,
+    0.01711,
+    0.020397,
+    0.023683,
+    0.027881,
+    0.034016,
+    0.044026,
+    0.063723,
+    0.102795,
+    0.170928,
+    0.268123,
+    0.406005,
+    0.561324,
+    0.708893,
+    0.815776,
+    0.883909,
+    0.922981,
+    0.944615,
+    0.956563,
+    0.963666,
+    0.968832,
+    0.97303,
+    0.976317,
+    0.979603,
+    0.98289,
+    0.986176,
+    0.989463,
+    0.992749,
+    0.996036
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 32,
+    "declared_percentiles": [
+     {
+      "percentile": 0.003,
+      "value": 1.45
+     },
+     {
+      "percentile": 0.006,
+      "value": 1.55
+     },
+     {
+      "percentile": 0.009000000000000001,
+      "value": 1.65
+     },
+     {
+      "percentile": 0.012,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.015,
+      "value": 1.8499999999999999
+     },
+     {
+      "percentile": 0.018,
+      "value": 1.95
+     },
+     {
+      "percentile": 0.020999999999999998,
+      "value": 2.05
+     },
+     {
+      "percentile": 0.024921971252566733,
+      "value": 2.15
+     },
+     {
+      "percentile": 0.030804928131416835,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.04060985626283367,
+      "value": 2.3499999999999996
+     },
+     {
+      "percentile": 0.06021971252566735,
+      "value": 2.4499999999999997
+     },
+     {
+      "percentile": 0.09943942505133471,
+      "value": 2.55
+     },
+     {
+      "percentile": 0.1680739219712526,
+      "value": 2.65
+     },
+     {
+      "percentile": 0.266123203285421,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.4053531827515401,
+      "value": 2.8499999999999996
+     },
+     {
+      "percentile": 0.5622320328542095,
+      "value": 2.9499999999999997
+     },
+     {
+      "percentile": 0.7112669404517454,
+      "value": 3.05
+     },
+     {
+      "percentile": 0.8191211498973306,
+      "value": 3.15
+     },
+     {
+      "percentile": 0.8877556468172485,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.9269753593429159,
+      "value": 3.3499999999999996
+     },
+     {
+      "percentile": 0.9485462012320329,
+      "value": 3.4499999999999997
+     },
+     {
+      "percentile": 0.9603121149897331,
+      "value": 3.55
+     },
+     {
+      "percentile": 0.9671755646817249,
+      "value": 3.6499999999999995
+     },
+     {
+      "percentile": 0.9720780287474333,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.9760000000000001,
+      "value": 3.8499999999999996
+     },
+     {
+      "percentile": 0.9790000000000001,
+      "value": 3.95
+     },
+     {
+      "percentile": 0.9820000000000001,
+      "value": 4.05
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 4.1499999999999995
+     },
+     {
+      "percentile": 0.9880000000000001,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9910000000000001,
+      "value": 4.35
+     },
+     {
+      "percentile": 0.9940000000000001,
+      "value": 4.449999999999999
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 4.55
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 4.55,
+    "zero_point": null
+   },
+   "question_id": 47331,
+   "reasoning": "(a) The release is on 25 December 2026, 11 days after today (14 December).\n\n(b) If nothing changed, core would stay at November's +2.9% y/y.\n\n(c) If the current trend continued, the energy-driven re-acceleration would stall. Energy would be roughly flat in December, because the CPI reflects November usage and the new subsidy only lands in the January 2027 CPI. Food excluding fresh food is firm at about +3%, and gasoline subsidies are shrinking. Against that, the +0.5% m/m SA jump in November may partly reverse. Core would land around 2.8\u20133.0%.\n\n(d) There is no December consensus yet, so I assume it would sit near 2.8\u20133.0%. November came in 0.1pt below the 3.0% consensus. The soft December 2025 base (2.3%, down from 2.8%) gives a mild upward tilt to the y/y comparison. That tilt is uncertain, because the rebased series is not directly comparable with the older one.\n\n(e) Low outcome: electricity and gas fall back on a quirk of fuel-cost pass-through timing. Alternatively, the subsidy is reflected earlier than expected, or the November energy spike partly reverses, or rice and food prices ease further. Core would then drop to about 2.4\u20132.5%.\n\n(f) High outcome: further fuel-cost adjustments push electricity and gas higher. Gasoline prices rise as the subsidy shrinks, and food and services accelerate. Core would reach about 3.3\u20133.5%.\n\n(g) This is not a traded price, so no market level applies.\n\nOutcome below 1.5: 0.1%\nOutcome 1.5: 0.2%\nOutcome 1.6: 0.2%\nOutcome 1.7: 0.2%\nOutcome 1.8: 0.2%\nOutcome 1.9: 0.2%\nOutcome 2: 0.3%\nOutcome 2.1: 0.4%\nOutcome 2.2: 0.6%\nOutcome 2.3: 1%\nOutcome 2.4: 2%\nOutcome 2.5: 4%\nOutcome 2.6: 7%\nOutcome 2.7: 10%\nOutcome 2.8: 14.2%\nOutcome 2.9: 16%\nOutcome 3: 15.2%\nOutcome 3.1: 11%\nOutcome 3.2: 7%\nOutcome 3.3: 4%\nOutcome 3.4: 2.2%\nOutcome 3.5: 1.2%\nOutcome 3.6: 0.7%\nOutcome 3.7: 0.5%\nOutcome 3.8: 0.4%\nOutcome 3.9: 0.3%\nOutcome 4: 0.2%\nOutcome 4.1: 0.2%\nOutcome 4.2: 0.1%\nOutcome 4.3: 0.1%\nOutcome 4.4: 0.1%\nOutcome 4.5: 0.1%\nOutcome above 4.5: 0.1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.005855,
+    0.009142,
+    0.012428,
+    0.016635,
+    0.020842,
+    0.02602,
+    0.032168,
+    0.040259,
+    0.050292,
+    0.06518,
+    0.084923,
+    0.114377,
+    0.158396,
+    0.221836,
+    0.309552,
+    0.416688,
+    0.53839,
+    0.660092,
+    0.767228,
+    0.845233,
+    0.898963,
+    0.933272,
+    0.953015,
+    0.96499,
+    0.97211,
+    0.976317,
+    0.979603,
+    0.98289,
+    0.986176,
+    0.989463,
+    0.992749,
+    0.996036
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 32,
+    "declared_percentiles": [
+     {
+      "percentile": 0.004914141414141415,
+      "value": 1.45
+     },
+     {
+      "percentile": 0.007914141414141415,
+      "value": 1.55
+     },
+     {
+      "percentile": 0.010914141414141414,
+      "value": 1.65
+     },
+     {
+      "percentile": 0.014845454545454547,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.01877676767676768,
+      "value": 1.8499999999999999
+     },
+     {
+      "percentile": 0.023690909090909096,
+      "value": 1.95
+     },
+     {
+      "percentile": 0.029587878787878795,
+      "value": 2.05
+     },
+     {
+      "percentile": 0.03745050505050506,
+      "value": 2.15
+     },
+     {
+      "percentile": 0.04727878787878789,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.06202121212121214,
+      "value": 2.3499999999999996
+     },
+     {
+      "percentile": 0.0816777777777778,
+      "value": 2.4499999999999997
+     },
+     {
+      "percentile": 0.11116262626262628,
+      "value": 2.55
+     },
+     {
+      "percentile": 0.15538989898989902,
+      "value": 2.65
+     },
+     {
+      "percentile": 0.2192737373737374,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.30772828282828285,
+      "value": 2.8499999999999996
+     },
+     {
+      "percentile": 0.41583939393939395,
+      "value": 2.9499999999999997
+     },
+     {
+      "percentile": 0.5386929292929293,
+      "value": 3.05
+     },
+     {
+      "percentile": 0.6615464646464647,
+      "value": 3.15
+     },
+     {
+      "percentile": 0.7696575757575759,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.8482838383838385,
+      "value": 3.3499999999999996
+     },
+     {
+      "percentile": 0.902339393939394,
+      "value": 3.4499999999999997
+     },
+     {
+      "percentile": 0.9367383838383839,
+      "value": 3.55
+     },
+     {
+      "percentile": 0.9563949494949496,
+      "value": 3.6499999999999995
+     },
+     {
+      "percentile": 0.968188888888889,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.975068686868687,
+      "value": 3.8499999999999996
+     },
+     {
+      "percentile": 0.9790000000000001,
+      "value": 3.95
+     },
+     {
+      "percentile": 0.9820000000000001,
+      "value": 4.05
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 4.1499999999999995
+     },
+     {
+      "percentile": 0.9880000000000001,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9910000000000001,
+      "value": 4.35
+     },
+     {
+      "percentile": 0.9940000000000001,
+      "value": 4.449999999999999
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 4.55
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 4.55,
+    "zero_point": null
+   },
+   "question_id": 47331,
+   "reasoning": "**(a) Time left:** 11 days. The release is on 25 December 2026 at 08:30 JST.\n\n**(b) If nothing changed:** About 2.9%, the November reading.\n\n**(c) If the current trend continued:**\n- The December 2025 base is soft. Core fell from 2.8% to 2.3% that month, most likely because gasoline prices dropped as subsidies ramped up ahead of the tax abolition. This is my inference about the cause, not something the research confirms.\n- That means the gasoline policy drag in the y/y comparison should shrink, perhaps adding 0.1 to 0.2pt. Gasoline subsidies are also tapering, which pushes pump prices up.\n- The December CPI reflects November electricity and gas usage, so there is no new subsidy in it, and the December 2025 base had no subsidy either.\n- The net result points to roughly 3.0 to 3.3%.\n\n**(d) Experts and markets:** No December consensus is available yet. Given the base effects, it will probably sit around 3.0 to 3.2%. Recent prints have come in about 0.1pt below consensus.\n\n**(e) Low scenario:** The November energy jump partly reverses, for example through lower fuel-cost adjustments. Food and services cool, rice keeps falling, and the +0.5% seasonally adjusted m/m gain unwinds. Core drops to 2.5% or below.\n\n**(f) High scenario:** Oil prices rise further and the gasoline subsidy taper lifts pump prices sharply. Combined with the soft base and firm processed food, core reaches 3.5% or higher.\n\n**(g) Not a traded price.** The latest value is November core at 2.9%, published 27 November 2026.\n\nI centre the forecast at about 3.1%, with a standard deviation of roughly 0.3pt.\n\nOutcome below 1.5: 0.5%\nOutcome 1.5: 0.3%\nOutcome 1.6: 0.3%\nOutcome 1.7: 0.4%\nOutcome 1.8: 0.4%\nOutcome 1.9: 0.5%\nOutcome 2: 0.6%\nOutcome 2.1: 0.8%\nOutcome 2.2: 1%\nOutcome 2.3: 1.5%\nOutcome 2.4: 2%\nOutcome 2.5: 3%\nOutcome 2.6: 4.5%\nOutcome 2.7: 6.5%\nOutcome 2.8: 9%\nOutcome 2.9: 11%\nOutcome 3: 12.5%\nOutcome 3.1: 12.5%\nOutcome 3.2: 11%\nOutcome 3.3: 8%\nOutcome 3.4: 5.5%\nOutcome 3.5: 3.5%\nOutcome 3.6: 2%\nOutcome 3.7: 1.2%\nOutcome 3.8: 0.7%\nOutcome 3.9: 0.4%\nOutcome 4: 0.3%\nOutcome 4.1: 0.2%\nOutcome 4.2: 0.1%\nOutcome 4.3: 0.1%\nOutcome 4.4: 0.05%\nOutcome 4.5: 0.05%\nOutcome above 4.5: 0.1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.003964,
+    0.007251,
+    0.010537,
+    0.013824,
+    0.01711,
+    0.021369,
+    0.027595,
+    0.035789,
+    0.045951,
+    0.061033,
+    0.083003,
+    0.114812,
+    0.159413,
+    0.223692,
+    0.312571,
+    0.430968,
+    0.564124,
+    0.687441,
+    0.78124,
+    0.845519,
+    0.89012,
+    0.919961,
+    0.939963,
+    0.954061,
+    0.964223,
+    0.971433,
+    0.976676,
+    0.980934,
+    0.98422,
+    0.987507,
+    0.990794,
+    0.99408
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 32,
+    "declared_percentiles": [
+     {
+      "percentile": 0.002999999999999999,
+      "value": 1.45
+     },
+     {
+      "percentile": 0.005999999999999998,
+      "value": 1.55
+     },
+     {
+      "percentile": 0.008999999999999998,
+      "value": 1.65
+     },
+     {
+      "percentile": 0.011999999999999997,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.014999999999999996,
+      "value": 1.8499999999999999
+     },
+     {
+      "percentile": 0.018983623336745133,
+      "value": 1.95
+     },
+     {
+      "percentile": 0.02495905834186284,
+      "value": 2.05
+     },
+     {
+      "percentile": 0.03292630501535312,
+      "value": 2.15
+     },
+     {
+      "percentile": 0.04288536335721596,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.05782395087001023,
+      "value": 2.3499999999999996
+     },
+     {
+      "percentile": 0.07973387922210849,
+      "value": 2.4499999999999997
+     },
+     {
+      "percentile": 0.1116028659160696,
+      "value": 2.55
+     },
+     {
+      "percentile": 0.1564186284544524,
+      "value": 2.65
+     },
+     {
+      "percentile": 0.2211525076765609,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.3107840327533265,
+      "value": 2.8499999999999996
+     },
+     {
+      "percentile": 0.43029273285568065,
+      "value": 2.9499999999999997
+     },
+     {
+      "percentile": 0.564740020470829,
+      "value": 3.05
+     },
+     {
+      "percentile": 0.6892282497441147,
+      "value": 3.15
+     },
+     {
+      "percentile": 0.7838393039918117,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.8485731832139202,
+      "value": 3.3499999999999996
+     },
+     {
+      "percentile": 0.893388945752303,
+      "value": 3.4499999999999997
+     },
+     {
+      "percentile": 0.9232661207778915,
+      "value": 3.55
+     },
+     {
+      "percentile": 0.9431842374616172,
+      "value": 3.6499999999999995
+     },
+     {
+      "percentile": 0.9571269191402252,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.967085977482088,
+      "value": 3.8499999999999996
+     },
+     {
+      "percentile": 0.974057318321392,
+      "value": 3.95
+     },
+     {
+      "percentile": 0.9790368474923234,
+      "value": 4.05
+     },
+     {
+      "percentile": 0.9830204708290686,
+      "value": 4.1499999999999995
+     },
+     {
+      "percentile": 0.9860204708290686,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9890204708290686,
+      "value": 4.35
+     },
+     {
+      "percentile": 0.9920204708290686,
+      "value": 4.449999999999999
+     },
+     {
+      "percentile": 0.9950204708290686,
+      "value": 4.55
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 4.55,
+    "zero_point": null
+   },
+   "question_id": 47331,
+   "reasoning": "**(a) Time left:** The figure is released on 25 December 2026, 11 days from today (14 December).\n\n**(b) If nothing changed:** The y/y rate stays at November's 2.9%.\n\n**(c) If the current trend continued:** Core has re-accelerated from 1.2% in May to 2.9% in November. November's jump came from the end of the energy subsidy, which is a one-off step. Electricity and gas prices should be roughly flat in December because the new support only reaches the January CPI. Core would therefore hold near 2.9 to 3.1%.\n\n**(d) Expectations:** I have no December consensus yet. Based on the November pattern, economists will probably expect about 2.9 to 3.1%. Recent prints have come in 0.1pt below consensus.\n\n**Base effect:** December 2025 core y/y fell 0.5pt from November 2025, to 2.3%, so the December 2025 month-on-month move was weak. Gasoline fell then as subsidies were raised. That favours a flat to slightly higher y/y in December 2026. This is only partly verified, because I don't have the monthly index levels.\n\n**(e) Low scenario:** Gasoline and crude prices drop, food and services price rises soften, and the rice decline deepens. Rebounds in the November energy figures are also smaller than expected. Core would then fall to about 2.4 to 2.5%.\n\n**(f) High scenario:** The softer December 2025 base combines with firmer food prices and higher gasoline as subsidies shrink. Core would then reach about 3.3 to 3.5%.\n\n**(g)** This is not a traded price, so no market level applies.\n\nOutcome below 1.5: 0.3%\nOutcome 1.5: 0.2%\nOutcome 1.6: 0.2%\nOutcome 1.7: 0.3%\nOutcome 1.8: 0.3%\nOutcome 1.9: 0.4%\nOutcome 2: 0.6%\nOutcome 2.1: 0.8%\nOutcome 2.2: 1.0%\nOutcome 2.3: 1.5%\nOutcome 2.4: 2.2%\nOutcome 2.5: 3.2%\nOutcome 2.6: 4.5%\nOutcome 2.7: 6.5%\nOutcome 2.8: 9.0%\nOutcome 2.9: 12.0%\nOutcome 3: 13.5%\nOutcome 3.1: 12.5%\nOutcome 3.2: 9.5%\nOutcome 3.3: 6.5%\nOutcome 3.4: 4.5%\nOutcome 3.5: 3.0%\nOutcome 3.6: 2.0%\nOutcome 3.7: 1.4%\nOutcome 3.8: 1.0%\nOutcome 3.9: 0.7%\nOutcome 4: 0.5%\nOutcome 4.1: 0.4%\nOutcome 4.2: 0.3%\nOutcome 4.3: 0.2%\nOutcome 4.4: 0.2%\nOutcome 4.5: 0.2%\nOutcome above 4.5: 0.5%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.00583,
+    0.009117,
+    0.012403,
+    0.01659,
+    0.021743,
+    0.027861,
+    0.035912,
+    0.045895,
+    0.058776,
+    0.078419,
+    0.107722,
+    0.151516,
+    0.21946,
+    0.316385,
+    0.44712,
+    0.592346,
+    0.727912,
+    0.829667,
+    0.892781,
+    0.928846,
+    0.948489,
+    0.959438,
+    0.965557,
+    0.969743,
+    0.97303,
+    0.976317,
+    0.979603,
+    0.98289,
+    0.986176,
+    0.989463,
+    0.992749,
+    0.996036
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 32,
+    "declared_percentiles": [
+     {
+      "percentile": 0.004888776541961577,
+      "value": 1.45
+     },
+     {
+      "percentile": 0.007888776541961578,
+      "value": 1.55
+     },
+     {
+      "percentile": 0.010888776541961579,
+      "value": 1.65
+     },
+     {
+      "percentile": 0.014799797775530841,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.019688574317492418,
+      "value": 1.8499999999999999
+     },
+     {
+      "percentile": 0.02555510616784631,
+      "value": 1.95
+     },
+     {
+      "percentile": 0.03337714863498484,
+      "value": 2.05
+     },
+     {
+      "percentile": 0.04315470171890799,
+      "value": 2.15
+     },
+     {
+      "percentile": 0.05586552072800809,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.07542062689585441,
+      "value": 2.3499999999999996
+     },
+     {
+      "percentile": 0.10475328614762387,
+      "value": 2.4499999999999997
+     },
+     {
+      "percentile": 0.14875227502527807,
+      "value": 2.55
+     },
+     {
+      "percentile": 0.21719514661274017,
+      "value": 2.65
+     },
+     {
+      "percentile": 0.3149706774519717,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.44696764408493433,
+      "value": 2.8499999999999996
+     },
+     {
+      "percentile": 0.5936309403437816,
+      "value": 2.9499999999999997
+     },
+     {
+      "percentile": 0.7305166835187058,
+      "value": 3.05
+     },
+     {
+      "percentile": 0.8331809908998989,
+      "value": 3.15
+     },
+     {
+      "percentile": 0.8967350859453994,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.9329120323559151,
+      "value": 3.3499999999999996
+     },
+     {
+      "percentile": 0.9524671385237614,
+      "value": 3.4499999999999997
+     },
+     {
+      "percentile": 0.9632224469160768,
+      "value": 3.55
+     },
+     {
+      "percentile": 0.9690889787664307,
+      "value": 3.6499999999999995
+     },
+     {
+      "percentile": 0.973,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.976,
+      "value": 3.8499999999999996
+     },
+     {
+      "percentile": 0.979,
+      "value": 3.95
+     },
+     {
+      "percentile": 0.982,
+      "value": 4.05
+     },
+     {
+      "percentile": 0.985,
+      "value": 4.1499999999999995
+     },
+     {
+      "percentile": 0.988,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.991,
+      "value": 4.35
+     },
+     {
+      "percentile": 0.994,
+      "value": 4.449999999999999
+     },
+     {
+      "percentile": 0.997,
+      "value": 4.55
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 4.55,
+    "zero_point": null
+   },
+   "question_id": 47331,
+   "reasoning": "(a) **Time left:** 11 days. The figure is released on 25 December 2026 at 08:30 JST.\n\n(b) **If nothing changed:** core stays at about 2.9%, the November reading.\n\n(c) **If the current trend continued:** about 3.0\u20133.1%.\n- Core rose from 2.6% to 2.9% in November.\n- December 2025 printed 0.5pt below November 2025, so the base is softer. The y/y change from November to December depends on December 2026's month-on-month move compared with December 2025's.\n- December 2025's m/m was held down by a larger gasoline subsidy ahead of the abolition of the provisional gasoline tax. Part of the fall in December 2025's y/y figure was also a December 2024 base effect.\n- Taken together, this points to a small upward push on the December 2026 y/y.\n- The new energy subsidy does not reach the CPI until January 2027, because the December index reflects November usage.\n\n(d) **Expert and market expectations:** no consensus has been published yet. I would expect it to be about 2.9\u20133.1%. Recent prints have come in about 0.1pt below consensus.\n\n(e) **Low scenario:** part of November's +0.5% seasonally adjusted gain reverses. Fuel-cost adjustments fall, rice declines deepen, and some services are cut. Core falls to 2.5% or below.\n\n(f) **High scenario:** higher crude prices raise fuel-cost adjustments and pump prices. Food and services firm and the soft base adds to this. Core reaches 3.3% or above.\n\n(g) **Traded price:** not applicable. This is a statistical release, not a traded price.\n\nMy distribution centres on 2.9\u20133.0%, with a standard deviation of roughly 0.25pt and somewhat fatter tails.\n\nOutcome below 1.5: 0.5%\nOutcome 1.5: 0.3%\nOutcome 1.6: 0.3%\nOutcome 1.7: 0.4%\nOutcome 1.8: 0.5%\nOutcome 1.9: 0.6%\nOutcome 2: 0.8%\nOutcome 2.1: 1%\nOutcome 2.2: 1.3%\nOutcome 2.3: 2%\nOutcome 2.4: 3%\nOutcome 2.5: 4.5%\nOutcome 2.6: 7%\nOutcome 2.7: 10%\nOutcome 2.8: 13.5%\nOutcome 2.9: 15%\nOutcome 3: 14%\nOutcome 3.1: 10.5%\nOutcome 3.2: 6.5%\nOutcome 3.3: 3.7%\nOutcome 3.4: 2%\nOutcome 3.5: 1.1%\nOutcome 3.6: 0.6%\nOutcome 3.7: 0.4%\nOutcome 3.8: 0.2%\nOutcome 3.9: 0.1%\nOutcome 4: 0.1%\nOutcome 4.1: 0.05%\nOutcome 4.2: 0.05%\nOutcome 4.3: 0.05%\nOutcome 4.4: 0.05%\nOutcome 4.5: 0.05%\nOutcome above 4.5: 0.3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.005826,
+    0.009112,
+    0.012399,
+    0.016582,
+    0.02173,
+    0.027843,
+    0.035887,
+    0.04586,
+    0.05873,
+    0.076424,
+    0.100875,
+    0.134976,
+    0.183555,
+    0.256261,
+    0.357921,
+    0.488534,
+    0.623973,
+    0.740109,
+    0.827292,
+    0.885522,
+    0.922519,
+    0.946004,
+    0.959838,
+    0.967882,
+    0.97303,
+    0.976317,
+    0.979603,
+    0.98289,
+    0.986176,
+    0.989463,
+    0.992749,
+    0.996036
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 32,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0048841893252769405,
+      "value": 1.45
+     },
+     {
+      "percentile": 0.00788418932527694,
+      "value": 1.55
+     },
+     {
+      "percentile": 0.010884189325276942,
+      "value": 1.65
+     },
+     {
+      "percentile": 0.014791540785498495,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.019675730110775436,
+      "value": 1.8499999999999999
+     },
+     {
+      "percentile": 0.025536757301107764,
+      "value": 1.95
+     },
+     {
+      "percentile": 0.03335146022155087,
+      "value": 2.05
+     },
+     {
+      "percentile": 0.04311983887210475,
+      "value": 2.15
+     },
+     {
+      "percentile": 0.055818731117824795,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.07340181268882179,
+      "value": 2.3499999999999996
+     },
+     {
+      "percentile": 0.09782275931520648,
+      "value": 2.4499999999999997
+     },
+     {
+      "percentile": 0.13201208459214508,
+      "value": 2.55
+     },
+     {
+      "percentile": 0.18085397784491447,
+      "value": 2.65
+     },
+     {
+      "percentile": 0.2541168177240686,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.3566847935548843,
+      "value": 2.8499999999999996
+     },
+     {
+      "percentile": 0.4885579053373617,
+      "value": 2.9499999999999997
+     },
+     {
+      "percentile": 0.6253152064451161,
+      "value": 3.05
+     },
+     {
+      "percentile": 0.7425357502517627,
+      "value": 3.15
+     },
+     {
+      "percentile": 0.8304511581067475,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.8890614300100708,
+      "value": 3.3499999999999996
+     },
+     {
+      "percentile": 0.9261812688821756,
+      "value": 3.4499999999999997
+     },
+     {
+      "percentile": 0.9496253776435049,
+      "value": 3.55
+     },
+     {
+      "percentile": 0.9633011077542802,
+      "value": 3.6499999999999995
+     },
+     {
+      "percentile": 0.9711158106747233,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.9760000000000002,
+      "value": 3.8499999999999996
+     },
+     {
+      "percentile": 0.9790000000000002,
+      "value": 3.95
+     },
+     {
+      "percentile": 0.9820000000000002,
+      "value": 4.05
+     },
+     {
+      "percentile": 0.9850000000000002,
+      "value": 4.1499999999999995
+     },
+     {
+      "percentile": 0.9880000000000002,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9910000000000002,
+      "value": 4.35
+     },
+     {
+      "percentile": 0.9940000000000002,
+      "value": 4.449999999999999
+     },
+     {
+      "percentile": 0.9970000000000002,
+      "value": 4.55
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 4.55,
+    "zero_point": null
+   },
+   "question_id": 47331,
+   "reasoning": "**December 2026 Tokyo core CPI forecast: centred on 3.0% y/y, with a 10\u201390% range of about 2.6\u20133.4%.**\n\n**(a) Time left.** The figure is released on 25 December 2026 at 08:30 JST, about 11 days from now.\n\n**(b) If nothing changed.** If prices simply held at November's level, the reading would stay near November's 2.9%. It would probably drift a little higher because the December 2025 base was soft: core y/y fell from 2.8% to 2.3% that month, partly because gasoline subsidies ramped up ahead of the provisional tax abolition.\n\n**(c) If the current trend continued.**\n- Energy stays high. The December-usage subsidy only reaches the January CPI.\n- Gasoline should keep rising as the reference price steps up by \u00a55/L a month.\n- The gasoline-abolition drag on the year-on-year comparison shrinks, because December 2025 already had lower pump prices.\n- Together these point to roughly 3.0\u20133.2%.\n- Offsetting this, core-core is slowing (2.5%). The rice drag (\u221233.8% y/y) and the free-preschool-fee drag persist, and part of November's +0.5% seasonally adjusted month-on-month jump may reverse.\n\n**(d) Experts and markets.** No December consensus is available yet. November consensus was 3.0% against an actual 2.9%, and recent prints have come in slightly below consensus. I expect a consensus of about 3.0\u20133.1% and shade slightly below it.\n\n**(e) Low scenario.** Energy partially reverses:\n- Fuel-cost adjustments fall, or November's electricity and gas jump was partly a one-off.\n- Food (excluding fresh) decelerates.\n- Another services or education policy cut kicks in.\n- Core could then drop to 2.4\u20132.6%.\n\n**(f) High scenario.**\n- Fuel-cost adjustments rise further and gasoline climbs faster.\n- Food and services firm up and combine with the soft base.\n- Core could reach 3.4\u20133.6%.\n\n**(g) Traded price.** This is not a traded price. The latest relevant value is November core at 2.9%, published 27 November 2026.\n\nOutcome below 1.5: 0.5%\nOutcome 1.5: 0.3%\nOutcome 1.6: 0.3%\nOutcome 1.7: 0.4%\nOutcome 1.8: 0.5%\nOutcome 1.9: 0.6%\nOutcome 2: 0.8%\nOutcome 2.1: 1%\nOutcome 2.2: 1.3%\nOutcome 2.3: 1.8%\nOutcome 2.4: 2.5%\nOutcome 2.5: 3.5%\nOutcome 2.6: 5%\nOutcome 2.7: 7.5%\nOutcome 2.8: 10.5%\nOutcome 2.9: 13.5%\nOutcome 3: 14%\nOutcome 3.1: 12%\nOutcome 3.2: 9%\nOutcome 3.3: 6%\nOutcome 3.4: 3.8%\nOutcome 3.5: 2.4%\nOutcome 3.6: 1.4%\nOutcome 3.7: 0.8%\nOutcome 3.8: 0.5%\nOutcome 3.9: 0.3%\nOutcome 4: 0.2%\nOutcome 4.1: 0.1%\nOutcome 4.2: 0.1%\nOutcome 4.3: 0.1%\nOutcome 4.4: 0.1%\nOutcome 4.5: 0.1%\nOutcome above 4.5: 0.1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.00584,
+    0.009126,
+    0.012413,
+    0.016608,
+    0.02177,
+    0.0279,
+    0.035967,
+    0.045969,
+    0.059844,
+    0.079526,
+    0.108888,
+    0.152769,
+    0.216011,
+    0.303451,
+    0.415092,
+    0.541252,
+    0.667412,
+    0.774212,
+    0.856813,
+    0.910374,
+    0.939736,
+    0.957482,
+    0.965549,
+    0.969743,
+    0.97303,
+    0.976317,
+    0.979603,
+    0.98289,
+    0.986176,
+    0.989463,
+    0.992749,
+    0.996036
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 32,
+    "declared_percentiles": [
+     {
+      "percentile": 0.004898682877406283,
+      "value": 1.45
+     },
+     {
+      "percentile": 0.007898682877406284,
+      "value": 1.55
+     },
+     {
+      "percentile": 0.010898682877406283,
+      "value": 1.65
+     },
+     {
+      "percentile": 0.014817629179331309,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.019716312056737594,
+      "value": 1.8499999999999999
+     },
+     {
+      "percentile": 0.025594731509625133,
+      "value": 1.95
+     },
+     {
+      "percentile": 0.03343262411347518,
+      "value": 2.05
+     },
+     {
+      "percentile": 0.043229989868287744,
+      "value": 2.15
+     },
+     {
+      "percentile": 0.05694630192502533,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.07654103343465046,
+      "value": 2.3499999999999996
+     },
+     {
+      "percentile": 0.10593313069908816,
+      "value": 2.4499999999999997
+     },
+     {
+      "percentile": 0.1500212765957447,
+      "value": 2.55
+     },
+     {
+      "percentile": 0.2137041540020264,
+      "value": 2.65
+     },
+     {
+      "percentile": 0.30188044579533946,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.41455015197568396,
+      "value": 2.8499999999999996
+     },
+     {
+      "percentile": 0.5419159067882473,
+      "value": 2.9499999999999997
+     },
+     {
+      "percentile": 0.6692816616008106,
+      "value": 3.05
+     },
+     {
+      "percentile": 0.7770526849037488,
+      "value": 3.15
+     },
+     {
+      "percentile": 0.8603302938196556,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.9142158054711247,
+      "value": 3.3499999999999996
+     },
+     {
+      "percentile": 0.9436079027355624,
+      "value": 3.4499999999999997
+     },
+     {
+      "percentile": 0.961243161094225,
+      "value": 3.55
+     },
+     {
+      "percentile": 0.9690810536980751,
+      "value": 3.6499999999999995
+     },
+     {
+      "percentile": 0.9730000000000001,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.9760000000000001,
+      "value": 3.8499999999999996
+     },
+     {
+      "percentile": 0.9790000000000001,
+      "value": 3.95
+     },
+     {
+      "percentile": 0.9820000000000001,
+      "value": 4.05
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 4.1499999999999995
+     },
+     {
+      "percentile": 0.9880000000000001,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9910000000000001,
+      "value": 4.35
+     },
+     {
+      "percentile": 0.9940000000000001,
+      "value": 4.449999999999999
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 4.55
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 4.55,
+    "zero_point": null
+   },
+   "question_id": 47331,
+   "reasoning": "**December 2026 Tokyo core CPI forecast: centred on 3.0% (\u224890% range 2.5\u20133.5%)**\n\n**(a) Time left:** About 11 days. The figure is released on 25 December 2026 at 08:30 JST.\n\n**(b) If nothing changed:** About 2.9%, the November print.\n\n**(c) If the current trend continued:** About 3.0\u20133.1%. The reasons:\n- **No new subsidy yet.** December CPI reflects November usage, so the December-usage discount does not show up until the January 2027 CPI.\n- **Soft base.** December 2025 fell 0.5pt from November 2025, partly because gasoline subsidies were stepped up before the provisional tax was abolished. This should make the December 2026 comparison easier.\n- **Gasoline drag fades.** The negative policy effect from gasoline in the year-on-year figure should shrink.\n\nTwo things pull the other way:\n- Core-core is easing (2.5% in November, down from 2.6%).\n- Rice deflation and the free preschool fees keep dragging on the index.\n\n**(d) Experts and markets:** No December consensus has been found. For November, consensus was 3.0% against 2.9% actual, so recent prints have come in slightly below consensus. I expect consensus to land around 3.0%.\n\n**(e) Low scenario (2.4% or below):** Several things go soft at once:\n- fuel-cost adjustments cut electricity and gas prices month on month;\n- food and goods prices slow sharply;\n- rice deflation deepens;\n- holiday-period services such as hotels and package tours fall.\n\n**(f) High scenario (3.5% or above):**\n- Energy pass-through keeps climbing as the gasoline subsidy shrinks.\n- Food (excluding fresh food) accelerates.\n- The soft December 2025 base adds more than expected.\n\n**(g) Traded price:** Not applicable.\n\nOutcome below 1.5: 0.5%\nOutcome 1.5: 0.3%\nOutcome 1.6: 0.3%\nOutcome 1.7: 0.4%\nOutcome 1.8: 0.5%\nOutcome 1.9: 0.6%\nOutcome 2: 0.8%\nOutcome 2.1: 1%\nOutcome 2.2: 1.4%\nOutcome 2.3: 2%\nOutcome 2.4: 3%\nOutcome 2.5: 4.5%\nOutcome 2.6: 6.5%\nOutcome 2.7: 9%\nOutcome 2.8: 11.5%\nOutcome 2.9: 13%\nOutcome 3: 13%\nOutcome 3.1: 11%\nOutcome 3.2: 8.5%\nOutcome 3.3: 5.5%\nOutcome 3.4: 3%\nOutcome 3.5: 1.8%\nOutcome 3.6: 0.8%\nOutcome 3.7: 0.4%\nOutcome 3.8: 0.2%\nOutcome 3.9: 0.1%\nOutcome 4: 0.1%\nOutcome 4.1: 0.1%\nOutcome 4.2: 0.1%\nOutcome 4.3: 0.1%\nOutcome 4.4: 0.1%\nOutcome 4.5: 0.1%\nOutcome above 4.5: 0.1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0058,
+    0.009087,
+    0.012373,
+    0.01566,
+    0.019823,
+    0.024945,
+    0.031028,
+    0.039031,
+    0.048954,
+    0.061757,
+    0.07936,
+    0.105603,
+    0.147207,
+    0.214731,
+    0.320657,
+    0.464984,
+    0.623711,
+    0.763238,
+    0.859563,
+    0.917488,
+    0.946611,
+    0.960374,
+    0.966457,
+    0.969743,
+    0.97303,
+    0.976317,
+    0.979603,
+    0.98289,
+    0.986176,
+    0.989463,
+    0.992749,
+    0.996036
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 32,
+    "declared_percentiles": [
+     {
+      "percentile": 0.004858442871587463,
+      "value": 1.45
+     },
+     {
+      "percentile": 0.007858442871587462,
+      "value": 1.55
+     },
+     {
+      "percentile": 0.010858442871587461,
+      "value": 1.65
+     },
+     {
+      "percentile": 0.01385844287158746,
+      "value": 1.75
+     },
+     {
+      "percentile": 0.017745197168857432,
+      "value": 1.8499999999999999
+     },
+     {
+      "percentile": 0.022603640040444895,
+      "value": 1.95
+     },
+     {
+      "percentile": 0.028433771486349853,
+      "value": 2.05
+     },
+     {
+      "percentile": 0.036207280080889796,
+      "value": 2.15
+     },
+     {
+      "percentile": 0.04592416582406472,
+      "value": 2.25
+     },
+     {
+      "percentile": 0.058556117290192125,
+      "value": 2.3499999999999996
+     },
+     {
+      "percentile": 0.07604651162790699,
+      "value": 2.4499999999999997
+     },
+     {
+      "percentile": 0.10228210313447929,
+      "value": 2.55
+     },
+     {
+      "percentile": 0.14406471183013148,
+      "value": 2.65
+     },
+     {
+      "percentile": 0.21208291203235596,
+      "value": 2.75
+     },
+     {
+      "percentile": 0.3189686552072801,
+      "value": 2.8499999999999996
+     },
+     {
+      "percentile": 0.46472194135490397,
+      "value": 2.9499999999999997
+     },
+     {
+      "percentile": 0.6250505561172902,
+      "value": 3.05
+     },
+     {
+      "percentile": 0.7659453993933266,
+      "value": 3.15
+     },
+     {
+      "percentile": 0.8631142568250759,
+      "value": 3.25
+     },
+     {
+      "percentile": 0.9214155712841254,
+      "value": 3.3499999999999996
+     },
+     {
+      "percentile": 0.9505662285136502,
+      "value": 3.4499999999999997
+     },
+     {
+      "percentile": 0.9641698685540951,
+      "value": 3.55
+     },
+     {
+      "percentile": 0.9700000000000001,
+      "value": 3.6499999999999995
+     },
+     {
+      "percentile": 0.9730000000000001,
+      "value": 3.75
+     },
+     {
+      "percentile": 0.9760000000000001,
+      "value": 3.8499999999999996
+     },
+     {
+      "percentile": 0.9790000000000001,
+      "value": 3.95
+     },
+     {
+      "percentile": 0.9820000000000001,
+      "value": 4.05
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 4.1499999999999995
+     },
+     {
+      "percentile": 0.9880000000000001,
+      "value": 4.25
+     },
+     {
+      "percentile": 0.9910000000000001,
+      "value": 4.35
+     },
+     {
+      "percentile": 0.9940000000000001,
+      "value": 4.449999999999999
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 4.55
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 1.45,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 4.55,
+    "zero_point": null
+   },
+   "question_id": 47331,
+   "reasoning": "**(a) Time until resolution.** The figure is released on 25 December 2026 at 08:30 JST, about 11 days from now. The national November CPI (18 December) and a QUICK consensus will appear before then.\n\n**(b) If nothing changed.** Core stays near November's +2.9%.\n\n**(c) If the current trend continues.**\n- **Base effect:** December 2025 core fell 0.5pt, from 2.8% to 2.3%. That fall came from a gasoline subsidy ramp-up and softer food. A normal December 2026 month-on-month move would therefore lift the year-on-year rate by roughly 0.1\u20130.3pt.\n- **Energy:** the December CPI reflects November usage, so there is no new electricity or gas subsidy until January 2027. Gasoline's year-on-year drag (\u22121.1% in November) should shrink or turn positive against last December's subsidised low base. The reference-price increases also push gasoline up.\n- **Offsets:** core-core is slowing (2.5%, down two months in a row) and rice deflation is deep. The +0.5% seasonally adjusted month-on-month jump in November may also partly reverse.\n- **Central estimate:** about 3.0\u20133.1%.\n\n**(d) Experts and markets.** No December consensus was found. For November, consensus was +3.0% against 2.9% actual, and recent prints have come in slightly below consensus. I expect the consensus will likely land around 3.0\u20133.2%.\n\n**(e) Low scenario.** Fuel-cost adjustments fall on weaker crude or LNG prices, food decelerates sharply, and travel or hotel prices drop. Core slips back to about 2.5\u20132.6%.\n\n**(f) High scenario.** Energy pass-through keeps rising, gasoline jumps as the subsidy is withdrawn, and food or services hold firm. With the soft base, core reaches 3.4\u20133.6%.\n\n**(g) Traded price.** Not applicable; this is not a traded price. The latest value is 2.9% for November 2026, published 27 November 2026.\n\nOutcome below 1.5: 0.5%\nOutcome 1.5: 0.3%\nOutcome 1.6: 0.3%\nOutcome 1.7: 0.3%\nOutcome 1.8: 0.4%\nOutcome 1.9: 0.5%\nOutcome 2: 0.6%\nOutcome 2.1: 0.8%\nOutcome 2.2: 1%\nOutcome 2.3: 1.3%\nOutcome 2.4: 1.8%\nOutcome 2.5: 2.7%\nOutcome 2.6: 4.3%\nOutcome 2.7: 7%\nOutcome 2.8: 11%\nOutcome 2.9: 15%\nOutcome 3: 16.5%\nOutcome 3.1: 14.5%\nOutcome 3.2: 10%\nOutcome 3.3: 6%\nOutcome 3.4: 3%\nOutcome 3.5: 1.4%\nOutcome 3.6: 0.6%\nOutcome 3.7: 0.3%\nOutcome 3.8: 0.2%\nOutcome 3.9: 0.1%\nOutcome 4: 0.1%\nOutcome 4.1: 0.1%\nOutcome 4.2: 0.1%\nOutcome 4.3: 0.1%\nOutcome 4.4: 0.1%\nOutcome 4.5: 0.1%\nOutcome above 4.5: 0.1%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Bottom line:** The latest reading is +2.9% for November 2026. The main near-term driver, the government's electricity and gas subsidy, resumes with December usage. I could not find a December consensus forecast or the December 2025 base-month figures, so the base effect is unverified.\n\n**Current state (November 2026, published 27 Nov)**\n- Tokyo 23-ward core CPI (excluding fresh food) rose 2.9% y/y, matching the market consensus of +2.9%. October was +2.6%, so it accelerated by 0.3 points. The market had expected +3.0%, and the author expected +2.9%.\n- The headline index, including fresh food, was +2.8% and the core-core index (excluding fresh food and energy) was +2.5%, down from +2.6% in October. The acceleration came from energy as the electricity and gas subsidy ended with October usage. The core index stood at 103.9, and this was the third straight month above 2%.\n- Energy drove the move. Electricity and city gas charges rose from +2.6% to +10.8% y/y. Other components: rice fell 33.8% y/y, and food excluding fresh food rose 3.1%.\n\n**Scheduled before the close**\n- The government resumed electricity and gas support for usage from December 2026 through February 2027. The subsidy was formally decided on 13 November 2026. The December-usage discount is 1.0 yen/kWh for low-voltage electricity and 4.0 yen/m\u00b3 for city gas. The discount is larger in January and February. Refunds show up in January 2027 meter readings.\n- Timing matters for the CPI. The October-usage gap was reflected in the November index, which suggests the CPI picks up usage with a lag. If that holds, the December index would still reflect November usage, with no subsidy, and the December-usage discount would appear later. This is my inference from the November pattern, not something a source states, so treat it as uncertain.\n- Gasoline subsidies are shrinking. The government plans to raise the reference price by 5 yen/L each month, and the schedule is tied to crude prices. That would push fuel prices up and add to core CPI.\n- The question's release date of 25 December 2026 at 08:30 JST is consistent with the normal schedule. I did not separately verify the official calendar.\n\n**Base rates and history**\n- Core has been above 2% for three straight months (September to November). Core-core is slowing, falling for two straight months to 2.5% in November. Core-core has slowed for two months in a row. The November acceleration supported expectations of an early BOJ rate hike.\n- Moves of 0.3 points or more in one month are not unusual when energy policy changes. The November move was roughly 0.3 points. The October-to-November jump was driven by the subsidy gap, and the reversal in December is also subsidy-driven.\n- I did not find a multi-year monthly series for this index, so I cannot give a precise base rate for monthly changes.\n\n**Gaps I could not fill**\n- The December 2025 y/y base and the December 2025 index level were not found, so the base effect is not quantified.\n- No December 2026 consensus or economist forecast was found.\n- The national November 2026 CPI and the trend in food and services prices were not searched.\n\n**How the question resolves if nothing changes**\nThe figure is the published December 2026 y/y change for the \u751f\u9bae\u98df\u54c1\u3092\u9664\u304f\u7dcf\u5408 index, rounded to one decimal, from the first release on 25 December 2026. If the November pattern holds, with no subsidy in the December CPI and energy still elevated, the figure would likely stay near November's +2.9%, with the main upside risk from gasoline and food. The subsidy's effect on the December index depends on the usage-to-CPI timing, which is uncertain.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Not decided yet.** The release is on 25 December, 11 days away, and I found no December 2026 result or consensus.\n\n**Primary source, checked first-hand:** The e-Stat November 2026 release (27 Nov) gives core at 103.9, +2.9% y/y, with +0.5% seasonally adjusted m/m. Core-core was +2.5%. Core-core slowed for a second straight month, from 2.6% in October. Kyodo reports Tokyo electricity rose 9.5% y/y in the mid-month reading. The first rundown's +10.8% may combine electricity and gas, so I could not confirm it.\n\n**Base rate (small sample):** I found no long series. From the readings I could see, Tokyo core's monthly y/y moves were: April 2025 +3.4%, up from 2.4% in March, driven partly by subsidy reduction; December 2025 2.3%, down from 2.8%; January 2026 2.0%; February 2026 1.8%; and November 2026 +0.3 points. Four of these seven moves were 0.3 points or larger. Note that the 2026 figures use the rebased 2025=100 series, so they are not fully comparable with the older readings. Falling to 2.4% or lower would need a drop of 0.5 points.\n\n**Subsidy timing:** The first rundown says the December reversal is subsidy-driven, but its own usage-lag logic points the other way. The December-usage discount is reflected in January 2027 meter readings. If the CPI follows usage month, which the November jump suggests, December's CPI reflects November usage, which had no discount. The discount would then enter January's CPI, not December's. This is my inference.\n\n**Strongest evidence against the rundown's central case (a flat-to-lower December):**\n- Energy likely adds little in December under the timing above, so the energy push may not reverse in this month.\n- Gasoline works in the opposite direction. The reference price rises by 5 yen per month from December, which shrinks the subsidy and lifts pump prices.\n- Food is firm. Food excluding fresh food rose to +3.1% in November, from +3.0% in October.\n- Core-core missed expectations, so underlying pressure is not clearly accelerating.\n- Against the decline case, the November SA m/m gain of +0.5% may partly reverse, which would pull y/y down.\n\n**Base effect:** Tokyo core fell 0.5 points y/y in December 2025, which suggests a soft December 2025 base. That favors a higher December 2026 y/y, but the old series does not map directly onto the rebased one.\n\n**Could not find:** a December 2026 consensus, the December 2025 index level on the 2025=100 basis, and a reliable monthly history for this rebased series.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T07:10:05.863577+00:00",
+ "scheduled_resolution_time": "2026-12-24T23:30:00+00:00",
+ "status": "forecast",
+ "title": "What will be the December 2026 year-on-year change in the Tokyo 23-ward CPI excluding fresh food (\"core\"), as first published on 25 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/47080"
+}

@@ -1,0 +1,389 @@
+{
+ "accessed_at": "2026-12-14T07:08:32.026953+00:00",
+ "close_time": "2026-12-14T10:04:03+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.329171,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001152,
+   "in": 4018,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012804,
+   "in": 3087,
+   "out": 663,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.032308,
+   "in": 8644,
+   "out": 1502,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.006302,
+   "in": 32278,
+   "out": 6148,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038466,
+   "in": 67109,
+   "out": 3511,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024589,
+   "in": 24868,
+   "out": 4204,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.21236,
+   "in": 21610,
+   "out": 6296,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00119,
+   "in": 2465,
+   "out": 1888,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T10:04:03+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T07:10:00.526536+00:00",
+ "num_forecasters": 48,
+ "open_time": "2026-12-14T07:04:03+00:00",
+ "post_id": 47081,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "The KMT holds both the speakership and the deputy speakership",
+    "probability": 0.5071428571428571
+   },
+   {
+    "option_name": "The KMT holds the speakership but not the deputy speakership",
+    "probability": 0.2057142857142857
+   },
+   {
+    "option_name": "The DPP holds the speakership",
+    "probability": 0.22857142857142856
+   },
+   {
+    "option_name": "Any other outcome not covered above",
+    "probability": 0.058571428571428566
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47332,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "The KMT holds both the speakership and the deputy speakership",
+      "probability": 0.45999999999999996
+     },
+     {
+      "option_name": "The KMT holds the speakership but not the deputy speakership",
+      "probability": 0.26
+     },
+     {
+      "option_name": "The DPP holds the speakership",
+      "probability": 0.22
+     },
+     {
+      "option_name": "Any other outcome not covered above",
+      "probability": 0.06
+     }
+    ]
+   },
+   "question_id": 47332,
+   "reasoning": "(a) Time left: 11 days, until the 25 December 2026 inaugural session.\n\n(b) Status quo: the incumbents are KMT speaker Chiang Ken-huang and KMT deputy speaker Chen Hung-yuan. The KMT has settled on them as its ticket, so the status quo is a KMT sweep. Against that, no party has a majority, and the DPP has the most seats (31 to the KMT's 30).\n\n(c) Unexpected scenario: the TPP's 3 seats and the independents cut a deal with the DPP, giving the DPP the speakership. The deputy post goes to the TPP or an independent. Alternatively, the KMT cedes the deputy post to the TPP or an independent while keeping the speakership, which falls under option B. A defection or a bloc of invalid ballots could also produce an odd result.\n\nReasoning on the numbers:\n- KMT (30) plus the four independents (34) is one short of 35, so it needs one TPP vote or a second-round plurality. Li Weng Yue-e and Su Hung-chin lean blue, which makes the independents likely to cooperate with the KMT. The TPP is generally closer to the KMT on council matters.\n- DPP (31) plus the TPP (3) is 34, also one short, so the DPP would need at least one independent as well.\n- Even without 35 votes on the first ballot, the second ballot is decided by plurality. If the blue camp is united, it likely wins. The KMT also has the incoming mayor's backing and a history of winning these races (2014 by lot, 2022 by 38 to 28).\n- On the deputy post, the KMT might cede it to the TPP to secure the TPP's votes. Reporting says this is under discussion, and the DPP is also considering offering it. That makes a deputy speaker who is not from the KMT fairly plausible, perhaps 25-30%.\n- A KMT speaker is perhaps 72% likely. Within that, the KMT holding both posts is about 47% and the KMT holding the speakership but not the deputy post is about 25%. The DPP speakership is about 22%, and the remaining ~6% covers a TPP or independent speaker, or other outcomes.\n\nOption_A: 0.46\nOption_B: 0.26\nOption_C: 0.22\nOption_D: 0.06",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "The KMT holds both the speakership and the deputy speakership",
+      "probability": 0.34999999999999987
+     },
+     {
+      "option_name": "The KMT holds the speakership but not the deputy speakership",
+      "probability": 0.27
+     },
+     {
+      "option_name": "The DPP holds the speakership",
+      "probability": 0.33
+     },
+     {
+      "option_name": "Any other outcome not covered above",
+      "probability": 0.05
+     }
+    ]
+   },
+   "question_id": 47332,
+   "reasoning": "(a) The outcome becomes known in about 11 days, on 25 December 2026, the day of the inaugural session.\n\n(b) The status quo is a KMT speaker and a KMT deputy speaker (Chiang Ken-huang and Chen Hung-yuan), the officeholders since 2022. Seat arithmetic does not clearly favor anyone, though. The DPP has 31 seats and the KMT 30. A KMT-TPP bloc has 33, and the independents hold the balance. Several of them lean blue: Li Weng Yue-e is pro-blue and Su Hung-chin has caucused with the KMT. Local KMT factions are historically strong at winning speaker posts. Chiang won in 2014 by lottery even when the DPP had more seats.\n\nThe KMT speaker nomination looks settled. The deputy post is the open question. The KMT may cede it to the TPP or to an independent in exchange for support. The DPP is also considering offering the deputy post to the TPP or independents. That makes \"KMT speaker but not KMT deputy\" a real possibility, with the deputy going to the TPP or an independent.\n\n(c) Unexpected outcomes:\n- The DPP wins the speakership by securing the TPP and all four independents, or by a plurality on the second ballot.\n- A KMT defector or an independent becomes speaker.\n- A DPP deal gives the TPP the deputy post while the KMT keeps the speakership.\n\nProbability estimates:\n- KMT speaker: about 62%.\n- KMT speaker and KMT deputy: about 35%. The KMT would likely keep the deputy if it needs no TPP deal, but giving the deputy post to the TPP or an independent is plausible.\n- KMT speaker but not KMT deputy: about 27%.\n- DPP speaker: about 33%.\n- Other outcome (for example an independent or TPP speaker): about 5%.\n\nOption_A: 0.35\nOption_B: 0.27\nOption_C: 0.33\nOption_D: 0.05",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "The KMT holds both the speakership and the deputy speakership",
+      "probability": 0.41999999999999993
+     },
+     {
+      "option_name": "The KMT holds the speakership but not the deputy speakership",
+      "probability": 0.26
+     },
+     {
+      "option_name": "The DPP holds the speakership",
+      "probability": 0.28
+     },
+     {
+      "option_name": "Any other outcome not covered above",
+      "probability": 0.04
+     }
+    ]
+   },
+   "question_id": 47332,
+   "reasoning": "(a) The outcome is known in 11 days, on 25 December 2026.\n\n(b) Status quo: the KMT holds both posts. The incumbents are Chiang Ken-huang as speaker and Chen Hung-yuan as deputy. They won the KMT's internal straw vote, and Lee Shu-chuan will be mayor.\n\n(c) Unexpected scenarios:\n- The KMT cedes the deputy speakership to the TPP or an independent in exchange for support. The KMT then holds only the speakership, which is option B. This is plausible because reporting describes the deputy post as the one under negotiation.\n- The DPP wins the independents' four votes by offering them the deputy post, reaching 35 with the TPP or the independents. The DPP then takes the speakership.\n- A KMT defection or vote-buying scandal costs the KMT the speakership.\n- A TPP member or independent becomes speaker as a compromise. This falls under \"other.\"\n\nArithmetic:\n- KMT 30 plus the four independents makes 34. KMT 30 plus the TPP's 3 makes 33.\n- DPP 31 plus the TPP's 3 makes 34. DPP 31 plus the four independents makes 35.\n- The KMT needs the independents, or the TPP plus two independents. Two independents are pro-blue or have caucused with the KMT. The aboriginal seats often lean blue.\n- A second-ballot plurality adds uncertainty. In 2014 the DPP had the most seats and the KMT still won the speakership by lot.\n\nThe KMT is likely to hold the speakership, at about 68%. For the deputy post, the DPP is considering not nominating anyone so it can offer the post to the TPP or independents. The KMT might also cede the post to the TPP to secure its votes, or the KMT could win both. If the KMT keeps both, it needs its own votes plus independents. Deputy deals often go to the partner that helps deliver the speakership. I put the KMT keeping both posts at about 42% and the KMT holding only the speakership at about 26%. The DPP taking the speakership is about 28%, and other outcomes about 4%.\n\nOption_A: 0.42\nOption_B: 0.26\nOption_C: 0.28\nOption_D: 0.04",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "The KMT holds both the speakership and the deputy speakership",
+      "probability": 0.5
+     },
+     {
+      "option_name": "The KMT holds the speakership but not the deputy speakership",
+      "probability": 0.22
+     },
+     {
+      "option_name": "The DPP holds the speakership",
+      "probability": 0.21
+     },
+     {
+      "option_name": "Any other outcome not covered above",
+      "probability": 0.07
+     }
+    ]
+   },
+   "question_id": 47332,
+   "reasoning": "(a) **Time left:** The outcome will be known on 25 December 2026, when the speaker and deputy speaker are elected right after the swearing-in. That is about 11 days away.\n\n(b) **Status quo:** The KMT holds both posts. The incumbents, Speaker Chiang Ken-huang and Deputy Speaker Chen Hung-yuan, have been confirmed by the KMT caucus straw vote as its ticket. They have the backing of the mayor-elect and the outgoing mayor. Two of the four independents (Li Weng Yue-e and Su Hung-chin) lean blue. The TPP generally cooperates with the KMT nationally.\n\n(c) **Unexpected scenario:** The TPP backs the DPP's speaker nominee in exchange for the deputy post. One independent, perhaps one of the indigenous councillors who campaigned with Su Chiao-hui, joins them, giving the DPP 35 votes on the first ballot. Alternatively, one or two blue-camp defections or invalid ballots let the DPP's 31 win a plurality on the second ballot.\n\n**Rationale**\n\nThe seat arithmetic is tight:\n- **KMT side:** 30 seats plus the two pro-blue independents makes 32. Adding the TPP's 3 brings it to 35, enough for a first-ballot win.\n- **DPP side:** 31 seats plus the TPP's 3 makes 34, so it needs one independent.\n\nThe TPP is therefore pivotal. Nationally it is in a blue-white alliance, so it is more likely to side with the KMT. The price may be the deputy speakership, and reporting says ceding that post is under discussion. However, the KMT caucus has just reaffirmed Chen Hung-yuan for deputy, which keeps \"KMT both\" as the modal outcome.\n\nTwo things pull probability toward other outcomes. A cross-party deal could hand the deputy post to the TPP or an independent. Taiwan's speaker races are also notoriously prone to defections. The DPP is now the largest party, which keeps a meaningful chance that it wins the speakership. A non-party speaker (TPP or independent) is unlikely, as is any other combination.\n\nOption_A: 0.50\nOption_B: 0.22\nOption_C: 0.21\nOption_D: 0.07",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "The KMT holds both the speakership and the deputy speakership",
+      "probability": 0.55
+     },
+     {
+      "option_name": "The KMT holds the speakership but not the deputy speakership",
+      "probability": 0.16999999999999998
+     },
+     {
+      "option_name": "The DPP holds the speakership",
+      "probability": 0.19999999999999996
+     },
+     {
+      "option_name": "Any other outcome not covered above",
+      "probability": 0.07999999999999999
+     }
+    ]
+   },
+   "question_id": 47332,
+   "reasoning": "**(a) Time until the outcome is known:** About 11 days. The speaker and deputy speaker are elected at the inaugural session on 25 December 2026, right after the swearing-in.\n\n**(b) Status quo outcome:** The KMT holds both posts. The KMT caucus has confirmed its ticket by straw vote: incumbents Chiang Ken-huang for speaker and Chen Hung-yuan for deputy. Both mayor-elect Lee Shu-chuan and outgoing mayor Hou Yu-ih back them.\n- The KMT says it has a working understanding with the independent and TPP councillors.\n- Two of the four independents lean blue, and the TPP is aligned with the KMT nationally.\n- The KMT controls the mayoralty, and its local factions have a strong record in secret-ballot speaker races. It has won both posts here in 2014 (by lot), 2018 and 2022.\n\n**(c) Unexpected scenario:** The DPP (31 seats) declines to run a deputy candidate and offers that post to the TPP's Chen Shih-hsuan or to an independent.\n- If the four independents split, or a few blue councillors defect in the secret ballot, the DPP's speaker candidate could win a second-ballot plurality or a tie decided by lot. That is the 2014 scenario with the roles reversed.\n- Alternatively, the KMT keeps the speakership but loses the deputy race to a TPP or independent candidate backed jointly by the DPP and the TPP.\n- A dark-horse independent speaker would fall under \"other.\"\n\n**Rationale:** On paper both blocs reach about 34 votes, one short of the 35 needed, so the result hinges on the independents and on defections. Incumbency, mayoral backing, the blue lean of some independents, and the TPP's national alignment all favour a KMT speaker. The deputy post is the soft spot, because both camps have floated offering it to the TPP. The KMT's straw vote kept its own deputy candidate, so the status quo for that post is still KMT.\n\nOption_A: 0.55\nOption_B: 0.17\nOption_C: 0.20\nOption_D: 0.08",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "The KMT holds both the speakership and the deputy speakership",
+      "probability": 0.5
+     },
+     {
+      "option_name": "The KMT holds the speakership but not the deputy speakership",
+      "probability": 0.2
+     },
+     {
+      "option_name": "The DPP holds the speakership",
+      "probability": 0.25
+     },
+     {
+      "option_name": "Any other outcome not covered above",
+      "probability": 0.05
+     }
+    ]
+   },
+   "question_id": 47332,
+   "reasoning": "(a) **Time left:** The speaker and deputy speaker will be elected at the inaugural session on 25 December 2026, about 11 days from now. The result will be known that day.\n\n(b) **Status quo:** On 14 December the KMT caucus confirmed incumbents Chiang Ken-huang (speaker) and Chen Hung-yuan (deputy) as its ticket through a straw vote. Several things favour the KMT:\n- It has the mayor-elect and the incumbency advantages that come with executive power.\n- Two of the four independents are blue-leaning, and Su Hung-chin has caucused with the KMT before.\n- Nationally the TPP has generally cooperated with the KMT.\n- The KMT claims a \"tacit understanding\" with the independent and TPP councillors.\n\nKMT 30 plus TPP 3 plus the two pro-blue independents makes 35, exactly a majority. If nothing changes, the KMT re-elects both incumbents, as in 2022.\n\n**Risks to the status quo:**\n- **Deputy speakership:** Reporting said the deputy post was the bargaining chip that might be ceded to the TPP or an independent. The straw vote kept a KMT deputy, but the TPP's support might still be bought with that post. That would give option B.\n- **Second-ballot plurality:** If the TPP abstains or splits, the plurality rule makes things dangerous for the KMT. The DPP's 31, plus the two independents who campaigned with Su Chiao-hui, could outpoll a KMT bloc of 32.\n- **Defections and spoiled ballots:** These are endemic in council speaker votes, and the margin is one or two votes.\n\n(c) **Unexpected scenario:** The TPP decides on \"policy fit\" to back the DPP, or to cast blank ballots. The two Indigenous independents side with the DPP, and one KMT councillor spoils a ballot. The DPP's nominee then wins the speakership on the second ballot by plurality. Another possibility is that a compromise produces an independent or TPP speaker, which would fall under \"any other outcome.\"\n\n**Probabilities:** I put a KMT speakership at roughly 70\u201372%. Given a KMT speaker, I put the chance that the KMT also keeps the deputy post at about 70%. A DPP speakership is about 25%, and I leave about 5% for other outcomes.\n\nOption_A: 0.50\nOption_B: 0.20\nOption_C: 0.25\nOption_D: 0.05",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "The KMT holds both the speakership and the deputy speakership",
+      "probability": 0.52
+     },
+     {
+      "option_name": "The KMT holds the speakership but not the deputy speakership",
+      "probability": 0.17
+     },
+     {
+      "option_name": "The DPP holds the speakership",
+      "probability": 0.25
+     },
+     {
+      "option_name": "Any other outcome not covered above",
+      "probability": 0.06
+     }
+    ]
+   },
+   "question_id": 47332,
+   "reasoning": "**(a) Time left:** 11 days. Both posts are elected at the inaugural session on 25 December 2026, right after the swearing-in.\n\n**(b) Status quo:** The KMT keeps both posts. On 14 December the KMT caucus held a straw vote and chose its incumbents, Chiang Ken-huang for speaker and Chen Hung-yuan for deputy. Both have the backing of mayor-elect Lee Shu-chuan.\n\nThe KMT controls the incoming city government and its patronage, and independents usually lean toward the mayor's party. Two of the four independents, Li Weng Yue-e and Su Hung-chin, are pro-blue. The KMT caucus also claims an understanding with the independents and the TPP. That gives:\n- KMT + 4 independents = 34;\n- KMT + 4 independents + TPP = 37, a first-ballot majority.\n\nThe 2022 result had the same shape: the KMT won both posts 38\u201328 with third-force votes.\n\n**(c) Unexpected scenarios:**\n- **DPP speaker:** The TPP votes against the KMT, for example because the KMT will not cede the deputy post. If even one independent then defects, the DPP has 31 + 3 + 1 = 35. A tie on the second ballot goes to a lottery, as in 2014.\n- **KMT speaker, non-KMT deputy:** The DPP fields no deputy candidate and instead backs a TPP or independent deputy. Combined with a disgruntled KMT vote (Chen Yi-chun lost the deputy nomination) or invalid ballots, the KMT could win the speakership but lose the deputy post.\n- **Other outcomes:** A TPP or independent compromise speaker is possible but unlikely.\n\n**Weighting:** I put the KMT winning the speakership at roughly 68%. If it does, I estimate about a 75% chance it also keeps the deputy post, since the ticket is settled as two KMT incumbents but the deputy race is the more exposed of the two. That gives about 52% for both posts and about 17% for speaker only. I put a DPP speaker at about 25% and other outcomes at about 6%.\n\nOption_A: 0.52\nOption_B: 0.17\nOption_C: 0.25\nOption_D: 0.06",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "The KMT holds both the speakership and the deputy speakership",
+      "probability": 0.6000000000000001
+     },
+     {
+      "option_name": "The KMT holds the speakership but not the deputy speakership",
+      "probability": 0.16
+     },
+     {
+      "option_name": "The DPP holds the speakership",
+      "probability": 0.19
+     },
+     {
+      "option_name": "Any other outcome not covered above",
+      "probability": 0.05
+     }
+    ]
+   },
+   "question_id": 47332,
+   "reasoning": "(a) **Time left:** The speaker and deputy speaker votes happen at the inaugural session on 25 December 2026. That is 11 days away. The result will be known that day.\n\n(b) **Status quo:** On 14 December the KMT caucus confirmed its incumbents, Chiang Ken-huang for speaker and Chen Hung-yuan for deputy. Mayor-elect Lee Shu-chuan backs them. The KMT has 30 seats, the pro-blue independents (Li Weng Yue-e and Su Hung-chin) add at least two, and the TPP has been aligned with the KMT nationally. That bloc plausibly reaches 35 votes. Even without a first-ballot majority, it likely wins the second-ballot plurality against the DPP's 31. The status quo is therefore the KMT holding both posts, as in 2022.\n\n(c) **Unexpected scenario:**\n- **DPP speaker:** The DPP leaves the deputy post open and offers it to the TPP or the independents. The TPP stays neutral or splits. Then one or two KMT ballots are defections or invalid votes in the secret ballot, and the DPP's 31 wins the second-ballot plurality. The 2014 tie decided by lot shows how thin these margins can be.\n- **Split result:** The KMT still takes the speakership, but on the deputy ballot DPP votes combine with the TPP and some independents. They elect a TPP or independent deputy over Chen Hung-yuan, giving the KMT the speakership but not the deputy post.\n- **Third-party speaker:** An independent or TPP speaker is a remote possibility.\n\n**Rationale:**\n- KMT-led coordination looks strongest: the mayor-elect's backing, the pro-blue independents, and the national KMT\u2013TPP alignment.\n- The DPP is the largest single party, and secret-ballot defections are common in Taiwan's council speaker races, so a DPP speaker or a lost deputy post remains meaningfully possible.\n- The KMT has already confirmed a full ticket, which lowers the chance that it cedes the deputy post. That chance is still not zero.\n\nOption_A: 0.60\nOption_B: 0.16\nOption_C: 0.19\nOption_D: 0.05",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: New Taipei City Council speaker and deputy speaker, 25 December 2026**\n\n**Premise check.** The question calls 25 December 2026 \"the election,\" but the council vote was held on 28 November 2026. On New Taipei's 68-seat council, the DPP won 31 seats, followed by the KMT with 30, the TPP with three, and the independent with four. The 25 December date is the inaugural session, when the new council is sworn in and the speaker and deputy speaker are chosen by secret ballot. The 2022 vote followed this pattern: the speaker and deputy speaker candidates were voted on the same day the councillors were sworn in. I did not find a 2026 source confirming the inaugural date, so I am relying on the usual 25 December start.\n\n**Current state (as of 14 Dec 2026)**\n- Seat totals: DPP 31, KMT 30, TPP 3, independents 4, for 68 seats. A majority is 35. The RTI results page gives the same figures, and the KMT lost ground in county and municipal leadership positions as well as local council seats in these elections. Neither major party has a majority on the council.\n- No 2026 reporting on the speaker or deputy speaker candidates, nominations, or coalition talks was found. I also could not confirm whether the four independents include members of the non-partisan Solidarity Alliance (\u7121\u9ee8\u5718\u7d50\u806f\u76df), which held three seats in 2022.\n- Outgoing officeholders (2022 term): speaker \u8523\u6839\u714c (KMT) and deputy speaker \u9673\u9d3b\u6e90 (KMT), both reelected in 2022 with 38 votes.\n\n**Scheduled before close.** The 25 December inaugural session is the only scheduled event I found. The question annuls if either vote is not completed by 26 December.\n\n**Base rates**\n- 2014: DPP had the largest bloc (32 seats), but after two rounds of voting each side was still tied at 33 votes, and the KMT's \u8523\u6839\u714c won the speaker's post by drawing lots. This is the closest precedent to the current situation: the largest party did not win the speaker's post outright.\n- 2018: the KMT regained majority status on the council.\n- 2022: the KMT (32 seats) won both posts, with the KMT candidate \u8523\u6839\u714c receiving 38 votes and the DPP candidate \u9673\u555f\u80fd receiving 28 votes. The KMT's 32 seats were supplemented by third-force votes.\n- Across Taiwan's municipal councils in 2022, the KMT took 15 speaker posts and 14 deputy posts, the DPP 4 speaker and 2 deputy posts, and independents 3 speaker and 5 deputy posts.\n\n**How it resolves if nothing changes.** The DPP has the most seats (31 of 68), but no party has a majority. The outcome likely depends on whether the DPP can line up the TPP's 3 seats and enough of the 4 independents to pass the 35-vote threshold. The 2014 lottery and the 2022 KMT-plus-third-force coalition both show that the largest bloc does not automatically win. I did not verify the exact voting rule for the second round, so the threshold for a winner is uncertain. I also did not find any 2026 information on whether the TPP or independents will back a particular party's candidates.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Corrections to the first rundown:** It says no 2026 reporting on the speaker race exists. That is wrong. The first rundown's seat totals are confirmed, and the 2026 coverage gives the speaker race's current state.\n\n**1. Base rate**\n- I found only one close municipal precedent. On 25 Dec 2022 the council elected \u8523\u6839\u714c (KMT) speaker with 38 votes to 28 for \u9673\u555f\u80fd (DPP), under a first-round rule that required a majority of attendees (34 votes) \u7b2c\u4e00\u8f2a\u4ee5\u5f97\u51fa\u5e2d\u904e\u534a\u7968\u6578\uff0834\u7968\uff09\u5f97\u4ee5\u7576\u9078 \u7b2c\u4e8c\u8f2a\u4ee5\u5f97\u7968\u6578\u591a\u8005\u7576\u9078 \u7b2c\u4e8c\u8f2a\u5f97\u7968\u76f8\u540c\u5247\u7531\u62bd\u7c64\u6c7a\u5b9a. The first rundown's 2014 lottery claim, the national 2022 counts, and the 2018 claim were not checked.\n- Seat history conflicts by source. One outlet says KMT fell from 32 to 30 and DPP rose from 28 to 31 \u65b0\u5317\u5e02\u570b\u6c11\u9ee8\u5f9e\u4e0a\u5c46 32 \u5e2d\u6e1b\u70ba 30 \u5e2d\uff0c\u6c11\u9032\u9ee8\u5f9e 28 \u5e2d\u589e\u70ba 31 \u5e2d. Another gives DPP 27 and KMT 31 in 2022 \u6c11\u9032\u9ee8\u5f9e27\u5e2d\u63d0\u5347\u81f331\u5e2d\uff0c\u6210\u70ba\u8b70\u6703\u6700\u5927\u9ee8\uff0c\u570b\u6c11\u9ee8\u5f9e31\u5e2d\u6e1b\u5c11\u70ba30\u5e2d.\n- The council grows from 66 to 68 seats, so the majority threshold is now 35 \u65b0\u5317\u5e02\u8b70\u6703\u56e0\u4eba\u53e3\u6210\u9577\uff0c\u672c\u5c46\u5f9e66\u5e2d\u589e\u52a0\u70ba68\u5e2d\uff0c\u904e\u534a\u9580\u6abb\u63d0\u9ad8\u523035\u5e2d\u3002.\n\n**2. Primary source (CNA)**\n- The CNA report of 9 Dec says the council will swear in members and elect speaker and deputy on 25 Dec, with KMT having two registrants each for speaker and deputy, and DPP none yet \u570b\u6c11\u9ee8\u8b70\u9577\u53ca\u526f\u8b70\u9577\u90e8\u5206\u5404\u67092\u4eba\u5b8c\u6210\u767b\u8a18\uff0c\u6c11\u9032\u9ee8\u76ee\u524d\u4ecd\u7121\u4eba\u767b\u8a18.\n- Later reporting names the registrants: DPP speaker registrants \u5f35\u9326\u8c6a, \u5f35\u7dad\u5029 and \u674e\u4f59\u5178, with no deputy registrant \u6c11\u9032\u9ee8\u5f35\u9326\u8c6a\u3001\u5f35\u7dad\u5029\u53ca\u674e\u4f59\u5178\u5df2\u767b\u8a18\u53c3\u9078\uff0c\u7121\u4eba\u767b\u8a18\u526f\u8b70\u9577\u3002.\n- Latest value (14 Dec): the KMT caucus held a straw vote and chose incumbents \u8523\u6839\u714c (speaker) and \u9673\u9d3b\u6e90 (deputy) \u900f\u904e\u300c\u5047\u6295\u7968\u300d\u65b9\u5f0f\u78ba\u5b9a\u7531\u73fe\u4efb\u8b70\u9577\u8523\u6839\u714c\u3001\u526f\u8b70\u9577\u9673\u9d3b\u6e90\u722d\u53d6\u9023\u4efb.\n- DPP had a fallback planned: if party coordination failed, a caucus straw vote on 15 Dec \u82e5\u5354\u8abf\u672a\u679c\uff0c\u5247\u9810\u8a08\u65bc15\u65e5\u7684\u9ee8\u5718\u6703\u8b70\u8209\u884c\u5047\u6295\u7968. I did not find its result.\n\n**3. Strongest evidence against a DPP or third-force speaker**\n- Arithmetic: DPP's 31 plus TPP's 3 makes 34, one short of 35. KMT's 30 plus the four independents also makes 34. Both blocs need one more vote.\n- The KMT says its independent allies have an understanding with it, and the KMT's new-council chief said the party is confident of gaining control \u7121\u9ee8\u8207\u767d\u71df\u8b70\u54e1\u8207\u85cd\u8ecd\u6709\u5408\u4f5c\u9ed8\u5951\uff0c\u6709\u4fe1\u5fc3\u62ff\u4e0b\u8b70\u6703\u4e3b\u5c0e\u6b0a.\n- The TPP's \u9673\u4e16\u8ed2 says his caucus will set no limits on cooperation, which means no commitment in either direction \u9673\u4e16\u8ed2\u8868\u793a\uff0c\u6c11\u773e\u9ee8\u5718\u4e0d\u6703\u8a2d\u9650\u3002.\n- The incoming mayor says he will not divide along colours after the vote, which suggests no executive pressure to pick a side \u4eba\u9078\u7522\u751f\u5f8c\uff0c\u4ed6\u4e0d\u6703\u5340\u5206\u85cd\u7da0\u6216\u4efb\u4f55\u984f\u8272.\n\n**Not decided.** No vote has taken place and the outcome is open. I found no 2026 statement that the TPP or any independent has committed to either side. I did not check whether the four independents include Solidarity Alliance members, or whether the DPP's 15 Dec straw vote produced a result.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-14T07:09:15.603534+00:00",
+ "scheduled_resolution_time": "2026-12-25T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Which parties will hold the speaker and deputy speaker posts of the New Taipei City Council after the 25 December 2026 election?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/47081"
+}
