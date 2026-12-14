@@ -1,0 +1,888 @@
+{
+ "accessed_at": "2026-12-14T01:35:15.282518+00:00",
+ "close_time": "2026-12-14T04:29:34+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.33687,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.064564,
+   "in": 8276,
+   "out": 1573,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001108,
+   "in": 3583,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01252,
+   "in": 3220,
+   "out": 608,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.030052,
+   "in": 8276,
+   "out": 1350,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024243,
+   "in": 29755,
+   "out": 2535,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.036615,
+   "in": 46315,
+   "out": 3967,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.1669,
+   "in": 20690,
+   "out": 4207,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000868,
+   "in": 2174,
+   "out": 1302,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T04:29:34+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T01:36:26.636394+00:00",
+ "num_forecasters": 96,
+ "open_time": "2026-12-14T01:29:34+00:00",
+ "post_id": 47068,
+ "prediction": {
+  "cdf_size": 9,
+  "declared_percentiles": [
+   {
+    "percentile": 0.015271111111111112,
+    "value": 27.5
+   },
+   {
+    "percentile": 0.03957444444444444,
+    "value": 28.5
+   },
+   {
+    "percentile": 0.09132222222222221,
+    "value": 29.5
+   },
+   {
+    "percentile": 0.20564333333333332,
+    "value": 30.5
+   },
+   {
+    "percentile": 0.4330355555555556,
+    "value": 31.5
+   },
+   {
+    "percentile": 0.7153166666666666,
+    "value": 32.5
+   },
+   {
+    "percentile": 0.9020911111111113,
+    "value": 33.5
+   },
+   {
+    "percentile": 0.9757944444444444,
+    "value": 34.5
+   },
+   {
+    "percentile": 0.9929622222222222,
+    "value": 35.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 27.5,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 35.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.016088,
+  0.04135,
+  0.093726,
+  0.207926,
+  0.433839,
+  0.713983,
+  0.899766,
+  0.973835,
+  0.992047
+ ],
+ "quality": {
+  "boost": [
+   "boost_1",
+   "boost_2"
+  ],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47319,
+ "rationales": [
+  {
+   "cdf": [
+    0.01088,
+    0.03189,
+    0.07266,
+    0.16283,
+    0.3518,
+    0.63957,
+    0.85818,
+    0.96811,
+    0.98912
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.010000000000000002,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.030000000000000006,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.07,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.16000000000000003,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.3500000000000001,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.6400000000000001,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.8600000000000001,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.9700000000000001,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 35.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 27.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 35.5,
+    "zero_point": null
+   },
+   "question_id": 47319,
+   "reasoning": "(a) About 10 days remain until 24 December 2026, with the outcome known right after 23:59 UTC that day.\n\n(b) If nothing changed, the window maximum would be about 32 \u00b0C. That fits a December METAR peak near 31\u201333 \u00b0C and a warm December so far.\n\n(c) If the current warm trend continued (El Ni\u00f1o, below-normal rainfall, a monthly mean maximum of 31.6 \u00b0C), the peak would be 32\u201333 \u00b0C. The December 2026 METAR maximum so far is 34 \u00b0C, reached once on 9 December.\n\n(d) No market exists. IMHPA expects a dry, hot pattern. The question creator bounds the answer at 28\u201335 \u00b0C.\n\n(e) Low scenario: a wet, cloudy day, for example from a surge of Caribbean moisture or a lingering front, keeps the peak at 28\u201329 \u00b0C.\n\n(f) High scenario: a clear, dry, windless afternoon with a weak sea breeze pushes the peak to 34\u201335 \u00b0C.\n\n(g) Not a traded quantity, so this does not apply.\n\nMETAR maxima are whole degrees, and the daily maximum is taken over many reports. With a mean daily maximum of about 31.6 \u00b0C and a standard deviation of about 1.3 \u00b0C, the METAR maximum is roughly 32 \u00b0C on a typical day. Rounding adds about 0.2 \u00b0C relative to the 0.1 \u00b0C summaries, and the hourly reports may miss the exact peak. I centre the distribution on 32 \u00b0C. Climatology for 24 December, which is later in the month and drier, adds a slight warm lean.\n\nOutcome below 28: 1%\nOutcome 28: 2%\nOutcome 29: 4%\nOutcome 30: 9%\nOutcome 31: 19%\nOutcome 32: 29%\nOutcome 33: 22%\nOutcome 34: 11%\nOutcome 35: 2%\nOutcome above 35: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.02201,
+    0.0529,
+    0.13319,
+    0.33204,
+    0.61981,
+    0.85818,
+    0.96811,
+    0.99406
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.02,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.05,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.13,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.33,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.62,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.86,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.97,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 35.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 27.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 35.5,
+    "zero_point": null
+   },
+   "question_id": 47319,
+   "reasoning": "(a) Ten days remain until 24 December 2026, and the outcome is known shortly after 23:59 UTC that day.\n\n(b) If nothing changed, the December pattern would give a METAR maximum of about 32 or 33 \u00b0C. The month so far has run warm, with a mean daily maximum of 31.6 \u00b0C.\n\n(c) If the warm, dry El Ni\u00f1o trend continues, the daily maximum would be about 32\u201333 \u00b0C, and the highest METAR value would be 33 \u00b0C. A peak of 34 \u00b0C is possible but has occurred only once so far this month.\n\n(d) IMHPA expects a dry season with rainfall deficits and heat. No market exists. Day-ahead model guidance is not available yet.\n\n(e) Low scenario: a cloudy, showery day, perhaps with a surge of moisture or a northerly outbreak, holds the maximum to 28\u201330 \u00b0C.\n\n(f) High scenario: a clear, dry, light-wind day pushes the temperature to 34\u201335 \u00b0C.\n\n(g) Not a traded quantity, so this does not apply.\n\nReasoning on the distribution: METAR maxima are whole degrees, and the highest of about 35 reports tends to sit slightly above the typical daily peak. The official maxima run 31\u201333.5 \u00b0C in a warm December, which gives METAR maxima of mostly 31\u201333 \u00b0C. The month's highest METAR so far is 34 \u00b0C. For the single day 24 December, I put the mode at 32 \u00b0C, with 31 and 33 \u00b0C close behind.\n\nOutcome below 28: 1%\nOutcome 28: 1%\nOutcome 29: 3%\nOutcome 30: 8%\nOutcome 31: 20%\nOutcome 32: 29%\nOutcome 33: 24%\nOutcome 34: 11%\nOutcome 35: 2.5%\nOutcome above 35: 0.5%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.02201,
+    0.0529,
+    0.13319,
+    0.34192,
+    0.65933,
+    0.88782,
+    0.97799,
+    0.99406
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.010000000000000002,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.020000000000000004,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.05,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.13,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.34,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.6600000000000001,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.8900000000000001,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.9950000000000001,
+      "value": 35.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 27.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 35.5,
+    "zero_point": null
+   },
+   "question_id": 47319,
+   "reasoning": "(a) The outcome is known on 24 December 2026, about 10 days from today (14 December), once the Ogimet archive is available.\n\n(b) If nothing changed, the December 2026 warm pattern would continue. The METAR maximum would be about 32\u201333 \u00b0C. The month-to-date mean maximum is 31.6 \u00b0C and the highest METAR reading so far is 34 \u00b0C.\n\n(c) If the current trend continued, with El Ni\u00f1o dryness and a warm anomaly, the daily peak would be 32\u201333 \u00b0C. Whole-degree METAR rounding applies, and the maximum is taken over many reports.\n\n(d) No market exists. IMHPA expects a dry, hot pattern. Climatology for December has daily maxima around 30\u201331 \u00b0C, with a METAR maximum typically 31\u201333 \u00b0C.\n\n(e) A low outcome would come from a rainy or cloudy afternoon, for example a northerly surge or a tropical wave bringing persistent cloud and showers. The maximum would then be 28\u201330 \u00b0C.\n\n(f) A high outcome would come from a clear, dry, windy-from-the-north day with offshore flow, which could give 34\u201335 \u00b0C. A 35 \u00b0C reading would be exceptional.\n\n(g) Not a traded quantity. The most recent observation in the research is 31.0 \u00b0C (24-hour maximum) on 5 December, and the highest METAR this month is 34 \u00b0C on 9 December.\n\nReasoning on the distribution: the METAR maximum is the rounded highest of many reports. Dec 2026 is running warm, with a mean maximum of 31.6 \u00b0C and METAR peaks likely 32\u201333 on typical days. The 24 December maximum should be centred near 32 \u00b0C. Roughly: 31 at 22%, 32 at 33%, 33 at 22%, 30 at 8%, 34 at 8%.\n\nOutcome below 28: 1%\nOutcome 28: 1%\nOutcome 29: 3%\nOutcome 30: 8%\nOutcome 31: 21%\nOutcome 32: 32%\nOutcome 33: 23%\nOutcome 34: 9%\nOutcome 35: 1.5%\nOutcome above 35: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.02076,
+    0.05165,
+    0.11218,
+    0.23199,
+    0.44072,
+    0.70873,
+    0.8977,
+    0.97799,
+    0.99406
+   ],
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.020000000000000004,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.05,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.11,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.22999999999999998,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.43999999999999995,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.71,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.8999999999999999,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 35.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 27.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 35.5,
+    "zero_point": null
+   },
+   "question_id": 47319,
+   "reasoning": "(a) **Time left:** About 10 days. The outcome will be known at the end of 24 December 2026 UTC, and Ogimet can be checked right away.\n\n(b) **If nothing changed:** December climatology gives a METAR maximum of about 31\u201332 \u00b0C. December 2026's month-to-date mean maximum of about 31.6 \u00b0C translates to a METAR maximum of about 32 \u00b0C.\n\n(c) **If the current trend continued:** The warm, dry El Ni\u00f1o pattern and the move into the dry season would push the maximum toward 32\u201333 \u00b0C. A 34 \u00b0C reading is possible, as happened on 9 December.\n\n(d) **Experts and markets:** No forecast exists yet for the 24th; it is beyond reliable range. IMHPA expects a warmer and drier than normal dry-season onset.\n\n(e) **Low scenario:** A late-season trough or a cold-front remnant brings cloudy, showery conditions through the afternoon. The METAR maximum stays at 28\u201329 \u00b0C.\n\n(f) **High scenario:** A strong dry, sunny day under the El Ni\u00f1o pattern pushes the official maximum to about 34 \u00b0C, so the METAR reports 34 \u00b0C, or possibly 35 \u00b0C.\n\n(g) **Traded price:** Not applicable; this is not a traded price.\n\nOutcome below 28: 2%\nOutcome 28: 3%\nOutcome 29: 6%\nOutcome 30: 12%\nOutcome 31: 21%\nOutcome 32: 27%\nOutcome 33: 19%\nOutcome 34: 8%\nOutcome 35: 1.5%\nOutcome above 35: 0.5%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.02076,
+    0.05165,
+    0.12206,
+    0.27151,
+    0.51976,
+    0.77789,
+    0.92734,
+    0.97799,
+    0.99406
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.02,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.05,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.12000000000000001,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.27,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.52,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.78,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.93,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.9950000000000001,
+      "value": 35.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 27.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 35.5,
+    "zero_point": null
+   },
+   "question_id": 47319,
+   "reasoning": "(a) **Time left:** About 10 days. The outcome will be known by 25 December 2026, 00:00 UTC, once the Ogimet listing for 24 December is complete.\n\n(b) **If nothing changed:** December's warm regime continues. The month-to-date mean maximum is about 31.6 \u00b0C, which METAR rounding would report as roughly 31\u201332 \u00b0C on a typical day.\n\n(c) **If the current trend continued:** Late December usually brings the drier season and fewer afternoon showers. Combined with El Ni\u00f1o, that nudges the expected maximum toward 32 \u00b0C, with 33 \u00b0C plausible on a clear afternoon.\n\n(d) **Experts and markets:** No reliable model forecast exists 10 days out. IMHPA expects a dry, hot season under El Ni\u00f1o. The 2021\u20132025 December climatology averages about 31.3 \u00b0C, and this month is running about 0.3\u20130.5 \u00b0C above that.\n\n(e) **Low-outcome scenario:** A late-season trough, or a cold-front remnant pushing moisture south, brings an overcast, showery day. The afternoon maximum is then held to 28\u201329 \u00b0C, or even 27 \u00b0C.\n\n(f) **High-outcome scenario:** Strong dry-season onset with clear skies and offshore flow pushes the peak to 33.5 \u00b0C or more. The METAR would then report 34 \u00b0C, matching the month's high so far, with a small chance of 35 \u00b0C.\n\n(g) **Traded price:** Not applicable. This is not a traded quantity.\n\nOutcome below 28: 2%\nOutcome 28: 3%\nOutcome 29: 7%\nOutcome 30: 15%\nOutcome 31: 25%\nOutcome 32: 26%\nOutcome 33: 15%\nOutcome 34: 5%\nOutcome 35: 1.5%\nOutcome above 35: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.02076,
+    0.05165,
+    0.11218,
+    0.24187,
+    0.48024,
+    0.74825,
+    0.91746,
+    0.97799,
+    0.99406
+   ],
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.02,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.05,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.11,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.24,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.48,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.75,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.92,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 35.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 27.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 35.5,
+    "zero_point": null
+   },
+   "question_id": 47319,
+   "reasoning": "(a) **Time left:** The outcome will be known on 24 December 2026, about 10 days from now. That is beyond the range of reliable deterministic guidance for a single afternoon's convection.\n\n(b) **If nothing changed:** December 2026 is running warm. The month-to-date mean official maximum is about 31.6 \u00b0C. Peak METAR readings are whole-degree roundings of the hourly values, so they sit at or slightly below the official maximum. A typical day would therefore read 31\u201332 \u00b0C.\n\n(c) **If the current trend continued:** December is drying out under El Ni\u00f1o, and there are fewer rain days than usual. Late-December afternoons would warm toward 32\u201333 \u00b0C, with occasional days like 9 December that reached 34 \u00b0C.\n\n(d) **Experts and markets:** IMHPA expects a hot, dry onset to the dry season. December climatology at Tocumen gives daily maxima of about 30\u201331 \u00b0C, and 2021\u20132025 averaged about 31.3 \u00b0C. There is no market and no specific forecast for the date yet.\n\n(e) **Low scenario:** A late-season trough or tropical wave brings midday convection and rain over the airport. The temperature then peaks at only 28\u201329 \u00b0C, or lower if it rains through the day.\n\n(f) **High scenario:** A clear, dry, strongly El Ni\u00f1o-influenced afternoon with weak trade winds pushes the official maximum to around 34 \u00b0C or more. The METAR would then read 34\u201335 \u00b0C.\n\n(g) Not a traded quantity.\n\nOutcome below 28: 2%\nOutcome 28: 3%\nOutcome 29: 6%\nOutcome 30: 13%\nOutcome 31: 24%\nOutcome 32: 27%\nOutcome 33: 17%\nOutcome 34: 6%\nOutcome 35: 1.5%\nOutcome above 35: 0.5%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "cdf": [
+    0.02076,
+    0.05165,
+    0.11218,
+    0.23199,
+    0.46048,
+    0.72849,
+    0.90758,
+    0.97799,
+    0.99406
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.02,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.05,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.11,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.22999999999999998,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.45999999999999996,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.73,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.9099999999999999,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 35.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 27.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 35.5,
+    "zero_point": null
+   },
+   "question_id": 47319,
+   "reasoning": "(a) **Time left:** About 10 days. The outcome will be known at the end of 24 December 2026 UTC, and Ogimet makes it checkable right away.\n\n(b) **If nothing changed:** December 2026 is running warm. The month-to-date mean official maximum is about 31.6 \u00b0C. METAR rounding to whole degrees, with a slight downward bias, gives a typical reported peak of 31\u201332 \u00b0C, with 32 slightly more likely.\n\n(c) **If the current trend continued:** Late December usually gets drier, El Ni\u00f1o is suppressing rain, and rainfall is well below normal. That points to 32\u201333 \u00b0C, with occasional 34 \u00b0C days like 9 December.\n\n(d) **Expert expectations:** IMHPA expects an El Ni\u00f1o\u2013driven dry season with rising afternoon maxima. No day-ahead model guidance exists yet for 24 December. Climatology for recent Decembers averages about 31.3 \u00b0C.\n\n(e) **Low scenario:** A late cold-front remnant or a convective trough brings a cloudy, showery day. The temperature stalls at 28\u201329 \u00b0C, or lower if rain starts before midday.\n\n(f) **High scenario:** A clear, dry trade-wind day under El Ni\u00f1o with a strong warm anomaly. The official maximum reaches about 34.5 \u00b0C or more, so METARs report 34\u201335 \u00b0C.\n\n(g) **Traded price:** Not applicable, since this is not a traded quantity.\n\nOutcome below 28: 2%\nOutcome 28: 3%\nOutcome 29: 6%\nOutcome 30: 12%\nOutcome 31: 23%\nOutcome 32: 27%\nOutcome 33: 18%\nOutcome 34: 7%\nOutcome 35: 1.5%\nOutcome above 35: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.03189,
+    0.08254,
+    0.20235,
+    0.44072,
+    0.73837,
+    0.91746,
+    0.97799,
+    0.99406
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.03,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.08,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.2,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.44,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.74,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.9199999999999999,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 35.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 27.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 35.5,
+    "zero_point": null
+   },
+   "question_id": 47319,
+   "reasoning": "**(a) Time left:** About 10 days. The value will be known on 24 December 2026, shortly after the afternoon peak, around 18:00\u201320:00 UTC.\n\n**(b) If nothing changed:** December 2026 has a month-to-date mean daily maximum of about 31.6 \u00b0C. METAR values are rounded to whole degrees and can sit slightly below the 0.1 \u00b0C official maximum, so a typical day reports 31\u201332 \u00b0C.\n\n**(c) If the current trend continued:** The warm, dry El Ni\u00f1o pattern points to the upper half of the range, about 32\u201333 \u00b0C. Late December normally gets drier, which favours sunny afternoons. This month has already reached 34 \u00b0C in METAR on 9 December.\n\n**(d) Experts and markets:** There is no reliable model forecast this far out. IMHPA expects a hot, dry onset of the dry season. Over 2021\u20132025, December maxima averaged about 31.3 \u00b0C, with recent Decembers ranging from 30.8 to 32.3 \u00b0C.\n\n**(e) Low scenario:** A cold-front remnant, a trough or a burst of trade-wind moisture brings an overcast, showery day. Late-morning convection caps the peak at 28\u201329 \u00b0C.\n\n**(f) High scenario:** Strong subsidence, clear skies and light winds before the sea breeze arrives. The temperature peaks at 33.5 \u00b0C or above and reports as 34 \u00b0C, with a small chance of 35 \u00b0C.\n\n**(g) Traded price or level:** Not applicable; this is a temperature, not a traded quantity.\n\nOutcome below 28: 1%\nOutcome 28: 2%\nOutcome 29: 5%\nOutcome 30: 12%\nOutcome 31: 24%\nOutcome 32: 30%\nOutcome 33: 18%\nOutcome 34: 6%\nOutcome 35: 1.5%\nOutcome above 35: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.03189,
+    0.08254,
+    0.19247,
+    0.42096,
+    0.69885,
+    0.88782,
+    0.96811,
+    0.98912
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.03,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.08,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.19,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.42000000000000004,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.7000000000000001,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.8900000000000001,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.9700000000000001,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 35.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 27.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 35.5,
+    "zero_point": null
+   },
+   "question_id": 47319,
+   "reasoning": "**(a) Time left:** About 10 days. The outcome will be known on 24 December 2026 at 23:59 UTC, and the Ogimet archive can confirm it shortly afterwards.\n\n**(b) If nothing changed:** December 2026 is averaging an official maximum of about 31.6 \u00b0C. A typical day would therefore show 31 or 32 \u00b0C in the METAR reports. METAR values are rounded whole degrees, and the highest report usually sits at or just below the official daily maximum.\n\n**(c) If the current trend continued:** The month is running warm, with below-normal rain and El Ni\u00f1o drying. Late December is also usually drier with fewer afternoon showers. That points to 32\u201333 \u00b0C, with a 34 \u00b0C day like 9 December possible.\n\n**(d) Expert and market expectations:** IMHPA expects a hot dry season with rising afternoon maxima. No numerical forecast is available this far out, and there are no markets on this question.\n\n**(e) Low-outcome scenario:** A surge of northerly trade winds brings cloud, or a stray trough or remnant convection gives an overcast, showery morning and early afternoon. The peak would then be capped at 28\u201330 \u00b0C.\n\n**(f) High-outcome scenario:** A clear, dry, light-wind afternoon under El Ni\u00f1o subsidence pushes the official maximum to about 34 \u00b0C, which METAR reports as 34, or occasionally 35 \u00b0C.\n\n**(g) Traded price:** Not applicable; this is not a traded quantity.\n\nMy central estimate is about 32 \u00b0C, with a fairly wide spread to allow for cloud or shower days and for unusually hot days.\n\nOutcome below 28: 1%\nOutcome 28: 2%\nOutcome 29: 5%\nOutcome 30: 11%\nOutcome 31: 23%\nOutcome 32: 28%\nOutcome 33: 19%\nOutcome 34: 8%\nOutcome 35: 2%\nOutcome above 35: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.03189,
+    0.07266,
+    0.18259,
+    0.44072,
+    0.73837,
+    0.91746,
+    0.97799,
+    0.99406
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 9,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.03,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.07,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.18,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.44,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.74,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.9199999999999999,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 35.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 27.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 35.5,
+    "zero_point": null
+   },
+   "question_id": 47319,
+   "reasoning": "**(a) Time left:** About 10 days. The outcome will be known at the end of 24 December 2026 UTC, and can be checked on Ogimet the same day.\n\n**(b) If nothing changed:** December 2026 so far has a mean daily maximum of about 31.6 \u00b0C and a METAR peak of 34 \u00b0C. An average day like that gives a METAR maximum of about 32 \u00b0C. METAR values are whole-degree roundings and can sit up to 0.5 \u00b0C below the official maximum.\n\n**(c) If the current trend continued:** The month is running warm and dry under El Ni\u00f1o, and rain days usually fall off through late December. Afternoons should get somewhat hotter, so 32\u201333 \u00b0C becomes more likely.\n\n**(d) Experts and markets:** No forecast reaches out to 24 December yet.\n- IMHPA says El Ni\u00f1o is driving a hot, dry season.\n- The 2021\u20132025 climatology puts the December mean maximum at about 31.3 \u00b0C.\n- Weatherbase's highest December reading over its record is about 33.9 \u00b0C.\n\n**(e) Low scenario:** A late-season trough or tropical wave brings midday convection, cloud and rain over the airport. The peak stays at 28\u201329 \u00b0C, or lower in a persistent rainy pattern.\n\n**(f) High scenario:** Strong dry-season onset gives clear skies and weak northerly trades, so the airport heats freely. Readings reach 34 \u00b0C, possibly 35 \u00b0C, matching or beating the 9 December peak.\n\n**(g) Traded price:** Not applicable; this is a temperature, not a traded quantity.\n\nOutcome below 28: 1%\nOutcome 28: 2%\nOutcome 29: 4%\nOutcome 30: 11%\nOutcome 31: 26%\nOutcome 32: 30%\nOutcome 33: 18%\nOutcome 34: 6%\nOutcome 35: 1.5%\nOutcome above 35: 0.5%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: highest temperature at MPTO, 05:00\u201323:59 UTC on 24 Dec 2026**\n\n**Current state (no 24 Dec 2026 data exists yet)**\n- The question date is still in the future, so no 2026 observations for the window exist. I did not find any Ogimet data for 24 Dec 2026.\n- Climatology: Monthly maximum temperatures at MPTO from 2021\u20132025 averaged 31.3 \u00b0C in December. Year-by-year December averages were 31.0 (2024), 32.3 (2023), 31.6 or 30.8 (2022, the two sources differ), and 31.1 (2021). The 2025 December value was blank in the source. The source does not say whether these are daily maxima from METARs or another basis, so treat them as approximate.\n- Weatherbase's station summary gives a December highest recorded temperature of 93 \u00b0F (about 33.9 \u00b0C) over its 20 years of record. A separate source lists an all-time station record of 40 \u00b0C at Tocumen Int on June 14, 1989. The two sources use different periods and methods, so the December ceiling is not settled.\n- Typical December conditions: a long-run climate normal gives a December average high of 28.7 \u00b0C (83.7 \u00b0F). This is a daily-mean-style normal and runs below METAR peaks, so it is not directly comparable.\n- Recent single observations I found (undated or from varying dates) show readings of about 28\u201333 \u00b0C. Examples include 32 \u00b0C with a dew point of 23 \u00b0C, and 29/25 at 01:14 UTC on the 1st. I could not confirm these dates, so I would not rely on them.\n\n**Scheduled before close**\n- Nothing scheduled that I found. The question closes on the resolution date itself (24 Dec). I found no forecast for that date, since it is too far out for a reliable forecast.\n\n**Window and mechanics**\n- Panama is UTC-5 with no daylight saving time. The window therefore covers 00:00 to 18:59 local time on 24 Dec. This includes the typical afternoon heating peak, but it ends before the evening.\n- MPTO reports routinely about every 30 minutes, with SPECIs added during changes. That gives roughly 35\u201340 reports in the window, so the maximum is the highest of many readings.\n- The resolution source is the Ogimet page, with the Iowa Environmental Mesonet as backup. I did not verify that either page currently lists MPTO for 24 Dec 2026, and I did not check their coverage.\n\n**Base rates**\n- Monthly December peak observations in recent years have clustered around 31\u201332 \u00b0C on average. From the sources I found, I could not determine how often December peaks reached 33 \u00b0C or higher. The Weatherbase December record of 33.9 \u00b0C suggests that values above 34 \u00b0C are rare in this month.\n\n**If nothing changes**\n- The question resolves to the maximum temperature group in the METAR/SPECI reports for 24 Dec within the window. The most recent climatological evidence points to a value in the low 30s \u00b0C, but I did not find a direct count of how often this window has produced each value. The question is annulled only if no archived reports exist for the window.\n\nSearches used: 2 of 3. I did not search for Ogimet coverage or for the exact distribution of daily maxima, so those points remain unverified.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (what I could and could not establish)**\n- Across 2021\u20132025, December monthly values from MPTO METAR data are 31.1 (2021), 30.8 (2022), 32.3 (2023) and 31.0 (2024), with 2025 blank. The average is 31.3. Maximum temperatures (\u00b0C) is the table heading, but the source does not say whether these are averages of daily peaks. The 2022 value differs between sources (30.8 here, 31.6 in another table on the same site).\n- No December in that set averages above 32.3. For comparison, March averages 33.2 and February 32.7, so 33 \u00b0C is a dry-season level, not a typical December one.\n- I found no count of individual December days at or above 33 \u00b0C, so I cannot give a frequency. The year-to-year swing in the monthly average is about 1.5 \u00b0C.\n\n**Primary source**\n- I did not access the Ogimet page and cannot confirm it lists MPTO for 24 December. Ogimet's own guide says its maximum-temperature field uses a 24-hour window built from SYNOP data (the maximum temperature refers to the period of 24 hours prior to the reference time). That is a different basis from the METAR listing this question uses.\n- The most recent first-hand figure I found is the Panama aviation authority's MPTO climate page for 5 December 2026. It gives a 24-hour maximum of 31.0 \u00b0C and a minimum of 25.0 \u00b0C.\n\n**Strongest evidence against the low-30s view**\n- The December averages sit at or below 32.3 across five years, so a reading of 33 or more would need an unusually hot day.\n- The NOAA engineering table gives extreme-high occurrences of 34 \u00b0C at 0.4% and 1.0%, but the excerpt does not separate December from other months, so I would not rely on it for this month.\n- The climate normals conflict. One source gives a December average maximum of 32 \u00b0C for 1994\u20132005, which is higher than the 2021\u20132025 figures. Another gives a December average high of 28.7\u00b0C, which is a mean-style figure and not comparable to METAR peaks.\n- The window (00:00\u201318:59 local) includes the usual afternoon peak, since highs typically occur around 3 PM. Nothing in the window appears to be cut off.\n\n**Already decided?**\n- Nothing I found suggests the outcome is settled. The date is in the future, and I found no December 24 observations.\n\n**Could not find**\n- Counts of December days at or above 33 \u00b0C, or the distribution of daily peaks.\n- The contents of the Ogimet MPTO page or its coverage for 24 December.\n- Any December 2025 value.\n- Whether the Iowa Environmental Mesonet fallback holds MPTO METARs for that date.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T01:35:54.137733+00:00",
+ "scheduled_resolution_time": "2026-12-24T23:59:00+00:00",
+ "status": "forecast",
+ "title": "What will be the highest temperature reported at Tocumen Airport (MPTO), Panama City, in METAR/SPECI observations from 05:00 to 23:59 UTC on 24 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/47068"
+}
