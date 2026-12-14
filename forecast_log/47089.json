@@ -1,0 +1,389 @@
+{
+ "accessed_at": "2026-12-14T13:57:43.070874+00:00",
+ "close_time": "2026-12-14T16:48:14+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.278172,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000849,
+   "in": 3735,
+   "out": 951,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013102,
+   "in": 3806,
+   "out": 549,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.027548,
+   "in": 9164,
+   "out": 922,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.00723,
+   "in": 30282,
+   "out": 8403,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025185,
+   "in": 36372,
+   "out": 3096,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.036557,
+   "in": 54145,
+   "out": 2286,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.1669,
+   "in": 22910,
+   "out": 3763,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000801,
+   "in": 2095,
+   "out": 1183,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T16:48:14+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T13:58:49.995263+00:00",
+ "num_forecasters": 176,
+ "open_time": "2026-12-14T13:48:14+00:00",
+ "post_id": 47089,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Liu Chien-kuo (\u5289\u5efa\u570b)",
+    "probability": 0.9371428571428572
+   },
+   {
+    "option_name": "Chang Chia-chun (\u5f35\u5609\u90e1)",
+    "probability": 0.010000000000000002
+   },
+   {
+    "option_name": "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)",
+    "probability": 0.01642857142857143
+   },
+   {
+    "option_name": "No one is sworn in as Yunlin County magistrate on December 25, 2026",
+    "probability": 0.036428571428571435
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47340,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Liu Chien-kuo (\u5289\u5efa\u570b)",
+      "probability": 0.9299999999999999
+     },
+     {
+      "option_name": "Chang Chia-chun (\u5f35\u5609\u90e1)",
+      "probability": 0.005
+     },
+     {
+      "option_name": "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)",
+      "probability": 0.01
+     },
+     {
+      "option_name": "No one is sworn in as Yunlin County magistrate on December 25, 2026",
+      "probability": 0.055
+     }
+    ]
+   },
+   "question_id": 47340,
+   "reasoning": "(a) The outcome becomes known on 25 December 2026, 11 days from today (14 Dec).\n\n(b) Status quo: Liu Chien-kuo takes the oath on 25 December. The recount upheld the original result, Chang has accepted it and said she won't sue, and Liu says he expects to take office that day. The legal term starts on 25 December.\n\n(c) Unexpected scenario: A third party files an annulment suit and wins an injunction, or the CEC delays re-proclamation. The ceremony could then slip to 26 December or later, which would resolve to \"No one.\" Alternatively, the ceremony could be held on a different day, such as the 24th or 26th. Another unlikely path is an acting magistrate if Liu is disqualified. Chang winning is very unlikely, since she conceded.\n\nSome reasoning on the odds:\n- The research assistant's report that the recount finished and Chang conceded is consistent with the background, though it isn't fully verified.\n- Taiwan's county magistrates are traditionally sworn in on the 25th, and the Local Government Act ties the oath to that day.\n- The main risk is a ceremony-date quirk. If the ceremony were held on another date, it would resolve to \"No one.\" In 2022, for example, the swearing-in ceremonies were held on 25 December, a Sunday. This year 25 December falls on a Friday, so the date is not a problem.\n- A further small risk is the certificate not being issued. The CEC said the handover does not depend on it, so this is minor.\n\nLiu is highly likely, at about 93%.\n\nOption_A: 0.93\nOption_B: 0.005\nOption_C: 0.01\nOption_D: 0.055",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Liu Chien-kuo (\u5289\u5efa\u570b)",
+      "probability": 0.9299999999999999
+     },
+     {
+      "option_name": "Chang Chia-chun (\u5f35\u5609\u90e1)",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)",
+      "probability": 0.01
+     },
+     {
+      "option_name": "No one is sworn in as Yunlin County magistrate on December 25, 2026",
+      "probability": 0.05
+     }
+    ]
+   },
+   "question_id": 47340,
+   "reasoning": "(a) Time left: 11 days, until 25 December 2026.\n\n(b) Status quo: Liu Chien-kuo takes the oath on 25 December. The recount upheld the original result, Chang has said she accepts it, and the new term starts by law on 25 December.\n\n(c) Unexpected outcome: a third party files an annulment suit, or the CEC re-proclamation is delayed. Chang could also reverse course, or the court could find irregularities that change the result. The ceremony could then be postponed, which would resolve to \"No one is sworn in\". An acting magistrate or a Chang win is much less likely. Another path is that Liu's ceremony is held on a different date or in a different form, for example the county handover runs on 25 December but the formal oath is taken the next day. That risk looks small, because the law fixes the term start.\n\nThe recount finished with the original result confirmed. The main residual risks are a procedural hiccup over the certificate and a surprise lawsuit. A pending annulment suit does not by itself block swearing-in. A Chang win is very unlikely given her acceptance. An acting magistrate would only be needed if Liu were disqualified, which is very unlikely.\n\nLiu is likely, at about 93%.\n\nOption_A: 0.93\nOption_B: 0.01\nOption_C: 0.01\nOption_D: 0.05",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Liu Chien-kuo (\u5289\u5efa\u570b)",
+      "probability": 0.9299999999999999
+     },
+     {
+      "option_name": "Chang Chia-chun (\u5f35\u5609\u90e1)",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)",
+      "probability": 0.01
+     },
+     {
+      "option_name": "No one is sworn in as Yunlin County magistrate on December 25, 2026",
+      "probability": 0.05
+     }
+    ]
+   },
+   "question_id": 47340,
+   "reasoning": "(a) The outcome is known in 11 days, on 25 December 2026.\n\n(b) The status quo is that Liu Chien-kuo takes the oath on 25 December. The recount is finished and confirmed the original result, and Chang has said she accepts it and will not file an annulment suit. Liu has said he expects to take office on 25 December. The CEC has said the handover does not depend on the certificate.\n\n(c) An unexpected outcome would need one of these:\n- A third party files an annulment suit and wins an injunction, or the CEC delays its re-proclamation past 25 December. The ceremony would then slip, which resolves to \"No one.\"\n- The ceremony is held on a different date.\n- Liu is disqualified or disputes over the certificate lead to an acting magistrate. This is very unlikely.\n- The recount quietly flips the result to Chang. This is unlikely given the reports that it upheld the original result.\n\nTaiwan swearing-ins are normally held on the statutory date, and pending litigation does not stop a proclaimed winner from taking office. The main risk is ceremony timing or format: the oath could be taken at a county-level ceremony supervised by the Interior Ministry, which is usually on the 25th. Another small risk is a resolution quirk, such as the oath being taken on the 24th or 26th, though the legal term starts on the 25th.\n\nLiu is very likely.\n\nOption_A: 0.93\nOption_B: 0.01\nOption_C: 0.01\nOption_D: 0.05",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Liu Chien-kuo (\u5289\u5efa\u570b)",
+      "probability": 0.94
+     },
+     {
+      "option_name": "Chang Chia-chun (\u5f35\u5609\u90e1)",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)",
+      "probability": 0.02
+     },
+     {
+      "option_name": "No one is sworn in as Yunlin County magistrate on December 25, 2026",
+      "probability": 0.03
+     }
+    ]
+   },
+   "question_id": 47340,
+   "reasoning": "**(a) Time left:** About 11 days. The ceremony is due on 25 December 2026, and the outcome will be known that day.\n\n**(b) Status quo:** Liu Chien-kuo is sworn in on 25 December.\n- The court's recount finished on 12 December and reportedly upheld his 173-vote win.\n- Chang Chia-chun has publicly accepted the result and said she will not file an annulment suit.\n- The CEC is expected to formally re-proclaim the result and deliver the certificate this week.\n- Under the Local Government Act, the new magistrate takes the oath on the day the previous term expires, which is 25 December. Yunlin's recent handovers in 2018 and 2022 were on that date.\n- The CEC has said the handover does not depend on the certificate. Even a pending lawsuit would not stop a proclaimed winner from taking office.\n\n**(c) Unexpected scenarios:**\n- **Procedural delay:** the CEC's re-proclamation slips, or a dispute over the certificate delays the ceremony to 26 December or later. That would resolve to \"No one.\"\n- **Last-minute challenge:** a third party, such as a voter or prosecutor, files an annulment suit and seeks an injunction. Injunctions against taking office are essentially unheard of in Taiwan.\n- **Liu unable to serve:** Liu falls ill or dies before 25 December, and the Executive Yuan appoints an acting magistrate. If that person is sworn in that day, it resolves to \"Someone other.\"\n- **Ambiguous reporting:** the oath is taken but not described in a way that clearly counts as a public swearing-in.\n\nA Chang swearing-in is extremely unlikely now that the recount has confirmed Liu's win and she has conceded.\n\nOption_A: 0.94\nOption_B: 0.01\nOption_C: 0.02\nOption_D: 0.03",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Liu Chien-kuo (\u5289\u5efa\u570b)",
+      "probability": 0.94
+     },
+     {
+      "option_name": "Chang Chia-chun (\u5f35\u5609\u90e1)",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)",
+      "probability": 0.02
+     },
+     {
+      "option_name": "No one is sworn in as Yunlin County magistrate on December 25, 2026",
+      "probability": 0.03
+     }
+    ]
+   },
+   "question_id": 47340,
+   "reasoning": "(a) **Time left:** About 11 days. The outcome will be known on 25 December 2026, Taipei time.\n\n(b) **Status quo outcome:** Liu Chien-kuo takes the oath on 25 December.\n- The court's recount, finished on 12 December, upheld his 173-vote lead.\n- Chang Chia-chun publicly accepted the result and said she will not file an annulment suit.\n- Under the Local Government Act, the new term begins on 25 December, and Yunlin's past handovers have followed that date.\n- The CEC has said the handover does not depend on delivery of the certificate of election, so the missing certificate should not block the ceremony.\n- The Hualien precedent points the same way: its recount also confirmed the result, and that winner is due to be sworn in on the 25th.\n\n(c) **Scenarios for an unexpected outcome:**\n- **No one sworn in:** The CEC delays the re-review or the certificate, and the county postpones the ceremony to a later date. This is possible but legally unnecessary, and it would be politically costly.\n- **Acting magistrate:** Liu falls seriously ill or dies, or a third party wins an injunction. An injunction is unlikely, because election-annulment suits in Taiwan do not suspend a winner taking office.\n- **Chang sworn in:** The recount reversed the result. That has essentially not happened, since the court upheld the original count.\n\n**Weighting:** The status quo is very strong and the remaining obstacles are procedural, so I put almost all probability on Liu, with small residuals for a postponement or an acting magistrate.\n\nOption_A: 0.94\nOption_B: 0.01\nOption_C: 0.02\nOption_D: 0.03",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Liu Chien-kuo (\u5289\u5efa\u570b)",
+      "probability": 0.94
+     },
+     {
+      "option_name": "Chang Chia-chun (\u5f35\u5609\u90e1)",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)",
+      "probability": 0.02
+     },
+     {
+      "option_name": "No one is sworn in as Yunlin County magistrate on December 25, 2026",
+      "probability": 0.03
+     }
+    ]
+   },
+   "question_id": 47340,
+   "reasoning": "**(a) Time left:** 11 days. The outcome will be known on 25 December 2026, Taipei time.\n\n**(b) Status quo outcome:** Liu Chien-kuo takes the oath on 25 December.\n- The recount is finished and upheld his 173-vote win.\n- Chang Chia-chun has publicly accepted the result and says she will not file an annulment suit.\n- The Local Government Act sets the swearing-in for the day the previous term expires, which is 25 December.\n- Press reports say a ceremony is planned for that date.\n- Taiwan's county handovers are synchronized nationally and normally happen on schedule.\n- The missing election certificate does not legally block the handover, according to the CEC.\n\n**(c) Unexpected scenarios:**\n- **Postponement or no ceremony that day.** Liu's camp has said the certificate is needed for the handover. If the CEC delays the certificate or its re-proclamation past the 25th, an administrative dispute could push the ceremony to a later date. A third party could also file an annulment suit and seek an injunction, though an injunction against a proclaimed winner is very unlikely in Taiwan.\n- **Acting magistrate.** If Liu were somehow unable to take office (health or a legal problem), the Executive Yuan would appoint an acting magistrate. That person might be sworn in, or might simply start working without a public oath.\n- **Chang sworn in.** This would require the court's final tally to differ from what has been reported and the CEC to re-proclaim her the winner. Reports say the recount confirmed Liu, so this is near-zero.\n\n**Rationale:** The main legal threat is gone. The statutory date is fixed and both on-time precedent and the national alignment of terms favour a 25 December ceremony. The remaining risk is mostly procedural: a slip in the certificate or ceremony timing, or an oddity in how the oath is reported.\n\nOption_A: 0.94\nOption_B: 0.01\nOption_C: 0.02\nOption_D: 0.03",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Liu Chien-kuo (\u5289\u5efa\u570b)",
+      "probability": 0.94
+     },
+     {
+      "option_name": "Chang Chia-chun (\u5f35\u5609\u90e1)",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)",
+      "probability": 0.02
+     },
+     {
+      "option_name": "No one is sworn in as Yunlin County magistrate on December 25, 2026",
+      "probability": 0.03
+     }
+    ]
+   },
+   "question_id": 47340,
+   "reasoning": "**(a) Time left:** 11 days. The ceremony is on 25 December 2026, and the outcome will be known that day.\n\n**(b) Status quo:** The court finished the recount on 12 December and upheld Liu's 173-vote win. Chang publicly accepted the result and said she will not file an annulment suit. Under Article 56 of the Local Government Act, the new magistrate takes the oath on the day the previous term expires, which is 25 December. Liu said on 13 December that he expects to take office that day. Yunlin's recent handovers were reported on schedule on 25 December in both 2018 and 2022, though my second research pass could not independently confirm those dates. If nothing changes, Liu takes the oath on 25 December.\n\n**(c) Unexpected scenario:** Several things would have to go wrong for a different outcome:\n- A third party could file an annulment suit within the 60-day window, possibly with an injunction. Taiwan rarely grants injunctions against taking office.\n- The CEC's re-proclamation or certificate could be delayed. The CEC says this does not block the handover, but the ceremony could still slip to 26 December or later, which would resolve to \"No one.\"\n- Liu could be incapacitated, leaving a vacancy filled by an acting magistrate appointed by the Executive Yuan. That person would usually take office through a handover rather than a public oath, but it could count.\n\nChang being sworn in would require the recount to have reversed the result, and it did not, so that is close to impossible.\n\nI put about 94% on Liu, with small residual probabilities on postponement, an acting magistrate, and Chang.\n\nOption_A: 0.94\nOption_B: 0.01\nOption_C: 0.02\nOption_D: 0.03",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Liu Chien-kuo (\u5289\u5efa\u570b)",
+      "probability": 0.94
+     },
+     {
+      "option_name": "Chang Chia-chun (\u5f35\u5609\u90e1)",
+      "probability": 0.01
+     },
+     {
+      "option_name": "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)",
+      "probability": 0.015
+     },
+     {
+      "option_name": "No one is sworn in as Yunlin County magistrate on December 25, 2026",
+      "probability": 0.035
+     }
+    ]
+   },
+   "question_id": 47340,
+   "reasoning": "**(a) Time left:** 11 days. The outcome will be known on 25 December 2026, Taipei time.\n\n**(b) Status quo outcome:** Liu Chien-kuo takes the oath at the 25 December handover ceremony.\n- Under Article 56 of the Local Government Act, the new magistrate takes office on the day the previous term expires. Yunlin has used the 25 December date in recent cycles (2018, 2022, and the 2014 term end), though my assistant could not independently verify those past handovers.\n- The court finished the recount on 12 December, and reporting says it upheld Liu's 173-vote lead. That matches the base rate: all five published Taiwanese local recounts confirmed the original count.\n- Chang Chia-chun publicly accepted the result and said she will not file an annulment suit.\n- Liu said on 13 December that he expects to take office on 25 December, and press reports say a ceremony is set for that day.\n- The CEC has said the handover does not depend on delivery of the certificate. It is also expected to re-proclaim the result within days, which leaves ample time before 25 December.\n\n**(c) Unexpected scenarios:**\n- **Ceremony moved off 25 December.** An administrative snag, such as the CEC delaying its re-review or certificate, or a dispute over handover readiness, pushes the ceremony to the 26th or later. This would resolve to \"No one.\" It is unlikely, because the term start is statutory and the CEC has explicitly decoupled the certificate from the handover.\n- **Liu unable to serve.** Liu suffers a health emergency or dies before 25 December, and a vacancy leads to an acting magistrate. If that person is formally sworn in that day, it would resolve to \"Someone other.\"\n- **Third-party court action.** Another party, such as a voter or prosecutor, files an annulment suit and wins an extraordinary injunction. Annulment suits do not normally stop a proclaimed winner from taking office, so this is very unlikely.\n- **Chang sworn in.** This would require a reversal of the confirmed recount within 11 days, which is essentially implausible.\n\nTaking the status quo weight together with small allowances for these tail risks, I estimate:\n\nOption_A: 0.94\nOption_B: 0.01\nOption_C: 0.015\nOption_D: 0.035",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: who will be sworn in as Yunlin County magistrate on 25 December 2026**\n\n**Current state (as of 14 Dec 2026)**\n- **Election result:** DPP candidate Liu Chien-kuo won the 28 Nov 2026 race. Liu won 178,357 votes, or 49.21 percent of the total, while Chang received 178,184 votes, or 49.16 percent. The margin was 173 votes in a four-way race.\n- **Recount:** KMT candidate Chang Chia-chun requested a recount. The district court completed the recount, upholding the original result showing her losing to Liu by 173 votes.\n- **Chang's response:** Chang Chia-chun said in a Facebook post that she accepted the recount results and would not challenge them in court. Her lawyer had earlier recommended an annulment suit, but she has not filed one. I found no report of any other challenge to the Yunlin result.\n- **Certificate:** The CEC said on 7 Dec that the winner certificates for Yunlin and Hualien would be delivered on a later date. Current rules set no deadline for delivering the certificate, and the handover between old and new magistrates does not depend on whether the certificate has been delivered. I could not confirm whether the CEC has since issued Liu's certificate.\n- **Liu's plans:** On 13 Dec Liu said he is expected to take office as Yunlin magistrate on 25 December. He is also a sitting legislator and will leave that seat.\n\n**Scheduled before the question closes**\n- The legal start date is 25 December. Under Article 56 of the Local Government Act, an elected county magistrate takes the oath on the day the previous term expires.\n- Press reports say a swearing-in ceremony is planned for 25 December. One report says the CEC would formally announce the result the following week and a swearing-in ceremony would be held on this month's 25th. I did not find the venue, time, or an official county government notice confirming the ceremony.\n- Liu's campaign platform lists his term as running from 25 Dec 2026 to 24 Dec 2030, which is consistent with the same start date.\n\n**Base rate for on-time handovers**\n- Yunlin's last handovers were on schedule. Chang Li-shan took office on 25 Dec 2018 and was re-sworn for a second term on 25 Dec 2022. The Chinese Wikipedia list shows Liu as \"due to take office on 25 Dec 2026\".\n- Su Chih-fen's term ended on 25 Dec 2014, which points to the same date in that cycle. (Su's first term began on 20 Dec 2005, before the current alignment.)\n- I did not find any case in these results of a Yunlin swearing-in being postponed.\n\n**Resolution if nothing changes**\n- Liu Chien-kuo takes the oath at the handover ceremony on 25 December 2026. That resolves the question to \"Liu Chien-kuo.\"\n- Other outcomes would need a change I found no evidence for: a court annulment of Liu's win, a postponed ceremony (which would resolve to \"No one is sworn in\"), or a vacancy that prompts an acting magistrate. The Hualien candidate's planned lawsuit concerns Hualien, not Yunlin.\n\n**Gaps**\n- No confirmed ceremony time or venue.\n- No confirmation that the CEC has formally issued Liu's certificate.\n- I did not check whether a third party could still file a suit to annul Liu's win. Under the rules quoted in the reporting, such a suit has a 60-day window from the winner-list announcement, so the window may still be open.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary-source status (not in the first rundown, or updated):**\n- On 7 Dec the CEC cancelled a scheduled certificate handover, about 30 minutes before it was due. It said it would hand the certificate over on another date, because it was respecting the ongoing court recount, and it stressed that the handover between old and new magistrates is not affected by whether the certificate has been issued.\n- The court's recount finished on 12 Dec. The court said the recount results would be sent to the CEC, possibly as early as Monday, 14 Dec, and the CEC would then announce the official result. I found no report that this has happened yet, so the certificate is still unconfirmed.\n- Reports from 12 Dec say the CEC is expected to formally announce the result the following week and a swearing-in ceremony is set for the 25th. I still have no venue, time, or county notice.\n\n**Base rate (not found):** I could not find counts of past Yunlin or Taiwan county swearing-ins that were postponed, so I cannot give a base rate. The first rundown's 2018 and 2022 on-time handovers are unverified by my searches.\n\n**Strongest evidence against the on-time Liu outcome:**\n- The main route to overturning the result is now weaker. On 12 Dec Chang said she accepts the result and will not file an election-annulment suit. Her lawyers had recommended one, so the advice and the decision conflict. Her decision does not bind other parties.\n- The lawyers' claims of more than 350 disputed ballots and other irregularities are contested. Liu's camp says it found five ballots initially ruled invalid that are valid Liu votes, and both sides dispute the count. The first rundown's 60-day third-party window is still unverified.\n- Liu's team has said the certificate is needed before the handover can start, while the CEC says it is not. This conflict matters only if the handover slips.\n\n**Has it effectively been decided?** No. The CEC has voted Liu the winner, and Chang has withdrawn. The formal recount figures, the certificate, and the ceremony are still pending, and no third-party challenge is confirmed.\n\n**Not found:** the ceremony's time and venue, a county government notice, the CEC's formal announcement date, the recount's final tally from the court, base-rate counts, and any ruling on third-party annulment suits.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T13:58:14.596837+00:00",
+ "scheduled_resolution_time": "2026-12-26T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Who will be sworn in as Yunlin County magistrate on December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/47089"
+}
