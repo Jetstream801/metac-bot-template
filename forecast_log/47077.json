@@ -1,0 +1,1999 @@
+{
+ "accessed_at": "2026-12-14T05:22:24.977176+00:00",
+ "close_time": "2026-12-14T08:17:53+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.403237,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001175,
+   "in": 4250,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.017998,
+   "in": 4064,
+   "out": 987,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.039288,
+   "in": 9784,
+   "out": 1972,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024889,
+   "in": 33671,
+   "out": 3043,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037651,
+   "in": 51571,
+   "out": 4987,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.28144,
+   "in": 24460,
+   "out": 9180,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000796,
+   "in": 2327,
+   "out": 1126,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T08:17:53+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T05:23:49.330261+00:00",
+ "num_forecasters": 71,
+ "open_time": "2026-12-14T05:17:53+00:00",
+ "post_id": 47077,
+ "prediction": {
+  "cdf_size": 37,
+  "declared_percentiles": [
+   {
+    "percentile": 0.016031460257142856,
+    "value": 14.5
+   },
+   {
+    "percentile": 0.020140823800000002,
+    "value": 15.5
+   },
+   {
+    "percentile": 0.0246066648,
+    "value": 16.5
+   },
+   {
+    "percentile": 0.03006926224285714,
+    "value": 17.5
+   },
+   {
+    "percentile": 0.0363829579,
+    "value": 18.5
+   },
+   {
+    "percentile": 0.04411849247142858,
+    "value": 19.5
+   },
+   {
+    "percentile": 0.05356073884285715,
+    "value": 20.5
+   },
+   {
+    "percentile": 0.06463714338571427,
+    "value": 21.5
+   },
+   {
+    "percentile": 0.07784941375714285,
+    "value": 22.5
+   },
+   {
+    "percentile": 0.09340910305714285,
+    "value": 23.5
+   },
+   {
+    "percentile": 0.1118845799,
+    "value": 24.5
+   },
+   {
+    "percentile": 0.13342278825714288,
+    "value": 25.5
+   },
+   {
+    "percentile": 0.15851704734285715,
+    "value": 26.5
+   },
+   {
+    "percentile": 0.18710005368571428,
+    "value": 27.5
+   },
+   {
+    "percentile": 0.2193873562142857,
+    "value": 28.5
+   },
+   {
+    "percentile": 0.2552378878,
+    "value": 29.5
+   },
+   {
+    "percentile": 0.29563583727142856,
+    "value": 30.5
+   },
+   {
+    "percentile": 0.3391019669,
+    "value": 31.5
+   },
+   {
+    "percentile": 0.38549254668571425,
+    "value": 32.5
+   },
+   {
+    "percentile": 0.43402154725714276,
+    "value": 33.5
+   },
+   {
+    "percentile": 0.48412477938571424,
+    "value": 34.5
+   },
+   {
+    "percentile": 0.5354387387,
+    "value": 35.5
+   },
+   {
+    "percentile": 0.5865457359999999,
+    "value": 36.5
+   },
+   {
+    "percentile": 0.6356720483285715,
+    "value": 37.5
+   },
+   {
+    "percentile": 0.6826009167285715,
+    "value": 38.5
+   },
+   {
+    "percentile": 0.7270412232571427,
+    "value": 39.5
+   },
+   {
+    "percentile": 0.7684245994714285,
+    "value": 40.5
+   },
+   {
+    "percentile": 0.8060441828285716,
+    "value": 41.5
+   },
+   {
+    "percentile": 0.8400338761,
+    "value": 42.5
+   },
+   {
+    "percentile": 0.870109005742857,
+    "value": 43.5
+   },
+   {
+    "percentile": 0.8961971094857143,
+    "value": 44.5
+   },
+   {
+    "percentile": 0.9186520935285714,
+    "value": 45.5
+   },
+   {
+    "percentile": 0.9376138149428572,
+    "value": 46.5
+   },
+   {
+    "percentile": 0.9529436266,
+    "value": 47.5
+   },
+   {
+    "percentile": 0.9651375105714285,
+    "value": 48.5
+   },
+   {
+    "percentile": 0.9749773170285715,
+    "value": 49.5
+   },
+   {
+    "percentile": 0.9826053987285713,
+    "value": 50.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 14.5,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 50.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.016839,
+  0.021177,
+  0.025867,
+  0.031542,
+  0.038057,
+  0.045978,
+  0.055585,
+  0.066806,
+  0.080137,
+  0.095788,
+  0.11432,
+  0.135877,
+  0.160948,
+  0.189466,
+  0.221644,
+  0.257342,
+  0.297533,
+  0.340755,
+  0.386867,
+  0.435091,
+  0.484871,
+  0.535847,
+  0.586618,
+  0.635433,
+  0.682076,
+  0.726261,
+  0.767426,
+  0.804872,
+  0.838731,
+  0.868723,
+  0.894776,
+  0.917239,
+  0.936251,
+  0.951675,
+  0.964,
+  0.974,
+  0.981814
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47328,
+ "rationales": [
+  {
+   "cdf": [
+    0.008137,
+    0.011474,
+    0.01481,
+    0.019167,
+    0.023523,
+    0.028899,
+    0.035294,
+    0.042709,
+    0.052163,
+    0.063657,
+    0.07719,
+    0.093781,
+    0.113431,
+    0.136141,
+    0.162928,
+    0.193794,
+    0.228739,
+    0.267761,
+    0.310863,
+    0.357023,
+    0.406242,
+    0.4575,
+    0.509778,
+    0.562056,
+    0.613314,
+    0.662533,
+    0.709712,
+    0.753833,
+    0.794895,
+    0.831879,
+    0.864784,
+    0.893611,
+    0.918359,
+    0.939029,
+    0.955621,
+    0.969154,
+    0.979627
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 37,
+    "declared_percentiles": [
+     {
+      "percentile": 0.007223942208462331,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.010319917440660473,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.013415892672858615,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.017543859649122806,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.021671826625386997,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.026831785345717233,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.033023735810113516,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.040247678018575844,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.04953560371517027,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.06088751289989679,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.0743034055727554,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.09081527347781215,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.11042311661506705,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.1331269349845201,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.15995872033023734,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.19091847265221876,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.22600619195046437,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.2652218782249742,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.30856553147574817,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.3550051599587203,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.4045407636738906,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.45614035087719296,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.5087719298245614,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.5614035087719298,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.6130030959752322,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.6625386996904025,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.7100103199174407,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.7543859649122807,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.7956656346749226,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.8328173374613003,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.8658410732714138,
+      "value": 44.5
+     },
+     {
+      "percentile": 0.8947368421052632,
+      "value": 45.5
+     },
+     {
+      "percentile": 0.9195046439628483,
+      "value": 46.5
+     },
+     {
+      "percentile": 0.9401444788441692,
+      "value": 47.5
+     },
+     {
+      "percentile": 0.956656346749226,
+      "value": 48.5
+     },
+     {
+      "percentile": 0.9700722394220845,
+      "value": 49.5
+     },
+     {
+      "percentile": 0.9803921568627451,
+      "value": 50.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 14.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47328,
+   "reasoning": "(a) There are 10 days until Dec 24, and the result is known on Dec 25 at about 1:30 AM EST, so roughly 11 days in all.\n\n(b) If nothing changed, the outcome would be the normal minimum of 32\u00b0F. Given the mild pattern, a value in the mid-30s is more likely.\n\n(c) If the current trend continued, with a strong El Ni\u00f1o and a mild December, the minimum would likely fall in the 35\u201342\u00b0F range.\n\n(d) Experts expect above-normal temperatures. CPC outlooks favor warmth, and public forecasts for Dec 22\u201326 show lows in the mid-30s to upper 40s. There are no markets.\n\n(e) Low scenario: a strong cold front or Arctic outbreak arrives, with a clear, calm night after it passes. The minimum falls to the teens or low 20s. The research mentions a cold push around Dec 14\u201315, and the pattern could flip.\n\n(f) High scenario: a warm sector ahead of a storm, as in 2015, keeps the night in the upper 40s or low 50s, which would be a record-warm minimum.\n\n(g) This is not a traded price, so this item does not apply.\n\nFor the distribution, I center on about 37\u00b0F with a standard deviation of about 7\u00b0F. The mild signal shifts the center above the 32\u00b0F normal. A left skew leaves a longer tail toward the cold side. Skill at 10 days is low, so the spread stays wide.\n\nOutcome below 15: 0.7%\nOutcome 15: 0.3%\nOutcome 16: 0.3%\nOutcome 17: 0.4%\nOutcome 18: 0.4%\nOutcome 19: 0.5%\nOutcome 20: 0.6%\nOutcome 21: 0.7%\nOutcome 22: 0.9%\nOutcome 23: 1.1%\nOutcome 24: 1.3%\nOutcome 25: 1.6%\nOutcome 26: 1.9%\nOutcome 27: 2.2%\nOutcome 28: 2.6%\nOutcome 29: 3.0%\nOutcome 30: 3.4%\nOutcome 31: 3.8%\nOutcome 32: 4.2%\nOutcome 33: 4.5%\nOutcome 34: 4.8%\nOutcome 35: 5.0%\nOutcome 36: 5.1%\nOutcome 37: 5.1%\nOutcome 38: 5.0%\nOutcome 39: 4.8%\nOutcome 40: 4.6%\nOutcome 41: 4.3%\nOutcome 42: 4.0%\nOutcome 43: 3.6%\nOutcome 44: 3.2%\nOutcome 45: 2.8%\nOutcome 46: 2.4%\nOutcome 47: 2.0%\nOutcome 48: 1.6%\nOutcome 49: 1.3%\nOutcome 50: 1.0%\nOutcome above 50: 1.9%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.00598,
+    0.009222,
+    0.012464,
+    0.015729,
+    0.019991,
+    0.025249,
+    0.032499,
+    0.040745,
+    0.050983,
+    0.063213,
+    0.078431,
+    0.096637,
+    0.116835,
+    0.140021,
+    0.167191,
+    0.19735,
+    0.230496,
+    0.26663,
+    0.305753,
+    0.347863,
+    0.392962,
+    0.440052,
+    0.488139,
+    0.536225,
+    0.584312,
+    0.631403,
+    0.677497,
+    0.7216,
+    0.76371,
+    0.802832,
+    0.838967,
+    0.872113,
+    0.901275,
+    0.926453,
+    0.947648,
+    0.964858,
+    0.97908
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 37,
+    "declared_percentiles": [
+     {
+      "percentile": 0.00504056795131846,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.00804056795131846,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.01104056795131846,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.014064908722109535,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.0180973630831643,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.02313793103448276,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.030194726166328602,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.038259634888438136,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.04834077079107506,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.06043813387423936,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.07555983772819473,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.09370588235294118,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.11386815415821502,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.13705476673427994,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.1642738336713996,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.19451724137931037,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.2277849898580122,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.2640770791075051,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.3033935091277891,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.3457342799188642,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.3910993914807303,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.43848073022312384,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.4868701825557811,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.5352596348884383,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.5836490872210955,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.631030425963489,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.6774036511156188,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.7217606490872213,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.7641014198782963,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.8034178498985802,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.8397099391480731,
+      "value": 44.5
+     },
+     {
+      "percentile": 0.872977687626775,
+      "value": 45.5
+     },
+     {
+      "percentile": 0.902212981744422,
+      "value": 46.5
+     },
+     {
+      "percentile": 0.9274158215010143,
+      "value": 47.5
+     },
+     {
+      "percentile": 0.9485862068965518,
+      "value": 48.5
+     },
+     {
+      "percentile": 0.9657241379310346,
+      "value": 49.5
+     },
+     {
+      "percentile": 0.9798377281947263,
+      "value": 50.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 14.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47328,
+   "reasoning": "(a) About 10-11 days until the outcome is known, with the report due around 1:30 AM EST on December 25, 2026.\n\n(b) If nothing changed, the minimum would sit near the normal of 32\u00b0F. With the persistent mild pattern it would more likely be in the mid-to-upper 30s.\n\n(c) If the current trend continued (strong El Ni\u00f1o, above-normal temperatures), the minimum would be about 36-42\u00b0F. Extended forecasts show lows from the mid-30s to the upper 40s.\n\n(d) Experts: CPC outlooks favor above-normal temperatures. Public forecasts imply a low in the 30s or low 40s. There are no markets.\n\n(e) Low scenario: an Arctic front crosses the region and a clear, calm night follows. The pattern flips, and the minimum drops to the low 20s or teens, as on Christmas Eve 2022.\n\n(f) High scenario: a strong warm sector ahead of a storm, with southerly flow and cloud cover, keeps the night in the upper 40s to 50s. The minimum could also occur late in the day, after a cold-front passage.\n\n(g) Not a traded quantity.\n\nReasoning on the distribution: the climatological standard deviation of a daily minimum is about 9\u00b0F. The El Ni\u00f1o and CPC warm signal shifts the mean to about 37\u00b0F. The spread is somewhat narrowed because the pattern is mild. The distribution is slightly right-skewed, with the mode in the mid-to-upper 30s.\n\nOutcome below 15: 0.5%\nOutcome 15: 0.2%\nOutcome 16: 0.2%\nOutcome 17: 0.3%\nOutcome 18: 0.4%\nOutcome 19: 0.5%\nOutcome 20: 0.7%\nOutcome 21: 0.8%\nOutcome 22: 1.0%\nOutcome 23: 1.2%\nOutcome 24: 1.5%\nOutcome 25: 1.8%\nOutcome 26: 2.0%\nOutcome 27: 2.3%\nOutcome 28: 2.7%\nOutcome 29: 3.0%\nOutcome 30: 3.3%\nOutcome 31: 3.6%\nOutcome 32: 3.9%\nOutcome 33: 4.2%\nOutcome 34: 4.5%\nOutcome 35: 4.7%\nOutcome 36: 4.8%\nOutcome 37: 4.8%\nOutcome 38: 4.8%\nOutcome 39: 4.7%\nOutcome 40: 4.6%\nOutcome 41: 4.4%\nOutcome 42: 4.2%\nOutcome 43: 3.9%\nOutcome 44: 3.6%\nOutcome 45: 3.3%\nOutcome 46: 2.9%\nOutcome 47: 2.5%\nOutcome 48: 2.1%\nOutcome 49: 1.7%\nOutcome 50: 1.4%\nOutcome above 50: 2.0%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.008043,
+    0.011339,
+    0.014635,
+    0.018937,
+    0.024246,
+    0.03056,
+    0.038887,
+    0.048219,
+    0.059564,
+    0.072922,
+    0.089297,
+    0.108691,
+    0.131103,
+    0.15754,
+    0.188001,
+    0.222486,
+    0.260996,
+    0.303531,
+    0.349084,
+    0.397655,
+    0.448238,
+    0.499827,
+    0.551417,
+    0.602,
+    0.651577,
+    0.699142,
+    0.743689,
+    0.785217,
+    0.822721,
+    0.8562,
+    0.885655,
+    0.911086,
+    0.932492,
+    0.949873,
+    0.964237,
+    0.975582,
+    0.983908
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 37,
+    "declared_percentiles": [
+     {
+      "percentile": 0.007128309572301425,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.010183299389002037,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.013238289205702648,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.017311608961303463,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.022403258655804482,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.028513238289205704,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.03665987780040733,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.045824847250509164,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.05702647657841141,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.07026476578411406,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.08655804480651733,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.1059063136456212,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.12830957230142567,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.15478615071283097,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.18533604887983707,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.219959266802444,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.25865580448065173,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.3014256619144603,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.34725050916496947,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.39613034623217924,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.44704684317718946,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.49898167006109984,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.5509164969450102,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.6018329938900204,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.6517311608961304,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.69959266802444,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.744399185336049,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.7861507128309573,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.8238289205702648,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.8574338085539716,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.8869653767820774,
+      "value": 44.5
+     },
+     {
+      "percentile": 0.9124236252545825,
+      "value": 45.5
+     },
+     {
+      "percentile": 0.9338085539714868,
+      "value": 46.5
+     },
+     {
+      "percentile": 0.9511201629327902,
+      "value": 47.5
+     },
+     {
+      "percentile": 0.9653767820773931,
+      "value": 48.5
+     },
+     {
+      "percentile": 0.9765784114052953,
+      "value": 49.5
+     },
+     {
+      "percentile": 0.984725050916497,
+      "value": 50.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 14.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47328,
+   "reasoning": "(a) The result is known on December 25, 2026, about 11 days from now (today is December 14).\n\n(b) If nothing changed, the minimum would be near the normal of 32\u00b0F. A mild El Ni\u00f1o-influenced pattern pushes that up to the mid-to-high 30s.\n\n(c) If the current trend continued, the month stays 10\u201315\u00b0F above normal, which gives a minimum of about 38\u201342\u00b0F. Extended forecasts point to a range from the mid-30s to the upper 40s.\n\n(d) No markets exist for this. Forecasters expect mild conditions: CPC 6\u201310 and 8\u201314 day outlooks favor above-normal temperatures, and public forecasts show a Christmas Day high near 46\u00b0F. The research notes a cold storm on December 14\u201315 with snow chances later, but that is far from December 24.\n\n(e) Low scenario: a strong cold front passes on December 24 or the night before, and a clear, calm, cold air mass settles in. The calendar-day minimum then falls to the low-to-mid 20s, or even the teens.\n\n(f) High scenario: a warm-sector setup like December 2015, with southerly flow and clouds, keeps temperatures in the upper 40s to 50s all day. The minimum would be 50\u00b0F or higher.\n\n(g) This is not a traded quantity, so there is no current level to anchor on.\n\nMy central estimate is about 37\u00b0F, with a standard deviation of about 8\u00b0F and a slightly longer cold tail. The El Ni\u00f1o warmth shifts the center above the 32\u00b0F normal, but at 10 days out the spread stays wide.\n\nOutcome below 15: 0.7%\nOutcome 15: 0.3%\nOutcome 16: 0.3%\nOutcome 17: 0.4%\nOutcome 18: 0.5%\nOutcome 19: 0.6%\nOutcome 20: 0.8%\nOutcome 21: 0.9%\nOutcome 22: 1.1%\nOutcome 23: 1.3%\nOutcome 24: 1.6%\nOutcome 25: 1.9%\nOutcome 26: 2.2%\nOutcome 27: 2.6%\nOutcome 28: 3.0%\nOutcome 29: 3.4%\nOutcome 30: 3.8%\nOutcome 31: 4.2%\nOutcome 32: 4.5%\nOutcome 33: 4.8%\nOutcome 34: 5.0%\nOutcome 35: 5.1%\nOutcome 36: 5.1%\nOutcome 37: 5.0%\nOutcome 38: 4.9%\nOutcome 39: 4.7%\nOutcome 40: 4.4%\nOutcome 41: 4.1%\nOutcome 42: 3.7%\nOutcome 43: 3.3%\nOutcome 44: 2.9%\nOutcome 45: 2.5%\nOutcome 46: 2.1%\nOutcome 47: 1.7%\nOutcome 48: 1.4%\nOutcome 49: 1.1%\nOutcome 50: 0.8%\nOutcome above 50: 1.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.020642,
+    0.02583,
+    0.032001,
+    0.039153,
+    0.047288,
+    0.057387,
+    0.06945,
+    0.083477,
+    0.099469,
+    0.118407,
+    0.140291,
+    0.165121,
+    0.192898,
+    0.223621,
+    0.25729,
+    0.293906,
+    0.336415,
+    0.380887,
+    0.427324,
+    0.476707,
+    0.527072,
+    0.577438,
+    0.626821,
+    0.67424,
+    0.719694,
+    0.762203,
+    0.801765,
+    0.834452,
+    0.864193,
+    0.890006,
+    0.91189,
+    0.930828,
+    0.946819,
+    0.959864,
+    0.969963,
+    0.978098,
+    0.984268
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 37,
+    "declared_percentiles": [
+     {
+      "percentile": 0.019880715705765408,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.02485089463220676,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.030815109343936383,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.03777335984095427,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.04572564612326044,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.055666003976143144,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.06759443339960239,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.08151093439363817,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.09741550695825049,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.11630218687872763,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.13817097415506957,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.16302186878727634,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.1908548707753479,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.2216699801192843,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.2554671968190855,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.2922465208747515,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.3349900596421471,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.3797216699801193,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.426441351888668,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.47614314115308154,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.5268389662027834,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.5775347912524852,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.6272365805168987,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.6749502982107356,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.7206759443339961,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.7634194831013917,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.8031809145129225,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.8359840954274355,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.8658051689860836,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.8916500994035786,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.9135188866799206,
+      "value": 44.5
+     },
+     {
+      "percentile": 0.9324055666003978,
+      "value": 45.5
+     },
+     {
+      "percentile": 0.9483101391650101,
+      "value": 46.5
+     },
+     {
+      "percentile": 0.9612326043737576,
+      "value": 47.5
+     },
+     {
+      "percentile": 0.9711729622266403,
+      "value": 48.5
+     },
+     {
+      "percentile": 0.9791252485089464,
+      "value": 49.5
+     },
+     {
+      "percentile": 0.985089463220676,
+      "value": 50.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 14.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47328,
+   "reasoning": "**(a) Time left:** The target day is 10 days away. The resolving report (CLINYC) will be issued at about 1:30 AM EST on December 25, 2026, roughly 10.5 days from now.\n\n**(b) Outcome if nothing changed:** The 1991\u20132020 normal low for the date is 32\u00b0F. Persistence of the current very mild regime (minimums near 40\u00b0F, about 7\u00b0F above normal) would instead suggest a value in the upper 30s.\n\n**(c) Outcome if the current trend continued:** Strong El Ni\u00f1o and Pacific flow would keep it mild, giving a minimum of about 35\u201340\u00b0F. The December 14\u201315 storm and cold push, and talk of pre-Christmas snow chances, show that cold interruptions are happening. That argues against a big warm shift.\n\n**(d) Expert expectations:**\n- The CPC Week 3\u20134 and 8\u201314 day outlooks favor above-normal temperatures.\n- Extended public guidance puts the period in the mid-30s to upper-40s.\n- Skill at a 10-day lead is low, so I blend toward climatology.\n- I center the forecast near 34\u201335\u00b0F with a standard deviation of about 8\u20139\u00b0F.\n\n**(e) Low scenario:** A transient Arctic outbreak behind a coastal storm, followed by a clear, calm night, pushes the minimum into the teens, as in 2022 (7\u00b0F).\n\n**(f) High scenario:** A warm sector ahead of a cutter low brings southerly flow, cloud and rain, and the minimum stays near or above 50\u00b0F, as in the 2015 El Ni\u00f1o Christmas Eve.\n\n**(g)** Not applicable; this is not a traded price.\n\nOutcome below 15: 2%\nOutcome 15: 0.5%\nOutcome 16: 0.6%\nOutcome 17: 0.7%\nOutcome 18: 0.8%\nOutcome 19: 1%\nOutcome 20: 1.2%\nOutcome 21: 1.4%\nOutcome 22: 1.6%\nOutcome 23: 1.9%\nOutcome 24: 2.2%\nOutcome 25: 2.5%\nOutcome 26: 2.8%\nOutcome 27: 3.1%\nOutcome 28: 3.4%\nOutcome 29: 3.7%\nOutcome 30: 4.3%\nOutcome 31: 4.5%\nOutcome 32: 4.7%\nOutcome 33: 5%\nOutcome 34: 5.1%\nOutcome 35: 5.1%\nOutcome 36: 5%\nOutcome 37: 4.8%\nOutcome 38: 4.6%\nOutcome 39: 4.3%\nOutcome 40: 4%\nOutcome 41: 3.3%\nOutcome 42: 3%\nOutcome 43: 2.6%\nOutcome 44: 2.2%\nOutcome 45: 1.9%\nOutcome 46: 1.6%\nOutcome 47: 1.3%\nOutcome 48: 1%\nOutcome 49: 0.8%\nOutcome 50: 0.6%\nOutcome above 50: 1.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.02076,
+    0.025978,
+    0.031196,
+    0.037401,
+    0.044595,
+    0.052777,
+    0.062935,
+    0.07408,
+    0.087202,
+    0.1023,
+    0.120362,
+    0.1404,
+    0.165377,
+    0.193319,
+    0.225213,
+    0.260071,
+    0.299868,
+    0.34263,
+    0.388356,
+    0.436058,
+    0.484748,
+    0.539365,
+    0.593983,
+    0.642673,
+    0.689387,
+    0.734124,
+    0.775898,
+    0.814708,
+    0.849566,
+    0.879484,
+    0.905449,
+    0.927463,
+    0.946513,
+    0.959635,
+    0.969792,
+    0.977974,
+    0.98418
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 37,
+    "declared_percentiles": [
+     {
+      "percentile": 0.019999999999999997,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.024999999999999994,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.029999999999999992,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.03599999999999999,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.04299999999999999,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.05099999999999999,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.060999999999999985,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.07199999999999998,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.08499999999999998,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.09999999999999998,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.11799999999999998,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.13799999999999998,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.16299999999999998,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.19099999999999998,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.22299999999999998,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.25799999999999995,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.29799999999999993,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.3409999999999999,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.3869999999999999,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.4349999999999999,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.4839999999999999,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.5389999999999998,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.5939999999999998,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.6429999999999998,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.6899999999999997,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.7349999999999998,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.7769999999999998,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.8159999999999998,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.8509999999999999,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.8809999999999999,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.9069999999999999,
+      "value": 44.5
+     },
+     {
+      "percentile": 0.9289999999999999,
+      "value": 45.5
+     },
+     {
+      "percentile": 0.948,
+      "value": 46.5
+     },
+     {
+      "percentile": 0.961,
+      "value": 47.5
+     },
+     {
+      "percentile": 0.971,
+      "value": 48.5
+     },
+     {
+      "percentile": 0.979,
+      "value": 49.5
+     },
+     {
+      "percentile": 0.985,
+      "value": 50.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 14.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47328,
+   "reasoning": "**(a) Time left:** The target day is 10 days away (Dec 24, 2026). The official value arrives in the CLINYC report at about 1:30 AM EST on Dec 25, and corrections are accepted through Dec 26.\n\n**(b) If nothing changed:** The 1991\u20132020 normal minimum for the date is 32\u00b0F. Adjusting for the persistent mild El Ni\u00f1o pattern so far this month points to a minimum in the mid-30s.\n\n**(c) If the current trend continued:** December has been running 10\u201315\u00b0F above normal. If that continued, the minimum would be roughly 38\u201345\u00b0F. A full anomaly of that size is unlikely to last 10 days, especially with a cold push forecast for Dec 14\u201315.\n\n**(d) Expert expectations:**\n- The CPC 6\u201310 day, 8\u201314 day and Week 3\u20134 outlooks favor above-normal temperatures.\n- Extended public forecasts show temperatures from the mid-30s to the upper 40s around Dec 22\u201326.\n- Skill at 10 days out is limited. The typical spread of the daily minimum around this date is roughly 8\u20139\u00b0F.\n\n**(e) Low scenario:** A transient Arctic intrusion behind a strong front arrives despite El Ni\u00f1o, followed by a clear, calm night. The minimum lands in the teens or low 20s, as happened in 2022 (7\u00b0F).\n\n**(f) High scenario:** Strong southerly flow ahead of a cutoff low keeps the night cloudy, rainy and windy. The minimum stays near or above 50\u00b0F, similar to the 2015 pattern.\n\n**(g) Traded price:** Not applicable; this is a weather observation, not a traded quantity.\n\nMy forecast centers on about 35\u201336\u00b0F with a slightly heavier cold tail, since cold outbreaks drive the minimum down further than mild nights push it up.\n\nOutcome below 15: 2%\nOutcome 15: 0.5%\nOutcome 16: 0.5%\nOutcome 17: 0.6%\nOutcome 18: 0.7%\nOutcome 19: 0.8%\nOutcome 20: 1%\nOutcome 21: 1.1%\nOutcome 22: 1.3%\nOutcome 23: 1.5%\nOutcome 24: 1.8%\nOutcome 25: 2%\nOutcome 26: 2.5%\nOutcome 27: 2.8%\nOutcome 28: 3.2%\nOutcome 29: 3.5%\nOutcome 30: 4%\nOutcome 31: 4.3%\nOutcome 32: 4.6%\nOutcome 33: 4.8%\nOutcome 34: 4.9%\nOutcome 35: 5.5%\nOutcome 36: 5.5%\nOutcome 37: 4.9%\nOutcome 38: 4.7%\nOutcome 39: 4.5%\nOutcome 40: 4.2%\nOutcome 41: 3.9%\nOutcome 42: 3.5%\nOutcome 43: 3%\nOutcome 44: 2.6%\nOutcome 45: 2.2%\nOutcome 46: 1.9%\nOutcome 47: 1.3%\nOutcome 48: 1%\nOutcome 49: 0.8%\nOutcome 50: 0.6%\nOutcome above 50: 1.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.022736,
+    0.027954,
+    0.03416,
+    0.041353,
+    0.049535,
+    0.058705,
+    0.068863,
+    0.080996,
+    0.095106,
+    0.111192,
+    0.130242,
+    0.152256,
+    0.178221,
+    0.208139,
+    0.242009,
+    0.279831,
+    0.324568,
+    0.37227,
+    0.422936,
+    0.475578,
+    0.529208,
+    0.582837,
+    0.635479,
+    0.686145,
+    0.730883,
+    0.772656,
+    0.810478,
+    0.844348,
+    0.874266,
+    0.900232,
+    0.922245,
+    0.940307,
+    0.955405,
+    0.967539,
+    0.976708,
+    0.983902,
+    0.98912
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 37,
+    "declared_percentiles": [
+     {
+      "percentile": 0.022,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.026999999999999996,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.032999999999999995,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.039999999999999994,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.047999999999999994,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.056999999999999995,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.06699999999999999,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.07899999999999999,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.09299999999999999,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.10899999999999999,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.12799999999999997,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.14999999999999997,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.17599999999999996,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.20599999999999996,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.23999999999999996,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.27799999999999997,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.32299999999999995,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.37099999999999994,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.42199999999999993,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.4749999999999999,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.5289999999999999,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.583,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.6359999999999999,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.6869999999999998,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.7319999999999999,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.7739999999999999,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.8119999999999999,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.846,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.876,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.902,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.924,
+      "value": 44.5
+     },
+     {
+      "percentile": 0.9420000000000001,
+      "value": 45.5
+     },
+     {
+      "percentile": 0.9570000000000001,
+      "value": 46.5
+     },
+     {
+      "percentile": 0.9690000000000001,
+      "value": 47.5
+     },
+     {
+      "percentile": 0.9780000000000001,
+      "value": 48.5
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 49.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 50.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 14.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47328,
+   "reasoning": "**Central Park minimum temperature, December 24, 2026: forecast as of December 14, 2026**\n\n**(a) Time left:** About 10 days until December 24. The full-day CLINYC report that settles the question comes out around 1:30 AM EST on December 25.\n\n**(b) If nothing changed:** The pattern stays mild under El Ni\u00f1o. Daily minimums have been running about 5\u201310\u00b0F above normal, which puts the December 24 minimum in the upper 30s.\n\n**(c) If the current trend continued:** A mild Pacific flow persists through Christmas, as the CPC outlooks suggest. Public extended guidance points to a minimum in the mid-30s to low 40s.\n\n**(d) Experts and markets:**\n- The CPC 8\u201314 day and week 3\u20134 outlooks favor above-normal temperatures.\n- Extended forecasts show highs in the mid-40s around Christmas.\n- The 1991\u20132020 normal minimum is 32\u00b0F.\n- I centre the forecast near 35\u00b0F. I keep a fairly wide spread (standard deviation about 8\u00b0F) because skill at 10 days is low.\n\n**(e) Low scenario:** A transient Arctic outbreak behind a strong coastal storm or front, similar to 2022's 15\u00b0F high and 7\u00b0F low, takes the minimum into the teens or single digits.\n\n**(f) High scenario:** A southerly flow ahead of a cutter storm brings warm, cloudy, rainy conditions, similar to 2015. The calendar-day minimum then stays near or above 50\u00b0F.\n\n**(g) Traded price:** Not applicable. This is a weather quantity, not a traded price.\n\nOutcome below 15: 2.2%\nOutcome 15: 0.5%\nOutcome 16: 0.6%\nOutcome 17: 0.7%\nOutcome 18: 0.8%\nOutcome 19: 0.9%\nOutcome 20: 1.0%\nOutcome 21: 1.2%\nOutcome 22: 1.4%\nOutcome 23: 1.6%\nOutcome 24: 1.9%\nOutcome 25: 2.2%\nOutcome 26: 2.6%\nOutcome 27: 3.0%\nOutcome 28: 3.4%\nOutcome 29: 3.8%\nOutcome 30: 4.5%\nOutcome 31: 4.8%\nOutcome 32: 5.1%\nOutcome 33: 5.3%\nOutcome 34: 5.4%\nOutcome 35: 5.4%\nOutcome 36: 5.3%\nOutcome 37: 5.1%\nOutcome 38: 4.5%\nOutcome 39: 4.2%\nOutcome 40: 3.8%\nOutcome 41: 3.4%\nOutcome 42: 3.0%\nOutcome 43: 2.6%\nOutcome 44: 2.2%\nOutcome 45: 1.8%\nOutcome 46: 1.5%\nOutcome 47: 1.2%\nOutcome 48: 0.9%\nOutcome 49: 0.7%\nOutcome 50: 0.5%\nOutcome above 50: 1.0%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.015947,
+    0.019214,
+    0.02298,
+    0.027742,
+    0.0335,
+    0.041251,
+    0.050995,
+    0.063231,
+    0.078456,
+    0.096172,
+    0.117375,
+    0.142067,
+    0.170744,
+    0.202909,
+    0.239059,
+    0.278199,
+    0.320329,
+    0.36495,
+    0.412062,
+    0.46017,
+    0.509275,
+    0.557881,
+    0.60599,
+    0.653101,
+    0.697722,
+    0.739852,
+    0.778494,
+    0.813648,
+    0.845314,
+    0.873493,
+    0.897686,
+    0.918392,
+    0.93561,
+    0.950336,
+    0.962073,
+    0.971319,
+    0.979071
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 37,
+    "declared_percentiles": [
+     {
+      "percentile": 0.015128593040847202,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.018154311649016642,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.02168431669188099,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.026222894604135148,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.03177004538577912,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.03933434190620272,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.04891578416540594,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.061018658598083704,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.07614725163893091,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.09379727685325265,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.11497730711043873,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.13968734241048916,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.16843166918809885,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.2007060010085729,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.2370146243066062,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.2763489662128089,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.3187090267271811,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.3635905194150278,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.41099344427634904,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.45940494200706006,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.508825012607161,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.5577407967725669,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.606152294503278,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.6535552193645993,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.698436712052446,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.7407967725668181,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.779626828038326,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.8149268784669694,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.8466969238527485,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.8749369641956632,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.8991427130610188,
+      "value": 44.5
+     },
+     {
+      "percentile": 0.9198184568835099,
+      "value": 45.5
+     },
+     {
+      "percentile": 0.9369641956631367,
+      "value": 46.5
+     },
+     {
+      "percentile": 0.951588502269289,
+      "value": 47.5
+     },
+     {
+      "percentile": 0.9631870902672719,
+      "value": 48.5
+     },
+     {
+      "percentile": 0.9722642460917802,
+      "value": 49.5
+     },
+     {
+      "percentile": 0.9798285426122038,
+      "value": 50.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 14.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47328,
+   "reasoning": "**(a) Time left:** The question resolves in about 10\u201311 days. The full-day CLINYC report for December 24 is issued around 1:30 AM EST on December 25, 2026.\n\n**(b) If nothing changed:** The baseline is climatology. The normal minimum for December 24 is 32\u00b0F. Adding the strong El Ni\u00f1o warm tilt puts it in the low-to-mid 30s.\n\n**(c) If the current trend continued:** December has been running 10\u201315\u00b0F above normal, and extended guidance points to mid-30s to upper-40s. That suggests a minimum in the mid-to-upper 30s or low 40s.\n\n**(d) Experts and forecasts:**\n- CPC's 6\u201310, 8\u201314 day and Week 3\u20134 outlooks favor above-normal temperatures.\n- Extended public forecasts are mild.\n- One report mentions a mid-December cold push and rising snow chances before Christmas, which tempers the warm signal.\n\nForecast skill 10 days out is limited, so I centre around 34\u201335\u00b0F with a standard deviation of about 8\u00b0F.\n\n**(e) Low scenario:** The pattern flips briefly to a high-latitude block. An Arctic front passes around December 23, followed by a clear, calm night. The minimum falls into the teens, as in 2022 when it was 7\u00b0F.\n\n**(f) High scenario:** Strong southerly flow ahead of a Great Lakes cutter brings a cloudy, rainy, windy night. The minimum stays near or above 50\u00b0F, as in 2015.\n\n**(g) Traded price:** Not applicable; this is a weather observation, not a traded price.\n\nOutcome below 15: 1.5%\nOutcome 15: 0.3%\nOutcome 16: 0.35%\nOutcome 17: 0.45%\nOutcome 18: 0.55%\nOutcome 19: 0.75%\nOutcome 20: 0.95%\nOutcome 21: 1.2%\nOutcome 22: 1.5%\nOutcome 23: 1.75%\nOutcome 24: 2.1%\nOutcome 25: 2.45%\nOutcome 26: 2.85%\nOutcome 27: 3.2%\nOutcome 28: 3.6%\nOutcome 29: 3.9%\nOutcome 30: 4.2%\nOutcome 31: 4.45%\nOutcome 32: 4.7%\nOutcome 33: 4.8%\nOutcome 34: 4.9%\nOutcome 35: 4.85%\nOutcome 36: 4.8%\nOutcome 37: 4.7%\nOutcome 38: 4.45%\nOutcome 39: 4.2%\nOutcome 40: 3.85%\nOutcome 41: 3.5%\nOutcome 42: 3.15%\nOutcome 43: 2.8%\nOutcome 44: 2.4%\nOutcome 45: 2.05%\nOutcome 46: 1.7%\nOutcome 47: 1.45%\nOutcome 48: 1.15%\nOutcome 49: 0.9%\nOutcome 50: 0.75%\nOutcome above 50: 2.0%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.015955,
+    0.019197,
+    0.022466,
+    0.026731,
+    0.031994,
+    0.039251,
+    0.048502,
+    0.059746,
+    0.072985,
+    0.089215,
+    0.108436,
+    0.131645,
+    0.157844,
+    0.188032,
+    0.221211,
+    0.258378,
+    0.298535,
+    0.341684,
+    0.387824,
+    0.434961,
+    0.484092,
+    0.533222,
+    0.582353,
+    0.62949,
+    0.67563,
+    0.718778,
+    0.758936,
+    0.796103,
+    0.829282,
+    0.85947,
+    0.885669,
+    0.908878,
+    0.928099,
+    0.944329,
+    0.957567,
+    0.968812,
+    0.978063
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 37,
+    "declared_percentiles": [
+     {
+      "percentile": 0.015136639676113358,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.018136639676113356,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.02116396761133603,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.025200404858299594,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.03024595141700405,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.03730971659919028,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.046391700404858294,
+      "value": 20.5
+     },
+     {
+      "percentile": 0.05749190283400809,
+      "value": 21.5
+     },
+     {
+      "percentile": 0.07061032388663967,
+      "value": 22.5
+     },
+     {
+      "percentile": 0.08675607287449391,
+      "value": 23.5
+     },
+     {
+      "percentile": 0.10592914979757083,
+      "value": 24.5
+     },
+     {
+      "percentile": 0.1291386639676113,
+      "value": 25.5
+     },
+     {
+      "percentile": 0.15537550607287445,
+      "value": 26.5
+     },
+     {
+      "percentile": 0.18564878542510116,
+      "value": 27.5
+     },
+     {
+      "percentile": 0.21894939271255054,
+      "value": 28.5
+     },
+     {
+      "percentile": 0.2562864372469635,
+      "value": 29.5
+     },
+     {
+      "percentile": 0.29665080971659913,
+      "value": 30.5
+     },
+     {
+      "percentile": 0.3400425101214574,
+      "value": 31.5
+     },
+     {
+      "percentile": 0.3864615384615384,
+      "value": 32.5
+     },
+     {
+      "percentile": 0.43388967611336027,
+      "value": 33.5
+     },
+     {
+      "percentile": 0.4833360323886639,
+      "value": 34.5
+     },
+     {
+      "percentile": 0.5327823886639675,
+      "value": 35.5
+     },
+     {
+      "percentile": 0.5822287449392711,
+      "value": 36.5
+     },
+     {
+      "percentile": 0.629656882591093,
+      "value": 37.5
+     },
+     {
+      "percentile": 0.6760759109311739,
+      "value": 38.5
+     },
+     {
+      "percentile": 0.7194676113360322,
+      "value": 39.5
+     },
+     {
+      "percentile": 0.7598319838056679,
+      "value": 40.5
+     },
+     {
+      "percentile": 0.7971690283400809,
+      "value": 41.5
+     },
+     {
+      "percentile": 0.8304696356275303,
+      "value": 42.5
+     },
+     {
+      "percentile": 0.860742914979757,
+      "value": 43.5
+     },
+     {
+      "percentile": 0.8869797570850201,
+      "value": 44.5
+     },
+     {
+      "percentile": 0.9101892712550606,
+      "value": 45.5
+     },
+     {
+      "percentile": 0.9293623481781375,
+      "value": 46.5
+     },
+     {
+      "percentile": 0.9455080971659917,
+      "value": 47.5
+     },
+     {
+      "percentile": 0.9586265182186233,
+      "value": 48.5
+     },
+     {
+      "percentile": 0.9697267206477731,
+      "value": 49.5
+     },
+     {
+      "percentile": 0.9788087044534411,
+      "value": 50.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 14.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 50.5,
+    "zero_point": null
+   },
+   "question_id": 47328,
+   "reasoning": "**Forecast: Central Park minimum temperature on December 24, 2026**\n\nMy central estimate is about 35\u00b0F, roughly 3\u00b0F above the normal low. The distribution is wide, with a standard deviation of about 8\u00b0F, and both tails are fattened slightly.\n\n**(a) Time left:** The date is 10 days away. The resolving CLINYC report comes out around 1:30 AM EST on December 25, about 11 days from now.\n\n**(b) If nothing changed:** The month has been running 10\u201315\u00b0F above normal; the December 11 minimum was 42\u00b0F. A persisting pattern would give a December 24 minimum in the upper 30s to low 40s.\n\n**(c) If the current trend continued:** A strong El Ni\u00f1o with mild Pacific flow, plus CPC outlooks for above-normal temperatures, points to a minimum in the mid-to-upper 30s. The December 14\u201315 cold push suggests the pattern is not uniformly warm.\n\n**(d) Expert expectations:**\n- The CPC 6\u201310, 8\u201314 and week 3\u20134 outlooks favor above-normal temperatures.\n- Extended public guidance shows lows in the mid-30s to 40s around Christmas.\n- Climatology is a normal low of 32\u00b0F.\n\n**(e) Low scenario:** A ridge in western North America sends an Arctic air mass east behind a cold front around December 22\u201323. A clear, calm night follows, giving a minimum in the teens. This happened in 2022 despite a broader mild regime; that day's low was 7\u00b0F.\n\n**(f) High scenario:** A strong southerly flow ahead of a cutter storm, like December 2015, keeps the calendar-day minimum near or above 50\u00b0F. Clouds and rain hold the overnight low up.\n\n**(g)** This is not a traded quantity, so this item does not apply.\n\nOutcome below 15: 1.5%\nOutcome 15: 0.2%\nOutcome 16: 0.3%\nOutcome 17: 0.4%\nOutcome 18: 0.5%\nOutcome 19: 0.7%\nOutcome 20: 0.9%\nOutcome 21: 1.1%\nOutcome 22: 1.3%\nOutcome 23: 1.6%\nOutcome 24: 1.9%\nOutcome 25: 2.3%\nOutcome 26: 2.6%\nOutcome 27: 3.0%\nOutcome 28: 3.3%\nOutcome 29: 3.7%\nOutcome 30: 4.0%\nOutcome 31: 4.3%\nOutcome 32: 4.6%\nOutcome 33: 4.7%\nOutcome 34: 4.9%\nOutcome 35: 4.9%\nOutcome 36: 4.9%\nOutcome 37: 4.7%\nOutcome 38: 4.6%\nOutcome 39: 4.3%\nOutcome 40: 4.0%\nOutcome 41: 3.7%\nOutcome 42: 3.3%\nOutcome 43: 3.0%\nOutcome 44: 2.6%\nOutcome 45: 2.3%\nOutcome 46: 1.9%\nOutcome 47: 1.6%\nOutcome 48: 1.3%\nOutcome 49: 1.1%\nOutcome 50: 0.9%\nOutcome above 50: 2.1%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Central Park minimum temperature, December 24, 2026**\n\n**Current state (as of Dec 14, 2026)**\n- No Dec 24 forecast is reliable yet. Our date is 10 days out, and the forecast skill at that range is limited.\n- The most credible recent item is a Dec 11 report saying a storm was expected to push New York temperatures down on Monday and Tuesday (Dec 14\u201315), with snow chances before Christmas rising. It also notes that NYC has been much warmer than usual this winter. New York temperatures are forecast to plummet as a storm moves through next Monday and Tuesday. New York City has been much warmer than usual this winter. This is a pre-Christmas signal, not a Dec 24 forecast.\n- Several other pages gave day-by-day numbers for late December, but I would not rely on them. One is a generic site whose metadata says it was about 191 days old, so it cannot be a current forecast. Another is a templated monthly page. A third is a Patch piece about an El Ni\u00f1o winter outlook, dated roughly 10 days ago, with no clear Dec 24 value.\n\n**Climatology and records (Central Park, 1991\u20132020 normals)**\n- The normal low for Dec 24 is 32\u00b0F, and the normal high is 42\u00b0F. 24-Dec | 42 | 32 | 37. The NWS almanac lists the same normal low for Dec 25.\n- The NWS almanac's Dec 24 record low minimum is 6\u00b0F, set in 1983. This is the coldest Dec 24 minimum on record there. The almanac row lists \"6 1983\" under the low column for Dec 24. The lowest minimum for Dec 25 is \u22121\u00b0F (1980), per the NWS below-zero list.\n- A secondary site lists a 7\u00b0F minimum on Dec 24, 2022. I could not verify this against an NWS source, but it would be consistent with the 1983 record being lower.\n- The NWS tweet on Christmas Eve 2022 reports that Central Park's high that day was 15\u00b0F, the second-coldest Dec 24 maximum since 1869. This is a daytime maximum, not a minimum, so it is context only.\n- Typical December variability: the NWS climate summary for December 2024 shows an average minimum of 32.9\u00b0F and 18 days with a minimum at or below 32\u00b0F, compared with a normal of 13.8 days. I did not find a per-day standard deviation for the Dec 24 minimum, so I can't give a precise spread.\n\n**Scheduled events before the question closes**\n- Dec 14\u201315: the storm and cold push mentioned above. This is outside the Dec 24 window but may shape the pattern.\n- Dec 20\u201323 is when a Dec 24 forecast would become reasonably informative. I did not find a specific NWS or CPC outlook for the holiday week.\n- Dec 25, about 1:30 AM EST: the full-day CLINYC report for Dec 24 is issued, and it is the resolution source. The preliminary Dec 24 afternoon report does not count.\n- Corrections to the Dec 24 report are accepted through Dec 26.\n\n**Base rate for a Dec 24 minimum**\n- The historical record I found gives normal values and extremes, not the full distribution of Dec 24 minima. Based on the normal low of 32\u00b0F and the 6\u00b0F record, a typical year's value would sit near the low 30s, with cold outliers in the teens or single digits rare.\n- I did not find a direct count of how often Dec 24 minima fall below a given threshold.\n\n**Resolution if nothing changes**\n- The value resolves to the observed Central Park minimum for Dec 24, 2026, as published in the CLINYC report issued around 1:30 AM EST on Dec 25. In the absence of any change, that is simply the observed minimum for the day, as a whole degree Fahrenheit.\n- If the report is missing from the archive, credible sources will be used.\n\n**What I could not find**\n- A current, dated NWS or CPC forecast for Dec 24, 2026.\n- A verified record of the Dec 24, 2022 minimum.\n- Historical frequency data for Dec 24 minima by threshold.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**1. Base rate (Central Park, Dec 24 minimum)**\n- The Dec 24 record low minimum is 6\u00b0F, set in 1983. The NWS almanac lists it as 6 1983, and the NWS lowest-minimum table also shows 6 for Dec 24 (DAY 24 ... DEC 6).\n- The 2022 Christmas Eve low was 7\u00b0F, per a secondary blog: the day's high/low was just 15\u00b0/7\u00b0, described as the coldest low since 1983. A Yahoo article also cites 7 degrees that day, but does not say it was the minimum. Treat it as partly corroborated.\n- My count: at or below 7\u00b0F on Dec 24 occurred in 2 of about 157 record years (1869\u20132025), in 1983 and 2022. This is my inference from these sources, not a published count.\n- Normal low is 32\u00b0F. I found no per-day standard deviation, so I can't say how far the value typically moves over the remaining time.\n\n**2. Primary source**\n- The CLINYC for Dec 24, 2026 does not exist yet. I found no first-hand recent CLI value.\n- The latest dated item is a Dec 11 report: temperatures are forecast to plummet as a storm moves through next Monday and Tuesday. That is Dec 14\u201315, nine days before the target.\n- Sources disagree on the snow window: one gives December 15 to 18, another Saturday, December 19, and Sunday, December 20.\n\n**3. Strongest evidence against a cold Dec 24**\n- The CPC Week 3\u20134 outlook, issued Nov 27 and covering Dec 12\u201325, favors above-normal temperatures across New York.\n- New York City has been much warmer than usual so far this season, which the source links to El Ni\u00f1o.\n- The Old Farmer's Almanac lists Dec 24-29 | Rainy, heavy at times; mild. This is a low-skill long-range product, so weight it lightly.\n- The cold signal is a storm nine days before the target, and forecast skill at that range is limited.\n\n**Already decided?** No. The date has not occurred, and nothing I found fixes the value.\n\n**Could not find**\n- Any NWS or CPC forecast specific to Dec 24, 2026.\n- An NWS-verified Dec 24, 2022 minimum.\n- A per-day spread or a full distribution of Dec 24 minima by threshold.\n- Any CLINYC value from the current season to anchor the recent observed trend.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T05:23:08.985761+00:00",
+ "scheduled_resolution_time": "2026-12-25T06:30:00+00:00",
+ "status": "forecast",
+ "title": "What will the minimum temperature at Central Park be on December 24, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/47077"
+}
