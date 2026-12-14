@@ -1,0 +1,249 @@
+{
+ "accessed_at": "2026-12-14T03:51:56.024683+00:00",
+ "close_time": "2026-12-14T06:37:23+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.348123,
+ "cost_by_stage": {
+  "boost": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.073484,
+   "in": 8246,
+   "out": 2025,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001026,
+   "in": 3819,
+   "out": 1289,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011752,
+   "in": 3096,
+   "out": 556,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.027472,
+   "in": 8246,
+   "out": 1098,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 20,
+   "cost": 0.004239,
+   "in": 33176,
+   "out": 1843,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024947,
+   "in": 33914,
+   "out": 3112,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024232,
+   "in": 26059,
+   "out": 3252,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.18004,
+   "in": 20615,
+   "out": 4879,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000931,
+   "in": 2623,
+   "out": 1338,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-14T06:37:23+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-14T03:53:14.742429+00:00",
+ "num_forecasters": 265,
+ "open_time": "2026-12-14T03:37:23+00:00",
+ "post_id": 47071,
+ "prediction": 0.6128801826253694,
+ "quality": {
+  "boost": [
+   "boost_2",
+   "boost_1"
+  ],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47322,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.58,
+   "question_id": 47322,
+   "reasoning": "(a) The outcome is known on 24 December 2026, 10 days from today (14 December). That is 9 trading sessions after the 11 December close.\n\n(b) Status quo: the last confirmed close is 7,066.17, which is 0.9% above 7,000. If the index stayed there, the question resolves Yes.\n\n(c) No scenario: the AI-financing worries and the hawkish Fed (a hike plus higher projected rates) and 4.9% 10-year yields keep driving selling. The index breaks through the 7,000 put wall in the week of options expiration on 18 December. Thin holiday trading makes the move worse, and the index closes on 24 December below 7,000.\n\n(d) Yes scenario: the market stabilizes after the 10 December selloff. Year-end flows, December seasonality and a rebound in AI stocks lift the index back toward 7,200 or higher by Christmas Eve.\n\nEstimate: the threshold is 0.94% below the current level, with nine-session volatility of about 4\u20134.5% (VIX near 26 implies roughly 1.6% per day, or about 4.8% over nine sessions; realized volatility may be a bit lower). Adding a small positive drift from seasonality, the z-score is about (\u22120.94 + 0.3)/4.4 \u2248 \u22120.15. That gives P(above) \u2248 0.56. The Dec 12\u201313 closes are unknown. Dec 12 was a Saturday and Dec 13 a Sunday, so there were no closes on those days, and 11 December is the latest close. With the status quo favouring Yes, I settle around 0.57\u20130.58.\n\nProbability: 58%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.63,
+   "question_id": 47322,
+   "reasoning": "Note: Dec 12 and 13, 2026 are Saturday and Sunday, so no closes exist. The 11 Dec close of 7,066.17 is the latest.\n\n(a) Time left: 10 days until 24 Dec 2026, with 9 trading sessions.\n\n(b) Status quo: the index stays near 7,066, which is above 7,000, so Yes.\n\n(c) No scenario: the AI-financing worries and the hawkish Fed (the 10-year near 4.9% and a rate projection raised to 4.6%) trigger another leg down. A drop of more than 0.94% from the 11 Dec close, which is within a typical one-day move at VIX 26, takes the index below 7,000 by Christmas Eve.\n\n(d) Yes scenario: the market stabilizes after the sharp 10 Dec drop and the seasonal December strength and year-end flows lift it. It may rebound toward 7,100-7,300.\n\nEstimate: the distance is +0.94%. Daily vol is about 1.5% (VIX 26 may overstate realized vol, and implied vol typically exceeds realized), so 9-day sigma is roughly 4.2%. Add a small positive drift of about 0.3% from seasonality. The z-score is (0.94 + 0.3)/4.2 \u2248 0.30, giving a probability of about 0.62. Mean reversion after a volatility spike, plus the usual late-December upward bias and lower realized volatility, pushes it up slightly. Realized vol may be lower, at about 1.2% daily or 3.6% over nine days, which gives z \u2248 0.34 and a probability of about 0.63-0.64.\n\nProbability: 63%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.61,
+   "question_id": 47322,
+   "reasoning": "(a) Time left: 10 days from 14 December to 24 December, which is 9 trading sessions. The outcome is known at the 1:00 p.m. ET close on 24 December.\n\n(b) Status quo: the S&P 500 stays near its 11 December close of 7,066.17. That is above 7,000, so the question resolves Yes.\n\n(c) No scenario: the AI-financing worries and the hawkish Fed (a rate hike plus a higher projected path) push the index lower. With the 10-year yield near 4.9%, the market breaks the 7,000 put-wall support, and a further drop of 1% or more by 24 December leaves the index below 7,000.\n\n(d) Yes scenario: the Santa rally and year-end flows lift the index, helped by the usual strength in the second half of December and by short-covering from CTAs, which are net short. The index holds above 7,000 or recovers toward 7,200.\n\nEstimate: the index is 0.94% above the threshold. The VIX is about 26, which implies a daily move of about 1.6%. Over nine sessions the standard deviation is about 4.5%. Realized volatility is usually below implied, so I'll use roughly 4%. The required drop is about 0.94%, which is roughly 0.23 to 0.25 standard deviations. Adding a small positive drift of about 0.3% for the seasonal effect, the probability of staying above is about 1 \u2212 \u03a6(\u22120.3), or about 0.60 to 0.62. The Dec 12-13 closes are unknown, but 12-13 Dec 2026 is a weekend, so no trading happened and the 11 December close is the latest. That removes the unconfirmed-close concern.\n\nProbability: 61%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.62,
+   "question_id": 47322,
+   "reasoning": "**(a) Time left:** Nine trading sessions. The outcome is known at the 1:00 p.m. ET close on Thursday 24 December 2026, about 10 calendar days from now. December 12\u201313 fell on a weekend, so 7,066.17 on Friday 11 December is the latest close; no data is missing.\n\n**(b) Status quo:** The index is at 7,066.17, about 0.94% above 7,000. If nothing changed, the question resolves **Yes**.\n\n**(c) No scenario:** Worries about AI-capex financing deepen and the hawkish Fed repricing continues, with the 10-year yield pushing past 5%. The 10 December low of about 7,046 gives way, and breaking 7,000 triggers technical and CTA selling. Quarterly expiration on 18 December adds pressure, and the index drifts into Christmas Eve around 6,900. A single day like 10 December (\u20132.9%) would be enough to do this.\n\n**(d) Yes scenario:** Selling pressure eases once the data and FOMC calendar is clear. Year-end flows, short-covering and the usual strength in the second half of December lift the index back toward 7,150\u20137,250. The thin half-day session on 24 December then closes comfortably above 7,000.\n\n**Rationale:**\n- The threshold sits only about 0.9% below spot.\n- The VIX at 26 implies roughly 1.6% daily moves, or about 4.8% over nine sessions. Implied volatility usually overstates realized volatility, so about 4% is a more realistic spread.\n- Late December has a modest positive tendency: the second half of the month has been up in roughly 80% of years. This supports a small upward drift of about 0.3\u20130.5%.\n- Combining these, the cushion plus drift is about 1.3%, which is roughly 0.3 standard deviations. That puts the probability of a close above 7,000 at around 60\u201364%.\n- Risks are tilted to the downside: momentum is weak, CTAs are short, the Fed is tightening and AI financing fears persist. These partly offset the seasonal tailwind.\n\nProbability: 62%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.62,
+   "question_id": 47322,
+   "reasoning": "**(a) Time left:** Ten calendar days, nine trading sessions. The answer will be known at the 1:00 p.m. ET early close on Thursday 24 December 2026.\n\n**(b) Status quo:** The last close was 7,066.17 on Friday 11 December. The 12th and 13th were a weekend, so no newer close exists. That level is about 0.94% above 7,000, so if nothing changes the question resolves **Yes**.\n\n**(c) No scenario:** The 10 December sell-off continues into the 18 December quarterly options and futures expiration. That sell-off followed the Fed hike, the hawkish projections and worries about financing AI data centres. CTA (trend-following fund) selling adds to the pressure, the 7,000 support level breaks, and the index drifts into a thin holiday session below that level. A 1% decline over nine sessions with the VIX in the mid-20s is very ordinary.\n\n**(d) Yes scenario:** The market calms after the Fed and CPI shock and the VIX eases. December seasonality and year-end flows lift the index, as does dip-buying after a 9.6% drawdown from the record. It closes on Christmas Eve somewhere in the 7,050\u20137,300 range.\n\n**Rationale:**\n- **Volatility.** A VIX of about 26 implies a daily move of roughly 1.6%, or about 4.9% over nine sessions. Realized volatility usually runs below implied, so I use about 4.0\u20134.5%.\n- **Drift.** The second half of December has risen in nearly 8 of 10 years since 1950, and there is some rebound tendency after sharp drops. Together these justify a modest positive drift of about +0.3% to +0.5%.\n- **Calculation.** The cushion is about 0.94%. Adding the drift and dividing by the volatility gives a z-score of roughly 0.3. That puts the probability of finishing above 7,000 at about 60\u201364%.\n- **Status quo weight.** The status quo favours Yes, but the cushion is small relative to the noise. So I hold the probability only moderately above a coin flip.\n\nProbability: 62%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.62,
+   "question_id": 47322,
+   "reasoning": "**(a) Time left:** About 10 days. The outcome is known at the 1:00 p.m. ET early close on Thursday 24 December 2026, nine trading sessions after the last close.\n\n**(b) Status quo:** The last close was 7,066.17 on Friday 11 December. 12\u201313 December were a weekend, so no closes were missing. That level is about 0.9% above 7,000. If nothing changed, the answer would be Yes.\n\n**(c) No scenario:** Worries about AI capex financing and a hawkish Fed (10-year near 4.9%, policy-rate projections raised) keep the selling going. Quad-witching on 18 December, with 7,000 a heavy options strike and CTAs net short, helps push the index through 7,000. Thin holiday liquidity amplifies the moves, and the index closes on Christmas Eve somewhere around 6,850\u20136,980.\n\n**(d) Yes scenario:** With no FOMC, CPI or jobs data in the window, volatility eases from elevated levels. Year-end flows, the usual strength in the second half of December and short covering lift the index back toward 7,150\u20137,300. Even a flat or mildly negative drift leaves it above 7,000.\n\n**Rationale:**\n- **Cushion versus volatility.** The cushion is small relative to the volatility. A VIX of 26 implies roughly a 4.5\u20135% one-sigma move over nine sessions. Realized volatility usually comes in below implied, especially in quieter, data-free holiday weeks, so I use about 3.5\u20134.5%.\n- **Drift.** I assume a modest positive drift of about 0.3\u20130.5%. The S&P 500 has risen in the second half of December in nearly 8 of 10 years since 1950.\n- **Calculation.** The index needs to avoid a drop of about 1.3% relative to its expected path. That works out to roughly 0.3 standard deviations, or about 61\u201364% for Yes.\n- **Adjustments.** Momentum after a sharp break is a risk, and so is the pinning or breaking dynamic around the 7,000 strike at expiration. On the other side, the status quo favours Yes and the window has no scheduled data.\n\nProbability: 62%",
+   "research": "both",
+   "role": "boost"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.61,
+   "question_id": 47322,
+   "reasoning": "(a) **Time left:** The outcome will be known at the 1:00 p.m. ET early close on Thursday 24 December 2026. That is 10 days and nine trading sessions from now. Dec 12\u201313 were a weekend, so 7,066.17 on 11 Dec is the latest close.\n\n(b) **Status quo:** The index is at 7,066.17, about 0.94% above 7,000. If nothing changed, the question resolves Yes.\n\n(c) **No scenario:** The 10 Dec sell-off continues. Worries about how AI capex is financed and the hawkish Fed (it hiked and raised its 2027 projection, with the 10-year near 4.9%) keep pressure on equities. CTAs stay net short and add selling. Quad-witching on 18 Dec, with heavy options positioning at the 7,000 strike, pushes the index through that level. Thin holiday liquidity lets the decline run, and the index closes on 24 Dec somewhere around 6,850\u20136,950.\n\n(d) **Yes scenario:** After a 2.9% one-day drop, the index stabilises. The VIX eases as the 16 Dec VIX settlement and the 18 Dec expiration pass. Seasonal year-end inflows and the usual strength in the second half of December (up in roughly 8 of 10 years) lift it modestly. It drifts to around 7,100\u20137,250 and closes comfortably above 7,000 in a quiet half-day session.\n\n**Rationale:**\n- **Volatility:** A VIX of about 26 implies a daily move near 1.6%, or about 4.8% over nine sessions. Implied volatility usually overstates realised volatility, so something like 4\u20134.5% is more realistic.\n- **Drift:** Late-December seasonality adds a small upward drift, perhaps +0.3% to +0.5%.\n- **Probability:** With the threshold 0.94% below the current level, the z-score is about 0.25\u20130.35. That gives roughly a 60\u201363% chance of staying above 7,000.\n- **Against:** The macro backdrop (Fed hiking with inflation at 3.7%) and negative momentum argue against a strong drift.\n- **For:** The status quo favours Yes, and bounces after sharp sell-offs are common.\n\nProbability: 61%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.63,
+   "question_id": 47322,
+   "reasoning": "(a) **Time left:** About 10 days. The answer is known at the 1:00 p.m. ET close on Thursday 24 December 2026, nine trading sessions after the last known close. The \"missing\" 12\u201313 December closes are not a data gap: those dates are a Saturday and Sunday.\n\n(b) **Status quo:** The index is at 7,066.17, about 0.94% above 7,000. If nothing changes, the question resolves Yes.\n\n(c) **No scenario:** The 10 December sell-off extends. AI-capex financing worries, a 10-year yield near 5% and a hawkish Fed (hike, higher 2027 dots) keep pressure on equities. CTAs are still net short and add selling into the 18 December quad-witching. The index breaks the 7,000 support level and stays below it into a thin Christmas Eve session. A single day like 10 December (\u22122.9%) is enough on its own.\n\n(d) **Yes scenario:** Volatility subsides after the Fed and CPI shocks. Dip buying, short covering by CTAs and seasonal year-end flows lift the index modestly. Even a flat-to-choppy path that stays within about 1% of current levels resolves Yes.\n\n**Rationale:**\n- **Volatility:** With the VIX at 26, the implied nine-session standard deviation is about 4.8%. Implied volatility usually overstates realized volatility, so a realistic figure is about 3.5\u20134.5%.\n- **Drift:** The second half of December has historically had a positive drift of about +0.5\u20131%, rising in roughly 8 of 10 years since 1950.\n- **Estimate:** The required cushion is +0.94%. Adding a modest drift puts the threshold about 0.3\u20130.4 standard deviations below the expected level, which gives roughly 62\u201365% for Yes.\n- **Adjustment:** The environment is fragile: there is a rate-hiking cycle, the index is down about 10% from its high, and momentum is negative. This is partly offset by the tendency for volatility to fall into the holidays and by the status quo favouring Yes.\n\nProbability: 63%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.6,
+   "question_id": 47322,
+   "reasoning": "**(a) Time left:** About 10 days. The outcome will be known at the 1:00 p.m. ET early close on Thursday 24 December 2026, nine trading sessions after the last confirmed close. The 12th and 13th were a weekend, so there are no missing closes.\n\n**(b) Status quo:** Yes. The index closed at 7,066.17 on 11 December, about 0.94% above the 7,000 threshold.\n\n**(c) No scenario:** The 10 December sell-off continues. Worries about how AI data-centre spending is financed, a 10-year yield near 4.9%, a hawkish Fed (it raised rates and pushed up its 2027 projection), and CTAs that are still net short all push the index below the 7,000 support level. A break of that level brings more selling through the 18 December quarterly expiry. Thin holiday trading leaves the 24 December close somewhere around 6,850\u20136,950.\n\n**(d) Yes scenario:** Holiday seasonality and short-covering take hold after a 3.2% weekly drop and a roughly 10% pullback from the record. Volatility eases after the VIX settlement and the options expiry. The index drifts higher into Christmas, or at least stays in the 7,000\u20137,200 range, and closes above 7,000 in the quiet half-day session.\n\n**Rationale:**\n- **Volatility versus cushion:** A VIX of 23\u201326 implies a nine-session standard deviation of roughly 4.3\u20134.9%. Realized volatility usually comes in a bit below implied, so I use about 4\u20134.5%. Against that, a 0.94% cushion is only about 0.2 standard deviations, which on its own gives roughly 58% for Yes.\n- **Positive drift:** The second half of December has been up in nearly 8 of 10 years, and there is a modest mean-reversion tendency after sharp drops. Together these add perhaps 0.3\u20130.5% of expected drift, which lifts the probability to around 61\u201363%.\n- **Negative momentum:** Recent direction works against Yes. The index has had two weekly declines, the Fed is in a tightening cycle, CTAs are short, and breadth is weak. These temper the estimate, especially since the 7,000 level could bring technical selling if it breaks.\n- **Status quo weight:** The status quo favours Yes, but with this much volatility the cushion is small, so it adds only a little.\n\nProbability: 60%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "boost_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.61,
+   "question_id": 47322,
+   "reasoning": "**(a) Time left:** About 10 days. The outcome will be known at the 1:00 p.m. ET early close on Thursday 24 December 2026, nine trading sessions after the 11 December reference close. Note that 12\u201313 December was a weekend, so the \"missing\" closes your assistant flagged don't exist. The 7,066.17 close on Friday 11 December is the latest close.\n\n**(b) Status quo:** Yes. The index sits about 0.94% above 7,000. If it simply drifts sideways, it closes above the threshold.\n\n**(c) No scenario:** Hawkish-Fed and AI-capex-financing worries keep building, and CTAs are already net short. With the 10-year near 4.9%, another one or two sessions like 10 December's (\u22122.9%) push the index below 7,000. Thin holiday liquidity and the 18 December quarterly options expiry could add to the move. There is precedent: Christmas Eve 2018 fell 2.7% in a similarly hawkish Fed environment.\n\n**(d) Yes scenario:** With no FOMC, CPI or jobs data before 24 December, volatility fades. The sell-off partly reverses, helped by December seasonality: the second half of December has been up in nearly 8 of 10 years since 1950. Year-end rebalancing and the start of the Santa Claus window lift or hold the index in the 7,050\u20137,300 range.\n\n**Rationale:**\n- **Volatility:** The VIX of about 26 implies roughly 1.6% daily moves. Realized volatility usually comes in below implied, especially over the holidays, so I use about 1.4% a day. Over nine sessions that gives a standard deviation of about 4.2%.\n- **No drift:** The required cushion is 0.94%, a z-score of about 0.22, which gives roughly 59% for Yes.\n- **With drift:** Adding modest positive drift from late-December seasonality and the tendency to recover after sharp drops moves the z-score to about 0.3\u20130.35, or roughly 62\u201364%.\n- **Discount:** I shade this down for negative momentum, a Fed that is still hiking, fat left tails, and the 7,000 level possibly acting as an options pin or magnet.\n\nThe status quo favours Yes, but the cushion is small relative to current volatility.\n\nProbability: 61%",
+   "research": "both",
+   "role": "boost"
+  }
+ ],
+ "research": "**Rundown: S&P 500 close above 7,000 on 24 Dec 2026 (early close)**\n\n**Current state (as of 14 Dec 2026)**\n\n- **Latest confirmed close: 7,066.17 on Fri 11 Dec.** The S&P 500 closed at 7,066.17 on Friday, up 19.60 points or 0.28% from Thursday's close of 7,046.57. That is about 0.9% above 7,000. I could not find confirmed closes for 12 or 13 Dec, so the level on the question's creation date is unknown.\n- **Recent path:** For the week, the S&P 500 fell about 3.2%, its second consecutive weekly decline. Almost all of the damage came on Thursday, when the index dropped 211.50 points, or 2.91% (10 Dec). A Yahoo quote page also gives a 52-week range of 6,316.91 to 7,844.52. Low of 6,316.91 on March-30-2026 and High of 7,844.52 on October-06-2026.\n- **Conflicting data:** One source lists the index at 7,253.82 \"as of Dec 8, 2026,\" with a previous close of 7,222.54. S&P 500 was at 7,253.82 as of Dec 8, 2026 (delayed 15 minutes). This conflicts with the other sources, which show a 7,046.57 close on 10 Dec, so I treated it as unreliable.\n- **Volatility:** The VIX was about 21.5 to 23 in the Dec 7\u201310 period. One Yahoo VIX page shows 23.25 -2.98 (-11.36%), but its header is dated 11 Dec while its text says the drop occurred on 13 Dec. I could not resolve this discrepancy. The VIX peaked near 40 on 20 Nov, and closed at 18.38 on December 2, 2026 before rebounding.\n\n**Scheduled events before the close**\n\n- Fed decision: 9 Dec (already happened; I did not find its outcome).\n- Producer prices: Tue 15 Dec. December VIX settlement: Wed 16 Dec. ECB and BoE decisions: Thu 17 Dec. Quarterly options and futures expiration: Fri 18 Dec. These come from a single preview source, producer prices on Tuesday, December 15; the December VIX settlement on Wednesday, December 16, and the rest of that list.\n- Trading sessions between the 11 Dec reference close and 24 Dec: 9 sessions (14\u201318, 21\u201324 Dec). The 24 Dec session is the early close.\n- I found no information on the scheduled macro calendar for 21\u201324 Dec, or on any holiday-period specifics for 24 Dec.\n\n**Base rates and context**\n\n- The index has moved a lot this year. A Dec 4 analysis, citing its own volatility model, gave a 28-day 80% expected-move range for the S&P 500 from 6,427.44 to 8,164.10 for the close on December 31. This is a wide range, and it was computed from a Dec 4 close, before the 10 Dec sell-off.\n- Recent sell-offs were concentrated in AI and semiconductor stocks. Thursday's close near 7,046 is the first support level, and a break below 7,000 would be a significant psychological blow. One source also notes that the index needs to recover 7,258, Wednesday's close before the inflation report.\n- I did not find a historical base rate for the S&P 500's move over a nine-session window in late December, or for how often it closes on Christmas Eve above a given threshold.\n\n**Resolution if nothing changes**\n\n- If the index stayed near its last confirmed level (7,066.17), the close on 24 Dec would be above 7,000 and the question would resolve Yes. That requires a decline of roughly 0.9% from 11 Dec to fall below the threshold.\n- The question closes on the Yahoo Finance \"Close\" value for 24 Dec, which is the regular-session official close. If Yahoo does not show a value, credible sources would be used. The question is annulled only if no 24 Dec close is ever published.\n\n**Gaps to check before forecasting**\n\n- The closes for 12 and 13 Dec, and the Fed decision outcome.\n- The discrepancy in the Dec 13 VIX reading.\n- The 7,253.82 figure from the economyandmarkets page, which conflicts with the other sources.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**1. Base rates (no 24 Dec resolution yet, so this is history only)**\n- Christmas Eve is a half-day session. The S&P 500 rose on 16 of 22 Christmas Eves from 1950 to 1987 and on 10 of 21 from 1988 to 2025. Another source says the half-day Christmas Eve session itself has been close to flat since 1976, with the worst Christmas Eve 2018 (\u22122.7%) and the best 2024 (+1.1%).\n- The wider window is more favourable: the S&P 500 has risen in the second half of the month in nearly 8 of 10 years since 1950.\n- I found no count of how often a nine-session window moves more than 0.9%. Using the VIX of about 23 from the first rundown, a rough one-sigma move over nine sessions is about 4.3% (my arithmetic, not a sourced figure).\n\n**2. Primary source (Yahoo ^GSPC history)**\n- I could not load the Yahoo page. Seeking Alpha's table lists Dec. 11, 2026 ... 7,066.14, with 7,066.17 cited elsewhere. The 0.03-point gap matters only for precision, not the 7,000 threshold.\n- Its table also shows Dec 10 at 7,046.54 and Dec 9 at 7,258.08, with no closes after Dec 11.\n- The 7,253.82 figure is likely not a close. Seeking Alpha shows Dec. 07, 2026 ... 7,222.55 and Dec. 08, 2026 ... 7,256.97, so the \"previous close\" 7,222.54 matches Dec 7, and 7,253.82 looks like an intraday print. This is my inference.\n- Dec 12 and 13 closes remain unconfirmed. Dec 12 commentary still cites Friday's 7,066.17 as the latest close.\n\n**3. Strongest evidence against Yes**\n- The cushion is thin: 7,066 is about 0.9% above 7,000. The index fell 2.91% on Dec. 10, and the Dec 3 close was 7,405.92.\n- Volatility conflicts. One Dec 12 report says the VIX has climbed to 26.23, placing it in the 89th percentile of its five-year range, which is higher than the first rundown's 21.5\u201323.\n- Positioning and breadth are weak: five of eleven sectors still finished lower, and CTAs remain net short. The 7,000 level is also a call wall and put wall strike per one options-flow note, which is a single-source claim.\n\n**4. Has the question been decided?**\n- No. There is no 24 Dec close yet, and the question is not annulled unless no session closes.\n- Note that the Yahoo page's final value governs. Any Dec 12\u201313 closes would matter more than the historical base rates.\n\n**Could not find:** Dec 12\u201313 closes; the Fed (9 Dec) outcome; Yahoo's page directly; 21\u201324 Dec macro calendar; a historical count of nine-session moves exceeding 0.9%.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-14T03:52:29.478923+00:00",
+ "scheduled_resolution_time": "2026-12-24T23:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47071"
+}
