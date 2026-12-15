@@ -1,0 +1,353 @@
+{
+ "accessed_at": "2026-12-15T00:05:57.181042+00:00",
+ "close_time": "2026-12-15T00:50:45+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.340716,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001186,
+   "in": 4363,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01443,
+   "in": 4305,
+   "out": 582,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.033376,
+   "in": 10328,
+   "out": 1272,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.006474,
+   "in": 32604,
+   "out": 6424,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025857,
+   "in": 35120,
+   "out": 4689,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037673,
+   "in": 55137,
+   "out": 4318,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.2209,
+   "in": 25820,
+   "out": 5881,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00082,
+   "in": 2441,
+   "out": 1151,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T00:50:45+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T00:07:57.978014+00:00",
+ "num_forecasters": 601,
+ "open_time": "2026-12-14T21:50:45+00:00",
+ "post_id": 47097,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported",
+    "probability": 0.2628571428571429
+   },
+   {
+    "option_name": "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported",
+    "probability": 0.3985714285714286
+   },
+   {
+    "option_name": "No new human case of any avian influenza A virus is reported",
+    "probability": 0.3385714285714286
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47348,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported",
+      "probability": 0.21
+     },
+     {
+      "option_name": "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported",
+      "probability": 0.4
+     },
+     {
+      "option_name": "No new human case of any avian influenza A virus is reported",
+      "probability": 0.39
+     }
+    ]
+   },
+   "question_id": 47348,
+   "reasoning": "(a) About 10 days remain until the issue is expected on 25 December 2026. It could be delayed into early January 2027 if the Christmas week is skipped.\n\n(b) The status quo is no new H5 case in the week. In that case the outcome depends on whether H9N2 is reported, which makes it either option B or option C.\n\n(c) A Cambodian H5N1 case surfaces during the dry season, or a Chinese H5N6 case is notified. Alternatively, the issue is a combined multi-week holiday edition, which gives more reporting time for any case to appear.\n\n**Option A (new H5 case).** About eight H5 cases in 11 months implies a rate of roughly 0.7 per month. Cases cluster, so the case-reporting weeks are fewer than eight, perhaps six. That gives roughly 12\u201315% per week. Cambodia's dry season and winter raise this somewhat, to about 15\u201318%. If the issue is a combined 2\u20133 week edition, the chance rises to about 30%. Weighting a roughly 40% chance of a combined issue against a 60% chance of a single week gives about 20\u201322%.\n\n**Option B (H9N2 or another subtype, no H5).** H9N2 appears in roughly 35\u201345% of weekly issues. That is about 15\u201320 cases a year, though they are reported in batches. Combined issues raise the chance further. Conditional on no H5 case, I estimate about 45\u201350% for another subtype, which gives roughly 0.78 \u00d7 0.47 \u2248 37%. The same conditional on a combined issue is higher, so about 38\u201340% overall.\n\n**Option C (no new case of any subtype).** This is the remainder, at about 40%.\n\nOption_A: 0.21\nOption_B: 0.40\nOption_C: 0.39",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported",
+      "probability": 0.2
+     },
+     {
+      "option_name": "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported",
+      "probability": 0.37
+     },
+     {
+      "option_name": "No new human case of any avian influenza A virus is reported",
+      "probability": 0.42999999999999994
+     }
+    ]
+   },
+   "question_id": 47348,
+   "reasoning": "(a) About 10 days remain until the expected publication on 25 December 2026. If the holiday issue is combined or delayed, the wait could stretch to early January.\n\n(b) The status quo is no new H5 case, with a toss-up between a new H9N2 case and no new case at all. The latest issues (1072 and 1073) reported no H5 cases. Number 1073 did report one H9N2 case.\n\n(c) An unexpected outcome would be a Cambodian H5N1 case reported during the dry season, or a Chinese H5N6 case in winter. A combined holiday issue covering about three weeks would raise the chance of a case appearing. The H5 base rate is about one case per 6\u20138 weeks. Over a single week that is roughly 12\u201315%. Over a combined three-week window it is about 30%. Seasonality pushes it up slightly.\n\nThe WPRO issue could also be skipped or combined. The 2025 precedent was a combined issue covering 19 December to 8 January. The question says the next issue published after 1075 is used. That makes it plausible that 1076 is a multi-week issue, though the question's own date assumption suggests a single week. I put about a 40% chance on a multi-week window.\n\nH5 probability:\n- Single week (60%): about 14%.\n- Multi-week (40%): about 30%.\n- Blended: about 20%.\n\nH9N2 probability, given no H5 case:\n- Weekly rate is about 0.35 cases per week, which gives about a 30\u201335% chance of at least one case in a single week.\n- For a three-week window it is about 65%.\n- Blended: about 0.6 \u00d7 0.33 + 0.4 \u00d7 0.65 \u2248 0.46.\n\nProbability of option B: 0.8 \u00d7 0.46 \u2248 0.37. Probability of option C: 0.8 \u00d7 0.54 \u2248 0.43.\n\nOption_A: 0.2\nOption_B: 0.37\nOption_C: 0.43",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported",
+      "probability": 0.24
+     },
+     {
+      "option_name": "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported",
+      "probability": 0.38
+     },
+     {
+      "option_name": "No new human case of any avian influenza A virus is reported",
+      "probability": 0.38
+     }
+    ]
+   },
+   "question_id": 47348,
+   "reasoning": "(a) About 10 days until Number 1076 is expected on 25 December 2026. If the Christmas skip happens, the resolving issue could come in early January 2027, roughly 3 weeks away.\n\n(b) The status quo is a week with no new H5 case. Most weeks have none. In that case the question comes down to whether H9N2 or another subtype is reported. H9N2 appears in perhaps 30\u201340% of single-week issues.\n\n(c) An unexpected outcome would be a new Cambodian H5N1 case reported during the Nov\u2013April dry-season rise. A new Chinese H5N6 case or a Vietnamese case would also do it. A combined holiday issue covering about 3 weeks would raise that chance, since every case reported in the window counts.\n\n**Base rates**\n- H5 cases in the region have run at about one per 6\u20138 weeks. For a single week that gives roughly 12\u201315%. In the dry season it may be a little higher, perhaps 15\u201318%.\n- A combined issue covering about 3 weeks would give about 35%.\n- The 2025 precedent (issue 1028) suggests a skip of 25 December is plausible. I put that at about 40\u201350%.\n- Blending the two scenarios gives an H5 probability of about 0.55 \u00d7 0.15 + 0.45 \u00d7 0.35, which is about 0.24.\n\n**H9N2 and the remaining options**\n- For a single week, H9N2 or another non-H5 subtype appears with probability about 0.35. For a 3-week window it is about 0.65.\n- Given no H5, the probability of non-H5 only is about 0.55 \u00d7 0.35 + 0.45 \u00d7 0.6 \u2248 0.46, scaled by 0.76 (the no-H5 share), which gives about 0.37.\n- Option C is then roughly 1 \u2212 0.24 \u2212 0.37 = 0.39.\n\nOption_A: 0.24\nOption_B: 0.38\nOption_C: 0.38",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported",
+      "probability": 0.27
+     },
+     {
+      "option_name": "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported",
+      "probability": 0.38
+     },
+     {
+      "option_name": "No new human case of any avian influenza A virus is reported",
+      "probability": 0.35
+     }
+    ]
+   },
+   "question_id": 47348,
+   "reasoning": "**(a) Time until the outcome is known:** about 10 days if Number 1076 appears on 25 December 2026. If WPRO skips Christmas, as it did in 2025, the resolving issue would likely be a combined one published around 8 January 2027, which is about three weeks away.\n\n**(b) Status quo outcome:** No human A(H5) case has been reported in the region in the two most recent issues (1072 and 1073). Human H5 cases in 2026 have run at roughly one every 6\u20138 weeks. H9N2 cases from China appear in roughly a third to a half of weekly issues. For a single-week issue, \"no new human case of any subtype\" is the modal outcome. For a combined holiday issue covering about three weeks, \"H9N2 only\" becomes the modal outcome. The December 2025 combined issue, for example, had zero H5 cases and three H9N2 cases.\n\n**(c) Unexpected scenario:** Cambodia's dry-season H5N1 activity picks up in December, as it did in 2023\u20132025. One or more Cambodian cases, or a winter H5N6 case from China, are then posted in the holiday window. Active H5 circulation in poultry (e.g. the H5N9 outbreak in Japan) makes this plausible.\n\n**How the estimates are built**\n- **Issue format:** I put about a 70% chance on a combined holiday issue, given the 2025 precedent and WPRO's practice of skipping holiday weeks.\n- **Combined issue (about three weeks):**\n  - Chance of at least one H5 case is about 35%. This uses the base rate with a modest seasonal boost.\n  - Chance of no H5 case but at least one H9N2 case is about 42%.\n  - Chance of no case at all is about 23%.\n- **Single-week issue:**\n  - Chance of an H5 case is about 13%.\n  - Chance of H9N2 only is about 26%.\n  - Chance of no case is about 61%.\n- **Weighted together:** roughly 28% for an H5 case, 37% for another subtype only, and 35% for no case. I shade slightly toward the status quo and keep moderate probability on every option.\n\nOption_A: 0.27\nOption_B: 0.38\nOption_C: 0.35",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported",
+      "probability": 0.28
+     },
+     {
+      "option_name": "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported",
+      "probability": 0.41999999999999993
+     },
+     {
+      "option_name": "No new human case of any avian influenza A virus is reported",
+      "probability": 0.3
+     }
+    ]
+   },
+   "question_id": 47348,
+   "reasoning": "**(a) Time left:** About 10 days until the expected 25 December 2026 issue. If WPRO again skips Christmas week and publishes a combined holiday issue, as it did in 2025 (19 Dec\u20138 Jan), resolution would slip to roughly 8\u20139 January 2027. That issue would cover about three weeks.\n\n**(b) Status quo:** Recent weeks have usually reported no new human H5 case. A(H9N2) cases appear in roughly a third to half of weekly issues.\n- For a single-week issue, the most likely outcome is no new case of any subtype, with \"H9N2 only\" a close second.\n- For a combined three-week holiday issue, \"no H5 but at least one H9N2\" is the most likely outcome. The 2025 holiday issue reported exactly that: zero H5N1 and three H9N2.\n\n**(c) Unexpected scenario:** Cambodia's dry season (November\u2013April) has historically brought clusters of H5N1 cases, and active H5 circulation in regional poultry is confirmed (the H5N9 outbreak in Aichi). One or two Cambodian poultry-exposed H5N1 cases, or a winter Chinese H5N6 case, could be notified in late December. Either would land in the holiday issue and resolve to the first option. In the other direction, a quiet holiday period with delayed Chinese batch reporting could leave even a three-week issue with no cases at all.\n\n**Reasoning:**\n\n1. **Chance the issue is a combined one:** about 65%, based on the 2025 precedent and the June 2026 holiday skip.\n\n2. **Chance of a new H5 case:**\n   - The base rate is about one regional H5 case every 6\u20138 weeks, adjusted upward for the dry-season Cambodian peak.\n   - That gives about 15% for a one-week window and about 35% for a three-week window.\n   - Blended over the 65% combined-issue chance: 0.65 \u00d7 35% + 0.35 \u00d7 15% \u2248 28%.\n\n3. **Chance of a non-H5 case (mostly H9N2), given no H5 case:**\n   - About 35% for a one-week window and about 70% for a three-week window.\n   - Blended: 0.65 \u00d7 70% + 0.35 \u00d7 35% \u2248 58%.\n\n4. **Combining:**\n   - Option 1 (new H5 case): about 0.28.\n   - Option 2 (no H5, but another subtype): 0.72 \u00d7 0.58 \u2248 0.42.\n   - Option 3 (no case of any subtype): the remaining \u2248 0.30.\n\nOption_A: 0.28\nOption_B: 0.42\nOption_C: 0.30",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported",
+      "probability": 0.32
+     },
+     {
+      "option_name": "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported",
+      "probability": 0.42999999999999994
+     },
+     {
+      "option_name": "No new human case of any avian influenza A virus is reported",
+      "probability": 0.25
+     }
+    ]
+   },
+   "question_id": 47348,
+   "reasoning": "**(a) Time left:** About 10 days until 25 December 2026. If WPRO repeats last year's holiday pattern, the next issue after 1075 would be a combined issue in early January 2027, so roughly 3\u20134 weeks.\n\n**(b) Status quo:** The most recent issues reported no new human H5 cases. H9N2 cases appear in roughly half of single-week issues. For a single week, the status quo is \"no H5\", and it splits between \"H9N2 only\" and \"nothing at all\". A combined three-week holiday window tilts that split strongly toward \"at least one H9N2 case\".\n\n**(c) Unexpected scenario:** Cambodia's dry-season H5N1 activity picks up, or a winter H5N6 case appears in China. Reporting lags then push a case into the late-December or holiday window, so the issue reports an H5 case. The opposite surprise is a holiday window in which China reports no H9N2 at all, perhaps because the monthly batch from mainland China via Hong Kong's Centre for Health Protection is delayed. That would leave nothing to report.\n\n**Rationale**\n\n*Will the issue cover one week or three?*\n- WPRO skipped the 25 December 2025 issue and published a combined one covering 19 December to 8 January.\n- I put about a 70% chance on the same thing happening this year. The resolution rules then count every case in a roughly three-week window.\n\n*Chance of an H5 case:*\n- The regional base rate is about 8 H5 cases a year. It runs higher in winter, given Cambodia's dry season, past H5N6 clustering in winter, and active H5 circulation in Japanese poultry.\n- That gives about a 35\u201345% chance of an H5 case over three weeks, and about 15\u201320% for a single week.\n- Weighted by the chance of a combined issue, P(H5) is about 0.32.\n\n*Chance of another subtype, given no H5:*\n- H9N2 runs at about 15\u201320 cases a year and tends to be reported in batches.\n- The chance of at least one case is about 75% over three weeks (last year's combined issue had three) and about 40% for a single week.\n- That gives P(B) of about 0.41\u20130.43 and P(C) of about 0.25.\n\nOption_A: 0.32\nOption_B: 0.43\nOption_C: 0.25",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported",
+      "probability": 0.28
+     },
+     {
+      "option_name": "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported",
+      "probability": 0.3799999999999999
+     },
+     {
+      "option_name": "No new human case of any avian influenza A virus is reported",
+      "probability": 0.34
+     }
+    ]
+   },
+   "question_id": 47348,
+   "reasoning": "**(a) Time left:** The resolving issue is due 25 December 2026, about 10 days from now. If the Christmas week is skipped, as happened in 2025, the next issue will probably be a combined one dated early January 2027, roughly 3\u20134 weeks away.\n\n**(b) Status quo:** In most single weeks, WPRO reports no new human H5 case. A single week often has no new case of any subtype, but H9N2 cases from China appear in a large share of issues. Taken narrowly for one week, the status quo leans toward \"no new case\" or \"H9N2 only.\"\n\n**(c) Unexpected scenario:** WPRO skips 25 December and publishes a combined issue covering about 18 December to 7 January. Within that window, Cambodia reports a dry-season H5N1 case, or China reports a winter H5N6 case. Either would resolve to the first option even though recent weeks have been quiet.\n\n**Rationale**\n\nThe key structural question is whether the issue covers one week or several.\n\n- **Chance of a combined issue: about 65%.** Last year's holiday period was rolled into issue 1028, which covered 19 December to 8 January. WPRO has also skipped other holiday weeks. A combined issue spanning about three weeks would count every case reported in that span.\n\n- **H5 rate.** About 8 H5 cases were reported in the region in roughly 48 weeks this year. That is one case every 6\u20138 weeks, and the rate is likely higher in season (Cambodia's November\u2013April dry season, winter H5N6 in China).\n  - Combined three-week window: about 35\u201340% chance of at least one H5 case.\n  - Single week: about 15%.\n\n- **H9N2 rate.** China reports roughly 15\u201320 cases a year, often in batches.\n  - Combined window: about 65\u201370% chance of at least one non-H5 case if there is no H5 case.\n  - Single week: about 30\u201335%.\n\n**Mixing the two scenarios:**\n\n| Option | Combined issue (65%) | Single week (35%) | Weighted |\n|---|---|---|---|\n| H5 case | 0.38 | 0.15 | \u2248 0.30 |\n| Non-H5 only | 0.40 | 0.30 | \u2248 0.365 |\n| No case | 0.22 | 0.55 | \u2248 0.335 |\n\nI shade the H5 option down slightly from the weighted figure because recent weeks have been quiet and the most recent H5N1 case was only about a month ago. That gives:\n\nOption_A: 0.28\nOption_B: 0.38\nOption_C: 0.34",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported",
+      "probability": 0.25
+     },
+     {
+      "option_name": "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported",
+      "probability": 0.42999999999999994
+     },
+     {
+      "option_name": "No new human case of any avian influenza A virus is reported",
+      "probability": 0.32
+     }
+    ]
+   },
+   "question_id": 47348,
+   "reasoning": "**(a) Time until resolution:** About 10 days to a few weeks. The issue is due 25 December 2026. If the Christmas week is skipped, as it was in 2025, the deciding issue would be a combined one published in early January 2027.\n\n**(b) Status quo outcome:** No new human H5 case was reported in the last two verified weeks. H9N2 reports come irregularly, roughly every other issue. In any single week the most likely outcome is \"no new case of any subtype.\"\n\nThere is a strong precedent for a combined holiday issue, though. Issue 1028 covered 19 December 2025 to 8 January 2026 and reported three H9N2 cases and no H5. A combined issue covering about three weeks shifts the most likely outcome to \"H9N2 only, no H5.\"\n\n**(c) Unexpected scenario:** Cambodia's dry-season H5N1 activity picks up in December and a backyard-poultry case is notified, or China reports a winter H5N6 case. Either would appear in the covered window and resolve to the first option. Alternatively, WPRO publishes a normal one-week issue on 25 December that contains nothing, which resolves to the third option.\n\n**Reasoning:**\n- **Chance of a combined issue:** I put this at roughly 65\u201370%, based on last year's precedent and the June 2026 holiday skip.\n- **H5 rate:** Regional H5 cases run at about one every 6\u20138 weeks, with some seasonal uplift in December and January.\n  - A three-week window gives roughly a 30\u201335% chance of at least one H5 case.\n  - A single week gives roughly 12%.\n- **H9N2 rate:** H9N2 runs at about 15\u201320 cases a year, and China often reports them in batches.\n  - A three-week window gives roughly a 60% chance of at least one case.\n  - A single week gives roughly 35%.\n- **Blended result:** Weighting the two scenarios gives H5 about 25%, H9N2-only about 43%, and no cases about 32%.\n\nOption_A: 0.25\nOption_B: 0.43\nOption_C: 0.32",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: WPRO Avian Influenza Weekly Update Number 1076 (expected 25 Dec 2026)**\n\n**1. Current state (latest issues I could verify)**\n\n- **Numbering checks out.** Issue 1068 covered 23\u201329 October 2026, and issue 1071 covered 13\u201319 November 2026. Counting weekly from 1068 puts Number 1075 around 18 December and Number 1076 around 25 December.\n- **Human H5 activity is sparse.** Issue 1065 (2\u20138 October) reported one new H5N1 case. Earlier, issue 1057 referenced an H5N1 case with symptom onset on 30 June 2026, and issue 1066 referenced an H5N6 case from China with onset on 16 April 2026. Most other H5 subtype sections in the issues I saw (1057, 1058, 1059, 1066, 1067, 1068) reported no new cases.\n- **H9N2 is the main source of new cases.** Issue 1051 (26 Jun\u20132 Jul) reported one case. Issue 1058 (14\u201320 Aug) and issue 1059 (21\u201327 Aug) each reported one. Issue 1067 (16\u201321 Oct) and issue 1068 (23\u201329 Oct) each reported two, both in 1068 from China.\n- **Other subtypes were quiet.** In issue 1071 (13\u201319 Nov), the subtypes I could read (H5N6, H3N8, H7N4, H7N9, H10N3, H10N5) reported no new cases.\n- **Cumulative counts (for context).** WPRO's H5N1 cumulative total rose from 481 (to 22 Jan 2026) to 486 (to early Sept 2026) and 487 (to 7 Oct 2026). The H5N6 cumulative figures in different issues do not reconcile cleanly, so I would not rely on them.\n- **Gaps.** I did not retrieve issues 1069\u20131075 (late Nov to 18 Dec 2026). I therefore do not know whether any human cases were reported in those weeks, or what Number 1075 says. The H5N1 and H9N2 sections of issue 1071 were also not visible in the text I retrieved.\n\n**2. Scheduled before close**\n\n- **Christmas skip is likely.** I found no direct confirmation of the December 2026 holiday schedule. However, WPRO has skipped holiday weeks before. Issue 1048 said there would be no update on 12 June 2026 because of a regional holiday. Issue 1028 covered 19 December 2025 to 8 January 2026 in a single combined issue, which implies no 25 December 2025 issue.\n- **Implication for resolution.** If the same pattern holds, the issue that follows 1075 may be a combined issue covering a multi-week window, perhaps dated early January 2027 and numbered 1076. Under the question's rules, every case newly reported in that window would count, which makes a case more likely to appear than in a single week. The question's \"whatever its number or printed date\" clause would apply.\n\n**3. Base rates (from issues I saw)**\n\n- **Human H5 cases** appeared in only a few recent issues: one H5N1 case in early October 2026, plus earlier H5N1 and H5N6 cases referenced in the text. Most H5-section entries I saw were \"no new case.\"\n- **H9N2 cases** appeared frequently. I saw them in roughly half of the issues whose H9N2 section I could read (1048, 1051, 1058, 1059, 1067, 1068 each had at least one).\n- **Holiday windows** can carry several weeks of reports, as issue 1028 shows (three H9N2 cases in one combined issue).\n\n**4. Resolution if nothing changes**\n\n- If the issue reports a new H5N1, H5N6 or unsubtyped H5 case, it resolves to the first option.\n- If it reports no new H5 case but at least one new case of another subtype (most likely H9N2), it resolves to the second option.\n- If it reports no new human case of any avian influenza A subtype, it resolves to the third option.\n- Based on recent patterns, H9N2 is the most likely reported subtype, and H5 cases are much less common. That is a description of frequency, not a forecast. Whether a combined holiday issue changes the outcome depends on the window it covers, which I could not confirm.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Rundown check: WPRO Avian Influenza Weekly Update 1076 (expected 25 Dec 2026)**\n\n**1. Base rate**\n- Regional H5N1 cumulative count: a total of 481 cases ran to 19 December 2025 (issue 1029), and 486 cases ran to 6 September 2026 (issue 1065). That is about 5 H5N1 cases in roughly 37 weeks, or roughly one case in every seven or eight weeks. The first rundown dated the 481 figure to 22 January 2026, which appears to be wrong.\n- H9N2 is more frequent. Cumulative H9N2 went from 152 (issue 1028) to 155 (issue 1029), and 157 cases appeared by issue 1034 (20 February 2026).\n- Holiday windows: From 19 December to 8 January 2026, no new case of human infection with avian influenza A(H5N1) virus, but three new cases of human infection with avian influenza A(H9N2) were reported in that combined issue.\n\n**2. Primary source**\n- I could not retrieve issues 1073\u20131075. The WPRO page snapshot I found lists only Avian Influenza Weekly Update # 1072: 27 November 2026 as its latest entry, so I could not check 1075 or the expected 18 December issue.\n- The 2025 precedent supports a combined issue. Issue 1028 covers 19 December to 8 January, so no separate 25 December or 2 January issue appeared then. If the same pattern holds, the issue after 1075 would cover about three weeks.\n\n**3. Strongest evidence against the first option (H5 case)**\n- The recent H5 human cases are outside the WPRO region. Five US dairy-worker H5N1 cases were reported in October\u2013November 2026, with the fifth case in the Oregon and Washington outbreak this year. These do not count for WPRO.\n- The US CDC reported no new confirmed human infections with a novel influenza virus for the week ending 5 December 2026.\n- The regional H5N1 rate above implies a modest chance of any single week carrying an H5 case, and the first rundown found none in the issues it read from October\u2013November.\n\n**Already decided?** Nothing I found settles the question. Issue 1075 is unverified, so any H5 or H9N2 case reported in late November to mid-December remains unknown.\n\n**Could not find:** issues 1073\u20131075, the text of issue 1072 beyond its title, the official December 2026 holiday schedule, and any WPRO statement on whether 25 December will be skipped.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T00:07:19.023897+00:00",
+ "scheduled_resolution_time": "2026-12-25T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Which of the following will WHO's Western Pacific avian influenza weekly update Number 1076 (expected 25 December 2026) report?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/47097"
+}

@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-15T00:05:57.180771+00:00",
+ "close_time": "2026-12-15T02:49:14+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.260804,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.0009,
+   "in": 3477,
+   "out": 1105,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011306,
+   "in": 2803,
+   "out": 570,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.026456,
+   "in": 7278,
+   "out": 1190,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003316,
+   "in": 26338,
+   "out": 1361,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024865,
+   "in": 36777,
+   "out": 2374,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024026,
+   "in": 25560,
+   "out": 2940,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.16884,
+   "in": 18195,
+   "out": 4803,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001095,
+   "in": 2042,
+   "out": 1781,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T02:49:14+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T00:07:02.471458+00:00",
+ "num_forecasters": 274,
+ "open_time": "2026-12-14T23:49:14+00:00",
+ "post_id": 47098,
+ "prediction": 0.20790152600459938,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47349,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.2,
+   "question_id": 47349,
+   "reasoning": "(a) About 10 days remain until Dec 25. The result becomes known in the early hours of Dec 26, so about 11 days in total.\n\n(b) The status quo is NO. Snow depth is likely 0 or a trace, since the Dec 12 snowfall of 1.2 inches was expected to melt under mild temperatures. The pattern is very warm, and CPC favors above-normal temperatures through Dec 24.\n\n(c) A NO scenario: the warm pattern persists. Any snow that falls melts, or Christmas week brings rain or no precipitation. Even a snowfall around Dec 20\u201322 could melt before Christmas morning. Alternatively, a storm tracks south or north of the Twin Cities.\n\n(d) A YES scenario: the pattern shifts around Dec 20\u201324 and cold air arrives with an active storm track. A storm drops 2 or more inches before Christmas, or snow falls on Christmas Eve or Day, and temperatures stay below freezing so the cover persists. Some longer-range guidance did hint at an active pattern during Christmas week.\n\nClimatology gives about 71\u201374% for a white Christmas. This year the ground is bare, and the mild pattern is strongly favored through Dec 24. A fresh snowfall needs to come in and stick. The 8\u201314 day outlook leans warm, but it does not rule out a storm. Dec 25 snow depth only needs 1 inch, and a single decent storm of 2\u20134 inches within a few days of Christmas would do it. Snow cover persists in cold air, but if temperatures are near or above normal, a few inches can survive a few days. I estimate about 20\u201325% for new snow of sufficient amount arriving in time and surviving.\n\nProbability: 20%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.22,
+   "question_id": 47349,
+   "reasoning": "(a) About 10-11 days remain until the Dec 25 climate date. The CLI is finalized early on Dec 26, so about 11 days in total.\n\n(b) Status quo: MSP has little or no snow on the ground. The Dec 12 snowfall of 1.2 inches was expected to melt with highs in the 30s to 40, and the pattern is mild and quiet. So the status quo is a snow depth of 0 or trace, which resolves NO.\n\n(c) NO scenario: Mild air continues, the Dec 12 snow melts, and the midweek system gives only light snow to the south or none. A pre-Christmas storm either misses MSP or brings rain. MSP reports 0 or T on Dec 25.\n\n(d) YES scenario: A system around Dec 16-24 drops a few inches at MSP, or a cold snap preserves the Dec 12 snow and adds to it. The snow stays through Christmas morning. Alternatively, a Christmas Eve or Christmas Day snowfall of 1 inch or more produces measurable depth.\n\nReasoning: The climatological base rate is about 71-74%, but this year's conditions are strongly warm, with a record-late first snow and CPC outlooks favoring above-normal temperatures through Dec 24. Persistence of a warm pattern lowers the odds well below the base rate. Even so, 10 days is long enough for a pattern change, and 1 inch is a low bar. Once snow falls in late December, it often persists because the sun angle is low. The CPC 8-14 day outlook favors warmth, though, and the model signals are mixed. Some guidance hints at activity in Christmas week, but it is not a firm forecast for MSP.\n\nI'd put the chance of 1 inch or more of snow on the ground at around 22%.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.2,
+   "question_id": 47349,
+   "reasoning": "(a) About 10 days until Dec 25, with the CLI finalized in the early hours of Dec 26, so roughly 11 days.\n\n(b) The status quo is no snow, or a trace, on the ground on Dec 25. The Dec 12 snowfall of 1.2 inches was expected to melt, and the pattern has been mild and quiet. The status quo therefore resolves NO.\n\n(c) A NO scenario: the mild pattern continues, the Dec 12 snow melts, and any Christmas-week system either misses the Twin Cities or arrives as rain. Alternatively, a few inches fall around Dec 20-23 but warm air melts them before Christmas morning. Depth is then 0 or a trace.\n\n(d) A YES scenario: a colder pattern arrives and a system around Dec 22-25 drops 1 or more inches, or the Dec 12 snow persists if cold sets in. Some longer-range guidance hinted at an active Christmas week, and a European model run showed up to about 3 inches through Christmas Eve. Snow of an inch or more that stays on the ground through Dec 25 would resolve YES.\n\nReasoning: the climatological base rate is about 70%, but this season is very anomalous. The CPC outlooks favored above-normal temperatures through Dec 24, and local meteorologists called the chances very slim. Persistence of warm regimes and the lack of snow cover both argue for a low probability. Snow cover also needs to survive in a warm pattern. The window is still 10 days out, so a late pattern change is possible. Late-December snowfalls are common in Minnesota, and about 1 inch is a low bar. Conditional on a warm pattern, though, the chance of a lasting 1 inch is perhaps 15-25%. I estimate about 20%.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.21,
+   "question_id": 47349,
+   "reasoning": "**(a) Time left:** About 10 days. The Dec 25 climate report is finalized in the early hours of Dec 26, 2026.\n\n**(b) Status quo:** NO. The 1.2 inches that fell on Dec 12 was thin, and a sunny day in the mid-30s on Dec 14 likely melted most or all of it. A weekend with highs near 40\u00b0F is forecast. The Climate Prediction Center favors above-normal temperatures through Dec 24. Without new snow, the depth on Dec 25 is 0 or a trace.\n\n**(c) NO scenario:** The mild pattern holds. The Dec 16 system brings little to MSP and melts over the warm weekend. Any pre-Christmas storm tracks elsewhere or falls as rain or mixed precipitation. Dec 25 snow depth is 0 or a trace.\n\n**(d) YES scenario:** A storm between Dec 21 and Dec 24 drops 2 inches or more of snow at MSP and is followed by colder air. The cover survives to Christmas morning, setting a record for the latest first 1-inch snow depth. The European model run hinting at up to about 3 inches by Christmas Eve fits this path.\n\n**Rationale:**\n- The climatological base rate is about 70\u201374%, but it assumes a normal snowpack is already on the ground by mid-December. That is not the case this year.\n- Conditional on bare or nearly bare ground 10 days out, a warm outlook, and local meteorologists calling it \"the slimmest of opportunities,\" the odds drop sharply.\n- Still, the window for a storm (Dec 21\u201324) is beyond reliable forecast range. Only about 1 inch is needed, and the guidance points to a more active pattern during Christmas week.\n- So YES has a meaningful tail, but the status quo strongly favors NO.\n\nProbability: 21%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.23,
+   "question_id": 47349,
+   "reasoning": "(a) **Time left:** About 10 days. The outcome is fixed by the December 25 snow depth and known when the CLI is finalized early on December 26, 2026, roughly 11 days from today (December 15).\n\n(b) **Status quo:** No. Snow depth at MSP has been 0 nearly all season. The 1.2 inches from December 12 was thin and probably melted in Monday's sunny 35\u00b0F. Absent new snow, December 25 reports 0 or a trace.\n\n(c) **No scenario:** The mild pattern holds, with weekend highs near 40\u00b0F and CPC favoring above-normal temperatures through December 24. The midweek system mostly misses MSP or drops a dusting that melts. The pre-Christmas storm tracks elsewhere or brings rain or mixed precipitation. December 25 shows 0 or a trace.\n\n(d) **Yes scenario:** The rumored pre-Christmas central-U.S. storm (one ECMWF run showed up to about 3 inches by Christmas Eve) tracks across southern Minnesota on December 22\u201324 with enough cold air. It drops at least 1\u20132 inches at MSP, and that snow holds through the morning of December 25. A colder midweek snow that survives the weekend warmth would also work, but is less likely.\n\n**Rationale:**\n- **Base rate:** The unconditional white-Christmas rate is about 70\u201374%, but that is heavily driven by snowpack already on the ground by mid-December. Conditional on bare ground around December 15, the historical odds drop to roughly 30\u201340%, since snow must fall in the final window and stick.\n- **Current pattern:** It is strongly warm. Record-warm fall, CPC probabilities of 80\u201390% for above-normal temperatures, and local meteorologists calling it \"the slimmest of opportunities\" all push lower.\n- **Upside:** Storm-pattern hints for Christmas week keep this from being negligible, and a single modest storm is enough to resolve Yes.\n- **Status quo weight:** The current state is bare ground, and the world usually changes slowly, so I lean toward No.\n\nProbability: 23%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.18,
+   "question_id": 47349,
+   "reasoning": "**(a) Time until known:** About 10\u201311 days. The December 25 CLI is finalized early on December 26, 2026.\n\n**(b) Status quo:** No snow cover, which resolves NO. The 1.2 inches that fell December 12 was thin, a sunny mid-30s day was forecast for December 14, and a mild weekend with highs near 40\u00b0F is coming. Depth is most likely 0 or a trace well before Christmas.\n\n**(c) NO scenario:** The warm pattern the CPC favored for December 18\u201324 holds. The midweek system brings only light snow, mostly to southeast Minnesota. Any pre-Christmas storm tracks elsewhere in the central U.S. or falls as rain or mix. MSP reports 0 or a trace on December 25.\n\n**(d) YES scenario:** The more active Christmas-week pattern hinted at in longer-range guidance materializes. A system brings an inch or more to MSP on December 22\u201324, with enough cold behind it to keep the snow on the ground through the December 25 observation. One European run showed up to about 3 inches through Christmas Eve.\n\n**Rationale:**\n- The 71\u201374% climatological base rate assumes a normal season, usually with snowpack already on the ground by mid-December. The relevant question is conditional: given essentially bare ground 10 days out, how often does at least 1 inch appear and persist through Christmas? Historically that is perhaps 30\u201340%.\n- The current signals push below that:\n  - CPC outlooks strongly favor above-normal temperatures through December 24.\n  - The coming weekend is mild.\n  - The GFS shows little to no accumulation through Christmas.\n  - Local meteorologists describe the chances as slim.\n- Snowfall on December 25 itself may not register in that day's snow-depth reading, which narrows the effective window to roughly December 22\u201324.\n- The ensemble hints of an active Christmas week and the European run keep this from being negligible.\n\nProbability: 18%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.2,
+   "question_id": 47349,
+   "reasoning": "**(a) Time until the outcome is known:** About 10 days. The December 25 CLI is finalized in the early hours of December 26, 2026.\n\n**(b) Status quo outcome:** NO.\n- MSP likely has 0 inches or a trace on the ground now.\n- The 1.2 inches that fell on December 12 probably melted under sunny mid-30s on December 14 and the mild days after.\n- Nothing currently on the ground can be counted on to last until Christmas morning.\n\n**(c) A NO scenario:**\n- The above-normal temperatures that CPC favored for December 18\u201324 verify, with weekend highs near 40\u00b0F.\n- The midweek system brings only light snow, mainly to southeast Minnesota, and it melts.\n- The pre-Christmas central-U.S. storm tracks elsewhere or brings rain or a mix to the Twin Cities.\n- MSP reports 0 or T on December 25.\n\n**(d) A YES scenario:**\n- The active Christmas-week pattern hinted at in longer-range guidance (for example, the European run showing up to about 3 inches through Christmas Eve) delivers a storm on the cold side of the track around December 22\u201324.\n- Colder air follows, so at least 1 inch is still on the ground on Christmas morning.\n\n**Rationale:**\n- **Base rate:** The unconditional climatological rate (about 71\u201374%) is not relevant here. The right reference is how often a white Christmas happens when there is essentially no snowpack 10 days out. In that situation, the odds that enough snow falls and survives in the final 4\u20135 days are probably 25\u201335%.\n- **Adjustments downward:**\n  - Strong warm signals from CPC for December 18\u201324 (80\u201390% probabilities of above-normal temperatures in the 6\u201310 day product).\n  - The season-long warmth, which has produced the warmest fall on record.\n  - A forecast \"quiet pattern,\" with local meteorologists calling the chances \"the slimmest of opportunities.\"\n- **Upside risk:** Some guidance shows a potential pre-Christmas storm in the central U.S. The bar is low: only 1 inch of depth is needed, and a single snow event in a colder spell could do it.\n- **Weighting:** I put extra weight on the status quo of bare ground.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.21,
+   "question_id": 47349,
+   "reasoning": "**(a) Time until the outcome is known:** About 10 days. The December 25 climate date ends at midnight, and the CLI report is finalized early on December 26, 2026.\n\n**(b) Status quo outcome:** NO. MSP's first measurable snow, 1.2 inches, fell on December 12. A sunny 35\u00b0F day on December 14 was expected to melt much or all of it, and I have no confirmed snow-depth reading since. With mostly bare ground and a mild pattern, the default is 0 or a trace on Christmas.\n\n**(c) Scenario that results in NO:** The December 12 snow melts. The midweek system brings little to nothing to the metro, or a light coating that melts during the mild weekend with highs near 40. The pre-Christmas storm tracks elsewhere in the central U.S. or brings rain or a mix. MSP reports 0 or T on December 25.\n\n**(d) Scenario that results in YES:** The Christmas-week storm that longer-range guidance hinted at materializes on a track that puts the Twin Cities on the cold side. For example, the European run showing up to about 3 inches by Christmas Eve verifies, with cold air arriving behind the storm. That would leave at least 1 inch on the ground for the December 25 observation.\n\n**Rationale:**\n- **Base rate:** The unconditional climatological rate of 71\u201374% does not apply here. Those odds rest mostly on snowpack built up by mid-December, and in 2026 that snowpack is essentially absent. When ground is bare in mid-December, white-Christmas odds fall to something like 30\u201340%. That comes from the roughly 28% chance of snow falling on the day itself plus the chance of accumulating snow in the preceding week.\n- **Forecast signals point toward NO:**\n  - CPC favors above-normal temperatures for December 18\u201324, with high confidence for December 16\u201320.\n  - Local meteorologists describe the chances as \"the slimmest of opportunities.\"\n  - Forecasts call for a mild weekend and only light snow from the midweek system, mainly in southeast Minnesota.\n  - Model signals for the Christmas window are mixed: the GFS showed little to no snow and the European model a few inches.\n- **What keeps it from being very low:** A potential pre-Christmas central-U.S. storm leaves real upside. Christmas-week pattern changes are also not rare, and a single 2-inch event timed for December 23\u201324 would suffice.\n- **Weighting:** Putting extra weight on the status quo of bare ground and a warm pattern, I land around 20%.\n\nProbability: 21%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will MSP report at least 1 inch of snow depth on December 25, 2026?**\n\n**Current state (as of Dec 15, 2026)**\n- The season's first measurable snow was late. Minneapolis-St. Paul saw its latest first measurable snow on record Saturday, Dec. 12, with 1.2 inches by 4 PM Central after snow began at 2:21 PM. That broke the prior record from 1928 by nine days, per the National Weather Service data cited by GSM Global News.\n- Before that, the airport had no snow. 0.0 inches of snow since July 1, against a normal of 8.7 inches was the figure as of Dec. 3.\n- Snow cover was thin and expected to melt. One report noted that a sunny 35\u00b0F predicted for Monday potentially melting any accumulation (Dec. 14). I did not find a snow depth reading for Dec. 13\u201315, so I cannot confirm whether the 1.2 inches remained on the ground.\n- Conditions overall have been mild. The Twin Cities has experienced the warmest fall on record, as well as the only November without snow. A CBS Minnesota report from about a week ago said record warmth and no sign of a cooler pattern could leave Minnesota with a brown Christmas.\n\n**Scheduled before close**\n- I did not find a specific forecast for Dec. 22\u201325 at MSP, so I have no confirmed Christmas-week storm or cold-air outlook.\n- Resolution depends on the Dec. 25 CLI, finalized early Dec. 26. Nothing else scheduled was identified.\n\n**Base rates**\n- Long-term odds are favorable. Counted as 1 inch or more on the ground on Christmas morning, a white Christmas has happened in about 71% of 124 years of records in the Twin Cities. NOAA's 1991\u20132020 normals put it at about 74%, with a chance of snow falling that day is about 28%.\n- Recent years look less reliable. A GHCN-based analysis of the Minneapolis station (1950\u20132025) gave 62% (47 of 76), with a different methodology and station. A New Hope-based count found 21 of the 29 measured in the last 30 Christmases in Minneapolis, Minnesota had snow on the ground, but that is a different station, not MSP.\n- Brown Christmases at MSP have recurred. From 1899 to 2022, 36 years had either no snow or just a trace on Dec. 25, including 2021, 2018 and 2015. The same article notes that by this point in the season, the region typically has between 8 and 24 inches of snow on average. This year is well below that.\n\n**Resolution if nothing changes**\n- With the current deficit and the likely melt of the Dec. 12 snow, the default outcome is a snow depth of 0 (or trace) on Dec. 25, which resolves NO. A YES requires snow that falls and stays through the morning of Dec. 25, which means either a new storm in the Dec. 22\u201325 window or a snowpack that somehow persists.\n- Unresolved gaps: current snow depth since Dec. 13, the Christmas-week forecast, and whether the Dec. 12 snow was fully melted.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate: not verified.** Neither search returned historical counts, so I could not check the first rundown's figures: 71% of 124 years, 62% (47 of 76) from GHCN, or 36 brown Christmases since 1899. Treat them as unconfirmed. The New Hope count is a different station and does not bear on MSP.\n\n**Primary source: first-hand status unclear.** I did not reach the CLI itself. The MSP figure I could confirm is 1.2 inches at Chanhassen and Minneapolis-St. Paul International Airport by 5 p.m. Saturday, Dec. 12. I found no snow-depth reading for Dec. 13\u201315, so whether that snow melted remains open. A sunny 35\u00b0F predicted for Monday was the melt risk noted in coverage.\n\n**Strongest evidence against YES:**\n- **Weak Christmas-window signal (KTTC, Dec. 10):** One GFS run showed little to no accumulation through Christmas across Minnesota into Iowa. One European run had up to about three inches through Christmas Eve, though that would not guarantee snow would remain on the ground.\n- **Quiet pattern (Limitless News, about Dec. 12\u201313):** The overall weather pattern remains relatively quiet heading into Christmas, raising the possibility of a brown Christmas.\n- **Mild weekend (Minnesota forecast, Dec. 14):** Milder air for the weekend with highs near 40, and the weekend system favors snow up north. The midweek system is expected to bring only light snow, with maybe 1-2 inches in southeast Minnesota. The pre-Christmas storm is listed only as a potential... SOMEWHERE in the central U.S., not a forecast for MSP.\n- **Seasonal tilt:** NOAA gave up to an 80% chance of warmer-than-normal conditions for December as of Dec. 1.\n\n**Points for YES, for balance:** The Dec. 16 snow could linger if the cold holds, and forecasts for the Dec. 22\u201325 window were still a week or more out in the sources I found.\n\n**Already decided?** No. The December 25 climate date is not yet observed, and nothing I found fixes the outcome. Resolution depends on the Dec. 25 CLI, finalized Dec. 26.\n\n**Could not find:** historical counts to verify the base rate; the CLI snow depth for Dec. 13\u201315; a firm MSP forecast for Dec. 22\u201325.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T00:06:26.523642+00:00",
+ "scheduled_resolution_time": "2026-12-26T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Minneapolis\u2013St. Paul International Airport report at least 1 inch of snow depth on December 25, 2026 (a 'white Christmas')?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47098"
+}
