@@ -1,0 +1,223 @@
+{
+ "accessed_at": "2026-12-15T03:07:29.563761+00:00",
+ "close_time": "2026-12-15T06:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.26828,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00096,
+   "in": 3279,
+   "out": 1264,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.015128,
+   "in": 1869,
+   "out": 1139,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.03069,
+   "in": 5530,
+   "out": 1963,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003241,
+   "in": 26282,
+   "out": 1228,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024999,
+   "in": 36591,
+   "out": 2680,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037343,
+   "in": 55474,
+   "out": 3591,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.15522,
+   "in": 13825,
+   "out": 4996,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000699,
+   "in": 2313,
+   "out": 935,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T06:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T03:08:36.727145+00:00",
+ "num_forecasters": 198,
+ "open_time": "2026-12-15T03:00:00+00:00",
+ "post_id": 46949,
+ "prediction": 0.6484511277085186,
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "DATE",
+    "why": "The forecast says the holiday truces \"mostly fall outside December\" and that a swap timed to them would miss the window, but the Dec 31 truce day is inside the December window (before Jan 1 UTC), so a swap on Dec 31 would count."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47203,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.48,
+   "question_id": 47203,
+   "reasoning": "(a) The window closes on December 31, 2026, so there are about 16 days left.\n\n(b) The status quo is No. Every 2026 swap returned between about 100 and 270 Ukrainians. None came near 1,000, and nothing so far shows a swap has started in December.\n\n(c) A No scenario: the announced 1,702-for-1,702 deal slips into January, or it is carried out in stages of a few hundred each. Reports from the president's site might then not clearly establish 1,000 or more returned in December. The date has already slipped once, from \"before Dec 14\" to \"Dec 15-16\". Kyiv's wording has also been more cautious than Trump's.\n\n(d) A Yes scenario: the large exchange announced on Dec 11, with about 1,700 per side, happens in one or two steps in mid-to-late December. This would likely be on the Belarus border before Christmas. The president's site would report the numbers returned, and these would total over 1,000.\n\nI weigh several points against each other:\n- Both leaders reportedly announced the deal and the Kremlin tentatively dated it Dec 15-16, which favors Yes.\n- The research is unverified. I could not confirm that any swap has begun or that Russia confirmed the count.\n- Past swaps have often been delayed or shrunk.\n- A swap that clears 1,000 only across several stages needs the site's reports to add up to the threshold.\n\nI put the chance slightly under even.\n\nProbability: 48%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.55,
+   "question_id": 47203,
+   "reasoning": "**(a) Time left:** The question closes on 31 December 2026, so about 16 days remain.\n\n**(b) Status quo:** As of 15 December no exchange has begun, and the 2026 swaps so far have all been small (about 100\u2013270 Ukrainians each). If nothing changes, the large swap does not happen in December and the answer is No. That counts for a lot, because announced swaps often slip or shrink. The December date has already slipped once, from \"before Dec 14\" to \"Dec 15\u201316\".\n\n**(c) No scenario:** The 1,702-for-1,702 deal drags on over disputes about lists or logistics, or over the holiday truces, and the swap lands in January. Alternatively, it is staged into several tranches, with only part in December and the December total under 1,000. A cut to the deal's size, or Kyiv's site not reporting a clear count, would also produce No.\n\n**(d) Yes scenario:** The swap runs in the Dec 15\u201316 window, or before Christmas, as Trump, Kushner and the Kremlin have signalled. Ukraine receives about 1,700 people, and president.gov.ua posts Zelensky's report of the exchange, or several reports that sum past 1,000.\n\n**Weighing:** Several things favour Yes:\n- Both leaders publicly called the deal finalized.\n- The Kremlin gave a tentative date inside the window.\n- Even a trimmed swap would probably clear 1,000.\n- The president's site routinely reports exchanges.\n\nSeveral things count against it:\n- The research gives no confirmation that anything has started.\n- Kyiv's wording was more cautious than Trump's.\n- Earlier timelines slipped.\n- The scale, roughly six times any 2026 swap, makes staging or delay likely.\n- Some of the research details are unverified.\n\nI put the chance somewhat above even.\n\nProbability: 55%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.72,
+   "question_id": 47203,
+   "reasoning": "(a) **Time left:** About 16 days, until December 31, 2026. In practice the answer will be known as soon as the swap happens or visibly slips into January.\n\n(b) **Status quo:** No qualifying release has happened yet. The latest exchange was 270 Ukrainians on October 23. If nothing changed, the answer would be No. But the status quo here includes a finalized deal: 1,702 per side, tentatively set for December 15\u201316, with US, Russian and Ukrainian leaders all publicly committed. That points toward Yes.\n\n(c) **No scenario:** Russia delays the exchange over the list of names or other conditions, and it slips into January, perhaps timed to the January holiday truce. Alternatively, it is split into stages and fewer than 1,000 Ukrainians come home in December.\n\n(d) **Yes scenario:** The swap happens in Belarus in mid-to-late December, in one go or over two or three days. Zelensky's site posts reports, such as \"today we brought home\u2026\", that together show 1,700 Ukrainians returned in December.\n\n**Rationale:**\n- **Against Yes:**\n  - Every 2026 swap so far was small: 100\u2013270 per exchange.\n  - Russia has often delayed announced exchanges. This one already slipped once, from \"before December 14\" to \"December 15\u201316.\"\n  - Kyiv's language has been more cautious than Trump's.\n- **For Yes:**\n  - This deal has unusual top-level backing and a stated \"before Christmas\" timeline.\n  - The May 2025 1,000-for-1,000 precedent was completed within about three days once it started.\n  - The resolution counts the December total across one or more reports, so staging within December is fine.\n  - Even a reduced count of 1,000\u20131,500 per side, as pre-December estimates suggested, would still clear the threshold.\n  - Zelensky's site reliably publishes exchange announcements with figures.\n\nThe main risk is the swap slipping past December 31. I put that at roughly 25\u201330%.\n\nProbability: 72%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.42,
+   "question_id": 47203,
+   "reasoning": "(a) About 16 days remain, until the end of December 31, 2026 UTC.\n\n(b) If nothing changed, the status quo is No. Exchanges of 1,000 or more Ukrainians in a single month have been rare. The May 2025 \"1,000 for 1,000\" swap was the main example, and most other swaps have been in the low hundreds. The most recent one, on October 23, returned 270.\n\n(c) No scenario: the announced 1,702-per-side deal keeps slipping. It was already pushed from \"before Dec 14\" to \"Dec 15-16\". It could be delayed into January, or split into stages that each fall short of 1,000 and are not summed in any president.gov.ua report. It could also be scaled down to under 1,000 per side, as many announced swaps have been.\n\n(d) Yes scenario: the finalized deal, which Trump and Zelensky both reportedly announced, is carried out before Christmas. Ukraine receives about 1,700 people, possibly over two or three days in Belarus. The president's site publishes reports totalling 1,000 or more for December. Kushner's \"eve of the winter holidays\" timing fits this.\n\nI discount the research assistant's report somewhat. I could not verify it, it mixes in details that may be unreliable, and no exchange had started by Dec 15. I put roughly 55% on a large swap actually happening by Dec 31. If it happens, about 85% that the president's site documents at least 1,000 returned in December. That gives roughly 45%, shaded down for the staging risk and the unverified sourcing.\n\nProbability: 42%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.72,
+   "question_id": 47203,
+   "reasoning": "**(a) Time left:** About 16 days. The window closes at the end of December 31, 2026 (UTC).\n\n**(b) Status quo:** As of December 15, no Ukrainian captives have been returned this month. The October 23 swap returned only 270. If nothing happens, the answer is No. However, the status quo is not static here. There is a finalized deal of roughly 1,702 per side, announced by Trump and Zelensky on December 11. The Kremlin has tentatively dated it to December 15\u201316, and multiple officials say it will happen before Christmas.\n\n**(c) No scenario:** The deal stalls over list disputes or as a bargaining chip in the wider negotiations. The swap could slip into January, for example timed to the holiday truces. It could also be cut sharply, or staged so that fewer than 1,000 Ukrainians return in December. The announced date has already slipped once (\"before Dec 14\" became \"Dec 15\u201316\"). The June 2025 stage of the Istanbul deal also slipped.\n\n**(d) Yes scenario:** The exchange takes place in Belarus around December 15\u201320, or at least before Christmas, possibly in two or three stages within December. Zelensky posts on president.gov.ua with the numbers (\"we are bringing home X\"), and the December total reaches 1,000 or more.\n\n**Rationale:** Several factors favor Yes:\n- All three leaders have publicly committed to this exchange, and a venue is identified.\n- Trump has a strong interest in delivering it before Christmas.\n- A rough timeline exists.\n- The deal size (~1,700) gives a large buffer above 1,000, so even a reduction to 1,000\u20131,500 still clears it.\n- If the swap is staged within December, the separate reports together would likely still establish the 1,000+ total.\n- The president's site routinely posts exchange reports with explicit numbers.\n\nSeveral factors favor No:\n- Swaps frequently slip.\n- Kyiv's wording has been more cautious than Trump's.\n- None of the eleven 2026 swaps came close to 1,000 for Ukraine.\n- Staging could push part of the total into January.\n\nOn balance, slippage of a few days remains well inside the window. The main risks are the deal collapsing or slipping past December 31.\n\nProbability: 72%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.7,
+   "question_id": 47203,
+   "reasoning": "**(a) Time left:** About 16 days. The window closes Dec 31, 2026, and the president's site posts exchange news the same day a swap happens.\n\n**(b) Status quo:** No exchange has been confirmed as started. If nothing happens, the answer is No. But the status quo trajectory is an announced, \"finalized\" swap of 1,702 per side, tentatively set for Dec 15\u201316 and at the latest \"before Christmas.\" That puts the expected path toward Yes.\n\n**(c) No scenario:** Any of these would produce No:\n- Final details stall over lists or categories, and the swap slips into January. It might be timed to the holiday truces or the Orthodox Christmas period.\n- The swap is staged, and the December stages total under 1,000 Ukrainians.\n- The deal is scaled down below 1,000.\n\nKyiv's wording has been more cautious than Trump's, and an earlier target (before Dec 14) was already missed.\n\n**(d) Yes scenario:** The exchange happens in Belarus in mid-to-late December, in one or more stages. President.gov.ua posts Zelensky's announcements with the numbers returned, and they total at least 1,000. Zelensky typically posts each stage with exact counts, so multiple reports can establish the cumulative total.\n\n**Rationale:**\n- **For Yes:**\n  - Every party has publicly committed: Trump, Zelensky, the Kremlin, Belarus's KGB chief, Kushner and Witkoff.\n  - The figure of about 1,700 is well above the threshold, so even a cut to the earlier 1,000\u20131,500 estimate would likely still clear it.\n  - There is precedent for quick execution. The May 2025 1,000-for-1,000 deal was carried out within about a week of agreement, over three consecutive days.\n  - US pressure ahead of the holidays adds urgency.\n- **For No:**\n  - Exchanges often slip, and this one already has.\n  - Staging could push part of the total past Dec 31.\n  - Every 2026 swap so far has been small (100\u2013270), so a mechanism for a swap this size is less proven this year.\n\nOn balance, the deal looks substantially agreed and there are 16 days left, but there is real risk of slippage or staging.\n\nProbability: 70%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.6,
+   "question_id": 47203,
+   "reasoning": "**(a) Time left:** About 16 days. The window closes December 31, 2026, and today is December 15.\n\n**(b) Status quo:** No exchange of 1,000 or more has happened yet in December. However, a deal for 1,702 per side is described as finalized, and the Kremlin has tentatively set it for December 15\u201316, with Trump saying \"before Christmas.\" The default path is that the deal goes ahead this month, but it has not happened yet.\n\n**(c) No scenario:** The exchange slips again, as it already did when it missed Budanov's \"before December 14\" estimate. Disputes over lists or verification push it into January, perhaps timed to the holiday truces. Alternatively, it is staged and only a first tranche of a few hundred happens in December. Or it is cut to fewer than 1,000 returning to Ukraine.\n\n**(d) Yes scenario:** The swap goes ahead in Belarus between mid- and late December, possibly over several days, as the May 2025 1,000-for-1,000 swap was. Zelensky's site posts per-stage reports that add up to roughly 1,700 Ukrainians returned within December.\n\n**Rationale:**\n- **For Yes:**\n  - Both Washington and Moscow have publicly committed to the deal, with specific numbers and a venue.\n  - The planned size of about 1,700 leaves a large buffer above the 1,000 threshold.\n  - Even a two-stage swap finished in December would count, since the criteria allow one or more reports.\n  - The May 2025 precedent shows a 1,000-scale deal was completed in staged form within days once it started.\n- **Against Yes:**\n  - The date has already slipped once.\n  - Kyiv's wording is more cautious than Trump's.\n  - Prisoner swaps routinely get delayed for weeks.\n  - The 2026 base rate is about one swap of a few hundred every month or two, and none reached 1,000.\n  - The June 2025 stage also slipped from its planned date.\n  - The holidays create a plausible pull toward early January.\n\nOn balance, I give the deal roughly a 70% chance of starting in December. Discounting for staging or shrinkage that could leave fewer than 1,000 returned within the month brings the estimate to about 60%.\n\nProbability: 60%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.66,
+   "question_id": 47203,
+   "reasoning": "(a) **Time left:** About 16 days. The window closes at the end of December 31, 2026 (UTC).\n\n(b) **Status quo:** As of Dec 15, no December exchange has been confirmed as started. If nothing happens, the question resolves **No**. However, the current trajectory is a finalized, publicly announced swap of about 1,702 per side, tentatively set for Dec 15\u201316. If carried out as planned, it would produce a Yes.\n\n(c) **No scenario:** Last-minute disputes over the lists push the swap past New Year. This could happen if it is tied to the Dec 31\u2013Jan 2 holiday truce or the Orthodox Christmas period. Alternatively, Russia stages the exchange so that only a few hundred Ukrainians return in December and the rest come in January. Or the deal shrinks to fewer than 1,000 per side.\n\n(d) **Yes scenario:** The exchange happens in Belarus in mid-to-late December, in one or more stages. Zelensky posts his usual \"we are bringing our people home\" reports with figures on president.gov.ua, and those figures total 1,000 or more for December.\n\n**Rationale**\n\nFactors pointing to Yes:\n- **Unusual commitment.** Trump, Zelensky, the Kremlin, Witkoff and Kushner have all publicly committed to the deal, and Belarus's KGB chief has named a venue. That level of backing makes a December swap likely.\n- **Precedent for quick execution.** The May 2025 1,000-for-1,000 deal was carried out within about a week of being finalized, across three consecutive days. Here, the expected stages would all fall in December.\n- **Summing is allowed.** The criteria permit \"one or more reports,\" so staged releases within December count together.\n- **Reliable reporting.** Zelensky's site routinely publishes swap numbers.\n\nFactors pointing to No:\n- **Slippage is real.** The date has already moved once, from \"before Dec 14\" to \"Dec 15\u201316.\"\n- **Ambiguous timing language.** Kushner's \"eve of the winter holidays\" could mean late December, which still fits, but there is risk it drifts into January.\n- **Kyiv is more cautious** in its wording than Trump.\n- **Status quo weighting.** No swap of 1,000 or more for Ukraine happened in a single month during 2026 before this, and slow-moving outcomes favor the status quo.\n\nBalancing these, a December execution with at least 1,000 returned is more likely than not, but delay risk is substantial.\n\nProbability: 66%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Ukraine-Russia prisoner release, December 2026 (as of Dec 15, 2026)**\n\n**Current state**\n- On Dec 11, Trump and Zelensky separately announced a finalized prisoner-of-war deal. Trump said a total of 3,404 prisoners will return home, with 1,702 from each side. Zelensky called it \"the largest exchange of this war.\"\n- Timing: Putin also proposed a large-scale prisoner exchange on December 15-16. The Kremlin has tentatively dated it to 15-16 December. Belarus is the expected venue: \"Major exchanges between Russia and Ukraine are planned to take place on the territory of the Republic of Belarus,\" per Belarus's KGB chief.\n- Trump gave no firm timeline. He described the exchange as finalized but did not give a timeline for when it would take place. On Dec 14 he reiterated at the G20 that it could take place before Christmas.\n- Status as of the latest reports I found (Dec 14, late evening UK time): no report said the exchange had begun. I could not find any report from Dec 15 confirming a start.\n- Earlier expectations slipped. Budanov had said on Dec 7 that the swap would happen before December 14, and that did not happen. The question's December window therefore still captures a swap on Dec 15-16 or later in the month.\n- Ukraine's stated position: Kiev stands ready to exchange 1,700 prisoners of war with Russia for an equal number of Russian servicemen. The Russian side has said its side agreed to this. Both sides' public statements point to roughly 1,700 returning to Ukraine, which is above the 1,000 threshold.\n\n**Scheduled before the question closes**\n- Holiday truces proposed by Putin and accepted by Trump: the ceasefires would run from Dec. 31 through Jan. 2 and Jan. 6 through Jan. 8. These fall mostly outside December, so they matter little for this question except as a possible driver for exchanges timed around them.\n- Kushner said the exchange is planned to take place on the eve of the winter holidays. That implies late December, but I found no precise date beyond the Kremlin's 15-16 December estimate.\n- Witkoff called the exchange \"upcoming\". I found no confirmed date from Kyiv.\n\n**Base rates**\n- May 2025: the \"1,000-for-1,000\" swap was staged. On Friday, both sides received 390 people as part of the first stage of the agreement, as the process will last three days. Staging is a real risk for a single-month threshold.\n- Witkoff said in the February and March prisoner swaps more than 1,000 Russians and Ukrainians were reunited with their families. I could not confirm the per-side split for those swaps, so I cannot say whether Ukraine alone crossed 1,000 in each.\n- The most recent swap before this one was small: the latest major exchange took place on October 23, 2026, returning 270 Ukrainians: 261 service members and 9 civilians.\n- Many announced swaps have been delayed or made smaller than first reported. The December date has already moved once (from \"before Dec 14\" to \"Dec 15-16\").\n\n**How it resolves if nothing changes**\n- If the 1,702-per-side swap is carried out in full in December, Ukraine's side would receive about 1,702, which clears the 1,000 bar. Ukraine's president's site would need to publish a report establishing the number returned during December.\n- Risks to Yes: the swap slips into January (outside the window); it is split into stages that each fall below 1,000 but are not summed in a single report; or the final count falls under 1,000 per side.\n- Gaps: I did not check the president.gov.ua news page itself, so I cannot confirm how it usually reports swaps or whether it publishes exact totals. I also could not confirm whether any exchange began on Dec 15.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (2026 and prior)**\n- Through Oct 23, 2026, there had been 11 reported prisoner exchanges of 2026. The Ukrainian returns I found were 157 on Feb 5 (157 Ukrainians), 200 on Mar 5 (200 captured soldiers returned by each side), 205 on May 15 as the first stage of the larger exchange, 185 on June 5 (185 Ukrainian POWs), 160 on June 26 (160 Ukrainian POWs), 103 on Aug 19 (Ukraine brought home 103 prisoners of war), and 270 on Oct 23 (270 Ukrainian prisoners of war).\n- None of these reached 1,000 for Ukraine in one swap. The largest prior staged deal, the 1,000-for-1,000 agreed in Istanbul in May 2025, is the only comparable precedent. Its June 2025 start slipped: Zelensky had said Ukraine aimed to bring home 500 prisoners in the June 7-8 swap, which ultimately did not take place as scheduled.\n- Your rundown's \"390 on Friday\" figure for May 2025 does not match the 205 first-stage figure I found, and I could not verify it.\n\n**Primary source (president.gov.ua)**\n- I could not open the page, so I cannot give its latest post or date, or confirm how it reports totals. The latest value I can attribute is Zelensky's Dec 11 statement via secondary outlets, which said an exchange is being prepared \u2013 the largest exchange of this war.\n\n**Strongest evidence against Yes**\n- No report I found says the exchange has started. Coverage describes it as tentatively set for Dec. 15 and 16, and one outlet says it awaits final confirmation.\n- Kyiv's wording is more cautious than Trump's. One outlet says Zelensky stopped short of confirming it was agreed.\n- Pre-December estimates were lower: between 1,000 and 1,500 per side. A cut could still clear 1,000, but a staged swap could put part of the total in January.\n- The holiday truces (Dec 31 to Jan 2, Jan 6 to Jan 8) mostly fall outside December, so a swap timed to them would miss the window.\n\n**Already decided?**\nNothing I found shows the question is already decided. The exchange was not confirmed as begun in my latest results (Dec 14 to 15), and I found no December report of completion.\n\n**Not found**\n- The president.gov.ua page itself.\n- Any report dated Dec 15 or later.\n- Russian confirmation of the 1,702 count; the 1,700 figure is Kyiv's offer.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T03:08:02.959645+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46949"
+}
