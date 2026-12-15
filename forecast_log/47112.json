@@ -1,0 +1,784 @@
+{
+ "accessed_at": "2026-12-15T10:12:16.048926+00:00",
+ "close_time": "2026-12-15T13:09:18+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.338905,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001178,
+   "in": 4282,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.017062,
+   "in": 4921,
+   "out": 722,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.036338,
+   "in": 11794,
+   "out": 1275,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025992,
+   "in": 35704,
+   "out": 4844,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.03753,
+   "in": 57492,
+   "out": 3562,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.2198,
+   "in": 29485,
+   "out": 5093,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001005,
+   "in": 2900,
+   "out": 1430,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T13:09:18+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T10:13:34.442458+00:00",
+ "num_forecasters": 23,
+ "open_time": "2026-12-15T10:09:18+00:00",
+ "post_id": 47112,
+ "prediction": {
+  "cdf_size": 10,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.24553539681428574,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.47270365077142856,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.6518347618714285,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.7758644443999999,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.857508412742857,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.9101888095571429,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.9452084920857142,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.9682188889000001,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.9816218571428573,
+    "value": 8.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 8.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.243946,
+  0.469726,
+  0.647998,
+  0.771774,
+  0.853631,
+  0.906843,
+  0.942589,
+  0.966457,
+  0.980824
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47363,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.169241,
+    0.378042,
+    0.576953,
+    0.726414,
+    0.826426,
+    0.896767,
+    0.937438,
+    0.963274,
+    0.97922
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 10,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.16999999999999998,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.3799999999999999,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.5799999999999998,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7299999999999998,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8299999999999997,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.8999999999999997,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9399999999999997,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9649999999999997,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9799999999999998,
+      "value": 8.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.5,
+    "zero_point": null
+   },
+   "question_id": 47363,
+   "reasoning": "(a) About 9\u201311 days until the window (24\u201325 Dec) and the alert publication cutoff of 26 Dec 23:59 UTC. The outcome is known on 26\u201327 Dec.\n\n(b) If nothing changed, the pace is roughly 0.9 attack alerts per day, so a 2-day window gives about 1.8. The count is 0 if activity falls back to the quiet spells.\n\n(c) If the current trend continued, the expected count is about 2, with a range of 0\u20135. The early-December pace was about 13 attack alerts in 11 days, or 1.2 per day, which implies about 2.4. Alerts cluster, so the variance is over-dispersed.\n\n(d) No markets or expert forecasts exist for this. The question creator thinks the count is likely not above 8.\n\n(e) Low scenario: A US\u2013Iran deal or ceasefire reopens the strait, or traffic thins further, so attacks stop. Christmas-period lulls and under-reporting by vessels could also hold the count at 0.\n\n(f) High scenario: A major escalation brings a barrage on anchored tankers, as on 4\u20136 Dec when 5 alerts came in 3 days. Alternatively, the Houthis could launch their threatened Saudi-linked shipping campaign in the Red Sea, adding more alerts. Several alerts for one incident would also push the count up.\n\n(g) Not a traded quantity.\n\nMy distribution is a negative binomial with a mean of about 2.0 and over-dispersion, with some added weight on zero from regime change.\n\nOutcome 0: 17%\nOutcome 1: 21%\nOutcome 2: 20%\nOutcome 3: 15%\nOutcome 4: 10%\nOutcome 5: 7%\nOutcome 6: 4%\nOutcome 7: 2.5%\nOutcome 8: 1.5%\nOutcome above 8: 2%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.169241,
+    0.358262,
+    0.537393,
+    0.676964,
+    0.776976,
+    0.847317,
+    0.897878,
+    0.938549,
+    0.95944
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 10,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.16999999999999998,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.35999999999999993,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.5399999999999999,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.6799999999999999,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.7799999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.8499999999999999,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.8999999999999999,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.94,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.96,
+      "value": 8.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.5,
+    "zero_point": null
+   },
+   "question_id": 47363,
+   "reasoning": "(a) About 9\u201311 days remain until the incident dates (24\u201325 Dec), plus a day or so for alerts to be published by 26 Dec. The outcome is known on about 27 Dec.\n\n(b) If nothing changed, the tempo would be about 0.9 attack alerts per day over the past 30 days, giving roughly 1.8 for a two-day window. Early December ran faster, at about 1.2 per day, which gives about 2.4.\n\n(c) If the current trend continued, the window would likely hold 1\u20133 alerts. The count is overdispersed: alerts cluster in bursts, and there are quiet days. Some of those alerts are Gulf of Aden piracy. A Poisson distribution with mean 2 gives P(0) of about 13%. Overdispersion raises P(0) to roughly 18\u201322% and also fattens the upper tail.\n\n(d) No markets exist for this. The question creator thinks the count is likely no higher than 8. Experts see Hormuz risk as severe, with diplomacy uncertain.\n\n(e) Low scenario: a US\u2013Iran deal or de facto ceasefire holds around Christmas, or traffic shrinks so much that few targets remain. Alternatively, UKMTO reporting stalls over the holiday or vessels stop reporting. The result is 0.\n\n(f) High scenario: a major escalation, such as a Houthi campaign against Jeddah and Red Sea shipping combined with a surge of Iranian strikes on anchored tankers, or a swarm attack on many vessels at once. UKMTO issues many alerts and the count exceeds 8.\n\n(g) Not applicable, since this is not a traded price.\n\nOutcome 0: 17%\nOutcome 1: 19%\nOutcome 2: 18%\nOutcome 3: 14%\nOutcome 4: 10%\nOutcome 5: 7%\nOutcome 6: 5%\nOutcome 7: 4%\nOutcome 8: 2%\nOutcome above 8: 4%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.208801,
+    0.427492,
+    0.606623,
+    0.736304,
+    0.826426,
+    0.886877,
+    0.927548,
+    0.958329,
+    0.97922
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 10,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.21,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.43,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.61,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.74,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.83,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.8899999999999999,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9299999999999999,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.96,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 8.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.5,
+    "zero_point": null
+   },
+   "question_id": 47363,
+   "reasoning": "(a) About 9-11 days remain until the incident dates of 24-25 December. The count is known by roughly 26-27 December.\n\n(b) If nothing changed, the rate would stay near 0.9 attack alerts per day. That gives about 1.8 alerts over the two days, though alerts cluster.\n\n(c) If the current trend continued, early-December tempo was roughly 1 per day, with a 30-day total of 26. Over two days the mean is about 1.8-2. The distribution is overdispersed because attacks cluster and some days have none. Examples are 9-10 Dec and 12-13 Dec with no listed attacks, versus bursts of 3-5 on 4-6 Dec. Ref 244 on 14 Dec suggests activity is continuing.\n\n(d) There are no markets. The question creator thinks the number is likely not higher than 8. Experts rate Hormuz as SEVERE, so attacks are likely to continue. A diplomatic deal could reduce them, and Trump's rejection of Iran's offer suggests this is not imminent.\n\n(e) A low outcome: a ceasefire or a Hormuz reopening deal takes hold, or Iran pauses attacks over the holiday. Traffic is already 80% down, so there are fewer targets. The result would be 0 alerts. Reporting gaps or a different incident date would also lower the count.\n\n(f) A high outcome: a major escalation after the Iran\u2013US talks collapse. Alternatively, the Houthis launch their threatened operations against Saudi shipping, with a wave of attacks on the Red Sea and Hormuz. This would give 6-10 alerts.\n\n(g) Not a traded price.\n\nTreating the count as a negative binomial with mean about 1.9 and overdispersion, I get roughly P(0) \u2248 20%. A regime change toward quiet adds some weight to 0.\n\nOutcome 0: 21%\nOutcome 1: 22%\nOutcome 2: 18%\nOutcome 3: 13%\nOutcome 4: 9%\nOutcome 5: 6%\nOutcome 6: 4%\nOutcome 7: 3%\nOutcome 8: 2%\nOutcome above 8: 2%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.248361,
+    0.486832,
+    0.665963,
+    0.785754,
+    0.865986,
+    0.916547,
+    0.947328,
+    0.968219,
+    0.97922
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 10,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.25,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.49,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.6699999999999999,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7899999999999999,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8699999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9199999999999999,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.95,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.97,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 8.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.5,
+    "zero_point": null
+   },
+   "question_id": 47363,
+   "reasoning": "(a) **Time until known:** The window is 24\u201325 December 2026, and alerts published up to 23:59 UTC on 26 December count. That is about 11\u201312 days from today, 15 December.\n\n(b) **If nothing changed:** No alert with an incident date of 24 or 25 December exists yet. The count today is 0.\n\n(c) **If the current trend continued:** Over the 30 days to 10 December the rate was about 0.9 Attack alerts per day. Early December ran at about 1.2 per day, while late November and parts of October were slower. That implies about 1.5\u20132.5 alerts over a two-day window. Attacks come in clusters, with gaps such as 9\u201310 and 12\u201313 December, so the spread is wide.\n\n(d) **Experts and markets:** JMIC rates the Strait of Hormuz SEVERE and the Gulf of Oman SUBSTANTIAL, so experts expect attacks to continue. US\u2013Iran talks on reopening the strait are unresolved, and Trump has rejected Iran's offer. There is no market for this question.\n\n(e) **Low-outcome scenario:** A diplomatic pause, a quiet spell, or crews not reporting attacks over Christmas gives 0 alerts.\n\n(f) **High-outcome scenario:** A coordinated Iranian strike wave on the anchorages, like 4\u20136 December, coincides with a Houthi move against Saudi-linked shipping near Jeddah. That could give 6 or more alerts.\n\n(g) **Traded price:** Not applicable; this is not a traded price or level.\n\nI model the count as overdispersed with a mean of about 1.8 alerts.\n\nOutcome 0: 25%\nOutcome 1: 24%\nOutcome 2: 18%\nOutcome 3: 12%\nOutcome 4: 8%\nOutcome 5: 5%\nOutcome 6: 3%\nOutcome 7: 2%\nOutcome 8: 1%\nOutcome above 8: 2%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.268141,
+    0.506612,
+    0.685743,
+    0.805534,
+    0.885766,
+    0.936327,
+    0.967108,
+    0.983054,
+    0.994055
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 10,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.27,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.51,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.69,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.8099999999999999,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8899999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.94,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.97,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.985,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.995,
+      "value": 8.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.5,
+    "zero_point": null
+   },
+   "question_id": 47363,
+   "reasoning": "**(a) Time left:** The window is 24\u201325 December, and alerts count if published by 23:59 UTC on 26 December. That is about 11 days from today (15 December).\n\n**(b) If nothing changed:** No alerts with incident dates of 24 or 25 December exist yet, so the count today is 0.\n\n**(c) If the current trend continued:**\n- Over the 30 days to 10 December the dashboard shows about 0.9 Attack alerts per day. Early December ran nearer 1.2 per day, with about 13 alerts between 4 and 14 December.\n- October averaged about 1 per day. November was slower at around 0.6 per day.\n- That gives an expected count of roughly 1.5\u20132 for the two-day window.\n- Attacks come in clusters. There were several on 4\u20136 December, then gaps on 9\u201310 and 12\u201313 December, so the chance of zero is higher than a simple random-arrival model would give.\n- The Red Sea and Gulf of Aden add a small amount: piracy fire like ref 238, and the risk of a Houthi strike near Jeddah or against Saudi-linked shipping.\n\n**(d) Experts and markets:** JMIC rates the Strait of Hormuz SEVERE and the Gulf of Oman SUBSTANTIAL, and the Southern Red Sea, Bab el-Mandeb and Gulf of Aden SUBSTANTIAL. There is no market on this question. The question creator expects the count to be no higher than 8.\n\n**(e) Low-outcome scenario:** A US\u2013Iran understanding to reopen the Strait of Hormuz, or an informal pause in Iranian attacks, brings Hormuz attacks to zero. Very little traffic, plus vessels declining to report, could also leave the window empty.\n\n**(f) High-outcome scenario:** Iran launches a coordinated wave on the anchorages off Fujairah (like 4\u20136 December) as the US blockade escalates. Houthis also strike near Jeddah. Separate references for each vessel could push the count to 5 or more.\n\n**(g)** This is not a traded price, so it does not apply.\n\nOutcome 0: 27%\nOutcome 1: 24%\nOutcome 2: 18%\nOutcome 3: 12%\nOutcome 4: 8%\nOutcome 5: 5%\nOutcome 6: 3%\nOutcome 7: 1.5%\nOutcome 8: 1%\nOutcome above 8: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.297811,
+    0.536282,
+    0.705523,
+    0.815424,
+    0.885766,
+    0.926437,
+    0.957218,
+    0.978109,
+    0.98911
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 10,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.29999999999999993,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5399999999999998,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.7099999999999997,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.8199999999999997,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8899999999999997,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9299999999999997,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9599999999999997,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9799999999999998,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9899999999999998,
+      "value": 8.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.5,
+    "zero_point": null
+   },
+   "question_id": 47363,
+   "reasoning": "**(a) Time left:** The window is 24\u201325 December, and only alerts published by 23:59 UTC on 26 December count. The outcome will be known in about 11 days.\n\n**(b) If nothing changed:** No alerts with 24\u201325 December incident dates exist yet. If the attacks simply stopped, the result would be 0.\n\n**(c) If the current trend continued:**\n- Over the 30 days to 10 December the rate was about 0.9 attack alerts per day.\n- Early December ran faster, at about 1.2\u20131.3 per day (roughly 13 attack alerts between 4 and 14 December).\n- Over a two-day window that implies about 1.8\u20132.6 alerts.\n- Attacks are clustered, though. Five tankers were hit between 4 and 6 December, while 9\u201310 and 12\u201313 December had no attacks I could identify. So two-day windows with zero are common.\n\n**(d) Experts:**\n- JMIC rates the Strait of Hormuz SEVERE.\n- There is no ceasefire. Iran\u2013US talks appear stalled, and Trump has rejected Iran's offer to reopen the strait.\n- The Red Sea is quiet at sea, but the Houthis threatened shipping near Jeddah on 11 December. Gulf of Aden piracy adds a small extra chance of an alert.\n- There are no markets on this.\n\n**(e) Low scenario:**\n- A diplomatic pause or informal de-escalation over the holiday period.\n- Fewer transits, since traffic is already about 80% below normal.\n- Vessels not reporting; UKMTO has said many refuse to. Any of these could give 0.\n\n**(f) High scenario:**\n- Iran launches a coordinated wave against anchored tankers off Fujairah or in Hormuz, as on 4\u20136 December.\n- A renewed Houthi strike on Saudi-linked tankers in the Red Sea.\n- Together these could produce 5 to 8 or more alerts.\n\n**(g)** Not a traded price, so this does not apply.\n\nMy central estimate is a mean of about 1.6\u20131.8, with a wide spread to allow for clustering and the chance of a quiet window.\n\nOutcome 0: 30%\nOutcome 1: 24%\nOutcome 2: 17%\nOutcome 3: 11%\nOutcome 4: 7%\nOutcome 5: 4%\nOutcome 6: 3%\nOutcome 7: 2%\nOutcome 8: 1%\nOutcome above 8: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.287921,
+    0.526392,
+    0.695633,
+    0.805534,
+    0.875876,
+    0.921492,
+    0.952273,
+    0.968219,
+    0.981198
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 10,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.2899999999999999,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5299999999999998,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.6999999999999997,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.8099999999999997,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8799999999999997,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9249999999999997,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9549999999999997,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9699999999999998,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9819999999999998,
+      "value": 8.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.5,
+    "zero_point": null
+   },
+   "question_id": 47363,
+   "reasoning": "(a) **Time left:** The window is 24\u201325 December, and alerts count only if published by 23:59 UTC on 26 December. That is about 11\u201312 days from today (15 December).\n\n(b) **If nothing changed:** No alert dated 24\u201325 December exists yet, so a frozen snapshot would resolve to 0. That is not a realistic baseline, though, because attacks are ongoing.\n\n(c) **If the current trend continued:**\n- Over the 30 days to 10 December the rate was about 0.9 Attack alerts per day.\n- Early December ran at about 1.2 per day (roughly 13 alerts between 4 and 14 December).\n- At those rates, two days gives an expected 1.5\u20132.5 alerts.\n- Attacks are highly clustered, with gaps on 9\u201310 and 12\u201313 December and a burst of five attacks from 4 to 6 December. So the count is overdispersed, and a zero is quite plausible even at this tempo.\n\n(d) **Experts and markets:** JMIC rates the Strait of Hormuz SEVERE and the Gulf of Oman SUBSTANTIAL, and expects attacks to continue. Diplomacy over reopening Hormuz is murky, with no confirmed ceasefire. There is no market on this question.\n\n(e) **Low-outcome scenario:** A US\u2013Iran deal, or a pause around the reopening talks, could halt the attacks. Alternatively, a quiet two-day lull like the earlier gaps, combined with under-reporting by vessels, would give 0.\n\n(f) **High-outcome scenario:** A swarm attack on anchored tankers off Fujairah could produce many alerts, as the 4\u20136 December attacks did. Separately, the Houthis could resume Red Sea strikes after their 11 December threat against Jeddah port, adding alerts on top of Hormuz and piracy incidents. Either could push the count to 5 or more.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\nMy central estimate is a mean of about 1.7 alerts, modelled as a negative binomial with heavy dispersion to reflect clustering and the chance of a diplomatic pause.\n\nOutcome 0: 29%\nOutcome 1: 24%\nOutcome 2: 17%\nOutcome 3: 11%\nOutcome 4: 7%\nOutcome 5: 4.5%\nOutcome 6: 3%\nOutcome 7: 1.5%\nOutcome 8: 1.2%\nOutcome above 8: 1.8%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.278031,
+    0.516502,
+    0.695633,
+    0.815424,
+    0.885766,
+    0.926437,
+    0.957218,
+    0.978109,
+    0.98911
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 10,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.28,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.52,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.7,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.82,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8899999999999999,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.9299999999999999,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.96,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.98,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.99,
+      "value": 8.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 8.5,
+    "zero_point": null
+   },
+   "question_id": 47363,
+   "reasoning": "**(a) Time to resolution:** The window is 24\u201325 December, and only alerts published by 23:59 UTC on 26 December count. That is about 11 days from today, 15 December.\n\n**(b) If nothing changed:** No alert with a 24 or 25 December incident date exists yet. Taken literally, the count today is 0.\n\n**(c) If the current trend continued:**\n- Over the 30 days to 10 December the rate was about 0.9 Attack alerts per day.\n- Early December ran at about 1.2 per day (roughly 13 attacks between 4 and 14 December).\n- On those rates, a two-day window gives an expected count of about 1.8\u20132.4.\n- Attacks cluster, though. Two of the two-day spans in early December (9\u201310 and 12\u201313 December) had no listed attack.\n- So the count is overdispersed, and zero is quite plausible. It also rose sharply after the ceasefire expired (October\u2013December), so the tempo can shift quickly.\n\n**(d) Experts and markets:**\n- JMIC rates the Strait of Hormuz SEVERE and the Gulf of Oman SUBSTANTIAL, which implies attacks will continue.\n- Diplomacy over reopening the strait is unresolved and has no confirmed ceasefire.\n- In the Red Sea, the Houthis have threatened shipping near Jeddah, so there is a small upside risk from that area.\n- Gulf of Aden piracy adds occasional extra incidents.\n\n**(e) Low-outcome scenario:** A US\u2013Iran deal or informal pause to reopen Hormuz happens before Christmas. Alternatively, very thin traffic and under-reporting by vessels leave the window with no alerts.\n\n**(f) High-outcome scenario:** Iran mounts a coordinated salvo on the anchorages off Fujairah, as on 4\u20136 December, while the Houthis begin strikes on Saudi-linked shipping near Jeddah. Together these could produce five or more alerts in two days.\n\n**(g) Traded price:** Not applicable; this is not a traded quantity.\n\nI modelled the count as a negative binomial with a mean of about 1.8 and heavy dispersion.\n\nOutcome 0: 28%\nOutcome 1: 24%\nOutcome 2: 18%\nOutcome 3: 12%\nOutcome 4: 7%\nOutcome 5: 4%\nOutcome 6: 3%\nOutcome 7: 2%\nOutcome 8: 1%\nOutcome above 8: 1%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: UKMTO VRA \"Attack\" alerts with incident dates 24 or 25 December 2026**\n\n**Current state (as of 14\u201315 Dec 2026)**\n\n- **Dashboard snapshot:** The Maritime Security Alerts page was last updated 14/12/2026 17:50. Its ten newest listed alerts include Attack references 234 through 243, all in the UKMTO VRA. Reference 243 (14 Dec, Strait of Hormuz, dhow) is the newest. Reference 235 is an Advisory and would not count.\n- **Newer alert not on that snapshot:** The UKMTO homepage shows a further warning, Ref 244, dated 14 December in the Strait of Hormuz, where a transiting tanker has reported being struck by an unknown projectile. I could not confirm its category or incident date from the dashboard itself.\n- **Recent incident dates:** Reference 240 has incident date 11 Dec at 1535 UTC, 15NM northeast of Khasab, Oman. Reference 241 has incident date 14 Dec at 0005 UTC, 11NM northeast of Limah, Oman. Attacks in the Gulf of Aden on 8 and 11 Dec (refs 238 and 239) are also listed.\n- **Early-December pace:** UKMTO's JMIC update lists refs 230\u2013234 between 4 and 6 Dec, all tanker attacks in the Gulf of Oman. Taken together, the dashboard and JMIC lists show roughly 13 attack-category alerts between 4 and 14 Dec. Gaps with no listed attack I could identify include 9\u201310 Dec and 12\u201313 Dec.\n- **Late November:** UKMTO's weekly overview of 4 Dec lists attacks on 27/11/2026, 28/11/2026 and 02/12/2026 (refs 226\u2013229), and says incident reporting remained consistent with figures observed in Oct, but still significantly higher than prior to the US/Iran MOU ceasefire expiry.\n- **Conflicting signals:** The same 4 Dec overview also states that there were No attacks reported to UKMTO in the last 30 days within the defined area. This appears to refer to a narrower defined area than the VRA, so I treated it as not contradicting the listed alerts. Separately, a Gulf News piece from 11 Dec cites six confirmed attacks and six casualties in the defined area this year, which is much lower than the alert volume. The definitions differ, so I could not reconcile the two.\n- **Geography:** Red Sea and Gulf of Aden activity has been mostly absent. JMIC says No corroborated attack on commercial shipping in the Red Sea has been reported since 24 Aug 2026. The Gulf of Aden attacks on 8 and 11 Dec are the exception.\n- **Political backdrop:** The Strait of Hormuz remains the main hotspot. One report from 11 Dec says UKMTO reports Strait of Hormuz traffic remains 80% below pre-conflict levels. On diplomacy, Trump said over the weekend he's rejecting an offer from Iran to reopen the Strait of Hormuz in an earlier article. A more recent Doha report says Iran says it was told just days ago that Washington wanted to discuss the wording of a proposal to reopen the Strait of Hormuz. I could not find a confirmed current ceasefire or agreement status, and the articles are of mixed dates.\n\n**Scheduled events before the question closes (26 Dec)**\n\n- I found no scheduled negotiation, ceasefire deadline, or other specific event in the window that I could confirm.\n- UKMTO's weekly VRA overviews appear on Fridays (4 Dec, 11 Dec, and earlier Fridays in November). Friday 25 Dec 2026 is Christmas Day, so a release on that date might be moved. I did not find a published schedule.\n\n**Base rates**\n\n- **Recent months:** Early December ran at roughly one attack alert per day, and late November was slower. The 16 Oct overview lists eight attack entries (refs 166\u2013173) under a seven-day heading. A 2 Oct overview reported No recent attacks reported UKMTO in the last 7-days. So activity has swung widely over the year.\n- **Holiday periods:** I found no data on alert volume around Christmas or other holidays, so I have no seasonal base rate.\n\n**How the question resolves if nothing changes**\n\n- The count is the number of distinct Attack-category references in the UKMTO VRA with incident dates of 24 or 25 Dec, as shown on the dashboard, or in individual UKMTO alerts or credible reporting if the dashboard lags. Advisory, Suspicious Activity, Attempted Boarding and Other alerts are excluded.\n- If the early-December tempo continued, the window would likely contain several alerts. If activity fell back to the quieter periods seen in October and early November, it could be zero. I did not find any data after 14 Dec, so I cannot say which regime the period is in.\n\n**Not found**\n\n- Any alert data for 15\u201326 Dec.\n- The exact category and incident date of the 14 Dec Ref 244 alert.\n- A confirmed current status of US\u2013Iran talks or any ceasefire.\n- Any Christmas-period base rate.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Second-pass check: UKMTO VRA \"Attack\" alerts, incident dates 24\u201325 Dec 2026**\n\n**1. Base rate**\n- Over the Iran-conflict period, UKMTO's monthly counts have varied a lot. UKMTO reported 31 attacks in and around the Strait of Hormuz in October, and about 19 in November, as of Nov. 18. Before that, a total of 53 incidents had been reported to the UKMTO between March and September of this year, averaging 10 to 15 incidents total across both Strait of Hormuz and surrounding gulfs in previous months.\n- Per day, that is roughly 0.3\u20131 attack a day. A two-day window would therefore expect about 1\u20132 alerts on average, with quiet spells in between. The first rundown's early-December pace (about 13 in 4\u201314 Dec) is at the high end.\n- I found no Christmas-period data for any year.\n\n**2. Primary source**\n- I could not check the dashboard directly. The search result for the dashboard page is about 90 days old and unreliable, so the first rundown's 14 Dec snapshot is the latest I can rely on.\n- The UKMTO homepage now shows more 14 Dec warnings than the rundown had. One says the second incident location, described in UKMTO Warning 244-26 ... at 5:07 PM UTC the same day, and another refers to UKMTO Warning 245-26. Both are dated 14 Dec, so neither falls in the window. Their categories are not confirmed by what I read.\n- Date discrepancy: one report puts the LNG tanker incident at 0834 GMT on 15th December in its headline. Another says the warning placed it at 17:00 UTC on 14 Dec. These may be the same incident reported on different days, but I could not confirm that.\n\n**3. Strongest evidence against an active window**\n- Traffic is thin, which limits targets. UKMTO said commercial shipping through the strait was still about 80% below pre-conflict levels.\n- Reporting is incomplete. UKMTO has said it is \"struggling to accurately report true number of attacks\", and that many vessels refuse to report.\n- Diplomacy could reduce attacks. Iran's offer to reopen the strait in two days remains on the table if Washington meets its demands. A Doha report says Washington wanted to discuss the wording of a proposal to reopen the Strait of Hormuz. However, Trump has said the US no longer needs an agreement, and I could not confirm any current ceasefire.\n\n**Already decided?** No. No alert with an incident date of 24 or 25 Dec exists in my sources. The 14 Dec alerts fall outside the window.\n\n**Not found**\n- Any dashboard or UKMTO data after 14 Dec.\n- The confirmed category of Refs 244 and 245.\n- Christmas-period alert history.\n- A confirmed current status of US\u2013Iran talks.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T10:13:00.434039+00:00",
+ "scheduled_resolution_time": "2026-12-26T23:59:00+00:00",
+ "status": "forecast",
+ "title": "How many UKMTO 'Attack' alerts will be recorded with incident dates of 24 or 25 December 2026 in the UKMTO Voluntary Reporting Area?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/47112"
+}
