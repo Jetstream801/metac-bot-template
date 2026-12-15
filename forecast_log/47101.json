@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-15T01:36:41.865398+00:00",
+ "close_time": "2026-12-15T04:36:08+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.312648,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000872,
+   "in": 4246,
+   "out": 894,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014144,
+   "in": 3632,
+   "out": 688,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.031882,
+   "in": 9406,
+   "out": 1307,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003366,
+   "in": 27664,
+   "out": 1200,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038531,
+   "in": 65092,
+   "out": 4043,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024741,
+   "in": 27459,
+   "out": 3991,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.19818,
+   "in": 23515,
+   "out": 5206,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000932,
+   "in": 2975,
+   "out": 1269,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T04:36:08+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T01:37:55.480357+00:00",
+ "num_forecasters": 1,
+ "open_time": "2026-12-15T01:36:08+00:00",
+ "post_id": 47101,
+ "prediction": 0.4,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47352,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.4,
+   "question_id": 47352,
+   "reasoning": "(a) About 9\u201311 days remain until the window opens on 24 December and closes on 25 December, with resolution by 26 December.\n\n(b) The status quo is an ongoing escalation with no ceasefire. Houthi claims naming Riyadh sites appear every few days. In a status quo with this tempo, a claim naming Riyadh in a given two-day window is roughly 50-60% likely. Claims often name several sites, but not always Riyadh. Other targets such as Jeddah, Jizan and Najran also draw claims.\n\n(c) A NO scenario: Oman mediation or a Saudi response produces a de facto truce or de-escalation before Christmas. Alternatively, the fighting continues but Saree's claims in those two days name only Jeddah, Jizan, Khamis Mushait or other sites, or there is a lull. Claims are also retaliatory, so a pause in Saudi strikes would cut them. The conflict has been on and off, with gaps such as 20 Nov to 6 Dec, so a two-day window could easily miss.\n\n(d) A YES scenario: The tit-for-tat campaign continues, Saree announces operations against the King Abdullah Financial District, King Khalid Airport or Aramco sites in Riyadh, and the claim falls on 24 or 25 December.\n\nConsiderations: the claimed pace in Dec was high (6, 9, 12, 13-14 Dec), but the pace over six weeks is about 5-6 Riyadh days in 37 days, or about 15% per day. For two days that gives about 28%, and with clustering perhaps 30-40%. Current intensity is higher than the average, which pushes it to around 45%. Over a 10-day horizon, regime change toward a truce or toward further escalation is plausible. The question was also generated with uncertain facts, as this scenario seems synthetic. Moderate probability, a bit below even.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.42,
+   "question_id": 47352,
+   "reasoning": "(a) About 9-11 days remain until the window (24-25 Dec) opens, and the outcome is known by about 26 Dec. That is roughly 11 days in total.\n\n(b) The status quo is an ongoing escalation with no ceasefire and Riyadh-named claims every few days. Whether that produces a claim in this specific two-day window is uncertain. If nothing changes, the tempo suggests a moderate-to-good chance of YES.\n\n(c) A NO scenario: Oman mediation or a Saudi response produces a de facto truce or a lull before 24 Dec. Alternatively, the Houthis shift their claims to Jeddah, Jizan or other southern targets, or make only generic \"Saudi Arabia\" claims. A further possibility is that the window falls in a pause between waves, as with the gap from about 20 Nov to 6 Dec. The claims are also retaliatory, so a pause in Saudi strikes would reduce them. Holiday timing is not a significant factor.\n\n(d) A YES scenario: the tit-for-tat continues, with coalition strikes on Sanaa prompting Saree to announce operations against the King Abdullah Financial District, King Khalid Airport, or Aramco sites in Riyadh. He often names several sites in one statement, and Riyadh is a favoured target. Any claim naming Riyadh on 24 or 25 Dec resolves YES.\n\nEstimate: Riyadh-named claim days ran at roughly 5-8 in the 37 days from 8 Nov to 14 Dec, with higher density in December (6, 9?, 12, 13-14). Early December frequency was about one every 2-3 days, which gives a ~50-65% chance for a 2-day window if the tempo holds. The chance the tempo persists 10 days out is perhaps 60-65%. Escalations in this region often fade or are interrupted by mediation, and the question requires that the claim name Riyadh specifically. Combining these: 0.65 \u00d7 0.6 + 0.35 \u00d7 0.1 \u2248 0.43.\n\nProbability: 42%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.48,
+   "question_id": 47352,
+   "reasoning": "(a) About 9\u201310 days until the window opens on 24 Dec. The outcome is known by 26 Dec, so roughly 11 days in total.\n\n(b) The status quo is an ongoing escalation with no ceasefire. Houthi claims naming Riyadh sites come every few days. Under that status quo, a two-day window has a decent chance of containing a Riyadh-named claim, though not a certain one.\n\n(c) A NO scenario: Saudi Arabia and the Houthis reach a de-escalation through Oman, or the tempo drops around the holidays. Alternatively, the Houthis keep striking but name only Jeddah, Jizan, Abha or other southern targets, or make generic \"Saudi Arabia\" claims. Another NO path is that claims are published but attributed to dates outside the window, or that no credible source reports them.\n\n(d) A YES scenario: the campaign continues at the current pace. Saree issues a statement on 24 or 25 Dec naming the King Abdullah Financial District, King Khalid Airport, Aramco facilities in Riyadh or similar, possibly as retaliation for new coalition strikes on Sanaa.\n\nReasoning on probability: claims naming Riyadh appeared on 6\u20137 Dec, 12 Dec and probably around 9 Dec, with threats on 13\u201314 Dec. That is roughly one every 2\u20134 days in the recent period, so a two-day window gives about a 50\u201365% chance if the tempo holds. Over the next 9 days there is real uncertainty: a truce could take hold, or the tempo could fade. Escalations like this often persist, but they can also pause. The assumption that the tempo holds has maybe a 70% chance, and the chance of a claim in the window given that is about 65%. If the tempo drops, the chance is about 10%. That gives roughly 0.7\u00d70.65 + 0.3\u00d70.1 \u2248 0.49. The Houthis also tend to name Riyadh targets prominently in this scenario. Resolution depends on someone finding the claim, which adds slight downward pressure.\n\nProbability: 48%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47352,
+   "reasoning": "**(a) Time left:** The window is 24\u201325 December 2026, 9\u201310 days from now. Resolution is known by 26 December 23:59 UTC, about 11 days away.\n\n**(b) Status quo outcome:** The status quo is ongoing escalation with no ceasefire, but any specific two-day window most likely contains no Riyadh-named claim. Even at the current tempo, a given 48 hours is roughly a coin flip or a bit less.\n\n**(c) NO scenario:**\n- Omani mediation produces a quiet pause or informal de-escalation before Christmas.\n- Or the Houthis keep attacking but their 24\u201325 December statements name only Jeddah, Jizan, Khamis Mushait, or generic \"Saudi\" targets.\n- Or attacks simply fall on 23 or 26 December, or Saree stays silent about interceptions, as he reportedly did on 14 December.\n\n**(d) YES scenario:** The tit-for-tat cycle continues. Coalition strikes on Sanaa around 22\u201324 December prompt a Saree statement on Al-Masirah claiming drones or missiles at King Khalid Airport, the King Abdullah Financial District, or Aramco facilities in Riyadh.\n\n**Rationale:**\n- **Base rate:** I count about 5\u20136 distinct days with Riyadh-named claims from 8 November to 14 December. That is roughly one every 6\u20137 days over the whole period, with a clear gap from about 20 November to 6 December.\n- **December tempo:** The rate is higher in December (about 6, 12 and 13\u201314 December, plus possibly 9 December), roughly every 2\u20133 days.\n  - At one claim-day every 3 days, the chance of at least one in a two-day window is about 55%.\n  - At the longer-run rate of one every 6\u20137 days, it is about 30%.\n- **Adjustments:**\n  - Claims cluster rather than arriving evenly.\n  - There is about a 10-day horizon in which a pause could emerge, though diplomacy looks stalled.\n  - Some attacks go unclaimed or are claimed without naming Riyadh.\n  - Against that, explicit Houthi threats against the King Abdullah Financial District suggest Riyadh remains a priority target.\n\nWeighing these, I land a bit below even.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47352,
+   "reasoning": "**(a) Time left:** The window is 24\u201325 December 2026 (UTC+3), and resolution is checked by 23:59 UTC on 26 December. That is about 9\u201311 days from today, 15 December.\n\n**(b) Status quo:** Escalation continues with no ceasefire. Riyadh-named Houthi claims have come roughly every three days in December: about 6 December (Faisaliah Tower), 12 December (King Abdullah Financial District and the Gasco facility), plus the 13\u201314 December evacuation warnings. If that tempo holds, a Riyadh-named claim in any given two-day window is somewhat less likely than not, or roughly a coin flip.\n\n**(c) No scenario:** Any of these would produce a No:\n- Omani mediation produces a quiet de-escalation or informal pause before Christmas.\n- The Houthis keep attacking but name only Jeddah, Jizan, Khamis Mushait or \"Saudi Arabia\" generally.\n- Saree claims a Riyadh strike on 23 or 26 December rather than inside the window.\n- An attack happens in the window but goes unclaimed, as with the 14 December interception.\n\n**(d) Yes scenario:** Coalition strikes on Sanaa continue, and Saree issues a retaliatory statement on Al-Masirah on 24 or 25 December. It names King Khalid airport, the financial district, Aramco Riyadh or \"the enemy's capital\", even if the projectiles were intercepted.\n\n**Rationale:**\n- **Base rate:** Confirmed Riyadh-named claim days number about 5\u20136 across 8 November to 14 December, roughly 37 days. That gives a daily rate of about 15%, or roughly 28% for a two-day window.\n- **Recent tempo:** In December the pace has risen to about one claim every three days. At that rate a two-day window has roughly a 50\u201355% chance.\n- **Downward adjustments:**\n  - Claims are irregular; there was a gap of about two weeks in late November.\n  - Some strikes go unclaimed.\n  - The claim must name Riyadh specifically, not just Saudi Arabia.\n  - There are 10 days in which a truce could develop.\n- **Upward adjustments:**\n  - There is no sign of a diplomatic breakthrough.\n  - The Houthis have explicitly threatened Riyadh's financial district.\n  - Interceptions of projectiles still count.\n\nWeighing these, I land somewhat below even odds.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47352,
+   "reasoning": "**(a) Time left:** The window is 24\u201325 December 2026, nine to ten days from now. Resolution is known by 26 December (23:59 UTC) at the latest.\n\n**(b) Status quo:** Escalation is ongoing, with Riyadh-named Houthi claims every few days in December. There is no ceasefire and no Saudi reply to the Omani-mediated initiative. If nothing changes, a Riyadh claim in any given two-day window is plausible but far from certain.\n\n**(c) No scenario:** Any of the following would produce a NO:\n- The Omani channel produces a quiet de-escalation or a mutual pause, so Saree's claims stop.\n- The Houthis keep attacking but name only Jeddah, Jizan, Khamis Mushait, Abha or energy sites outside Riyadh Province.\n- Their statements refer generically to \"Saudi\" targets.\n- The tempo is bursty, and 24\u201325 December falls in a gap like the roughly 20 November to 6 December lull.\n\n**(d) Yes scenario:** Coalition airstrikes on Sanaa continue. Saree issues a statement on 24 or 25 December claiming drone or missile launches at King Khalid International Airport, the King Abdullah Financial District, or another Riyadh site. This would follow through on his recent evacuation warnings, and an interception does not matter for resolution.\n\n**Rationale:**\n- **Base rate:** I count about 5\u20136 Riyadh-named claim days from 8 November to 14 December, roughly 15% per day.\n  - Treating days independently, that gives about 28% for a two-day window.\n  - Using the faster December tempo (about 6, 9 and 12 December, plus the 13\u201314 December warnings), it rises to about 50\u201360%.\n- **Clustering cuts against independence:** Claims come in bursts around retaliation cycles, so the independent-days estimate overstates how evenly they are spread.\n- **Weaker evidence:** Some claims are unverified. Evacuation warnings alone would not count as attack claims.\n- **Ten days of drift:** Both further escalation and a mediated pause are possible before the window opens.\n- **Bottom line:** Weighting the status quo of active escalation against these discounts, I land somewhat below even odds.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47352,
+   "reasoning": "**(a) Time left:** The window is 24\u201325 December 2026 (UTC+3), and the question resolves by 23:59 UTC on 26 December. That is about 9\u201311 days from today, 15 December.\n\n**(b) Status quo:** The campaign is ongoing. In December, Riyadh-named Houthi claims or threats have come roughly every 2\u20133 days: 6\u20137 Dec (Faisaliah Tower), 12 Dec (King Abdullah Financial District and the gas facility feeding Riyadh), and 13\u201314 Dec (evacuation warnings). If that tempo holds, a two-day window has a reasonable but not certain chance of containing a qualifying claim. Absent a claim, the default outcome is NO.\n\n**(c) NO scenario:**\n- Omani mediation produces a quiet pause or de facto truce before the 24th.\n- Or a lull in Saudi airstrikes on Sanaa removes the trigger for retaliation.\n- Or the Houthis keep attacking but name only Jeddah, Jizan, Khamis Mushait, Aramco sites outside Riyadh Province, or \"Saudi Arabia\" generically.\n- Or Saree simply stays silent on 24\u201325 Dec. The 20 Nov to 6 Dec gap shows Riyadh claims are not continuous.\n\n**(d) YES scenario:** Coalition strikes on Sanaa continue. Saree issues an Al-Masirah statement on 24 or 25 Dec claiming drones or missiles at King Khalid Airport, the King Abdullah Financial District or another Riyadh target, even if they were intercepted.\n\n**Rationale:**\n- **Longer-run base rate:** About 5\u20136 Riyadh-named claim days over roughly 37 days gives a per-day rate of about 0.15. That implies about a 28% chance for a two-day window.\n- **Recent tempo:** The December rate is higher, near one claim every 2.5 days, which implies roughly 50\u201360% for a two-day window.\n- **Uncertainty over the next 10 days:** The parties could de-escalate (the Oman channel is open, and the Houthis tabled their own ceasefire initiative) or escalate further. The Houthis have explicitly declared the King Abdullah Financial District a target, which raises the odds of escalation.\n- **Strict naming requirement:** Some attacks are claimed without naming Riyadh, and some Riyadh interceptions went unclaimed (14 Dec). This pushes the estimate down.\n\nWeighing these, I land a bit below even.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47352,
+   "reasoning": "**(a) Time left:** About 9\u201311 days. The window is 24\u201325 December 2026 (UTC+3), and the question resolves by 23:59 UTC on 26 December.\n\n**(b) Status quo:** Escalation is ongoing, with no ceasefire and no Saudi reply to the Houthi proposal. Riyadh-named claims have come roughly every 2\u20134 days in December. Even if that continues, any specific 2-day window is close to a coin flip, not a near-certainty.\n\n**(c) NO scenario:** Any of these would produce a NO:\n- Omani mediation produces a quiet de-facto pause.\n- Coalition strikes on Sanaa ease, removing the Houthis' retaliation trigger.\n- The Houthis keep attacking but name only Jeddah, Jizan or \"Saudi Arabia\" in their 24\u201325 Dec claims.\n- Attacks on Riyadh are intercepted and left unclaimed, as happened on 14 Dec.\n\n**(d) YES scenario:** The tit-for-tat continues. After another round of coalition strikes, Saree issues an evening statement on 24 or 25 Dec claiming drones or missiles at King Khalid International Airport, the King Abdullah Financial District, or Aramco or Gasco sites in Riyadh.\n\n**Rationale:**\n- **Recent frequency:** Confirmed Riyadh-named claim days are about 8 Nov, about 20 Nov, 6\u20137 Dec and 12 Dec. The evacuation warnings on 13\u201314 Dec are threats rather than attack claims, so they would not count as such. The 9 Dec Kingdom Tower strike may also have been claimed. That is roughly 5\u20136 claim days in 37 days, or about 0.15 per day.\n- **Implied probability:** At that rate, the chance of at least one claim in a 2-day window is about 28\u201330%. The December tempo is higher, at roughly one claim every 2\u20133 days, which implies about 50\u201360%.\n- **Discounts:**\n  - Claims are bursty, as the gap from about 20 Nov to 6 Dec shows.\n  - Some Riyadh attacks go unclaimed.\n  - The Omani track could produce a lull.\n  - Escalations of this kind often plateau.\n- **Holding it up:** There is no sign of de-escalation, and the Houthis have explicitly signalled that Riyadh targets are next.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Houthi claims on Riyadh, for the 24\u201325 December 2026 window (as of 15 Dec 2026)**\n\n**Current state**\n- The Houthi\u2013Saudi conflict has re-escalated. The 2022 truce has been shattered, and the escalation is tied to the wider Iran war that began in February 2026 (The renewed fighting has shattered a 2022 UN-brokered truce that had largely halted attacks between the two sides.; the 2026 Houthi strikes on Israel are part of the 2026 Iran war and the Red Sea crisis).\n- Riyadh-specific claims are recent and frequent:\n  - Oct 2026: a strike on Riyadh's airport killed 13 people and disrupted thousands of flights, per a 13 Dec report.\n  - 8 Nov: Saree claimed a series of attacks including on King Khalid International Airport in Riyadh.\n  - 12 Nov: Saree claimed a drone attack on the Aramco company in the enemy Saudi capital, Riyadh. The coalition separately reported a drone intercepted in the Riyadh area.\n  - 5 Dec: the coalition reported a \"decisive military response\" to Houthi attacks on Saudi territory, while the Houthis threatened to target major sites in Riyadh.\n  - 6\u20137 Dec: Saree claimed a drone attack on the Faisaliah Tower, describing it as retaliation for Saudi attacks on Sanaa (a Houthi drone hit Riyadh's Al Faisaliah Tower, leaving limited damage... Saree described the strike as retaliation for Saudi attacks on the capital.). Date sources differ slightly (6 Dec vs. a Sunday statement).\n  - 8\u20139 Dec: Yemen's Houthis struck an iconic tower in the Saudi capital Riyadh, wounding 13 people. Dates vary by time zone (8 Dec US time, 9 Dec in other reports). I did not confirm that a Houthi claim was issued for this strike.\n  - 12 Dec (Saturday evening statement): Saree claimed five operations, including the King Abdullah Financial District and a gas pumping station supplying the capital. A separate report says he claimed attacks in Riyadh and Jeddah province.\n  - 13\u201314 Dec: the coalition said it intercepted Houthi missiles and drones toward Riyadh. Saree broadcast evacuation warnings for the King Abdullah Financial District and Jeddah port, calling them legitimate targets (Houthi military spokesman Yahya Saree broadcast evacuation warnings for Jeddah port and Riyadh's King Abdullah Financial District and described those sites as legitimate targets). The 14 Dec report on the Monday interception says the Houthi movement has not commented on the incident.\n\n**Diplomacy and scheduled events**\n- No ceasefire is in place. While no new comprehensive ceasefire has been announced, the UN continues to pursue diplomatic alternatives to further escalation.\n- A Houthi 7-point proposal sent via Oman on 29 Nov has had no public Saudi reply. The Houthis struck Kingdom Tower on December 9, 2026 \u2014 ten days after submitting a 7-point ceasefire proposal.\n- As of 13\u201314 Dec, there is little sign of progress in diplomacy to end the escalation with the Houthis. Trump has reportedly warned the Houthis but is holding back military involvement (per a 14 Dec report).\n- I found no scheduled talks, truce deadlines, or other events specifically set for 24\u201325 December.\n\n**Base rate**\n- Riyadh-named Houthi claims have occurred on several distinct days in roughly the last six weeks. The tempo rose sharply in early-to-mid December, with Riyadh-named claims or threats almost every few days.\n- Before mid-November, I found no Riyadh-named claims in the sources I checked. Gaps between Riyadh claims in the 12 Nov\u20135 Dec period are unclear.\n- Houthi claims often name multiple sites in a single statement, and some are not matched by Saudi confirmation. Casualty and damage figures are Houthi-sourced and unverified.\n\n**Resolution if nothing changes**\n- The question resolves YES if Saree or the Houthis publish a claim, dated 24 or 25 December (UTC+3), naming Riyadh city or a location inside Riyadh Province. Interceptions and Saudi confirmation are not needed.\n- The claim must name Riyadh or a Riyadh location. A general \"Saudi Arabia\" claim, or one naming only Jeddah or other southern sites, does not count.\n- If the current tempo continues, a Riyadh-named claim in a given two-day window is plausible, but I did not find data on the frequency of claims in any single two-day window.\n- Otherwise, the question resolves NO.\n\n**Gaps and caveats**\n- I could not confirm whether Houthi claims accompanied every Riyadh strike (e.g., the Kingdom Tower strike and the 14 Dec interception).\n- Some sources are secondary or aggregators, and some dates differ by a day across sources.\n- I did not find any reporting from after 14 Dec, so the state of play on 15 Dec is the latest available.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (Riyadh-named Houthi claims)**\n- My searches confirmed Riyadh-named claims on at least four dates: 8 Nov, where Saree named King Khalid airport and Aramco tanks in Riyadh (\"The first operation targeted Khalid International Airport, oil storage tanks, and a distillation tower belonging to Aramco in the Saudi enemy's capital, Riyadh\"); about 20 Nov, when he claimed missiles at King Khalid airport and a Riyadh financial centre (the group had fired a \"large number of cruise missiles\" at King Khalid International Airport and a financial centre in Riyadh); 12 Dec, when he named the King Abdullah Financial District and a gas facility feeding Riyadh (the King Abdullah Financial District in the capital, and ... a \"Gasco\" gas facility feeding Riyadh); and 13\u201314 Dec, with evacuation warnings for the same district.\n- The first rundown says no Riyadh claims were found before mid-November. A Kayhan item names Riyadh and Yanbu, but its date is only approximate (about 86 days before the search); if it is from around September, that contradicts the rundown's claim (Saree said in a statement carried by Al-Masirah television that the first operation targeted sensitive sites in Riyadh).\n- Roughly 5\u20136 distinct Riyadh-named days in the ~5 weeks from 8 Nov to 14 Dec, with the 6\u20137 Dec and 9 Dec items still unverified by me. The 26 Nov claim named King Abdullah Economic City, which I do not count as Riyadh.\n- I found no historical count for 2-day windows.\n\n**Primary source**\n- Saree publishes on X, Telegram and Al-Masirah. I could not open Al-Masirah or his feed directly, so my latest first-hand item is the 12 Dec televised statement, reported as five qualitative military operations against Saudi sites. A 14 Dec report describes evacuation warnings for the same district.\n\n**Evidence against a YES**\n- Diplomacy is open but stalled. The Houthis sent a proposal via Oman on 29\u201330 Nov, with no comment yet from Oman or Saudi Arabia. A Saudi offer of a two-week ceasefire in September is reported but Saudi Arabia did not confirm the report.\n- Claims are retaliatory. The 12 Dec operations followed coalition airstrikes, so a pause in Saudi strikes would likely reduce Riyadh claims.\n- The gap between about 20 Nov and 6 Dec, based on sources I could find, shows Riyadh-named claims are not continuous.\n\n**Already decided?** Nothing I found suggests the outcome is settled. The window falls after the latest reporting.\n\n**Could not find**\n- Any reporting after 14 Dec, or a Saudi response to the Houthi proposal.\n- Confirmation of the \"October\" airport strike that killed 13 people; the rundown's source for it did not appear in my results.\n- A Houthi claim for the 9 Dec Kingdom Tower strike.\n- Any scheduled talks or events for 24\u201325 Dec.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-15T01:37:22.798487+00:00",
+ "scheduled_resolution_time": "2026-12-26T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the Houthis claim responsibility for an attack on Riyadh city or Riyadh Province on December 24 or 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47101"
+}

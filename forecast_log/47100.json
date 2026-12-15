@@ -1,0 +1,223 @@
+{
+ "accessed_at": "2026-12-15T01:36:41.865626+00:00",
+ "close_time": "2026-12-15T04:23:37+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.302639,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000991,
+   "in": 3804,
+   "out": 1222,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011464,
+   "in": 3112,
+   "out": 524,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.027858,
+   "in": 8164,
+   "out": 1153,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003225,
+   "in": 26744,
+   "out": 1098,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037086,
+   "in": 57044,
+   "out": 2763,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.036956,
+   "in": 47965,
+   "out": 4320,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.18402,
+   "in": 20410,
+   "out": 5119,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001039,
+   "in": 2376,
+   "out": 1602,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T04:23:37+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T01:38:39.296851+00:00",
+ "num_forecasters": 303,
+ "open_time": "2026-12-15T01:23:37+00:00",
+ "post_id": 47100,
+ "prediction": 0.40986917514873644,
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "CRITERIA",
+    "why": "The reasoning says \"any mention of Kharkiv Oblast in a Ukrenergo or Kharkivoblenergo post... counts,\" but the criteria require an announcement that an emergency regime is in effect for Kharkiv, not just a mention of the oblast."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47351,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.42,
+   "question_id": 47351,
+   "reasoning": "(a) There are about 10 days until December 25, 2026. The outcome is known once December 25 ends.\n\n(b) If nothing changed, Kharkiv Oblast would have hourly schedules as the baseline. Emergency outages would be announced on some days but not all. The status quo is therefore ambiguous. Emergency outages appeared on about 7 of the first 11 days of December, but not on December 12 or 14.\n\n(c) A No scenario: repairs and a mild spell ease the voltage and equipment problems, and the Christmas holiday cuts industrial demand. Kharkiv would then run on hourly schedules only, or on no schedules at all. No emergency regime would be named for the oblast on that day.\n\n(d) A Yes scenario: a fresh strike on Kharkiv Oblast's high-voltage network or a frost spike forces an emergency regime. Alternatively, the unresolved damage and low voltage keep it in effect. Ukrenergo's morning or evening update would then name Kharkiv Oblast.\n\nThe regime appeared on roughly 60% of days in early December, and the grid is degraded. Even a single mention at any point in the day counts, and Ukrenergo updates often list Kharkiv among emergency regions. Against that, the holiday lowers demand, and the regime does not look continuous. Ten days is long enough for the situation to shift in either direction, so the early-December frequency is the best anchor, discounted a little for the holiday and possible repairs. The scenario also looks somewhat synthetic, which adds uncertainty about how the base rate carries forward.\n\nProbability: 42%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.48,
+   "question_id": 47351,
+   "reasoning": "(a) Time left: about 10 days, from December 15 to December 25, 2026. The question window covers only the single day of December 25.\n\n(b) Status quo: Hourly outage schedules are in force across Kharkiv Oblast nearly all day, and emergency regimes appear in episodes. The research found emergency outages on roughly 7 of the first 11 days of December and none confirmed on December 12 or 14. If the pattern continues unchanged, Dec 25 has a substantial but not dominant chance of an emergency announcement.\n\n(c) No scenario: Christmas Day demand drops, the weather is mild, and no large strike lands around December 23\u201325. Operators then run hourly schedules only, or lift restrictions, and no announcement names Kharkiv Oblast as under emergency outages.\n\n(d) Yes scenario: A strike on the Kharkiv grid or on high-voltage infrastructure around December 24\u201325, or ongoing voltage problems and equipment damage, trigger an emergency regime. Ukrenergo's daily summary then names Kharkiv Oblast. An episode that begins on December 24 and continues into December 25 also counts.\n\nReasoning: The base rate this December is about 50\u201360% of days, which is high. The winter 2025\u201326 sample gave at least 9 days in about 2 months, probably an undercount, and one of those days was December 24, 2025. Christmas Day demand relief is a modest factor in favor of NO. The question's loose criteria also help YES: any mention of Kharkiv Oblast in a Ukrenergo or Kharkivoblenergo post at any point in the day counts, with no minimum duration. The grid is degraded, and Kharkiv is hit often. The daily regime frequency in a degraded system is probably around 40\u201350%.\n\nProbability: 48%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.45,
+   "question_id": 47351,
+   "reasoning": "(a) Today is 2026-12-15, so there are about 10 days until December 25, 2026, and the outcome is known on that day.\n\n(b) The status quo is hourly outage schedules across the oblast, with emergency outages switched on after specific attacks and then lifted. On a given day the status quo is therefore probably NO, though not by a wide margin.\n\n(c) NO scenario: Christmas Day demand is lower, no major strike hits the region in the days before, and the weather is mild. Kharkivoblenergo runs only hourly schedules, or the schedules are even relaxed, and no emergency regime is announced for the oblast.\n\n(d) YES scenario: Russia strikes energy infrastructure in or near Kharkiv Oblast around December 23\u201325, or voltage in the high-voltage network drops in a cold spell. Ukrenergo or Kharkivoblenergo then announces emergency outages naming Kharkiv Oblast, even briefly and even just for the morning. The question needs no minimum duration, and the national notices list the affected regions often.\n\nBase rate: in December 2026, emergency regimes appeared in Kharkiv on about 7 of the first 11 days. The reports for December 12 and 14 suggest they are not continuous. In winter 2025\u201326 there were at least nine days in about two months, probably an undercount, including December 24, 2025. That gives roughly 35\u201355% of days. The one-day window with no minimum duration, and the many ways the regime can be triggered, push toward YES. The holiday demand drop and the reactive nature of the regime push toward NO. Ukrenergo's wording can also be ambiguous about which oblasts are named. I put the probability at about 45%.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47351,
+   "reasoning": "**(a) Time left:** 10 days. The outcome will be known by the end of 25 December 2026, Kyiv time.\n\n**(b) Status quo:** The most recent verified days (12 and 14 December) had hourly schedules only, with no operator-announced emergency regime. If nothing changed, the question would resolve No. However, this \"status quo\" flips every few days.\n\n**(c) No scenario:** No major strike hits the Kharkiv grid in the days before Christmas. Weather is mild, and holiday demand from industry and commerce drops. Kharkivoblenergo runs hourly schedules (\u0413\u041f\u0412) all day, and any outages are point blackouts (\u0437\u043d\u0435\u0441\u0442\u0440\u0443\u043c\u043b\u0435\u043d\u043d\u044f) rather than an announced \u0413\u0410\u0412.\n\n**(d) Yes scenario:** Russia launches a large strike around Christmas, as it did on 25 December 2024 against the energy system, or a cold snap pushes voltage in the high-voltage network down. Ukrenergo then orders emergency outage schedules for Kharkiv Oblast, as it did on 24 December 2025 and on most days in early December 2026.\n\n**Rationale:**\n- **December 2026 frequency:** an emergency regime was reported in Kharkiv Oblast on about 8 of the first 14 days (2\u20135 and 8\u201311 December).\n- **Recent trend:** the last few verified days were hourly-only, which suggests the episodes cluster after attacks and then subside.\n- **Last winter:** at least 9 emergency days in roughly two months, likely an undercount, or about 15\u201325% of days. December 2026 looks markedly worse than that.\n- **Holiday effect:** Christmas cuts commercial and industrial load, which lowers the odds.\n- **Strike risk:** Russia has a history of striking the grid on symbolic dates, and the Kharkiv grid is badly damaged, which raises the odds.\n- **Low bar:** the regime only needs to be in effect at some point during the day, with no minimum duration, which helps Yes somewhat.\n\nWeighing the holiday reduction and the recent hourly-only days against the strike risk and the low bar, I put the probability somewhat below even odds.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47351,
+   "reasoning": "**(a) Time left:** About 10 days. The outcome will be known by the end of December 25, 2026, Kyiv time.\n\n**(b) Status quo:** The most recent verified days (December 12 and 14) had hourly schedules across the whole oblast but no announced emergency regime. If that pattern holds, the question resolves NO. The grid is still badly degraded, though: Kharkiv had the toughest schedules in the country on December 14, with some sub-queues dark for 16 hours.\n\n**(c) NO scenario:** No major new strike hits the eastern grid around December 22\u201325. The Christmas holiday cuts industrial and commercial demand, and the weather is not severely cold. Kharkivoblenergo keeps hourly schedules only. Any local blackouts from shelling are reported as point outages (\u0437\u043d\u0435\u0441\u0442\u0440\u0443\u043c\u043b\u0435\u043d\u043d\u044f), not as an emergency regime.\n\n**(d) YES scenario:** Russia launches a large strike in the days before Christmas, as it did on December 25, 2024, when Kharkiv's energy system was hit. Alternatively, frost pushes voltage in the high-voltage network below safe levels. Either way, Ukrenergo or Kharkivoblenergo announces emergency outage graphs for Kharkiv Oblast at some point on December 25. A brief episode would be enough, since the question sets no minimum duration.\n\n**Rationale:**\n- **Frequency in December 2026:** Emergency regimes covered Kharkiv on roughly 6\u20137 of the first 11 days. The two most recent checked days had none, which suggests the regime comes in episodes after attacks rather than running continuously.\n- **Last winter's rate:** Winter 2025\u201326 had at least nine emergency days in about two months. That count is likely incomplete, so a realistic per-day rate is around 20\u201330% or more. It includes December 24, 2025, the day before Christmas.\n- **Factors pushing YES:**\n  - Damage and voltage problems can trigger the regime without a fresh strike.\n  - Mid-winter heating demand stays high.\n  - Russia has a record of striking around holidays.\n  - Any announcement at any hour of the day counts.\n- **Factors pushing NO:**\n  - Holiday demand is lower.\n  - The status quo tilt over the last few days points to hourly schedules only.\n\nTaken together, I put the chance somewhat below even.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.38,
+   "question_id": 47351,
+   "reasoning": "(a) **Time left:** The outcome will be known on December 25, 2026, 10 days from now. Resolution comes from same-day operator announcements.\n\n(b) **Status quo:** The baseline is hourly outage schedules across the whole day in Kharkiv Oblast. Emergency regimes are layered on intermittently. The most recent verified days (Dec 12 and 14) were hourly-only. So if nothing changes, this resolves NO.\n\n(c) **NO scenario:** No major strike lands on the eastern grid around Dec 22\u201325, and repairs make some progress. Holiday demand falls, so Kharkivoblenergo runs only hourly schedules (\u0413\u041f\u0412) on Christmas Day and Ukrenergo names no regions under emergency outages.\n\n(d) **YES scenario:** Russia carries out a large combined strike just before or on Christmas, as it did on Dec 25, 2024. Or a frost spike combined with low high-voltage voltage pushes Ukrenergo to order emergency outages (\u0413\u0410\u0412) in the eastern oblasts. Kharkiv, being the most vulnerable, is named, even if only for a few morning hours.\n\n**Rationale:**\n- **Recent frequency is high but fading.** Emergency regimes in Kharkiv Oblast hit about 7 of the first 11 days of December 2026. The most recent verified days were hourly-only, which suggests the regime is episodic and tied to attacks.\n- **Last winter's base rate is lower.** In 2025\u201326 I count at least 9 regime days over about two months, likely an undercount. That implies roughly a 20\u201330% daily rate in a bad winter.\n- **This winter is worse.** The grid is more degraded, Kharkiv has the harshest schedules in the country (16 hours dark for some subqueues), and low voltage can trigger the regime without a fresh strike. That pushes the rate up.\n- **The question is lenient.** Any announcement at any point in the day counts, and even brief morning emergency outages are common.\n- **Christmas cuts both ways.** Lower industrial and commercial demand pulls the probability down. Russia's history of holiday-timed strikes pulls it up: Dec 25, 2024, and Christmas Eve 2025, when Kharkiv was under emergency graphs.\n\nWeighing the status quo (hourly-only) against a fairly high hazard rate, I land somewhat below even odds.\n\nProbability: 38%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47351,
+   "reasoning": "(a) **Time left:** About 10 days. The outcome will be known by the end of December 25, 2026, Kyiv time.\n\n(b) **Status quo:** The latest days I could check (December 12 and 14) showed hourly schedules only, with no operator-announced emergency regime for Kharkiv Oblast. If nothing changed, the answer would be NO. However, the regime has switched on and off often this month.\n\n(c) **No scenario:** The coming week brings no major strike on the Kharkiv grid. The weather stays moderate, and repairs nudge up voltage in the high-voltage network. On Christmas Day, low industrial and commercial demand lets Kharkivoblenergo run hourly schedules only, perhaps relaxed ones. Any local blackouts from shelling are reported as point outages (\u0437\u043d\u0435\u0441\u0442\u0440\u0443\u043c\u043b\u0435\u043d\u043d\u044f), not as an emergency regime.\n\n(d) **Yes scenario:** Russia strikes the energy system around the holiday. It hit the grid on Christmas morning in 2024 and again just before Christmas in 2025. Alternatively, a cold snap lowers voltage on an already damaged network. Either way, Ukrenergo orders emergency outages in Kharkiv Oblast at some point on the 25th, or a regime that started on the 24th is still reported in effect after midnight. Even a brief episode counts.\n\n**Rationale:**\n- **Frequency this month:** In December 2026 the emergency regime was announced for Kharkiv Oblast on roughly 6\u20137 of the first 11 days. The frequency then appears to have dropped, with December 12 and 14 hourly-only.\n- **Last season:** The 2025\u201326 season shows at least 9 emergency days in about two months, which is likely an undercount. That includes December 24, 2025, though December 15, 2025 was hourly-only.\n- **The bar is low:** Any announcement at any time of day counts, and the grid is degraded enough that the regime can be triggered without a fresh strike.\n- **Factors pulling toward NO:**\n  - The status quo is currently hourly schedules only.\n  - The holiday cuts demand.\n  - The regime is episodic, reacting to specific attacks.\n- **Holiday strike risk:** Russia's pattern of striking around holidays partly offsets the reduced demand.\n\nWeighing the status quo and the holiday against the high frequency of episodes and the low bar, I put the chance somewhat below even.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.4,
+   "question_id": 47351,
+   "reasoning": "**(a) Time left:** The outcome will be known on December 25, 2026, 10 days from now. It is settled by operator announcements on that day.\n\n**(b) Status quo:** Kharkiv Oblast is in a degraded grid state. Hourly schedules run all day, with some sub-queues dark for up to 16 hours. Emergency regimes switch on intermittently.\n- **Early December:** the regime was in effect on most days (3, 4, 5, 8, 9, 10, 11 Dec).\n- **Last checked days:** December 12 and 14 appear to have had hourly schedules only.\n- **Default for any given day:** hourly schedules only, with emergency outages coming in frequent bursts rather than running continuously.\n\n**(c) NO scenario:** No major strike hits in the days before Christmas, and repair crews make progress. Holiday demand drops as industry and commerce close. Kharkivoblenergo runs only hourly schedules on December 25, perhaps even softened ones, and announces no \u0413\u0410\u0412.\n\n**(d) YES scenario:** Russia launches a large strike on the energy system around the holiday. It did this on December 25, 2024, when Kharkiv was hit, and holiday-timed attacks have a precedent. Alternatively, a frost spikes residential load while high-voltage voltage stays low. Either way, Ukrenergo orders emergency outages and Kharkivoblenergo announces \u0413\u0410\u0412 for the oblast for at least part of the day. Brief activations count, so even a short episode resolves YES.\n\n**Rationale:**\n- **Frequency now:** In December 2026 the regime has appeared on roughly 60% of days so far. That rate fell in the most recent days, which suggests episodes cluster around attacks.\n- **Frequency last winter:** I found at least 9 confirmed days in about 60, so at least 15%. This is likely an undercount, and this year's grid is in worse shape.\n- **Low bar:** Even a brief activation counts, which pushes the daily probability up.\n- **Christmas:** Lower holiday demand pulls it down. Russia's habit of timing strikes to holidays pulls it back up.\n- **Status quo weighting:** Giving extra weight to the most recent observations (hourly schedules only), I put the daily probability somewhat below even.\n\nProbability: 40%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Bottom line for the rundown:** Emergency outage regimes were announced for Kharkiv Oblast on several days in early-to-mid December 2026, and hourly schedules were in force on every day I could check, including December 14. I could not find anything scheduled for December 25 or any official outlook for the winter.\n\n**Current state (as of Dec 14\u201315, 2026)**\n\n- **Emergency regime, early December:** Kharkivoblenergo announced emergency outage graphs on December 4, saying they were introduced in Kharkiv Oblast due to forced restrictions on power supply. On December 5, Ukrenergo said Kharkiv Oblast had been moved to emergency outages, after 13:00 that Saturday, and hourly schedules in the region were not in effect at that time.\n- **Repeated announcements:** Kharkivoblenergo reported emergency outages starting on the morning of December 8, December 9, and December 10. On December 11, it said emergency outage graphs were introduced because of a difficult situation in the power system.\n- **December 12:** The operator's published schedule for that day lists only hourly outage graphs (\u0413\u041f\u0412) for the whole day, with no outage graphs in effect in the city of Kharkiv. I did not find a report of an emergency regime for December 12 itself. A third-party page mentions emergency outages caused by damaged equipment in Kharkiv and Dnipropetrovsk, but I could not confirm its date or whether it was an operator announcement.\n- **December 14:** Hourly schedules applied across the oblast for the full day, linked to a difficult power-system situation after Russian shelling. Kharkiv Oblast had the toughest schedule in the country, with some subqueues without power for 16 hours. Glavred also reported that emergency de-energizations were introduced in Dnipropetrovsk and Kharkiv oblasts due to damage to network equipment. Those are local faults rather than an operator-announced regime, so they would not count under the criteria.\n\n**Scheduled before the question closes**\n\n- I found no scheduled maintenance, policy change, or announced end date for the emergency regime. Operators say schedules can change depending on the situation in the power system.\n- Ukrenergo's statements tie the restrictions to attack damage, and repairs are to begin once the security situation allows, so there is no fixed timeline.\n- I found no information on December 25 specifically, which is a public holiday in Ukraine's Catholic calendar, nor any forecast of winter demand or attack tempo.\n\n**Base rate**\n\n- I could not find a longer history of how often emergency regimes were declared in Kharkiv Oblast in the 2025\u201326 heating season, so I cannot give a reliable frequency. The December 2026 pattern is that the regime appeared on at least five of roughly eleven days (Dec 2, 4, 5, 8, 9, 10, 11), with hourly schedules on almost every day.\n- The December 12 and 14 reports suggest the regime is not continuous. It appears to be switched on after specific attacks and then lifted, though the reporting does not give a clear pattern.\n\n**Resolution if nothing changes**\n\n- The question resolves YES only if Ukrenergo or Kharkivoblenergo (or credible reporting of their announcement) says an emergency regime is in effect for Kharkiv Oblast or Kharkiv city on December 25, 2026. Point blackouts from shelling or network faults, and hourly schedules alone, do not count.\n- Given the December pattern, emergency regimes have been announced frequently but not every day. Hourly schedules are the baseline on most days, and the most recent day I could verify (December 14) showed hourly schedules without a clearly announced emergency regime.\n- Kharkiv Oblast is covered by daily power-situation reporting, so the annulment condition is unlikely to apply.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** I found no sign that the question is already decided. The emergency regime in Kharkiv Oblast has come and gone in short episodes, and I could not find any source for December 25, 2026.\n\n**1. Base rate (partial counts, not exhaustive)**\n- **Winter 2025\u201326, Kharkiv emergency regimes I found:** 8 Dec 2025 (Kharkivoblenergo announced emergency outage graphs after missile attacks on energy facilities); 24 Dec 2025 (the eve of Christmas, applied on Ukrenergo's instruction); and 8, 9, 13, 23, 27 and 30 January 2026 (for example, on 13 January the city and oblast introduced emergency outage graphs). That is at least nine days in about two months, so it is likely an undercount.\n- **Same point in the 2025 season:** the 15 December 2025 schedule was hourly-only for the whole oblast, with no emergency regime.\n- **December 2026, confirmed in my searches:** 5 December (Kharkiv Oblast was moved to emergency outages), 9 December (Ukrenergo named Kharkiv among three oblasts), and 10 December (emergency outages were introduced in Dnipropetrovsk, Kharkiv and Zaporizhzhia oblasts).\n- **Not found:** any 25 December 2025 announcement, and any full-season count. I did not search 25 December 2025.\n\n**2. Primary source**\n- I could not retrieve Kharkivoblenergo's or Ukrenergo's Telegram pages, so I have no first-hand latest value from them.\n- The only 15 December 2026 schedule I found is a third-party aggregator (bezsvitla.com.ua). It lists hourly outage graphs for Kharkiv city, not an emergency regime, and it is not the operator.\n- Many \"15 December\" schedule pages in the results are for 2025, not 2026. Do not use them as evidence for this year.\n\n**3. Strongest evidence against an outcome of YES**\n- Emergency regimes are reactive. Operators say they will be cancelled after the energy system stabilises, so each episode is tied to a specific attack and has no fixed end.\n- Hourly-only days are common. The first rundown's 12 and 14 December readings were hourly-only, and I could not verify the 14 December figure myself.\n- The December 2026 episodes I confirmed (5, 9, 10) are separated by days without a confirmed regime.\n- Against that, the January 2026 reports show the emergency graphs running alongside hourly schedules, so the two can coexist.\n\n**Annulment:** Kharkiv is covered by daily reporting, so annulment looks unlikely.\n\n**Could not find:** operator pages for December 2026, any 25 December 2026 notice, any winter outlook, or a complete count of regime days in the 2025\u201326 season.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-15T01:38:02.232117+00:00",
+ "scheduled_resolution_time": "2026-12-25T22:00:00+00:00",
+ "status": "forecast",
+ "title": "Will emergency (\u0430\u0432\u0430\u0440\u0456\u0439\u043d\u0456) power outages be in effect in Kharkiv Oblast at any point on December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47100"
+}
