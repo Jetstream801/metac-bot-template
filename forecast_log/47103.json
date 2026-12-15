@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-15T02:22:20.089093+00:00",
+ "close_time": "2026-12-15T05:11:56+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.266699,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000872,
+   "in": 3873,
+   "out": 970,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011724,
+   "in": 3102,
+   "out": 552,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02925,
+   "in": 8060,
+   "out": 1313,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003288,
+   "in": 26362,
+   "out": 1303,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024657,
+   "in": 35325,
+   "out": 2250,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024444,
+   "in": 28380,
+   "out": 3212,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.1716,
+   "in": 20150,
+   "out": 4550,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000864,
+   "in": 2355,
+   "out": 1256,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T05:11:56+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T02:23:21.932562+00:00",
+ "num_forecasters": 176,
+ "open_time": "2026-12-15T02:11:56+00:00",
+ "post_id": 47103,
+ "prediction": 0.26340747051490726,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47354,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.33,
+   "question_id": 47354,
+   "reasoning": "(a) About 10 days remain until December 25, 2026. The CF6 entry should be posted that morning or shortly after.\n\n(b) The status quo is NO. Snow depth is only about 0.3\u20130.4 inch as of December 12\u201313, and a mild, dry December is under way. If nothing changes, the thin cover melts or sublimates and Christmas morning shows 0 or a trace.\n\n(c) A NO scenario: a ridge or Pacific-flow warm spell around December 15\u201322 melts the thin pack. Rain or a mix near December 19 would remove it. Christmas week then stays dry, or its precipitation falls as rain in the valley, leaving a depth of 0 or a trace. Valley inversions could preserve some snow, but a thin pack usually erodes. The outlooks are for a below-normal snow season, with snowpack at 65% of median and a warm, dry December.\n\n(d) A YES scenario: a cold air mass settles into the valley, with an inversion and arctic intrusion. Alternatively, a storm around December 20\u201325 deposits 2 inches or more of snow that stays cold enough to remain through the morning of the 25th. Missoula often gets this kind of snow from late-December systems, and once 3\u20134 inches is down, cold inversions keep it in place.\n\nThe climatological rate is about 55%, but it is conditional on the current state. The current cover is minimal and the month has been warm. The pattern memory is weak at 10 days, so the forecast leans on climatology with a downward adjustment. Recent years (2023\u20132025) all failed. Mild Decembers with a low snowpack correlate with lower odds, so I estimate about 33%.\n\nProbability: 33%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.3,
+   "question_id": 47354,
+   "reasoning": "(a) About 10 days remain until the Christmas morning observation (Dec 25, 2026), with the CF6 data available shortly after.\n\n(b) The status quo is NO. Snow depth is currently about 0.3\u20130.4 inch, below the 1-inch threshold, and the month has been warm and dry. With a mild pattern and forecast highs in the 40s through about Dec 20, that thin cover likely melts.\n\n(c) NO scenario: the mid-December systems bring rain or mixed precipitation and temperatures stay above normal. The thin cover melts by about Dec 20, and no significant storm arrives before Dec 24. Alternatively, a storm arrives but valley snow turns to rain, or snow accumulates but a warm spell or rain melts it before Christmas. Christmas morning then shows 0 or a trace.\n\n(d) YES scenario: a pattern change brings colder air with a storm around Dec 19\u201324 that leaves at least 1 inch on the valley floor. Cold temperatures keep it on the ground through Christmas morning. Missoula's valley inversions help preserve snow once it falls, and a storm in the final days before Christmas could easily deliver 1\u20133 inches.\n\nReasoning: The climatological base rate is about 55\u201360%, but this year is adjusted downward. The month is warm and dry, mountain snowpack is only 65% of median, seasonal outlooks are below normal, and the recent run of Christmases without snow suggests a warm trend. With 10 days of uncertainty, the forecast has little skill beyond persistence. Missoula's snow cover often comes and goes, so a late-month storm is plausible, and the ground is currently near-bare. Conditional on a new snowfall in Dec 20\u201324, the chance of at least 1 inch lasting to Christmas morning is maybe 50%, and the chance of such a snowfall is perhaps 50%. Some chance remains that the current snow persists or grows with the Dec 13\u201315 and Dec 19 systems. The almanac \"snowstorm\" hint is low-skill. I estimate about 30%.\n\nProbability: 30%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.33,
+   "question_id": 47354,
+   "reasoning": "(a) Ten days remain until the December 25 12Z observation, so the outcome is known on December 25-26.\n\n(b) If nothing changed, the answer is NO. Snow cover is currently only about 0.3-0.4 inch, which is below the 1-inch threshold, and the month has been warm and dry.\n\n(c) NO scenario: Mild Pacific flow continues through December 15-20. Any thin snow melts or turns to rain, and a mixed or rainy system near December 19-20 clears out what is left. Christmas morning has bare ground or a trace. This fits the recent run of three straight non-white Christmases, the seasonal outlook of about 25% below-normal snow, the 65% of median snowpack, and the +8\u00b0F anomaly so far this month.\n\n(d) YES scenario: A cold arctic or Pacific system between about December 20 and 24 brings 2 or more inches of valley snow. Cold air then holds it in place through Christmas morning. Missoula's inversions help preserve snow once it has fallen, and the late-December climatological snowfall rate is high.\n\nReasoning: The climatological base rate is about 55-60%, but it is conditional on the pattern. This December has a warm, dry start and little snow on the ground. The base rate of snow on the ground at Christmas, given little snow on December 15, is lower, probably 30-40%. Snow can still arrive in the last week, since late December is the snowiest stretch of the year, and a fresh inch or two is easy to get. Persistence of the thin snow is unlikely, so the outcome depends almost entirely on new snow in December 20-24. The forecasts I have show highs of 40-42\u00b0F through about December 20 and a possible icy mix, which is somewhat unfavorable. Ridge-dominated patterns often persist, and La Ni\u00f1a-ish outlooks are mixed. I estimate about 33%.\n\nProbability: 33%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.24,
+   "question_id": 47354,
+   "reasoning": "(a) **Time left:** About 10 days. The outcome is set by the 12Z (5 a.m.) snow-depth observation on December 25, 2026, and is published in the CF6/CLI reports later that day.\n\n(b) **Status quo:** NO. Snow on the ground is about 0.3\u20130.4 inch, below the 1-inch threshold. Forecasts for December 14\u201320 show highs around 40\u201342\u00b0F, which would likely melt even that thin cover.\n\n(c) **NO scenario:** The mild Pacific pattern continues. The December 19\u201320 system brings rain or an icy mix to the valley floor while snow levels stay at 4,000\u20135,000 ft. Any snow in the December 21\u201324 window is light or melts quickly, and Christmas morning reports 0 or a trace. This would repeat 2023\u20132025.\n\n(d) **YES scenario:** A colder trough arrives around December 21\u201324 and drops snow levels to the valley floor. It delivers 1\u20133+ inches at KMSO, and cold enough air follows that at least an inch survives to the 12Z observation on Christmas morning.\n\n**Rationale:** The unconditional base rate is about 50\u201363%. Conditioning on what we know now cuts that sharply:\n- The ground is essentially bare 10 days out.\n- December has been +8\u00b0F with little precipitation.\n- Snowpack is around 65% of median.\n- Seasonal outlooks call for below-normal snow.\n- The near-term forecast is warm through about December 20.\n\nYES therefore needs a fresh accumulating valley snow in roughly the last four days before Christmas, with temperatures cold enough to keep it. That happens fairly often in a Missoula December but is far from the default. Model skill at 10+ days is low, so I can't rule it out. Weighting the status quo heavily, I put the chance at roughly a quarter.\n\nProbability: 24%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.25,
+   "question_id": 47354,
+   "reasoning": "(a) **Time left:** About 10 days. The answer will be known from the 12Z (5 a.m. local) observation on December 25, 2026, which appears in the CF6/CLI reports that day or the next.\n\n(b) **Status quo:** NO. The ground has only about 0.3\u20130.4 inch of snow, below the 1-inch threshold. Forecasts show highs of 40\u201342\u00b0F through about December 20, so even that thin cover is likely to melt.\n\n(c) **NO scenario:** The mild pattern continues through December 20 and melts the remaining snow. Any late-week systems arrive with snow levels of 4,000\u20135,000 ft, giving rain or a mix on the valley floor. Light snow on December 23\u201324 adds a trace to half an inch, or a dusting melts before Christmas morning. The depth reads 0 or T.\n\n(d) **YES scenario:** After the \"icy mix\" around December 20, a colder trough or arctic air moves in during December 21\u201324. It brings 1\u20133 inches of valley snow to Missoula, and cold temperatures keep at least an inch on the ground at the 12Z observation.\n\n**Rationale:** The unconditional base rate for a white Christmas in Missoula is about 50\u201360%. Much of that comes from years with snow cover already established by mid-December, which 2026 does not have. This December has been 8\u00b0F above normal and dry. Snowpack is about 65% of median, and seasonal outlooks call for below-normal snow, consistent with three straight brown Christmases. YES therefore depends almost entirely on a fresh valley snowfall of at least 1 inch in roughly the December 21\u201324 window that also survives until morning. Missoula sees that in a given 4-day late-December window perhaps 30\u201335% of the time in normal conditions, and less in a warm regime. A possible pattern change around December 19\u201320 keeps this from being lower. The almanac's \"snowstorm\" call carries essentially no skill, so I give it no weight.\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.28,
+   "question_id": 47354,
+   "reasoning": "(a) **Time left:** About 10 days. The answer will be known from the 12Z (5 a.m.) snow-depth observation on December 25, 2026, which appears in the CF6/CLI reports that day or the next.\n\n(b) **Status quo:** NO. The ground has roughly 0.3\u20130.4 inch of snow, below the 1-inch threshold. Forecast highs of about 40\u201342\u00b0F through December 20 would likely melt even that. If nothing changes, Christmas morning shows 0 or a trace.\n\n(c) **NO scenario:** The mild Pacific pattern continues through about December 20. Any precipitation falls as rain or an icy mix in the valley, and snow levels stay above the valley floor. Either no storm arrives December 21\u201324, or one brings only flurries or a dusting. The depth reads 0 or T on December 25. This is how 2023\u20132025 played out.\n\n(d) **YES scenario:** A colder trough or arctic intrusion arrives around December 20\u201324. It brings a valley-floor snow event of 1\u20134 inches. Temperatures stay cold enough, with typical December valley inversions, for at least an inch to survive to the Christmas morning observation.\n\n**Rationale:**\n- **Base rate:** The unconditional chance of a white Christmas at Missoula is roughly 50\u201363%.\n- **Thin cover now:** That rate includes many years with a durable snowpack in place by mid-December. This year has essentially none, which removes the \"persistence\" route to YES. In those years, the chance depends almost entirely on a fresh snowfall in the last few days before Christmas.\n- **Warm setup:** December has been warm (+8\u00b0F) and dry. The forecast stays mild through about December 20, and the seasonal outlook calls for below-normal snow. All of this pushes down from the base rate.\n- **Remaining uncertainty:** December is Missoula's snowiest month, and a single storm can produce an inch of cover. A 10-day horizon leaves real room for a pattern change.\n- **Almanac call:** The almanac's \"snowstorm Dec 24\u201326\" has negligible skill and gets no weight.\n\nI estimate roughly a 25\u201335% chance and settle near the low end, given the status-quo weight.\n\nProbability: 28%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.24,
+   "question_id": 47354,
+   "reasoning": "**(a) Time left:** About 10 days. The value is the 12Z snow-depth observation on December 25, 2026, and should appear in the CF6/CLI reports that day or the next.\n\n**(b) Status quo:** NO. Missoula has only about 0.3\u20130.4 inch on the ground, below the 1-inch threshold. Forecasts for December 14\u201320 show highs of 40\u201342\u00b0F, which would likely melt even that.\n\n**(c) NO scenario:** The mild Pacific pattern continues. Highs in the 40s around December 15\u201320 clear the thin cover. Any system before Christmas brings valley rain, a wintry mix, or under an inch of snow, as with the December 13\u201315 system's rising snow levels. The Christmas morning depth reads 0 or T. This matches 2023\u20132025 and fits a month running 8\u00b0F above normal with snowpack near 65% of median.\n\n**(d) YES scenario:** A colder pattern sets in after about December 20. A storm around December 19\u201324 drops 1\u20133+ inches of snow on the valley floor, possibly the rain/snow event some outlets showed for around December 19. Temperatures stay cold enough that at least an inch survives to the 12Z observation on December 25.\n\n**Rationale:**\n- **Base rate:** The unconditional climatological rate is about 50\u201363%.\n- **Current conditions push well below that.** The ground is essentially bare. The month is running much warmer and drier than normal. The near-term forecast is warm. Seasonal outlooks call for below-normal snow.\n- **What YES needs:** In effect, the question depends on whether a valley-level snowfall of an inch or more lands in roughly the last 4\u20135 days before Christmas and survives.\n- **Odds of that:** In Missoula, starting from bare ground, the chance of that is perhaps 20\u201330%. Valley inversions in late December do help snow persist once it falls.\n- **Almanac signal:** The almanac \"snowstorm Dec 24\u201326\" has no skill and I give it no weight.\n\nWeighting the status quo heavily, I land somewhat below 30%.\n\nProbability: 24%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.25,
+   "question_id": 47354,
+   "reasoning": "(a) **Time left:** About 10 days. The answer comes from the 12Z (5 a.m. local) snow depth at KMSO on December 25, 2026. It will appear in the CF6/CLI reports that day or the next.\n\n(b) **Status quo:** No. The ground has at most a trace to about 0.3\u20130.4 inch of snow, which would be recorded as \"T.\" Forecasts for December 14\u201320 show valley highs of about 40\u201342\u00b0F, and snow levels have been rising to 4,000\u20135,000 ft. Whatever thin cover exists is likely to melt.\n\n(c) **No scenario:** The mild Pacific pattern holds through about December 20, and the valley floor goes bare. Systems on December 21\u201324 either miss, bring rain or a wintry mix to the valley floor, or drop under an inch that compacts or melts by Christmas morning. The depth reads 0 or T.\n\n(d) **Yes scenario:** A colder trough moves in during the last days before Christmas, perhaps the snowstorm the almanac suggests for December 24\u201326. It drops 1\u20133 inches of snow on the valley floor on December 23\u201324, with cold enough nights to keep at least an inch on the ground at the 12Z reading.\n\n**Rationale:**\n- **Base rate:** The unconditional climatological chance is about 50\u201363%.\n- **Conditioning on now:** That base rate overstates the odds here. Ten days out the valley floor is nearly bare, the month has run 8\u00b0F above normal, mountain snowpack is about 65% of median, the seasonal outlook is below normal, and the near-term forecast is warm. In most white Christmases at Missoula, snow cover is already established in mid-December. Here a YES essentially requires a fresh accumulation of at least 1 inch on the valley floor in a roughly four-day window (December 21\u201324) that survives to the morning reading.\n- **Why it isn't lower:** December is Missoula's snowiest month, and the late-December pattern is genuinely uncertain this far out. The December 19\u201320 period also hints at mixed precipitation, so the window for snow isn't closed.\n- **Three straight non-white Christmases:** These say little about this year on their own, but they fit the current dry, warm regime.\n\nWeighting the status quo, I land well below climatology, around a quarter.\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Bottom line for the rundown:** Missoula had a thin snow cover (about 0.3\u20130.4 inch) in mid-December 2026, and I found no forecast covering December 25 itself. The historical base rate for a white Christmas at Missoula is roughly 50\u201370%, depending on the source.\n\n**Current state (as of about December 11\u201313, 2026)**\n- Weather Underground's KMSO station page showed a snow depth of 0.3 inch on December 12, with a low of 21\u00b0F that night. Snow accumulations less than one inch. were forecast for the following days.\n- Another Weather Underground page, dated December 11, showed a snow depth of 0.4 inch. Its daily summary recorded 1.3 inches of snow that day, but that figure seems to be for the day's precipitation, not the depth on the ground.\n- Precip.ai reported a 0.3-inch depth with a 7-day peak of 0.3 inch. That page's last snow fell on December 13. Its figures for the 24 hours and 7 days are reported as totals, so I'm not treating them as the depth on the ground.\n- Precip.ai also showed a 3.1-inch depth on December 5, but that is stale and does not describe current conditions.\n- The NWS winter weather advisories I found for December 2, 4, and 10 covered Salmon and Lemhi County in Idaho, not Missoula. I found no Missoula-specific advisory for December 2026.\n- The Weather Underground 10-day page listed Saturday, December 19, as rain/snow at 35\u00b0F/29\u00b0F, with snow amounts shown as 1.3\u20131.7 inches. Those amounts are unlabeled and may be liquid or snow, and the page gives no forecast for December 25.\n\n**Scheduled before the question closes**\n- I found no scheduled event or NWS product that pins down Christmas Day snow in Missoula. Its outlooks and the forecast for Dec 22\u201325 are not in my results, and I did not check the Climate Prediction Center's outlooks.\n- The Weather Underground snippet points to a possible snow event around December 19, which would be the most relevant near-term input. Its amounts are not clear enough to use as a forecast.\n\n**Base rate**\n- A white Christmas means at least 1 inch on the ground at the 5 a.m. morning measurement. A white Christmas requires at least 1 inch of snow on the ground for the morning measurement on December 25. That is the definition the National Weather Service and NOAA use.\n- Estimates for Missoula differ by source. Weathertotals.com, using a GHCN station for 1950\u20132025, lists Missoula at 50% (38 of 76). A Missoulian article citing NWS data since 1948 says there is a 60% chance of there being more than an inch of snow on the ground. KTVH says Missoula is approximately 70%. These sources use different periods and stations, so the rate is roughly 50\u201370%.\n- Recent years vary. In 2019 Missoula had a record for the warmest Christmas on record with a high of 54 degrees, and obviously no snow. In 2018 there was an inch on the ground and snow flurries through Christmas day. Christmas 2016 had 13 inches on the ground in December, but that was earlier in the month.\n- A Missoulian article notes that \"30% of the time it snows here on Christmas,\" Kitsmiller said., which is a different measure from snow on the ground.\n\n**How the question resolves if nothing changes**\n- Snow depth on the ground has to reach at least 1 inch at the 12Z observation on December 25 for YES. With 0.3\u20130.4 inch currently, the snow would have to persist or be replenished, since the snow cover is thin and melts quickly in warm spells.\n- If the value is 0 or trace, it resolves NO. The question's fallback is the CLI report if the CF6 entry is missing, and it is annulled if neither source reports a depth.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Limits:** I used both searches on the base rate and the forecast. I could not open the IEM CF6 table or the CLI archive, so I have no first-hand value for December 2026. The 0.3-inch figure from December 12 is still a third-party reading.\n\n**1. Base rate**\n- I found no year-by-year count for Missoula, only scattered years:\n  - 1996: 21\" in Missoula and 50\" in Kalispell on Christmas day, a record.\n  - 2016: Missoula officially has 13 inches of snow on the ground in a December 26 report.\n  - 2018: There was an inch on the ground and snow flurries through Christmas day.\n  - 2019: a record for the warmest Christmas on record with a high of 54 degrees, and obviously no snow.\n- Percentages conflict. One NWS-based figure is a 60% chance of there being more than an inch of snow on the ground, using data since 1948. A KPAX piece puts valleys between a 55-65% chance.\n- The \"30%\" figure measures snow falling on Christmas, not snow on the ground. \"30% of the time it snows here on Christmas,\" Kitsmiller said.\n- The NWS Little Rock page in my results is about Arkansas, so I discarded it.\n\n**2. Primary source**\nNot verified. I did not check the CF6 table or the CLI archive, and I have no CF6 value for any date in December 2026.\n\n**3. Strongest evidence against YES**\n- **Thin cover:** The reported 0.3\u20130.4 inch is below the threshold, and it would need to persist or be replaced by December 25.\n- **Warm, mostly dry mid-December:** The NWS point forecast issued December 8 for December 8\u201314 showed little or no snow accumulation expected for several periods.\n- **Forecasts after December 14 are warm:** The timeanddate page updated December 14 shows highs of 40\u201342\u00b0F from December 14 to 20 with overcast skies, and it lists December 20 as an Icy mix late day. This conflicts with the first rundown's 35\u00b0F/29\u00b0F reading for December 19, which I could not reproduce from these results.\n- **Warm precedent:** 2019 shows a record-warm Christmas can coincide with no snow at all.\n\n**Possible evidence for YES (not in the first rundown):** A long-range almanac page lists Dec 24-26 | Snowstorm. Its monthly outlook is low-skill and I could not confirm it against a current forecast.\n\n**Already decided?** Nothing I found settles the question. The December 25 value does not yet exist, and no forecast I found reaches Christmas Day.\n\n**Not found:** Year-by-year Missoula counts, the Climate Prediction Center outlook, any forecast for December 22\u201325, and the CF6 or CLI values.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T02:22:50.161217+00:00",
+ "scheduled_resolution_time": "2026-12-26T18:00:00+00:00",
+ "status": "forecast",
+ "title": "Will at least 1 inch of snow be on the ground at Missoula Montana Airport on the morning of December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47103"
+}
