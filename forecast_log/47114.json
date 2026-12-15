@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-15T11:28:21.424753+00:00",
+ "close_time": "2026-12-15T14:17:38+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.25607,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000944,
+   "in": 3478,
+   "out": 1193,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01128,
+   "in": 2845,
+   "out": 559,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.026344,
+   "in": 7462,
+   "out": 1142,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003321,
+   "in": 26346,
+   "out": 1372,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024744,
+   "in": 34279,
+   "out": 2632,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024386,
+   "in": 25776,
+   "out": 3616,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.16424,
+   "in": 18655,
+   "out": 4481,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000811,
+   "in": 2150,
+   "out": 1191,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T14:17:38+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T11:30:16.194433+00:00",
+ "num_forecasters": 233,
+ "open_time": "2026-12-15T11:17:38+00:00",
+ "post_id": 47114,
+ "prediction": 0.20941468345322745,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47365,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.15,
+   "question_id": 47365,
+   "reasoning": "(a) About 10 days remain until the ascent at 12:00 UTC on 25 December 2026. The value would appear in the Wyoming archive shortly after.\n\n(b) The status quo is NO. Climatologically, 850 hPa temperatures at Pratica di Mare in late December are usually 0 to +5 \u00b0C, and the dominant large-scale scenario is a subtropical ridge with a high freezing level.\n\n(c) A NO scenario: an Atlantic or subtropical ridge, or maritime southwesterly flow, keeps 850 hPa at +3 to +8 \u00b0C on 25 December. The cold from Greenland fails to reach central Italy, or it arrives only at the surface through radiative cooling. A cold intrusion that does come may also peak on 24 December or 26 December and ease by the 25th, as Meteogiornale hinted. The Tyrrhenian coast also tends to hold 850 hPa a little warmer than the interior.\n\n(d) A YES scenario: a northern or northeastern cold outbreak, which the 15 December source gives as one of two scenarios, reaches the central Tyrrhenian. It brings 850 hPa temperatures of -1 to -5 \u00b0C at the 12 UTC sounding on 25 December, with a lowered snow level in the Apennines.\n\nBase rate: I estimate sub-zero 850 hPa at Rome in late December at about 12\u201315% of days. The ECMWF weekly anomaly favoured a mild Christmas week, with 70\u201390% for milder than normal. Some GFS runs and the latest source show cold potential, so there is real model disagreement, but forecasts at 10 days have little skill. That leaves a probability a bit above the climatological base rate, discounted by the mild-leaning guidance.\n\nProbability: 15%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.18,
+   "question_id": 47365,
+   "reasoning": "(a) Time left: about 10 days, from 15 Dec to 25 Dec 2026. The result is known once the 12 UTC ascent is posted that day.\n\n(b) Status quo: the dominant scenario is a mild or ridge-dominated Christmas, with 850 hPa temperatures of 0 to +8 \u00b0C. That resolves NO.\n\n(c) NO scenario: a subtropical ridge or Atlantic disturbances keep the air mass mild, with 850 hPa at +2 to +8 \u00b0C. Another NO path is cold air arriving on 24 December and easing by 25 December, or cold air staying over the north and east of Italy while Rome stays near +1 to +4 \u00b0C. The ECMWF weekly anomaly also favours milder than normal for 21-27 December.\n\n(d) YES scenario: a northern or eastern cold outflow, or Arctic air from Greenland (the GFS scenario), reaches central Italy on 24-25 December. That would bring 850 hPa to -1 to -5 \u00b0C. Snow at moderate Apennine elevations would accompany it.\n\nBase rate: at Pratica di Mare, 850 hPa below 0 \u00b0C at 12 UTC in late December happens roughly 15-20% of the time. The 2024 sounding was dry and cold, but I don't know whether it was below 0. The forecasts at 10 days are low-skill and split. The GFS cold scenario and the 15 December report of cold currents around 24-25 December raise the odds a little above climatology. The ECMWF and Giuliacci outlooks and the Meteogiornale note that cold eases on 25 December pull them back down. I settle at about 18%.\n\nProbability: 18%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.15,
+   "question_id": 47365,
+   "reasoning": "(a) About 10 days until the 12:00 UTC ascent on 25 December 2026, with the result visible on Wyoming shortly after.\n\n(b) The status quo is NO. Climatologically, 850 hPa temperatures at Pratica di Mare in late December are mostly 0 to +5 \u00b0C. The dominant ECMWF-based scenario shows a subtropical ridge with a high freezing level around 24-26 December.\n\n(c) NO scenario: a ridge or maritime southwesterly flow keeps 850 hPa at +3 to +9 \u00b0C. Alternatively, a cold intrusion arrives on 24 December but is already easing by 25 December, or it stays north or east of the Tyrrhenian coast, leaving 850 hPa at 0 to +4 \u00b0C.\n\n(d) YES scenario: the GFS-type Arctic outbreak from Greenland or northern Europe reaches central Italy by 25 December. A trough over the central Mediterranean puts 850 hPa at -1 to -5 \u00b0C, with snow on the Apennines. Pratica di Mare is coastal, so it needs a fairly real cold pool aloft.\n\nBase rate: in late December, sub-zero 850 hPa at Rome is perhaps 10-15% of days. The 2024 sounding was dry and cold, but K index -0.5 doesn't necessarily mean below 0 \u00b0C at 850 hPa. The model disagreement at 10+ days gives little skill, so the forecast should stay near climatology, with a slight tilt toward NO because of the ridge scenario. The Meteogiornale hint of a winter turn from 24 December adds some upside, so I estimate about 15%.\n\nProbability: 15%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.22,
+   "question_id": 47365,
+   "reasoning": "(a) About 10 days. The 12:00 UTC sounding on 25 December 2026 will be in the Wyoming archive within hours of launch.\n\n(b) The status quo is a mild or near-normal air mass with 850 hPa between 0 and +5 \u00b0C, which resolves NO.\n\n(c) NO scenario: the subtropical ridge or mild Atlantic flow that ECMWF favours dominates Christmas week. The 850 hPa temperature over Rome stays above 0 \u00b0C, probably +2 to +8 \u00b0C. This is also likely if a cold spell arrives only on 24 December and is already easing by the 25th, as Meteogiornale hinted.\n\n(d) YES scenario: the GFS-type solution verifies. A northerly or north-easterly outbreak of Arctic or continental air reaches central Italy on 24\u201325 December, and the 12 UTC ascent records an 850 hPa temperature of roughly -1 to -6 \u00b0C.\n\n**Rationale**\n- **Climatology:** the mean 850 hPa temperature over Rome in late December is roughly +2 to +4 \u00b0C, with a spread of about 4 \u00b0C. That suggests a sub-zero reading on any given day perhaps 20\u201330% of the time.\n- **Model guidance leans mild:**\n  - The ECMWF weekly anomaly for 21\u201327 December was warm over nearly all of Italy, with a 70\u201390% chance of a milder-than-normal Christmas.\n  - Mario Giuliacci expects Atlantic disturbances and a milder climate during Christmas week.\n  - A report from 11 December says the mid-month cold wave is off and a subtropical high is returning.\n- **Signals for cold:** the latest source (15 December) still keeps a cold north or east scenario around 24\u201325 December alive as one of two options. GFS runs have shown Arctic air reaching the Apennines.\n- **Uncertainty:** at 10 days, ensemble spread is large, so the cold scenario cannot be dismissed.\n\nWeighting the status quo and the mild-leaning guidance against a non-trivial chance of a cold outbreak on the day, I put the probability slightly below climatology.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.2,
+   "question_id": 47365,
+   "reasoning": "**(a) Time until the outcome is known:** About 10 days. The 12:00 UTC ascent on 25 December 2026 will appear in the Wyoming archive within hours of launch.\n\n**(b) Status quo outcome:** NO. The typical late-December 850 hPa temperature at Pratica di Mare is roughly +2 to +4 \u00b0C. The 850 hPa level has not yet turned notably cold this month; the recent cold has been mainly surface radiative cooling.\n\n**(c) NO scenario:** The subtropical ridge or mild Atlantic flow that ECMWF favours holds over 24\u201326 December. The 850 hPa temperature sits between +2 and +8 \u00b0C, and any cold plunge misses central Italy or passes through before or after the 25th.\n\n**(d) YES scenario:** The colder GFS-type outcome verifies. Arctic or continental air from the north or north-east reaches the central Apennines around 24\u201325 December, pushing the 850 hPa temperature to between \u22121 and \u22125 \u00b0C at 12 UTC on the 25th.\n\n**Rationale:**\n- **Base rate:** Climatologically, sub-zero 850 hPa temperatures over Rome in late December are a minority outcome. My rough estimate is about 25\u201330% of days, using a mean of about +3 \u00b0C and a standard deviation of about 4 \u00b0C. This is not verified against IGRA data.\n- **Current guidance leans mild:**\n  - The ECMWF weekly anomaly for 21\u201327 December shows Italy warmer than normal, with an estimated 70\u201390% chance of a milder-than-normal Christmas.\n  - Giuliacci expects Atlantic disturbances and mild conditions.\n  - An 11 December report says the mid-month cold is off and a subtropical high is returning.\n- **Case for cold:** The latest report (15 December) still keeps a cold scenario alive for 24\u201325 December, and Meteogiornale mentions Apennine snow from the 24th. At 10 days out, ensemble spread is large.\n- **Timing risk:** Even in the cold scenario, the cold might ease by the 25th or not yet have arrived.\n\nTaken together, the probability sits somewhat below climatology.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.22,
+   "question_id": 47365,
+   "reasoning": "**(a) Time left:** About 10 days. The 12:00 UTC ascent on 25 December 2026 will appear in the Wyoming archive within hours.\n\n**(b) Status quo:** The 850 hPa temperature has not yet turned notably cold. The recent cold has been surface radiative cooling, and a subtropical high is reportedly returning. Climatologically, late-December 850 hPa values at Pratica di Mare sit around +2 to +3 \u00b0C, so the default is NO.\n\n**(c) NO scenario:** The ECMWF-favoured pattern verifies. A subtropical ridge or mild Atlantic flow covers Italy over 24\u201326 December, and the 850 hPa temperature at 12 UTC is somewhere between +2 and +8 \u00b0C. Another route: a cold push arrives on the 24th but eases by the 25th, as Meteogiornale suggests, and the value recovers to just above zero.\n\n**(d) YES scenario:** The GFS-style outbreak verifies. Arctic or continental air arrives from the north-east, as in the 15 December source's \"cold currents around 24\u201325 December\" case. The 850 hPa temperature drops to between \u22122 and \u22126 \u00b0C, with snow at moderate Apennine elevations.\n\n**Rationale:**\n- **Base rate:** I couldn't find a published count, so this is my own estimate. Sub-zero 850 hPa readings at this coastal central-Italian station in late December happen on very roughly 20\u201325% of days.\n- **Evidence for mild:** The ECMWF weekly anomaly for 21\u201327 December was warm across almost all of Italy, with a 70\u201390% chance of a milder-than-normal Christmas. Giuliacci also expected a mild, Atlantic-dominated Christmas week. Both point below the base rate.\n- **Evidence for cold:** Several outlets, including the most recent one (15 December), keep a cold scenario around 24\u201325 December alive. At 10 days out, ensemble spread is still large.\n- **Net:** The forecast evidence slightly lowers the base rate, while the uncertainty at this lead time keeps it from falling far.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.24,
+   "question_id": 47365,
+   "reasoning": "(a) **Time left:** About 10 days. The 12:00 UTC ascent on 25 December 2026 should appear in the Wyoming archive within hours of launch.\n\n(b) **Status quo:** No. The 850 hPa temperature has not turned notably cold so far this month. The recent cold was mostly surface radiative cooling, and late-December climatology at Pratica di Mare favours 850 hPa values of 0 to +5 \u00b0C.\n\n(c) **No scenario:** The subtropical ridge or Atlantic flow that ECMWF-based outlooks favour dominates 24\u201326 December. The 850 hPa temperature sits around +2 to +8 \u00b0C, perhaps with mild maritime air even if there is some unsettled weather.\n\n(d) **Yes scenario:** The GFS-type solution verifies. A north or northeast continental or Arctic outbreak reaches central Italy around 24\u201325 December, and the 850 hPa temperature drops to \u22121 to \u22126 \u00b0C at midday on the 25th.\n\n**Rationale:**\n- **Climatology:** The December mean 850 hPa temperature over Rome is roughly +2 to +3 \u00b0C, with a spread of about 4 \u00b0C. That puts readings below 0 \u00b0C at about 20\u201330% of days in late December.\n- **Guidance leaning mild:**\n  - The ECMWF weekly anomalies for 21\u201327 December showed warmer than normal across almost all of Italy, and the author put a milder-than-normal Christmas at 70\u201390%.\n  - Giuliacci expected a mild Atlantic pattern.\n  - A report on 11 December said the mid-month cold wave was off.\n- **Guidance leaning cold:**\n  - Some GFS runs and the source dated 15 December keep a scenario with cold northeast flow around 24\u201325 December.\n  - Meteogiornale had Apennine snow from 24 December, though possibly easing on the 25th.\n- **Weighing it:** Ten days out, skill is limited, so the answer stays close to climatology, shaded slightly toward mild because of the ECMWF signal. The real chance of a cold outbreak keeps it from going much lower.\n\nProbability: 24%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.23,
+   "question_id": 47365,
+   "reasoning": "(a) **Time left:** The 12 UTC ascent on 25 December 2026 is 10 days away. The value should appear in the Wyoming archive within hours of launch, so the outcome will be known around 25\u201326 December.\n\n(b) **Status quo:** The 850 hPa temperature at Pratica di Mare has not yet turned notably cold. Recent cold has been mostly surface radiative cooling, and the subtropical high is reportedly returning. If nothing changes, the reading would be in the typical 0 to +5 \u00b0C range, which resolves NO.\n\n(c) **NO scenario:** The ECMWF-favoured pattern holds. A subtropical ridge or mild Atlantic flow covers Italy over 24\u201326 December, and the 850 hPa temperature at Rome sits around +2 to +8 \u00b0C.\n\n(d) **YES scenario:** A trough brings Arctic or northeastern continental air into the central Mediterranean around 24\u201325 December, as in some GFS runs and the 15 December cold scenario. The 850 hPa temperature at Pratica di Mare drops to around \u22121 to \u22125 \u00b0C at 12 UTC.\n\n**Rationale:**\n- **Base rate:** Late-December 850 hPa temperatures at Rome average roughly +2 to +3 \u00b0C, with a spread of about 4 \u00b0C. That puts sub-zero readings on a random day at about 20\u201330%. This is my own rough estimate; neither research pass found a published base rate.\n- **Evidence for mild:** The ECMWF weekly anomalies for 21\u201327 December show warmer than normal across Italy, and one author put a milder-than-normal Christmas at 70\u201390%. Giuliacci expects mild Atlantic flow, and the 11 December report says the mid-month cold is off.\n- **Evidence for cold:** Some GFS runs, Meteogiornale (Apennine snow from 24 December) and the 15 December source keep a real cold scenario alive. Even in that case, Meteogiornale suggests easing on the 25th.\n- **Coastal location:** Pratica di Mare is on the coast, so it needs a genuine cold advection to get below 0 \u00b0C at 850 hPa.\n\nWeighting the base rate and the mild-leaning guidance, I put the chance slightly below climatology.\n\nProbability: 23%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: 850 hPa temperature at Pratica di Mare, 12:00 UTC 25 December 2026**\n\n**Current state (as of 15 Dec 2026)**\n- A cold wave is underway. Around 1 December, forecasters said cold air currents from northeastern Europe could bring lows of up to -3\u00b0C to parts of northern Italy and the central Apennine valleys.\n- A second wave around the Immacolata holiday (8 December) brought forecasts showing Rome dropping to about \u22123\u00b0C. These are surface figures, not 850 hPa values.\n- Forecasters described a three\u2011wave sequence, with a third surge expected on 12\u201313 December. The most recent article I found (published about 9 December) said a low would cross Italy on 10\u201311 December, with overnight lows... around \u22122 \u00b0C in Milan and Rome. It also described the air mass as cold but not the severe \"Russian freeze\".\n- Christmas-week outlook: low confidence. One report said by 23 December the pattern becomes \"very tangled\", and the same source quoted a forecaster saying \"We are not able to predict Christmas weather\".\n\n**Scheduled before the question closes**\n- The 12\u201313 December wave, which I found no confirmed outcome for.\n- Nothing I found is specific to 25 December 2026, and I found no 850 hPa or model-based forecast for that date.\n\n**Base rate and climatology**\n- I could not find a published 850 hPa climatology for Pratica di Mare or any frequency of sub-zero 850 hPa readings there in late December. This is a real gap.\n- Surface context only: a Rome climate summary gives December average lows of 5.1 \u00b0C and highs of 13.9. Surface minima below zero in Rome in December are rare but have occurred; one historical extreme table lists \u22121.2 \u00b0C on December 26 in an older Vatican-area record.\n- My own rough expectation, not sourced: 850 hPa (about 1.5 km up) usually runs warmer than surface minima on typical winter days, so sub-zero 850 hPa temperatures in Rome in late December are probably a minority outcome, mostly tied to cold-air outbreaks. I have not verified this, so treat it as an assumption to check against IGRA data for past Decembers.\n\n**Resolution if nothing changes**\n- Primary: the Wyoming 12:00 UTC 25 December 2026 ascent, 850 hPa row. Values below 0 \u00b0C resolve YES.\n- Fallback 1: if that ascent is missing or has no 850 hPa temperature, use the 00:00 UTC 25 December ascent.\n- Fallback 2: if the Wyoming archive is unavailable, the same TEMP entry may come from NOAA NCEI IGRA.\n- Annulment: if neither ascent yields an 850 hPa temperature.\n\n**Not found**\n- Whether Pratica di Mare launches reliably at both 00 and 12 UTC, and whether the Wyoming archive carries its ascents, which I did not check.\n- Any 850 hPa forecast or ensemble guidance for 25 December.\n- The outcome of the 12\u201313 December cold wave.\n\n**Source quality:** Most results were travel or general weather-blog pages, with a few news-style summaries of forecasts. Their dates and numbers are not consistent, so the figures above should be checked against primary forecast or observation sources.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** I found no base rate for this question and no value from the resolution source. The evidence I did find leans toward a milder Christmas, but it is long-range and mostly from early December.\n\n**1. Base rate (not found)**\n- I found no count of sub-zero 850 hPa readings at Pratica di Mare in late December, in any year. The station does launch twice daily: at 0 and 12 UTC.\n- One third-party feed reports the station's 850 hPa value, but only a summer sample: 13.4\u00b0C at 850 hPa on 12 June 2026 at 00 UTC. That shows the data is publicly available, not how often winter values fall below zero.\n- Surface climatology conflicts with the first rundown. Weather-atlas gives an average low of 9.7\u00b0C in December for Pratica di Mare, against the 5.1\u00b0C the first rundown cited for Rome. The periods and stations may differ.\n\n**2. Primary source (not checked first-hand)**\n- I could not access the Wyoming page, so I have no latest value or statement for 25 December. The first rundown's \"unverified\" flag on the 850 hPa climatology still stands.\n\n**3. Strongest evidence against YES**\n- The first rundown's \"cold wave underway\" framing looks stale. One report from 11 December says the cold wave of mid-month is off, with a subtropical high returning.\n- The ECMWF weekly anomaly from an update of 4\u20136 December showed the week of 21\u201327 December warmer than normal across almost all of Italy. The author put the chance of a milder-than-normal Christmas at between 70% and 90% depending on the area.\n- Meteorologist Mario Giuliacci, about five days ago, expected Atlantic disturbances during Christmas week and a generally milder climate, with no generalised freeze wave in prospect.\n- The latest source, from 15 December, does describe a cold case: cold eastern or northern currents around 24\u201325 December, with a sharp fall in temperatures. It presents this as one of two scenarios, the other being a milder high-pressure spell.\n\n**Already decided?** No. Nothing I found fixes the outcome. The question is about 10 days out, and the only Christmas guidance is long-range and in some cases several days old. I found no 850 hPa forecast or ensemble output for 25 December.\n\n**Not found**\n- Any base rate of sub-zero 850 hPa days at Pratica di Mare in late December.\n- The Wyoming or IGRA value for 25 December, or any 850 hPa forecast for that date.\n- The outcome of the 12\u201313 December wave.\n- Whether the station launches reliably at both times, beyond the station description.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T11:29:42.946712+00:00",
+ "scheduled_resolution_time": "2026-12-25T18:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the 850 hPa temperature at Pratica di Mare (central Italy) be below 0 \u00b0C at 12:00 UTC on 25 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47114"
+}

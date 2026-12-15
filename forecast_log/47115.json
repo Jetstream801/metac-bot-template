@@ -1,0 +1,694 @@
+{
+ "accessed_at": "2026-12-15T11:28:21.424543+00:00",
+ "close_time": "2026-12-15T14:26:54+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.273454,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001128,
+   "in": 3782,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013606,
+   "in": 3448,
+   "out": 671,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02956,
+   "in": 8760,
+   "out": 1204,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024976,
+   "in": 36281,
+   "out": 2695,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024868,
+   "in": 26288,
+   "out": 4478,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.1786,
+   "in": 21900,
+   "out": 4550,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000716,
+   "in": 2372,
+   "out": 957,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T14:26:54+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T11:29:31.057524+00:00",
+ "num_forecasters": 35,
+ "open_time": "2026-12-15T11:26:54+00:00",
+ "post_id": 47115,
+ "prediction": {
+  "cdf_size": 8,
+  "declared_percentiles": [
+   {
+    "percentile": 0.010174285714285716,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.032774285685714284,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.7907285714714286,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.8994257143000001,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.9460199999857144,
+    "value": 9.5
+   },
+   {
+    "percentile": 0.9679142856714286,
+    "value": 10.5
+   },
+   {
+    "percentile": 0.9799285714571428,
+    "value": 11.5
+   },
+   {
+    "percentile": 0.9898257142857142,
+    "value": 12.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 5.5,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 12.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.011052,
+  0.03481,
+  0.785097,
+  0.893918,
+  0.941382,
+  0.964442,
+  0.977741,
+  0.988948
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47366,
+ "rationales": [
+  {
+   "cdf": [
+    0.01088,
+    0.022189,
+    0.823897,
+    0.914246,
+    0.955194,
+    0.976383,
+    0.987691,
+    0.99406
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.02,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.8300000000000001,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.92,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9600000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9950000000000001,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47366,
+   "reasoning": "(a) Eleven days remain until 26 December 2026, as today is 15 December.\n\n(b) If nothing changed, the count stays at 7, the latest confirmed figure.\n\n(c) If the current trend continued, there would be no new positives since 12 December and the count would stay at 7.\n\n(d) Officials say the outbreak is under control and an NJORT review judged containment satisfactory. No market exists for this. Experts would expect a small cluster that stays at about 7, with some chance of late secondary cases.\n\n(e) A low outcome would come from a revision that reclassifies a case, for example a retest that turns one positive into a negative, giving 6. The cumulative figure could also be reported differently. Both are unlikely.\n\n(f) A high outcome would come from a hidden chain of transmission, such as healthcare-worker or family infections from the quarantined woman or the hospitalised patient. The incubation period can reach 14 days, and the 12 December case shows late detection is possible. Another route is retrospective testing of earlier deaths turning up more positives. That could take the count to 8-10.\n\nMost of the exposure window has passed. The latest case was already in quarantine, which limits onward spread. Still, the surviving critical patient and the 12 December case were in hospital settings, and the most recent exposures extend to roughly 8-12 December, so the window runs to about 26 December. I put the chance of at least one new case at about 17%.\n\nOutcome below 6: 1%\nOutcome 6: 1%\nOutcome 7: 81%\nOutcome 8: 9%\nOutcome 9: 4%\nOutcome 10: 2%\nOutcome 11: 1%\nOutcome 12: 0.5%\nOutcome above 12: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.00594,
+    0.022189,
+    0.784377,
+    0.904366,
+    0.950254,
+    0.971443,
+    0.982751,
+    0.991096
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.005,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.02,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.79,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.91,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9550000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9750000000000001,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9920000000000001,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47366,
+   "reasoning": "(a) Time left: 11 days, from 15 Dec to 26 Dec 2026.\n\n(b) If nothing changed, the outcome is 7, per the research assistant's count as of 12\u201314 Dec.\n\n(c) If the current trend continued, there would be no new positives after 12 Dec, so the count stays at 7. The 14 Dec bulletin showed 56 samples tested, all negative.\n\n(d) Expectations: the Health Minister says the outbreak is under control and could subside within 3\u20134 days. The NJORT also judged the situation under control. The question creator's range is 6 to 12. The 2023 Kerala outbreak ended at 6 cases. The 2018 Kerala outbreak had about 18 cases, and the 2001 and 2007 West Bengal outbreaks were larger.\n\n(e) Low scenario: the state revises the count down, for example by reclassifying the seventh case after retesting, or the figure is reported as 6 by some sources. This is unlikely. A count below 6 is nearly impossible.\n\n(f) High scenario: secondary transmission to healthcare workers or family members from the critical patients and the late quarantined case. The incubation period can be up to 14 days, and the 12 Dec case surfaced from quarantine. Another toddy-linked cluster could also appear. A few more cases would take the total to 8\u201310.\n\n(g) Not a traded price.\n\nMost outcomes are concentrated at 7. About 700 contacts have been tested and are negative so far, and the latest exposures were likely before 8\u201310 Dec. Exposures from the 12 Dec case, who was in institutional quarantine, would be limited. Late cases are still possible, with a roughly 20% chance of at least one more.\n\nOutcome below 6: 0.5%\nOutcome 6: 1.5%\nOutcome 7: 77%\nOutcome 8: 12%\nOutcome 9: 4.5%\nOutcome 10: 2%\nOutcome 11: 1%\nOutcome 12: 0.7%\nOutcome above 12: 0.8%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.00594,
+    0.027129,
+    0.779437,
+    0.879666,
+    0.930494,
+    0.956623,
+    0.972871,
+    0.98418
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.005,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.025,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.785,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.885,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.935,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9600000000000001,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9750000000000001,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47366,
+   "reasoning": "(a) Eleven days remain until the 26 December 2026 bulletin; today is 15 December.\n\n(b) If nothing changes, the count stays at 7, the figure confirmed in the 12\u201314 December bulletins.\n\n(c) If the trend continues, there are no new positives and the count stays at 7. No new cases appeared from 12 to 14 December, and 56 samples on 14 December were all negative.\n\n(d) The health minister called the outbreak under control, and the NJORT review found containment satisfactory. Neither is a formal forecast. Prior Indian clusters (Kerala 2023, with 6 cases) were small and ended quickly. Past Nipah clusters were rarely extended by late cases beyond the first 2\u20133 weeks.\n\n(e) A low outcome would need a revision down. For example, the state could reclassify a case after a retest or a data correction, giving 6. The research assistant's dates may also be inaccurate, and the count could really be 6. This is unlikely.\n\n(f) A high outcome would come from a further cluster. A hospital or household transmission chain from the 12 December case, or from earlier cases, could add several confirmed cases. Another toddy-linked spillover could do the same. Contacts exposed to the 12 December case could develop symptoms up to about 24 December, so a few more cases are possible.\n\n(g) Not applicable, because this is not a traded price.\n\nThe count is at least 7 per the research, with a small chance that it is actually 6 given the source discrepancy. The chance of at least one more case in the remaining window is perhaps 20%. Most of that mass sits at 8, with a tail to 9 and beyond.\n\nOutcome below 6: 0.5%\nOutcome 6: 2%\nOutcome 7: 76%\nOutcome 8: 10%\nOutcome 9: 5%\nOutcome 10: 2.5%\nOutcome 11: 1.5%\nOutcome 12: 1%\nOutcome above 12: 1.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.032069,
+    0.784377,
+    0.894486,
+    0.945314,
+    0.966503,
+    0.977811,
+    0.98912
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.03,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.79,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9500000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9700000000000001,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47366,
+   "reasoning": "(a) **Time left:** About 11 days, until the 26 December 2026 bulletin. The daily bulletins mean the figure will be known almost immediately.\n\n(b) **If nothing changes:** The count stays at 7 (six cases by 9 December plus one on 12 December).\n\n(c) **If the current trend continues:** No positives have appeared since 12 December, including all 56 samples tested on 14 December, and the contact list is shrinking (579 under surveillance). The count most likely stays at 7.\n\n(d) **Expert and official views:** The central response team judged the outbreak under control and the containment satisfactory. On 14 December the Health Minister said the outbreak could subside within three to four days. Kerala's past clusters usually stopped within days of the last case, and only 2018 exceeded seven confirmed cases.\n\n(e) **Low-outcome scenario:** A case is reclassified after retesting, for example a false positive, which revises the total down to 6. This is unlikely.\n\n(f) **High-outcome scenario:** Further cases appear that the quarantine did not capture. These could be hospital-acquired infections among staff or family caring for the critically ill patient in Hyderabad, contacts of the 12 December case, or a fresh spillover from the toddy or bat source. Incubation can run up to 14 days or longer, so cases are still possible until 26 December.\n\n(g) **Traded price:** Not applicable; this is a case count, not a traded price.\n\nThe seventh case was already in quarantine, which limits onward spread. Still, Nipah's incubation period leaves a real chance of one or more new cases, which I put at about 20%.\n\nOutcome below 6: 1%\nOutcome 6: 2%\nOutcome 7: 76%\nOutcome 8: 11%\nOutcome 9: 5%\nOutcome 10: 2%\nOutcome 11: 1%\nOutcome 12: 1%\nOutcome above 12: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.032069,
+    0.784377,
+    0.904366,
+    0.945314,
+    0.966503,
+    0.977811,
+    0.98912
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.03,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.79,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.91,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9500000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9700000000000001,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47366,
+   "reasoning": "(a) **Time left:** The question resolves on the 26 December 2026 bulletin, about 11 days from today (15 December).\n\n(b) **If nothing changes:** The count stays at 7. Six cases were confirmed by 9 December and a seventh on 12 December. The 14 December bulletin reported no new positives.\n\n(c) **If the current trend continues:** It still resolves at 7. Testing has been negative for several days, and the seventh case was already in institutional quarantine when she was confirmed. That limits the chance she infected anyone new, though contacts from the early exposures remain inside the incubation window. Kerala outbreaks have usually stopped within about one incubation period of the last case.\n\n(d) **Expert and official expectations:** The national outbreak response team (NJORT) review called the situation under control. The Health Minister expects the outbreak to subside within days, though that is a political statement rather than a scientific one. Officials are discussing reopening toddy tapping, which suggests they do not expect more cases. There is no market on this.\n\n(e) **Low-outcome scenario:** The state reclassifies a confirmed case (for example after a retest or a reconciliation error) and revises the cumulative figure down to 6 or below. This is unlikely.\n\n(f) **High-outcome scenario:** One of two things happens:\n- A late secondary case appears among healthcare workers or caregivers of the critically ill patient in Hyderabad, possibly followed by further transmission in the hospital.\n- A new spillover occurs from bats or toddy once tapping resumes, producing a small new cluster of 2 to 5 cases.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\nOutcome below 6: 1%\nOutcome 6: 2%\nOutcome 7: 76%\nOutcome 8: 12%\nOutcome 9: 4%\nOutcome 10: 2%\nOutcome 11: 1%\nOutcome 12: 1%\nOutcome above 12: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.041949,
+    0.774497,
+    0.894486,
+    0.945314,
+    0.966503,
+    0.977811,
+    0.98912
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.04,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.78,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9500000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9700000000000001,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47366,
+   "reasoning": "(a) **Time left:** About 11 days. The question resolves on the Telangana DPH bulletin of 26 Dec 2026, and today is 15 Dec.\n\n(b) **If nothing changes:** The count stays at **7**, the cumulative total since the seventh case was confirmed on 12 Dec.\n\n(c) **If the current trend continues:** No positives have appeared in the bulletins since 12 Dec, including 56 negative samples on 14 Dec. The count would stay at 7. The seventh case was already in institutional quarantine, which limits further community exposure.\n\n(d) **Experts and officials:** The NJORT review called the situation under control and containment satisfactory. The Health Minister expects the outbreak to subside within days. Indian Nipah clusters are usually small and contained quickly; Kerala 2023 reached 6 cases, while 2018 was the outlier at 18. A residual risk remains: contacts from the earliest exposures stay inside their monitoring windows through late December, and healthcare workers caring for the critically ill patient in Hyderabad are still exposed.\n\n(e) **Low-outcome scenario:** The state revises its count downward, for example because one positive is reclassified after retesting or a case is reassigned to another state. The total would then fall to 6, or below 6 in an extreme case.\n\n(f) **High-outcome scenario:** A late secondary case appears among family members, healthcare workers or other contacts, or a new toddy-linked spillover occurs once tapping resumes. This would add one or more cases. A hospital-amplified cluster, as in Kerala 2018, could push the total to 10 or more.\n\n(g) **Traded price:** Not applicable; this is not a traded price or level.\n\nOverall I put the chance of at least one new confirmed case by 26 Dec at roughly 20%, with a small chance of a downward revision.\n\nOutcome below 6: 1%\nOutcome 6: 3%\nOutcome 7: 74%\nOutcome 8: 12%\nOutcome 9: 5%\nOutcome 10: 2%\nOutcome 11: 1%\nOutcome 12: 1%\nOutcome above 12: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.032069,
+    0.774497,
+    0.894486,
+    0.945314,
+    0.966503,
+    0.977811,
+    0.98912
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.03,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.78,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9500000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9700000000000001,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47366,
+   "reasoning": "(a) **Time left:** 11 days. The 26 Dec 2026 daily bulletin from Telangana's public health directorate will settle it.\n\n(b) **If nothing changes:** 7. Six cases were confirmed by 9 Dec and a seventh on 12 Dec. Bulletins on 13 and 14 Dec showed no new positives.\n\n(c) **If the current trend continues:** 7. No new positives have appeared since 12 Dec, and testing still covers about 580 contacts. The 12 Dec case was already in quarantine, so contact tracing appears to be catching cases.\n\n(d) **Experts and officials:** The national joint outbreak response team judged the situation under control. On 14 Dec the health minister said it could subside within days. The 21-day monitoring windows for the earliest contacts run into late December, so a late secondary case (for example a healthcare worker or family caregiver) is still possible. Past Indian outbreaks:\n- Most Kerala clusters reached about 6 cases or fewer.\n- The 2018 Kerala outbreak reached 18 confirmed cases.\n- Clusters often stop shortly after the first wave.\n\n(e) **Low-outcome scenario:** The state revises the count down, for example a reclassified false positive or a case reassigned to another state, giving 6 or fewer. This is unlikely.\n\n(f) **High-outcome scenario:** One of two things produces several more positives before 26 Dec:\n- Hospital transmission from the critically ill patient in Hyderabad, or from the 12 Dec case before she was isolated.\n- A new spillover from bats or toddy, especially if toddy tapping resumes early.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\n**Probabilities:** I put roughly 22% on at least one new confirmed case before the 26 Dec bulletin, about 3% on a downward revision, and the rest on the count staying at 7.\n\nOutcome below 6: 1%\nOutcome 6: 2%\nOutcome 7: 75%\nOutcome 8: 12%\nOutcome 9: 5%\nOutcome 10: 2%\nOutcome 11: 1%\nOutcome 12: 1%\nOutcome above 12: 1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.01088,
+    0.041949,
+    0.814017,
+    0.914246,
+    0.955194,
+    0.976383,
+    0.987691,
+    0.99406
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 8,
+    "declared_percentiles": [
+     {
+      "percentile": 0.01,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.04,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.8200000000000001,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.92,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9600000000000001,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9800000000000001,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9900000000000001,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9950000000000001,
+      "value": 12.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 5.5,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 12.5,
+    "zero_point": null
+   },
+   "question_id": 47366,
+   "reasoning": "(a) **Time left:** about 11 days, until the 26 December 2026 bulletin.\n\n(b) **If nothing changes:** the cumulative count stays at 7. The state reported a seventh case on 12 December, so the 6 quoted for 11 December is already out of date.\n\n(c) **If the current trend continues:** still 7. There have been no new positives in the 13 and 14 December bulletins, the contact list is shrinking (579 under surveillance, down from about 700), and the last case was already in quarantine when she tested positive. That limits further spread from her.\n\n(d) **Expert and official views:**\n- The national outbreak response team review (NJORT) judged the situation under control.\n- The Health Minister expects the outbreak to subside within days, though that is a political statement rather than a scientific one.\n- Indian Nipah clusters, especially in Kerala, are usually small and contained quickly.\n- There are no forecasting markets on this.\n\n(e) **Low-outcome surprise:** a case is reclassified after retesting or a data correction, bringing the count to 6 or fewer. This is unlikely.\n\n(f) **High-outcome surprise:** a healthcare worker or caregiver becomes infected. The most likely sources are the critically ill patient in the Hyderabad ICU or contacts with long incubation periods. A second spillover from bats or toddy after tapping resumes could also start a new chain, adding one to several cases.\n\n(g) **Traded price:** not applicable; this is not a market price.\n\n**Reasoning:** The count can only stay at 7 or rise unless a case is reclassified. Late cases among quarantined contacts are possible during the monitoring window, which runs into late December. Even so, the absence of new positives and the tight quarantine put the chance of any new confirmed case at roughly 18%.\n\nOutcome below 6: 1%\nOutcome 6: 3%\nOutcome 7: 78%\nOutcome 8: 10%\nOutcome 9: 4%\nOutcome 10: 2%\nOutcome 11: 1%\nOutcome 12: 0.5%\nOutcome above 12: 0.5%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Telangana Nipah rundown (as of 15 Dec 2026)**\n\n**Current state**\n- The official cumulative count is **7 laboratory-confirmed cases**. The state reported its first six by 9 Dec, and a seventh on 12 Dec. On 7 December 2026, India officially confirmed a Nipah virus disease (NiVD) outbreak in Telangana state. On 9 December 2026, Telangana health authorities reported six laboratory-confirmed NiVD cases. Of these, five individuals had died and one was receiving treatment.\n- The seventh case was a woman already in quarantine. Telangana reported one new Nipah case on 12 December 2026, taking confirmed infections to seven. The latest patient is a woman who had been in institutional quarantine in Karimnagar since December 8.\n- Since then, the bulletins show no new positives. Telangana reported no new Nipah cases or fatalities on Monday, with all 56 samples tested returning negative. That was 14 Dec. Since testing began, 438 people have been screened for Nipah in Telangana.\n- Contacts remain under watch. As many as 579 contacts continue to remain under surveillance out of which 299 individuals are in home quarantine and 280 in hospital isolation, per the 14 Dec bulletin.\n- The Health Minister said on 14 Dec that the Nipah virus outbreak in Telangana is completely under control, and expressed confidence it could completely subside within the next three to four days. That is a political assessment, not a scientific end-of-outbreak declaration.\n- Geography: cases are concentrated in Jagtial, with one spread to Karimnagar. The first Telangana cases were confirmed on 02 Dec 2026, and initial investigations suggest a possible link with infected toddy.\n- Data gaps: I could not find the 15 Dec bulletin or any bulletin for 13 Dec. Sources also differ slightly on the timeline. Some media reported six cases by 8 Dec, while the state's first consolidated bulletin came on 9 Dec. Sources agree on seven by 12\u201314 Dec.\n\n**Scheduled or expected before 26 Dec**\n- No scheduled event was identified. The state is issuing daily bulletins, so a figure will exist for 26 Dec.\n- Monitoring windows matter most. Per BEACON, further cases among healthcare workers, other patients, family caregivers, and other close contacts are possible until the 21-day monitoring periods end, around late December 2026. Contacts from the earliest exposures (late Nov/early Dec) are therefore still in the window through the question's close.\n\n**Base rates**\n- India's outbreaks are infrequent but recurring. WHO noted the 2023 outbreak is the sixth outbreak of Nipah virus in India since 2001. Recent cases have largely been detected in southern Kerala state, and West Bengal had a small cluster in early 2026. The National Centre for Disease Control has clarified that only two confirmed cases of Nipah Virus disease have been reported in West Bengal from December last year to date.\n- Cluster size: the 2023 Kerala outbreak reached about six confirmed cases. The other five confirmed cases were close contacts of the first case including two family members and contacts at the hospital where the first case was treated and died. Telangana is already above that size at seven.\n- Late-appearing cases do occur. The 12 Dec case was detected after a stay in quarantine, which shows contact-based detection can add cases well after the first wave.\n\n**Resolution if nothing changes**\n- The count stays at **7** through 26 Dec. The question is cumulative and only rises when a new laboratory-confirmed case is reported. Because no new positives appeared in the bulletins after 12 Dec, the default outcome is 7.\n- Any new confirmed case in a Telangana district before the 26 Dec bulletin would raise the total. Cases in other states would not count.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (Telangana DPH daily bulletin)**\n- The latest bulletin I could confirm is for Monday, 14 Dec: 438 persons had been tested so far, of whom 431 tested negative and seven tested positive. No fresh positive cases or deaths were reported on Monday.\n- The 13 Dec bulletin showed 375 tested negative and seven tested positive.\n- The 12 Dec bulletin was the last one that added a case, taking the total to seven.\n- The resolution text cites 6 as of 11 Dec. That matches the bulletins: on 10 Dec, the state's confirmed case count remained at six. The 26 Dec figure is what matters, so this does not change the resolution path.\n- I found no 15 Dec bulletin.\n\n**Base rate**\n- WHO counted the September 2023 Kerala event as the sixth outbreak of Nipah virus in India since 2001.\n- Kerala outbreaks since 2018 came in 2018, 2019, 2021, 2023, 2024, 2025 and 2026 (according to the NCDC Communicable Disease Alert, plus the 2024 and 2025 events noted in a Nature review). WHO also said that over the past five years, approximately a dozen confirmed cases have been reported, all in Kerala State.\n- Cluster size: the 2023 Kerala cluster reached six laboratory-confirmed cases of Nipah virus infection including two deaths. The 2018 outbreak had 18 laboratory-confirmed cases out of 23 total. Telangana's seven already exceeds every Kerala cluster except 2018. Sources also differ on the 2001 West Bengal size: WHO gives 66 cases in one place and five cases in another.\n- No earlier Telangana outbreak appeared in my results, so there is no local base rate.\n\n**Strongest evidence against a rise**\n- Zero new positives since 12 Dec, across at least 14 Dec's 56 samples.\n- In 2023, since 15 September, no new cases have been detected.\n- A Nature review describes Kerala's recurrent spillovers as frequently been limited to single cases or small outbreaks with quick containment.\n- The latest case was already in institutional quarantine, and all contacts traced and quarantined.\n\n**Already decided?**\nNot yet. The count is a cumulative floor of 7, so the question is effectively \"any new confirmed case by the 26 Dec bulletin?\" The 21-day monitoring window for early contacts still runs into late December, so a late case remains possible.\n\n**Could not find**\n- The 15 Dec bulletin and any post-14 Dec figure.\n- A verified incubation period for Nipah.\n- The West Bengal 2026 case count.\n- Any earlier Telangana outbreak.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T11:28:58.406500+00:00",
+ "scheduled_resolution_time": "2026-12-26T00:00:00+00:00",
+ "status": "forecast",
+ "title": "How many cumulative laboratory-confirmed Nipah cases will Telangana have reported as of December 26, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/47115"
+}
