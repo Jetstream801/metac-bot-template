@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-15T23:21:07.876194+00:00",
+ "close_time": "2026-12-16T02:18:42+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.282513,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001023,
+   "in": 3763,
+   "out": 1293,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012038,
+   "in": 3014,
+   "out": 601,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.028072,
+   "in": 7986,
+   "out": 1210,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003371,
+   "in": 26716,
+   "out": 1398,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024991,
+   "in": 36842,
+   "out": 2614,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023944,
+   "in": 25978,
+   "out": 2693,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.18826,
+   "in": 19965,
+   "out": 5420,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000814,
+   "in": 2327,
+   "out": 1163,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-16T02:18:42+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T23:22:13.096058+00:00",
+ "num_forecasters": 67,
+ "open_time": "2026-12-15T23:18:42+00:00",
+ "post_id": 47122,
+ "prediction": 0.33104298498401813,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47373,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.27,
+   "question_id": 47373,
+   "reasoning": "(a) Time left: about 9\u201311 days until the Dec 24 and 25 weather happens. The Dec 25 CLI comes out early on Dec 26, so the outcome is known about 11 days from now.\n\n(b) Status quo: NO. The season has had no measurable snow, and the pattern is warm, so by default neither day records 0.1\".\n\n(c) NO scenario: The mild El Ni\u00f1o pattern holds, or any Christmas-week system misses the metro or arrives on Dec 22\u201323 or Dec 26. Alternatively, the metro gets only a trace or flurries on Dec 24\u201325, which count as NO.\n\n(d) YES scenario: The pattern turns active around Christmas, as some models and the CPC's slight-risk area for Dec 22\u201324 suggest. A clipper or larger system then drops 0.1\" or more at MSP on Dec 24 or 25.\n\nBase rate reasoning: the chance of at least 0.1\" on a given late-December day at MSP is roughly 15\u201320%. Christmas Day snowfall of 0.1\"+ is probably around 20\u201328%, and the 57% figure likely includes trace amounts. Two days are correlated, so the chance of 0.1\"+ on either is about 30\u201335% climatologically. Persistent warmth and El Ni\u00f1o lower that somewhat. El Ni\u00f1o winters in the Upper Midwest tend to be drier and milder, but the pattern may shift, and the CPC's heavy-snow signal for Dec 22\u201324 raises the odds slightly. The Kalshi market at 43% includes trace, so for a 0.1\" threshold something like 25\u201330% seems right.\n\nI'll go with about 27%.\n\nProbability: 27%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.27,
+   "question_id": 47373,
+   "reasoning": "(a) About 10\u201311 days until Dec 25 ends, and the Dec 25 CLI comes out Dec 26. That is roughly 11 days in total.\n\n(b) The status quo is NO. Without a measurable snow event on Dec 24 or 25, the question resolves NO, and the pattern so far has been very warm and snowless.\n\n(c) NO scenario: Mild Pacific air stays in place, or any storm tracks north or south of the Twin Cities, or a system arrives on Dec 22\u201323 or Dec 26. Alternatively only a trace falls, or light snow lands on other dates. Any of these gives NO.\n\n(d) YES scenario: The pattern turns more active during Christmas week, as some models hint, and a clipper or larger system passes over the Twin Cities. That system would need to drop at least 0.1 inch on Dec 24 or Dec 25. The CPC slight risk of heavy snow for Dec 22\u201324 supports this somewhat.\n\nBase rate reasoning:\n- MSP records measurable snow (\u22650.1\") on a given late-December day about 15\u201320% of the time.\n- Two days are partly correlated, so the chance of at least one is roughly 25\u201330%.\n- The 57% figure for Christmas Day likely includes trace amounts. The 28% NOAA figure is probably closer to the relevant measure for a single day.\n- The union of Dec 24 and 25 at the \u22650.1\" threshold is probably around 30\u201335% climatologically.\n\nAdjustments:\n- The strong El Ni\u00f1o and the warm outlook lower the odds. El Ni\u00f1o winters tend to be less snowy in Minnesota.\n- Warmth does not stop snow at Christmas, since temperatures are still often cold enough, but it does reduce storm frequency.\n- The hint of an active pattern and the CPC heavy-snow risk raise the odds somewhat.\n- The warm pattern is persistent, and no specific storm has been identified.\n\nNet estimate is about 27%.\n\nProbability: 27%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.33,
+   "question_id": 47373,
+   "reasoning": "(a) About 10 days until Dec 25 ends, with the Dec 25 CLI issued on Dec 26. That is roughly 11 days in total.\n\n(b) The status quo outcome is NO. It requires measurable snow of at least 0.1 inch on one of two specific days, and most days have none.\n\n(c) A NO scenario: the mild El Ni\u00f1o pattern persists, or a storm tracks to the north or south, or it hits on Dec 22\u201323 or Dec 26. Alternatively, only a trace or flurries fall on the 24th and 25th. Any of these gives NO.\n\n(d) A YES scenario: the pattern turns more active in Christmas week, as some models suggest. A system, possibly the one CPC flagged for Dec 22\u201324, brings accumulating snow, or even light snow of 0.1 inch or more, on Christmas Eve or Day.\n\nBase rate: Christmas Day snow of at least 0.1 inch at MSP happens roughly 20\u201325% of the time. Christmas Eve is similar, at around 20%. The two days are correlated, so the combined probability is about 30\u201335%. The \"43% for any snow\" figure includes trace amounts, which fits with this.\n\nAdjustments: The warm, El Ni\u00f1o pattern lowers the odds, but El Ni\u00f1o winters are not strongly tied to Christmas snow. The CPC slight risk of heavy snow on Dec 22\u201324 and the more active pattern raise them somewhat. The 20\u201340% heavy-snow risk is for a broad region and window, and its timing is uncertain. Kalshi's 43% for any trace on Christmas Day alone implies a lower figure for at least 0.1 inch, perhaps 28\u201330% for Dec 25. Adding Dec 24 brings the total to about 35%.\n\nI put it at about 33%.\n\nProbability: 33%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.33,
+   "question_id": 47373,
+   "reasoning": "**(a) Time until the outcome is known:** About 11 days. The Dec 24 CLI comes out just after midnight on Dec 25, and the Dec 25 CLI just after midnight on Dec 26.\n\n**(b) Status quo outcome:** NO. MSP has had no measurable snow this season, and the pattern is persistently warm. With no change, neither day records 0.1\" or more.\n\n**(c) NO scenario:** The El Ni\u00f1o-driven mild flow continues. Any Christmas-week system either:\n- tracks north,\n- falls as rain,\n- arrives Dec 22\u201323, outside the window, or\n- leaves only a trace (\"T\") on Dec 24\u201325.\n\n**(d) YES scenario:** The more active pattern that models hinted at verifies. A clipper or a stronger system crosses the Upper Midwest on Dec 24 or 25 with enough cold air for at least 0.1\" of snow at MSP. Even light lingering or wraparound snow from a Dec 23\u201324 storm would be enough.\n\n**Rationale:**\n\n*Base rate.* Climatologically, MSP gets 0.1\"+ snow on roughly 25% of late-December days. Over two correlated days, that gives about 35\u201340% for at least one measurable day.\n\n*Signals against YES.* This season is extraordinarily warm, with a record-late first snow and a strong El Ni\u00f1o. CPC's outlooks favored above-normal temperatures through about Dec 25. Local forecasters called the chances \"the slimmest of opportunities.\"\n\n*Signals for YES.* These are more recent and point toward more activity:\n- CPC flagged a slight risk of heavy snow for Minnesota on Dec 22\u201324.\n- AccuWeather raised white-Christmas odds to 40\u201375%.\n- Kalshi prices Christmas Day snow, including trace amounts, at 43%.\n\n*How the signals net out.* The heavy-snow risk window partly falls before the question's dates. In a warm regime, precipitation may also fall as rain. Trace amounts don't count, which pushes the Kalshi figure down for this question. On the other side, Christmas Eve adds a second chance. Weighting the status quo, I land slightly below climatology.\n\nProbability: 33%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.34,
+   "question_id": 47373,
+   "reasoning": "(a) **Time left:** About 9\u201311 days. The Dec 24 CLI comes out just after midnight on Dec 25, and the Dec 25 CLI just after midnight on Dec 26.\n\n(b) **Status quo:** NO. MSP has had essentially no measurable snow this season, and the persistent warm El Ni\u00f1o pattern would leave both days at 0.0 or a trace.\n\n(c) **NO scenario:** Mild Pacific flow continues. The CPC-flagged storm window of Dec 22\u201324 either misses the metro, brings rain or mixed precipitation, or delivers its snow on Dec 22\u201323. Dec 24 and 25 then report 0.0 or \"T\".\n\n(d) **YES scenario:** The pattern turns more active Christmas week, as some models hint. A clipper or a stronger system brings colder air, and at least 0.1\" falls at MSP on Christmas Eve or Christmas Day. This could even be on the back side of a Dec 23 storm.\n\n**Rationale:**\n\n- **Climatology:** MSP averages roughly 6\u20137 days with 0.1\"+ of snow in December, so about 20% per day. Because consecutive days are correlated, the chance for the two-day window is about 30\u201335%.\n- **Base-rate sources disagree:** the NOAA figure for Christmas Day is about 28%, while another source says snow fell on 57% of Christmas Days. The higher figure likely includes trace reports.\n- **Market signal:** Kalshi's 43% counts any trace on Christmas Day only. Converting to the 0.1\" threshold and adding Dec 24 gives roughly 35\u201340%.\n- **Evidence for NO:** This record-warm season with a strong El Ni\u00f1o argues for a lower number, and the status quo is snowless.\n- **Evidence for YES:** The signals have shifted somewhat toward snow. AccuWeather raised its white-Christmas odds to 40\u201375%, the CPC has flagged a slight risk of heavy snow for Dec 22\u201324, and an ensemble run showed snow on the ground for 59% of scenarios.\n\nWeighing these, I land slightly below the climatological two-day rate.\n\nProbability: 34%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.37,
+   "question_id": 47373,
+   "reasoning": "**(a) Time left:** The Dec 24 CLI comes out shortly after midnight on Dec 25, and the Dec 25 CLI shortly after midnight on Dec 26. The outcome will be known in about 11 days.\n\n**(b) Status quo:** NO. MSP has had essentially no measurable snow this season, and the persistent El Ni\u00f1o warmth makes a dry or rainy Dec 24\u201325 the default.\n\n**(c) NO scenario:** The mild pattern holds. Any Christmas-week storm either arrives on Dec 22\u201323, outside the window, or tracks north and west. Or it brings rain or mixed precipitation to the metro. The CLI shows 0.0 or \"T\" on both days.\n\n**(d) YES scenario:** The pattern turns active, as some models and the CPC heavy-snow risk area (Dec 22\u201324) suggest. A system brings cold enough air for snow, and at least 0.1\" is recorded at MSP on Christmas Eve or Christmas Day. Even a light clipper or wraparound snow after a storm would suffice.\n\n**Rationale:**\n\n*Climatology:*\n- In a normal December MSP sees about 11.5\" of snow over roughly 6\u20137 days with at least 0.1\".\n- That gives about a 20% chance of measurable snow on any given late-December day.\n- Two correlated days give roughly 30\u201335%.\n- The \"57% of Christmas Days\" figure almost certainly includes trace amounts, so it overstates the measurable rate.\n\n*Recent signals that raise the odds:*\n- The CPC has a 20\u201340% heavy-snow risk area over Minnesota for Dec 22\u201324.\n- AccuWeather raised its white-Christmas odds to 40\u201375%.\n- Kalshi prices Christmas Day snow, including trace, at 43%.\n\n*Factors that lower the odds:*\n- The record warmth means precipitation could fall as rain.\n- Storm timing could miss the two-day window.\n- Trace amounts don't count.\n\nThese roughly offset. I land a little above climatology, discounted for warmth and timing risk.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.35,
+   "question_id": 47373,
+   "reasoning": "**(a) Time until the outcome is known:** About 10\u201311 days. The Dec 24 CLI is issued just after midnight on Dec 25, and the Dec 25 CLI just after midnight on Dec 26.\n\n**(b) Status quo:** NO. MSP is in a record snow drought with no measurable snow all season. The pattern is persistently mild, with a strong El Ni\u00f1o and December highs running about 15\u00b0F above normal.\n\n**(c) NO scenario:** Mild Pacific flow continues through Christmas. Any late-week system tracks north or arrives as rain. Alternatively, the CPC-flagged Dec 22\u201324 storm hits on Dec 22\u201323 rather than Dec 24\u201325. MSP ends up with 0.0 or a trace on both days.\n\n**(d) YES scenario:** The pattern turns more active during Christmas week, as some models hinted. A clipper or a storm system brings colder air and at least 0.1\" to MSP on Christmas Eve or Christmas Day. The CPC's 20\u201340% slight risk of heavy snow for Dec 22\u201324 partly overlaps Dec 24.\n\n**Rationale:**\n\n*Climatology.* December at MSP averages roughly 7\u20138 days with at least 0.1\" of snow, so about 20\u201325% per day. For two adjacent days, allowing for correlation between them, that gives roughly 35\u201340%. The 57% Christmas Day figure from the second research pass almost certainly includes trace reports, and so does Kalshi's 43%. Both overstate the chance of a measurable amount on a single day.\n\n*Adjustments down.* This season is anomalously warm, and the CPC favored above-normal temperatures through about Dec 24\u201325. Local forecasters called white-Christmas chances \"the slimmest of opportunities,\" and the Dec 12 Star Tribune item said persistent warmth lowers the odds.\n\n*Adjustments up.* Signals have shifted recently. AccuWeather raised its white-Christmas odds to 40\u201375% on Dec 14, and CPC flagged a heavy-snow risk for Dec 22\u201324. Both suggest a more active pattern near the window. However, storm timing could easily fall on Dec 22\u201323, outside the dates that count.\n\nOn balance, these factors roughly offset each other, leaving me slightly below climatology.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.37,
+   "question_id": 47373,
+   "reasoning": "**(a) Time left:** The Dec 24 CLI is issued just after midnight on Dec 25, and the Dec 25 CLI just after midnight on Dec 26. The outcome will be known in about 10\u201311 days.\n\n**(b) Status quo:** NO. MSP has had essentially no measurable snow this season, and the persistent warm El Ni\u00f1o pattern favors dry or rainy days over measurable snow.\n\n**(c) NO scenario:** Mild Pacific flow continues through Christmas week. Any system that arrives Dec 22\u201324 tracks north of the metro, falls as rain, or comes through on Dec 22\u201323. MSP then reports 0.0 or \"T\" on both Dec 24 and Dec 25.\n\n**(d) YES scenario:** The CPC-flagged active period (20\u201340% risk of heavy snow in the Upper Midwest, Dec 22\u201324) materializes. A system with enough cold air on its back side drops 0.1\" or more at MSP on Christmas Eve or Christmas Day.\n\n**Rationale:**\n- **Climatology:** MSP averages roughly 7\u20138 days with measurable snow in December, about a 20\u201325% chance on any given late-December day. The 28% figure for \"snow falling on Christmas Day\" fits that range. The 57% figure most likely includes traces.\n- **Combining two days:** The days are correlated, so the chance of measurable snow on at least one is about 35\u201340%.\n- **Factors pushing down:**\n  - Record warmth.\n  - A strong El Ni\u00f1o.\n  - CPC outlooks favoring above-normal temperatures through about Dec 24\u201325.\n  - Local forecasters calling white-Christmas chances slim.\n- **Factors pushing up:** The more recent signals point to the pattern turning active around Christmas week:\n  - AccuWeather raised its white-Christmas odds to 40\u201375%.\n  - CPC flagged a heavy-snow risk for Dec 22\u201324.\n  - Kalshi prices any snow (trace included) on Christmas Day at 43%.\n- **Adjusting the market:** Excluding traces and adding Christmas Eve roughly offset each other, which puts the Kalshi signal in the high-30s to low-40s for this question.\n- **Net:** The warm background still argues for some discount from the active-pattern signals. I land slightly below climatology-plus-signals.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Will MSP record at least 0.1\" of snowfall on Dec 24 or Dec 25, 2026?** (as of Dec 15, 2026)\n\n**Current state**\n- **Market odds:** Kalshi lists Minneapolis 43% for snow on Christmas Day, but its contract counts any trace at the station, so it is broader than this question, which excludes \"T\" values. Pittsburgh is at 41% and Detroit at 36%.\n- **Forecast signals:** A strong El Ni\u00f1o is expected to persist throughout winter 2026-2027, bringing above-average temperatures across much of the northern US. An AccuWeather update from Dec 14 gives Minneapolis a 40% to 75% chance of a white Christmas, up from 10% to 40% in the earlier forecast. A white Christmas means snow on the ground, not snowfall that day, so it is a loose proxy.\n- **Ensemble view:** One 100-scenario model run found 59% of forecast scenarios have at least some snow on the ground by Christmas morning. That is also snow depth, not new snowfall.\n- **Local outlook:** Light snow was expected Wednesday (Dec 16), with up to an inch possible. The Climate Prediction Center has highlighted Minnesota and portions of the Upper Midwest for a slight risk of heavy snow between December 22nd and Christmas Eve. Forecasters put that at 20\u201340% risk of heavy snow December 22\u201324th. The source also says this should not be interpreted as a confirmed winter storm forecast.\n- **Season context:** MSP had a record-late first measurable snow. It was broken by Friday, Dec. 4, and that record had stood for 98 years. Whether a light event on the weekend of Dec 5\u20136 actually produced measurable snow at MSP is not confirmed in my sources.\n\n**Scheduled before close**\n- Model updates and NWS/CPC outlooks through Dec 22\u201324.\n- Daily CLI for Dec 24 is issued shortly after midnight on Dec 25; the Dec 25 CLI is issued on Dec 26.\n- I found no confirmed storm timing for Dec 22\u201325. The forecast is still a multi-day outlook, not a fixed event.\n\n**Base rates**\n- **Christmas Eve, Twin Cities:** One source notes that in the Twin Cities area, snow is observed on Christmas Eve and/or Christmas Day approximately 43 percent of the time. This is a combined two-day figure and may include trace reports, so it is not directly comparable to a 0.1\" threshold.\n- **Christmas Day, NOAA 1991\u20132020:** Snow falling on Dec 25 is about 28% for Minneapolis, per the chance of snow falling that day is about 28%. I could not confirm whether this is measured as 0.1\" or any trace.\n- **Christmas Eve at MSP specifically:** I did not find a clean MSP-specific count for 0.1\"+ on Dec 24. The Christmas Eve stats I found were for other stations and are excluded.\n- **Large snows:** Big Christmas snow events are rare. The 1945 storm was the most significant on record for Christmas Eve/Day, and otherwise big snow events have been rare.\n\n**If nothing changed**\nTwo days are in play. If neither day has 0.1\" or more in the NWS CLI, the question resolves NO. A \"T\" does not count. Corrected versions of the CLI would override earlier values. I did not find a specific current NWS forecast for MSP beyond Dec 17, and I did not retrieve the NWS CLI pages themselves.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**1. Base rate**\n\n- Across 1991\u20132025, Minneapolis recorded snowfall on 20 of 35 Christmas Days (57.1%), averaging 0.18 inches. The source doesn't say whether trace reports count, so it may not match a 0.1\" threshold. Among the four cities examined, Minneapolis recorded snowfall on 20 of the past 35 Christmas Days, and Minneapolis at 0.18 inches is its average new snow on those days.\n- This conflicts with the first rundown's ~28% NOAA figure. I could not reconcile the two, so treat the Christmas Day base rate as anywhere from about 28% to 57%, depending on the source and definition.\n- Christmas Eve has no clean MSP count from my sources. The DNR table shows 1900 and 1902 with measurable Dec 24 snow, but I did not compile a full series.\n- Snow depth on Christmas is a different measure. WCCO's meteorologist says the Twin Cities has seen a white Christmas (1 inch or more of snow) 71% of the time.\n\n**2. Primary source status**\n\nI did not retrieve the NWS CLI pages, so I have no first-hand Dec 24 or Dec 25 values. The latest season-to-date figure I found is from about Dec 8, when WCCO reported that Twin Cities has recorded zero measurable snow so far. The first rundown's claim about a measurable event on Dec 5\u20136 remains unconfirmed.\n\n**3. Strongest evidence against YES**\n\n- Warmth. The Climate Prediction Center outlook favors above-average temperatures across Minnesota and much of the northern United States from Dec. 12 to Dec. 25, per MPR News (Dec. 3).\n- Melt risk. WCCO (about Dec. 8) said \"there is absolutely zero sign of a shift to a cooler weather pattern\", and that even if snow falls in that stretch, it could easily melt before Christmas Day. That stretch (Dec. 12\u201317) is also outside the question's dates.\n- Recent headline. A Star Tribune weather item from Dec. 12 says persistent warmth lowers the odds for snow ahead of Christmas.\n- The record-warm context is documented. The combination helped make fall 2026 the warmest autumn on record, both statewide and in the Twin Cities.\n\n**4. Already decided?**\n\nNo. Neither day's CLI exists yet, and I found no source showing a Dec. 24 or 25 measurable event has occurred or been ruled out. The window is still open.\n\n**What I could not find**\n\n- Direct NWS CLI values for any day this season.\n- A current NWS point forecast for Dec. 22\u201325.\n- A verified MSP-specific count of 0.1\"+ on Dec. 24 alone.\n- Confirmation of the first rundown's CPC heavy-snow risk for Dec. 22\u201324, which I did not check.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T23:21:37.101370+00:00",
+ "scheduled_resolution_time": "2026-12-26T18:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Minneapolis\u2013St. Paul International Airport record at least 0.1 inch of snowfall on December 24 or December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47122"
+}
