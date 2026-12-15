@@ -21,7 +21,7 @@ SEASON_CAP = 150.00  # dollars, total through the end of the season (bug guard; 
 # full tier; at $5 the guard itself would have skipped questions,
 # and a skipped question is the most expensive mistake there is. The month's total is held by the pacing
 # in quality.tier (about $45), not by this cap.
-DAILY_CAP = 12.00    # dollars per UTC day (bug guard; 8 until 2026-12-07)
+DAILY_CAP = 20.00    # dollars per UTC day (bug guard; 8 until 2026-12-07, 12 until 2026-12-15: Dec 14 hit 12 and 14 runs stood idle ~3.5 h; Patrick: raise it)
 PER_RUN_CAP = 1.00   # dollars per run
 # No padding since 2026-11-17: the ledger now charges the measured cost of every call
 # (costs.py: tokens and web searches from the API's own usage figures, at list prices).
