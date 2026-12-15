@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-15T04:23:40.581484+00:00",
+ "close_time": "2026-12-15T07:10:12+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.30926,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001161,
+   "in": 4108,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.016638,
+   "in": 3874,
+   "out": 889,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.033384,
+   "in": 9672,
+   "out": 1404,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003254,
+   "in": 26880,
+   "out": 1133,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024851,
+   "in": 36893,
+   "out": 2324,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038232,
+   "in": 58226,
+   "out": 4819,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.1905,
+   "in": 24180,
+   "out": 4689,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00124,
+   "in": 2609,
+   "out": 1959,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T07:10:12+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T04:24:56.702940+00:00",
+ "num_forecasters": 225,
+ "open_time": "2026-12-15T04:10:12+00:00",
+ "post_id": 47105,
+ "prediction": 0.3558541069011643,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47356,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.33,
+   "question_id": 47356,
+   "reasoning": "(a) About 9\u201311 days remain until the 24\u201325 December window, and about 11 days until the 26 December deadline for reports. The outcome is known by roughly 26 December.\n\n(b) The status quo is an active, escalating Houthi\u2013Saudi exchange with no ceasefire in force. Casualty days have been frequent but not daily. That means YES is only a moderate-probability outcome under the status quo.\n\nThe base rate is about 3 casualty days in the 22 days since 24 November. That is about 0.14 per day, and recent days have been closer to 0.2\u20130.3 per day (3 Dec, 8 Dec, 9 Dec). For two days, P(at least one) = 1 \u2212 (1\u22120.17)\u00b2 \u2248 0.31 at the lower rate, and about 0.45 at a higher rate. Attack intensity appears to be rising, and strikes now target high-profile urban sites, which raises casualty odds. Against that, a ceasefire could take hold in the next 10 days. Oman is mediating, and there are unconfirmed reports that Riyadh asked for a two-week ceasefire. The campaign is also clustered, so it could lull around Christmas. I would put the probability of a ceasefire or major de-escalation by 24 December at about 25\u201330%. Conditional on continued conflict, P(casualties on those two days) is about 40%. That gives roughly 0.72 \u00d7 0.4 \u2248 0.29, plus a small allowance for the chance that I am underestimating the rate.\n\n(c) NO scenario: Oman-mediated talks produce a ceasefire or a lull in mid-to-late December. Alternatively, the attacks continue but Saudi air defences intercept everything, or the strikes hit infrastructure without injuries, as on 5\u20137 December.\n\n(d) YES scenario: the Houthis keep striking Riyadh towers and southern cities. On 24 or 25 December, debris or a direct hit injures at least one person, and Civil Defence or the coalition reports it within hours.\n\nProbability: 33%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.33,
+   "question_id": 47356,
+   "reasoning": "(a) Time left: about 9-11 days until the events happen (24\u201325 Dec), and the resolution deadline is 26 Dec 23:59 UTC, so roughly 11.5 days from today (15 Dec).\n\n(b) Status quo: the exchange of strikes continues at a high tempo. Casualty-causing strikes occurred on about 3 of the 22 days since 24 Nov, and on about 3 of the 10 days up to 11 Dec. A strict status quo, meaning no ceasefire and continued attacks, gives a moderate chance of at least one injury over a two-day window. A fixed-rate estimate: at 0.14 casualty days per day, P(at least one in 2 days) \u2248 1 \u2212 0.86\u00b2 \u2248 26%. At the recent higher rate of 0.3 per day it is \u2248 50%. The rate is clustered and could escalate or fall.\n\n(c) No scenario: an Oman-mediated ceasefire or lull takes hold before Christmas, or attacks continue but are mostly intercepted, or hit non-populated targets with no injuries on those two days. Also possible: injuries occur but are reported on 23 or 26 Dec, or Saudi Arabia does not report them. The Saudi side often underreports.\n\n(d) Yes scenario: the Houthis keep hitting Riyadh towers or southern cities, such as Jizan, Najran, Khamis Mushait and Abha. Debris from an intercepted missile or drone injures at least one person on 24 or 25 Dec, and Civil Defence or the coalition reports it.\n\nUncertainty is large. The campaign has been intensifying, but 15 days remain for a ceasefire or a shift in pattern. The window covers only two days, and many strikes cause no injuries. The recent rate is higher than the longer-run one, because from late Oct to late Nov there was apparently a lull in casualties. I estimate about 0.2 casualty days per day, subject to an approximate 20% chance of a ceasefire or de-escalation. That gives P \u2248 0.8 \u00d7 (1 \u2212 0.8\u00b2) \u2248 0.8 \u00d7 0.36 \u2248 0.29, and I round up slightly for the escalation trend.\n\nProbability: 33%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.33,
+   "question_id": 47356,
+   "reasoning": "(a) About 9 days until 24 December, and about 11 days until the 26 December reporting deadline.\n\n(b) The status quo is that the Saudi\u2013Houthi exchange continues with near-daily Houthi strikes. Injuries are reported on only some days. In early December, injury-producing strikes happened on about 3 of the 10 days (3, 8 and 9 December). Several other strikes, such as 5\u20137 December, caused no injuries. There is no ceasefire, and Riyadh has not responded to the Omani-mediated proposal. The question needs an injury or death on one of two specific days, and the status quo does not guarantee that.\n\n(c) A NO scenario has two main routes. In the first, an Oman-brokered de-escalation or partial truce, such as one covering airports, ports and energy sites, takes hold before Christmas and attacks drop sharply. In the second, attacks continue but Saudi air defences intercept them or they hit unpopulated targets, so 24\u201325 December pass with no reported casualties. Attacks could also shift to targets in Yemen or at sea.\n\n(d) A YES scenario has the tempo of strikes on Riyadh towers, Jeddah and Asir continuing. A single intercepted missile or drone then drops debris on a building or gas station on 24 or 25 December, and Civil Defence or the coalition reports at least one injury within hours.\n\nRough estimate: I put about 65% on the campaign still running at a similar tempo by 24 December. If it is, the chance of at least one reported injury across the two days is about 45\u201350%. De-escalation or a lull accounts for the remaining probability and adds little to YES. That gives about 0.65 \u00d7 0.48 \u2248 31%, plus a small allowance for escalation.\n\nProbability: 33%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.37,
+   "question_id": 47356,
+   "reasoning": "(a) About 11 days. The strike window is 24\u201325 December (Saudi time), and qualifying reports must appear before 23:59 UTC on 26 December 2026.\n\n(b) Status quo: the campaign continues. Houthi strikes on Saudi territory are near-daily. Injury-producing strikes have happened on roughly 20\u201330% of recent days (3, 8 and 9 December in the ten days before the 11 December cutoff). Over 24 November\u201315 December the rate was lower, about 0.14\u20130.2 per day. For a specific two-day window, the status quo gives roughly a 25\u201345% chance of at least one reported casualty. So even if nothing changes, NO is slightly more likely than YES on those exact days.\n\n(c) NO scenario:\n- Oman-mediated talks produce a quiet truce or pause. The unconfirmed report of a two-week ceasefire request points this way, and the 29 November proposal is on the table.\n- Alternatively, attacks continue on 24\u201325 December but are intercepted cleanly, hit unoccupied facilities, or Saudi authorities report no injuries.\n\n(d) YES scenario: escalation continues. The Houthis keep targeting Riyadh towers, airports or southern cities like Khamis Mushait, Jizan and Najran. A missile, drone or interception debris injures at least one person on 24 or 25 December, and Civil Defence or the coalition reports it within hours.\n\nRationale:\n- **Base rate:** a per-day casualty rate of 0.15\u20130.25 implies about 28\u201344% over two days.\n- **Trend:** escalation in December, with harsher exchanges and more urban targeting, pushes the estimate up.\n- **Diplomacy:** the pending ceasefire proposal and rumoured pause push it down. There has been no Saudi response, and nothing is scheduled.\n- **Reporting:** Saudi authorities report casualties promptly, so reporting lag is not a major barrier.\n- **Information gap:** we have no data for 10\u201315 December, so we cannot tell whether the tempo has held.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.36,
+   "question_id": 47356,
+   "reasoning": "(a) **Time left:** About 11\u201312 days. The window is 24\u201325 December (Saudi time), and reports count until 23:59 UTC on 26 December.\n\n(b) **Status quo:** The campaign continues at its recent tempo. Attacks are near-daily, but only a minority cause reported injuries. Over any given two-day window, that gives somewhat less than an even chance of a reported casualty.\n\n(c) **No scenario:** Oman-mediated contacts produce a quiet pause before Christmas. The unconfirmed two-week ceasefire request would fit this. Alternatively, Houthi strikes continue on 24\u201325 December but are intercepted cleanly, or hit only infrastructure with \"limited damage, no injuries,\" as on 5\u20137 December.\n\n(d) **Yes scenario:** The Houthis keep up their focus on Riyadh's towers and southern cities like Khamis Mushait and Jizan. A drone hit or interception debris on 24 or 25 December injures at least one person, and Civil Defence or coalition spokesman Turki Al-Maliki reports it within hours.\n\n**Rationale**\n- **Base rate:** Injury days run at roughly 0.14 per day (three in 22 days since 24 November) to 0.3 per day (3, 8 and 9 December).\n  - At those rates, the chance of at least one casualty day in a two-day window is about 26\u201351%. The midpoint is around 40%.\n- **Factors pushing up:** Strike intensity has been escalating, with 68\u2013133 strikes in 24 hours around 8\u20139 December. The Houthis are deliberately targeting populated towers, and even debris injuries count.\n- **Factors pushing down:**\n  - A live ceasefire proposal and a rumoured Saudi request for a short truce mean real de-escalation risk over the next 10 days.\n  - We have no data on 10\u201315 December, so the tempo may already have changed.\n  - Many strikes cause no casualties.\n  - Weighting the status quo (ongoing conflict) against these, I land a bit below the raw base rate.\n\nProbability: 36%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.38,
+   "question_id": 47356,
+   "reasoning": "(a) **Time left:** about 11 days. The window is 24\u201325 December, and reports must be published before 23:59 UTC on 26 December.\n\n(b) **Status quo:** Houthi aerial attacks on Saudi Arabia continue several times a week. Injury-producing strikes occur on roughly 15\u201330% of days. Most days, even during active periods, produce no reported casualties. So any specific two-day window is more likely than not to resolve NO, though not by a wide margin.\n\n(c) **NO scenario:** Either of these leads to NO:\n- Omani mediation produces a quiet truce. The unconfirmed report of a two-week ceasefire request hints at this possibility.\n- Attacks continue on 24\u201325 December but are intercepted or hit empty or hardened targets, as with the 7 December Faisaliah strike.\n\n(d) **YES scenario:** The Riyadh-focused campaign continues. On 24 or 25 December, a drone or missile, or debris from an intercepted one, injures at least one person. Saudi Civil Defence or the coalition spokesman reports it within hours.\n\n**Rationale:**\n- **Base rate:** Recent data give roughly 0.14 casualty-days per day since 24 November, rising to about 0.3 in early December (3, 8 and 9 December).\n  - At 0.2 per day, the chance of at least one casualty day in a two-day window is about 36%.\n  - At 0.3 per day, it is about 51%.\n- **Upward pressure:**\n  - The intensity trend is escalating, with harsher exchanges around 8\u20139 December and a focus on populated Riyadh towers.\n  - Even debris injuries count, which makes YES easier to reach.\n- **Downward pressure:**\n  - A ceasefire proposal is on the table, and there is an unconfirmed report of Saudi interest in a short truce.\n  - There is no information on activity from 10\u201315 December, so the campaign may already have slowed.\n  - Casualty events have come in clusters rather than steadily, which raises the variance for any single two-day window.\n\nWeighting the status quo of ongoing attacks against these de-escalation risks, I estimate just under 40%.\n\nProbability: 38%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.37,
+   "question_id": 47356,
+   "reasoning": "(a) **Time left:** The strike window is 24\u201325 December 2026 (Saudi time). Reports must appear by 23:59 UTC on 26 December. That is about 9\u201311 days from today, 15 December.\n\n(b) **Status quo outcome:** The campaign is active and escalating. If it continues at its recent tempo, the daily chance of a casualty-producing strike is meaningful but well below 50%. Most two-day windows still pass without a reported injury.\n\n(c) **No scenario:** Oman-mediated contacts produce a pause or reduced tempo before Christmas. The unconfirmed report of a Saudi-requested two-week ceasefire fits this path. Alternatively, attacks continue on 24\u201325 December, but missiles and drones are intercepted cleanly or hit empty or industrial sites. Saudi Civil Defence then reports \"limited damage, no injuries,\" as it did for the 7 December Faisaliah Tower strike.\n\n(d) **Yes scenario:** The Houthis keep up their near-daily strikes on Riyadh, Jizan, Asir or Jeddah. On 24 or 25 December, a projectile or interception debris hits a populated site, such as an office tower, gas station or airport. Civil Defence or the coalition spokesman reports a few injuries within hours.\n\n**Rationale**\n\n- **Base rate:** Casualty days in the recent cluster were 24 November, 3 December, 8 December and 9 December. That is about 4 in 17 days, or roughly 0.2\u20130.3 per day.\n  - At 0.25 per day, the chance of at least one casualty day in two days is about 44%.\n  - At 0.15 per day, it is about 28%.\n- **Escalation:** The tempo was increasing as of 9 December, which argues for the higher end of that range.\n- **Factors pushing down:**\n  - There is a pending ceasefire proposal and a rumoured short truce.\n  - We have no data for 10\u201315 December, so the tempo may already have changed.\n  - Fatalities and injuries have come in clusters, and quiet stretches have occurred, such as late October to late November.\n- **Status quo weight:** Even assuming no change, a casualty in a specific two-day window is more likely not to happen than to happen.\n\nCombining these, I estimate about 37%.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.35,
+   "question_id": 47356,
+   "reasoning": "(a) **Time left:** The strikes in question fall on 24\u201325 December. Reports count until 23:59 UTC on 26 December. That is about 11\u201312 days from today, 15 December.\n\n(b) **Status quo outcome:** The campaign is active and intensifying, but injuries happen only on some days. If nothing changes, a given two-day window has a moderate chance of a reported casualty. More often than not, though, any specific pair of days passes without one. The default outcome is therefore NO, but only narrowly.\n\n(c) **NO scenario:** Either of these leads to NO:\n- Omani mediation produces a quiet pause or a two-week truce. One unconfirmed report says Riyadh asked for this.\n- Strikes continue on 24\u201325 December but are intercepted cleanly or hit empty or industrial sites, as with Faisaliah Tower on 7 December, so no injuries are reported.\n\n(d) **YES scenario:** The Houthis keep striking Riyadh towers, southern cities such as Khamis Mushait, Jizan and Najran, or ports. One missile or drone, or debris from an interception, injures at least one person. Saudi Civil Defence or the coalition reports it within hours.\n\n**Rationale**\n\nThe base rate depends on how far back you look:\n- Over the 10 days to 11 December, injury-causing strike days were 3, 8 and 9 December, about 0.3 per day.\n- Since 24 November, the research pass found about 0.14\u20130.18 per day.\n\nConverted to the chance of at least one casualty in a two-day window:\n\n| Daily rate | Chance over two days |\n|---|---|\n| 0.15 | ~28% |\n| 0.20 | ~36% |\n| 0.30 | ~51% |\n\nFactors pushing the estimate up:\n- The trend is escalation, with 68\u2013133 strikes a day in the exchange.\n- Debris injuries count, and the attacks concentrate on populated Riyadh towers.\n\nFactors pushing it down:\n- A truce could come from the ceasefire proposal or the rumoured two-week pause.\n- There are no confirmed reports of activity from 10\u201315 December, so the tempo may already have eased.\n- The question counts only one specific two-day window.\n\nOn balance, my estimate sits a little below the two-day calculation at the middle rate, around 35%.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Houthi aerial attacks on Saudi Arabia, for the 24\u201325 December 2026 question (as of 15 Dec 2026)**\n\n**Current state**\n- The campaign is active and escalating. On 3 Dec, Yemen's Houthis fired a cruise missile at Saudi Arabia's capital, Riyadh, with debris from the interception falling on an office tower and wounding at least four people. Saudi Arabia's civil defence agency said two Saudi nationals and two Egyptians were wounded by the debris.\n- On 9 Dec, a projectile hit the landmark Kingdom Tower in Riyadh, injuring 13 people and causing material damage, according to Saudi authorities. It marks the third time a building in Riyadh's busy central Olaya district has been hit in less than a week, and the sixth strike on a tall building since November.\n- Not every strike causes casualties. On 7 Dec, a Houthi drone struck the Faisaliah Tower in Riyadh, and the Saudi Civil Defense reported limited damage and no injuries.\n- Targets are broad. On 9 Dec the Houthis claimed attacks on the Kingdom Center tower in Riyadh, Jeddah port, a power station in Jizan and a gas station in Khamis Mushait. On 3 Dec, the Houthis said they carried out four attacks on Saudi Arabia.\n- Earlier casualty events: Saudi Arabia later said that a Houthi missile attack in Najran Province injured 11 civilians (dated 24 July in the Wikipedia timeline). The Houthis have hit crucial facilities in Saudi Arabia in recent weeks, including two skyscrapers, oil and gas installations and a military base where at least four Syrian navy officers were killed.\n- Diplomacy has not yet changed behaviour. On 29\u201330 Nov, the Houthis said their proposals call for a comprehensive ceasefire on land, at sea and in the air, with the Houthis conveying them via Oman. Saudi Arabia has not publicly responded to the new proposal, and Oman has stayed silent too. The Saudi-backed coalition insists the rebels adopt a UN-backed peace roadmap, even as both sides continue striking each other. I found no reports of a ceasefire or talks after early December.\n- Regional context: the Houthi strikes on Israel are part of the 2026 Iran war and the Red Sea crisis, and attacks were paused due to the 2026 Iran war ceasefire. The Saudi\u2013Houthi front is separate and has been active since the summer.\n\n**Scheduled events before the deadline**\n- I found no scheduled ceasefire signing, talks round, or other fixed event between now and 26 December. I also found no specific Christmas-linked trigger. Any de-escalation would have to come from unannounced Oman-mediated moves.\n\n**Base rate**\n- Casualty-causing Houthi strikes on Saudi territory in the past several weeks are concentrated in late November to early December. From the reports I found, casualty events on 3 Dec and 9 Dec were the clearest. Several other strikes (such as 7 Dec) caused no injuries.\n- I could not find a complete tally of attacks and casualties for November\u2013December, so I can't give a precise per-day rate. Rough picture: multiple attacks per week, with casualties in a meaningful minority of them, and at least two casualty-causing days in the 10 days before 15 Dec.\n\n**Resolution if nothing changes**\n- The question resolves YES if the campaign continues at its recent tempo. Any single injury reported by Saudi civil defence, the coalition, or the Saudi Press Agency for a strike dated 24 or 25 Dec would be enough. Reports published by 26 Dec are needed.\n- Two details matter. First, the date is taken from the first official report, and the report date is used if none is stated. Second, the report must come before 23:59 UTC on 26 Dec.\n- It resolves NO if attacks stop, or if they continue but cause no reported casualties on those two days.\n\n**Gaps**\n- Nothing found on what happened after 9 Dec through 15 Dec, beyond the statements already cited. I could not confirm whether attacks continued in that window.\n- No information on any ceasefire-related events after 30 Nov.\n- Some reports conflict on details. For example, the Kingdom Tower injury figure is given as 13 in multiple outlets, but the 3 Dec incident is described with varying numbers of casualties across sources.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Already decided?** Nothing I found suggests this. No ceasefire is in force, and no casualty report exists yet for 24\u201325 Dec.\n\n**1. Base rate (Saudi-reported casualty days I found)**\n- 8 Sep: Saudi officials said the attacks wounded 73 people across southern cities.\n- 6\u201311 Oct: Airport attacks. Wikipedia's tallies vary, from at least 20 people killed and more than 370 injured to 23 killed and more than 380 injured. The largest single day was 10 Oct, with 308 injured in Riyadh (per the 22-2 list).\n- 21 Oct: two killed in Dammam (per Wikipedia's list).\n- 24 Nov: 11 people were injured when a tower in Riyadh's financial district was targeted. The first rundown omitted this event.\n- 3 Dec and 9 Dec: the debris wounding and the Kingdom Tower strike, as the first rundown describes.\n\nSince 24 Nov, that is three casualty days in 22 days (about 0.14 per day). I found no casualty report between about 22 Oct and 24 Nov, but my searches were not exhaustive.\n\n**2. Primary source**\nThe resolving bodies are the General Directorate of Civil Defense, the coalition and SPA. The latest official casualty statement I found is from 9 Dec. Seven Saudi citizens and six residents of Syrian, Egyptian, Indian, Yemeni, Tunisian, and Palestinian nationality were injured. I could not open the SPA item directly, and I found no Civil Defense or SPA statement dated 10\u201315 Dec.\n\n**3. Strongest evidence against YES**\n- On 29 Nov, the Houthis sent a 7-point ceasefire proposal to Saudi Arabia via Oman. Its terms include a comprehensive ceasefire on land, sea and air.\n- Riyadh has not engaged publicly. Per AP, al-Mashat said the Houthis \"responded positively\" to Omani mediation and that Saudi Arabia had not engaged. The coalition spokesman said the Yemen war could end \"tomorrow\" if the Houthis accept a United Nations-backed peace plan.\n- An unconfirmed report says Riyadh asked Oman to mediate a two-week ceasefire. Saudi and Omani authorities have not confirmed it.\n- Many strikes cause no injuries. The 7 Dec Faisaliah Tower attack had limited damage and no injuries.\n\n**Gaps**\n- I found no complete tally of Houthi attacks or casualties for November\u2013December.\n- I found no reports dated 10\u201315 Dec.\n- The first rundown's July Najran claim (11 injured) is unverified. I found no source confirming it.\n- I found no scheduled talks or Christmas-linked events in the window.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T04:24:18.203436+00:00",
+ "scheduled_resolution_time": "2026-12-26T23:59:00+00:00",
+ "status": "forecast",
+ "title": "Will at least one person be reported killed or injured in Saudi Arabia by a Houthi aerial attack on 24\u201325 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47105"
+}
