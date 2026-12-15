@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-15T14:45:21.481601+00:00",
+ "close_time": "2026-12-15T17:36:53+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.299032,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001114,
+   "in": 3641,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.016374,
+   "in": 3232,
+   "out": 991,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02985,
+   "in": 8080,
+   "out": 1369,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003388,
+   "in": 26690,
+   "out": 1435,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038396,
+   "in": 64291,
+   "out": 3933,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024637,
+   "in": 26086,
+   "out": 4056,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.18436,
+   "in": 20200,
+   "out": 5178,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000913,
+   "in": 2251,
+   "out": 1375,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T17:36:53+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T14:46:40.160859+00:00",
+ "num_forecasters": 139,
+ "open_time": "2026-12-15T14:36:53+00:00",
+ "post_id": 47118,
+ "prediction": 0.45199703278469877,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47369,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.45,
+   "question_id": 47369,
+   "reasoning": "(a) About 10 days until 25 December 2026, when the last eligible update will be known. The last update will probably be published between 22 and 25 December.\n\n(b) The status quo is a continued low-level exchange of about 3\u20134.5 launches per day. From 762 on 14 December, that gives roughly 795\u2013810 by about 24\u201325 December. This is very close to the threshold.\n\n(c) No scenario: Diplomacy or a de facto lull slows launches to 1\u20133 per day. Or the last update is dated 22\u201323 December and covers fewer days. Or the pace stays around 3 per day, giving about 790\u2013797. Iranian depletion or US restraint (\"no need for military action\") would also keep the count under 800.\n\n(d) Yes scenario: Escalation continues, such as the Kuwait attack on 14 December after Trump said the US \"may go offensive\". An Israeli strike or a US offensive causes a spike like the +44 over 13\u201318 November. Alternatively, steady 4.4/day gets the count to about 805\u2013810 by 24\u201325 December. Upward revisions as confirmation catches up would also help.\n\nNeeded: 38 more from 762, so 800 requires about 3.5/day over 11 days. If the last update is dated 24 or 25 December, the needed rate is about 3.5/day. If it is dated 23 December, the needed rate is about 4.2/day. JINSA updates have recently come at intervals of 2\u20133 days: 11, 14, so likely 16, 18, 21, 23, 25 or similar. There is a decent chance the last update is on 23\u201324 December, and holidays could mean fewer updates around Christmas.\n\nPace over the last month averages about 4/day, and the 14 December escalation hints at a rising trend. Spikes are also possible, since the distribution is right-skewed. The median projection is around 800, but the timing risk and the slower recent pace push slightly below. Spike risk (the Israeli and US offensive talk) adds upside, while a ceasefire adds a little downside. I estimate about 45%.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.45,
+   "question_id": 47369,
+   "reasoning": "(a) About 10 days until 25 December 2026, when the last eligible update will be known.\n\n(b) Status quo: the count keeps rising at about 3\u20134.5 per day from 762 on 14 December. That gives roughly 795\u2013815 by the last update. The result is close to the threshold, and the timing of the last update matters.\n\n(c) No scenario: a lull or quiet period (talks progress, or Iran's inventory is depleted) holds the pace at about 2\u20133 per day. The count reaches only about 780\u2013795 by the last update. The last update may also be dated 22\u201324 December, which cuts off a few more days. A ceasefire would lock in a NO.\n\n(d) Yes scenario: Trump's \"may go offensive\" comment leads to a US offensive or an Israeli strike. Iran retaliates with a spike like the one in mid-November (+44 in 5 days). The count passes 800 quickly. Alternatively, the steady pace of about 4.4 per day continues and an update is published on 24 or 25 December, which gives about 805\u2013810.\n\nReasoning on numbers:\n- The count was 762 as of 14 December, with 38 more needed.\n- Updates come every 2\u20133 days. If the last update is on 24 or 25 December, with information as of that morning, that is about 10.5\u201311 days. If the last update is on 23 December, that is about 9.5 days.\n- The required pace is about 3.5\u20134 per day.\n- Recent paces: 4.4 per day over 2\u201314 December, 3.2 per day over 9\u201314 December, and 2.5 per day over the October\u2013November average.\n- A mean of about 3.7 per day over 10 days gives roughly 37, so the expected count is about 799. That is almost exactly the threshold.\n- The distribution is right-skewed because of escalation risk (Kuwait attack, Trump's offensive talk, Israel). This adds upside tail mass. Ceasefire or lull risk adds downside mass.\n- The status quo is slightly below the threshold on the median, given the lumpy counts that often have quiet stretches. The escalation tail pushes the probability up, close to 45\u201350%.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.43,
+   "question_id": 47369,
+   "reasoning": "(a) About 10 days remain until the last update published on or before 25 December is known. The latest figure I have is 762, from the update covering 12\u201314 December. Updates run every 2\u20133 days, so the final one will probably have information as of roughly 21\u201324 December. Holiday timing could make it earlier.\n\n(b) The status quo outcome is probably NO, but only narrowly. The count needs 38 more launches from 762 over about 7\u201310 days, which means roughly 4 per day. Recent pace has been about 3.2\u20134.4 per day:\n- 2\u201314 December: about 4.4 per day.\n- 9\u201314 December: about 3.2 per day.\n- 2 November to 14 December: about 3.6 per day.\n\nExtrapolating about 3.8 per day over 9 days gives around 796, just under the threshold. The daily counts are lumpy and skewed upward, so the median outcome is a bit lower than the mean.\n\n(c) A NO scenario is that launches continue at 2\u20134 per day, or diplomacy through Pakistani and Qatari mediators dampens exchanges. The final update could also fall around 21\u201323 December because of the holidays. The count would then end in the 780s\u2013790s.\n\n(d) A YES scenario is that Trump's 14 December remark that the US \"may go offensive\" leads to an escalation, such as a US strike or an Israeli\u2013Iran round. Iranian retaliation salvos like the 44 launches in mid-November would quickly add the needed 38. The steady 4.4 per day pace would also be enough, reaching about 800\u2013805 if an update lands on 23\u201325 December.\n\nThe probability is slightly below even, because the base pace falls just short and the upside tail from escalation only partly offsets that.\n\nProbability: 43%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.45,
+   "question_id": 47369,
+   "reasoning": "**(a) Time left:** About 10 days. The question resolves on the last JINSA update published on or before 25 December. Because of Christmas, that update will likely appear on 22\u201324 December and cover data through roughly 21\u201323 December.\n\n**(b) Status quo:** The latest figure is 762, as of 14 December. Reaching 800 needs 38 more.\n- At the 2\u201314 December pace of about 4.4 per day, the count reaches about 800 around 22\u201323 December.\n- At the 9\u201314 December pace of about 3.2 per day, it reaches about 790 by 23 December.\n- A straight extrapolation therefore lands right at the threshold, slightly below it if the last pre-Christmas update comes early.\n\n**(c) NO scenario:** Launches settle back to the 2\u20133 per day seen in October and late November, as in the 18\u201330 November lull. Bessent's claim of depleted inventories may reflect real constraints. JINSA's last update before the holiday comes out around 22 December, showing roughly 785\u2013795. A ceasefire breakthrough through the Pakistani or Qatari mediators would also stop the count, though that looks unlikely within ten days.\n\n**(d) YES scenario:** The escalation that began on 14 December continues. That includes the IRGC strike on Ali Al Salem in Kuwait, Trump's \"may go offensive\" remark, and the Eisenkot government's preparations against Iran. A few spike days of 10\u201320 launches, like the 13\u201318 November surge, push the count past 800. Upward revisions as confirmations catch up would add a few more.\n\n**Rationale:**\n- Pace alone makes this roughly a coin flip. Two of four recent 11-day windows would have cleared the bar.\n- The effective window is shorter than 11 days, probably about 8\u20139, because of holiday timing. That pushes toward NO.\n- The most recent signals point toward escalation: the 14 December strike, the US offensive rhetoric and Israeli preparation. That pushes toward YES and raises the chance of a large spike.\n- The status quo pace sits just short of the threshold.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.45,
+   "question_id": 47369,
+   "reasoning": "**(a) Time left:** About 10 days. The deciding update is the last JINSA Iran War Update published on or before 25 December. Given the Christmas holiday and JINSA's two-to-three-day cadence, that update is likely dated 22\u201324 December.\n\n**(b) Status quo:** The count stands at 762 as of 14 December, so 38 more launches are needed.\n- At the 9\u201314 December pace (about 3.2 per day), the count reaches roughly 787\u2013797 depending on the final update date. That resolves NO.\n- At the 2\u201314 December pace (about 4.4 per day), it reaches about 797\u2013810, right at the threshold.\n- If the last update is dated 22\u201323 December, the count needs about 4.2\u20134.75 per day, which is slightly above the recent average.\n\n**(c) NO scenario:** Launches stay in the 2\u20134 per day range seen in late November and around 9\u201311 December. JINSA's last pre-Christmas update comes out on 22 or 23 December showing roughly 785\u2013798. Ceasefire talks via Pakistan and Qatar, or claimed depletion of Iranian stocks, could also slow launches further.\n\n**(d) YES scenario:** Trump's \"may go offensive\" remark and the 14 December strike on Kuwait mark an uptick. A US offensive action or an Israeli strike under the new Eisenkot government would trigger a spike like mid-November's (+44 in five days). The count would then clear 800 well before Christmas. Upward revisions as confirmation catches up also help.\n\n**Rationale:** On pace alone this is close to a coin flip. Two of four recent 11-day windows cleared 38. The likely truncation of the window by the holiday schedule pushes toward NO. Against that, the escalation risk is real and lopsided: escalation produces large jumps, while a ceasefire within 10 days looks unlikely given the stalled diplomacy. The status quo trend lands just short of 800. I put this slightly below even.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.45,
+   "question_id": 47369,
+   "reasoning": "**(a) Time left:** About 10 days. The outcome will be known once JINSA's last Iran War Update on or before 25 December is published. Given the holiday, that is likely around 22\u201324 December.\n\n**(b) Status quo:** The latest count is at least 762 (12\u201314 December update). It needs 38 more to reach 800.\n- At the Dec 2\u201314 pace (~4.4/day), it gets there by about 22\u201323 December.\n- At the Dec 9\u201314 pace (~3.2/day), it reaches only about 790\u2013797 even with a 25 December update.\n- Because of Christmas, the final update will probably cover a window ending 22\u201323 December. That gives 8\u20139 days of counting and requires roughly 4.2\u20134.75 launches per day, slightly above the recent average.\n- So the pure status quo leans slightly toward NO.\n\n**(c) NO scenario:** Launches settle back to 2\u20133 per day, as in late November or October. Bessent's claim that Iranian inventories are depleted may partly explain a slowdown, and ceasefire contacts via Pakistan and Qatar may also dampen activity. JINSA's last pre-Christmas update comes out on 22 or 23 December showing something like 785\u2013795.\n\n**(d) YES scenario:** The 14 December IRGC strike on Ali Al Salem, following Trump's \"may go offensive\" remark, marks a new escalation cycle. Possible drivers include US offensive strikes or an Israeli strike under the new Eisenkot government. Either could produce a spike like the +44 seen on 13\u201318 November and push the count past 800 by around 20 December. Upward revisions as confirmation catches up also help.\n\n**Rationale:**\n- Pace alone makes this roughly a coin flip. Two of four recent 11-day windows would have cleared 38 launches.\n- Against YES: the holiday timing shortens the effective window.\n- For YES: escalation signals are rising rather than falling. These include the Kuwait attack, Trump's offensive rhetoric, and Israel's security cabinet telling the military to prepare a strike.\n- Lumpy, spike-driven launch counts make overshoot plausible if escalation occurs.\n- A ceasefire within 10 days looks unlikely given the stalled diplomacy.\n\nWeighing these, I put YES slightly below even.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.46,
+   "question_id": 47369,
+   "reasoning": "**(a) Time left:** About 10 days. The deciding update will be the last JINSA Iran War Update published on or before 25 December 2026. Because of Christmas, that is plausibly dated 22 or 23 December.\n\n**(b) Status quo:** The latest figure is 762 (12\u201314 December update), so 38 more launches are needed.\n- If the last update comes around 23 December, that is about 9 days of coverage, requiring roughly 4.2 launches per day.\n- The pace from 2 to 14 December was about 4.4 per day, which would just clear 800.\n- The pace from 9 to 14 December was about 3.2 per day, which would land around 790\u2013797 and miss.\n\nOn recent pace alone, the status quo sits right at the threshold, leaning slightly short given holiday timing.\n\n**(c) NO scenario:** Launches stay at about 2\u20133.5 per day as the US\u2013Iran exchange grinds on. Bessent's claim of depleted inventories may partly explain a slowdown, and Pakistani/Qatari mediation may produce a lull. JINSA's last pre-Christmas update comes out on 22 or 23 December with a figure around 785\u2013798. A ceasefire would make NO even more certain.\n\n**(d) YES scenario:** The 14 December Ali Al Salem strike in Kuwait and Trump's \"may go offensive\" remark mark a new escalation cycle. That could be a US offensive, or the Israeli strike the Eisenkot government has been preparing for. Iran responds with salvos of a size similar to the +44 spike over 13\u201318 November, and the count passes 800 by the 21\u201323 December updates. Upward revisions as confirmation catches up also help.\n\n**Rationale:** Recent 11-day windows clear the 38-launch bar about half the time. Two things pull in opposite directions:\n- The likely holiday-shortened window (last update probably before 25 December) pushes down.\n- Escalation signals push up: renewed attacks on Kuwait, Trump's offensive rhetoric, and Israeli preparations. Lumpy spikes tend to come with escalation, and a single salvo day can supply most of the gap.\n\nThe two roughly offset, leaving a near coin flip with a slight lean to NO.\n\nProbability: 46%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.5,
+   "question_id": 47369,
+   "reasoning": "(a) **Time left:** About 10 days. The deciding update will be the last JINSA Iran War Update published on or before 25 December. Given the holidays, that is plausibly dated 22\u201324 December.\n\n(b) **Status quo:** The latest figure is 762, as of 14 December, and 800 has not been reached. The recent pace is about 3.2\u20134.4 per day, with 13 added between 11 and 14 December.\n- If the last update covers through about 23 December (roughly 9 days), the count lands near 795\u2013802.\n- So the status quo trajectory sits right at the threshold.\n\n(c) **NO scenario:** The exchange stays low-intensity, at 2\u20133 launches per day like the late-October and late-November lulls. That could come from depleted stocks (per Bessent's claim) or quiet back-channel diplomacy. JINSA also publishes its last pre-Christmas update around 22\u201323 December. The count ends around 785\u2013798.\n\n(d) **YES scenario:** The 14 December Kuwait strike and Trump's \"may go offensive\" remark start a new tit-for-tat round. Alternatively, Israel under Eisenkot strikes Iran. Either would produce a spike like mid-November's (+44 in 5 days). The count clears 800 by 20\u201322 December. Even without a spike, a steady pace of about 4.3 per day through 23 December just reaches 800.\n\n**Rationale:** On pace alone this is close to a coin flip. Two of four recent 11-day windows would have cleared the required 38.\n- Pushing toward YES:\n  - Escalation signals are rising: the first attack on Kuwait since November, US offensive rhetoric, and Israeli preparation.\n  - Upward revisions as confirmation catches up.\n  - The fat right tail, since an escalation would blow far past the threshold.\n- Pushing toward NO:\n  - The holiday publication schedule likely shortens the effective window by 1\u20133 days.\n  - The lumpy, often-quiet base rate.\n  - Possible depletion of Iranian stocks.\n  - A ceasefire is unlikely within 10 days, so it barely matters here.\n\nThese roughly balance.\n\nProbability: 50%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: JINSA cumulative count of Iranian missiles and drones launched since 7 July 2026**\n\n**Current state (latest figure found)**\n- The most recent JINSA update I found is \"Iran War Update: December 12\u201314, 2026.\" Its cumulative figure is At least 762 (10 on December 13\u201314). The \"information as of\" timestamp was not visible in the search snippet.\n- Recent series from JINSA PDFs:\n  - Nov 30: At least 692 (4 on November 26\u201330)\n  - Dec 2: At least 709 (6 on December 1\u20132)\n  - Dec 4: At least 718 (9 on December 2\u20133)\n  - Dec 7: At least 734 (14 on December 5\u20137)\n  - Dec 9: At least 746 (10 on December 8\u20139)\n- Earlier points: At least 373 on July 28, At least 604 on October 26, and At least 501 on September 2.\n- I did not find the figure in the December 11 update, so I cannot confirm that intermediate point.\n\n**Pace (my arithmetic from the figures above)**\n- Dec 2 to Dec 14: about 53 added in 12 days, roughly 4.4 per day.\n- Dec 4 to Dec 7: 16 in 3 days, about 5.3 per day.\n- Dec 9 to Dec 14: 16 in 5 days, about 3.2 per day.\n- Longer-run averages were slower. Sept 18 (552) to Oct 26 (604) was about 1.4 per day. Oct 26 to Nov 30 was about 2.5 per day. July 29 (392) to Dec 14 (762) averages about 2.7 per day.\n\n**Context that bears on the count**\n- Escalation has risen. On the morning of Dec 14, the IRGC fired missiles and drones at a US drone-control hub at Ali Al Salem air base in Kuwait. A news digest said this came a little over an hour after Trump said the US \"may go offensive\" on Iran. The JINSA update calls it the first reported Iranian attack on Kuwait since November.\n- Counter-signal: on Dec 8, Treasury Secretary Bessent claimed Iran's \"missile and drone inventories were substantially depleted\". That is a claim, not a measured figure.\n- Background: the April 8 ceasefire and the June 17 memorandum both broke down. On July 8, Trump declared the MOU \"over,\" and both sides have resumed exchanging fire.\n\n**Scheduled items before close**\n- I did not find a published schedule. From the JINSA homepage listing and the PDFs, updates have appeared every two to three days recently (Nov 30, Dec 2, 4, 7, 9, 11, 14). No Dec 15\u201325 updates were visible yet, so I cannot confirm whether one will be published on 25 December. If none is, the update used would be the latest one dated before that, which would likely carry a lower figure.\n\n**Base rate and resolution if nothing changes**\n- JINSA has been publishing cumulative counts consistently since at least late July, so a figure should be available. The question is whether the count keeps pace.\n- Mechanically, from 762 on Dec 14, reaching 800 needs 38 more. That is about 3.5 per day through Dec 25 (11 days). At the Dec 9\u201314 pace (3.2/day), the count would be about 797 by Dec 25, just under. At the Dec 2\u201314 pace (4.4/day), it would be about 810. If the last update before the deadline falls on Dec 22 or 23 rather than Dec 25, the same pace would give a lower count.\n- Under the current trend, the outcome sits close to the threshold and depends on the recent pace continuing and on the timing of the last update.\n\n**Not found**\n- The Dec 11 cumulative figure, the \"information as of\" timestamp for the Dec 12\u201314 update, and any JINSA publication schedule for Dec 15\u201325.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (first-hand):** The 12\u201314 December PDF's first page reads At least 762 (10 on December 13\u201314). It says it includes information since JINSA's last update as of December 14 at 10:30 am ET, but I still could not find this update's own \"information as of\" timestamp. JINSA's homepage snippet listed updates only through 12/11/26, so it was captured before the 12\u201314 update appeared.\n\n**Base rate (counts from published points, my arithmetic):**\n- Oct 23: At least 601 (0 on October 22\u201323). Oct 30: At least 605 (1 on October 29\u201330). That is 4 in 7 days, which would not reach 38 in 11 days.\n- Nov 9: At least 620 (3 on November 6\u20139). Nov 20: At least 677 (2 on November 19\u201320). That is 57 in 11 days, which clears the threshold.\n- Nov 18: At least 668 (13 on November 17\u201318). Nov 30: At least 692 (4 on November 26\u201330). That is 24 in 12 days, about 22 scaled to 11, which misses.\n- Dec 4: At least 718 (9 on December 2\u20133). Dec 14: 762. That is 44 in 10 days, about 48 scaled to 11, which clears.\n\nSo two of four recent 11-day windows would have cleared 38. Gains are lumpy, and the threshold is roughly a coin flip on pace alone.\n\n**Strongest evidence against YES:**\n- The most recent window is slower. Dec 9 to Dec 14 is about 3.2 per day, below the roughly 3.5 per day needed through Dec 25.\n- Timing: updates have come every two to three days, per the homepage listing. If the last update on or before 25 December is dated Dec 22\u201323, it would carry a lower count.\n- Official claims of depletion exist. On December 8, U.S. Treasury Secretary Scott Bessent claimed that Iran's \"missile and stocks were depleted, though this is a claim, not a measured count.\n\n**Already decided?** Nothing I found suggests the count has reached 800. Every listed update I saw states a figure, so the annulment clause is unlikely to apply.\n\n**Not found:** the Dec 11 cumulative figure, the Dec 12\u201314 \"information as of\" timestamp, any update dated Dec 15 or later, and any JINSA publication schedule for the week of 25 December.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-15T14:46:03.813514+00:00",
+ "scheduled_resolution_time": "2026-12-25T23:59:00+00:00",
+ "status": "forecast",
+ "title": "Will the last JINSA Iran War Update published on or before 25 December 2026 report at least 800 Iranian missiles and drones launched since 7 July 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47118"
+}
