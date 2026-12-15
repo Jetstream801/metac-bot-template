@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-15T19:02:29.214782+00:00",
+ "close_time": "2026-12-15T21:53:36+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.272711,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00092,
+   "in": 3914,
+   "out": 1057,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.012436,
+   "in": 2978,
+   "out": 648,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.028392,
+   "in": 7896,
+   "out": 1260,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003347,
+   "in": 27074,
+   "out": 1279,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.02498,
+   "in": 36120,
+   "out": 2735,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023695,
+   "in": 24773,
+   "out": 2436,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.17816,
+   "in": 19740,
+   "out": 4960,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000781,
+   "in": 2390,
+   "out": 1083,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T21:53:36+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T19:03:31.258669+00:00",
+ "num_forecasters": 145,
+ "open_time": "2026-12-15T18:53:36+00:00",
+ "post_id": 47119,
+ "prediction": 0.3286330439491079,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47370,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.3,
+   "question_id": 47370,
+   "reasoning": "(a) Time left: about 9\u201310 days until the window opens (24 Dec 00:00 UTC) and 11 days until it closes (26 Dec 00:00 UTC). The question is only decided by statements in that 48-hour window.\n\n(b) Status quo: if nothing changed, the campaign continues with near-daily statements. Air-strike counts in them run from about 30 to 68, with an occasional Sanaa-specific figure above 100. Most statements fall below 60, so the status quo is ambiguous. In practice, though, a status quo of \"campaign continues\" gives perhaps a 35-45% chance of a 60+ air-strike figure appearing in a given two-day window.\n\n(c) No scenario: the intensity fades, or a ceasefire or Saudi-Houthi de-escalation takes hold by late December. Escalations like this often decline after 2-3 weeks. Statements may also become less frequent, or may report only aggregate \"operations\" without separating air strikes. Air-strike counts could stay in the 30-55 range. Statements might also be reported only by outlets that aren't credible or can't be found, or be broken down by front so no single figure reaches 60.\n\n(d) Yes scenario: the campaign continues at its mid-December tempo or higher. A statement for 24 or 25 Dec reports something like \"68 airstrikes in 24 hours\", mainly in Taiz or Sanaa, and Arab News or Al Jazeera carries it. A new Houthi attack could also trigger a Sanaa strike wave with a 100+ figure.\n\nOverall, the 60+ rate among recent statements is roughly 30-40%. Two days give about 2 statements, which would imply 50-60% if the campaign were still at full tempo. But the chance the campaign is still at that tempo in 10 days is maybe 55-60%. The breakdown format also needs to continue, and the statement needs to be findable by the resolver. That puts the estimate at about 30%.\n\nProbability: 30%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.27,
+   "question_id": 47370,
+   "reasoning": "(a) About 9\u201310 days until the window opens (24 Dec 00:00 UTC) and about 10\u201311 days until it closes (26 Dec 00:00 UTC), so roughly 11 days in total.\n\n(b) Status quo: the campaign continues with near-daily statements. Most of them give air-strike counts below 60, in the range 17\u201354, and occasionally a figure of 60 or more. The status quo is therefore unclear. A statement in the window is likely, but a 60+ air-strike figure is a minority outcome.\n\n(c) No scenario: the tempo declines or plateaus at 30\u201355 air strikes a day. Alternatively, a ceasefire or lull follows Omani or Saudi diplomacy, or the statements stop itemising air strikes and report only \"operations\" totals. A 60+ statement could also appear only in outlets that are not credible or not captured, or fall just outside the window.\n\n(d) Yes scenario: the campaign keeps escalating, with the Taiz and Sanaa fronts seeing heavy coalition air support. A statement on 24 or 25 Dec then gives something like \"68 airstrikes in 24 hours\", or cites a Sanaa-specific tally above 60, and Arab News or another credible outlet reports it.\n\nEstimate: the probability the campaign is still active at that point is about 70%. Given that, the chance that at least one of roughly 2\u20134 statements in the two days carries an explicit 60+ air-strike figure is perhaps 35\u201340%. Recent figures were 68 on 13 Dec and 54 or 68 on 14 Dec, which suggests the tempo is rising, but earlier figures were much lower. Multiple outlets reporting different numbers for the same event slightly raises the chance, because the largest figure counts. Overall that gives about 0.7 \u00d7 0.38 \u2248 27%.\n\nProbability: 27%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.22,
+   "question_id": 47370,
+   "reasoning": "(a) About 9-10 days remain until the window opens (24 Dec 00:00 UTC) and about 10-11 days until it closes (26 Dec 00:00 UTC). The outcome is known shortly after that.\n\n(b) The status quo is that the campaign continues. The army spokesman issues near-daily statements, and the air-strike component usually runs between 17 and 68 per day, with an occasional Sanaa-specific tally of 133. Under the status quo, whether a qualifying statement lands in the 2-day window is uncertain. A 60+ explicit air-strike figure appeared in roughly 2 of 7 known counts.\n\n(c) No scenario: the campaign de-escalates through an Oman-brokered truce or a lull, or air-strike components stay in the 20-55 range, or statements give only \"operations\" totals without an air-strike breakdown. The reported figure could also be 60+ but appear only in outlets that don't count, or be reported a day outside the window. Intense fighting could also continue without any statement meeting the criteria. Operations of this sort often fade after 2-3 weeks. The December 24-25 window comes about 2.5 weeks after the escalation began.\n\n(d) The campaign keeps its tempo or escalates, for example around a push on Taiz or Sanaa. In that case a daily statement on 24 or 25 Dec gives something like \"68 airstrikes\" among its figures, or a Sanaa-specific tally above 60, and Arab News or another credible outlet reports it.\n\nProbability estimate: the campaign is probably still active on 24-25 Dec (about 65%). Given that, there are roughly 2 statements in the window, each with perhaps a 20-25% chance of a 60+ explicit air-strike figure, which gives about 35-40% conditional. That is about 0.65 \u00d7 0.38 \u2248 25%. The figures are noisy, and the escalation could rise or fall. I'll go with about 22%.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.38,
+   "question_id": 47370,
+   "reasoning": "**(a) Time left:** About 9 days until the window opens. The outcome will be known by 26 December 2026, roughly 11 days from now.\n\n**(b) Status quo:** The campaign is active, and the government issues near-daily statements, often with an air-strike breakdown. Recent air-strike figures were 24, 25, 51, 68, 54 and 133 (Sanaa-specific), so the claimed air tempo has been rising. Even so, most daily statements still fall below 60. With roughly two statements in the window and each having perhaps a 25\u201335% chance of a 60+ figure, the status quo gives about a 40\u201350% chance of YES, provided the campaign keeps running at this intensity.\n\n**(c) NO scenario:** Over the next week, Omani or Saudi-led diplomacy, or a humanitarian focus on Taiz, produces a lull or a de-escalation. Alternatively, the campaign continues but the 24\u201325 December statements give only \"operations\" totals, artillery-heavy breakdowns or air-strike counts in the 20s to 50s. A third possibility is that the statements simply aren't picked up with an explicit air-strike number.\n\n**(d) YES scenario:** The campaign keeps escalating. On 24 or 25 December, Col. al-Nuzaili's daily breakdown, relayed by Saba or Arab News, cites something like \"72 air strikes in the past 24 hours\" on the Taiz or Sanaa fronts. Another route is a separate Sanaa-specific claim like the earlier 133.\n\n**Rationale:**\n- The upward trend (51, 68, 54, 133) makes 60+ figures increasingly common.\n- Several factors push the probability down:\n  - Ten days is long enough for a lull or a diplomatic pause.\n  - Daily figures are noisy, and recent ones are still mostly below 60.\n  - Statements often omit an explicit air-strike count.\n  - The window is only two days.\n- Weighting toward a continued but variable campaign, I estimate somewhat below even odds.\n\nProbability: 38%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.38,
+   "question_id": 47370,
+   "reasoning": "(a) **Time left:** The window is 24\u201325 December 2026 (UTC), which is 9\u201311 days from today. The outcome will be known by 26 December.\n\n(b) **Status quo:** The campaign is ongoing and the government issues near-daily statements with air-strike breakdowns. Most of those figures fall between 17 and 54. Only a minority have reached 60 or more: 68 on about 13 December and 133 for Sanaa on about 9\u201310 December. If nothing changed, a qualifying statement would be plausible but not the default. Recent figures, however, have been drifting upward.\n\n(c) **A No scenario:** The tempo plateaus or eases, perhaps through Omani-mediated diplomacy, an informal lull, or a shift toward ground and artillery operations around Taiz. Statements on 24\u201325 December then report air strikes in the 20\u201350 range. Alternatively, they report only \"operations\" totals or qualitative descriptions, or no statement is issued over the holiday period.\n\n(d) **A Yes scenario:** The escalation continues, and al-Nuzaili's statement for 23\u201324 or 24\u201325 December gives a figure of 60 or more air strikes. That could be a nationwide figure or a Sanaa- or Taiz-specific tally, reported by Arab News, Saba via Al Jazeera, or a similar outlet within the window.\n\n**Rationale:**\n- Daily air-strike figures have risen from 17\u201332 in late November and early December to 51, 54 and 68 in mid-December, with an occasional outlier of 133.\n- If the campaign keeps its current intensity, the chance that any single day's statement shows 60 or more is perhaps 35\u201345%. Over two daily statements, that gives roughly a 55\u201365% chance of at least one qualifying figure.\n- The campaign must still be running at that intensity by 24 December, which I put at about 65\u201375% given that diplomacy is active but nothing concrete is scheduled.\n- There is further risk from how statements are phrased: some give only \"operations\" totals, or omit an explicit air-strike count.\n- Combining these gives roughly 35\u201345%. I lean slightly toward the status quo, under which figures below 60 are more common.\n\nProbability: 38%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.33,
+   "question_id": 47370,
+   "reasoning": "**(a) Time left:** About 9\u201310 days. The window runs from 00:00 UTC on 24 December to 00:00 UTC on 26 December 2026.\n\n**(b) Status quo:** The \"Dawn of Yemen\" campaign continues with near-daily statements. Their air-strike components recently ran 24, 25, 51, 68 and 54. That means a 60+ figure appears in only a minority of statements, though the trend is upward. With no change, the question turns on whether either of roughly two statements in the window happens to cross 60. That is somewhat less likely than not.\n\n**(c) No scenario:** Several things could produce a No:\n- Tempo plateaus in the 30\u201355 air-strike range.\n- Statements stop breaking out air strikes and report only total \"operations\".\n- Saudi/Omani diplomacy produces a lull or holiday de-escalation.\n- Air strikes shift to coalition-only statements, which do not count.\n- A 60+ claim exists but is first reported outside the window.\n\n**(d) Yes scenario:** The escalation continues or intensifies, for example after another Houthi strike on Saudi territory. Al-Nuzaili's statement on 24 or 25 December then cites something like \"72 air strikes in the past 24 hours\" across Taiz and Sanaa. Alternatively, a Sanaa-specific tally similar to the 133 figure appears and is picked up by Arab News, Al Jazeera or Saba.\n\n**Rationale:** Recent single-day figures are close to the threshold (51, 54, 68), and statements are frequent, so two days gives about two chances. If the campaign holds its current intensity, I put the chance that at least one statement in the window explicitly reports 60+ air strikes at roughly 45\u201355%. I discount this for:\n- about a 25\u201335% chance that the campaign lulls, statement formats change, or a ceasefire takes hold by late December;\n- the strict wording requirements (explicit \"air strikes\", a 24-hour period, a government rather than coalition source);\n- uncertainty over reporting timing.\n\nWeighting toward the status quo, where most statements fall below 60, gives an estimate in the low-to-mid 30s.\n\nProbability: 33%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.3,
+   "question_id": 47370,
+   "reasoning": "(a) **Time left:** The window is 24\u201325 December 2026, about 9\u201310 days from now. The outcome will be known by 26 December.\n\n(b) **Status quo outcome:** NO. No qualifying statement exists yet, and it must be first reported inside a specific two-day window. Most government air-strike figures so far have been below 60: 17, 23, 24, 25, 30, 32, 51 and 54. Only 68 (13 Dec) and the Sanaa-specific 133 (~9\u201310 Dec) reached 60 or more.\n\n(c) **Scenario for NO:** The campaign plateaus or eases over the next week. That could come from Omani-mediated diplomacy, the Riyadh talks on Taiz and humanitarian access, or simple operational fatigue. Statements on 24\u201325 December then either cite air strikes in the 20\u201355 range, report only \"operations\" or \"strikes\" totals with no air-strike breakdown, or are not issued at all.\n\n(d) **Scenario for YES:** The escalation continues and the air-strike component stays near its recent level. The 51, 54 and 68 figures hint at a rising trend. A statement relayed by Saba or Arab News on 24 or 25 December cites, for example, 60\u201380 air strikes in the past 24 hours, or another Sanaa-specific tally like the 133. Either would qualify.\n\n**Rationale:**\n- **Chance a statement is issued:** Statements are near-daily, so the window likely contains about two reports. A statement about 23 December that is first reported on the 24th also counts.\n- **Chance the campaign is still running:** I put the probability that it is still active at roughly the current intensity in late December at about 65\u201370%. There are no announced truce deadlines, but diplomacy is active and flare-ups often fade within weeks.\n- **Chance a figure reaches 60:** If the campaign is active, I estimate each statement has roughly a 25\u201330% chance of reaching 60 or more. That is based on the recent figures and the apparent upward drift, plus the bonus from Sanaa-specific tallies. Across two statements, that gives about a 45% chance of at least one.\n- **Reporting factors:** Some statements give no air-strike breakdown at all, which lowers the chance. Outlets sometimes disagree on the same figure, which slightly raises it, since any credible source reporting 60 or more counts.\n\nCombining these gives roughly 0.68 \u00d7 0.45 \u2248 0.30.\n\nProbability: 30%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.37,
+   "question_id": 47370,
+   "reasoning": "**(a) Time left:** The window is 24\u201325 December 2026, about 9\u201311 days from now. The outcome will be known by 26 December.\n\n**(b) Status quo:** The campaign continues, with near-daily government statements that often give an air-strike breakdown. Recent claimed air-strike counts were:\n\n| Date | Claimed air strikes |\n|---|---|\n| 9 Dec | 24 |\n| 10 Dec | 25 |\n| 11 Dec | 51 |\n| 13 Dec | 68 |\n| 14 Dec | 54 |\n\nThere was also a one-off 133 for Sanaa. If nothing changed, a 60+ figure appears in perhaps 30\u201340% of statements that include an air-strike count. With roughly two to three statements first reported in the window, the status quo gives something like a coin flip.\n\n**(c) No scenario:** The campaign plateaus or the tempo declines. That could come from Omani mediation, Saudi de-escalation, a humanitarian pause around Taiz, or simple fatigue. Statements in the window would then report air strikes in the 20\u201350 range, or only report aggregate \"operations\" with no explicit air-strike count. Either way, nothing in the window crosses 60.\n\n**(d) Yes scenario:** Escalation continues or another spike occurs, such as a new Houthi strike on Saudi territory or a push on Taiz or Sanaa. The 24 or 25 December \"Dawn of Yemen\" statement reports 60+ air strikes in 24 hours, or a Sanaa-specific tally like the earlier 133, and it is picked up by Arab News, Al Jazeera, Saba or a similar outlet.\n\n**Rationale:** The trend in air-strike counts is upward, and 60+ figures have appeared twice in about a week, so the per-statement rate is meaningful. Three things pull the probability down:\n- **Decay over time:** ten days is long enough for the intensity to decay or for diplomacy (the Oman channel, the Taiz humanitarian talks) to dampen operations.\n- **Missing breakdowns:** not every statement includes an air-strike breakdown. Large \"operations\" totals don't count.\n- **Narrow window:** two days is short, and statements might be skipped or underreported over that period.\n\nWeighting the status quo of continued campaigning, I estimate about a 70% chance the campaign stays at similar intensity. Conditional on that, there is roughly a 50% chance a qualifying 60+ statement appears in the window. A small additional chance comes from escalation spikes.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Yemeni government air-strike claims against Houthis (as of 15 Dec 2026)**\n\n**Current state**\n- The government's \"Dawn of Yemen\" campaign is active. Army spokesman Majid al-Nuzaili's statements are the main source of these figures. The military says it will continue until its objectives were achieved.\n- Recent government statements with air-strike counts, by date:\n  - About 6 Dec: Arab News reported 767 strikes across multiple fronts, including 30 airstrikes. Wikipedia separately says PLC forces claimed to have carried out 760 airstrikes that day. These two figures conflict, and the 760 may be a different tally.\n  - About 7 Dec (Monday): Arab News reported 507 strikes in 24 hours, broken down into 32 airstrikes, 393 rounds of field artillery fire, 58 drone strikes and 24 rocket-launcher attacks.\n  - About 9\u201310 Dec: a government military statement claimed 133 air strikes targeted Houthi positions in the capital, Sanaa, over a 24-hour period. I found this in Al Jazeera-derived and aggregator reports, not in Arab News.\n  - About 13 Dec (Sunday): Arab News reported 1,057 strikes across six provinces in the past 24 hours, including 68 airstrikes, mainly in Taiz.\n  - 14 Dec (Monday): Al Jazeera reported 54 air strikes targeting Houthi sites on the Sabr front in the Taiz governorate. A different outlet, 8AM Media, reported 68 strikes for the same period (per the newscord aggregator). Figures for the same event vary by outlet.\n- Houthi-side claims also circulate, for example 52 air and missile attacks (4 Dec), but these do not count for resolution.\n- Wider context: the Houthis joined the 2026 Iran war in March, and a 2026 Iran war ceasefire was declared. The government campaign and Saudi-led coalition support are separate from that.\n\n**Scheduled events before the window closes (24\u201325 Dec)**\n- I found no scheduled talks, ceasefire deadlines, or announced milestones in that period. I did not search for this specifically, so the absence is not confirmed.\n- Christmas falls in the window, but I found no reporting linking it to military activity.\n\n**Base rate**\n- Across the roughly 10 days of statements I found, government claims with a single-day airstrike figure of 60 or more appear in about 2 of 5 distinct claims (133 on ~9 Dec, 68 on ~13 Dec). Some claims are 30\u201354. Whether a 60+ figure qualifies depends on which outlet reported it.\n- Arab News specifically reported 30, 32 and 68 airstrike figures in this period. I did not find an Arab News report of the 133 figure. The question requires first reporting by Arab News or credible sources, so outlet choice matters.\n- Airstrike counts are often mixed into larger totals (artillery, drones, rockets). Those totals do not count, and only the air-strike number does.\n- I did not find a full historical series, so these base rates come from a small sample.\n\n**Resolution if nothing changed**\n- Resolves YES only if one government armed-forces statement, first reported on 24 or 25 Dec, gives an explicit air-strike count of 60 or more for a period of 24 hours or less. Coalition-only figures and Houthi figures do not count.\n- Based on the recent pattern, the campaign continues, and government statements with air-strike counts appear several times a week. A 60+ figure appears in a minority of them. If the pattern holds, a qualifying statement is plausible in a two-day window but not assured. Whether it is reported by Arab News or another credible source matters.\n- If the statement lists several areas, the largest figure counts.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (what I could find, small sample)**\n- Government air-strike counts I found since late November: 17 (24 Nov, within a 697-strike total, per Middle East Eye), 23 air strikes within a 726-attack total (~27 Nov), 24 airstrikes within 675 strikes (Arab News, ~9 Dec), plus the first rundown's 30, 32, 68 and 133.\n- So about 2 of 7 known air-strike figures reached 60+. Both were the 68 (13 Dec, Arab News) and the 133 (Sanaa, not found in Arab News).\n- I found no full historical series, so I cannot give a typical movement over a two-day window.\n\n**Primary source**\n- The source is the army spokesman's X posts, relayed by Saba. I did not retrieve a first-hand post from 14\u201315 Dec. The latest Arab News figure I found is the 675-strike report, dated about 9 Dec.\n- Many large totals are not air-strike counts. For example, the 835 and 2,200 \"operations\" and the 1,200 \"neutralised\" claims gave no air-strike figure in the snippets I saw. Under the criteria these would not count.\n- A 15 Dec Anadolu report describes Alimi's Riyadh talks with the Saudi-led Joint Forces Command on Taiz and the Dawn of Yemen operation. It gives no strike counts.\n\n**Evidence against a YES**\n- Diplomacy is active. The Houthis sent a seven-point plan through Oman on 29 Nov, which includes a full land, sea and air truce. The Saudi side did not announce that it had accepted the Houthi ceasefire proposal.\n- The coalition says the war could end \"tomorrow\" if the Houthis accept a United Nations-backed peace plan. That is a condition, not a truce.\n- Riyadh's 15 Dec meeting focused on easing the Taiz siege and humanitarian access, not on a ceasefire.\n- The 2023 Oman-facilitated talks are a precedent for de-escalation, but I found nothing scheduled for 24\u201325 Dec.\n- Recent government figures sit mostly in the 17\u201368 range. A 60+ single-statement figure is a minority outcome.\n\n**Already decided?**\n- Nothing I found suggests the question is settled. No qualifying statement falls in the window yet, and I found no announced end to the campaign.\n- The 726 and 697 totals show that \"attacks\" and \"strikes\" headlines are common. Only an explicit air-strike count of 60+ from a government armed-forces statement qualifies.\n\n**Could not find**\n- A complete government statement archive, or any first-hand 14\u201315 Dec statement.\n- Any Christmas-linked military announcement or truce deadline.\n- Confirmation of the reported September two-week Saudi ceasefire offer, which Riyadh did not confirm.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T19:02:58.912966+00:00",
+ "scheduled_resolution_time": "2026-12-26T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Yemen's internationally recognised government military claim 60 or more air strikes against Houthi targets in a single statement on 24 or 25 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47119"
+}
