@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-15T11:43:40.206452+00:00",
+ "close_time": "2026-12-15T14:31:05+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.258264,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000983,
+   "in": 3416,
+   "out": 1282,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011266,
+   "in": 3273,
+   "out": 472,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.026092,
+   "in": 8286,
+   "out": 952,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003174,
+   "in": 25368,
+   "out": 1272,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024933,
+   "in": 34701,
+   "out": 2925,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024112,
+   "in": 26497,
+   "out": 2924,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.16648,
+   "in": 20715,
+   "out": 4181,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001224,
+   "in": 2286,
+   "out": 1991,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T14:31:05+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T11:44:52.837983+00:00",
+ "num_forecasters": 186,
+ "open_time": "2026-12-15T11:31:05+00:00",
+ "post_id": 47116,
+ "prediction": 0.47000000000000003,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47367,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.47,
+   "question_id": 47367,
+   "reasoning": "(a) About 10 days remain until the game on Dec 25, 2026 (today is Dec 15).\n\n(b) The status quo is ambiguous because the game hasn't been played. The closest status quo is the market view: Buffalo a slight favorite, about 51\u201354% to win, with Denver at home around 46\u201349%. Ties are rare, at roughly 0.3%.\n\n(c) A No scenario: Buffalo's offense (Allen, Cook) beats Denver's weaker offense, which ranks poorly in yards. Denver's turnover luck from the playoff game doesn't repeat, and Allen avoids the giveaways. Or the game goes to a tie, which is very unlikely.\n\n(d) A Yes scenario: Denver's home edge (6-0 at home, 4th in sacks) and its pass rush pressure Allen into turnovers, as in the January playoff game. Nix and the defense do enough to win a close game, possibly in overtime.\n\nThe research notes are messy and partly stale. They mix in months-old lines and an uncertain Nix injury, which looks like noise from a prior season. The question background gives a coin-flip line of Buffalo -1 with a 47.5 total. The updated records are Bills 11-2 and Broncos 10-3. Both teams are strong, so I stay near the market, with Denver slightly under 50% because of the tie and the small Buffalo favoritism.\n\nProbability: 47%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.47,
+   "question_id": 47367,
+   "reasoning": "(a) Time left: 10 days, from Dec 15 to the Dec 25 kickoff, plus about 3 hours of game time.\n\n(b) Status quo outcome: there is no real status quo for a game that hasn't been played. The closest proxy is the market, which has Buffalo as a slight favorite (-1 to -1.5), so a Bills win is a bit more likely. A tie resolves No, but the tie rate is under 1%.\n\n(c) No scenario: Buffalo's offense (Allen, Cook) controls the game and Denver's weak offense (28th in yards per game) can't keep up. Or Allen's turnover problems don't show up while Nix struggles. Or Denver loses at the Jets or at Las Vegas, or an injury hits before the game, which shifts the lines toward Buffalo.\n\n(d) Yes scenario: Denver's home-field edge (6-0 at home) and pass rush (4th in sacks) force Allen into turnovers, as in the January playoff game with five takeaways. Denver wins a close game, possibly in overtime.\n\nThe research assistant's conflicting material is mostly stale. The lines it cites are months old, and it has confused Nix's injury last January with the 2026 season. The question background, which has the market near 49% Denver, is more reliable. Home-field advantage is already priced into that line. Removing the vig, Denver is about 48-49%. A tie takes a small slice off a Yes. I'll go with 47%.\n\nProbability: 47%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.47,
+   "question_id": 47367,
+   "reasoning": "(a) Today is Dec 15, 2026 and the game is Dec 25, so 10 days remain until the outcome is known.\n\n(b) The status quo is unclear because this is a future game. The closest proxy is the market view, which makes Buffalo a slight favorite (about -1 to -1.5). That points to No, but only barely.\n\n(c) No scenario: Buffalo's offense (3rd in scoring) outplays Denver's. Josh Allen and James Cook control the game, Denver's low-yardage offense (28th) struggles, and Buffalo wins by a field goal or more. A tie also resolves No, though it is very unlikely (about 0.5%).\n\n(d) Yes scenario: Denver at home (6-0) uses its pass rush (4th in sacks) to force Allen turnovers, as it did in the January playoff game with five takeaways. Bo Nix makes enough plays, and Denver wins a close game, perhaps in the final minutes or in overtime.\n\nThe research assistant's information is partly stale and contradictory, for example the May lines and the claim that Nix was injured in January. The question background gives the current line as roughly pick'em, with Denver at about 49% by moneyline. Records entering the game will change after Dec 13 and Dec 19\u201320, but the line should adjust with them. I'll use the market: Denver around 47\u201348%, shaded down slightly for ties and for Buffalo's slight edge.\n\nProbability: 47%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.47,
+   "question_id": 47367,
+   "reasoning": "(a) **Time left:** The game is on December 25, 2026, about 10 days from today (December 15). The result will be known that evening.\n\n(b) **Status quo:** The game hasn't been played. The best status-quo estimate is the betting market, which makes Buffalo a slight road favorite: about 1 to 1.5 points, with moneylines implying roughly 51\u201354% Buffalo and 46\u201349% Denver after removing the vig. Both teams won in Week 14, so the Bills are 11-2 and the Broncos 10-3. That leaves the matchup essentially as priced.\n\n(c) **No scenario:** Josh Allen and James Cook produce enough against a Denver offense that ranks 27th in passing and rushing yards per game. Buffalo's 3rd-ranked scoring offense outpaces Denver, and the Bills win a close game on the road, say 27-23. A tie (very rare) would also resolve No.\n\n(d) **Yes scenario:** Denver's pass rush (4th in sacks) and its turnover-forcing defense exploit Allen's recent turnover problems (eight in six games since the Week 7 bye). That repeats the five-takeaway formula from January's 33-30 playoff win. Denver stays perfect at home, helped by altitude and by the No. 1 seed being at stake.\n\n**Rationale:** The market is close to a coin flip with a slight lean to Buffalo. Home-field advantage, a 6-0 home record, and Denver's defense offset Buffalo's better offense and record. The first rundown's claim that Nix suffered a season-ending injury in that playoff game doesn't fit his 2026 stats, so I treat it as noise. The Week 14 injury report showed Denver fully healthy. I see no strong reason to deviate from the market, which implies about 46\u201348% for Denver after the vig. Subtracting a small chance of a tie gives roughly 47%.\n\nProbability: 47%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.47,
+   "question_id": 47367,
+   "reasoning": "(a) **Time left:** The game kicks off December 25, 2026, about 10 days from today (Dec 15). The result will be known that evening.\n\n(b) **Status quo:** The game has not been played. With no new information, the best anchor is the market. Lines run from Bills -1.0 to -1.5, which implies Denver wins roughly 45\u201349% of the time. A tie resolves No and takes a small slice of probability.\n\n(c) **No scenario:** Buffalo's top-three offense, with James Cook carrying the run game, takes advantage of Denver's weak offense (27th in passing and rushing yards). Allen limits turnovers and the Bills win a close game by a field goal. A tie would also resolve No.\n\n(d) **Yes scenario:** Denver's pass rush (4th in sacks) and turnover-forcing defense punish Allen's recent turnover habit, as in January's five-takeaway playoff win. The Broncos stay unbeaten at home, with the No. 1 seed at stake, and win a close one.\n\n**Rationale:**\n- **Market:** The pricing is close to a coin flip, slightly favoring Buffalo. A road favorite of 1\u20131.5 points translates to about 53\u201354% for Buffalo.\n- **Factors favoring Denver:** home record, altitude, the takeaway edge and the seeding stakes.\n- **Factors favoring Buffalo:** the better record and offense. These factors are probably already priced in.\n- **Bo Nix:** The confusion about his status appears to be leftover chatter from his injury last season. The background shows he has played all of 2026, so I don't adjust for it.\n- **Ties:** The small tie probability slightly lowers the Yes chance.\n\nTaking these together, I estimate Denver at about 46\u201347%.\n\nProbability: 47%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.47,
+   "question_id": 47367,
+   "reasoning": "**(a) Time left:** About 10 days. The game kicks off December 25, 2026, at 4:30 p.m. ET, so the result is known that evening.\n\n**(b) Status quo outcome:** No game has been played, so there is no default result. The best \"nothing changes\" anchor is the market. It makes Buffalo a slight road favorite (about -1 to -1.5) and gives Denver roughly 45\u201349% to win.\n\n**(c) Scenario for No:** Josh Allen and James Cook outscore a Denver offense that ranks near the bottom of the league in yardage. Buffalo's top-3 scoring offense outweighs Denver's pass rush. The Bills win something like 27-20. A tie would also resolve No.\n\n**(d) Scenario for Yes:** Denver stays perfect at home. The pass rush (4th in sacks) pressures Allen into turnovers, as it did when the Broncos forced five takeaways in January's 33-30 overtime playoff win. Allen has been turnover-prone lately, with eight in six games since the bye. Denver edges Buffalo in a close game and also takes the head-to-head tiebreaker for the No. 1 seed.\n\n**Rationale:**\n- **Market:** Lines are tight, around Buffalo -1 to -1.5. After removing the vig, Denver sits at about 46\u201349%. ESPN's predictor has Denver at about 46%.\n- **Records:** Both teams won in Week 14 (Bills 11-2, Broncos 10-3), so the matchup remains balanced.\n- **Case for Denver:** The Broncos are undefeated at home and have a turnover-forcing defense.\n- **Case for Buffalo:** Buffalo is clearly better on offense. Denver's 287 yards per game is a real weakness.\n- **Uncertainties:** Nix's status is murky in the research notes, but his 2026 stats show he is playing. Injuries from Weeks 15\u201316 remain unknown.\n- **Ties:** Roughly 0.3% of games end in a tie, which slightly reduces the Yes probability.\n\nI anchor on the market, which has Denver a slight underdog.\n\nProbability: 47%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.47,
+   "question_id": 47367,
+   "reasoning": "(a) **Time left:** The game kicks off December 25, 2026, about 10 days from today (Dec 15). The result will be known that evening.\n\n(b) **Status quo:** No result exists yet. The best \"status quo\" proxy is the betting market, which makes Buffalo a slight road favorite (about -1 to -1.5). That implies Denver wins roughly 46\u201349% of the time. A tie resolves No but is very rare (under 1%).\n\n(c) **No scenario:** Josh Allen and James Cook move the ball against Denver's defense. Buffalo's 3rd-ranked scoring offense outpaces a Broncos offense that ranks 27th in both passing and rushing yards per game. The Bills win a close game, say 27-23, and keep the AFC No. 1 seed.\n\n(d) **Yes scenario:** Denver's pass rush (4th in sacks) exploits Allen's recent turnover problems, much as it did in January's playoff game, when the Broncos forced five takeaways. The Broncos stay perfect at home at altitude and win a one-score game, taking the head-to-head tiebreaker toward the No. 1 seed.\n\n**Rationale:**\n- **Market:** Lines are consistently Bills -1 to -1.5, worth about 48\u201349% for Denver once the vig is removed. One FOX listing shows nearly a pick'em.\n- **Bills' case:** Buffalo has the better record (11-2 vs. 10-3) and a better point differential. Its offense is clearly superior.\n- **Broncos' case:** Denver is 6-0 at home, has a strong defense and a positive turnover margin, and Allen has turned the ball over eight times in six games.\n- **Quarterback:** The research assistant suggested Bo Nix might be out, but Nix has 2,382 passing yards and 15 TDs this season and the Week 14 injury report listed all players as full participants. That uncertainty looks like a mix-up with the January injury, not a current concern.\n- **Other factors:** Both teams have strong seeding incentives, so neither is likely to rest starters. Stale lines and an unknown injury report add modest uncertainty but no clear directional lean.\n\nI defer mostly to the market and shade very slightly toward Buffalo.\n\nProbability: 47%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.47,
+   "question_id": 47367,
+   "reasoning": "(a) **Time left:** The game kicks off on Friday, December 25, 2026, about 10 days from today (Dec 15). The result will be known that evening.\n\n(b) **Status quo:** The game has not been played. If nothing changes, the market's slight lean (Buffalo -1 to -1.5) is the best default. That implies Denver wins roughly 46\u201349% of the time. A tie also resolves No.\n\n(c) **No scenario:** Josh Allen and James Cook drive a Buffalo offense that ranks 3rd in scoring. Denver's offense ranks about 27th in both passing and rushing yards per game and stalls. The Bills win something like 27-20, clinching their edge for the No. 1 seed. A tie, while unlikely (about 0.3%), would also resolve No.\n\n(d) **Yes scenario:** Denver's pass rush (4th in sacks) and its +3 turnover margin exploit Allen's recent turnover habit: eight in six games after the bye. As in January's five-takeaway playoff win, the Broncos stay unbeaten at home (6-0) and win a close one, taking control of the No. 1 seed.\n\n**Rationale:**\n- **Market:** Lines are essentially a pick'em with Buffalo slightly favored. FOX shows roughly 51/49 Buffalo, and older lines at -1.5 imply about 45\u201346% for Denver after removing the vig. ESPN's predictor has Denver at about 46%.\n- **For Denver:**\n  - Home altitude and a perfect home record.\n  - Big seeding stakes that motivate both teams.\n  - An elite defense facing a quarterback who has been turning the ball over.\n- **For Buffalo:**\n  - The better record (11-2 vs. 10-3).\n  - Much stronger offensive efficiency. Denver's 287 yards per game ranks 28th, a real weakness.\n- **Noise in the research:** The questions about Bo Nix's status appear to stem from his injury in the January 2026 playoff game. He has played all of 2026, and Denver reported no significant injuries last week.\n\nTaking the market's slight Buffalo lean and the small tie probability together, I land just under 50%.\n\nProbability: 47%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Broncos vs. Bills, Week 16 (Friday, Dec. 25, 2026)**\n\n**Game details (confirmed)**\n- Multiple schedule sources agree on the date and time. The NFL's schedule page lists the game as Bills at Broncos, Friday, December 25th, 4:30 PM, NETFLIX LOCAL. The venue is Empower Field at Mile High, and the broadcast is on Netflix.\n- Team records on the nflschedules.com page (updated about 8 days before today) are Bills 10-2 and Broncos 9-3. The Bills started the season 10\u20131 for the first time since 1991 after a Week 12 win over the Chiefs. I did not find a more recent Broncos record or standings check, so the Denver figure is about a week old.\n\n**Current state and betting markets**\n- Most sources list Buffalo as a small favorite. The Fox Sports and Red Zone pieces show Spread: Bills -1.5 Moneyline: Bills -130, Broncos +110 O/U: 46.5. The Red Zone version lists the moneyline as Bills -125 and Broncos +105 and says these are odds at DraftKings Sportsbook as of May 15.\n- The Covers page lists a similar spread and moneyline and is also old.\n- ESPN's game page shows a spread of Bills -1.5, but its columns are hard to read and it has no clear timestamp. Its matchup predictor gives Buffalo 53.9% and Denver 45.7%.\n- Caveat: the betting lines I found are months old (May to August 2026). I found no current line, so the market view should be treated as stale.\n- Arithmetic from the Fox/Red Zone moneylines (vig not removed): Bills about 55\u201356%, Broncos about 48\u201349%. After removing the vig, Denver is roughly 45\u201346%.\n\n**Team context**\n- Last season's playoff meeting was in Denver. The Broncos eked out a 33-30 overtime win in the AFC divisional round in January 2026. That was the game in which Bo Nix suffered a season-ending injury.\n- Nix's status for this game is unconfirmed. One preview says I need to actually see him play first, which suggests uncertainty about his return. The Rotowire page's depth-chart and Week 1 content looks stale, so I would not rely on it for injuries or the quarterback depth chart.\n- Broncos' 2026 form: they beat the Chargers 23-17 on Oct. 11, 2026 and have a current win streak of 2 per the Wikipedia rivalry page (as of that page's update).\n\n**Scheduled before close**\n- No additional official events are scheduled between now and kickoff that I could confirm. The remaining regular-season games (Weeks 15\u201316) and the normal Wednesday\u2013Friday injury reports will come first.\n- I did not find a weather forecast. The schedule pages say it will be Forecast available closer to kickoff.\n\n**Base rates and history**\n- I did not find a head-to-head regular-season win rate for these two teams. The sources only show that the Bills and the Broncos have met in the playoffs each of the last two years, so this will be the third scheduled matchup between Allen and Nix.\n- I did not find a systematic source on how often road favorites of about 1.5 points win, or on how often NFL games end in a tie. Ties are rare in general, but I did not verify a rate.\n\n**Resolution if nothing changes**\n- The game resolves Yes if Denver is credited with the win, including in overtime. It resolves No if Buffalo wins. A tie resolves No. If the game is postponed, resolution waits; if it is cancelled and never played, the question is annulled.\n\n**Gaps to note**\n- No current betting line, no confirmed injury report, no current Nix status, and no weather forecast. These would be the most useful items to check closer to kickoff.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Correction to the first rundown:** its records are stale. A December 14 NBC Sports playoff update lists Bills (11-2) and Broncos (10-3), and Fox Sports shows Denver Broncos 10-3 \u00b7 1st in AFC West.\n\n**1. Base rate (not found)**\n- I found no historical count of how often a home team this size wins, how often 1.5-point road favorites win, or how often NFL games tie. I did not verify these, so I have no rate to offer.\n- The only head-to-head history I found is the January 2026 playoff game. Per Fox Sports, the Broncos eked out a 33-30 overtime win in that AFC divisional-round game.\n\n**2. Primary source and current lines**\n- I did not access the nfl.com game page, so I have no first-hand value from it.\n- Current betting lines were not found. The Fox Sports Christmas odds show Spread: Bills -1.5 Moneyline: Bills -130, Broncos +110 O/U: 46.5, but that article is dated about 120 days ago, so it is not a current line. The first rundown's \"as of May 15\" timestamp does not fit a game that was only scheduled later.\n- Nix's status is unresolved. WRAL reports Nix is trending in the right direction after a poor game, and that the Broncos suffered no significant injuries last Sunday. A Tekedia preview says his precise physical condition closer to Christmas will need to be assessed.\n\n**3. Strongest evidence against the Broncos-win Yes case (the Bills-favored view)**\n- Buffalo is the better record. At 11-2 the Bills hold the AFC's top spot in NBC's ranking, and Denver is 10-3.\n- The Bills' only losses are the ones I did not check. I did not confirm the specific losses or their dates.\n- Denver's home edge is real but has limits: Broncos 6-0 home is strong, yet their Week 14 result was against Miami, not a top opponent.\n- Denver's offense ranks poorly. Statmuse lists PASS YDS/G 208.5, 27th (the source's row) and rushing at 94.0 yards per game, 27th.\n\n**Already decided?** No. The game has not been played, and there is no sign it has been postponed or cancelled. The seeding stakes (the AFC's No. 1 seed) are real, per Yahoo Sports, which reports that a head-to-head win over the Bills would pump that number up to 67%.\n\n**Not found:** a current line, a current Nix injury report, a weather forecast, historical base rates, and a direct read of the nfl.com page.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T11:44:14.309755+00:00",
+ "scheduled_resolution_time": "2026-12-26T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the Denver Broncos beat the Buffalo Bills in their Week 16 game on December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47116"
+}
