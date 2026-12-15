@@ -1,0 +1,1324 @@
+{
+ "accessed_at": "2026-12-15T06:10:40.031086+00:00",
+ "close_time": "2026-12-15T08:56:13+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.315048,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001167,
+   "in": 4173,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01656,
+   "in": 3715,
+   "out": 913,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.03539,
+   "in": 9280,
+   "out": 1683,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025195,
+   "in": 38926,
+   "out": 2605,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023817,
+   "in": 24314,
+   "out": 2772,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.21218,
+   "in": 23200,
+   "out": 5969,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000739,
+   "in": 2301,
+   "out": 1017,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T08:56:13+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T06:11:42.527337+00:00",
+ "num_forecasters": 262,
+ "open_time": "2026-12-15T05:56:13+00:00",
+ "post_id": 47108,
+ "prediction": {
+  "cdf_size": 22,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.35068789971428566,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.48143696668571423,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.6037909797,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.6995332095571428,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.7714633523857142,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.8251827117285714,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.8669967658571427,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.8983024809571428,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.9207812738,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.9362536539142857,
+    "value": 9.5
+   },
+   {
+    "percentile": 0.9487836400142857,
+    "value": 10.5
+   },
+   {
+    "percentile": 0.9572492571000001,
+    "value": 11.5
+   },
+   {
+    "percentile": 0.9643132973571429,
+    "value": 12.5
+   },
+   {
+    "percentile": 0.9694262686285714,
+    "value": 13.5
+   },
+   {
+    "percentile": 0.9738485492142858,
+    "value": 14.5
+   },
+   {
+    "percentile": 0.9778499457,
+    "value": 15.5
+   },
+   {
+    "percentile": 0.9815707527142857,
+    "value": 16.5
+   },
+   {
+    "percentile": 0.9851512649857143,
+    "value": 17.5
+   },
+   {
+    "percentile": 0.9885944554000001,
+    "value": 18.5
+   },
+   {
+    "percentile": 0.9920376459,
+    "value": 19.5
+   },
+   {
+    "percentile": 0.9954808363999998,
+    "value": 20.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 20.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.347307,
+  0.477094,
+  0.598578,
+  0.693743,
+  0.765358,
+  0.818963,
+  0.860793,
+  0.892231,
+  0.914938,
+  0.930717,
+  0.943585,
+  0.952434,
+  0.959896,
+  0.965429,
+  0.970279,
+  0.974713,
+  0.978869,
+  0.982886,
+  0.986768,
+  0.990649,
+  0.994531
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47359,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.167427,
+    0.27593,
+    0.394254,
+    0.502757,
+    0.591619,
+    0.67066,
+    0.739881,
+    0.79437,
+    0.839039,
+    0.873888,
+    0.903826,
+    0.925907,
+    0.944061,
+    0.956322,
+    0.966619,
+    0.973969,
+    0.979356,
+    0.98376,
+    0.987203,
+    0.990646,
+    0.99409
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 22,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.16880761523046092,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.2780360721442886,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.39719438877755514,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.5064228456913829,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.5957915831663327,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.6752304609218438,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.7447394789579159,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.7993537074148298,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.8440380761523048,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.8787925851703409,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9085821643286575,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.930427855711423,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9483016032064129,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.9602174348697395,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.9701472945891784,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.9770981963927856,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.982063126252505,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.9860350701402806,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.9890350701402806,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.9920350701402806,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.9950350701402806,
+      "value": 20.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 20.5,
+    "zero_point": null
+   },
+   "question_id": 47359,
+   "reasoning": "(a) The window closes 25 Dec 23:59 UTC, so the outcome is known about 10\u201311 days from now (today is 15 Dec).\n\n(b) If nothing changed, Tokyo would issue no advisories on a quiet day. Tokyo's own advisories come in bursts around explosive events, so the most likely outcome is a low count.\n\n(c) If the current trend continued, the pattern is bursts on active days (2\u20133 advisories) separated by quiet days. In the last two weeks of the question's data, Tokyo issued advisories on 4, 6, 7, 8 and 10 Dec, which is about 5 of 11 days. Over a 2-day window that suggests roughly 1\u20132 active days and about 2\u20136 advisories. Activity may also decay or stay high, and the research assistant's reports of a 13 Dec advisory are uncertain. Tokyo's numbers (405\u2013407 on 10 Dec) are consistent with advisory 412 on 13 Dec, so activity appears to continue.\n\n(d) No experts or markets exist for this. The question creator thinks the count is likely no higher than 20.\n\n(e) Low scenario: the eruption quiets down, KVERT lowers the colour code, and ash stays below the level Tokyo reports. Alternatively Anchorage takes over responsibility for any events, which gives 0 Tokyo advisories.\n\n(f) High scenario: a major explosive phase with ash plumes persisting for both days, with Tokyo issuing an advisory every 3\u20136 hours (8\u201312 in total). A very large event could push the count above 12.\n\n(g) Not a traded price, so this does not apply.\n\nThe distribution is wide, with substantial mass at 0 because activity could wane over 10 days. I put the median around 3.\n\nOutcome 0: 17%\nOutcome 1: 11%\nOutcome 2: 12%\nOutcome 3: 11%\nOutcome 4: 9%\nOutcome 5: 8%\nOutcome 6: 7%\nOutcome 7: 5.5%\nOutcome 8: 4.5%\nOutcome 9: 3.5%\nOutcome 10: 3%\nOutcome 11: 2.2%\nOutcome 12: 1.8%\nOutcome 13: 1.2%\nOutcome 14: 1%\nOutcome 15: 0.7%\nOutcome 16: 0.5%\nOutcome 17: 0.4%\nOutcome 18: 0.3%\nOutcome 19: 0.2%\nOutcome 20: 0.2%\nOutcome above 20: 0.5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.412907,
+    0.501762,
+    0.610255,
+    0.69911,
+    0.768324,
+    0.817899,
+    0.862565,
+    0.89741,
+    0.922436,
+    0.939606,
+    0.951866,
+    0.960198,
+    0.966566,
+    0.97097,
+    0.974413,
+    0.977856,
+    0.981299,
+    0.984743,
+    0.988186,
+    0.991629,
+    0.995072
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 22,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.41701825557809324,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5063793103448275,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.6155983772819472,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7049594320486815,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.7744624746450304,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.8241075050709938,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.868788032454361,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9035395537525355,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9283620689655172,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9452413793103448,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9571561866125761,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9650993914807302,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9710567951318458,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.975028397565923,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.978028397565923,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.981028397565923,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.984028397565923,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.987028397565923,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.990028397565923,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.993028397565923,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.996028397565923,
+      "value": 20.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 20.5,
+    "zero_point": null
+   },
+   "question_id": 47359,
+   "reasoning": "(a) The outcome is known on 26 December 2026, about 11 days from today (15 December). The archive page may take a little longer to update.\n\n(b) If nothing changed, Tokyo would issue no Sheveluch advisories of its own, as on 5, 9 and 11 December. Anchorage would take over the events.\n\n(c) If the current trend continued, Tokyo would issue roughly 0 to 3 advisories per active day. Activity is bursty. Over about 45 days of the question's background period, Tokyo issued Sheveluch advisories on about 12 days. That implies roughly a 25\u201330% chance of any given day being active, and perhaps a 45% chance that at least one of the two days is active. Each active day averages 2\u20133 advisories. The first research pass's claim of advisory 412 on 13 December suggests activity is continuing, and the numbering is consistent with 407 on 10 December. That would make the activity rate in December higher than in November.\n\n(d) There are no experts or markets on this. KVERT has the colour code at ORANGE with ongoing explosions. Dome-growth episodes at Sheveluch can persist for months, but intensity varies a lot.\n\n(e) Low scenario: activity wanes over the holidays, or explosions occur but Anchorage handles them, so Tokyo issues none. The count would be 0.\n\n(f) High scenario: a major paroxysmal eruption on 24\u201325 December, with Tokyo issuing advisories every 6 hours or more often over both days. That would give about 8 to 15 advisories, and above 20 is very unlikely.\n\n(g) This is not a traded price.\n\nMy distribution has about 45% on 0, with the rest spread over 1 to 8 and a thin tail beyond that.\n\nOutcome 0: 42%\nOutcome 1: 9%\nOutcome 2: 11%\nOutcome 3: 9%\nOutcome 4: 7%\nOutcome 5: 5%\nOutcome 6: 4.5%\nOutcome 7: 3.5%\nOutcome 8: 2.5%\nOutcome 9: 1.7%\nOutcome 10: 1.2%\nOutcome 11: 0.8%\nOutcome 12: 0.6%\nOutcome 13: 0.4%\nOutcome 14: 0.3%\nOutcome 15: 0.3%\nOutcome 16: 0.2%\nOutcome 17: 0.2%\nOutcome 18: 0.2%\nOutcome 19: 0.1%\nOutcome 20: 0.1%\nOutcome above 20: 0.4%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.250224,
+    0.340609,
+    0.430994,
+    0.52138,
+    0.601775,
+    0.67218,
+    0.732596,
+    0.783022,
+    0.823457,
+    0.858898,
+    0.889344,
+    0.9098,
+    0.928258,
+    0.94272,
+    0.954185,
+    0.963652,
+    0.971122,
+    0.976593,
+    0.981065,
+    0.984538,
+    0.988011
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 22,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.2525252525252526,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.34343434343434354,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.4343434343434345,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.5252525252525254,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.6060606060606062,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.6767676767676769,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.7373737373737376,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.7878787878787881,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.8282828282828285,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.8636363636363639,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.8939393939393941,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9141414141414144,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9323232323232326,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.9464646464646467,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.9575757575757577,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.9666666666666668,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.9737373737373739,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.978787878787879,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.982828282828283,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.9858585858585861,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.9888888888888892,
+      "value": 20.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 20.5,
+    "zero_point": null
+   },
+   "question_id": 47359,
+   "reasoning": "(a) The outcome is known on 26 December 2026 and confirmed from the JMA list shortly after. That is about 10\u201311 days from now.\n\n(b) If nothing changed, the activity from the past weeks would continue. Tokyo issued advisories on roughly half of the days in December, usually 2\u20133 on an active day. Over a 48-hour window that suggests about 2\u20135 advisories.\n\n(c) If the current trend continued, Tokyo would issue some advisories, with Anchorage handling the rest. Advisory numbers went from 2026/364 on 31 October to 2026/412 on 13 December. That is about 48 advisories in 43 days across all volcanoes, so Sheveluch is a large share of Tokyo's output. A rough Sheveluch rate of 1 per day gives about 2 in the window, but it comes in bursts. In the active phase (4\u201313 December), Tokyo issued about 17 Sheveluch advisories in 10 days, or roughly 1.7 per day. That implies about 3\u20134 over 48 hours, with heavy clustering and many zero days.\n\n(d) I have no expert or market forecasts. KVERT keeps the colour code at ORANGE or RED and expects continued explosions.\n\n(e) A low outcome of 0 would occur if the eruption quiets down around Christmas, or if ash events fall in Anchorage's area, so Tokyo hands them off and issues nothing. Eruptive pauses of a few weeks are common, as seen in early to mid November and in the quiet days within December.\n\n(f) A high outcome would be a major paroxysmal eruption with sustained ash emissions. Tokyo would then issue advisories every 6 hours, giving 8\u201312 or more, and possibly 15 or more with amendments.\n\n(g) Not applicable, since this is not a traded price.\n\nThe distribution is bimodal. There is a sizable chance of 0, since activity may subside in two weeks. If the eruption stays active, the count is likely 2\u20136.\n\nOutcome 0: 25%\nOutcome 1: 9%\nOutcome 2: 9%\nOutcome 3: 9%\nOutcome 4: 8%\nOutcome 5: 7%\nOutcome 6: 6%\nOutcome 7: 5%\nOutcome 8: 4%\nOutcome 9: 3.5%\nOutcome 10: 3%\nOutcome 11: 2%\nOutcome 12: 1.8%\nOutcome 13: 1.4%\nOutcome 14: 1.1%\nOutcome 15: 0.9%\nOutcome 16: 0.7%\nOutcome 17: 0.5%\nOutcome 18: 0.4%\nOutcome 19: 0.3%\nOutcome 20: 0.3%\nOutcome above 20: 1.1%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.372095,
+    0.519263,
+    0.646872,
+    0.745142,
+    0.814075,
+    0.863448,
+    0.898152,
+    0.923077,
+    0.9392,
+    0.950434,
+    0.958734,
+    0.9641,
+    0.968487,
+    0.971931,
+    0.975374,
+    0.978817,
+    0.98226,
+    0.985703,
+    0.989147,
+    0.99259,
+    0.996033
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 22,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.3757520325203251,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5240752032520324,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.652621951219512,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7515040650406503,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.820721544715447,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.8701626016260161,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9047713414634144,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9294918699186989,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.945313008130081,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9561900406504062,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9641006097560973,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9690447154471542,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9729999999999998,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.9759999999999998,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.9789999999999998,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.9819999999999998,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.9849999999999998,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.9879999999999998,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.9909999999999998,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.9939999999999998,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.9969999999999998,
+      "value": 20.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 20.5,
+    "zero_point": null
+   },
+   "question_id": 47359,
+   "reasoning": "(a) **Time left:** The 48-hour window runs from 00:00 UTC on 24 December to the end of 25 December 2026, which is 9\u201311 days away. The JMA list should show the result right after the window closes, so the outcome is known around 26 December.\n\n(b) **If nothing changed:** Tokyo handed the last event to Anchorage on 10 December. If there is no new explosive ash in Tokyo's area, the count is 0.\n\n(c) **If the current trend continued:** In early December, Tokyo issued its own advisories on roughly half of all days (4, 6, 7, 8 and 10 December, possibly also 1 and 13 December), at 1\u20133 per active day. That implies roughly a 60\u201370% chance of at least one in a 48-hour window and an expected count of about 2\u20133. The mid-November rate was much lower: about 1 per active day, with long gaps between active days. On that rate, a 48-hour window would often have none.\n\n(d) **Experts and markets:** KVERT keeps the colour code at ORANGE and says explosions up to 12 km could occur at any time. There is no market on this.\n\n(e) **Low scenario:** The paroxysmal phase calms and dome extrusion continues without large explosions. Alternatively, explosive ash drifts quickly into Anchorage's area, so Anchorage issues the advisories. Either way the count is 0.\n\n(f) **High scenario:** A large explosion or series of explosions keeps ash over Tokyo's area for many hours. Tokyo then issues updates every 3\u20136 hours plus corrections across both days, giving 8\u201315 or more advisories.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\nOutcome 0: 38%\nOutcome 1: 15%\nOutcome 2: 13%\nOutcome 3: 10%\nOutcome 4: 7%\nOutcome 5: 5%\nOutcome 6: 3.5%\nOutcome 7: 2.5%\nOutcome 8: 1.6%\nOutcome 9: 1.1%\nOutcome 10: 0.8%\nOutcome 11: 0.5%\nOutcome 12: 0.4%\nOutcome 13: 0.3%\nOutcome 14: 0.2%\nOutcome 15: 0.2%\nOutcome 16: 0.2%\nOutcome 17: 0.1%\nOutcome 18: 0.1%\nOutcome 19: 0.1%\nOutcome 20: 0.1%\nOutcome above 20: 0.3%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.393268,
+    0.531221,
+    0.649535,
+    0.738389,
+    0.807603,
+    0.857179,
+    0.892024,
+    0.91705,
+    0.933238,
+    0.945498,
+    0.954811,
+    0.96118,
+    0.966566,
+    0.97097,
+    0.974413,
+    0.977856,
+    0.981299,
+    0.984743,
+    0.988186,
+    0.991629,
+    0.995072
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 22,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.39716024340770784,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5361663286004056,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.6553144016227179,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7446754563894522,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8141784989858011,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.8638235294117645,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.898575050709939,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9233975659229208,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.939283975659229,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9511987829614603,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9601348884381338,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9660922920892494,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9710567951318457,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.9750283975659229,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.9780283975659229,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.9810283975659229,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.9840283975659229,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.9870283975659229,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.9900283975659229,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.9930283975659229,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.9960283975659229,
+      "value": 20.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 20.5,
+    "zero_point": null
+   },
+   "question_id": 47359,
+   "reasoning": "(a) **Time left:** The window opens in about 9 days, on 24 December. The outcome is known by 26 December, or later if the 2026 archive fallback is needed.\n\n(b) **If nothing changed:** If Sheveluch stays quiet in Tokyo's area, or ash drifts mainly into Anchorage's area, the count is 0. Tokyo's 10 December advisory handed the event to Anchorage, and Tokyo issued nothing of its own on 5, 9 and 11 December.\n\n(c) **If the current trend continued:** In early December, Tokyo issued its own Sheveluch advisories on roughly half the days, at 2\u20133 per active day. Over 48 hours that implies an expected value of about 2\u20133. Mid-November to early December, by contrast, had long gaps with almost nothing. Activity comes in bursts, so the probability of zero is substantial.\n\n(d) **Expert expectations:** KVERT is at ORANGE and warns that explosions to 12 km could occur at any time. Lava-dome growth is ongoing, so explosive episodes remain plausible. There is no market.\n\n(e) **Low-outcome scenario:** Activity wanes after mid-December, or explosions are small and the plumes drift north or east into Anchorage's area. Tokyo then issues nothing, giving 0.\n\n(f) **High-outcome scenario:** A large paroxysm, like the 4 December event or bigger, produces a sustained plume. Tokyo then issues an advisory every few hours plus corrections, giving 8\u201315 or more.\n\n(g) This is not a traded quantity.\n\nOutcome 0: 40%\nOutcome 1: 14%\nOutcome 2: 12%\nOutcome 3: 9%\nOutcome 4: 7%\nOutcome 5: 5%\nOutcome 6: 3.5%\nOutcome 7: 2.5%\nOutcome 8: 1.6%\nOutcome 9: 1.2%\nOutcome 10: 0.9%\nOutcome 11: 0.6%\nOutcome 12: 0.5%\nOutcome 13: 0.4%\nOutcome 14: 0.3%\nOutcome 15: 0.3%\nOutcome 16: 0.2%\nOutcome 17: 0.2%\nOutcome 18: 0.2%\nOutcome 19: 0.1%\nOutcome 20: 0.1%\nOutcome above 20: 0.4%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.362695,
+    0.500227,
+    0.627969,
+    0.726342,
+    0.795346,
+    0.844771,
+    0.884406,
+    0.914251,
+    0.934307,
+    0.946531,
+    0.955818,
+    0.962168,
+    0.967539,
+    0.971931,
+    0.975374,
+    0.978817,
+    0.98226,
+    0.985703,
+    0.989147,
+    0.99259,
+    0.996033
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 22,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.3662474645030426,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5048275862068965,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.6335091277890466,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.732494929006085,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.801784989858012,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.8512778904665314,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.8908722109533468,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9205679513184584,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9403651115618661,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9522434077079107,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9611521298174441,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9670912778904664,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9720405679513183,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.9759999999999999,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.9789999999999999,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.9819999999999999,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.9849999999999999,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.9879999999999999,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.9909999999999999,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.9939999999999999,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.9969999999999999,
+      "value": 20.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 20.5,
+    "zero_point": null
+   },
+   "question_id": 47359,
+   "reasoning": "(a) **Time left:** The window opens in about 9 days (24\u201325 December 2026, UTC). The JMA list should show the count almost immediately, by 26 December.\n\n(b) **If nothing changed:** Tokyo's last advisory said \"no further advisories\" and handed the event to Anchorage. With no new explosion in Tokyo's area, the count is 0.\n\n(c) **If the current trend continued:** In 1\u201313 December, Tokyo issued its own advisories on about 7 of 13 days, at 1\u20133 (sometimes 4) per active day. That rate implies roughly a 60\u201370% chance of at least one advisory in a 48-hour window, with about 2\u20135 if activity occurs. November was much quieter: roughly 1\u201315 November had no Tokyo advisories. Activity in bursts could fade by late December.\n\n(d) **Experts and markets:** KVERT keeps the code at Orange and warns that explosions up to 12 km could occur at any time. Explosions are plausible but not scheduled. There is no market.\n\n(e) **Low-outcome scenario:** Dome growth continues quietly with no significant explosions. Any minor ash drifts north or east and only Anchorage issues advisories. The result is 0.\n\n(f) **High-outcome scenario:** A large explosive episode or sustained ash emission produces Tokyo advisories every few hours over both days, plus corrections. The result is 8\u201315+.\n\n(g) **Traded price:** Not applicable.\n\nOutcome 0: 37%\nOutcome 1: 14%\nOutcome 2: 13%\nOutcome 3: 10%\nOutcome 4: 7%\nOutcome 5: 5%\nOutcome 6: 4%\nOutcome 7: 3%\nOutcome 8: 2%\nOutcome 9: 1.2%\nOutcome 10: 0.9%\nOutcome 11: 0.6%\nOutcome 12: 0.5%\nOutcome 13: 0.4%\nOutcome 14: 0.3%\nOutcome 15: 0.3%\nOutcome 16: 0.2%\nOutcome 17: 0.2%\nOutcome 18: 0.1%\nOutcome 19: 0.1%\nOutcome 20: 0.1%\nOutcome above 20: 0.1%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.353973,
+    0.50174,
+    0.629867,
+    0.728537,
+    0.797749,
+    0.847322,
+    0.887075,
+    0.91701,
+    0.937125,
+    0.94742,
+    0.957716,
+    0.963102,
+    0.968487,
+    0.971931,
+    0.975374,
+    0.978817,
+    0.98226,
+    0.985703,
+    0.989147,
+    0.99259,
+    0.996033
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 22,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.35742857142857143,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.5063571428571428,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.6354285714285715,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7347142857142858,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8042142857142858,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.8538571428571429,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.8935714285714286,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9233571428571429,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9432142857142858,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9531428571428572,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.9630714285714286,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9680357142857143,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9730000000000001,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.9760000000000001,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.9790000000000001,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.9820000000000001,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.9880000000000001,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.9910000000000001,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.9940000000000001,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 20.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 20.5,
+    "zero_point": null
+   },
+   "question_id": 47359,
+   "reasoning": "(a) **Time left:** The window runs from 00:00 UTC 24 December to 23:59 UTC 25 December 2026. That is 9\u201311 days from now, and the count should be checkable on the JMA list right after it closes.\n\n(b) **If nothing changed:** The latest confirmed Tokyo advisory (2026/407) said \"no further advisories\". The 13 December advisory (2026/412) is unconfirmed. If no new ash event occurs, the count is 0.\n\n(c) **If the current trend continued:** In December, Tokyo issued its own Sheveluch advisories on roughly half of days, at 1\u20133 per active day. On other days only Anchorage relays appeared. Over 48 hours that gives an expected count of about 2\u20134, but output comes in bursts. From 19 November to roughly 1\u20134 December, Tokyo issued none of its own advisories.\n\n(d) **Expert expectations:** KVERT keeps the colour code at ORANGE and warns that explosions to 12 km a.s.l. could occur at any time. There is no market on this.\n\n(e) **Low-outcome scenario:** Activity settles into dome growth with only small or no explosions. Any drifting ash goes north or east into Anchorage's area, so Tokyo issues nothing. Result: 0.\n\n(f) **High-outcome scenario:** A large paroxysmal explosion over the holidays, like the one on 4 December, produces a long-lived plume. Tokyo then issues advisories every few hours plus corrections, giving 8\u201315.\n\n(g) **Traded price:** Not applicable; this is not a traded quantity.\n\nBecause activity is bursty, I put a large probability on zero, with a long right tail for a major explosion.\n\nOutcome 0: 36%\nOutcome 1: 15%\nOutcome 2: 13%\nOutcome 3: 10%\nOutcome 4: 7%\nOutcome 5: 5%\nOutcome 6: 4%\nOutcome 7: 3%\nOutcome 8: 2%\nOutcome 9: 1%\nOutcome 10: 1%\nOutcome 11: 0.5%\nOutcome 12: 0.5%\nOutcome 13: 0.3%\nOutcome 14: 0.3%\nOutcome 15: 0.3%\nOutcome 16: 0.2%\nOutcome 17: 0.2%\nOutcome 18: 0.2%\nOutcome 19: 0.2%\nOutcome 20: 0.1%\nOutcome above 20: 0.2%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.392451,
+    0.539917,
+    0.667785,
+    0.756455,
+    0.825527,
+    0.875,
+    0.904874,
+    0.924949,
+    0.940124,
+    0.9504,
+    0.958716,
+    0.964092,
+    0.968487,
+    0.971931,
+    0.975374,
+    0.978817,
+    0.98226,
+    0.985703,
+    0.989147,
+    0.99259,
+    0.996033
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 22,
+    "declared_percentiles": [
+     {
+      "percentile": 0.0,
+      "value": -0.5
+     },
+     {
+      "percentile": 0.3963340122199593,
+      "value": 0.5
+     },
+     {
+      "percentile": 0.544959266802444,
+      "value": 1.5
+     },
+     {
+      "percentile": 0.6737678207739308,
+      "value": 2.5
+     },
+     {
+      "percentile": 0.7629429735234217,
+      "value": 3.5
+     },
+     {
+      "percentile": 0.8323014256619146,
+      "value": 4.5
+     },
+     {
+      "percentile": 0.8818431771894095,
+      "value": 5.5
+     },
+     {
+      "percentile": 0.9115682281059064,
+      "value": 6.5
+     },
+     {
+      "percentile": 0.9313849287169044,
+      "value": 7.5
+     },
+     {
+      "percentile": 0.9462474541751529,
+      "value": 8.5
+     },
+     {
+      "percentile": 0.9561558044806518,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.964082484725051,
+      "value": 10.5
+     },
+     {
+      "percentile": 0.9690366598778005,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.9730000000000001,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.9760000000000001,
+      "value": 13.5
+     },
+     {
+      "percentile": 0.9790000000000001,
+      "value": 14.5
+     },
+     {
+      "percentile": 0.9820000000000001,
+      "value": 15.5
+     },
+     {
+      "percentile": 0.9850000000000001,
+      "value": 16.5
+     },
+     {
+      "percentile": 0.9880000000000001,
+      "value": 17.5
+     },
+     {
+      "percentile": 0.9910000000000001,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.9940000000000001,
+      "value": 19.5
+     },
+     {
+      "percentile": 0.9970000000000001,
+      "value": 20.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 20.5,
+    "zero_point": null
+   },
+   "question_id": 47359,
+   "reasoning": "(a) **Time left:** The window opens about 9 days from now (24\u201325 December 2026). The result can be checked on the JMA list within hours after 00:00 UTC on 26 December.\n\n(b) **If nothing changed:** Tokyo's last confirmed advisory stream ended with \"no further advisories\" on 10 December. One possible advisory on 13 December is unconfirmed. With no new explosions in Tokyo's area, the count would be 0.\n\n(c) **If the current trend continued:** Early December produced about 1.5 Tokyo advisories per day, with some days at zero. That rate over 48 hours gives about 2\u20134. However, late November had roughly 1 Tokyo advisory in two weeks. Activity is bursty, so both regimes are plausible.\n\n(d) **Experts and markets:** KVERT holds ORANGE and says explosions to 12 km could occur at any time. There is no market. KVERT's view implies a meaningful chance of explosions in the window, but not certainty.\n\n(e) **Low-outcome scenario:** Activity settles back to dome growth with weak, non-reportable plumes. Alternatively, any ash drifts quickly northeast, so Anchorage handles it and Tokyo issues nothing. Either way the result is 0.\n\n(f) **High-outcome scenario:** A major explosive paroxysm, like 4 December, puts a plume to 12\u201315 km that lingers in Tokyo's area. Tokyo then issues advisories every few hours plus corrections, giving 8\u201315.\n\n(g) Not a traded price, so this does not apply.\n\nThe probabilities below give a 10th\u201390th percentile range of roughly 0 to 5 advisories.\n\nOutcome 0: 40%\nOutcome 1: 15%\nOutcome 2: 13%\nOutcome 3: 9%\nOutcome 4: 7%\nOutcome 5: 5%\nOutcome 6: 3%\nOutcome 7: 2%\nOutcome 8: 1.5%\nOutcome 9: 1%\nOutcome 10: 0.8%\nOutcome 11: 0.5%\nOutcome 12: 0.4%\nOutcome 13: 0.3%\nOutcome 14: 0.3%\nOutcome 15: 0.2%\nOutcome 16: 0.2%\nOutcome 17: 0.2%\nOutcome 18: 0.1%\nOutcome 19: 0.1%\nOutcome 20: 0.1%\nOutcome above 20: 0.3%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Tokyo VAAC Sheveluch advisories, 24\u201325 December 2026 (as of 15 Dec 2026)**\n\n**Current state**\n- Sheveluch is in an active eruptive phase. The most recent Tokyo advisory I found is advisory 2026/412, issued 13 Dec 2026 at 22:00 UTC. It reported an ash plume to about 14,000 ft (FL140) moving north at 10 kt, and gave the next advisory as due by 00:00 UTC on 14 Dec. [volcanodiscovery.com, 13 Dec]\n- The major event was a vulcanian-sized explosive eruption on 4 Dec, around 03:51\u201304:20 UTC, with ash reported to about 10 km. KVERT raised the aviation colour code to red. [natureworldnews.com; swikblog.com]\n- A 6 Dec report from Kamchatka's Geophysical Survey cited a plume to about 6 km and continued lava dome growth. [qazinform.com, 6 Dec]\n- Tokyo advisories I could confirm in this period: 1 Dec (2026/387, 19:19 UTC), 4 Dec (2026/389, 04:29 UTC, plus reportedly 06:00 and 09:00 UTC bulletins), 8 Dec (27,000 ft as of 14:30 UTC, though one aggregator did not clearly name the issuing centre), and 13 Dec (2026/412, 22:00 UTC).\n- Anchorage has issued many more Sheveluch advisories in the same period (for example, 4, 5, 8, 9, 10, 11 and 12 Dec). Those are excluded from the question. [volcanodiscovery.com]\n- I found no confirmed Tokyo advisories for 9\u201312 Dec, and I could not check the JMA list directly. The Tokyo share of total advisories therefore looks like a minority, but my sample is incomplete.\n\n**Scheduled before close**\n- Nothing is scheduled. Advisory timing is event-driven. Tokyo's own bulletins set the next-advisory time, typically 6\u201312 hours ahead when activity is ongoing.\n- The 24\u201325 Dec window is 48 hours long.\n\n**Base rate and history**\n- Sheveluch's current eruption period began in August 1999, with recurring lava dome growth, explosions and ash plumes. [volcano.si.edu]\n- Activity was reported throughout 2026, including June and July KVERT updates and the late-November thermal anomaly. [volcanonow.com; volcano.si.edu]\n- I did not find a count of Tokyo-issued advisories per day or per month for 2026, so I cannot give a reliable base rate for Tokyo alone.\n\n**Resolution if nothing changes**\n- The count is Tokyo-issued Sheveluch entries dated 00:00 UTC 24 Dec to before 00:00 UTC 26 Dec, excluding Anchorage re-transmissions.\n- If the current pattern holds, the count depends on how often eruptive episodes occur in the window and how often Tokyo (rather than Anchorage) is the issuing centre. Both are uncertain.\n- If the rolling list has dropped these entries by resolution, the question falls back to the 2026 archive page, and resolution waits until that page includes them.\n\n**Gaps**\n- I could not access the JMA list or archive directly, so I could not verify advisory counts.\n- I found no news from 14\u201315 Dec, so I do not know whether activity has continued since the 13 Dec advisory.\n- I did not find Tokyo-specific daily counts for the past month.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (JMA list): the cached copy conflicts with the first rundown.** The JMA homepage snapshot I found lists the latest Tokyo Sheveluch advisories as 2026/392 (eruption details 2026-12-04 11:20Z, Date Time 2026-12-04 12:00Z) and 2026/391 (2026-12-04 08:20Z). It does not show advisory 2026/412 from 13 Dec. Either the snapshot is stale or the first rundown's 13 Dec figure is wrong. The snapshot's date is unknown, so I cannot tell which. I could not confirm the 13 Dec entry on JMA itself.\n\n**Base rate: Tokyo's Sheveluch output per period is not recoverable from what I found.** Tokyo's advisory numbers run across all its volcanoes, so they cannot be converted into Sheveluch counts. Examples: advisory 2026/30 on 3 Feb and 2026/72 on 13 March. The 2026 archive shows Sheveluch entries in clusters with gaps, for example 2026/301 to 2026/305 and then a jump back to 2026/258. The archive also has many Sheveluch rows with no graphics, which suggests they are routine text-only advisories. I found no per-month Tokyo count for 2026 or for earlier years, so the historical rate for a 48-hour window is unknown.\n\n**Strongest evidence against the first rundown's implied high-activity picture:**\n- If the snapshot is current, Tokyo issued nothing for Sheveluch after 4 Dec. That would mean about 11 days with no Tokyo Sheveluch entries, despite the 13 Dec claim.\n- Tokyo's Sheveluch entries in the snapshot cluster around 1\u20134 Dec, and the list shows gaps of several advisory numbers between entries. That pattern points to bursts followed by silence, not steady output.\n- The 24\u201325 Dec window is only 48 hours. A single Tokyo burst could fall entirely outside it.\n- The first rundown's Tokyo share (a minority of total advisories) rests on an incomplete sample. The snapshot does not settle it.\n\n**Already decided?** Nothing I found shows the question is settled. The window has not opened, and the rolling list appears to retain recent entries. The conflict over whether Tokyo issued anything after 4 Dec is the main risk to any count based on the first rundown.\n\n**What I could not find:**\n- The date of the JMA snapshot, so I cannot say whether 2026/412 exists.\n- Any Tokyo Sheveluch counts for 2025 or earlier years, or any per-day base rate.\n- Any news from 14\u201315 Dec on Sheveluch activity.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T06:11:09.571455+00:00",
+ "scheduled_resolution_time": "2026-12-26T12:00:00+00:00",
+ "status": "forecast",
+ "title": "How many Sheveluch volcanic ash advisories will Tokyo VAAC itself issue between 00:00 UTC on 24 December and 23:59 UTC on 25 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/47108"
+}

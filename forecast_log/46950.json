@@ -1,0 +1,1607 @@
+{
+ "accessed_at": "2026-12-15T06:09:31.610662+00:00",
+ "close_time": "2026-12-15T09:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.219335,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000946,
+   "in": 3037,
+   "out": 1285,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.00968,
+   "in": 1825,
+   "out": 603,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.02119,
+   "in": 5270,
+   "out": 1065,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.005148,
+   "in": 35398,
+   "out": 3214,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024266,
+   "in": 32715,
+   "out": 1989,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023436,
+   "in": 23185,
+   "out": 2235,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.13386,
+   "in": 13175,
+   "out": 4058,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000809,
+   "in": 1872,
+   "out": 1244,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T09:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T06:10:30.550100+00:00",
+ "num_forecasters": 219,
+ "open_time": "2026-12-15T06:00:00+00:00",
+ "post_id": 46950,
+ "prediction": {
+  "cdf_size": 82,
+  "declared_percentiles": [
+   {
+    "percentile": 0.22141809524285713,
+    "value": 9.95
+   },
+   {
+    "percentile": 0.23350212425714287,
+    "value": 10.049999999999999
+   },
+   {
+    "percentile": 0.2460062213142857,
+    "value": 10.149999999999999
+   },
+   {
+    "percentile": 0.25851031835714283,
+    "value": 10.25
+   },
+   {
+    "percentile": 0.2714848916142857,
+    "value": 10.35
+   },
+   {
+    "percentile": 0.28492994104285707,
+    "value": 10.45
+   },
+   {
+    "percentile": 0.2983749904285714,
+    "value": 10.549999999999999
+   },
+   {
+    "percentile": 0.31182003985714285,
+    "value": 10.649999999999999
+   },
+   {
+    "percentile": 0.32526508930000003,
+    "value": 10.75
+   },
+   {
+    "percentile": 0.3390560771,
+    "value": 10.85
+   },
+   {
+    "percentile": 0.35319300327142855,
+    "value": 10.95
+   },
+   {
+    "percentile": 0.3673299294571429,
+    "value": 11.049999999999999
+   },
+   {
+    "percentile": 0.3814668556142857,
+    "value": 11.149999999999999
+   },
+   {
+    "percentile": 0.39619187705714287,
+    "value": 11.25
+   },
+   {
+    "percentile": 0.4115049937142857,
+    "value": 11.35
+   },
+   {
+    "percentile": 0.42777739295714295,
+    "value": 11.45
+   },
+   {
+    "percentile": 0.4454011383714285,
+    "value": 11.549999999999999
+   },
+   {
+    "percentile": 0.46341694722857135,
+    "value": 11.649999999999999
+   },
+   {
+    "percentile": 0.48143275614285713,
+    "value": 11.75
+   },
+   {
+    "percentile": 0.4994485649857144,
+    "value": 11.85
+   },
+   {
+    "percentile": 0.5174643739,
+    "value": 11.95
+   },
+   {
+    "percentile": 0.5350881193142857,
+    "value": 12.049999999999999
+   },
+   {
+    "percentile": 0.5523198011714286,
+    "value": 12.149999999999999
+   },
+   {
+    "percentile": 0.5695514830999999,
+    "value": 12.25
+   },
+   {
+    "percentile": 0.5867831649714287,
+    "value": 12.35
+   },
+   {
+    "percentile": 0.6027481802285715,
+    "value": 12.45
+   },
+   {
+    "percentile": 0.6161986346857143,
+    "value": 12.55
+   },
+   {
+    "percentile": 0.6284011951571429,
+    "value": 12.649999999999999
+   },
+   {
+    "percentile": 0.6406037555857144,
+    "value": 12.75
+   },
+   {
+    "percentile": 0.6528063160142857,
+    "value": 12.85
+   },
+   {
+    "percentile": 0.6650088764571428,
+    "value": 12.95
+   },
+   {
+    "percentile": 0.6772114368714286,
+    "value": 13.05
+   },
+   {
+    "percentile": 0.6894139973142857,
+    "value": 13.149999999999999
+   },
+   {
+    "percentile": 0.7016165577571429,
+    "value": 13.25
+   },
+   {
+    "percentile": 0.7138191181999999,
+    "value": 13.35
+   },
+   {
+    "percentile": 0.7260216785999999,
+    "value": 13.45
+   },
+   {
+    "percentile": 0.7382242390285715,
+    "value": 13.55
+   },
+   {
+    "percentile": 0.7504267994857142,
+    "value": 13.65
+   },
+   {
+    "percentile": 0.7620865027428572,
+    "value": 13.75
+   },
+   {
+    "percentile": 0.7728343479714285,
+    "value": 13.85
+   },
+   {
+    "percentile": 0.7832131922571429,
+    "value": 13.95
+   },
+   {
+    "percentile": 0.7930921555714286,
+    "value": 14.05
+   },
+   {
+    "percentile": 0.8024712379571428,
+    "value": 14.149999999999999
+   },
+   {
+    "percentile": 0.810287832,
+    "value": 14.25
+   },
+   {
+    "percentile": 0.8165419377142857,
+    "value": 14.35
+   },
+   {
+    "percentile": 0.8227960434428573,
+    "value": 14.45
+   },
+   {
+    "percentile": 0.8290501491142857,
+    "value": 14.55
+   },
+   {
+    "percentile": 0.8353042548142856,
+    "value": 14.65
+   },
+   {
+    "percentile": 0.8415583605428572,
+    "value": 14.75
+   },
+   {
+    "percentile": 0.8478124662714287,
+    "value": 14.850000000000001
+   },
+   {
+    "percentile": 0.8540665719999999,
+    "value": 14.95
+   },
+   {
+    "percentile": 0.8598935114571428,
+    "value": 15.05
+   },
+   {
+    "percentile": 0.8652932846,
+    "value": 15.15
+   },
+   {
+    "percentile": 0.8706930577714286,
+    "value": 15.25
+   },
+   {
+    "percentile": 0.8760928309428572,
+    "value": 15.35
+   },
+   {
+    "percentile": 0.8814926041142858,
+    "value": 15.45
+   },
+   {
+    "percentile": 0.8866156265285714,
+    "value": 15.55
+   },
+   {
+    "percentile": 0.8911648501999999,
+    "value": 15.65
+   },
+   {
+    "percentile": 0.8954170257571429,
+    "value": 15.75
+   },
+   {
+    "percentile": 0.8991007092571428,
+    "value": 15.850000000000001
+   },
+   {
+    "percentile": 0.9022159007,
+    "value": 15.95
+   },
+   {
+    "percentile": 0.9048912160000001,
+    "value": 16.05
+   },
+   {
+    "percentile": 0.9071266551857143,
+    "value": 16.15
+   },
+   {
+    "percentile": 0.9093620943857144,
+    "value": 16.25
+   },
+   {
+    "percentile": 0.9115975335714285,
+    "value": 16.35
+   },
+   {
+    "percentile": 0.9138329728142857,
+    "value": 16.45
+   },
+   {
+    "percentile": 0.9160684119999999,
+    "value": 16.55
+   },
+   {
+    "percentile": 0.9183038512142856,
+    "value": 16.65
+   },
+   {
+    "percentile": 0.9205392903999999,
+    "value": 16.75
+   },
+   {
+    "percentile": 0.9227747296000001,
+    "value": 16.85
+   },
+   {
+    "percentile": 0.9250101688,
+    "value": 16.95
+   },
+   {
+    "percentile": 0.9272456079857143,
+    "value": 17.05
+   },
+   {
+    "percentile": 0.9294810472000001,
+    "value": 17.15
+   },
+   {
+    "percentile": 0.9317164863857145,
+    "value": 17.25
+   },
+   {
+    "percentile": 0.9339519256285715,
+    "value": 17.35
+   },
+   {
+    "percentile": 0.9361873648,
+    "value": 17.450000000000003
+   },
+   {
+    "percentile": 0.9384228040142857,
+    "value": 17.55
+   },
+   {
+    "percentile": 0.9406582431714285,
+    "value": 17.65
+   },
+   {
+    "percentile": 0.9428936823857142,
+    "value": 17.75
+   },
+   {
+    "percentile": 0.9451291216000001,
+    "value": 17.85
+   },
+   {
+    "percentile": 0.9473645608142858,
+    "value": 17.950000000000003
+   },
+   {
+    "percentile": 0.9496000000000001,
+    "value": 18.05
+   }
+  ],
+  "is_date": false,
+  "lower_bound": 9.95,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 18.05,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.219761,
+  0.231824,
+  0.244301,
+  0.256779,
+  0.269721,
+  0.283128,
+  0.296535,
+  0.309942,
+  0.32335,
+  0.337099,
+  0.351189,
+  0.36528,
+  0.379371,
+  0.394043,
+  0.409295,
+  0.425496,
+  0.443032,
+  0.460955,
+  0.478878,
+  0.496801,
+  0.514724,
+  0.53226,
+  0.549408,
+  0.566556,
+  0.583705,
+  0.599602,
+  0.613014,
+  0.625194,
+  0.637373,
+  0.649553,
+  0.661732,
+  0.673912,
+  0.686092,
+  0.698271,
+  0.710451,
+  0.72263,
+  0.73481,
+  0.74699,
+  0.758633,
+  0.769375,
+  0.779753,
+  0.789637,
+  0.799027,
+  0.806873,
+  0.813176,
+  0.819478,
+  0.825781,
+  0.832083,
+  0.838386,
+  0.844688,
+  0.850991,
+  0.856871,
+  0.86233,
+  0.867788,
+  0.873246,
+  0.878705,
+  0.88389,
+  0.888508,
+  0.892833,
+  0.896595,
+  0.899797,
+  0.902563,
+  0.904895,
+  0.907228,
+  0.90956,
+  0.911892,
+  0.914224,
+  0.916556,
+  0.918888,
+  0.92122,
+  0.923552,
+  0.925884,
+  0.928216,
+  0.930548,
+  0.93288,
+  0.935212,
+  0.937544,
+  0.939877,
+  0.942209,
+  0.944541,
+  0.946873,
+  0.949205
+ ],
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "BOUNDS",
+    "why": "The forecast puts about 22% of its probability below the 9.95 lower bound (CDF 0.221 at 9.95, and percentiles 10 and 20 at 7.8 and 9.1), though the stated bounds make values under 9.95 impossible."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47204,
+ "rationales": [
+  {
+   "cdf": [
+    0.2974,
+    0.309147,
+    0.320894,
+    0.332641,
+    0.344388,
+    0.356135,
+    0.367882,
+    0.379629,
+    0.391376,
+    0.405544,
+    0.422135,
+    0.438725,
+    0.455315,
+    0.471905,
+    0.488495,
+    0.505085,
+    0.521675,
+    0.538265,
+    0.554856,
+    0.571446,
+    0.588036,
+    0.601881,
+    0.612983,
+    0.624084,
+    0.635185,
+    0.646286,
+    0.657388,
+    0.668489,
+    0.67959,
+    0.690691,
+    0.701793,
+    0.712894,
+    0.723995,
+    0.735096,
+    0.746198,
+    0.757299,
+    0.7684,
+    0.779501,
+    0.790602,
+    0.799121,
+    0.805056,
+    0.810991,
+    0.816926,
+    0.822862,
+    0.828797,
+    0.834732,
+    0.840667,
+    0.846602,
+    0.852538,
+    0.858473,
+    0.864408,
+    0.870343,
+    0.876279,
+    0.882214,
+    0.888149,
+    0.894084,
+    0.898082,
+    0.900143,
+    0.902204,
+    0.904264,
+    0.906325,
+    0.908386,
+    0.910446,
+    0.912507,
+    0.914568,
+    0.916629,
+    0.918689,
+    0.92075,
+    0.922811,
+    0.924871,
+    0.926932,
+    0.928993,
+    0.931054,
+    0.933114,
+    0.935175,
+    0.937236,
+    0.939296,
+    0.941357,
+    0.943418,
+    0.945479,
+    0.947539,
+    0.9496
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 7.8
+     },
+     {
+      "percentile": 0.2,
+      "value": 9.1
+     },
+     {
+      "percentile": 0.4,
+      "value": 10.8
+     },
+     {
+      "percentile": 0.6,
+      "value": 12.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 13.8
+     },
+     {
+      "percentile": 0.9,
+      "value": 15.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 9.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 18.05,
+    "zero_point": null
+   },
+   "question_id": 47204,
+   "reasoning": "(a) About 15 days remain until Dec 30, and the value will be read on or after Jan 1, 2027.\n\n(b) If nothing changed, the value would be roughly 11\u201312%. The research cites Kalshi thresholds of about 10.7\u201311.8% for mid-December dates, and some traders favored above 13% for Dec 14. These thresholds are not published values and I could not verify them.\n\n(c) If the trend continued, the share would stay in the 10\u201314% band, with daily noise of about 1 point.\n\n(d) The only market information is the Kalshi thresholds, which put the median near 11\u201312%. The question creator's range is 10\u201318%, which suggests the creator expects a value of roughly 12\u201314%. Question creators often set bounds around the current value, so the current value is probably within that range.\n\n(e) Low scenario: a competitor releases a popular cheap model, or a large new customer routes heavy traffic through other labs. DeepSeek's share could then fall to about 7\u20138%. Holiday traffic shifts could also move it.\n\n(f) High scenario: a new DeepSeek release, or a bulk user driving requests to DeepSeek, could push the share to 16\u201320%.\n\n(g) This is a share rather than a traded price. The most recent values in the research are the Kalshi thresholds of about 10.7\u201311.8% for Dec 12\u201316, which are indirect. No verified lab-level reading from the last 7 days is available, so I widened the interval.\n\nPercentile 10: 7.8\nPercentile 20: 9.1\nPercentile 40: 10.8\nPercentile 60: 12.0\nPercentile 80: 13.8\nPercentile 90: 15.5",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.241825,
+    0.254298,
+    0.266772,
+    0.279245,
+    0.291719,
+    0.304192,
+    0.316666,
+    0.329139,
+    0.341613,
+    0.354086,
+    0.36656,
+    0.379033,
+    0.391506,
+    0.406038,
+    0.422628,
+    0.439219,
+    0.455809,
+    0.472399,
+    0.488989,
+    0.505579,
+    0.522169,
+    0.538759,
+    0.555349,
+    0.57194,
+    0.58853,
+    0.602375,
+    0.613477,
+    0.624578,
+    0.635679,
+    0.64678,
+    0.657881,
+    0.668983,
+    0.680084,
+    0.691185,
+    0.702286,
+    0.713388,
+    0.724489,
+    0.73559,
+    0.746691,
+    0.757793,
+    0.768894,
+    0.779995,
+    0.791096,
+    0.799453,
+    0.805065,
+    0.810678,
+    0.81629,
+    0.821902,
+    0.827515,
+    0.833127,
+    0.83874,
+    0.844352,
+    0.849964,
+    0.855577,
+    0.861189,
+    0.866801,
+    0.872414,
+    0.878026,
+    0.883638,
+    0.889251,
+    0.894863,
+    0.898936,
+    0.901469,
+    0.904002,
+    0.906535,
+    0.909069,
+    0.911602,
+    0.914135,
+    0.916668,
+    0.919201,
+    0.921735,
+    0.924268,
+    0.926801,
+    0.929334,
+    0.931868,
+    0.934401,
+    0.936934,
+    0.939467,
+    0.942,
+    0.944534,
+    0.947067,
+    0.9496
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.2
+     },
+     {
+      "percentile": 0.2,
+      "value": 9.6
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.2
+     },
+     {
+      "percentile": 0.6,
+      "value": 12.4
+     },
+     {
+      "percentile": 0.8,
+      "value": 14.2
+     },
+     {
+      "percentile": 0.9,
+      "value": 16.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 9.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 18.05,
+    "zero_point": null
+   },
+   "question_id": 47204,
+   "reasoning": "(a) About 15 days remain until Dec 30, and the value is read on or after Jan 1, 2027, so roughly 2.5 weeks.\n\n(b) If nothing changed, the value would sit near the recent December readings of about 10\u201314%, with a center around 11.5\u201312%. The Kalshi thresholds were 11.2%, 10.7% and 11.8%, with a Dec 14 lean above 13%. These are unverified market thresholds, not published values.\n\n(c) If the current trend continued, the value would stay in the 10\u201314% band. Daily moves are about 0.5\u20131 point, and Dec 30 falls in the holiday period, which can shift the mix of traffic.\n\n(d) The question creator's bounds are 10% to 18%. Markets center near 12%.\n\n(e) Low scenario: a major release from OpenAI, Google or Anthropic, or a surge in embedding or small-model traffic, pushes DeepSeek down to about 7\u20138%. Holiday traffic changes or an outage could do the same.\n\n(f) High scenario: a new DeepSeek release, or a large agent or app routing heavy request volume to DeepSeek, pushes the share to 16\u201320%.\n\n(g) The most recent values are market thresholds from Dec 2\u201316, around 10.7\u201313%. None is a confirmed chart reading. I widened the interval for that reason and because of the unknowns above.\n\nPercentile 10: 8.2\nPercentile 20: 9.6\nPercentile 40: 11.2\nPercentile 60: 12.4\nPercentile 80: 14.2\nPercentile 90: 16.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.25788,
+    0.271177,
+    0.284474,
+    0.29777,
+    0.311067,
+    0.324364,
+    0.337661,
+    0.350958,
+    0.364254,
+    0.377551,
+    0.390848,
+    0.40654,
+    0.424627,
+    0.442714,
+    0.460801,
+    0.478888,
+    0.496975,
+    0.515062,
+    0.533149,
+    0.551237,
+    0.569324,
+    0.587411,
+    0.602691,
+    0.615165,
+    0.627638,
+    0.640111,
+    0.652585,
+    0.665058,
+    0.677532,
+    0.690005,
+    0.702479,
+    0.714952,
+    0.727426,
+    0.739899,
+    0.752373,
+    0.764846,
+    0.777319,
+    0.789793,
+    0.799385,
+    0.806095,
+    0.812805,
+    0.819515,
+    0.826225,
+    0.832935,
+    0.839645,
+    0.846356,
+    0.853066,
+    0.859776,
+    0.866486,
+    0.873196,
+    0.879906,
+    0.886616,
+    0.893326,
+    0.89761,
+    0.899467,
+    0.901323,
+    0.90318,
+    0.905037,
+    0.906894,
+    0.908751,
+    0.910607,
+    0.912464,
+    0.914321,
+    0.916178,
+    0.918035,
+    0.919891,
+    0.921748,
+    0.923605,
+    0.925462,
+    0.927319,
+    0.929175,
+    0.931032,
+    0.932889,
+    0.934746,
+    0.936602,
+    0.938459,
+    0.940316,
+    0.942173,
+    0.94403,
+    0.945886,
+    0.947743,
+    0.9496
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 9.5
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 12.1
+     },
+     {
+      "percentile": 0.8,
+      "value": 13.7
+     },
+     {
+      "percentile": 0.9,
+      "value": 15.2
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 9.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 18.05,
+    "zero_point": null
+   },
+   "question_id": 47204,
+   "reasoning": "(a) About 15 days remain until Dec 30, and the value is read on or after Jan 1, 2027, so roughly 2.5 weeks until it is known.\n\n(b) If nothing changed, the value would sit near the recent December band of about 10\u201314%, with a center near 11.5\u201312%.\n\n(c) If the current trend continued, the share would stay roughly flat at 11\u201313%. The research shows no clear directional trend, only daily noise of about 0.5\u20131 point.\n\n(d) The Kalshi thresholds are 11.2% (Dec 2), 10.7% (Dec 12), and 11.8% (Dec 16), and the Dec 14 market slightly favored above 13.0%. That points to a median near 11.5\u201312%. The question creator's range is 10\u201318%, which suggests the value is not expected to fall far outside it.\n\n(e) Low scenario: a competitor release such as a new Gemini, Claude, or GPT model, or a large new customer, takes traffic share. Holiday-period usage could also shift toward consumer or hobbyist traffic and away from DeepSeek. Together these could push DeepSeek to about 7\u20138%.\n\n(f) High scenario: DeepSeek releases a new model, or pricing or promotions lead to a surge in usage. A large agent or app routing heavily through DeepSeek could do the same. That could push the share to 16\u201320%.\n\n(g) The most recent values are the market thresholds from Dec 12\u201316, around 10.7\u201313%. They are market thresholds, not published chart values, so I widen the interval somewhat. Holiday effects on Dec 30 add some extra uncertainty.\n\nPercentile 10: 8.0\nPercentile 20: 9.5\nPercentile 40: 11.0\nPercentile 60: 12.1\nPercentile 80: 13.7\nPercentile 90: 15.2",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.205187,
+    0.218483,
+    0.23178,
+    0.245077,
+    0.258374,
+    0.271671,
+    0.284967,
+    0.298264,
+    0.311561,
+    0.324858,
+    0.338155,
+    0.351451,
+    0.364748,
+    0.378045,
+    0.391342,
+    0.407034,
+    0.425121,
+    0.443208,
+    0.461295,
+    0.479382,
+    0.497469,
+    0.515556,
+    0.533643,
+    0.55173,
+    0.569818,
+    0.587905,
+    0.602822,
+    0.614569,
+    0.626316,
+    0.638063,
+    0.64981,
+    0.661557,
+    0.673304,
+    0.685051,
+    0.696798,
+    0.708545,
+    0.720292,
+    0.732038,
+    0.743785,
+    0.755532,
+    0.767279,
+    0.779026,
+    0.790773,
+    0.799796,
+    0.806095,
+    0.812393,
+    0.818692,
+    0.82499,
+    0.831288,
+    0.837587,
+    0.843885,
+    0.850184,
+    0.856482,
+    0.862781,
+    0.869079,
+    0.875378,
+    0.881676,
+    0.887975,
+    0.894273,
+    0.898582,
+    0.900901,
+    0.90322,
+    0.905539,
+    0.907858,
+    0.910177,
+    0.912496,
+    0.914815,
+    0.917134,
+    0.919453,
+    0.921772,
+    0.924091,
+    0.92641,
+    0.928729,
+    0.931048,
+    0.933367,
+    0.935686,
+    0.938005,
+    0.940324,
+    0.942643,
+    0.944962,
+    0.947281,
+    0.9496
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.6
+     },
+     {
+      "percentile": 0.2,
+      "value": 9.9
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.4
+     },
+     {
+      "percentile": 0.6,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.8,
+      "value": 14.2
+     },
+     {
+      "percentile": 0.9,
+      "value": 15.8
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 9.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 18.05,
+    "zero_point": null
+   },
+   "question_id": 47204,
+   "reasoning": "(a) **Time left:** The Dec 30 data point will be read on or after Jan 1, 2027. That is about 15\u201317 days from today (Dec 15, 2026).\n\n(b) **If nothing changed:** The value would sit near recent levels, roughly 11\u201313%. This is inferred from Kalshi market thresholds of 10.7\u201313% for December days, which I could not verify.\n\n(c) **If the trend continued:** December readings look flat, moving within about \u00b11 point per day. There is no clear direction, so I expect about 11\u201313%.\n\n(d) **Experts and markets:** Kalshi thresholds were set at 11.2% (Dec 2), 10.7% (Dec 12) and 11.8% (Dec 16). Traders slightly favored above 13% for Dec 14. The question creator expects the value to fall between 10% and 18%.\n\n(e) **Low scenario:** A rival lab releases a cheap, popular small or embedding model. Alternatively, holiday traffic shifts the mix toward other labs, or a big customer moves off DeepSeek. DeepSeek's share could then drop to 7\u20139%.\n\n(f) **High scenario:** DeepSeek releases a new cheap model late in December, or a large customer moves its traffic onto DeepSeek models. Share could then jump to 16\u201320%.\n\n(g) **Most recent level:** I have no verified value from the last 7 days. The market thresholds from Dec 12\u201316 imply a level of about 11\u201313%. Because that is unconfirmed, I center on about 12% and widen the interval.\n\nPercentile 10: 8.6\nPercentile 20: 9.9\nPercentile 40: 11.4\nPercentile 60: 12.5\nPercentile 80: 14.2\nPercentile 90: 15.8",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.16402,
+    0.174023,
+    0.184027,
+    0.19403,
+    0.207327,
+    0.223917,
+    0.240507,
+    0.257098,
+    0.273688,
+    0.290278,
+    0.306868,
+    0.323458,
+    0.340048,
+    0.356638,
+    0.373228,
+    0.389819,
+    0.409153,
+    0.431232,
+    0.453311,
+    0.47539,
+    0.497469,
+    0.519548,
+    0.541627,
+    0.563706,
+    0.585785,
+    0.604486,
+    0.61981,
+    0.635133,
+    0.650457,
+    0.66578,
+    0.681104,
+    0.696427,
+    0.711751,
+    0.727074,
+    0.742398,
+    0.757721,
+    0.773044,
+    0.788368,
+    0.799891,
+    0.807615,
+    0.815338,
+    0.823062,
+    0.830785,
+    0.838509,
+    0.846232,
+    0.853956,
+    0.861679,
+    0.869402,
+    0.877126,
+    0.884849,
+    0.892573,
+    0.897306,
+    0.899049,
+    0.900792,
+    0.902536,
+    0.904279,
+    0.906022,
+    0.907765,
+    0.909508,
+    0.911251,
+    0.912994,
+    0.914737,
+    0.916481,
+    0.918224,
+    0.919967,
+    0.92171,
+    0.923453,
+    0.925196,
+    0.926939,
+    0.928682,
+    0.930426,
+    0.932169,
+    0.933912,
+    0.935655,
+    0.937398,
+    0.939141,
+    0.940884,
+    0.942627,
+    0.944371,
+    0.946114,
+    0.947857,
+    0.9496
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 9.3
+     },
+     {
+      "percentile": 0.2,
+      "value": 10.3
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 12.4
+     },
+     {
+      "percentile": 0.8,
+      "value": 13.7
+     },
+     {
+      "percentile": 0.9,
+      "value": 15.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 9.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 18.05,
+    "zero_point": null
+   },
+   "question_id": 47204,
+   "reasoning": "(a) **Time left:** The Dec 30 data point will be read on or after Jan 1, 2027, about 15\u201317 days from today (Dec 15, 2026).\n\n(b) **If nothing changed:** DeepSeek's share would sit near the recent December band. Kalshi thresholds were 11.2% (Dec 2), 10.7% (Dec 12) and 11.8% (Dec 16), and traders slightly favored above 13% for Dec 14. That puts the level at roughly 11.5\u201312.5%.\n\n(c) **If the current trend continued:** There is no clear trend. December values move about 0.5\u20131 point a day within roughly 10.5\u201313.5%, so this also gives about 12%.\n\n(d) **Markets and the question creator:** Kalshi thresholds imply a median around 11\u201313%. The question creator expects 10\u201318%.\n\n(e) **Low scenario:** A competitor launches a cheap, high-volume model, or a large embedding or small-model client ramps up. Holiday shifts in the traffic mix could also cut DeepSeek's share to about 8\u20139%.\n\n(f) **High scenario:** DeepSeek releases a new model (for example a V4.x update) that draws a surge of requests. A large app might also route traffic to DeepSeek, or enterprise traffic from other labs could drop over the holidays, pushing the share to 15\u201318%.\n\n(g) **Most recent value:** The latest figures are Kalshi market thresholds, not published chart values. The Dec 16 threshold was 11.8% and the Dec 14 market leaned above 13%. These are within the last 7 days but unverified, so I centre near 12% and keep the interval wide.\n\nPercentile 10: 9.3\nPercentile 20: 10.3\nPercentile 40: 11.5\nPercentile 60: 12.4\nPercentile 80: 13.7\nPercentile 90: 15.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.194483,
+    0.205781,
+    0.220018,
+    0.234256,
+    0.248494,
+    0.262732,
+    0.276969,
+    0.291207,
+    0.305445,
+    0.319683,
+    0.33392,
+    0.348158,
+    0.362396,
+    0.376634,
+    0.390871,
+    0.407034,
+    0.425121,
+    0.443208,
+    0.461295,
+    0.479382,
+    0.497469,
+    0.515556,
+    0.533643,
+    0.55173,
+    0.569818,
+    0.587905,
+    0.603597,
+    0.616893,
+    0.63019,
+    0.643487,
+    0.656784,
+    0.67008,
+    0.683377,
+    0.696674,
+    0.709971,
+    0.723268,
+    0.736564,
+    0.749861,
+    0.763158,
+    0.776455,
+    0.789752,
+    0.799549,
+    0.805848,
+    0.812146,
+    0.818445,
+    0.824743,
+    0.831042,
+    0.83734,
+    0.843638,
+    0.849937,
+    0.856235,
+    0.862534,
+    0.868832,
+    0.875131,
+    0.881429,
+    0.887728,
+    0.894026,
+    0.898245,
+    0.900385,
+    0.902525,
+    0.904665,
+    0.906804,
+    0.908944,
+    0.911084,
+    0.913224,
+    0.915363,
+    0.917503,
+    0.919643,
+    0.921783,
+    0.923923,
+    0.926062,
+    0.928202,
+    0.930342,
+    0.932482,
+    0.934622,
+    0.936761,
+    0.938901,
+    0.941041,
+    0.943181,
+    0.94532,
+    0.94746,
+    0.9496
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.8
+     },
+     {
+      "percentile": 0.2,
+      "value": 10.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.4
+     },
+     {
+      "percentile": 0.6,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.8,
+      "value": 14.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 15.6
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 9.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 18.05,
+    "zero_point": null
+   },
+   "question_id": 47204,
+   "reasoning": "(a) **Time left:** The Dec 30, 2026 value will be readable around Jan 1, 2027. That is about 16 days from today (Dec 15, 2026).\n\n(b) **If nothing changed:** The value would stay in the recent December band of roughly 10\u201314%. The central estimate is about 12%.\n\n(c) **If the current trend continued:** The December values look roughly flat, perhaps drifting slightly up (the Dec 14 market leaned above 13%). That points to about 12\u201313%.\n\n(d) **Experts and markets:**\n- Kalshi thresholds were 11.2% (Dec 2), 10.7% (Dec 12) and 11.8% (Dec 16). The Dec 2 market median was near 11.9%, and the Dec 14 market leaned above 13%.\n- These figures come from my research assistant and could not be verified in a second search pass, so they carry less weight.\n- The question creator expects 10\u201318%.\n\n(e) **Low scenario:** A competitor launches a new cheap model, or holiday traffic shifts toward embedding and small OpenAI or Google models. DeepSeek's request share could then fall to 7\u20139%.\n\n(f) **High scenario:** DeepSeek releases a new model (e.g., a V4.x update), or a large customer switches to it because of cost. Its share could jump to 16\u201320%.\n\n(g) **Most recent value:** The latest anchors are the Kalshi thresholds for Dec 14 and Dec 16 (about 11.8\u201313%). They are within the last 7 days but are unverified market thresholds, not observed chart values. I am therefore centering near 12% and widening the interval.\n\nPercentile 10: 8.8\nPercentile 20: 10.0\nPercentile 40: 11.4\nPercentile 60: 12.5\nPercentile 80: 14.0\nPercentile 90: 15.6",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.241825,
+    0.254298,
+    0.266772,
+    0.279245,
+    0.291719,
+    0.304192,
+    0.316666,
+    0.329139,
+    0.341613,
+    0.354086,
+    0.36656,
+    0.379033,
+    0.391506,
+    0.406038,
+    0.422628,
+    0.439219,
+    0.455809,
+    0.472399,
+    0.488989,
+    0.505579,
+    0.522169,
+    0.538759,
+    0.555349,
+    0.57194,
+    0.58853,
+    0.602375,
+    0.613477,
+    0.624578,
+    0.635679,
+    0.64678,
+    0.657881,
+    0.668983,
+    0.680084,
+    0.691185,
+    0.702286,
+    0.713388,
+    0.724489,
+    0.73559,
+    0.746691,
+    0.757793,
+    0.768894,
+    0.779995,
+    0.791096,
+    0.799453,
+    0.805065,
+    0.810678,
+    0.81629,
+    0.821902,
+    0.827515,
+    0.833127,
+    0.83874,
+    0.844352,
+    0.849964,
+    0.855577,
+    0.861189,
+    0.866801,
+    0.872414,
+    0.878026,
+    0.883638,
+    0.889251,
+    0.894863,
+    0.898936,
+    0.901469,
+    0.904002,
+    0.906535,
+    0.909069,
+    0.911602,
+    0.914135,
+    0.916668,
+    0.919201,
+    0.921735,
+    0.924268,
+    0.926801,
+    0.929334,
+    0.931868,
+    0.934401,
+    0.936934,
+    0.939467,
+    0.942,
+    0.944534,
+    0.947067,
+    0.9496
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.3
+     },
+     {
+      "percentile": 0.2,
+      "value": 9.6
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.2
+     },
+     {
+      "percentile": 0.6,
+      "value": 12.4
+     },
+     {
+      "percentile": 0.8,
+      "value": 14.2
+     },
+     {
+      "percentile": 0.9,
+      "value": 16.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 9.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 18.05,
+    "zero_point": null
+   },
+   "question_id": 47204,
+   "reasoning": "**(a) Time left:** The Dec 30 data point will exist on Dec 31 and is read on or after Jan 1, 2027. That is about 15 to 17 days from today (Dec 15, 2026).\n\n**(b) If nothing changed:** The recent December readings put DeepSeek in roughly the 10\u201314% range. The center is around 11.5\u201312.5%.\n\n**(c) If the current trend continued:** The Kalshi thresholds were 11.2% for Dec 2, 10.7% for Dec 12 and 11.8% for Dec 16, and traders slightly favored above 13% for Dec 14. That shows no strong direction, perhaps a slight drift up toward 12\u201313%.\n\n**(d) Markets and experts:**\n- Kalshi thresholds imply a market median of about 11\u201313% for mid-December. These figures are unverified.\n- The question creator's range is 10\u201318%.\n\n**(e) Low scenario:** Over the holidays, enterprise traffic mixes shift. Alternatively, a competitor launches a cheap model (such as a new nano or flash model from Google or OpenAI) that captures request share. Either could push DeepSeek down to about 7\u20139%.\n\n**(f) High scenario:** DeepSeek releases a new cheap model (V4.2 or R3) in late December, and its low pricing drives rapid adoption. With churn this high, its share could jump to 16\u201320%.\n\n**(g) Most recent value:** None is confirmed. The latest market-implied levels are around 11\u201313% for Dec 12\u201316, and these are thresholds, not observed chart values. Since I have no verified value from the last 7 days, I widen the interval.\n\nPercentile 10: 8.3\nPercentile 20: 9.6\nPercentile 40: 11.2\nPercentile 60: 12.4\nPercentile 80: 14.2\nPercentile 90: 16.0",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.205187,
+    0.218483,
+    0.23178,
+    0.245077,
+    0.258374,
+    0.271671,
+    0.284967,
+    0.298264,
+    0.311561,
+    0.324858,
+    0.338155,
+    0.351451,
+    0.364748,
+    0.378045,
+    0.391342,
+    0.407034,
+    0.425121,
+    0.443208,
+    0.461295,
+    0.479382,
+    0.497469,
+    0.515556,
+    0.533643,
+    0.55173,
+    0.569818,
+    0.587905,
+    0.602822,
+    0.614569,
+    0.626316,
+    0.638063,
+    0.64981,
+    0.661557,
+    0.673304,
+    0.685051,
+    0.696798,
+    0.708545,
+    0.720292,
+    0.732038,
+    0.743785,
+    0.755532,
+    0.767279,
+    0.779026,
+    0.790773,
+    0.799796,
+    0.806095,
+    0.812393,
+    0.818692,
+    0.82499,
+    0.831288,
+    0.837587,
+    0.843885,
+    0.850184,
+    0.856482,
+    0.862781,
+    0.869079,
+    0.875378,
+    0.881676,
+    0.887975,
+    0.894273,
+    0.898582,
+    0.900901,
+    0.90322,
+    0.905539,
+    0.907858,
+    0.910177,
+    0.912496,
+    0.914815,
+    0.917134,
+    0.919453,
+    0.921772,
+    0.924091,
+    0.92641,
+    0.928729,
+    0.931048,
+    0.933367,
+    0.935686,
+    0.938005,
+    0.940324,
+    0.942643,
+    0.944962,
+    0.947281,
+    0.9496
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 82,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.6
+     },
+     {
+      "percentile": 0.2,
+      "value": 9.9
+     },
+     {
+      "percentile": 0.4,
+      "value": 11.4
+     },
+     {
+      "percentile": 0.6,
+      "value": 12.5
+     },
+     {
+      "percentile": 0.8,
+      "value": 14.2
+     },
+     {
+      "percentile": 0.9,
+      "value": 15.8
+     }
+    ],
+    "is_date": false,
+    "lower_bound": 9.95,
+    "open_lower_bound": true,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 18.05,
+    "zero_point": null
+   },
+   "question_id": 47204,
+   "reasoning": "(a) **Time left:** The Dec 30 data point will be read on or after Jan 1, 2027, which is about 16\u201317 days from today (Dec 15, 2026).\n\n(b) **If nothing changed:** DeepSeek's All Labs request share would stay in its recent December band. Kalshi thresholds put it around 11\u201312%, with the Dec 14 market leaning slightly above 13%. Status quo is about 12%.\n\n(c) **If the current trend continued:** The December thresholds (11.2 on Dec 2, 10.7 on Dec 12, 11.8 on Dec 16, about 13 on Dec 14) show no clear direction, only day-to-day noise of about 0.5\u20131 point. The trend therefore also points to about 11\u201313%.\n\n(d) **Experts and markets:** Kalshi market thresholds cluster around 11\u201312%, and the question creator's range is 10\u201318%. Neither the thresholds nor the Dec 14 value could be verified against the leaderboard itself, so these are rough anchors only.\n\n(e) **Low scenario:** A competitor launches a cheap, fast model, for example a new Gemini Flash, GPT nano or Qwen release. Developers shift request volume to it, as Vercel's high churn after model launches suggests they do. Holiday-season changes in traffic mix could add to this, pushing DeepSeek to about 7\u20139%.\n\n(f) **High scenario:** DeepSeek releases a new V4.x or R-series model before the new year. Alternatively, cost-driven migration accelerates, as in the SCMP story about US firms turning to DeepSeek, or enterprise traffic falls over the holidays and cost-sensitive developer use makes up more of the total. Either could push the share to 16\u201318% or higher.\n\n(g) **Most recent value:** The latest anchors are market thresholds, not observed values: Dec 14 (market slightly favoring above 13.0%) and the Dec 16 threshold of 11.8%. These fall within the last 7 days, but because they are unverified I widen the interval. I centre the forecast at about 12%.\n\nPercentile 10: 8.6\nPercentile 20: 9.9\nPercentile 40: 11.4\nPercentile 60: 12.5\nPercentile 80: 14.2\nPercentile 90: 15.8",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: DeepSeek's share of Vercel AI Gateway requests (Top Labs leaderboard, Dec 30, 2026)**\n\n**Current state**\n- The most recent lab-level request figures I found are from prediction-market pages that track Vercel's daily chart. A Kalshi market on Dec 2 had a market median near 11.9%, with the Dec 2, 2026 threshold set at 11.2%. For Dec 12, the threshold was 10.7%. For Dec 16, the threshold was 11.8%. For Dec 14, Kalshi traders slightly favored a share above 13.0%. These are market thresholds, not published values, so treat them as rough anchors. The actual Dec 14 chart value was to be read on Dec 15 and I could not confirm it.\n- Taken together, the December daily readings I could find cluster roughly in the 10\u201314% range.\n- Scope caveat: a July 28 figure of 16.9125% of requests was for text-lab traffic only, not All Labs, so it is not directly comparable.\n- Model-level figures are not the same metric. An August figure showed DeepSeek V4 Flash ranked third with 5.8% of requests, but that is a single model's share, not the lab total.\n- Token and spend shares differ sharply from request share. In a recent Vercel-based report, DeepSeek's volume share was far above its share of spend, which I did not verify against the leaderboard itself.\n\n**Scheduled before the question closes**\n- I found no specific scheduled Vercel announcement or methodology change before Dec 30. Vercel says its leaderboards aggregate anonymized production traffic routed through AI Gateway and update daily, so the Dec 30 value should be a normal daily reading.\n- I did not search for scheduled DeepSeek model releases, so I cannot rule out a release that shifts traffic.\n\n**Base rate and volatility**\n- Daily lab-level values seen in late November through mid-December moved within a few percentage points. The market thresholds shift by about 0.5\u20131 point from day to day, which suggests roughly that scale of daily movement, though this is inferred from thresholds rather than observed series.\n- Lab-level request share changed substantially over the summer, as the model-level data above suggests. I did not find a full historical series to quantify how often it has jumped by more than a few points in a month.\n\n**Resolution if nothing changed**\n- The question resolves on the Dec 30 All Labs, All Weights, All Types value on the Requests chart, read when first accessed on or after Jan 1, 2027. Vercel reports shares rounded to one decimal.\n- If the December pattern holds, the Dec 30 value would most likely sit near the recent band of about 10\u201314%. The exact figure is unconfirmed, and I could not find any Dec 30 data.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate.** I found no historical series for DeepSeek's All Labs request share, so I cannot give counts of how often it has moved by a given amount over a 2-week window. The closest data points are model-level, not lab-level. In August, Vercel's request leaderboard was headed by GPT-5 nano at 15.1%, followed by OpenAI's text-embedding-3-small at 13.7%. DeepSeek V4 Flash ranked third with 5.8% of requests. Vercel's year-in-review also reports churn: about three in four incumbents lost at least half their share of spend within a month of a successor's launch. That suggests large shifts are common when new models launch, though it concerns spend, not requests.\n\n**Primary source.** I did not get a DeepSeek value from the Labs page. The snippet I retrieved shows only an unlabelled headline figure of 7.2% for a Sep 14\u2013Dec 12, 2026 window, with no lab named, so I cannot attribute it. The Public.com Dec 2 markets I found are for Anthropic, not DeepSeek. The first rundown's Kalshi figures (11.2%, 10.7%, 11.8%, and the Dec 14 reading) did not appear in my results, so I could not verify them.\n\n**Strongest evidence against the 10\u201314% band:**\n- The request leaderboard is led by small or embedding models, and DeepSeek's large share is in tokens. Vercel's token view put DeepSeek V4.1 Flash 1017 led named models with 29.7% of Vercel AI Gateway token traffic on Dec 2. That is a token share, so it should not anchor a request share, and the first rundown's contrast between token and request share points the same way.\n- The only request-level DeepSeek figures I found are lower or differently scoped: 5.8% for one model in August, and 16.9% for text-lab requests on July 28. Neither is All Labs, so the trend is unclear.\n- Churn is high: 65% of November requests went to models less than three months old. A new release could move DeepSeek's share quickly, in either direction.\n\n**Already decided?** Nothing I found suggests this. The question has not closed, and no Dec 30 value exists yet.\n\n**Could not find:** a DeepSeek All Labs request series, any Dec 14 or later lab-level value, the Dec 30 data point, or whether a DeepSeek release is scheduled before Dec 30.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T06:09:55.322636+00:00",
+ "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+ "status": "forecast",
+ "title": "What percentage of AI Gateway requests will DeepSeek have on December 30, 2026 according to Vercel?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/46950"
+}
