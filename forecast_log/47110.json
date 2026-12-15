@@ -1,0 +1,389 @@
+{
+ "accessed_at": "2026-12-15T08:56:26.336895+00:00",
+ "close_time": "2026-12-15T11:45:04+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.419201,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001188,
+   "in": 4379,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.022092,
+   "in": 3651,
+   "out": 1479,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.036542,
+   "in": 9106,
+   "out": 1833,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.00599,
+   "in": 34104,
+   "out": 5163,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.039709,
+   "in": 70933,
+   "out": 5231,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038822,
+   "in": 60830,
+   "out": 5478,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.27364,
+   "in": 22765,
+   "out": 9129,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001218,
+   "in": 2582,
+   "out": 1920,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T11:45:04+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T08:58:19.268556+00:00",
+ "num_forecasters": 248,
+ "open_time": "2026-12-15T08:45:04+00:00",
+ "post_id": 47110,
+ "prediction": {
+  "predicted_options": [
+   {
+    "option_name": "Dune: Part Three",
+    "probability": 0.45714285714285713
+   },
+   {
+    "option_name": "Jumanji: Open World",
+    "probability": 0.47857142857142854
+   },
+   {
+    "option_name": "The Angry Birds Movie 3",
+    "probability": 0.018571428571428572
+   },
+   {
+    "option_name": "Any other film",
+    "probability": 0.04571428571428572
+   }
+  ]
+ },
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47361,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Dune: Part Three",
+      "probability": 0.42
+     },
+     {
+      "option_name": "Jumanji: Open World",
+      "probability": 0.49
+     },
+     {
+      "option_name": "The Angry Birds Movie 3",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Any other film",
+      "probability": 0.07
+     }
+    ]
+   },
+   "question_id": 47361,
+   "reasoning": "(a) Time left: about 10 days. Box Office Mojo estimates will be posted on December 26, 2026.\n\n(b) Status quo: Avengers: Doomsday leads, and Dune: Part Three is the likeliest runner-up. It has the biggest tracked opening of the three at $100M-$110M. Christmas Day is its second Friday, so it holds over with a holiday bump.\n\nEstimating Dune's daily gross on Dec 25:\n- Dune: Part Two's second Friday was about 15% of its opening weekend, but that was a non-holiday Friday.\n- Christmas Day typically runs about 1.5-2x a normal weekday-level Friday, and the holiday week has schools out.\n- Comparable holdovers on Christmas Day: Last Jedi day 8 grossed $27.5M on a $220M opening, about 12.5%. Avatar: Fire and Ash day 7 grossed $24.1M.\n- Applying roughly 11-14% to a $100M opening gives about $11-14M for Dune. If Dune opens lower, say $85M, that falls to about $10-12M.\n- Doomsday may take IMAX and premium-format screens, but Dune has an exclusive three-week IMAX run, which helps.\n\nEstimating Jumanji's opening-day gross on Dec 25, previews included:\n- Welcome to the Jungle's day 6 was $19.1M, but that was a Monday-Tuesday holiday week with the film already established.\n- Opening on Christmas Day, Jumanji at a $45-65M three-day weekend would likely gross about $15-22M on day one. Sonic 3 and Nosferatu opened to $10-12M on Christmas Day, and Marty Supreme to $9.5M.\n- A $60M three-day weekend would imply a Friday of about $20M, since the Christmas Friday is heavily frontloaded with previews.\n- A $45M weekend would imply a Friday of about $14-16M.\n\nOn this reasoning Jumanji looks slightly more likely to beat Dune, perhaps 50-55% against 40%. Dune's holiday second Friday could reach $15M if it opens at $110M with good legs, which keeps the race close.\n\n(c) Unexpected outcome: Jumanji underperforms with weak reviews and a low opening day, while Dune holds well. Alternatively, Angry Birds 3 or Werwulf surprises, though that is unlikely. Angry Birds 3 would gross perhaps $5-7M on its third day, so it is very unlikely to lead.\n\nFinal probabilities:\n\nDune: Part Three: 0.42\nJumanji: Open World: 0.49\nThe Angry Birds Movie 3: 0.02\nAny other film: 0.07",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Dune: Part Three",
+      "probability": 0.48
+     },
+     {
+      "option_name": "Jumanji: Open World",
+      "probability": 0.43
+     },
+     {
+      "option_name": "The Angry Birds Movie 3",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Any other film",
+      "probability": 0.07
+     }
+    ]
+   },
+   "question_id": 47361,
+   "reasoning": "(a) About 10 days remain. Today is Dec 15 and the Dec 25 figures will be published on Dec 26.\n\n(b) The status quo is that Dune: Part Three, in its second Friday and with a $100M-plus opening, narrowly leads Jumanji. The tracking favors Dune.\n\nEstimating Dune's Dec 25 gross:\n- Dune: Part Two grossed $12.3M on its second Friday after an $82.5M opening, about 15% of the opening weekend.\n- A $100M opening for Part Three implies roughly $15M on a normal second Friday.\n- Christmas Day is a holiday, and schools are out the whole week, so weekdays that week are strong. Day 8 would probably be well above a normal Friday.\n- Compare Avatar: Fire and Ash on day 7 of 2025 at $24.1M. Avatar's opening was about $88M, and Christmas Day was a bit under 30% of that.\n- Dune is more front-loaded, so day 8 could be 20-25% of the opening, or $20-25M.\n- Doomsday will take a large share of premium screens, which could hurt Dune.\n\nEstimating Jumanji's Christmas Day gross:\n- The 2017 film grossed $19.1M on day 6, but that was in the middle of its run.\n- An opener on Christmas Day with $45-70M for the weekend, with previews included, would probably gross $18-25M on day one.\n- The Next Level opened Dec 13, 2019 and grossed about $59M over three days.\n- Comparable Christmas openers such as Sonic 3 and Nosferatu were not Christmas Day openers with large grosses. Holiday opening days are typically 35-40% of a 3-day weekend that is itself inflated. If the weekend is $55M, Friday would be about $20M.\n\nSo the comparison is close, with Dune at about $20M against Jumanji at about $20M. Dune's tracking is higher, and its Friday-to-opening ratio is more reliable. Jumanji is a family film and Christmas is ideal for it, and the question says the comparison is \"genuinely close\". I lean Dune at about 50%, Jumanji at about 42%, Angry Birds at about 2%, and others at about 6%.\n\n(c) An unexpected outcome: Dune falls off sharply because Doomsday takes its IMAX screens and its word of mouth is poor, while Jumanji overperforms with a $25M+ Christmas Day. Alternatively, Werwulf or another film surprises.\n\nOption_A: 0.48\nOption_B: 0.43\nOption_C: 0.02\nOption_D: 0.07\n\nDune: Part Three: 0.48\nJumanji: Open World: 0.43\nThe Angry Birds Movie 3: 0.02\nAny other film: 0.07",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Dune: Part Three",
+      "probability": 0.37
+     },
+     {
+      "option_name": "Jumanji: Open World",
+      "probability": 0.59
+     },
+     {
+      "option_name": "The Angry Birds Movie 3",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Any other film",
+      "probability": 0.02
+     }
+    ]
+   },
+   "question_id": 47361,
+   "reasoning": "(a) The outcome is known on December 26, 2026, when Box Office Mojo posts studio estimates for December 25. That is about 11 days from now (today is December 15).\n\n(b) The status quo is a two-way race for second place behind Avengers: Doomsday. The rough comparison:\n\n- **Dune: Part Three** is tracked at $90\u2013110M for its opening. Christmas Day is day 8, its second Friday, and it competes with Doomsday for premium screens. Last Jedi was an analog, with day 8 at about 12.5% of its opening weekend. That implies roughly $12\u201317M for Dune.\n- **Jumanji: Open World** is tracked at $45\u201370M for its Friday\u2013Sunday opening. Opening on Christmas Friday should give it a large holiday day with Thursday previews folded in. Christmas Friday is probably 30\u201335% of a three-day weekend, which implies roughly $15\u201322M. The 2017 film made $19.1M on its day 6.\n\nOn these estimates Jumanji is slightly favored, but the margin is small. Tracking uncertainty and front-loading matter a lot. Dune's legs could be strong, since Part Two had 3.4x legs, and Jumanji could underperform the lower $45M tracking.\n\n(c) An unexpected outcome could happen in several ways:\n\n- Dune opens near $110M, holds well, and gets a strong holiday bump, so it beats a Jumanji that opens at $45M.\n- Angry Birds 3 or Werwulf overperforms. This is unlikely, since the Angry Birds Christmas Day would be only day 3 on roughly $20M five-day tracking.\n- A surprise breakout or a family film's Christmas surge, which is also unlikely.\n\nOption_A: Dune: Part Three: 0.37\nOption_B: Jumanji: Open World: 0.59\nOption_C: The Angry Birds Movie 3: 0.02\nOption_D: Any other film: 0.02\n\nDune: Part Three: 0.37\nJumanji: Open World: 0.59\nThe Angry Birds Movie 3: 0.02\nAny other film: 0.02",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Dune: Part Three",
+      "probability": 0.44
+     },
+     {
+      "option_name": "Jumanji: Open World",
+      "probability": 0.51
+     },
+     {
+      "option_name": "The Angry Birds Movie 3",
+      "probability": 0.015
+     },
+     {
+      "option_name": "Any other film",
+      "probability": 0.035
+     }
+    ]
+   },
+   "question_id": 47361,
+   "reasoning": "**(a) Time left:** About 11 days. Christmas Day is December 25, and studio estimates will appear on Box Office Mojo on December 26, 2026.\n\n**(b) Status quo outcome:** Current tracking makes this close to a coin flip between a second-Friday Dune: Part Three and an opening-day Jumanji: Open World, with a slight lean to Jumanji.\n\n- **Dune: Part Three.** Tracking puts the opening at about $100M (range $85\u2013110M). Second-Friday holdover share varies widely:\n  - Dune: Part Two's ordinary second Friday was about 15% of its opening weekend.\n  - The Last Jedi's Christmas Day (day 8) was about 12.5%.\n  - Avatar: Fire and Ash's Christmas Day (day 7) was about 27%.\n\n  Christmas inflates holdovers a lot, but Dune is a front-loaded fan property and shares the corridor with Doomsday's second week. It does keep its three-week IMAX exclusivity. My estimate for December 25 is roughly $16\u201323M.\n- **Jumanji: Open World.** Tracking runs from $45\u201347M (NRG/Deadline) to $60\u201370M (Boxoffice Pro). A Friday Christmas opener with Thursday previews folded in can take about 35\u201340% of its three-day weekend; Sherlock Holmes took about 39% in 2009. Family audiences start later on Christmas morning, which may trim that share a little. My estimate is roughly $16\u201326M.\n- **The others.** These ranges overlap heavily. Jumanji has the higher ceiling if the newer Boxoffice Pro tracking holds. Dune has the steadier floor. Angry Birds 3 (day 3, about $20M over five days) should land well below $8M. Werwulf and Mr. Irrelevant are tracking at $12\u201317M and $8\u201312M weekends, so they would likely gross under $7M on the day.\n\n**(c) Unexpected scenario:** Jumanji's tracking collapses toward $40M, as family audiences go to Doomsday and Angry Birds. Meanwhile, Werwulf breaks out as an adult counterprogramming event on Christmas Day, similar to Nosferatu's $11.6M opening day in 2024. Dune, meanwhile, could be unusually front-loaded and lose screens to Doomsday. In that case Werwulf could edge out both films and resolve to \"Any other film.\" This is unlikely but not impossible. Separately, Dune could over-perform with $130M or more and a strong holiday multiplier, winning comfortably.\n\n**Rationale:** Jumanji gets a slight edge because opening days with previews on a holiday are large, and the most recent tracking (Boxoffice Pro, December 11) has risen. Dune stays near even because holiday holdovers can be very strong, as Avatar's 27% showed. I leave a small residual for Angry Birds 3 and the other openers.\n\nDune: Part Three: 0.44\nJumanji: Open World: 0.51\nThe Angry Birds Movie 3: 0.015\nAny other film: 0.035",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Dune: Part Three",
+      "probability": 0.41
+     },
+     {
+      "option_name": "Jumanji: Open World",
+      "probability": 0.54
+     },
+     {
+      "option_name": "The Angry Birds Movie 3",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Any other film",
+      "probability": 0.03
+     }
+    ]
+   },
+   "question_id": 47361,
+   "reasoning": "**(a) Time left:** About 11 days. Christmas Day is December 25, and Box Office Mojo will post studio estimates on December 26, 2026.\n\n**(b) Status quo outcome:** No daily figures exist yet, so the status quo has to be read from tracking. Converting the weekend tracking into single-day grosses gives two close estimates:\n\n- **Dune: Part Three.** A $100M opening with ordinary second-week behaviour points to about $16\u201321M on Christmas Day.\n  - Dune: Part Two's second Friday was about 15% of its opening weekend.\n  - The Christmas holiday adds a boost on top of that.\n  - Holdover days benchmark higher: Avatar: Fire and Ash on day 7 and The Last Jedi on day 8 took about 12\u201327% of their openings.\n  - Dune is likely to be front-loaded, which pulls it toward the low end.\n  - It also competes with Doomsday's second weekend for premium-format (IMAX) screens.\n- **Jumanji: Open World.** Christmas Friday openers typically take about 38\u201342% of their three-day weekend, including previews.\n  - Sherlock Holmes in 2009 did $24.6M of a $62.3M weekend.\n  - At Boxoffice Pro's $60\u201370M tracking, Jumanji's Christmas Day would be about $23\u201328M.\n  - At Deadline's $45\u201347M studio tracking, it would be about $18\u201319M.\n  - Family titles get a particularly strong Christmas Day lift.\n\nJumanji therefore holds a narrow edge on central estimates. The outcome is still close to a coin flip.\n\n**(c) Unexpected scenario:** Dune opens above $120M with strong word of mouth and good legs, holding IMAX screens despite Doomsday. Meanwhile Jumanji comes in at the low NRG figure of about $45M. In that case Dune's second Friday, around $24M, beats Jumanji's roughly $17M. A much less likely path is Werwulf breaking out as a genre surprise, or Angry Birds 3 playing unusually well over the holiday. Either would land the result in \"Any other film\" or Angry Birds, but both are tail risks.\n\n**Rationale:**\n- I weight Jumanji slightly ahead because Christmas-Day openers concentrate a large share of their weekend on that day.\n- Dune keeps substantial probability because both tracking sources are very uncertain.\n- The minor options get a small amount for tail risk.\n\nOption_A: 0.41\nOption_B: 0.54\nOption_C: 0.02\nOption_D: 0.03",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Dune: Part Three",
+      "probability": 0.48
+     },
+     {
+      "option_name": "Jumanji: Open World",
+      "probability": 0.46
+     },
+     {
+      "option_name": "The Angry Birds Movie 3",
+      "probability": 0.015
+     },
+     {
+      "option_name": "Any other film",
+      "probability": 0.045
+     }
+    ]
+   },
+   "question_id": 47361,
+   "reasoning": "**(a) Time left:** About 11 days. The Christmas Day figures will appear on Box Office Mojo on December 26, 2026.\n\n**(b) Status quo outcome:** If current tracking holds, this is roughly a coin flip between Dune: Part Three on its second Friday and Jumanji: Open World on its opening day.\n\n- **Dune.** It is tracking at a $100M opening (range $85\u2013110M). Dune: Part Two's second Friday was about 15% of its opening weekend. A Christmas holiday bump of roughly 1.4\u20131.7x would put Dune near $18\u201324M on Dec 25.\n- **The closest precedent favours a strong holdover.** In 2009, Avatar on its second Friday, which was Christmas Day, made $23.1M, about 30% of its $77M opening. That nearly matched the opener Sherlock Holmes at $24.6M. Avatar was far leggier than a Dune sequel will be, so 20\u201324% is a more realistic ratio for Dune.\n- **Jumanji.** Its tracking is unsettled. Boxoffice Pro (Dec 11, more recent) has $60\u201370M; studio and NRG tracking (Dec 3) has $45\u201347M. A Christmas-Friday family opener typically takes about 35\u201340% of its weekend on day one. Christmas Eve previews tend to be soft and add little. That gives a range of about $16M at the low tracking to about $26M at the high tracking.\n\nThe two ranges overlap almost entirely. I give Dune a very slight edge because its tracking is firmer and it has premium formats. Jumanji gets close to equal weight because of the newer, higher Boxoffice Pro number and its broad family appeal on the holiday.\n\n**(c) Unexpected scenario:** Dune could be heavily front-loaded, with a 60% second-weekend drop as Doomsday squeezes its screens. At the same time, Werwulf could break out with Eggers fans and adults on Christmas, as Nosferatu did with $11.6M in 2024, and Jumanji could open soft. In that case the \"Any other film\" bucket wins with something like a $15M day. Angry Birds 3, tracking weakly and on its third day, is a very long shot.\n\nOption_A: 0.48\nOption_B: 0.46\nOption_C: 0.015\nOption_D: 0.045",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Dune: Part Three",
+      "probability": 0.52
+     },
+     {
+      "option_name": "Jumanji: Open World",
+      "probability": 0.42
+     },
+     {
+      "option_name": "The Angry Birds Movie 3",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Any other film",
+      "probability": 0.04
+     }
+    ]
+   },
+   "question_id": 47361,
+   "reasoning": "(a) **Time left:** The outcome will be known about 11 days from now. Christmas Day is December 25, and Box Office Mojo posts estimates on December 26, 2026.\n\n(b) **Status quo outcome:** Dune: Part Three narrowly leads Jumanji: Open World. Both should land around $18\u201325M on the day.\n\n- **Dune's case:** A December 18 opener at about $100M usually holds well into the Christmas corridor. In 2009, Avatar's second weekend, which began on Christmas Friday, was roughly flat with its opening. In 2025, Avatar: Fire and Ash took about 27% of its opening weekend on Christmas Day (day 7). A conservative path for Dune is a second weekend of $60\u201380M, with Christmas Friday at about 30% of that, giving $19\u201325M.\n- **Dune's risks:** Dune is a fan-driven film and likely front-loaded. Part Two dropped 44% in its second weekend outside a holiday. Dune also has to share premium-format screens with Doomsday.\n- **Jumanji's case:** For a Christmas-Friday opener with previews folded in, opening day is typically about 35\u201340% of the weekend (Sherlock Holmes in 2009 took 39%). On $45\u201370M tracking, that gives about $17\u201327M.\n- **The tracking split:** NRG and the studio have Jumanji at $45\u201347M, which favors Dune. Boxoffice Pro has it at $60\u201370M, which favors Jumanji.\n\n(c) **Unexpected-outcome scenarios:**\n- Jumanji overperforms its family-holiday tracking, as Welcome to the Jungle did, while Dune proves front-loaded and loses IMAX screens to Doomsday. Jumanji then wins comfortably.\n- Less likely, both films underwhelm. Then Angry Birds 3 (a family film on its third day) or Werwulf (an adult-skewing Christmas opener, like Nosferatu's $11.6M on opening day) sneaks into second place. This would need both leaders to fall below roughly $12M, which looks improbable.\n\nOption_A: 0.52\nOption_B: 0.42\nOption_C: 0.02\nOption_D: 0.04",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "predicted_options": [
+     {
+      "option_name": "Jumanji: Open World",
+      "probability": 0.5
+     },
+     {
+      "option_name": "Dune: Part Three",
+      "probability": 0.45
+     },
+     {
+      "option_name": "The Angry Birds Movie 3",
+      "probability": 0.02
+     },
+     {
+      "option_name": "Any other film",
+      "probability": 0.03
+     }
+    ]
+   },
+   "question_id": 47361,
+   "reasoning": "**Forecast: Jumanji: Open World 50%, Dune: Part Three 45%, Angry Birds 3 2%, any other film 3%.**\n\n**(a) Time left:** About 11 days. Christmas Day is 10 days away, and the Box Office Mojo estimates will be posted on December 26, 2026.\n\n**(b) Status quo outcome:** No daily projections exist, so the status quo is just today's tracking projected onto a single day. That gives a near coin-flip between Dune: Part Three (its second Friday) and Jumanji: Open World (opening day plus previews). Jumanji gets a slight edge.\n\n**Dune: Part Three's likely Christmas Day gross:**\n- Its opening tracks at roughly $90\u2013110M.\n- A normal second Friday runs about 15% of the opening weekend; Dune: Part Two's was $12.3M on $82.5M. That would put Dune at about $15M.\n- Christmas Day inflates holdovers a lot:\n  - Force Awakens' day-8 Christmas Friday was about 20% of its opening weekend.\n  - Avatar's 2009 day-8 Christmas Friday was about 30% of its opening weekend.\n  - Last Jedi's day-8 Christmas Monday was 12.5%.\n- Avatar: Fire and Ash's day 7 was about 27% of its opening weekend, though that is not like-for-like.\n- Dune skews toward adult fans and should be more front-loaded than these examples. It keeps IMAX screens, but it shares adult audiences with Doomsday's second week.\n- A ratio of about 16\u201322% implies roughly $16\u201323M.\n\n**Jumanji: Open World's likely Christmas Day gross:**\n- Tracking conflicts: $45\u201347M from NRG/Deadline versus $60\u201370M from Boxoffice Pro.\n- Christmas-Friday openers take a large share of their weekend on day one. Sherlock Holmes did about 39% ($24.6M of $62.3M), and previews are rolled into the figure.\n- Jumanji is a family film, which plays well on Christmas Day. Welcome to the Jungle did $19.1M on Christmas Day 2017 as a day-6 holdover.\n- A 33\u201340% share of $45\u201370M gives roughly $16\u201326M, with a central estimate near $20M.\n\nThe two ranges overlap almost completely. Jumanji has a slight edge on its higher variance upside and its family appeal on the holiday. Dune has firmer tracking.\n\n**Other contenders:**\n- Angry Birds 3 tracks at about $20M for five days, so its Christmas Day is likely around $5\u20137M.\n- Werwulf tracks at $12\u201317M for its opening weekend, which implies a Christmas Day of maybe $5\u20137M.\n- Mr. Irrelevant, The Debut and the holdovers are lower still.\n\n**(c) Unexpected scenario:**\n- Jumanji's tracking collapses toward $30M while Dune proves highly front-loaded after poor word of mouth, and Werwulf breaks out with Eggers' fan base on opening day. Werwulf could then top a muddled second place.\n- Alternatively, Angry Birds overperforms with families on the holiday while both leaders underwhelm.\n\nOption_A: 0.45\nOption_B: 0.50\nOption_C: 0.02\nOption_D: 0.03",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: highest domestic daily gross on Friday, December 25, 2026 (excluding Avengers: Doomsday)**\n\n**Current state (as of Dec 15, 2026)**\n\n- **Dune: Part Three (Warner Bros.)** opens in the US on Friday, December 18. Projected opening weekend tracking is $90\u2013110M, and the forecast has been stable to slightly lower since November. Another tracker lists $91M, $109M and $101M for the opening. Dec 25 would be its eighth day of release and the Friday of its second week. It leans on an exclusive three-week IMAX run. For comparison, the film is tracking above the $82M opening of Dune: Part Two, which did 3.4x legs domestically (per Box Office Watch's table, Part Two finished at about $282.7M).\n- **Jumanji: Open World (Sony)** opens Friday, December 25. It is eyeing a domestic start on tracking around $45M-$47M (NRG, reported by Deadline and others). That is a three-day projection, not a single-day figure. The film was moved from Dec. 11 to Christmas Day to avoid going head-to-head with Marvel and Dune. Benchmarks: Welcome to the Jungle opened with $37.1 million over three days, and The Next Level opened to $59.2 million domestically over three days.\n- **The Angry Birds Movie 3 (Paramount)** opens December 23, not Christmas Day. Deadline reports tracking for a $20M 5-day after opening on December 23. Its Dec 25 figure would be a holiday-week holdover day, so it is a minor contender.\n- **Other Dec 25 openers:** Jumanji: Open World, Werwulf and Mr. Irrelevant are scheduled for December 25 in U.S. theaters. I found no tracking for Werwulf (Robert Eggers) or Mr. Irrelevant. Artificial is advertised for select theaters that day, with its wider release January 8.\n- **Excluded:** Avengers: Doomsday. Deadline's sources believe that the Russo Brothers-directed movie definitely is debuting to north of $300M.\n\n**Scheduled before the question closes**\n- Dec 17\u201318: Doomsday and Dune: Part Three open. Sources differ on whether Doomsday's Thursday previews start Dec 17 or the release is Dec 18.\n- Dec 23: Angry Birds Movie 3 opens.\n- Dec 25: Jumanji, Werwulf, Mr. Irrelevant open in the US; Artificial opens in select theaters.\n- Dec 26: date by which Box Office Mojo figures for Dec 25 must be displayed for resolution.\n- Per the question, Thursday, Dec 24 previews that Box Office Mojo folds into the Dec 25 figure count. This matters most for new openers like Jumanji.\n\n**Base rates**\n- I did not find a historical analysis of which film typically leads Christmas Day domestically, so I cannot give a reliable base rate from these searches.\n- Relevant analog: Dune: Part Two's second-weekend and holiday behaviour was not found in my searches, so I have no comparable daily figure for a holiday Friday in its second week.\n\n**How it resolves if nothing changes**\n- The question turns on single-day grosses, not opening-weekend tracking. Jumanji's tracking is a three-day figure, and Dune's Dec 25 would be a holdover day. My searches did not surface any projection for either film's Dec 25 daily gross, so the head-to-head comparison is unresolved on current evidence.\n- If Dune's Dec 25 gross (its second-week Friday) exceeds Jumanji's Dec 25 gross (including any Dec 24 previews), the answer is Dune: Part Three. If not, Jumanji leads. Angry Birds 3 and Werwulf/Mr. Irrelevant appear less likely to top the chart on current information, but I found no tracking for Werwulf or Mr. Irrelevant, so that bucket is uncertain.\n- Dune's opening tracking has been stable, though the Dune three-week IMAX run and Doomsday's screen allocation could shift its holiday grosses. I could not confirm how theatres are splitting screens for Dec 25.\n\n**What I could not find**\n- Daily (not weekend) projections for Dec 25 for any film.\n- Werwulf and Mr. Irrelevant tracking.\n- Historical Christmas Day leader data.\n- Any Box Office Mojo page content for Dec 25, 2026 (it has not been published yet).\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (thin).** I found no full count of Christmas Day leaders. The Medical Economics list has Sherlock Holmes (2009, $24.6M) first and Avatar second at $23.1M. Avatar had opened in mid-December, so on Christmas Day it was a holdover, much like Dune on Dec 25. A library list, which is less reliable, also names Desolation of Smaug (2013), The Last Jedi (2017) and No Way Home (2021) as Christmas Day leaders. I could not verify those three figures. Over the years I could check, holdovers and openers both led, so this is not a stable pattern.\n\n**Primary source.** I did not see the Box Office Mojo page for Dec 25, 2026, and I have no live figures. The first rundown's Dune and Jumanji numbers are pre-release tracking, not daily figures.\n\n**Tracking conflicts.** Dune Part Three is cited at $85M\u2013$100M+ by Deadline, $90\u2013115M by Box Office Watch, and about $100M in another summary. Jumanji is $45\u201347M over three days (NRG). Those are weekend projections, so they do not answer the single-day question.\n\n**Evidence against Dune leading Dec 25:**\n- Dune: Part Two's second-week Friday (Mar 8, 2024) was $12.3M, about 15% of its $82.5M opening weekend. Its opening weekend was $82.50M and it finished with $282.70M domestically. A comparable ratio is a reference point, not a forecast.\n- Part Two's second-weekend drop was -44%, so holdover days fall quickly.\n- Dune's Dec 25 gross depends on IMAX and screen access during Doomsday's opening. One source says the premium-format map is spoken for that weekend.\n\n**Evidence against Jumanji leading:**\n- Its figure is a three-day projection. Friday's share of a holiday-opening weekend is unknown to me.\n- Its tracking is below Dune's on the same measure.\n\n**Other contenders.** Jumanji: Open World and Werwulf open on Christmas Day (Box Office Watch). I found no tracking for Werwulf. Angry Birds 3 opens Dec 23, so its Dec 25 would be a third-day figure.\n\n**Already decided?** No. Doomsday is excluded, but nothing else has been settled. The gap between Dune and Jumanji depends on daily figures no one has published.\n\n**Could not find:**\n- Daily (not weekend) projections for Dec 25.\n- Werwulf or Mr. Irrelevant tracking.\n- A full Christmas Day leader history.\n- Any Dec 25, 2026 chart content.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-15T08:57:25.647045+00:00",
+ "scheduled_resolution_time": "2026-12-26T15:00:00+00:00",
+ "status": "forecast",
+ "title": "Which film will post the highest domestic box office gross on Christmas Day 2026 (Friday, December 25), excluding Avengers: Doomsday?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "MultipleChoiceQuestion",
+ "url": "https://www.metaculus.com/questions/47110"
+}
