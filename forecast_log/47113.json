@@ -1,0 +1,1147 @@
+{
+ "accessed_at": "2026-12-15T10:43:58.961943+00:00",
+ "close_time": "2026-12-15T13:33:56+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.279401,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001093,
+   "in": 3431,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011888,
+   "in": 2854,
+   "out": 618,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.026964,
+   "in": 7492,
+   "out": 1198,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.005141,
+   "in": 35506,
+   "out": 3183,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025306,
+   "in": 38773,
+   "out": 2858,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038245,
+   "in": 55167,
+   "out": 5456,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.17004,
+   "in": 18730,
+   "out": 4756,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000724,
+   "in": 2082,
+   "out": 1031,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T13:33:56+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T10:45:20.664048+00:00",
+ "num_forecasters": 127,
+ "open_time": "2026-12-15T10:33:56+00:00",
+ "post_id": 47113,
+ "prediction": {
+  "cdf_size": 47,
+  "declared_percentiles": [
+   {
+    "percentile": 0.0,
+    "value": -0.5
+   },
+   {
+    "percentile": 0.013585713514285712,
+    "value": 0.5
+   },
+   {
+    "percentile": 0.027171426985714286,
+    "value": 1.5
+   },
+   {
+    "percentile": 0.04075714054285714,
+    "value": 2.5
+   },
+   {
+    "percentile": 0.05434285404285714,
+    "value": 3.5
+   },
+   {
+    "percentile": 0.06792856755714285,
+    "value": 4.5
+   },
+   {
+    "percentile": 0.08123904911428571,
+    "value": 5.5
+   },
+   {
+    "percentile": 0.0941966693,
+    "value": 6.5
+   },
+   {
+    "percentile": 0.10761489127142856,
+    "value": 7.5
+   },
+   {
+    "percentile": 0.1215713445,
+    "value": 8.5
+   },
+   {
+    "percentile": 0.1368662939857143,
+    "value": 9.5
+   },
+   {
+    "percentile": 0.15349973969999997,
+    "value": 10.5
+   },
+   {
+    "percentile": 0.17013318547142856,
+    "value": 11.5
+   },
+   {
+    "percentile": 0.1885831618,
+    "value": 12.499999999999998
+   },
+   {
+    "percentile": 0.21466929461428572,
+    "value": 13.5
+   },
+   {
+    "percentile": 0.2515312664142857,
+    "value": 14.5
+   },
+   {
+    "percentile": 0.2933494513714286,
+    "value": 15.5
+   },
+   {
+    "percentile": 0.3351676363285714,
+    "value": 16.5
+   },
+   {
+    "percentile": 0.3800470117285714,
+    "value": 17.5
+   },
+   {
+    "percentile": 0.42940043480000006,
+    "value": 18.5
+   },
+   {
+    "percentile": 0.4845510573857143,
+    "value": 19.5
+   },
+   {
+    "percentile": 0.5392307275999999,
+    "value": 20.5
+   },
+   {
+    "percentile": 0.5908492073285715,
+    "value": 21.5
+   },
+   {
+    "percentile": 0.6407857142857143,
+    "value": 22.5
+   },
+   {
+    "percentile": 0.6890402484428569,
+    "value": 23.5
+   },
+   {
+    "percentile": 0.7355287111714287,
+    "value": 24.5
+   },
+   {
+    "percentile": 0.7791914596142856,
+    "value": 25.499999999999996
+   },
+   {
+    "percentile": 0.8149825754000001,
+    "value": 26.500000000000004
+   },
+   {
+    "percentile": 0.8421956299714284,
+    "value": 27.5
+   },
+   {
+    "percentile": 0.8660783784285712,
+    "value": 28.5
+   },
+   {
+    "percentile": 0.8868448900142857,
+    "value": 29.5
+   },
+   {
+    "percentile": 0.8978496088571427,
+    "value": 30.5
+   },
+   {
+    "percentile": 0.9027172786285714,
+    "value": 31.5
+   },
+   {
+    "percentile": 0.9060624730142857,
+    "value": 32.5
+   },
+   {
+    "percentile": 0.9094076674,
+    "value": 33.5
+   },
+   {
+    "percentile": 0.9127528617999999,
+    "value": 34.5
+   },
+   {
+    "percentile": 0.9160980562,
+    "value": 35.5
+   },
+   {
+    "percentile": 0.9194432505428571,
+    "value": 36.5
+   },
+   {
+    "percentile": 0.9227884449285716,
+    "value": 37.5
+   },
+   {
+    "percentile": 0.9261336393285714,
+    "value": 38.5
+   },
+   {
+    "percentile": 0.9294788337142857,
+    "value": 39.5
+   },
+   {
+    "percentile": 0.9328240280857142,
+    "value": 40.5
+   },
+   {
+    "percentile": 0.9361692224857142,
+    "value": 41.5
+   },
+   {
+    "percentile": 0.9395144168285715,
+    "value": 42.5
+   },
+   {
+    "percentile": 0.9428596112142856,
+    "value": 43.5
+   },
+   {
+    "percentile": 0.9462048056142857,
+    "value": 44.5
+   },
+   {
+    "percentile": 0.9495500000000001,
+    "value": 45.5
+   }
+  ],
+  "is_date": false,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "standardize_cdf": true,
+  "strict_validation": true,
+  "upper_bound": 45.5,
+  "zero_point": null
+ },
+ "prediction_cdf": [
+  0.0,
+  0.013654,
+  0.027307,
+  0.040961,
+  0.054615,
+  0.068268,
+  0.08165,
+  0.094682,
+  0.10817,
+  0.122191,
+  0.137535,
+  0.154203,
+  0.17087,
+  0.189335,
+  0.215351,
+  0.252025,
+  0.293601,
+  0.335176,
+  0.37978,
+  0.428807,
+  0.483569,
+  0.537864,
+  0.589132,
+  0.638737,
+  0.686678,
+  0.732873,
+  0.776273,
+  0.811887,
+  0.839018,
+  0.862856,
+  0.883611,
+  0.894712,
+  0.899744,
+  0.90327,
+  0.906795,
+  0.910321,
+  0.913847,
+  0.917373,
+  0.920899,
+  0.924424,
+  0.92795,
+  0.931476,
+  0.935002,
+  0.938528,
+  0.942053,
+  0.945579,
+  0.949105
+ ],
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47364,
+ "rationales": [
+  {
+   "cdf": [
+    0.0,
+    0.018199,
+    0.036398,
+    0.054598,
+    0.072797,
+    0.090996,
+    0.107269,
+    0.121615,
+    0.135961,
+    0.150307,
+    0.164652,
+    0.178998,
+    0.193344,
+    0.220406,
+    0.260183,
+    0.299961,
+    0.339738,
+    0.379516,
+    0.43248,
+    0.49863,
+    0.564781,
+    0.617745,
+    0.657523,
+    0.6973,
+    0.737077,
+    0.776855,
+    0.809215,
+    0.834157,
+    0.859099,
+    0.884042,
+    0.89812,
+    0.901335,
+    0.904549,
+    0.907763,
+    0.910978,
+    0.914192,
+    0.917406,
+    0.920621,
+    0.923835,
+    0.927049,
+    0.930264,
+    0.933478,
+    0.936693,
+    0.939907,
+    0.943121,
+    0.946336,
+    0.94955
+   ],
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 47,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 5.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 12.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 17.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 20.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 25.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 29.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 45.5,
+    "zero_point": null
+   },
+   "question_id": 47364,
+   "reasoning": "(a) The game is on December 25, 2026, ten days after today (Dec 15), so the outcome is known about 10 days from now.\n\n(b) If nothing changed, he plays and scores about 18 points, in line with his season average of 17.7 to 18.1.\n\n(c) If recent form continued, he scores about 20, since his last several games average 20 to 22 with an occasional dud such as 12.\n\n(d) No betting line was found. A prop would probably sit near 18.5 to 19.5 points. The holiday, the return to Los Angeles and the matchup against Bronny might add a little motivation.\n\n(e) Low scenario: his back or sciatica flares up and he sits, which resolves to 0. I put that at about 8 to 10%, and it is lower here because the game is not a back-to-back. He could also play limited minutes in a blowout and score under 10.\n\n(f) High scenario: an emotional, hot-shooting night in Los Angeles, with a lot of fast-break and three-point scoring, gets him to 30 to 38 points.\n\n(g) Not applicable, since this is not a traded price.\n\nReasoning on the distribution: there is roughly a 9% chance he scores 0. If he plays, his points have a mean near 19 and a standard deviation near 7. That puts the 10th percentile at the boundary of the zero mass and low scores, around 6 to 8. The 20th percentile is about 12, the 40th about 17, the 60th about 20, the 80th about 25, and the 90th about 28.\n\nPercentile 10: 5\nPercentile 20: 12\nPercentile 40: 17\nPercentile 60: 20\nPercentile 80: 25\nPercentile 90: 29",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.013404,
+    0.026808,
+    0.040212,
+    0.053616,
+    0.06702,
+    0.080424,
+    0.093828,
+    0.108881,
+    0.125582,
+    0.142282,
+    0.158983,
+    0.175684,
+    0.192384,
+    0.225568,
+    0.275236,
+    0.324903,
+    0.374571,
+    0.43248,
+    0.49863,
+    0.564781,
+    0.62269,
+    0.672358,
+    0.722025,
+    0.771692,
+    0.808997,
+    0.83394,
+    0.858882,
+    0.883824,
+    0.897817,
+    0.90086,
+    0.903903,
+    0.906947,
+    0.90999,
+    0.913033,
+    0.916076,
+    0.919119,
+    0.922162,
+    0.925205,
+    0.928248,
+    0.931291,
+    0.934334,
+    0.937378,
+    0.940421,
+    0.943464,
+    0.946507,
+    0.94955
+   ],
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 47,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 7.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 13.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 17.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 20.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 24.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 28.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 45.5,
+    "zero_point": null
+   },
+   "question_id": 47364,
+   "reasoning": "(a) The game is on Dec 25, 2026, 10 days from today (Dec 15), so the outcome is known shortly after the game ends that evening.\n\n(b) If nothing changed, he would play and score about 18, in line with his season average of 17.7 to 18.1 points per game.\n\n(c) If the current trend continued, he would score about 20, since his recent average is around 20 and he usually plays 32 minutes or so. The Dec 10 game against Detroit (12 points) shows he can still have a low night.\n\n(d) I found no betting line or prop for this game. A typical prop for him would be about 18.5 to 19.5 points. He is the all-time Christmas scorer, and the emotional matchup against the Lakers and his son Bronny could add motivation.\n\n(e) Low scenario: his back or sciatica flares up and he sits out, which gives 0. Rest management made him miss about 4 of 24 team games, and since Christmas is not a back-to-back, the chance he sits is probably 7-10%. Another low scenario is that he plays but has a poor shooting night or the game is a blowout, leaving him with 8 to 12 points.\n\n(f) High scenario: a big night in an emotional return, with hot three-point shooting and extra usage, gives 30 to 38 points. His season high is 28.\n\n(g) This is not a traded price, so the item does not apply.\n\nThe distribution has a point mass of about 8% at 0, so the 10th percentile sits near the bottom of the played-game range. The played-game distribution has a median of about 19 and a standard deviation of about 6.5.\n\nPercentiles: P10 is about 7, since 8% is at 0 and the rest of the 10% comes from low played games. P20 is about 13, P40 about 17, P60 about 20, P80 about 24, and P90 about 28.\n\nPercentile 10: 7\nPercentile 20: 13\nPercentile 40: 17\nPercentile 60: 20\nPercentile 80: 24\nPercentile 90: 28",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.011853,
+    0.023705,
+    0.035558,
+    0.047411,
+    0.059263,
+    0.071116,
+    0.082969,
+    0.094821,
+    0.110747,
+    0.130744,
+    0.150741,
+    0.170739,
+    0.190736,
+    0.225568,
+    0.275236,
+    0.324903,
+    0.374571,
+    0.43248,
+    0.49863,
+    0.564781,
+    0.62269,
+    0.672358,
+    0.722025,
+    0.771692,
+    0.808997,
+    0.83394,
+    0.858882,
+    0.883824,
+    0.897817,
+    0.90086,
+    0.903903,
+    0.906947,
+    0.90999,
+    0.913033,
+    0.916076,
+    0.919119,
+    0.922162,
+    0.925205,
+    0.928248,
+    0.931291,
+    0.934334,
+    0.937378,
+    0.940421,
+    0.943464,
+    0.946507,
+    0.94955
+   ],
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": {
+    "cdf_size": 47,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 8.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 13.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 17.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 20.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 24.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 28.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 45.5,
+    "zero_point": null
+   },
+   "question_id": 47364,
+   "reasoning": "(a) Ten days remain until the game on December 25, 2026, and the result is known once it ends that evening.\n\n(b) If nothing changed, he plays and scores about 18 points, in line with his season average of 18.1 ppg.\n\n(c) If the current trend continued, he scores about 18\u201321 points. His recent games average about 20, but they range from 12 to 28.\n\n(d) I found no betting line or prop. A sportsbook would likely set his points line near 18.5. The emotional return to Los Angeles and the matchup against Bronny might add a little, but his Christmas scoring has been close to his career norm.\n\n(e) Low scenario: he sits out with back or sciatica trouble, which resolves as 0. He has missed 4 of 24 team games, but none since Dec 2, and the Christmas game is not on a back-to-back, so I put the chance of missing it at about 8\u201310%. A blowout or foul trouble could also hold him to under 10 points.\n\n(f) High scenario: he has a big night in his return, shooting well and taking more shots in a close game or overtime, and scores 30\u201338 points.\n\n(g) Not a traded price, so this does not apply.\n\nPercentile reasoning: about 8% of the probability sits at 0, so the 10th percentile lands just above that, in the low-to-mid single digits or low teens. Given he plays, the distribution is centered near 18 with a standard deviation of about 7.\n\n- Percentile 10: about 8 (the 8% mass at 0 pushes the low end down).\n- Percentile 20: about 13.\n- Percentile 40: about 17.\n- Percentile 60: about 20.\n- Percentile 80: about 24.\n- Percentile 90: about 27.\n\n\"\nPercentile 10: 8\nPercentile 20: 13\nPercentile 40: 17\nPercentile 60: 20\nPercentile 80: 24\nPercentile 90: 28\n\"",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.013404,
+    0.026808,
+    0.040212,
+    0.053616,
+    0.06702,
+    0.080424,
+    0.093828,
+    0.108881,
+    0.125582,
+    0.142282,
+    0.158983,
+    0.175684,
+    0.192384,
+    0.220623,
+    0.260401,
+    0.300178,
+    0.339956,
+    0.379733,
+    0.424455,
+    0.474123,
+    0.52379,
+    0.573458,
+    0.623125,
+    0.672792,
+    0.72246,
+    0.772127,
+    0.809432,
+    0.834374,
+    0.859317,
+    0.884259,
+    0.898434,
+    0.901842,
+    0.90525,
+    0.908657,
+    0.912065,
+    0.915473,
+    0.918881,
+    0.922288,
+    0.925696,
+    0.929104,
+    0.932511,
+    0.935919,
+    0.939327,
+    0.942735,
+    0.946142,
+    0.94955
+   ],
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 47,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 7.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 13.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 18.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 22.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 26.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 30.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 45.5,
+    "zero_point": null
+   },
+   "question_id": 47364,
+   "reasoning": "(a) **Time left:** The game is on December 25, 2026, 10 days from today (Dec 15). The result will be known that evening.\n\n(b) **If nothing changed:** He is healthy, has not missed a game since Dec 2, and this is not a back-to-back. He should play. His season average is about 18 points, and his recent stretch averages about 20\u201321.\n\n(c) **If the current trend continued:** Since mid-November he has scored about 20\u201322 per game, though the Dec 10 game was a dip to 12. Adding a modest bump for the emotional, nationally televised return to Los Angeles, I put his median at about 21 if he plays.\n\n(d) **Experts and markets:** No prop line is available yet. A typical line would likely sit around 19.5\u201321.5 points.\n\n(e) **Low scenario:** His back or sciatica flares up after the Dec 23 Houston game. He sits out, which resolves to 0. Alternatively, he leaves early or defers to Maxey and Embiid in a blowout and scores in single digits.\n\n(f) **High scenario:** He is motivated for the Lakers return and the first matchup against Bronny. He leans on his Christmas pedigree in a close game and plays heavy minutes, scoring 32\u201338.\n\n(g) **Traded price:** Not applicable; this is not a traded price or level.\n\n**Combining the pieces:** I assign roughly a 9% chance he does not play, which resolves to 0. If he plays, I model his points as roughly normal with a mean of about 21 and a standard deviation of about 6.5. The percentiles below come from blending those two cases.\n\nPercentile 10: 7\nPercentile 20: 13\nPercentile 40: 18\nPercentile 60: 22\nPercentile 80: 26\nPercentile 90: 30",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.010628,
+    0.021256,
+    0.031884,
+    0.042512,
+    0.05314,
+    0.063768,
+    0.074395,
+    0.085023,
+    0.095651,
+    0.110964,
+    0.130961,
+    0.150959,
+    0.170956,
+    0.190953,
+    0.223039,
+    0.267212,
+    0.311385,
+    0.355557,
+    0.39973,
+    0.456462,
+    0.513194,
+    0.569925,
+    0.623125,
+    0.672792,
+    0.72246,
+    0.772127,
+    0.811198,
+    0.839673,
+    0.868147,
+    0.896622,
+    0.89993,
+    0.903238,
+    0.906546,
+    0.909854,
+    0.913162,
+    0.91647,
+    0.919778,
+    0.923086,
+    0.926394,
+    0.929702,
+    0.93301,
+    0.936318,
+    0.939626,
+    0.942934,
+    0.946242,
+    0.94955
+   ],
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 47,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 9.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 14.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 18.5
+     },
+     {
+      "percentile": 0.6,
+      "value": 22.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 26.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 29.5
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 45.5,
+    "zero_point": null
+   },
+   "question_id": 47364,
+   "reasoning": "**(a) Time until the outcome is known:** About 10 days. The game is Friday, December 25, 2026, tipping at 5:00 PM ET, so the box score will be final that evening.\n\n**(b) Outcome if nothing changed:** James plays and scores near his season average, roughly 18 points.\n\n**(c) Outcome if the current trend continued:** He scored 20\u201328 points in most games from mid-November through early December. The 12-point game against Detroit on Dec 10 is the exception. That trend points to about 20\u201322 points.\n\n**(d) Expert and market expectations:** No prop line is available yet. A sportsbook would probably set his points line around 20.5\u201322.5. The game is a marquee event: his first return to Los Angeles, his first game against Bronny, and a Christmas Day game. That likely adds some motivation and usage above his normal role, though Maxey and Embiid still carry more of the scoring.\n\n**(e) Low-outcome scenario:** His back or sciatica flares up in the Dec 23 Houston game and he sits, which resolves to 0. A lesser version: he plays limited minutes in a blowout, or defers to Maxey and Embiid, and finishes around 8\u201312 points.\n\n**(f) High-outcome scenario:** An emotional return game in which he hunts shots against his old team, hits several threes, and plays heavy minutes in a close game, scoring 32\u201338 or more.\n\n**(g) Traded price or level:** Not applicable; this is not a traded price.\n\n**How I built the distribution:**\n- **Chance he doesn't play:** about 8%. He hasn't missed a game since Dec 2, the game is not a back-to-back, and it is a marquee game. But he is 41 with a recurring back problem, so a flare-up in the next 10 days is possible.\n- **Points if he plays:** I centred this around 21 with a standard deviation of about 6.5.\n- The 10th percentile falls just above the 8% chance of a zero, which puts it near 9 points.\n\nPercentile 10: 9\nPercentile 20: 14\nPercentile 40: 18.5\nPercentile 60: 22\nPercentile 80: 26\nPercentile 90: 29.5",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.010628,
+    0.021256,
+    0.031884,
+    0.042512,
+    0.05314,
+    0.063768,
+    0.074395,
+    0.085023,
+    0.095651,
+    0.110964,
+    0.130961,
+    0.150959,
+    0.170956,
+    0.190953,
+    0.220841,
+    0.260618,
+    0.300396,
+    0.340173,
+    0.37995,
+    0.432914,
+    0.499065,
+    0.565216,
+    0.623125,
+    0.672792,
+    0.72246,
+    0.772127,
+    0.809432,
+    0.834374,
+    0.859317,
+    0.884259,
+    0.898434,
+    0.901842,
+    0.90525,
+    0.908657,
+    0.912065,
+    0.915473,
+    0.918881,
+    0.922288,
+    0.925696,
+    0.929104,
+    0.932511,
+    0.935919,
+    0.939327,
+    0.942735,
+    0.946142,
+    0.94955
+   ],
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 47,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 9.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 14.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 19.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 22.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 26.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 30.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 45.5,
+    "zero_point": null
+   },
+   "question_id": 47364,
+   "reasoning": "**(a) Time left:** About 10 days. The game is Friday, December 25, 2026, at 5:00 PM ET, and the box score will be final that evening.\n\n**(b) If nothing changed:** James has been healthy since December 2. Christmas is not a back-to-back, and this is a marquee game: his return to Los Angeles and his first game against Bronny. He very likely plays. His season average is about 18 points per game, and his recent form (excluding DNPs) is about 20 to 21.\n\n**(c) If the current trend continued:** His recent stretch averages about 20 to 22 points, with the occasional low night like 12 against Detroit. The emotional, nationally televised setting may push his usage up slightly. Expect around 21 to 22.\n\n**(d) Experts and markets:** No prop line has been found. A typical line for him this season would probably sit around 19.5 to 21.5 points.\n\n**(e) Low scenario:** His back or sciatica flares up in the December 23 game against Houston, or in practice, and he is ruled out, which resolves to 0. Alternatively, he plays limited minutes in a blowout and defers to Maxey and Embiid, scoring 8 to 10.\n\n**(f) High scenario:** The emotional return and his status as the record Christmas scorer drive an aggressive night of 32 to 38 points in a close game.\n\n**(g) Traded price:** Not applicable; this is not a traded quantity.\n\n**Method:** I assumed roughly an 8% chance he does not play, which resolves to 0. If he plays, I modelled his points as centred near 21 with a spread of about 6.5. The percentiles below come from combining those two pieces.\n\nPercentile 10: 9\nPercentile 20: 14\nPercentile 40: 19\nPercentile 60: 22\nPercentile 80: 26\nPercentile 90: 30",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.013404,
+    0.026808,
+    0.040212,
+    0.053616,
+    0.06702,
+    0.080424,
+    0.093828,
+    0.107703,
+    0.122049,
+    0.136395,
+    0.150741,
+    0.165087,
+    0.179433,
+    0.193779,
+    0.220841,
+    0.260618,
+    0.300396,
+    0.340173,
+    0.37995,
+    0.424673,
+    0.47434,
+    0.524008,
+    0.573675,
+    0.623342,
+    0.67301,
+    0.722677,
+    0.772345,
+    0.809649,
+    0.834592,
+    0.859534,
+    0.884477,
+    0.898762,
+    0.902389,
+    0.906017,
+    0.909645,
+    0.913273,
+    0.9169,
+    0.920528,
+    0.924156,
+    0.927784,
+    0.931411,
+    0.935039,
+    0.938667,
+    0.942295,
+    0.945922,
+    0.94955
+   ],
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 47,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 7.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 14.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 19.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 23.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 27.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 31.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 45.5,
+    "zero_point": null
+   },
+   "question_id": 47364,
+   "reasoning": "(a) **Time left:** About 10 days. The game tips at 5:00 PM ET on December 25, 2026, and the box score will be final that evening.\n\n(b) **If nothing changed:** He plays at his season average of about 18 points per game.\n\n(c) **If the current trend continued:** His recent appearances run 20\u201322 points per game, with a season high of 28 on December 4. The low game of 12 against Detroit on December 10 is the exception.\n\n(d) **Experts and markets:** No prop line is available yet. A typical line for this kind of player and marquee game would sit around 20.5\u201322.5 points. His Christmas history averages about 26 points per game, but that was mostly in his prime.\n\n(e) **Low-outcome scenario:** His back or sciatica flares up between now and the game, or he picks up a new injury. A DNP resolves to 0. I put the chance of that at roughly 8\u201312%. Even if he plays, minutes management or a blowout could leave him in single digits or low teens, as in the 8- and 11-point games.\n\n(f) **High-outcome scenario:** The emotional return to Los Angeles, his first game against Bronny, and the national TV stage push him to be aggressive. A hot shooting night could produce 32\u201338 points.\n\n(g) **Traded price:** Not applicable; this is not a traded price or level.\n\n**How I built the distribution:** I treated it as a mixture.\n- There is about a 10% chance he doesn't play, which resolves to 0.\n- If he plays, I centred his points around 22, with a standard deviation of about 6.5.\n\nPercentile 10: 7\nPercentile 20: 14\nPercentile 40: 19\nPercentile 60: 23\nPercentile 80: 27\nPercentile 90: 31",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "cdf": [
+    0.0,
+    0.015433,
+    0.030866,
+    0.046298,
+    0.061731,
+    0.077164,
+    0.092597,
+    0.107486,
+    0.121832,
+    0.136178,
+    0.150524,
+    0.16487,
+    0.179216,
+    0.193562,
+    0.220623,
+    0.260401,
+    0.300178,
+    0.339956,
+    0.379733,
+    0.424455,
+    0.474123,
+    0.52379,
+    0.573458,
+    0.623125,
+    0.672792,
+    0.72246,
+    0.772127,
+    0.809432,
+    0.834374,
+    0.859317,
+    0.884259,
+    0.898434,
+    0.901842,
+    0.90525,
+    0.908657,
+    0.912065,
+    0.915473,
+    0.918881,
+    0.922288,
+    0.925696,
+    0.929104,
+    0.932511,
+    0.935919,
+    0.939327,
+    0.942735,
+    0.946142,
+    0.94955
+   ],
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": {
+    "cdf_size": 47,
+    "declared_percentiles": [
+     {
+      "percentile": 0.1,
+      "value": 6.0
+     },
+     {
+      "percentile": 0.2,
+      "value": 13.0
+     },
+     {
+      "percentile": 0.4,
+      "value": 18.0
+     },
+     {
+      "percentile": 0.6,
+      "value": 22.0
+     },
+     {
+      "percentile": 0.8,
+      "value": 26.0
+     },
+     {
+      "percentile": 0.9,
+      "value": 30.0
+     }
+    ],
+    "is_date": false,
+    "lower_bound": -0.5,
+    "open_lower_bound": false,
+    "open_upper_bound": true,
+    "standardize_cdf": true,
+    "strict_validation": true,
+    "upper_bound": 45.5,
+    "zero_point": null
+   },
+   "question_id": 47364,
+   "reasoning": "**(a) Time until resolution:** 10 days. The game is on Friday, Dec 25, 2026, at 5:00 PM ET, and the box score will be final that evening.\n\n**(b) If nothing changed:** He is healthy, last on the injury report Dec 2, and has had rest before the game. He plays about 33 minutes and scores near his season average of roughly 18 points, or near his recent form of about 20.\n\n**(c) If the current trend continued:** Since mid-November he has averaged about 20\u201322 points per appearance, with one dip to 12 against Detroit. The emotional return to LA and the national-TV Christmas spotlight probably push his usage up slightly. That gives a central estimate of about 21\u201322 if he plays.\n\n**(d) Experts and markets:** No prop line exists yet. A typical line would likely sit around 19.5\u201321.5 points, given Maxey and Embiid as the primary scorers.\n\n**(e) Low scenario:** His back or sciatica flares up in the games between Dec 15 and Dec 23 and he is ruled out, which resolves at 0. A less extreme version is a blowout or limited minutes, leaving him around 8\u201312 points as a facilitator.\n\n**(f) High scenario:** A storybook return. He hunts his shot against his former team, the game goes to overtime, and he scores 32\u201338.\n\n**(g) Traded price:** Not applicable; this is not a traded price or level.\n\n**How I built the distribution:**\n- I put the chance he does not play at about 9%. It is not a back-to-back and he will be highly motivated, but at 41 with a recurring back problem, he could still miss.\n- If he plays, I assume a mean of about 21 points with a standard deviation of about 6.5.\n- Mixing the two gives a 10th percentile pulled down by the chance of a zero, so I set it at 6.\n\nPercentile 10: 6\nPercentile 20: 13\nPercentile 40: 18\nPercentile 60: 22\nPercentile 80: 26\nPercentile 90: 30",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: LeBron James points, 76ers at Lakers, December 25, 2026**\n\n**Current state (as of Dec 15, 2026)**\n- James is now with Philadelphia. Wikipedia lists him as 2018\u20132026: Los Angeles Lakers; 2026\u2013present: Philadelphia 76ers, so the Dec 25 game is a return to Los Angeles for him.\n- Season averages differ by source. Basketball-Reference shows 17.7 points, 6.7 rebounds, and 6.5 assists per game over 20 games. A December 2 report had him at 17.5 points, 6.9 rebounds, 6.8 assists and 1.1 steals in 32.6 minutes across 17 appearances.\n- Recent form is higher. One source says he reached the 20-point threshold in each of his last six appearances, averaging 22.0 points (as of Dec 3). A game log covering Nov 15 to Dec 12 shows 20.3 points per game. His season high is 28, scored against the Atlanta Hawks on Dec 4. A Dec 10 game against Detroit was much lower, with 12 points.\n- Source conflict: a Sportskeeda article describes a seven-game streak of 20-plus points, averaging 22.9, but it calls him a Lakers player. It is probably mislabeled or stale, so I would not rely on it.\n- Availability is the main risk. He has missed several games this season for back and sciatica management. Examples: sat out Saturday's 131-93 loss to the Houston Rockets (Nov 28), sitting out Wednesday's win over Denver in the second leg of a back-to-back set, and an Nov 17 absence on the second leg of a back-to-back. He has appeared in about 16 of the first 21 team games, per one report. That suggests he misses roughly one game in five so far, mostly on back-to-back second legs.\n\n**Scheduled before the question closes**\n- I could not confirm the Dec 25 matchup, its 5:00 PM ET tip time, or the box score URL from search results. Dec 25, 2026 is a Friday, consistent with the question. I did not find a betting line or a pregame injury report for this game, since it is still ten days out.\n- Injury reports are typically released the day before and on game day, so his status will not be clear until shortly before tip.\n\n**Base rate and history**\n- I did not find a game-by-game distribution of his points. Using the season sample above, his typical output runs from the low teens to the mid-20s, with a 20-point game in most recent appearances.\n- Holiday-game or rivalry-specific patterns were not in the results, so I have no evidence on that.\n\n**How the question resolves if nothing changes**\n- If he plays, the resolved value is his PTS total in the official box score. If he is out, it resolves 0.\n- If the game is postponed and not completed on December 25 (Eastern time), the question is annulled.\n- Retroactive corrections to the box score are ignored.\n\n**Gaps**\n- No confirmed schedule listing for the Dec 25 game.\n- No injury status for the game date.\n- No sportsbook prop line for James's points.\n- No historical data on his performance against the Lakers specifically or in Christmas games.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Nothing I found shows the question is already decided. The game is ten days out, and the schedule is now confirmed.\n\n**1. Base rate**\n- Christmas: SI reports 507 career Christmas points through 2025 over 20 games, LeBron James leads the NBA in Christmas scoring with 507 points. Statmuse lists 525 points on December 25. The two totals conflict, so I would not rely on either exact figure.\n- Individual Christmas games I could verify: 34 in 2003, 17 points in 2018, 31 points in 2024, and 22 points in his 15th appearance on Christmas Day. That is a small sample.\n- This season: 17.5 points, 6.9 rebounds and 6.8 assists through his first 17 games with the 76ers. The 20-point threshold in each of his last six appearances, averaging 22.0 points is a short hot streak, not a distribution.\n- I found no game-by-game distribution, so I cannot say how far his points usually move over a comparable window.\n\n**2. Primary source and latest status**\n- I did not reach the NBA.com box score page, and no box score exists yet. Several outlets confirm the matchup: Philadelphia 76ers at Los Angeles Lakers, 5 p.m. ET, on ABC and ESPN. The Lakers' site says the same thing as local time: 2 p.m. PT.\n- Latest injury news I found: James (back) won't play in Wednesday's game against the Nuggets (Dec 2). He was cleared on the injury report Thursday (Dec 3). A third-party tracker, updated Dec 14, lists his last injury-report listing this season as Dec 2.\n\n**3. Strongest evidence against a high-scoring game**\n- Availability: he is 41 and has a recurring back issue. A missed game resolves to 0.\n- Minutes: his 22-point stretch came with 32.7 minutes per game, so a lower-minutes night would cut his total.\n- Holiday variance: the verified Christmas totals range from 17 to 34, so a low night is well within the record.\n- Schedule: the 76ers host Houston on December 23, so Christmas is not a back-to-back, which weakens any rest-day argument.\n\n**Conflicts and gaps**\n- The first rundown's Dec 10 Detroit game and \"16 of 21 games\" figure are unverified. One FanDuel headline says he was out for the Hawks game on Dec. 4, but later reports show he was cleared and scored in the 76ers' December 4 game at Atlanta.\n- Not found: a betting line or prop for this game, a pregame injury report, and a verified box-score URL.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T10:44:45.518256+00:00",
+ "scheduled_resolution_time": "2026-12-26T08:00:00+00:00",
+ "status": "forecast",
+ "title": "How many points will LeBron James score in the 76ers at Lakers game on December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "DiscreteQuestion",
+ "url": "https://www.metaculus.com/questions/47113"
+}
