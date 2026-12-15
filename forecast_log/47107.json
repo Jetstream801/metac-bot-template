@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-15T04:38:37.046051+00:00",
+ "close_time": "2026-12-15T07:28:50+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.270027,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000871,
+   "in": 3604,
+   "out": 1022,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.011886,
+   "in": 3048,
+   "out": 579,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.028078,
+   "in": 7884,
+   "out": 1231,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003239,
+   "in": 26060,
+   "out": 1268,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.0244,
+   "in": 32431,
+   "out": 2314,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.037762,
+   "in": 57664,
+   "out": 3992,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.16298,
+   "in": 19710,
+   "out": 4207,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000811,
+   "in": 2100,
+   "out": 1201,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T07:28:50+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T04:39:44.822803+00:00",
+ "num_forecasters": 159,
+ "open_time": "2026-12-15T04:28:50+00:00",
+ "post_id": 47107,
+ "prediction": 0.21183203155064037,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47358,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.2,
+   "question_id": 47358,
+   "reasoning": "(a) Today is Dec 15, 2026 and the outcome is known on Dec 25 (the CLI is issued that evening, with a final copy early Dec 26). That leaves about 10 days.\n\n(b) The status quo is NO. Snow depth is 0, the month is among the warmest and driest on record to date, and there is no snowpack.\n\n(c) NO scenario: The warm pattern continues. AccuWeather expects temperatures above freezing from about Dec 21, so any early snow melts, and Christmas morning has a trace or no snow on the ground. A system could also bring rain, or a storm could track so that the snow falls only after the 7 a.m. reading.\n\n(d) YES scenario: A cold shift arrives around Dec 18\u201324, and a synoptic or lake-enhanced system leaves 2 or more inches shortly before Christmas. Cold enough air would preserve it through the morning of Dec 25. Binghamton at 1,600 ft can build a snowpack quickly. Another path is snow falling on Christmas Eve with cold air behind it.\n\nReasoning: The climatological base rate is 67%, but it is conditional on how the month has gone. Starting from zero snow on Dec 15 with a very warm pattern, the chance of reaching 1 inch or more on Dec 25 is much lower. Historically, many white Christmases in Binghamton rest on snow that arrived in the last week or so, and the Dec 25 depth depends mostly on the final 7\u201310 days. Ten days out, skill is low, and the persistent warm regime adds some weight toward NO. Binghamton also gets frequent light snow events in late December. The AccuWeather estimate of 20\u201330% looks reasonable, and I put it a bit lower given the warm forecast after Dec 21.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.27,
+   "question_id": 47358,
+   "reasoning": "(a) Time left: about 10 days until the morning of December 25, 2026, with the CLI value available that evening or on December 26.\n\n(b) Status quo: As of Dec 10\u201312, snow depth is 0, the month has been very warm and dry, and there is little snow region-wide. If nothing changed, the answer is NO.\n\n(c) No scenario: The warm, snowless pattern continues or only brief, light snow falls that melts. Alternatively, a storm arrives as rain, or a snowfall comes only on Christmas Day after the 7 a.m. reading. Depth stays at 0 or a trace on Dec 25.\n\n(d) Yes scenario: The pattern turns colder around Dec 18\u201324. One or more systems, either synoptic or lake-enhanced, leave 2 inches or more, and the cold holds through Christmas morning so the snow doesn't melt. Binghamton gets snow fairly often in late December, and Christmas Eve snow would count.\n\nReasoning: The climatological base rate is 67%, but it is conditional on a snowless start. With zero depth on Dec 12 and 10 days left, the question is whether Binghamton gets at least 1 inch that survives to Dec 25. Climatologically, Binghamton averages about 18 inches in December, much of it in the second half. Persistence of a warm pattern 10 days out is modest, though, and the 5th warmest start suggests a mild regime. Years that start snowless often still end up with snow on Christmas, with probability perhaps 30\u201335%. A warm, dry December with a weak snow season makes it a bit lower. Snow also has to survive until Dec 25, and at 1,600 ft elevation it tends to persist once it falls.\n\nI estimate about 27%.\n\nProbability: 27%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.22,
+   "question_id": 47358,
+   "reasoning": "(a) Today is December 15, 2026, so about 10 days remain until the December 25 morning snow depth reading. The CLI that carries it is issued that evening and the next morning.\n\n(b) The status quo outcome is NO. Snow depth is 0 as of the latest readings (Dec 10 through about Dec 15), and the month has been very warm and dry.\n\n(c) NO scenario: the warm pattern persists, with temperatures above freezing from about December 21 as AccuWeather expects. Any snow that falls before then melts. Alternatively, snow falls on Christmas Day itself after the 7 a.m. reading, or the morning depth is only a trace or under 1 inch.\n\n(d) YES scenario: the pattern flips around December 18\u201324. A synoptic storm or a lake-enhanced event drops 2\u20135 inches, and cold air behind it preserves the snow through Christmas morning. At 1,600 ft, Binghamton holds snow better than most sites, and a few inches is enough.\n\n**Reasoning:** The climatological base rate is 67%, but it is strongly conditioned on the current state. Binghamton has no snow cover now. Persistent warmth and a dry pattern are a poor starting point, and 10 days is too far out for skill. A white Christmas here usually comes from a snowpack that builds up across December. Even without that, a fresh 1\u20133 inch snowfall in the 3\u20134 days before Christmas, with temperatures staying near or below freezing, would be enough. In many years that scenario is plausible. In a warm December, the chance of such a pattern change plus preservation is perhaps 25%. AccuWeather's 20\u201330% estimate agrees with that, and the Almanac's forecast of snow showers for Dec 21\u201331 adds only a small upside. Late December often brings some snow to the Southern Tier, but a warm-up from Dec 21 on would hurt. I put the chance at about 22%.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.22,
+   "question_id": 47358,
+   "reasoning": "(a) **Time left:** About 10 days. The deciding value is the roughly 7 a.m. EST snow-depth reading on December 25, 2026. It will appear in the BGM CLI issued late on December 25 or early on December 26.\n\n(b) **Status quo:** NO. Snow depth at BGM has been 0 through at least December 10\u201315. The season is far below normal, and no station within 35 miles had snow cover on December 11.\n\n(c) **NO scenario:** The warm pattern continues. AccuWeather expects above-freezing temperatures from around December 21. Any snow before then melts, and Christmas Eve brings rain, nothing, or only a dusting. The Christmas-morning reading is 0 or T.\n\n(d) **YES scenario:** A cold front, a synoptic system or lake-enhanced snow arrives on December 23\u201324 and drops several inches at the airport's 1,600 ft elevation. Temperatures stay cold enough overnight for at least 1 inch to remain at the 7 a.m. measurement.\n\n**Rationale:**\n- The unconditional base rate is about 67%. Much of that comes from snowpack built up earlier in December, which is completely missing this year.\n- Mid-December bare ground in a +8.8\u00b0F December cuts the odds substantially. A YES now needs a fresh snowfall timed right before Christmas, with no melt afterwards. Binghamton can do this, which is why the odds aren't negligible.\n- The only specific forecast, from AccuWeather, puts the chance at 20\u201330% and expects above-freezing temperatures from December 21. The Old Farmer's Almanac also leans NO, though it has little skill.\n- Forecasts 10 days out have limited skill, so some weight stays on climatology for late snow. Even so, the status quo and the available guidance both point to NO.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.2,
+   "question_id": 47358,
+   "reasoning": "(a) The outcome will be known on December 25\u201326, 2026, when NWS issues the CLI for December 25. That is about 10 days from today, December 15.\n\n(b) If nothing changed, the answer would be NO. Snow depth at BGM is 0, December is running about 9\u00b0F above normal, and no station within 35 miles has snow cover.\n\n(c) **NO scenario:** The forecast warm-up from around December 21 holds, with temperatures above freezing through Christmas week. Any snow before then melts, and precipitation near Christmas falls as rain or mixed. The Christmas-morning depth reads 0 or a trace.\n\n(d) **YES scenario:** A pattern change brings a cold front or coastal or lake-enhanced system on December 23\u201324. It drops several inches at the airport's 1,600 ft elevation, and at least 1 inch is still on the ground at the 7 a.m. measurement on December 25.\n\n**Rationale:** The 67% climatological rate assumes a normal December, and in most of those years the snowpack had built up by mid-month. Conditional on bare ground on December 15 and a very warm pattern, the chance is much lower. Getting to YES requires two things: snow that accumulates at least 1 inch, and timing late enough (December 23\u201325) to survive the projected warm-up. AccuWeather's estimate of 20\u201330% explicitly expects above-freezing temperatures from December 21, so snow the week before would melt. The Old Farmer's Almanac also leans NO, though it carries little weight. Binghamton's elevation and its ability to pick up quick synoptic snow keep the chance from being negligible. Ten days out, forecasts still have real uncertainty. Weighting the status quo, I put it somewhat below the AccuWeather range.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.2,
+   "question_id": 47358,
+   "reasoning": "(a) **Time left:** About 10 days. The deciding value is the roughly 7 a.m. EST snow depth on December 25, 2026, published in the BGM Daily Climate Report (CLI) that evening and again early on December 26.\n\n(b) **Status quo:** No. There is currently no snow on the ground at BGM, or anywhere within 35 miles. If nothing changes, the December 25 snow depth is 0, which resolves NO.\n\n(c) **No scenario:** The warm pattern continues. AccuWeather expects above-freezing temperatures from about December 21. Any snow before then melts, and any precipitation around Christmas Eve falls as rain or mixed precipitation, or adds only a trace. The Christmas-morning depth is 0 or T.\n\n(d) **Yes scenario:** A pattern change brings cold air back by December 23\u201324, along with a clipper, a coastal storm or lake-enhanced snow showers. Binghamton's 1,600 ft elevation helps here. That leaves at least 1 inch on the ground at 7 a.m. Christmas morning. Late December can produce several inches quickly at BGM.\n\n**Rationale:**\n- **Base rate:** The unconditional climatological rate is about 67%. That figure is inflated by years when snowpack had already built up by mid-December, and this year there is none.\n- **Current conditions:** December is running +8.8\u00b0F and is the 5th warmest on record to date. The season has only 2.6 inches of snow, about a quarter of normal.\n- **Requirements for YES:** Snow would have to fall in a narrow window, roughly December 22\u201325, and survive until Christmas morning.\n- **Outside forecasts:** The only explicit forecast found, from AccuWeather, gives 20\u201330% and calls for above-freezing temperatures from December 21. The Old Farmer's Almanac also predicts no white Christmas for the Southern Tier, though it calls for snow showers December 21\u201331.\n- **Uncertainty:** Ten-day forecasts have limited skill, and BGM's elevation and exposure to lake effect leave meaningful upside.\n\nWeighting toward the status quo, I land somewhat below the AccuWeather range.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.22,
+   "question_id": 47358,
+   "reasoning": "(a) **Time left:** About 10 days. The resolving value is the 7 a.m. EST snow depth on December 25, 2026. It will be published in the BGM CLI late on December 25 or early on December 26.\n\n(b) **Status quo:** No. Snow depth at BGM has been 0 through at least December 10\u201315, there is essentially no snow cover region-wide, and December is running nearly 9\u00b0F above normal. If nothing changes, the Christmas-morning depth is 0 or a trace, which resolves NO.\n\n(c) **No scenario:** The warm pattern continues. AccuWeather expects temperatures above freezing from about December 21, so any snow the week before melts. Christmas Eve systems arrive as rain or mixed precipitation, or any snow falls after the 7 a.m. measurement. A trace or 0 inches is reported on Christmas morning.\n\n(d) **Yes scenario:** A pattern change between December 22 and 24 brings cold air. A synoptic system or lake-enhanced snow drops several inches on the 1,600-ft airport site late on the 23rd or 24th, and at least 1 inch survives to the 7 a.m. reading on the 25th. This is plausible at Binghamton, which can build snow cover quickly in late December.\n\n**Rationale:**\n- **Climatology favors Yes, but weakly here.** The 67% base rate is unconditional, and much of it comes from years with snowpack already on the ground by mid-December.\n- **Bare ground now cuts the odds.** Starting from bare ground in an anomalously warm, dry pattern, Yes requires a fresh accumulation timed within roughly the last 72 hours before Christmas morning, followed by no melt. Historically that probably happens in something like 30\u201340% of bare-mid-December years.\n- **The only forecast points to No.** AccuWeather puts the chance at 20\u201330% and specifically calls for a warm-up starting December 21. The Old Farmer's Almanac also says no, though it carries little weight.\n- **Ten days leaves real uncertainty.** Forecasts at this range have limited skill, and Binghamton's elevation helps, so the probability shouldn't be pushed too low.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.24,
+   "question_id": 47358,
+   "reasoning": "(a) The outcome will be known about 10 days from now, when NWS issues the BGM Daily Climate Report for December 25 (late afternoon or evening that day, or early December 26). Effectively it is set by the roughly 7 a.m. EST snow-depth reading on Christmas morning.\n\n(b) If nothing changes, the answer is NO. The ground is bare (0 inches as of the latest CLI and later unofficial reports), December is running about 9\u00b0F above normal, and the season's snowfall is far below normal.\n\n(c) A NO scenario: the warm pattern continues. AccuWeather expects above-freezing temperatures from about December 21, so any snow before then melts. Christmas Eve brings rain, nothing, or only a dusting, and the 7 a.m. depth on December 25 is 0 or a trace.\n\n(d) A YES scenario: a pattern change around December 22\u201324 brings a synoptic system or a cold shot with lake-enhanced snow. Binghamton's 1,600 ft elevation helps here. Even 2\u20134 inches on Christmas Eve, with temperatures staying near or below freezing overnight, would leave at least 1 inch on the ground Christmas morning.\n\n**Rationale:**\n- **Base rate:** The unconditional climatological rate is about 67%, but it overstates the odds this year. Many of those white Christmases came from snowpack built up earlier in December, and this year there is none.\n- **Conditional base rate:** With bare ground on December 15, the chance falls to roughly 35\u201345%. Binghamton can still pick up snow quickly in late December, but the snow has to fall within a few days of Christmas and survive until morning.\n- **Forecast:** The only specific forecast found, from AccuWeather, puts the chance at 20\u201330% and calls for warming from December 21. That warmth would melt any snow before Christmas Eve and makes rain more likely than snow near the holiday.\n- **Uncertainty:** Ten-day forecasts have limited skill, so I don't push the estimate far below the forecaster's range.\n- **Status quo:** The status quo is weighted heavily: a warm, dry, snowless pattern has held all month.\n\nProbability: 24%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Binghamton (BGM) snow depth on December 25, 2026**\n\n**Current state (as of mid-December 2026)**\n- The most recent snow-depth readings I found are from early December. A Weather Underground page with a December 7 almanac showed Snow Depth 0 in. These pages carry inconsistent age stamps, so I can't confirm their exact dates.\n- A Cornell-style NCEI table for New York lists Binghamton Greater AP at 0.0 for days 1 through 6 of a period it labels December 12, 2026. The age stamp on that page is inconsistent, so treat it as low-confidence.\n- Season context: on December 4, Binghamton had recorded 2.6 inches, both still below normal for the date. A regional outlet also reported that this winter has moved in much differently, with far less snow across the Northeast.\n- Seasonal outlook: one forecaster called for 62 to 81 inches of snow this winter, 10% less than normal.\n- I found no December 2026 snow-depth figures after about December 12, and no forecast for December 25 itself.\n\n**Scheduled before close**\n- I found no scheduled event that determines the outcome. The main inputs are storm systems in the late-December window and the temperature regime. The NWS daily climate report for December 25 is the resolution source.\n- I did not find a specific extended forecast for Christmas week. Nine days out from the question date, any forecast would be low-skill.\n\n**Base rates**\n- NWS Binghamton climatology (1951\u20132023): 67% of Christmas days have an inch or more of snow on the ground (or about 2 out of every 3 years). The same source gives 18% of Christmas days have an inch or more of snowfall. Note that the 18% figure refers to snowfall that day, not to snow depth, so it doesn't apply to this question.\n- Older Cornell/NRCC data gave Binghamton, N.Y., and Burlington, Vt., share a 69 percent chance. This is consistent with the NWS figure.\n- Recent history is less clear. One article said the Binghamton area hasn't seen snow on Christmas Day since 2020, when Binghamton got 0.8 inches of snow. A different article said that for the past six years, there has been between 1 and 3 inches of snow on the ground for Christmas Day. These two accounts conflict, and I could not verify the NWS values for 2021\u20132025 directly. I also did not find the Christmas 2025 snow-depth value.\n\n**How it resolves if nothing changes**\n- With no new information, the historical base rate (about two-thirds of years) would favor YES. The current season is running below normal, and the late-season snowpack is unknown. Those factors point toward a lower chance than the climatological baseline, but I have not quantified that effect.\n- Resolution requires the CLI snow-depth value for December 25 to be at least 1 inch. A trace (T) resolves NO. If snow falls on Christmas Day but the morning reading is under 1 inch, that also resolves NO.\n\n**Gaps I could not fill**\n- Snow depth readings after about December 12, 2026.\n- Any extended or specific forecast for December 25, 2026.\n- Verified NWS snow-depth values for Christmas 2021\u20132025.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate**\n- NWS Binghamton's 1951\u20132023 record: 67% of Christmas days have an inch or more of snow on the ground (or about 2 out of every 3 years). The older 1951\u20132013 table gives the same 67% (Based on records from 1951 to 2013 at the Binghamton Regional Airport).\n- Recent years are less clear. A WNBF piece from about 2022 says the prior six Christmases had 1 to 3 inches on the ground, and that since 2000, 14 of those 22 years have had snow on the ground. That is about 64%, which is consistent with the long-run figure.\n- A conflicting account says Binghamton hasn't seen Christmas snow since 2020, when Binghamton got 0.8 inches of snow. That article does not make clear whether 0.8 inches was depth or snowfall. I could not verify 2021\u20132025 NWS values.\n\n**Primary source status**\n- The most recent NWS climate report I could access is the CLI issued 201 AM EST on December 11, 2026, covering December 10. Its snow depth is 0, and month-to-date snowfall is a trace. The report's header reads \"Syracuse\" in its climate summary title, so its station labelling is inconsistent and should be checked against the BGM archive.\n- A Weather Underground page with dates of December 14\u201315 shows a snow depth of 0 in. It is not an NWS product.\n- No CLI for December 25, 2026 exists yet, so there is no resolving value.\n\n**Strongest evidence against YES**\n- AccuWeather's meteorologist, quoted in an article about four days before this writing (about December 11), put Binghamton's white-Christmas chances at only around 20%-30%. He said temperatures are anticipated to warm up and be above freezing beginning Dec. 21, so snow the week before would melt. This is a private forecast, not an NWS one.\n- The Old Farmer's Almanac also predicted no white Christmas for the Southern Tier (the Old Farmer's Almanac predicts the Southern Tier will not). Its monthly outlook does call for snow showers from December 21\u201331, which partly cuts the other way.\n- A timeanddate table for December 25 showing rain is unreliable, because its age stamp is inconsistent.\n\n**Already decided?** No. Nothing in the criteria is fixed, and the outcome depends on snowpack that has not yet formed. Current evidence leans NO, but the forecasts are far out.\n\n**Could not find:** any CLI or NWS monthly value after December 11; an NWS (non-private) extended forecast for Christmas week; and verified NWS snow-depth values for 2021\u20132025.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T04:39:11.699316+00:00",
+ "scheduled_resolution_time": "2026-12-25T23:59:00+00:00",
+ "status": "forecast",
+ "title": "Will Binghamton, NY, report at least 1 inch of snow on the ground on December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47107"
+}
