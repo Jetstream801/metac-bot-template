@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-15T20:03:25.505962+00:00",
+ "close_time": "2026-12-15T23:03:02+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.300588,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000996,
+   "in": 4087,
+   "out": 1174,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.013186,
+   "in": 3263,
+   "out": 666,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.030058,
+   "in": 8234,
+   "out": 1359,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003415,
+   "in": 27690,
+   "out": 1290,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025175,
+   "in": 36299,
+   "out": 3091,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024682,
+   "in": 27665,
+   "out": 3831,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.20218,
+   "in": 20585,
+   "out": 5992,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000896,
+   "in": 2414,
+   "out": 1310,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-15T23:03:02+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-15T20:04:40.333977+00:00",
+ "num_forecasters": 0,
+ "open_time": "2026-12-15T20:03:02+00:00",
+ "post_id": 47120,
+ "prediction": 0.2098600209746227,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47371,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.2,
+   "question_id": 47371,
+   "reasoning": "(a) Time left: about 10 days until Dec 25, plus 1\u20132 days until the data is posted, so roughly 11\u201312 days.\n\n(b) Status quo: NO. Most days have under 2 cm of snow at any given station, and the mild, dry pattern with El Ni\u00f1o reinforces that.\n\n(c) No scenario: Christmas Day is dominated by a ridge or by cold, dry Arctic air, or by a storm track south or north of the Prairies. Any flurries total 1 cm or less, or only a trace, at all five airports.\n\n(d) Yes scenario: A clipper or Pacific/Colorado-low system crosses the Prairies on Dec 24\u201325, giving 2\u20135 cm at Winnipeg, Regina, or Saskatoon. Alternatively, upslope or a Pacific disturbance gives Calgary or Edmonton a 2 cm day. The fallback to Total Precip, read as cm, adds a little YES probability if Total Snow is missing at a station.\n\nBase rate: the climatology says days with at least 2 cm are about 3 times as common as days with at least 5 cm. That is about 2.1 days per December at Calgary and Edmonton, 2.4 at Saskatoon and Regina, and 3.6 at Winnipeg. Per day, that is roughly 7% at Calgary and Edmonton, 8% at Saskatoon and Regina, and 12% at Winnipeg. The five stations are correlated, since one system can hit several. With partial independence, the chance that at least one of them reaches 2 cm is roughly 25%. The mild, dry El Ni\u00f1o signal lowers this somewhat, perhaps to around 20%. Climatologically, Christmas Day is also often quiet. The chance that a Total Snow entry is missing, so that a Total Precip of 2 mm or more triggers YES, adds a few points at most. I'm not sure how much the El Ni\u00f1o signal affects the odds at this lead time, so I'll keep it modest.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.2,
+   "question_id": 47371,
+   "reasoning": "(a) About 10 days until Dec 25, plus about a day for the data to post, so roughly 11 days.\n\n(b) The status quo is NO. Nothing is forecast for Christmas Day, and the season is mild and dry.\n\n(c) A NO scenario: a ridge or zonal flow keeps the Prairies dry on Dec 25, or any snow is light (under 2 cm) or falls on the 24th or 26th. This is the most common outcome.\n\n(d) A YES scenario: a clipper or Colorado low passes through on Dec 25 and puts 2 cm or more at one of the five airports. Winnipeg and the eastern Prairies are the most likely spots, though any of the five could do it.\n\n**Base rate.** Days with at least 2 cm of snow are about 3 times as common as days with at least 5 cm. That gives roughly 2.1 per December at Calgary and Edmonton, 2.4 at Saskatoon and Regina, and 3.6 at Winnipeg. Per day (31 days), that is about 6.8%, 6.8%, 7.7%, 7.7% and 11.6%.\n\nChristmas Day is not special, so these per-day rates apply. Snow days cluster, and the five stations are correlated, especially Edmonton and Calgary, and Saskatoon and Regina. The chance that at least one station hits is probably around 22\u201328%. If the stations were independent, the union would be about 1 \u2212 (0.932\u00b2 \u00d7 0.923\u00b2 \u00d7 0.884) \u2248 1 \u2212 0.65 = 35%. With the correlation, I'd put it near 25\u201328%.\n\n**Adjustments.** The strong El Ni\u00f1o and the milder, drier signal for the Prairies lower the odds a bit. A mild pattern could also bring a wetter system, but the net effect is slightly negative. The 2 cm per day climatology figure (\"roughly three times as common\") is approximate. Winnipeg is the main source of the probability, and a Colorado low or clipper there is plausible. I'd say about 20%.\n\nProbability: 20%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.15,
+   "question_id": 47371,
+   "reasoning": "(a) Time left: 10 days until Dec 25, 2026. The outcome should be known on about Dec 26\u201327, once ECCC posts the data, so roughly 11\u201312 days in total.\n\n(b) Status quo: NO. A specific day usually has under 2 cm of snow at all five sites, and the mild, dry pattern reinforces that.\n\n(c) No scenario: Christmas Day is dry, or only flurries or trace amounts fall at the five airports. A ridge, or a storm track that stays north or south of the Prairies, would produce this, as would a cold, dry arctic airmass. This is the most likely outcome.\n\n(d) Yes scenario: A clipper or Colorado low crosses the Prairies on Dec 25 and drops 2 cm or more at one of the five airports, most likely Winnipeg, Regina or Saskatoon. The fallback to Total Precip could also help a YES. If Total Snow is blank or M, a precip value of 2 mm or more would count, but that is rare.\n\nBase rate: December has about 6\u201312 snow days per site. The climatology says days with 2 cm or more are about three times as common as days with 5 cm or more. That gives roughly 2.1 such days per December at Calgary and Edmonton, 2.4 at Saskatoon and Regina, and 3.6 at Winnipeg. Per day, that is about 7% for Calgary and Edmonton, 8% for Saskatoon and Regina, and 12% for Winnipeg.\n\nThe five sites are correlated, since one system can affect several. If I treat them as roughly 2.5 independent sites, the chance that at least one reaches 2 cm is about 1-(0.92)^2.5 \u2248 19%. Allowing for the correlation, I put it at about 17\u201320%.\n\nThe mild, dry El Ni\u00f1o signal lowers this slightly. El Ni\u00f1o does not strongly constrain a single day, though, and mild conditions can still allow snow rather than extreme cold suppressing it. The late-December climatology is a bit drier than the early-December climatology, which pulls the figure down a little more. I settle at about 15%.\n\nProbability: 15%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.2,
+   "question_id": 47371,
+   "reasoning": "(a) **Time left:** Christmas Day is 10 days away. The ECCC daily values should post by about 26 December, so the outcome will be known in roughly 11\u201312 days.\n\n(b) **Status quo:** NO. The pattern is mild and dry, with a strong El Ni\u00f1o and a drier-than-normal signal from ECCC. No forecast so far points to snow on 25 December, and any single day most likely brings no \u22652 cm snowfall at a given site.\n\n(c) **NO scenario:** Mild Pacific flow continues through the holidays. Christmas Day is dry or brings only flurries or trace amounts at all five airports. Any clipper either passes on 23\u201324 or 26 December or drops only 0.5\u20131.5 cm.\n\n(d) **YES scenario:** An Alberta clipper or a Colorado low crosses the Prairies on 25 December. At least one site gets 2 cm or more, most likely Winnipeg or Regina, which have the highest frequency of \u22652 cm days. Alternatively, an upslope event brings a few centimetres to Calgary.\n\n**Rationale:**\n- **Climatology.** Days with \u22652 cm are roughly three times as common as the 5 cm days given in the background. That works out to about 2.1\u20132.4 such days per December at Calgary, Edmonton, Saskatoon and Regina, and about 3.6 at Winnipeg. The daily odds are therefore about 7\u20138% at the four western sites and about 12% at Winnipeg.\n- **Combining the five sites.** If the sites were independent, the chance of at least one \u22652 cm day would be about 36%. But Calgary/Edmonton and Saskatoon/Regina are strongly correlated pairs, so there are effectively about three independent sites. That gives roughly 25%.\n- **Adjustment for this winter.** The strong El Ni\u00f1o and the dry signal from ECCC argue for less snowfall than normal. Ten days out, forecast skill for a single day is near zero, so I mostly keep the climatological figure and apply a modest downward adjustment for the dry regime.\n\nProbability: 20%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.22,
+   "question_id": 47371,
+   "reasoning": "**(a) Time left:** About 10\u201311 days. Christmas Day is 25 December, and the data should be posted by roughly 26\u201327 December 2026.\n\n**(b) Status quo:** NO. The pattern is mild and dry, there is no snow forecast for 25 December, and on any given day it usually doesn't snow 2 cm at a given airport.\n\n**(c) NO scenario:** The El Ni\u00f1o-driven mild, dry pattern continues through Christmas. The holiday is quiet under a ridge or a cold, dry Arctic high. At most there are flurries or trace amounts, under 2 cm at all five sites.\n\n**(d) YES scenario:** An Alberta clipper or a Colorado low tracks across the Prairies on 24\u201325 December. It drops 2\u20135 cm on at least one station, most likely Winnipeg or Regina, or Calgary/Edmonton with an upslope event.\n\n**Rationale:**\n\n*Base rate.* Climatology says days with at least 2 cm of snow are about three times as common as days with at least 5 cm. That gives roughly 2.1 such days per December at Calgary and Edmonton, about 2.4 at Saskatoon and Regina, and about 3.6 at Winnipeg. The chance on any single day is therefore:\n- about 7% each at Calgary and Edmonton,\n- about 7.7% each at Saskatoon and Regina,\n- about 11.5% at Winnipeg.\n\nIf the five stations were independent, the chance that at least one gets 2 cm would be about 35%. They are not independent, because one storm often hits several cities, especially the Saskatchewan/Manitoba pair and the Alberta pair. Adjusting for that brings the base rate to roughly 25\u201330%.\n\n*Adjustments.*\n- This December has been notably mild and dry, under a strong El Ni\u00f1o, and ECCC signals a drier-than-normal winter. That pushes the odds down.\n- No storm signal for Christmas has emerged in the available outlooks, although skill at 10 days out is limited.\n- The fallback rule (if snowfall is missing, read Total Precip in mm as cm of snow) is roughly neutral.\n- Measurement quirks at airport stations, such as snowfall sometimes being underreported, push slightly toward NO.\n\nPutting the base rate together with the dry signal, my estimate is a bit under 25%.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.22,
+   "question_id": 47371,
+   "reasoning": "**(a) Time left:** Christmas Day is 10 days away (25 December 2026). Data should post by about 26\u201327 December, so the outcome will be known in roughly 11\u201312 days.\n\n**(b) Status quo outcome:** NO. The pattern is mild and dry, there is a strong El Ni\u00f1o, ECCC's seasonal signal is drier than normal, and no current forecast shows snow on 25 December.\n\n**(c) NO scenario:** The mild, dry El Ni\u00f1o pattern continues through Christmas. A clipper or two may pass, but Christmas Day brings only flurries or trace amounts. No station reaches 2.0 cm on that calendar day, possibly because a system arrives on the 24th or 26th instead.\n\n**(d) YES scenario:** An Alberta clipper or a Colorado low tracks across southern Manitoba or Saskatchewan on the 25th, and Winnipeg or Regina picks up 2\u20135 cm. Alternatively, an upslope event gives Calgary a few centimetres.\n\n**Rationale:**\n\n*Base rate.* Days with at least 2 cm of snow are about three times as common as 5 cm days. That gives roughly 2.1 per December at Calgary and Edmonton, about 2.4 at Saskatoon and Regina, and about 3.6 at Winnipeg. Per day, that is about 7\u20138% at the first four stations and about 12% at Winnipeg.\n- If the five stations were independent, the chance of at least one hitting 2 cm would be about 35%.\n- Storms are correlated across the region, and some systems straddle the day boundary. Accounting for that brings the climatological chance down to roughly 27\u201330%.\n\n*This year's adjustment.*\n- The winter is unusually mild and dry, with a strong El Ni\u00f1o and an ECCC dry signal for Alberta, southern Saskatchewan and Manitoba. This argues for a modest downward adjustment.\n- Mild temperatures do not rule out snow. Near-freezing conditions can actually support moderate snowfalls when a system does arrive.\n- At 10 days out, forecasts have little skill for a single day. The absence of a forecast snow event is therefore only weak evidence.\n- The Old Farmer's Almanac call for heavy snow has essentially no skill and I ignore it.\n- One small upward factor: if \"Total Snow\" is blank, precipitation in mm counts as cm. This roughly matches typical snow ratios, so it is close to neutral.\n\nWeighting the status quo and the dry pattern, I land a bit below climatology.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.21,
+   "question_id": 47371,
+   "reasoning": "**(a) Time left:** The outcome falls on 25 December 2026, 10 days from now. The data should be posted by about 26 December, so resolution is roughly 11 days away.\n\n**(b) Status quo:** NO. The pattern is mild and dry. A strong El Ni\u00f1o and ECCC's outlook both point to a milder, drier winter across much of the Prairies. There is no forecast yet of a system for 25 December.\n\n**(c) NO scenario:** The mild, dry pattern persists through Christmas, or any snow comes as flurries or trace amounts. A clipper might also pass on the 23rd or 24th, or on the 26th, so the 25 December entries at all five stations stay under 2.0 cm.\n\n**(d) YES scenario:** An Alberta clipper or a Colorado low crosses the Prairies on Christmas Day. It drops 2 cm or more at one or more airports, most likely Winnipeg or Regina, or Edmonton or Calgary if an upslope event lines up with the 25th.\n\n**Rationale:**\n- **Base rate per station.** The question states that days with 2 cm or more are about three times as common as days with 5 cm or more. That gives roughly 2.1 such days per December at Calgary and Edmonton, 2.4 at Saskatoon and Regina, and 3.6 at Winnipeg. On any given December day, that is about a 7\u201312% chance at each station.\n- **Combining the stations.** If the five stations were independent, the chance that at least one gets 2 cm or more would be about 35%. The same storms often hit several stations: Calgary and Edmonton share many systems, as do Regina, Saskatoon and Winnipeg. That correlation cuts the combined chance to roughly 25\u201330%.\n- **Adjusting for this season.** A strong El Ni\u00f1o, ECCC's drier-than-normal signal for Alberta and southern Saskatchewan and Manitoba, and the mild, dry December so far all argue for shading below climatology.\n- **Forecast information.** At 10 days out there is no skillful forecast for the 25th either way. The Old Farmer's Almanac's \"heavy snow\" call is essentially noise.\n- **Pattern can shift.** The storm on 11\u201313 December shows active systems are still reaching Saskatchewan and Manitoba, so the pattern isn't locked dry.\n\nNetting these out, I land a bit below the correlated climatological rate.\n\nProbability: 21%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.23,
+   "question_id": 47371,
+   "reasoning": "**(a) Time left:** 25 December is 10 days away. The data should be posted by about 26\u201327 December 2026, so the outcome is known in roughly 11\u201312 days.\n\n**(b) Status quo:** No. Most days, none of the five airports gets 2 cm of new snow, and the current pattern is mild and dry.\n\n**(c) No scenario:** The El Ni\u00f1o-driven mild, dry pattern continues through Christmas. Christmas Day brings flurries or traces (\"T\" counts as 0) at some sites, or a cold, dry Arctic high, and every station records less than 2.0 cm.\n\n**(d) Yes scenario:** An Alberta clipper or a Colorado low tracks across the Prairies on 24\u201326 December. Even a modest system can drop 2\u20135 cm on Winnipeg, Regina or Edmonton during the 25 December climatological day.\n\n**Rationale:**\n\n*Base rate from the background figures*\n- Days with 5 cm or more of snow occur about 0.7\u20131.2 times per December, and days with 2 cm or more are about three times as common.\n- That gives roughly 2.1 days per December at Calgary and Edmonton, about 2.4 at Saskatoon and Regina, and about 3.6 at Winnipeg.\n- Spread over 31 days, the chance of 2 cm or more on any one day is about 7% at Calgary and Edmonton, 8% at Saskatoon and Regina, and 12% at Winnipeg.\n- If the five stations were independent, the chance that at least one gets 2 cm would be about 1 \u2212 (0.93\u00b2 \u00d7 0.92\u00b2 \u00d7 0.88), or roughly 36%.\n\n*Why the true figure is lower than 36%*\n- Snowfall is strongly correlated between nearby stations: Calgary with Edmonton, and Saskatoon with Regina. This effectively leaves about three independent \"draws\" rather than five, which brings the climatological estimate down to roughly 25\u201330%.\n\n*Adjustments for this year*\n- The strong El Ni\u00f1o and ECCC's outlook point to a milder and drier than normal winter, especially in Alberta and southern Saskatchewan. December so far has been notably mild and dry.\n- At 10 days out, there is no usable deterministic forecast for 25 December.\n- The Old Farmer's Almanac's \"heavy snow\" call has essentially no skill, so I give it no weight.\n- The fallback rule (Total Precip in mm read as cm) does not materially change the threshold.\n\nWeighting the status quo and the dry signal, I shade below climatology.\n\nProbability: 23%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Dec 25, 2026 snowfall (\u22652 cm at any of five Prairie airports)**\n\n**Key distinction:** The question counts *new* snow recorded on 25 December in ECCC's \"Total Snow\" column. Most of the white Christmas material I found measures snow *on the ground* at 7 a.m., which is a different test. Snow that falls on Christmas Day itself doesn't count unless it is already on the ground then. Ground-cover odds therefore overstate the chance of a YES here.\n\n**Current state (as of ~Dec 15, 2026)**\n- Snow cover is limited. Edmonton and Calgary get up to 5 cm by midday Friday per the city forecast, but with so little snow forecast and highs above freezing on several days, Friday's cover may not hold, especially in Calgary.\n- Calgary's near-term outlook is only a few flurries, with more snow east of the city.\n- Seasonal conditions lean mild: This year's El Ni\u00f1o is among the strongest ever recorded. ECCC has said this winter is expected to be milder than normal with a drier than normal signal across Alberta, parts of southern Saskatchewan and Manitoba.\n- Model-based odds (4070weather, updated Dec 10) for at least 1 inch on the ground on Christmas morning: Winnipeg 70%, Calgary 67%, Edmonton 70%. These are ground-cover odds, not new-snow odds, and use a 1-inch threshold, so they are not directly comparable to the question.\n- Not found: any ECCC or other forecast of precipitation specifically for 25 December 2026. The most useful Christmas-morning forecast is expected only in the week before the holiday, so the forecast is not yet resolved at 10 days out.\n\n**Caution on sources:** Several articles I found that discuss Christmas forecasts are from December 2025 (e.g., the Weather Network and CP24 pieces), not 2026. I did not use them for current conditions.\n\n**Scheduled before close**\n- Daily ECCC forecast updates through Dec 24\u201325. The most relevant Christmas-day forecast is expected in the week of Dec 18\u201324, per the nacionale article.\n- Resolution data: the report at 23:59 UTC on Dec 26, 2026, or the first posted version of the Dec 25 entries if later.\n\n**Base rates**\n- Ground cover (ECCC, 2000\u20132024): Winnipeg 100%, Edmonton 88%, Calgary 68% for a white Christmas (2 cm on the ground at 7 a.m.). Long-term figures are Winnipeg 99%, Edmonton 87%, Calgary 61%.\n- Frequency of \u22652 cm of *new* snowfall on a given 25 December at these five stations: **not found**. I could not locate a daily-snowfall climatology for Dec 25 at these sites, so I cannot give a historical frequency for the resolving criterion.\n- Qualitative note: one Prairie report says the Christmas period has been relatively dry and storm-free, but there are a couple exceptions. This is a general observation, not a count.\n- Extreme cold works against snow: one source notes that the closer the temperature is to freezing, the more moisture the atmosphere can hold, so very cold Christmas days rarely produce snowfall. Only a few years had major Christmas snow, e.g., Edmonton's 1938 storm (over 25 cm on Christmas Eve and a further 18 cm on Christmas day).\n\n**How it resolves if nothing changes**\n- The question resolves YES only if at least one of the five stations records \u22652.0 cm of Total Snow (or Total Precip as a fallback if Total Snow is blank or \"M\") for 25 December 2026. \"T\" counts as 0.0.\n- With no change from the current mild, low-snow pattern, the default outcome is NO. The current forecasts point to little or no new snow on Christmas Day.\n- Annulment applies only if neither Total Snow nor Total Precip is available for 25 December at any of the five stations. Nothing I found suggests this is likely.\n\n**Gaps:** No Dec 25 specific forecast; no daily-snowfall base rate for Dec 25 at these stations; no confirmed ECCC publication timing for Dec 25 entries.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Base rate (new snow \u22652 cm on 25 Dec at these five stations): not found.** I found no daily-snowfall count for 25 December at any of the five airports, so I cannot give a frequency for the resolving test. The nearest material is qualitative. A Manitoba Co-operator review of Prairie holiday records says the Christmas period has been relatively dry and storm-free, but there are a couple of exceptions. Its largest Christmas snowstorm is in Edmonton. Those are multi-day storms, not a 25 December count.\n\n**Ground-cover context (a different test):** ECCC's 1955\u20132024 data gives Winnipeg at 99 per cent for snow on the ground on Christmas morning. The same article's table lists Saskatoon at 91% and Regina at 86%, though its column headers are unclear.\n\n**Primary source: not retrieved.** The December 2026 ECCC daily report for the five stations was not available to me, so I have no first-hand value or posting date.\n\n**Strongest evidence against the NO outcome the first rundown points to:**\n- The Old Farmer's Almanac long-range page lists Dec 21-31: occasional snow showers, then heavy snow; cold for the Prairies. A Yahoo piece reports that the Almanac forecasts a white Christmas in 2026 for the Prairies. This is a ground-cover claim from a long-range product with no stated skill, so it is weak evidence.\n\n**Evidence supporting NO:**\n- The Almanac's own outlook calls for winter will be warmer than normal, with above-normal precipitation and below-normal snowfall.\n- The latest weekly Prairie outlook (for Dec 14\u201320) says this is not shaping up to be a particularly stormy week across the agricultural regions. It adds that southern and south central Alberta, and southern Saskatchewan will have a dry week. Its snow is focused on central and northern Saskatchewan and Manitoba. That week ends before 25 December, so it does not bear on the holiday itself.\n\n**Is the question already decided?** No. 25 December 2026 has not occurred, and I found nothing that settles the outcome or suggests annulment.\n\n**Could not find:** any ECCC or other forecast for 25 December specifically; a historical frequency of \u22652 cm new snow on 25 December at these stations; the ECCC December 2026 daily report; and verification of the first rundown's ECCC mild-winter statement. I used my two searches on the base-rate and latest-outlook gaps, so no further checks were possible.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-15T20:04:03.367324+00:00",
+ "scheduled_resolution_time": "2026-12-26T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will any of the five major Prairie airports record at least 2 cm of snowfall on December 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47120"
+}
