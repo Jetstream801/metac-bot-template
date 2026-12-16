@@ -1,0 +1,223 @@
+{
+ "accessed_at": "2026-12-16T03:24:17.766117+00:00",
+ "close_time": "2026-12-16T06:10:08+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.284037,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000973,
+   "in": 3335,
+   "out": 1280,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.0126,
+   "in": 2400,
+   "out": 780,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.028204,
+   "in": 6132,
+   "out": 1594,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003577,
+   "in": 28268,
+   "out": 1501,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024468,
+   "in": 32626,
+   "out": 2410,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023822,
+   "in": 24695,
+   "out": 2705,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.18972,
+   "in": 15330,
+   "out": 6420,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000673,
+   "in": 1899,
+   "out": 966,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-16T06:10:08+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-16T03:25:27.067088+00:00",
+ "num_forecasters": 319,
+ "open_time": "2026-12-16T03:10:08+00:00",
+ "post_id": 47124,
+ "prediction": 0.40101223223804183,
+ "quality": {
+  "boost": [],
+  "check": [
+   {
+    "kind": "DATE",
+    "why": "The reasoning says the changelog has \"40+ entries in 11 days,\" but the research puts its history at about one week (announced around Dec 10\u201311, with entries from Dec 9 to 15), so the span is miscounted."
+   }
+  ],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47375,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.5,
+   "question_id": 47375,
+   "reasoning": "(a) About 10 days until the Dec 26 (UTC) snapshot that determines resolution. Today is Dec 16.\n\n(b) The assistant's framing treats \"no entry scheduled\" as a No status quo. That is misleading. The changelog is a high-frequency channel, with more than 40 entries in 11 days. The true status quo is continued frequent posting, which then thins out over the holiday. Entries are not usually scheduled publicly in advance, so the absence of a scheduled entry says little.\n\n(c) No scenario: Anthropic's holiday slowdown covers Dec 24-25 as it did in 2025, when the newsroom and platform notes were silent from Dec 19/20 to Jan 5/10. The changelog goes quiet from about Dec 22 to Dec 26. Entries are batched into weekly roundups dated the 23rd or earlier, or after the 26th. The model freeze reduces the chance of launches.\n\n(d) Yes scenario: At this volume (~4 per day), even a heavily reduced holiday pace likely leaves at least one entry across two days. Possible entries include a Claude Code or app feature, a small API change, a retirement notice, a docs update, or a holiday promotion. Claude apps, Claude Code and the Platform all feed the page, and Anthropic is now a public company with a large staff. Dec 24 is a Thursday and a normal working day for many people. Some teams may ship small items that day.\n\nConsiderations:\n- Frequency of about 4 per day over the early December sample suggests a baseline of at least 20 entries per week. Holiday volume might fall by 80-90%, which still leaves an expected 0.5-1.5 entries across Dec 24-25.\n- Christmas Day itself is very unlikely to see an entry. Dec 24 is the main chance.\n- In 2025, Claude Code shipped releases through the holidays, and the Claude apps did announce things around Dec 18-23. Those 2025 platform notes were quiet only from Dec 19 to Jan 5, though.\n- The changelog is new and appears to be partly backfilled and curated, with roundup posts. Entries seem to be written by a content team that may take time off.\n- This is a fictional or future scenario, with uncertainty about how entries are labeled.\n\nI estimate about a 50% chance of an entry dated Dec 24 or 25.\n\nProbability: 50%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.5,
+   "question_id": 47375,
+   "reasoning": "(a) Today is Dec 16, 2026 and resolution is based on the page as of Dec 26 UTC, so about 10 days remain.\n\n(b) The status quo is that no entry is currently dated Dec 24 or 25, so nothing is scheduled and the default is No. The status quo here is not static, though. The changelog is a high-frequency channel, with 40+ entries in 11 days, so the status quo is really a continuing stream of entries. The question is whether that stream pauses for two specific days.\n\n(c) No scenario: Anthropic slows down for the holidays. Entries stop around Dec 19\u201323, perhaps with a final \"also shipped this week\" roundup dated Dec 22 or 23, and then resume in January. Dec 24 is a Thursday and Dec 25 is a Friday, and the 2025 pattern had no newsroom items from Dec 20 to Jan 10 and no Platform release notes from Dec 19 to Jan 5. Given that history, this is quite plausible.\n\n(d) Yes scenario: the changelog is a lightweight, multi-product feed (apps, Claude Code, Platform) with about 4 entries per day. Even a skeleton staff could post a small item on Dec 24, such as a feature rollout, a holiday usage promotion, a retirement notice, or a documentation update. Any model launch or a gray-tested Opus 5.6 would also count. Anthropic shipped Claude Code updates over Christmas 2025, and product teams often ship small changes on Dec 24. Two days give two chances, and any entry type counts.\n\nWeighing these: at about 4 entries per day across many teams, the chance that at least one lands on Dec 24 is meaningful. Dec 25 itself is likely quiet. The changelog also appears to include Claude apps and Claude Code, which ship frequently, and Claude Code had releases on Dec 24 and 25 in 2025. If Claude Code release notes are mirrored in the main changelog, Yes is more likely, but the question says Claude Code release notes do not count. Platform releases slow down more. The 2025 holiday slowdown was strong for the formal channels. However, a feed with this much volume, plus a post-IPO company in a competitive race, suggests roughly even odds on Dec 24. I estimate about 50%.\n\nProbability: 50%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.62,
+   "question_id": 47375,
+   "reasoning": "(a) Today is Dec 16, 2026 and resolution is based on the page as of Dec 26 UTC. That leaves about 10 days, and the window itself opens in 8 days.\n\n(b) The status quo is ambiguous. The page currently publishes almost daily, so \"nothing changes\" means continued frequent posting. That points toward Yes, although the research assistant frames the status quo as \"nothing scheduled, so No.\" Nothing is ever scheduled publicly, so I don't give that framing much weight.\n\n(c) No scenario: Anthropic's holiday freeze applies to the changelog too. The last entry is around Dec 22\u201323, and the next comes after Jan 2. Dec 24 is a Thursday and Dec 25 is Christmas, so staff are off. The 2025 precedent (no newsroom items Dec 20\u2013Jan 10, no platform notes Dec 19\u2013Jan 5) supports this. The model hold also removes the launch-driven entries.\n\n(d) Yes scenario: with 40+ entries in 11 days, the changelog is a high-frequency feed covering the apps, Claude Code, and the Platform. Small items such as a feature rollout, a retirement notice, an integration update, or a holiday usage promotion could land on Dec 24, which is a normal working day for some teams. Entries are sometimes dated for the day they were written, and the page has already shown Saturday entries. A weekly roundup could also carry one of those dates.\n\nConsiderations:\n- The rate of about 4 entries per day, including weekends, is very high. Even if the rate falls by 90% over the holidays, at least one entry across two days is plausible.\n- The 2025 Claude release notes did go quiet around the holidays. But that slowdown was measured against a much lower baseline, and the new changelog seems to include minor items such as the Admin API tags and the IP allowlist.\n- Dec 24 is more likely than Dec 25. Anthropic's apps and Claude Code ship constantly, and Claude Code activity in late December 2025 was substantial, with a Dec 2025 usage promotion.\n- Entries may be backdated or batched, and a marketing-led changelog may be thinner. Also, 40 entries in 11 days may include a launch burst around the page's debut, which would inflate the baseline.\n\nI estimate about 60% for Dec 24 and 20% for Dec 25 given none on Dec 24, which gives roughly 65%. Allowing for the freeze risk and the new-page burst, I settle a bit lower.\n\nProbability: 62%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.35,
+   "question_id": 47375,
+   "reasoning": "(a) **Time left:** About 10 days. The window is December 24\u201325, and resolution uses the page as it appears on December 26, 2026 (UTC).\n\n(b) **Status quo:** Nothing is scheduled for December 24 or 25. Anthropic's earlier release channels went quiet over the holidays: no newsroom items December 20 to January 10, and no Platform release-note entries December 19 to January 5. If that pattern holds, no entry carries those dates and the question resolves No.\n\n(c) **No scenario:** The team ships a last batch around December 21\u201323, possibly with a weekly roundup or a holiday promotion post dated December 22 or 23. Then the changelog pauses until early January. Nothing dated December 24 or 25 appears by the December 26 snapshot.\n\n(d) **Yes scenario:** Any one of these would do it:\n- A Christmas Eve ship from a team such as Claude Code, the apps or the Platform.\n- A holiday usage promotion entry dated by its December 25 effective date. In 2025, double usage limits started December 25.\n- A Friday roundup labeled December 25. The earlier roundup was labeled Friday, December 11.\n- An entry added on December 26 but dated December 24 or 25. This counts as long as it appears on the page by the December 26 snapshot.\n- A surprise Opus 5.6-class launch before year-end.\n\n**Rationale:**\n- **Against Yes:** The holiday freeze is strong. Anthropic's earlier release channels went fully dark around Christmas, and December 25 is a federal holiday.\n- **For Yes:** This changelog is different from those channels.\n  - It runs at very high frequency, about four entries a day.\n  - It pools many product surfaces, which raises the chance that something ships on Christmas Eve, a weekday.\n  - Date labels may reflect when something shipped or took effect rather than when it was posted.\n  - Claude Code in particular has historically shipped near the holidays.\n  - Post-IPO competitive pressure adds a little to the chance of a late-December model launch, though \"safeguards on hold\" cuts against it.\n- **Balance:** I weight the status-quo freeze heavily but keep meaningful probability for Yes.\n\nProbability: 35%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.25,
+   "question_id": 47375,
+   "reasoning": "(a) **Time left:** About 10 days. The window is December 24\u201325, 2026, and resolution uses the page as it appears on December 26, 2026 (UTC).\n\n(b) **Status quo:** No entry is scheduled or announced for December 24 or 25. Anthropic's historical pattern is a full holiday freeze: in 2025, no newsroom items between Dec 20 and Jan 10, and no platform release notes between Dec 19 and Jan 5. The default outcome is No.\n\n(c) **No scenario:** Anthropic ships its last pre-holiday items around Dec 21\u201323. That could include an \"Also shipped this week\" roundup and possibly a holiday usage promotion announced in advance. The company then observes its usual year-end shutdown, and the changelog stays silent from about Dec 23 until early January. As a newly public company, it has little reason to push changes over Christmas.\n\n(d) **Yes scenario:** Any one of these would be enough:\n- A Christmas-Day promotion (like the 2025 double-usage offer starting Dec 25) gets a changelog entry dated the day it takes effect.\n- An Opus 5.6-class launch or a small Claude Code or app update lands on Thursday Dec 24.\n- A weekly roundup is dated Dec 24, the last working day of that week.\n\n**Rationale:**\n- **For Yes:** The changelog is extremely active, with 40+ entries in 11 days and some weekend posts. Dec 24 falls on a Thursday, and some Claude Code activity has historically continued over holidays. The window also spans two days, so a single entry of any type is enough.\n- **For No:** Every comparable Anthropic channel went fully dark in late December 2025. Christmas Eve and Christmas Day are standard company holidays. Holiday announcements tend to be posted before the holiday rather than on it.\n- **Gaps:** The page is only about a week old, so it has no holiday history of its own.\n\nWeighting the strong institutional freeze pattern against the page's high cadence and the chance of a promotion-dated entry, I put Yes at roughly a one-in-four chance.\n\nProbability: 25%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.42,
+   "question_id": 47375,
+   "reasoning": "**(a) Time left:** The window is December 24\u201325, 2026, and resolution uses the page as it stands on December 26 (UTC). That is about 10 days from today, December 16.\n\n**(b) Status quo:** Nothing is scheduled or announced for December 24 or 25. If nothing changes, no entry carries those dates and the question resolves No.\n\n**(c) No scenario:** Anthropic winds down for the holidays as it did in 2025. Then the newsroom had no item dated December 20 to January 10, and Platform release notes had no entry from December 19 to January 5. The last pre-holiday entries, including any holiday promotion or roundup, are dated December 22 or 23. Nothing new appears until early January.\n\n**(d) Yes scenario:** Any of these would produce an entry dated December 24 or 25:\n- **A roundup.** The page publishes \"Also shipped this week\" roundups, and the December 7\u201311 one was dated Friday the 11th. A holiday-week roundup could be dated Thursday the 24th or Friday the 25th.\n- **A holiday promotion.** In 2025, Anthropic doubled Pro and Max usage limits from December 25 to 31. A 2026 repeat could get an entry dated on its start day.\n- **Small ships on December 24.** It is a Thursday and partly a working day, so minor app or Claude Code-surfaced updates could land.\n- **A model launch.** Prediction markets give roughly even odds of an Opus 5.6-class launch before year-end. If it falls in this window, it would create several entries.\n\n**Rationale:**\n\nReasons to lean No:\n- Anthropic's history points strongly toward a holiday freeze.\n- Post-IPO caution may reinforce that.\n- The status quo is No.\n\nReasons a Yes is still plausible:\n- This changelog runs at about 4 entries a day and has published on weekends, so it is a very different channel from the old release notes.\n- It aggregates many surfaces, including the apps, Claude Code and the Platform.\n- December 24 is a weekday.\n- The roundup-dating convention, which may stamp entries on Fridays, is a real path to Yes.\n- Even a heavy slowdown might leave one entry across the two days.\n\nUncertainties:\n- I cannot tell whether date labels reflect when something shipped or when it was posted.\n- The page is only about a week old, so it has no holiday history of its own.\n\nWeighing these, I put the probability slightly below even.\n\nProbability: 42%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.37,
+   "question_id": 47375,
+   "reasoning": "**(a) Time left:** About 10 days. The window is December 24\u201325, 2026, and resolution uses the page as it appears on December 26, 2026 (UTC).\n\n**(b) Status quo:** Nothing is scheduled or announced for December 24\u201325. Anthropic's other release channels went dark over the 2025 holidays: the newsroom carried nothing from December 20 to January 10, and the Platform release notes had nothing from December 19 to January 5. The status quo therefore leans No.\n\n**(c) No scenario:** Anthropic winds down around December 18\u201323, perhaps with a holiday promotion or a \"week of December 21\" roundup dated December 22 or 23. The changelog then stays quiet until the following week or early January. Any model launch slips into 2027 or lands outside the window.\n\n**(d) Yes scenario:** Any one of these would do it:\n- A small entry appears on Christmas Eve (a Thursday, which many teams treat as a half-workday), such as a bug-fix feature, a beta flag, a retirement notice or a documentation update.\n- A holiday promotion is dated on its start day, as the 2025 double-usage promo started on December 25.\n- A roundup is labeled with December 24 as its date.\n- An Opus 5.6-class launch arrives on a holiday-adjacent day.\n\n**Rationale:**\n- **Toward Yes:**\n  - The changelog is very high-frequency, at roughly 4 or more entries per day in December.\n  - It has already posted on a Saturday.\n  - It aggregates many surfaces: apps, Claude Code, Platform, Enterprise admin features and Cowork. That makes a single stray entry over two days plausible even under a heavy slowdown.\n  - Claude Code itself shipped versions over the 2025 holidays, and some of that activity could surface on the main changelog.\n  - The 2025 promotion's December 25 start date is a mild hint that a dated holiday item is possible.\n- **Toward No:**\n  - The strong historical holiday freeze in Anthropic's other channels.\n  - Christmas Day is almost certainly dead.\n  - Post-IPO caution may reduce discretionary releases.\n  - Holiday announcements tend to be posted before the holiday.\n  - The page is new and curated, and editors are likely to batch late-December items into a pre- or post-holiday roundup.\n- **Uncertainties:** Whether roundups or timezones could produce a December 24 label is unclear.\n\nOn balance, Christmas Eve gives a meaningful but below-even chance, and Christmas Day adds little.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.37,
+   "question_id": 47375,
+   "reasoning": "(a) **Time left:** The window is December 24\u201325, 2026, and resolution uses the page as it appears on December 26 (UTC). That is about 10 days from today, December 16.\n\n(b) **Status quo:** No entry is scheduled or announced for December 24 or 25. If nothing changes, the question resolves No.\n\n(c) **No scenario:** Anthropic follows its 2025 pattern. Last year its newsroom carried nothing dated December 20 to January 10, and its Platform release notes had nothing from December 19 to January 5. In this scenario the team posts a last batch or roundup around December 21\u201323, possibly including any holiday promotion. A deploy freeze then runs through the new year, and nothing carries a December 24 or 25 label.\n\n(d) **Yes scenario:** The changelog keeps its very high pace through Thursday, December 24, which is still a working day for many staff. Several things could produce a qualifying entry:\n- a small app, Claude Code or admin feature ships that day;\n- a holiday promotion (like 2025's doubled limits from December 25) is logged as \"now live\" on December 24 or 25;\n- an Opus 5.6-class launch slips into Christmas week;\n- an entry gets a December 24 date label because of time-zone handling.\n\n**Rationale:**\n\nThe case for Yes rests on volume and breadth:\n- The changelog is producing more than 40 entries in 11 days, roughly 3\u20134 per working day.\n- It has posted on weekends at least once.\n- It covers many surfaces (apps, Code, Platform), so even a thin holiday staff could produce one entry.\n- December 24 is a Thursday, not a weekend day.\n\nThe case for No is stronger on precedent:\n- Anthropic's documented 2025 behaviour was a complete pause from about December 19\u201320 onward on its release channels.\n- Big tech companies commonly impose holiday code and deploy freezes.\n- Anything planned for the holidays, such as a promotion, tends to be announced beforehand, often on December 22\u201323.\n- Amodei has said new frontier models are on hold, which lowers the chance of a holiday model launch. Markets still price that at roughly even odds by year end, but a launch would more likely land before December 24.\n- The page has only about a week of history, so there is no holiday track record for this channel. Weighting toward the status quo and the company's past holiday quiet tilts this to No.\n\nThe page's sheer volume and the chance of a promotion entry keep Yes substantial.\n\nProbability: 37%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Claude changelog entry dated Dec 24 or 25, 2026**\n\n**Current state**\n- The changelog is new. Anthropic announced it on X, and it covers the Claude apps, Claude Code, and the Claude Platform, with filters and RSS. Claude's account announced a changelog at claude.com/changelog covering Claude apps, Claude Code, and Claude Platform. The announcement appears to date from about Dec 10\u201311, 2026, so the page has roughly one week of history.\n- Entries on the page are dated almost daily, including weekends in some cases. Aggregators list claude.com entries labeled Dec 9, Dec 10, Dec 11, Dec 12, Dec 13, and Dec 14, 2026. One aggregator also lists Dec 15 items, so the page was still being updated on Dec 15. For example, a roundup titled \"Also shipped this week: December 7\u201311\" appears on the page, and one of its entries is labeled Dec 11, 2026.\n- Shipping has been active. Recent items include the Admin API for project tags, Claude Enterprise IP allowlist API (beta), Claude Tag GitHub read-only access, and Dispatch in Cowork retirement. The Claude Platform release notes show a Dec 9 release and a Dec 3 release, which are separate from the changelog page.\n- Calendar: Dec 24, 2026 is a Thursday and Dec 25, 2026 is a Friday (Christmas Day). Both fall in the window.\n\n**Scheduled before close (Dec 26 snapshot)**\n- I found no changelog entry scheduled for Dec 24 or 25. The only dated items I found in the period are Claude Desktop settings that stop being accepted on Dec 17, 2026, which is outside the window. Standalone Claude Design was also announced to close by Dec 14, which is also before the window.\n- I found no announced holiday launches or embargoes.\n\n**Base rate**\n- I could not find any historical holiday pattern for the Claude changelog, because the page is about a week old. I also found no record of Anthropic entries on Dec 24 or 25 in earlier years.\n- The Claude Code changelog, which is excluded from this question, shows entries on several weekdays in early December, with some gaps (for example, no clear entries for Dec 5\u20138 in the listing I saw).\n- Entries seem to come on most working days, but I could not confirm whether they continue through the holiday period.\n\n**Resolution if nothing changes**\n- Nothing is scheduled, so the status quo is no entry labeled Dec 24 or 25, which resolves No.\n- A Yes would need an unscheduled release or documentation update on a holiday, or a weekly roundup post labeled with one of those dates. The page's labeling rules for roundups are not clear from what I found.\n- Only the unfiltered claude.com/changelog page (or the RSS feed if the page fails to load) counts. Claude Code release notes and the Platform and support release notes do not count unless they also appear on the main changelog.\n\n**Gaps**\n- No holiday-period base rate for this page.\n- No confirmation of whether the page will be updated on Dec 24 or 25.\n- I did not check the page directly. Everything above comes from search snippets and third-party aggregators, which sometimes show different dates from the page itself.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (partly checked):** A search snippet of claude.com/changelog, indexed as \"0 days ago,\" shows current entries, including Claude profiles and usernames, in beta, now come with Max plans and Salesforce in Claude is now generally available. The snippet shows no date labels, so I could not confirm the Dec 9\u201315 labels the first rundown reports. I did not load the page.\n\n**Base rate:** The changelog is about a week old, so it has no holiday history of its own. The closest comparison is the 2025 holiday period. All Claude Pro ($20/month) and Max subscribers receive double their usual usage limits from December 25th through December 31st. That was a promotion, and I did not find whether it appeared on a dated changelog. A separate launch, the Claude Chrome plugin, came in late December 2025, but no source gives a Dec 24 or 25 date for it. I found no record of Anthropic release entries dated Dec 24 or 25 in 2024 or 2025.\n\n**Strongest evidence against Yes:**\n- Holiday announcements tend to land before the holiday. The 2025 promotion was announced before December 25th. A similar 2026 post dated Dec 22\u201323 would not count.\n- Nothing scheduled for Dec 24 or 25 turned up. The only dated item I found, Desktop settings ending Dec 17, falls outside the window.\n- Weekly roundup labeling is unclear, so a roundup could go either way.\n\n**Already decided?** Nothing I found suggests so. No entry labeled Dec 24 or 25 is visible, and the window has not opened. Items I found are dated before the window.\n\n**What I could not find:**\n- Any date labels on the live changelog page.\n- Whether the 2025 holiday promotion or Chrome launch was posted to a dated changelog entry.\n- Any 2024 holiday pattern for Anthropic release notes.\n- Whether the page is updated on Dec 24 or 25, 2026.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-16T03:24:48.118366+00:00",
+ "scheduled_resolution_time": "2026-12-26T12:00:00+00:00",
+ "status": "forecast",
+ "title": "Will Anthropic publish at least one Claude changelog entry dated December 24 or 25, 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47124"
+}
