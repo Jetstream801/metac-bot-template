@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-16T06:11:30.600995+00:00",
+ "close_time": "2026-12-16T09:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.226462,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000592,
+   "in": 2987,
+   "out": 587,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.008178,
+   "in": 1689,
+   "out": 480,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.018816,
+   "in": 5078,
+   "out": 866,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003286,
+   "in": 25906,
+   "out": 1390,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024639,
+   "in": 35982,
+   "out": 2081,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.023794,
+   "in": 25897,
+   "out": 2408,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.14634,
+   "in": 12695,
+   "out": 4778,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000817,
+   "in": 2101,
+   "out": 1214,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-16T09:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-16T06:12:29.015098+00:00",
+ "num_forecasters": 296,
+ "open_time": "2026-12-16T06:00:00+00:00",
+ "post_id": 46951,
+ "prediction": 0.08533798859986141,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47205,
+ "rationales": [
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.05,
+   "question_id": 47205,
+   "reasoning": "(a) About 22 days remain, from December 16, 2026 to January 7, 2027.\n\n(b) The status quo is No. Trump's post is the only source for the claim. The SEC has stayed silent for about 18 days, and nothing is scheduled on this topic.\n\n(c) No scenario: the SEC says nothing, or Atkins makes only passing remarks using the term \"super intelligence\" without saying the SEC is considering a requirement. The holiday period slows regulatory activity, and the SEC has no clear authority to dictate wording. Quietly dropping the idea is likely.\n\n(d) Yes scenario: Atkins is asked about Trump's post in an interview or at a hearing. He says the SEC is \"looking at\" or \"considering\" the term in filings, perhaps to please the President. Alternatively, the SEC adds a request for comment or an agenda item. Atkins is politically aligned with Trump, so a deferential \"we're examining it\" remark is plausible. Resolution is also lenient, since a statement that the SEC is \"examining\" the idea would count. Even so, 18 days of silence suggests the SEC is avoiding the topic.\n\nThe research is uncertain, but I put the chance of a qualifying statement at about 5%.\n\nProbability: 5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.05,
+   "question_id": 47205,
+   "reasoning": "(a) Time left: about 22 days, from 2026-12-16 to 2027-01-07.\n\n(b) Status quo: No. The SEC has made no public statement about considering a requirement. Trump's post alone does not satisfy the criteria.\n\n(c) No scenario: The SEC and Atkins stay silent, or Atkins uses the term only in his own speeches. Holiday season slows agency activity. Atkins's authority over filers' wording is questionable, and a mandate for filings would normally require a rulemaking process that has no sign of starting. The term stays confined to federal agency usage under the executive order.\n\n(d) Yes scenario: Atkins, asked in an interview or at a hearing, says the SEC is \"looking at\" or \"considering\" the term in filings, to please the President. Alternatively, the SEC adds a request for comment to a rule agenda or release. Atkins is politically aligned with Trump, so a loose, accommodating remark is possible. The question's wording is lenient: \"examining or considering\" counts. But 18 days have passed with no response, and the window is short and falls over the holidays.\n\nSome details in the research look odd, such as dates in the future and aggregator claims, but I take the facts as given. The risk of a loosely worded Atkins comment counting as Yes is real but small. The lack of any response in the first 18 days suggests the SEC is deliberately ignoring the post.\n\nProbability: 5%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.04,
+   "question_id": 47205,
+   "reasoning": "(a) About 3 weeks (22 days) remain, from 2026-12-16 to 2027-01-07.\n\n(b) The status quo is No. The SEC has made no statement, and only Trump has said anything publicly. Atkins and the SEC have said nothing about considering such a requirement.\n\n(c) The SEC stays silent, or Atkins deflects. The holidays arrive, there is no open meeting or proposal on the topic, and the 2026 year ends with nothing from the SEC. Trump's post gets treated as a joke or an offhand remark. The SEC may use the term in its own materials, but that does not count.\n\n(d) Atkins is asked about Trump's post in an interview or at a hearing and says the SEC is \"looking at\" or \"considering\" it. Alternatively, the SEC posts a statement saying it is examining how to incorporate the term into filings. Because the White House wants it, an SEC statement is possible, but a rule proposal is very unlikely in 3 weeks.\n\nThe post came on Nov 28, and about 2.5 weeks have passed with no SEC response. That silence suggests the SEC is not eager to act. Atkins could still be asked about it, and a loose \"we're looking at it\" would resolve Yes. But the requirement is specific: it must apply to filings, and the statement must come from the SEC or Atkins. Some of the assistant's reports, such as the aggregator claims, look unreliable. I put the probability at about 4%.\n\nProbability: 4%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.1,
+   "question_id": 47205,
+   "reasoning": "(a) **Time left:** About 3 weeks, from December 16, 2026 to January 7, 2027. The window includes the holiday period, when the SEC typically has little public activity.\n\n(b) **Status quo:** No. The only source for the claim is Trump's November 28 Truth Social post. Neither the SEC nor Atkins has said they are considering a filing requirement. Atkins' November 9 use of \"super intelligence, or SI\" is usage, not a proposal.\n\n(c) **No scenario:** The SEC stays quiet through the holidays. At most it keeps using \"SI\" internally, as its own task force and EO 14434 already require. Atkins avoids committing to a mandate on private filers, which would clash with his deregulatory, minimal-disclosure philosophy and raise questions about the SEC's authority. Or he simply doesn't address it before January 7.\n\n(d) **Yes scenario:** Atkins, a loyal appointee, is asked in an interview, speech or press appearance about Trump's post. He says the staff is \"looking at\" or \"considering\" requiring \"SI\" terminology in filings, such as risk-factor disclosures. Alternatively, the SEC issues a statement or request for comment to show responsiveness to the President. A casual \"we're examining it\" remark would likely count.\n\n**Rationale:** Several factors raise the chance above negligible:\n- The President explicitly named Atkins.\n- The SEC already embraces SI branding internally, with a task force, a Chief SI Officer and SI language in speeches.\n- The resolution bar is low: a public statement of \"considering\" suffices.\n\nSeveral factors keep it low:\n- There has been no SEC follow-up in 18 days.\n- There is no precedent for mandating technology terminology in filings, and the legal footing is doubtful.\n- Atkins' regulatory philosophy runs against new disclosure mandates.\n- The holiday period is short and quiet.\n- Presidential social-media pronouncements often don't translate into quick agency statements.\n\nWeighting the status quo, I land around 10%.\n\nProbability: 10%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.11,
+   "question_id": 47205,
+   "reasoning": "(a) **Time left:** About 3 weeks (from December 16, 2026 to January 7, 2027). The window covers the holiday period, when SEC activity and public appearances slow down.\n\n(b) **Status quo:** No. Neither the SEC nor Atkins has said they are considering a requirement to use \"super intelligence\" in filings. The only source for the claim is Trump's November 28 Truth Social post, and that alone does not count.\n\n(c) **No scenario:** The SEC stays silent or keeps using \"SI\" only internally. If asked, Atkins gives a vague answer that stops short of \"considering a requirement,\" or deflects. Nothing appears on the regulatory agenda, in the Federal Register or at an open meeting before January 7. Atkins's deregulatory leanings, First Amendment concerns about compelled speech in disclosures, and the absence of any precedent all argue against quick action.\n\n(d) **Yes scenario:** In an interview, speech or press statement, Atkins says the SEC is \"looking at\" or \"considering\" requiring \"SI\" in place of \"AI\" in filings. Another route is the SEC announcing staff guidance development or a request for comment. Either would satisfy the low bar of \"examining or considering.\"\n\n**Rationale:**\n\nSeveral things raise the odds above negligible:\n- The SEC has shown eagerness to align with the administration on this term. It created an internal SI Task Force and a Chief SI Officer.\n- Atkins himself used \"super intelligence, or SI\" in his November 9 roundtable remarks.\n- A Truth Social post naming Atkins creates pressure for him to respond.\n- The resolution bar is low: merely saying the SEC is \"considering\" the idea would count.\n\nSeveral things keep the probability low:\n- About 18 days have passed with no SEC response.\n- A mandate on corporate wording has no precedent and raises legal problems.\n- The September executive order covers only federal agencies.\n- Little time remains, and it falls over the holidays.\n- Even earlier executive-order-driven terminology changes, such as \"gender\" to \"sex,\" took months to over a year to reach agency rulemaking.\n\nWeighting the status quo heavily, I put the probability in the low teens.\n\nProbability: 11%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.09,
+   "question_id": 47205,
+   "reasoning": "(a) **Time left:** About 3 weeks, until January 7, 2027. Much of that falls over the year-end holidays, when SEC activity and public appearances are light.\n\n(b) **Status quo outcome:** No. As of December 16, neither the SEC nor Chairman Atkins has said they are developing, examining or considering a requirement to use \"super intelligence\" or \"SI\" in filings. Only Trump's November 28 Truth Social post claims this, and that does not count.\n\n(c) **No scenario:** The SEC stays silent through the holidays, or Atkins keeps using \"SI\" in his own remarks without saying the agency is considering requiring it in filings. The SEC might also handle the matter informally through staff practice or internal usage, which falls short of the resolution criteria. The question resolves No.\n\n(d) **Yes scenario:** In an interview, speech or press response, Atkins says the agency is \"looking at\" or \"examining\" requiring \"SI\" terminology in some filing type, such as risk-factor disclosures. Or the SEC posts a request for comment or a regulatory agenda item on the topic. Atkins is aligned with the administration, so a loose \"we're considering it\" remark would be enough.\n\n**Rationale:**\n\nFactors pointing toward Yes:\n- Atkins is a Trump appointee.\n- The SEC already uses \"SI\" internally, with an SI Task Force and a Chief SI Officer.\n- The September executive order pushes agencies toward the terminology.\n- The resolution bar is low: a public statement that the SEC is considering the idea would suffice. If a reporter asks Atkins directly, an accommodating answer is plausible.\n\nFactors pointing toward No:\n- The SEC has been silent for 18 days since Trump's post, which suggests reluctance or indifference.\n- Commentators doubt the agency has authority to mandate wording for private filers.\n- There is no precedent for the SEC mandating a technology term in filings.\n- The executive order applies only to federal agencies.\n- I found no scheduled open meeting, proposal or Atkins speech on the topic before the deadline.\n- The holiday period leaves few occasions for Atkins to comment.\n\nGiven heavy weight on the status quo, a low probability is appropriate. I keep a meaningful tail for an offhand qualifying remark.\n\nProbability: 9%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.09,
+   "question_id": 47205,
+   "reasoning": "(a) **Time left:** About 3 weeks, from December 16, 2026 to January 7, 2027. Most of that window falls in the holiday period, when SEC activity and public appearances are light.\n\n(b) **Status quo outcome:** No. Neither the SEC nor Chairman Atkins has publicly said they are developing, examining or considering a requirement to use \"super intelligence\" or \"SI\" in filings. The only source for the claim is Trump's November 28 Truth Social post, which does not count under the criteria.\n\n(c) **No scenario:** The SEC keeps saying nothing, or Atkins sidesteps questions. The post fades as the President moves on. The SEC keeps using \"SI\" internally under the September 2026 executive order (EO 14434), which binds federal agencies only, and does not extend it to filers before January 7.\n\n(d) **Yes scenario:** A reporter or member of Congress asks Atkins about Trump's post, and he answers something like \"we're looking at how terminology is used in disclosures.\" Alternatively, the SEC issues a brief statement that it is examining the matter. Either would count, and no formal proposal is needed.\n\n**Rationale:**\n- **Reasons Yes is plausible:**\n  - The bar is low. Saying the SEC is \"examining\" or \"considering\" the idea would be enough.\n  - Atkins is closely aligned with the administration.\n  - The SEC already has an SI Task Force and a Chief SI Officer, and Atkins used \"super intelligence, or SI\" in his November 9 remarks.\n  - Trump said the change would come \"soon.\"\n- **Reasons against:**\n  - There has been 18 days of silence since the post, despite press requests for comment.\n  - Atkins favors minimal disclosure requirements, and requiring specific wording in filings would cut against that.\n  - Compelling companies to use a term raises legal doubts and has no precedent I could find.\n  - Trump's complaint was aimed at Fox News, which the SEC does not regulate.\n  - The window is short and covers the holidays.\n  - Presidential social-media statements often go unimplemented. Where executive orders have driven wording changes in agency rules, it has taken months to over a year, and those changes bound the agencies' own regulations rather than outside filers.\n\nGiven the weight owed to the status quo, a Yes requires a fairly specific public remark from Atkins or the SEC within three quiet weeks, which I think is unlikely.\n\nProbability: 9%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.11,
+   "question_id": 47205,
+   "reasoning": "**(a) Time left:** About 3 weeks, from December 16, 2026 to January 7, 2027. Most of that window falls in the holiday period, when SEC activity and public appearances are usually light.\n\n**(b) Status quo:** No. Only President Trump has claimed the SEC will mandate the term. Neither the SEC nor Chairman Atkins has said it is developing, examining or considering a requirement for filers, and 18 days have passed since the November 28 post without any comment.\n\n**(c) No scenario:** The SEC keeps quiet through the holidays. Or it keeps using \"super intelligence\" internally (its SI Task Force, Chief SI Officer, roundtables) without saying it is considering a filing requirement. Any later action, such as staff guidance or comment letters, comes after January 7 or is worded too vaguely to count.\n\n**(d) Yes scenario:** A reporter asks Atkins about Trump's post in a TV interview, at a year-end event or during a speech. Wanting to stay aligned with the White House, he says something like \"we're looking at how filers describe these technologies, including requiring SI terminology.\" Alternatively, the SEC issues a short statement or puts an item on its regulatory agenda.\n\n**Rationale:**\n\nFactors that raise the odds of Yes:\n- Atkins has visibly gone along with the September executive order. The SEC has rebranded its AI work as \"SI\" internally, and he said \"super intelligence, or SI\" in his November 9 remarks.\n- The resolution bar is low. A single public remark that the SEC is \"considering\" or \"examining\" a requirement would suffice.\n\nFactors that lower them:\n- Atkins is a deregulatory chairman. Requiring specific wording in filings has no precedent and raises compelled-speech and statutory-authority problems.\n- The executive order covers only federal agencies, not private filers.\n- Trump's post was mainly aimed at Fox News, which the SEC does not regulate.\n- The SEC declined to comment when first asked, which suggests it prefers to avoid the issue.\n- Comparable executive-order-driven wording changes, such as the \"gender\" to \"sex\" amendments, took months to over a year to reach agency rulemaking, and none of them bound outside filers.\n- The window is short and falls over the holidays.\n\nWeighting the status quo heavily, I put the odds at roughly 10\u201312%, with the remaining chance coming mostly from an offhand Atkins comment in response to questioning.\n\nProbability: 11%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: SEC \"super intelligence\" terminology question (as of 2026-12-16)**\n\n**Current state**\n- On November 28, 2026, President Trump posted on Truth Social that SEC Chairman Paul Atkins \"will soon be making that term mandatory,\" in a post criticizing Fox News host Shannon Bream's use of \"artificial intelligence\" (Bloomberg reported the post). The statement came from the President, not the SEC or Atkins.\n- Coverage agrees the SEC has not formally acted. Benzinga reported that the SEC has not announced any such requirement. Anadolu Agency reported that Trump gave no start date or enforcement method, and the SEC has not commented. The Hill's requests for comment from the SEC and White House got no immediate response. I found no later SEC statement from Atkins in the results.\n- Some outlets say more than the mainstream reporting does. One aggregator says the SEC announced new disclosure rules requiring companies to use specific 'super intelligence' benchmarks, and another claims the SEC's 2027 Examination Priorities, released in October 2026, used the term. These claims conflict with the mainstream reporting and I could not verify them against SEC documents, so I would treat them as unreliable.\n- The SEC does use the term internally. Its own \"Super Intelligence at the SEC\" page describes an SI Task Force created in August 2025 and a Chief SI Officer, but sets no rule for corporate disclosures.\n- The legal basis is limited. Trump's September 29, 2026 executive order (EO 14434) directs federal agencies to use the terms. The directive does not require private companies, broadcasters or members of the public to adopt the terminology.\n- Commentators note the SEC has other tools short of a rule. It can define terms and treat alternative phrasing as potentially misleading, issue guidance, review filings, or ask non-compliant filers to explain their choices. A guidance or comment-letter approach would not necessarily be a \"proposal or request for public comment,\" which matters for resolution.\n\n**Scheduled events before January 7, 2027**\n- I found no scheduled SEC open meeting, proposal, comment deadline, or Atkins speech on this topic. I did not check the SEC's regulatory agenda or the Federal Register, so this is a gap rather than confirmed absence.\n- An SEC \"Super Intelligence\" roundtable was reportedly held November 9, 2026, before Trump's post. I did not find a follow-up date.\n\n**Base rate**\n- I found no precedent in the results of the SEC mandating a product or technology term in filings. The closest is the EO-driven federal usage, which applies only to agencies. Presidential statements about agency actions are not a reliable predictor of rulemaking timing. I could not find a systematic base rate for presidential social-media announcements becoming SEC proposals within a given window.\n\n**Resolution if nothing changes**\n- Under the criteria, the question resolves Yes only if the SEC or Atkins publicly says they are developing, examining, or considering such a policy, proposal, or comment request before January 7, 2027. Trump's post alone does not count.\n- If nothing changes, the SEC stays silent or says nothing new, and the question resolves No. Ambiguity exists around how a statement from Atkins would need to be worded to count, and whether a speech or interview remark about \"considering\" the term would suffice.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Primary source (SEC website, Atkins speeches, SEC rulemaking pages):** I found no SEC or Atkins statement after Trump's post. The latest Atkins item is his November 9, 2026 closing remarks at an SEC roundtable, where he used the phrase \"super intelligence, or SI,\" according to the SEC's text of the speech. That is usage, not a proposal to require it. The Hill's requests to the SEC and White House did not immediately receive a response. I did not check the SEC website, Federal Register or regulatory agenda directly.\n\n**Base rate:** I have no systematic count. My search turned up only agency terminology rules tied to an executive order on \"gender\" versus \"sex\" (EO 14168, January 20, 2025):\n- TSA issued a technical amendment replacing \"gender\" with \"sex\" in May 2025. TSA has also determined that this rule is exempt from the notice and comment requirement.\n- SSA issued a similar change on April 2, 2026.\n- FDA's proposed rule was published May 6, 2026, and its comment period was reopened in August 2026.\n\nSo EO-directed wording changes have reached agency rulemaking, but with lags of months to over a year. These rules bind the agencies' own regulations, not outside filers. The question asks about a term required in filings, which has no precedent I could find.\n\n**Strongest evidence against:**\n- Trump's post is the only source for the claim. The president specifically targeted Fox News' use of the term AI in his post, but the SEC does not regulate broadcasters.\n- Commentators doubt the SEC's authority over wording. Brit Hume wrote that no government agency can make any name for it mandatory.\n- The September executive order covers federal agencies only, per the first rundown and Trump's September executive order on \"super intelligence\" applies only to federal agencies, its text shows.\n- Roughly 18 days have passed since the November 28 post with no SEC follow-up that I could find.\n\n**Has it been decided already?** No. Nothing I found shows the SEC has acted. Two cautions: the question sets no start date, so a pre-window Atkins remark would count only if it states the SEC is considering a requirement, which the November 9 speech does not. Also, the aggregator claims the first rundown flagged as unreliable remain unverified.\n\n**Could not find:** any SEC or Atkins statement after November 28; any SEC rulemaking agenda entry, Federal Register notice or open-meeting item on this topic; and a systematic base rate for presidential announcements becoming SEC proposals.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-16T06:11:57.623823+00:00",
+ "scheduled_resolution_time": "2027-01-07T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the SEC publicly consider requiring filers to use the term \"super intelligence\" before January 7, 2027?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46951"
+}
