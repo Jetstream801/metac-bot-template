@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-16T07:28:07.928638+00:00",
+ "close_time": "2026-12-16T10:21:13+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.344331,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001198,
+   "in": 4479,
+   "out": 1500,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.014648,
+   "in": 4514,
+   "out": 562,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.033316,
+   "in": 11198,
+   "out": 1092,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003396,
+   "in": 27000,
+   "out": 1394,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.038413,
+   "in": 65234,
+   "out": 3780,
+   "searches": 3,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.025225,
+   "in": 28715,
+   "out": 4706,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.22692,
+   "in": 27995,
+   "out": 5747,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001215,
+   "in": 3009,
+   "out": 1829,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-16T10:21:13+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-16T07:29:35.434732+00:00",
+ "num_forecasters": 109,
+ "open_time": "2026-12-16T07:21:13+00:00",
+ "post_id": 47125,
+ "prediction": 0.22065276343994975,
+ "quality": {
+  "boost": [],
+  "check": null,
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47376,
+ "rationales": [
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.17,
+   "question_id": 47376,
+   "reasoning": "(a) Time left: about 8 days until the window opens (24 Dec) and 10 days until it closes (26 Dec). The outcome should be known by about 27 Dec.\n\n(b) Status quo: Yani is a Category 2\u20133 cyclone on 15 Dec and is forecast to weaken and dissipate within about 2\u20133 days. No other named system is active. If nothing changes, no named tropical cyclone is present on 24\u201326 Dec, so the answer is NO.\n\n(c) NO scenario: Yani decays to a depression or low by about 18\u201320 Dec. The MJO stays unfavourable and Fiji's 7-day outlook shows no new development. The basin stays quiet through 26 Dec, or any new disturbance is still only a depression.\n\n(d) YES scenario: One of two paths.\n- Yani lingers because of weak steering, or loops and re-intensifies, and is still a cyclone on 24 Dec. This is unlikely after 9 days of decay.\n- A new system, such as the redeveloping 02F or another disturbance, is named around 22\u201326 Dec. The strong El Ni\u00f1o and a possible MJO return to the Pacific in late December would favour this. The climatological chance of a named cyclone in a given 3-day late-December window is roughly 20\u201325%. The El Ni\u00f1o pushes that up a little. The current suppressed phase and the record of recent quiet pull it down. Yani's activity has already used up some of the near-term potential.\n\nOverall I weight the status quo heavily, with some upside from the El Ni\u00f1o-driven active season. My estimate is about 17%.\n\nProbability: 17%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.17,
+   "question_id": 47376,
+   "reasoning": "(a) The window closes 26 December 2026, so about 10 days remain, and the window opens in 8 days.\n\n(b) Status quo: Yani is weakening and forecast to dissipate within about 2 days. No other named system is present, and Fiji expects no cyclones affecting it through about 22 December. If nothing changes, no named cyclone is active on 24\u201326 December and the question resolves NO.\n\n(c) NO scenario: Yani decays to a depression or remnant low by around 18 December. The MJO stays weak or in an unfavourable phase, and TD02F/ex-Xavier and any other disturbances fail to develop before 26 December. The basin stays quiet through the holiday period.\n\n(d) YES scenario: A new disturbance develops around 20\u201325 December and is named Zita inside the basin. This could happen if the MJO moves into the western Pacific, or from a monsoon trough or the El Ni\u00f1o-enhanced eastward activity. Alternatively, Yani or the ex-Xavier system lingers or re-intensifies slowly and is still a cyclone on 24 December, which is less likely.\n\nBase rate: a named cyclone is present on about 20\u201330% of December days, and a 3-day window raises the chance somewhat. The strong El Ni\u00f1o and the active season push the estimate up. The near-term suppressed MJO phase, the \"very low\" outlook for other systems and the 7-day Fiji statement push it down. Two systems have formed already, so another is plausible, but the window is still 8+ days beyond the reliable forecast range. Cyclones in late December often form from the monsoon trough, and a development lasting through the window requires both formation and reaching 34 kt. I estimate roughly 17%.\n\nProbability: 17%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.14,
+   "question_id": 47376,
+   "reasoning": "(a) The window closes at the end of 26 December 2026, so about 10 days remain until the outcome is known. It opens in 8 days.\n\n(b) The status quo is that Yani, a Category 2\u20133 cyclone on 15 December, weakens and dissipates within a few days. No other named cyclone is active on 24 December, so the question resolves NO.\n\n(c) NO scenario: Yani decays to a depression or low by about 18\u201320 December, and it is the only named system. The MJO stays weak or unfavourable for the South Pacific through Christmas. Nadi's outlook shows no formation. Any new system stays a depression or forms after 26 December. This is the default path.\n\n(d) YES scenario: Either of two routes works.\n- **Redevelopment:** Yani or the old Xavier (TD02F) redevelops, or a new low forms in the Samoa/Tokelau/Cook Islands/Tonga area under the strong El Ni\u00f1o. It is named and reaches Category 1 or higher by 24\u201326 December.\n- **Yani persists:** Yani lingers slowly in weak steering and stays a cyclone into 24 December. That looks unlikely, since it was forecast to dissipate in about 2 days.\n\nBase rate: a named cyclone is present on any given late-December day roughly 20\u201325% of the time. Yani is a known system that should be gone by then. Fiji's 7-day outlook, to about 22 December, shows nothing. The MJO is unfavourable now, though a burst of activity later in December is plausible, and El Ni\u00f1o raises the odds of eastward-shifted activity. A fresh system would have to form and be named within a narrow 3-day window, or be in existence already by then. Overall I estimate about 15%.\n\nProbability: 14%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.22,
+   "question_id": 47376,
+   "reasoning": "**(a) Time left:** The window opens in about 8 days (24 December) and closes at 23:59 UTC on 26 December, so the outcome will be known in about 10\u201311 days.\n\n**(b) Status quo outcome:** NO. Yani is the only named system and is forecast to weaken and dissipate within about two days, well before 24 December. Nothing else is close to cyclone strength.\n\n**(c) Scenario for NO:** Yani decays below cyclone strength around 17\u201318 December. The MJO stays in phase 2 or fades, which keeps convection over the South Pacific suppressed. Disturbance 02F (the former Xavier) fails to redevelop. No new system reaches 34 kt in the basin before 27 December, consistent with the quiet outlook to about 22 December.\n\n**(d) Scenario for YES:** One of two things happens:\n- **A new system forms quickly.** The strong El Ni\u00f1o background helps a new disturbance form in the warm eastern basin around 21\u201324 December, and it is named Zita inside the window. A late-December burst after a quiet spell, which BOM notes is common, fits this path.\n- **Yani lingers.** Its slow, erratic track keeps it in the basin and it re-intensifies or survives at Category 1 into 24 December. This is unlikely given the decay forecasts.\n\n**Rationale:**\n- **Base rate.** Climatology says a named cyclone is present on roughly 20\u201330% of December days. For a 3-day window, allowing for persistence, that gives roughly 30\u201335%.\n- **Yani won't carry over.** Weakening forecasts from both RSMC Nadi and JTWC make it very unlikely Yani is still a cyclone on 24 December.\n- **New-formation odds are below climatology.** The MJO is in phase 2, which suppresses South Pacific convection, and the outlooks to about 22 December flag nothing. A system would have to form and be named within a narrow few-day stretch at the start of the window.\n- **Upside factors.** The very strong El Ni\u00f1o, the bullish seasonal outlooks (11\u201315 cyclones, with only 3 named so far) and the flagged redevelopment potential of 02F all add some chance.\n- **Weighting.** Putting extra weight on the status quo, I land a bit below climatology.\n\nProbability: 22%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.24,
+   "question_id": 47376,
+   "reasoning": "**(a) Time until the outcome is known:** The window opens in about 8 days (00:00 UTC 24 December) and closes about 10.5 days from now (23:59 UTC 26 December 2026). The outcome should be clear from RSMC Nadi advisories within a day or so after that.\n\n**(b) Status quo:** Yani is the only named system and is forecast to weaken and dissipate within about 2 days. Nothing else is currently in the pipeline. If nothing changes, no named cyclone is on the map during 24\u201326 December, so the question resolves NO.\n\n**(c) No scenario:** Yani falls below cyclone strength around 17\u201319 December. Phase-2 MJO conditions, weakening and incoherent, keep the South Pacific suppressed through late December. Fiji's 7-day outlook to about 22 December holds. Any new disturbance stays at depression strength, or is named only after 26 December, as happened in 2024\u201325 when the first system formed 28 December.\n\n**(d) Yes scenario:** The strong El Ni\u00f1o background, with its warm eastern basin, together with a post-MJO quiet spell giving way to a burst of activity, spins up a new depression near Tokelau, the Cook Islands or French Polynesia around 21\u201324 December. It is named Zita and is a cyclone at some point in the window. A minor path is Yani lingering erratically at Category 1, or 02F (the ex-Xavier) redeveloping, but both are unlikely.\n\n**Rationale:**\n- **Climatology:** a named cyclone is present on roughly 20\u201330% of December days. For a 3-day window, the chance of at least one day with a cyclone is around 30\u201335%. Late December is somewhat more active than early December.\n- **Yani:** the decay forecasts make it very unlikely to survive to 24 December, about 3%.\n- **Against YES:**\n  - The MJO is in phase 2, which is unfavourable for the South Pacific, and is forecast to weaken.\n  - The FMS outlook shows very low chances for any other system.\n  - Fiji does not expect cyclones affecting it until about 22 December.\n  - A new system would therefore need to form and reach 34 kt within a narrow window that is 8\u201310 days out.\n- **For YES:** the very strong El Ni\u00f1o and the bullish seasonal outlooks lift the odds above a neutral-year baseline. The seasonal forecast (11\u201315 cyclones) implies more systems need to come, though it does not specify when.\n\nWeighting the status quo, I put the probability somewhat below climatology.\n\nProbability: 24%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.24,
+   "question_id": 47376,
+   "reasoning": "**(a) Time left:** About 8 days until the window opens (24 Dec) and about 10.5 days until it closes (26 Dec, 23:59 UTC). Resolution should be clear shortly afterwards.\n\n**(b) Status quo:** NO. Yani is the only named system and is forecast to weaken and dissipate within about two days of 15\u201316 December. It almost certainly will not still be a tropical cyclone on 24 December. RSMC Nadi's outlooks show nothing else imminent: \"very low\" chances through mid-December, and no cyclones expected to affect Fiji through about 22 December.\n\n**(c) NO scenario:** Yani decays to a depression or remnant low by about 18 December. The MJO stays weak or remains over the Indian Ocean and Maritime Continent through late December, suppressing South Pacific convection. Disturbances may form, perhaps including a revived 02F (the former Xavier), but none reaches 34 kt and gets named before 26 December, or one is named only after the window.\n\n**(d) YES scenario:** The strong El Ni\u00f1o keeps warm water and low-level westerlies over the central and eastern South Pacific. A new disturbance, perhaps near Tokelau, Samoa or the Northern Cook Islands, or a revived 02F, develops around 20\u201324 December. It is named Zita while within the window, or before it and still a cyclone on 24 December. A less likely route is Yani stalling over warm water, re-intensifying and persisting.\n\n**Rationale:**\n- **Base rate:** A named cyclone is on the map on about 20\u201330% of December days. For a 3-day window, that suggests roughly 30\u201335% for any given season.\n- **Factors pushing up:** The very strong El Ni\u00f1o and an already active season, with three named storms by mid-December, argue for at least climatological odds.\n- **Factors pushing down:**\n  - The MJO is in phase 2, which is unfavourable for the South Pacific, and is forecast to weaken. A favourable Pacific phase within 8\u201310 days is unlikely.\n  - No candidate system is flagged except the vague 02F redevelopment note.\n  - Yani's decay removes the \"carry-over\" route.\n  - Formation and naming of a new system would need to happen within a short window starting from nothing identified now.\n- **Status quo weight:** The status quo of an empty basin deserves extra weight, so I land slightly below climatology.\n\nProbability: 24%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.24,
+   "question_id": 47376,
+   "reasoning": "**(a) Time left:** The window opens on 24 December, 8 days from now, and closes at 23:59 UTC on 26 December. The outcome will be known within about 11 days.\n\n**(b) Status quo outcome:** NO.\n- Yani is the only named system. As of 15 December it was weakening near 11.5\u00b0S 165.5\u00b0W in drier air. The JTWC-based forecast has it dissipating in about 2 days.\n- RSMC Nadi's 5-day outlook showed no other development candidates.\n- Fiji's 7-day statement expects no cyclones affecting Fiji to about 22 December.\n\nIf nothing changes, no named cyclone is on the map from 24 to 26 December.\n\n**(c) NO scenario:** Yani decays to a depression or remnant low by about 18 December. The MJO stays weak or incoherent, drifting through the Indian Ocean and Maritime Continent phases, which keeps South Pacific convection suppressed. Any disturbance that forms around 22\u201326 December, such as a revived 02F, either stays below 34 kt or is only named after 26 December.\n\n**(d) YES scenario:** The strong El Ni\u00f1o keeps the eastern SPCZ active. Either the remnant 02F or a new low near Tokelau, Samoa or the Northern Cooks develops quickly late in the month and is named Zita by 24\u201326 December, as Zoe did on 25 December 2002. A less likely path is that Yani's erratic, slow track lets it hang on or re-intensify, though staying a cyclone for 8 more days is implausible.\n\n**Rationale:**\n- **Base rate:** In a typical season a named cyclone is present on about 20\u201330% of December days. A 3-day window lifts that to roughly 30\u201335% that at least one day has a system.\n- **Adjustments up:**\n  - The very strong El Ni\u00f1o favours eastern basin activity.\n  - The season has run active, with an early Wati and a Category 5 Xavier.\n  - BOM notes that quiet spells in this basin are often followed by bursts.\n- **Adjustments down:**\n  - The near-term MJO in phase 2 is unfavourable for the South Pacific.\n  - Operational outlooks show nothing through about 21\u201322 December.\n  - A fresh system would have to form and reach 34 kt within a narrow window.\n  - Yani will almost certainly be gone by then.\n- **Status quo:** With extra weight on the status quo, I land a little below climatology.\n\nProbability: 24%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.24,
+   "question_id": 47376,
+   "reasoning": "**(a) Time left:** About 8\u201310 days until the window (24\u201326 December 2026) opens. The outcome will be known by 27 December.\n\n**(b) Status quo:** NO. Yani is the only named system. It is weakening as it moves into drier air, and forecasts have it dissipating within about two days. Nothing else is named, and RSMC Nadi's outlook rated any other development very low through 16 December. If nothing changes, no named cyclone will be on the map from 24 to 26 December.\n\n**(c) NO scenario:** Yani decays to a depression or remnant low by around 18 December. The MJO stays weak or incoherent, so the South Pacific remains suppressed. Disturbances such as the former Xavier (TD02F) may form but stay below 34 kt through 26 December.\n\n**(d) YES scenario:** A burst of activity begins around 20\u201325 December. The strong El Ni\u00f1o background and very warm water near the Cooks and French Polynesia could produce a disturbance east of the Date Line that is named Zita and is still at cyclone strength within the window. Alternatively, a system crossing from the Coral Sea could be named. A long-lived Yani is a much smaller contribution.\n\n**Rationale:**\n- **Climatology:** A named cyclone is on the map on roughly 20\u201330% of December days. Because cyclones last several days, the chance that one is present at any point in a 3-day window is perhaps 30\u201340%.\n- **Factors pushing down:**\n  - Yani is clearly decaying, so it is very unlikely to last another 8+ days.\n  - The MJO is in phase 2, which suppresses convection over the South Pacific, and it is forecast to weaken rather than propagate into favourable phases by late December.\n  - FMS's 7-day statement (no cyclones affecting Fiji to about 22 December) is mildly negative, though it is Fiji-specific.\n  - No current disturbance has a raised formation rating.\n- **Factors pushing up:**\n  - This is an active, El Ni\u00f1o-boosted season.\n  - Former Xavier was flagged for possible redevelopment.\n  - BOM notes that quiet spells in the basin are often followed by bursts of activity.\n  - A system only needs to form, or still be a cyclone, by 26 December.\n- **Data caveat:** The research assistant's \"record-low season\" remark refers to 2025\u201326, not the current season, so I disregard it.\n\nWeighting the status quo, I land slightly below climatology.\n\nProbability: 24%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: named tropical cyclones in the RSMC Nadi area, 24\u201326 December 2026**\n\n**Current state (as of 16 Dec 2026)**\n- Season count: Yani is the third named tropical cyclone of the 2026\u201327 season, per [RNZ](https://www.rnz.co.nz/news/pacific/3182119/third-tropical-cyclone-forms-in-south-pacific). Wati came first, and Wikipedia gives its formation as 14 October 2026 ([Wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_South_Pacific_cyclone_season)). Xavier followed and became the strongest South Pacific cyclone since 2016, peaking at 120 kt ([Wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_South_Pacific_cyclone_season)).\n- Yani is the only named system I found still active. Its position on the 15 Dec 12:44 UTC RSMC warning was about 11.5S 165.5W, inside the basin. That warning called it a Category 2 at 980 hPa, moving slowly southwest at about 1 kt and weakening, with 60 kt winds expected to fall to 50 kt by 16 Dec 00 UTC ([met.gov.fj](https://www.met.gov.fj/warnings/)).\n- The RSMC feed is internally inconsistent. A bulletin issued minutes later calls Yani a Category 3, and a later \"Tropical Disturbance Summary\" (13:16 UTC, 15 Dec) gives it a 975 hPa Category 3 near 11.4S, moving southeast at about 4 kt, under a disturbance-style heading ([met.gov.fj](https://www.met.gov.fj/warnings/)). I could not resolve which product is current, so the RSMC's latest advisory should be checked directly.\n- Forecasts for Yani: Fiji MetService expects it to weaken further over the next 48 hours as it moves into drier, less favourable air ([PMN](https://pmn.co.nz/read/environment/cyclone-yani-moves-on-as-pukapuka-emerges-from-worst-of-storm)). A JTWC-based forecast summary, with unclear issue time, says it should dissipate in about 2 days and that its track may be erratic because steering is weak ([Zoom.earth](https://zoom.earth/storms/yani-2027/)).\n- Other systems: Tropical Disturbance 02F, the former Xavier, was flagged on 15 Dec as having the potential to redevelop into a cyclone. I found no position or odds for it ([met.gov.fj](https://www.met.gov.fj/warnings/)). An 8 Dec report described a low near Tokelau that could strengthen. That low became Yani, so it is no longer a separate candidate ([FBC](https://www.fbcnews.com.fj/news/no-direct-cyclone-threat-to-fiji/)).\n\n**Scheduled or expected before the window closes**\n- On 15 Dec, Fiji's met service said that for the next seven days (to about 22 Dec) it did not expect any tropical cyclones affecting Fiji ([Islands Business/Fiji Sun](https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026/)).\n- The seasonal outlook is 11 to 15 cyclones for November 2026 to April 2027, against a long-term average of about seven. That is 3 named so far, so the season is behind that pace ([Nammert](https://www.nammert.com/en/industry-south-pacific-cyclone-season-outlook-2026-27.php)). Even so, the outlook says cyclones outside the season are possible.\n- I found no scheduled event, advisory deadline, or forecast covering 24\u201326 December.\n\n**Base rates**\n- I did not find a systematic count of named cyclones present in the basin over a given three-day late-December window. Individual seasons vary widely. The 2025\u201326 season had only two cyclones, and its first named storm came on 27 February ([Wikipedia](https://en.wikipedia.org/wiki/2025%E2%80%9326_South_Pacific_cyclone_season)). Late-December cases do occur: Sarai was named around 26 December 2019 ([Wikipedia](https://en.wikipedia.org/wiki/Cyclone_Sarai)), and Ruby entered the basin on 13 December 2021 ([Wikipedia](https://en.wikipedia.org/wiki/2021%E2%80%9322_South_Pacific_cyclone_season)).\n\n**Resolution if nothing changes**\n- Yani is forecast to weaken and dissipate within days, which would put it below cyclone strength well before 24 December. Its erratic, slow track leaves some uncertainty. If it stays a cyclone inside the basin into 24 December, the question resolves YES.\n- If Yani weakens as forecast and no new system is named inside the basin by 26 December, the question resolves NO. Fiji's 7-day outlook points that way, but it does not cover the full window.\n- Two things could change this: a new system named in the basin after about 22 December, and a conflict over whether Yani was still a cyclone. The RSMC advisory governs that conflict.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Nothing I found shows the question is already decided. Yani is the only live system, and whether it is still a cyclone inside the basin on 24 December is the crux.\n\n**1. Base rate (partial; no systematic count found)**\n- 1997\u201398: Susan ran from 20 December 1997 to 9 January 1998 as a Category 5 severe cyclone, so its listed life covered the window. Susan | December 20, 1997 \u2013 January 9, 1998 | Category 5 severe tropical cyclone\n- 2002\u201303: Zoe reached cyclone strength on 25 December and remained active through the window. After reaching cyclone strength on December 25, rapid intensification ensued.\n- 1962: a cyclone sat south of Samoa from 22 to 25 December, touching the window's first day. December 22\u201325, 1962 \u2013 A tropical cyclone existed to the south of Samoa\n- Non-matches: the 2024\u201325 season's first system formed on 28 December, after the window, and the 2021\u201322 season's Ruby ended on 15 December. First system formed: 28 December 2024. The 2025\u201326 season had 2 (record low, tied with 1990\u201391) cyclones in total.\n\nThat is at least two of roughly ten seasons I touched with a cyclone spanning the window. The sample comes from search hits, not a full count.\n\n**2. Primary source**\nThe met.gov.fj/warnings snapshot I retrieved is dated 15 December only, and it is internally inconsistent. One 15 December advisory puts Yani near 11.5S 165.5W at 980 hPa and labels it Category 3. TROPICAL CYCLONE YANI CENTRE 980HPA CATEGORY 3 WAS LOCATED NEAR 11.5S 165.5W AT 151200 UTC. Another 15 December warning gives the same position with a Category 2 label. A summary at 08:14 UTC gave 975 hPa Category 3 near 11.4S. I found no RSMC product dated 16 December or later. The 13:16 UTC product is headed as a tropical disturbance advisory yet still calls Yani a cyclone, so its status under the criteria is unclear. The RSMC advisory governs, so the latest one needs checking directly.\n\n**3. Strongest evidence against YES**\n- Decay forecasts: the first rundown cites Fiji MetService and JTWC-based forecasts of weakening and dissipation within about two days. I did not verify those.\n- Fiji's 15 December outlook expected no cyclones affecting Fiji for about seven days, which points to no new storm before about 22 December.\n- A record-low season lowers the odds of a fresh named storm in the basin during late December.\n\n**Evidence against NO:** Yani's slow, weakly steered motion keeps it inside the basin, and the 15 December advisories still called it a cyclone. Tropical Disturbance 02F, the former Xavier, was also flagged for redevelopment potential. I did not check that further.\n\n**Could not find:** any RSMC product after 15 December 13:16 UTC; a systematic count of in-window cases; and independent verification of the first rundown's Sarai and Ruby examples or its PMN and Zoom.earth forecasts.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 3,
+ "research_second": true,
+ "research_time": "2026-12-16T07:28:55.352138+00:00",
+ "scheduled_resolution_time": "2026-12-26T23:59:00+00:00",
+ "status": "forecast",
+ "title": "Will a named tropical cyclone be present in the South Pacific (RSMC Nadi area of responsibility) at any point between 24 and 26 December 2026?",
+ "tournaments": [
+  "minibench"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/47125"
+}
