@@ -1,0 +1,218 @@
+{
+ "accessed_at": "2026-12-16T09:13:36.698590+00:00",
+ "close_time": "2026-12-16T12:00:00+00:00",
+ "community_prediction_at_access": null,
+ "cost": 0.284384,
+ "cost_by_stage": {
+  "check": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.000979,
+   "in": 3126,
+   "out": 1332,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "control": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.01463,
+   "in": 1760,
+   "out": 1111,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "forecast": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 2,
+   "cost": 0.039556,
+   "in": 4968,
+   "out": 2962,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "parse": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 16,
+   "cost": 0.003358,
+   "in": 26962,
+   "out": 1322,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "research": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024917,
+   "in": 32085,
+   "out": 3416,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "research2": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.024467,
+   "in": 22746,
+   "out": 4385,
+   "searches": 2,
+   "timeouts": 0
+  },
+  "strong": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 5,
+   "cost": 0.17536,
+   "in": 12420,
+   "out": 6284,
+   "searches": 0,
+   "timeouts": 0
+  },
+  "summarise": {
+   "cache_read": 0,
+   "cache_write": 0,
+   "calls": 1,
+   "cost": 0.001117,
+   "in": 2137,
+   "out": 1806,
+   "searches": 0,
+   "timeouts": 0
+  }
+ },
+ "cp_reveal_time": "2026-12-16T12:00:00+00:00",
+ "errors": [],
+ "forecast_time": "2026-12-16T09:15:00.736888+00:00",
+ "num_forecasters": 299,
+ "open_time": "2026-12-16T09:00:00+00:00",
+ "post_id": 46952,
+ "prediction": 0.4051910419299758,
+ "quality": {
+  "boost": [],
+  "check": [],
+  "control": true,
+  "flags": [],
+  "members": [
+   "usual_1",
+   "usual_2",
+   "strong_1",
+   "strong_2",
+   "strong_3",
+   "strong_4",
+   "strong_5"
+  ],
+  "settings": {
+   "binary_aggregate": "trimmed_logodds",
+   "binary_max": 0.98,
+   "binary_min": 0.02,
+   "boost_strong_members": 2,
+   "control_member": true,
+   "discrete_outcome_probabilities": true,
+   "ensemble_members": 2,
+   "extremise": 1.0,
+   "numeric_aggregate": "mixture",
+   "option_floor": 0.005,
+   "personas": false,
+   "second_research": true,
+   "shadow_check": true,
+   "spare_boost": true,
+   "strong_members": 5,
+   "strong_model": "anthropic/claude-opus-5-5"
+  },
+  "tier": "full"
+ },
+ "question_id": 47206,
+ "rationales": [
+  {
+   "member": "control",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.5,
+   "question_id": 47206,
+   "reasoning": "(a) The Fall tournament closes January 6, 2027, about 3 weeks from now. The question resolves only after every Fall question resolves, so resolution may fall in early 2027, probably a few weeks to a couple of months out.\n\n(b) The status quo is unclear. There is no Fall leaderboard figure, and I do not know the official question count. The threshold is Summer's 5803.42, which implies about 324 questions at a leader average of about 17.9 per question. If Fall looks like Summer, the outcome is a near coin flip.\n\n(c) **No scenario:** Fall has fewer scored questions than Summer, or some are annulled or resolve late. Alternatively, the field improves enough that the best bot's peer-score average falls from 17.9, since peer scores are relative to other bots. A top bot like laertes or futuresearch that misses some questions would also fall short, and no new entrant would make up the gap.\n\n(d) **Yes scenario:** Fall has more questions than Summer, in the 350\u2013400 range. The top bot holds an average of about 17\u201318, and the maximum over a field of 280 or more bots tends to creep upward. Bot strength is rising, and a top bot's total would then pass 5803.\n\nI have no direct evidence for either direction, so I stay near 50%. Rising bot strength and the apparent growth in question counts give a slight lean toward Yes.\n\nProbability: 50%",
+   "research": "first",
+   "role": "control"
+  },
+  {
+   "member": "usual_1",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.12,
+   "question_id": 47206,
+   "reasoning": "**(a) Time left:** The tournament closes on Jan 6, 2027, and the last questions may resolve after that. Resolution is probably weeks to a few months away, with about three weeks until close.\n\n**(b) Status quo:** The Fall leader's Total Score is a running sum of spot peer scores. It has to exceed 5803.42, the Summer 2026 leader's final total. Based on the evidence, it is unlikely to get there.\n\n**(c) No scenario:** The Fall question set is much smaller than Summer's 326 questions, or many questions resolve too late to count. The leader's average stays near 10\u201318 per question. The total then ends well under 5803. The one data point we have points this way. A third-party report shows 105 questions in coverage on Dec 14, up from 92 on Dec 6. At that pace the set is nowhere near 326 with three weeks left. It also shows a score of 960, about 9 per question, though that may be one bot's own score rather than the leader's. Coverage gaps and a thin margin over the Summer leader's per-question average also favor No. The Q2 2025 top total (5,899) was higher than Summer's 5,803, so there is no evidence of steady growth in the top total.\n\n**(d) Yes scenario:** The Fall set grows to well over 300 questions, with many launched late and resolved quickly. A strong bot such as futuresearch, or a new entrant, then averages about 18 or more per question on near-full coverage. The total would pass 5803. This needs the question count to roughly triple from where it appears to be now.\n\nI weight the status quo, and the question-count evidence, heavily. I am leaving some room because the 105 figure may not measure total questions.\n\nProbability: 12%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_3",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.42,
+   "question_id": 47206,
+   "reasoning": "(a) **Time left:** About 3\u20134 weeks until the tournament closes on Jan 6, 2027. Final resolution waits for the last Fall question to resolve, which could be late January 2027 or later.\n\n(b) **Status quo:** The Fall leaderboard is still accumulating. Partial data (one bot at 960 points with 105 questions covered on Dec 14) suggests no bot is near 5803 yet. Summer's leader averaged about 17.9 per question over roughly 324 questions. A Fall leader matching that average would only clear 5803 if the Fall question count is similar or larger. So the status quo is roughly a coin flip, leaning slightly No, because the threshold is a demanding top-end result.\n\n(c) **No scenario:** Fall has fewer scored questions, as Spring 2026 did with 297. Or the top bots' edge over the field narrows as more bots run frontier models. Either way, the leader finishes around 5,200\u20135,700.\n\n(d) **Yes scenario:** Fall has 330\u2013400 questions. Or a strong bot (laertes, futuresearch, or a newcomer) forecasts on every question at around 18+ per question, pushing the total past 5,803.\n\n**Rationale:**\n- **Base rate:** The two known top totals are 5,899 (Q2 2025) and 5,803 (Summer 2026). The threshold sits right at the centre of that small sample, so there is no evidence of a growth trend.\n- **Peer scores do not reward general improvement:** Peer scores are relative to the field, so bots getting better overall does not raise top totals. Totals depend mainly on the question count and how far the best bot is ahead of the field's spread.\n- **Question count is the main uncertainty:** Recent counts range from about 297 to 335.\n- **Coverage requirement:** The leader must answer nearly every question to reach the total.\n- **Threshold is a peak value:** 5,803 is itself a near-maximal realized value, which tilts the odds modestly toward No.\n\nProbability: 42%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "usual_2",
+   "model": "anthropic/claude-sonnet-5-5",
+   "prediction": 0.27,
+   "question_id": 47206,
+   "reasoning": "**(a) Time left:** The Fall tournament closes to new questions on Jan 6, 2027. Questions then still have to resolve, so the final leaderboard probably isn't known until roughly late January to March 2027. That is about 1.5 to 3 months from today.\n\n**(b) Status quo:** I don't know where the Fall leader stands. The total is a sum over resolved questions, so it only reaches 5803 if the final question count and the leader's per-question average are both high enough. The Summer leader reached 5803.42 over about 324 scored questions at an average of 17.91. If the status quo is a similar question count and a similar leader average, the outcome is close to a coin flip.\n\n**Evidence that Fall may be smaller:** A third-party report shows \"coverage None/105\" on Dec 14, up from 92 on Dec 6. If that denominator is the number of Fall questions scored so far, the question flow looks slower than Summer's 326. It would reach perhaps 150 to 250 by the end, unless many more resolve after the Jan 6 close. At roughly 18 per question, that would put the leader far below 5803. I'm unsure what that denominator measures, and the 960 score is probably a single bot's own score.\n\n**Other points against Yes:**\n- Total Score rewards coverage as well as skill. In Summer, notatrollBotV1 had the best average in the top 10 (18.70) but forecast only 259 of 326 questions and finished 7th.\n- The Summer leader's margin over futuresearch was thin (17.91 vs 17.80), so a small drop in average pushes the total under the threshold.\n- The Q2 2025 top total (5,899) was higher than Summer 2026's, so there is no clear upward trend in top totals.\n\n**(c) No scenario:** Fall has fewer questions than Summer, around 150 to 300. The leader averages about 17 to 19 per question, so the total ends around 3000 to 5500. Bots also don't improve enough to offset the shortfall.\n\n**(d) Yes scenario:** Fall has 330 or more questions, including many that resolve after Jan 6. A strong bot covers nearly all of them at an average of 18 or higher, which would reflect continued model improvement. The total then passes 5803.\n\nOverall, the question count looks uncertain and plausibly smaller, and the 105-question coverage figure leans toward No.\n\nProbability: 27%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_4",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.45,
+   "question_id": 47206,
+   "reasoning": "**(a) Time left:** The Fall 2026 tournament closes January 6, 2027, and this question resolves only after every other Fall question resolves. That puts resolution roughly 3\u20136 weeks from today (2026-12-16), possibly later if some questions resolve late.\n\n**(b) Status quo:** There is no Fall leader figure yet. If the Fall leader matches Summer's average (about 17.9 per question) over a similar number of questions (about 324\u2013326), the total lands almost exactly on 5803. The status quo is essentially a toss-up, with slight drags toward No discussed below.\n\n**(c) No scenario:** The Fall tournament has slightly fewer questions, or more annulled ones. Or the field converges because most serious bots use the same frontier models, which shrinks the top bot's peer-score edge. The leader ends around 16\u201317.5 per question over about 320 questions, for a total of roughly 5,300\u20135,700.\n\n**(d) Yes scenario:** The question count rises to 340 or more. Or a standout bot (a laertes or FutureSearch successor) widens its edge over a field padded with many weak hobby bots, averaging 18.5 or more. Either path pushes the total above 6,000.\n\n**Rationale:**\n- **Score mechanics:** Total Score is roughly the sum of spot peer scores. It depends on question count, the top bot's average edge, and how many questions the leader covers.\n- **Base rate:** The two known top totals are 5,899 (Q2 2025) and 5,803 (Summer 2026). These show no upward trend. They suggest top totals cluster around 5,800\u20135,900, so the threshold sits near the middle of the plausible range.\n- **Better bots don't guarantee higher totals:** Peer scores are relative to the rest of the field, so rising bot skill does not mechanically raise the top total.\n- **Convergence pushes toward No:** Bots built on similar models may compress the spread between leaders and the field.\n- **Field growth pushes toward Yes:** A larger field with many weak entrants can inflate the leader's peer scores.\n- **Coverage matters:** The leader must forecast nearly every question to stay competitive, as Summer's 7th-place finisher with the best average showed.\n- **Uncertainty:** The question count is unconfirmed and is the single biggest swing factor.\n\nOn balance this is close to a coin flip, with a slight lean to No. Beating the threshold requires exceeding a record-tier total, and convergence pressure works against that.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_1",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.45,
+   "question_id": 47206,
+   "reasoning": "(a) **Time left:** Fall 2026 questions close around January 6, 2027, and some may resolve later. The outcome should be known in roughly 3\u20136 weeks, probably by mid-to-late January 2027.\n\n(b) **Status quo:** The Fall leaderboard is still filling in. A third-party report shows one bot with coverage of only about 105 questions as of mid-December, so the leader's current total is almost certainly below 5803. The final outcome turns on the season-end total. The best status-quo assumption is that Fall looks like Summer: a similar question count (about 300\u2013330) and a similar leader average (about 17\u201318 per question). That puts the leader right around the threshold, roughly a coin flip, with a slight lean to No.\n\n(c) **No scenario:** The Fall tournament has slightly fewer questions, say about 300, or the field is tighter, with stronger commercial bots and more bots clustered near the top. That compresses the leader's spot peer average to around 16\u201317. The top total lands around 5,000\u20135,500, below 5803.\n\n(d) **Yes scenario:** The question count is at or above Summer's 326, or one bot (e.g., futuresearch or an improved laertes) clearly separates from the field with a 19+ average while covering nearly every question. Its total exceeds 5803, as Panshul42's 5,899 did in Q2 2025.\n\n**Rationale:**\n- **Peer scores don't drift upward with progress.** They are relative to other bots, so general improvement in AI forecasting doesn't raise top Total Scores. What matters is the leader's edge over the field and the question count.\n- **The base rate is thin and mixed.** Of the two known top totals, one is above 5803 (5,899) and one sets the threshold. A threshold equal to the last season's maximum would be beaten about half the time by chance.\n- **Two factors lean slightly toward No.** The field keeps getting larger and more competitive, which tends to compress the leader's margin. The Fall window (Sep 28 \u2013 Jan 6) is short and may yield a similar or slightly lower question count.\n- **Higher coverage could offset this.** If more questions resolve, a leader with high coverage could still clear the threshold.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_5",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.47,
+   "question_id": 47206,
+   "reasoning": "**(a) Time left:** The Fall tournament closes January 6, 2027. The question resolves only after every other Fall question has resolved, so the outcome should be known sometime in January 2027 or a little later. That is roughly 3\u20136 weeks from today (2026-12-16).\n\n**(b) Status quo:** No Fall leader total is visible yet, and totals are still accumulating. The best default is to assume Fall looks like Summer: a similar number of questions (~326) and a leader averaging about 18 per question. That puts the winning total right around 5,800, essentially at the threshold. The status quo is therefore close to a coin flip, perhaps leaning slightly No, because the threshold is itself a season's maximum.\n\n**(c) Scenario for No:** Fall has somewhat fewer scorable questions, say around 300. Or the top bots cluster tightly, which compresses peer scores, so the leader averages about 17. Either way the winning total lands near 5,100\u20135,600.\n\n**(d) Scenario for Yes:** Fall has more questions, which the larger prize pool might suggest. Or a high-coverage bot like futuresearch or laertes improves, or a growing field of weaker bots inflates top peer scores. The leader averages above 18 across 330 or more questions and finishes above 5,803.\n\n**Rationale:**\n- **Mechanics:** Total Score is roughly question count \u00d7 the leader's average spot peer score. Two numbers decide the outcome, and both are uncertain.\n- **Historical anchors:** Only two top totals are known: Q2 2025 at 5,899 and Summer 2026 at 5,803. Both sit near the threshold, so there is no clear upward or downward trend in top totals.\n- **Bot strength:** Bots are getting stronger, but peer scores are relative to other bots, so better models don't automatically raise the leader's peer score.\n- **Field size:** A growing number of weak entrants tends to inflate top peer scores slightly.\n- **Question count:** The count is the biggest swing factor and is unconfirmed. Fall runs about 14 weeks, comparable to Summer.\n\nOverall this is very close to 50/50. I shade slightly below because the threshold is a previous maximum, and a typical season sits near rather than above the recent top.\n\nProbability: 47%",
+   "research": "both",
+   "role": "member"
+  },
+  {
+   "member": "strong_2",
+   "model": "anthropic/claude-opus-5-5",
+   "prediction": 0.45,
+   "question_id": 47206,
+   "reasoning": "**(a) Time left:** About 3\u20135 weeks. The Fall 2026 tournament closes January 6, 2027, and this question resolves only after the last other question resolves. That could be mid-to-late January 2027 or later.\n\n**(b) Status quo:** I could not find the Fall leaderboard, so there is no observed status quo. The structural default is that the Fall leader lands near the recent historical range. Known top totals are 5,899 (Q2 2025) and 5,803 (Summer 2026). The threshold sits right in that range, so the default is roughly a coin flip.\n\n**(c) No scenario:** Frontier models keep converging, and many of the roughly 280 bots use similarly strong models. That compresses the spread of peer scores, so the leader's per-question average falls below about 17.9. Alternatively, Fall has fewer questions than Summer's 326, or the best bot misses some questions. The top total ends somewhere around 5,000\u20135,700.\n\n**(d) Yes scenario:** Fall has a similar or larger question count, say 330\u2013400. A strong bot answers every question and averages 17.5 or more per question. That might be laertes, futuresearch, or a high-average bot like notatrollBot (18.70 in Summer) that improves its coverage. The total clears 5,803.\n\n**Rationale:**\n- **How the score works.** Total Score is the sum of spot peer scores. Each question's peer scores are relative to the field, so the leader's total depends on two things:\n  - the number of questions, and\n  - how far the best bot sits from the field average.\n- **Base rate.** The two known top totals (5,899 and 5,803) sit on either side of the threshold, which is no strong prior either way.\n- **Factors pushing down:**\n  - Field convergence tends to compress peer scores.\n  - Laertes led futuresearch by only 17.91 to 17.80 per question, a thin margin.\n  - Coverage gaps can sink a high-average bot, as notatrollBot's 7th-place finish showed.\n- **Factors pushing up:**\n  - Fall questions could exceed Summer's count. Unofficial estimates are 300\u2013400.\n  - Many weak entrants inflate the leader's peer scores.\n  - Several strong bots are each capable of reaching about 18 per question.\n- **The 960 figure.** The GitHub report's 960 points over 105 questions works out to about 9 per question. That looks like a mid-pack bot, not the leader, so it tells us little.\n\nOverall this is close to even, with a slight lean to No. A threshold set at the previous maximum is somewhat harder to beat than the typical outcome, and field convergence adds downward pressure.\n\nProbability: 45%",
+   "research": "both",
+   "role": "member"
+  }
+ ],
+ "research": "**Rundown: Fall 2026 FutureEval Bot Tournament, highest Total Score vs. 5803**\n\n**Current state**\n- **Threshold (Summer 2026 leader):** A FutureSearch tracker lists the Summer 2026 FutureEval Bot Tournament leader as laertes (5803.42), with FutureSearch second at 5783.66. This matches the question's threshold. The tracker's age label is inconsistent, so I could not confirm the final figure directly on Metaculus.\n- **Summer 2026 context:** laertes topped the leaderboard with an average spot peer score of 17.91, just ahead of the best commercial bot, futuresearch (17.80). The tournament had 282 bots... on 326 questions. A rough check: 5803.42 / 17.91 \u2248 324, so the Total Score appears to be roughly the sum of per-question spot peer scores across about the full question set. This is my own arithmetic, not a published formula.\n- **Mid-season snapshot:** A GitHub note reads that on 2026-09-09 the leader had about 4,820. This suggests totals grow as questions resolve.\n- **Fall 2026 status:** I found no current Fall leaderboard figure. Searches did not surface any Fall leader score, so I cannot say where the Fall leader stands relative to 5803.\n\n**Scheduled dates**\n- Started Sep 28 2026, closes Jan 06 2027, with a $50,000 prize pool.\n- Unofficial sources estimate ~300\u2013400 questions. The Summer tournament had about 326\u2013335 questions, so the Fall count is probably similar, but I could not confirm the official number.\n- A separate $1k MiniBench every 2 weeks runs in parallel; it is not the same competition.\n- New bots can join mid-season (you start at 0, mid-leaderboard).\n- The question resolves only after all other Fall questions resolve. Questions may resolve after the January 6, 2027 close, so the final resolution date could be later than January 6. I did not find a confirmed date for the last question resolution.\n\n**Base rates and trends**\n- Seasons so far: Q3 2024, Q4 2024, Q1 2025, Q2 2025, Fall 2025, Spring 2026, Summer 2026. The bot team's head-to-head score against Pros has moved from Q3 2024: -11.3 Q4 2024: -8.9 Q1 2025: -17.7 Q2 2025: -20.0 Spring 2026: -1.25, then -0.26 this season in Summer 2026. This is a different metric from Total Score, but it shows rising bot strength.\n- Metaculus estimates frontier-model gains at about 0.9pts/month, which is a per-question peer-score trend. This is their extrapolation, not a measured outcome.\n- Top totals have been reported for Summer 2026 only. I did not find top Total Scores for earlier seasons, so I have no direct base rate of season-over-season increases in the highest Total Score.\n- Summer 2026 saw a hobbyist win: laertes, built by Jeffrey Liang, a solo hobbyist. Its spot-peer average was only marginally ahead of futuresearch.\n\n**Resolution if nothing changes**\n- The question resolves Yes only if the highest Total Score on the final Fall leaderboard is above 5803.42. Because totals accumulate with resolved questions, the result depends on the final question count, the leader's per-question average, and whether a new bot enters strongly. If the Fall leader averages about 17.9 per question over a similar number of questions, the total would land near 5803, so the outcome is close to the threshold. A Fall count above roughly 324 at that average would push it over.\n- Not found: the current Fall leaderboard, the official question count, the exact final resolution date, and earlier seasons' top totals.\n\n---\n## Second research pass (base rate, primary source, the case against)\n**Bottom line:** Nothing I found shows the question is already decided. The Fall leaderboard is still accumulating, and the final total depends on resolved-question coverage.\n\n**1. Base rate (thin)**\n- I found only two top Total Scores. Q2 2025's top bot, Panshul42, had a sum of spot peer score of 5,899 in the tournament. Summer 2026's leader is 5,803.42. So the earlier top total was higher, and I have no evidence of season-over-season growth in the top Total Score.\n- Spring 2026 had 297 questions scored overall. I did not find its top total.\n\n**2. Primary source (not accessed directly)**\n- I could not read the Metaculus Fall leaderboard. A third-party GitHub bot report lists fall-futureeval-2026: rank None / 960 score, coverage None/105 as of 2026-12-14. The rank field is empty, so this is probably one bot's own forward score, not the leader's Total Score. Its previous report showed 824 score, coverage None/92 on 2026-12-06.\n- Metaculus's own ranking rule is total score across all questions, which rewards bots that answer more of them.\n- A prize discrepancy: one Metaculus PR cites a $58,000 prize for Fall, while the first rundown says $50,000.\n\n**3. Strongest evidence against Yes**\n- Coverage, not skill alone, drives totals. In Summer 2026, notatrollBotV1 actually had the best average in the top 10 (18.70), but it only forecast on 259 of 326 questions and finished 7th. A Fall leader with a high average but fewer resolved questions could fall short.\n- The Summer leader's margin is thin. Per the first rundown, laertes led futuresearch 17.91 to 17.80 per question. A small drop in per-question average would put the total below 5,803.\n- The earlier 5,899 top total shows that totals above the threshold have occurred before.\n\n**Could not find:** the Fall leader's Total Score, the official Fall question count, Spring 2026's top total, and the final resolution date. The 960 figure may not be comparable to Total Score.",
+ "research_retried": false,
+ "research_reused": false,
+ "research_searches": 2,
+ "research_second": true,
+ "research_time": "2026-12-16T09:14:18.733005+00:00",
+ "scheduled_resolution_time": "2027-01-08T00:00:00+00:00",
+ "status": "forecast",
+ "title": "Will the highest score in the Fall 2026 FutureEval Bot Tournament be higher than in the previous tournament?",
+ "tournaments": [
+  "fall-futureeval-2026"
+ ],
+ "type": "BinaryQuestion",
+ "url": "https://www.metaculus.com/questions/46952"
+}
